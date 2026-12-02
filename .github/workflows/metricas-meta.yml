@@ -1,0 +1,16 @@
+name: Métricas IG y FB
+
+# Números de lo que publicó el programador en Instagram y Facebook (publicar/estado-john.json). Nunca imprime tokens.
+on:
+  workflow_dispatch:
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    env:
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node pipeline/metricas-meta.mjs
