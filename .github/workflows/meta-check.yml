@@ -1,0 +1,38 @@
+name: Revisar conexión con Meta
+
+# Comprueba que el secreto META_TOKEN (token de usuario del sistema "publicador-john") ve la Página y la cuenta
+# de Instagram y tiene permiso de publicar. Nunca imprime tokens: solo nombres, IDs y permisos.
+on:
+  workflow_dispatch:
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    env:
+      TOKEN: ${{ secrets.META_TOKEN }}
+      G: https://graph.facebook.com/v24.0
+    steps:
+      - name: Token y permisos
+        run: |
+          set -e
+          [ -n "$TOKEN" ] || { echo "Falta el secreto META_TOKEN"; exit 1; }
+          get() { curl -sS -G "$G/$1" --data-urlencode "access_token=$TOKEN" "${@:2}"; }
+          echo "== Usuario del sistema"; get me --data-urlencode "fields=id,name" | jq -c '{id,name,error:.error.message}'
+          echo "== Permisos concedidos"; get me/permissions | jq -r '.data[]? | "\(.status)\t\(.permission)"; .error.message // empty'
+
+      - name: Página e Instagram
+        run: |
+          set -e
+          get() { curl -sS -G "$G/$1" --data-urlencode "access_token=$TOKEN" "${@:2}"; }
+          cuentas=$(get me/accounts --data-urlencode "fields=id,name,tasks,instagram_business_account{id,username}")
+          echo "$cuentas" | jq -c '.data[]? | {pagina:.name, id, tareas:.tasks, instagram:.instagram_business_account}'
+          echo "$cuentas" | jq -r '.error.message // empty'
+          ig=$(echo "$cuentas" | jq -r '[.data[]?.instagram_business_account.id | select(.)][0] // empty')
+          if [ -n "$ig" ]; then
+            echo "== Instagram $ig"
+            get "$ig" --data-urlencode "Xfollowers_count,media_count,error:.error.message}'
+            echo "== Cupo de publicación (prueba de instagram_content_publish)"
+            get "$ig/content_publishing_limit" --data-urlencode "fields=config,quota_usage" | jq -c '.data // .error.message'
+          else
+            echo "No apareció una cuenta de Instagram vinculada a la Página"
+          fi
