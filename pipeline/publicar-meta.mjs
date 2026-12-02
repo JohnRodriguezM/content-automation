@@ -1,0 +1,333 @@
+/**
+ * Publica los videos de John en Instagram (@johnjrodriguez09) y en la Página de Facebook "John - Marcas de Colombia"
+ * con la API de Meta, desde Google Drive. Sin dependencias: Node 20 (fetch) + rclone.
+ *
+ * Calendario (hora de Bogotá), 5 al día mientras quede archivo y luego 3 (paridad con TikTok):
+ *   07:30 corto del día (franja 07:30)      11:30 archivo (ig-john/1-marcas-colombia, en orden)
+ *   13:30 corto del día (franja 12:30)      17:30 archivo
+ *   19:30 corto del día (franja 19:30, Guerra de marcas)
+ * Si una franja de corto no tiene video ese día, o no está en Drive, se usa el siguiente del archivo.
+ *
+ * Modos (variable MODO):
+ *   programado  publica la franja vencida más antigua que falte (una por corrida) y guarda el estado
+ *   ensayo      sube el video a IG y FB SIN publicar (IG queda sin publicar, FB como borrador que se borra) para probar
+ *   ahora       publica ya el ITEM indicado y lo anota en el estado
+ * ITEM: "corto:<id>" | "archivo:<NNN>" | vacío = siguiente del archivo.   REDES: "ig,fb" (por defecto) | "ig" | "fb"
+ *
+ * Uso: node pipeline/publicar-meta.mjs decidir   → escribe hay=1 en GITHUB_OUTPUT si hay algo vencido
+ *      node pipeline/publicar-meta.mjs publicar
+ * Nunca imprime tokens.
+ */
+import { readFile, writeFile, mkdir, appendFile, rm } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import path from "node:path";
+
+const V = "v24.0";
+const G = `https://graph.facebook.com/${V}`;
+const GV = `https://graph-video.facebook.com/${V}`;
+const PAGE_ID = "1410419578829120";
+const IG_ID = "17841400545777008";
+const TOKEN = process.env.META_TOKEN || "";
+const MODO = process.env.MODO || "programado";
+const ITEM = (process.env.ITEM || "").trim();
+const REDES = (process.env.REDES || "ig,fb").split(",").map((s) => s.trim()).filter(Boolean);
+const ESTADO = "publicar/estado-john.json";
+const HISTORIAL = "temas/historial.json";
+const ARCHIVO = "ig-john/1-marcas-colombia";
+const TMP = "tmp-publicar";
+const INICIO = new Date("2026-12-02T13:00:00-05:00"); // las franjas anteriores no se publican
+const MAX_INTENTOS = 3;
+const FRANJAS = [
+  { hora: "07:30", corto: "07:30" },
+  { hora: "11:30" },
+  { hora: "13:30", corto: "12:30" },
+  { hora: "17:30" },
+  { hora: "19:30", corto: "19:30" },
+];
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const log = (...a) => console.log(...a);
+const resumen = async (t) => process.env.GITHUB_STEP_SUMMARY && appendFile(process.env.GITHUB_STEP_SUMMARY, t + "\n");
+const salida = async (k, v) => process.env.GITHUB_OUTPUT && appendFile(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
+const fechaBogota = (d) => new Date(d.getTime() - 5 * 3600e3).toISOString().slice(0, 10);
+const horaFranja = (fecha, hora) => new Date(`${fecha}T${hora}:00-05:00`);
+
+// ---------- estado ----------
+async function leerEstado() {
+  return existsSync(ESTADO) ? JSON.parse(await readFile(ESTADO, "utf8")) : { franjas: {} };
+}
+async function guardarEstado(e) {
+  await mkdir(path.dirname(ESTADO), { recursive: true });
+  await writeFile(ESTADO, JSON.stringify(e, null, 2) + "\n");
+}
+const terminada = (red) => !!red && (red.ok || red.omitido || (red.intentos || 0) >= MAX_INTENTOS);
+const franjaLista = (f) => !!f && REDES.every((r) => terminada(f[r]));
+function usados(e) {
+  const s = new Set();
+  for (const f of Object.values(e.franjas)) if (f.item) s.add(f.item);
+  return s;
+}
+
+/** Franjas vencidas (últimas 24 h, desde INICIO) que todavía tienen redes pendientes, de la más antigua a la más nueva. */
+function vencidas(e, ahora = new Date()) {
+  const hoy = fechaBogota(ahora);
+  const ayer = fechaBogota(new Date(ahora.getTime() - 24 * 3600e3));
+  const out = [];
+  for (const fecha of [ayer, hoy]) for (const f of FRANJAS) {
+    const t = horaFranja(fecha, f.hora);
+    if (t > ahora || t < INICIO || ahora - t > 24 * 3600e3) continue;
+    const clave = `${fecha} ${f.hora}`;
+    if (!franjaLista(e.franjas[clave])) out.push({ clave, fecha, ...f });
+  }
+  return out;
+}
+
+// ---------- Drive (rclone con la configuración del entorno) ----------
+const rclone = (...args) => execFileSync("rclone", args, { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+const lsf = (dir, ...inc) => rclone("lsf", `drive:${dir}`, "--files-only", ...inc.flatMap((i) => ["--include", i])).split("\n").filter(Boolean);
+async function bajar(dir, nombre) {
+  await mkdir(TMP, { recursive: true });
+  const dst = path.join(TMP, nombre);
+  rclone("copyto", `drive:${dir}/${nombre}`, dst);
+  return dst;
+}
+
+let _archivo = null;
+function listaArchivo() {
+  if (!_archivo) _archivo = lsf(`${ARCHIVO}/`, "*.mp4").map((n) => n.match(/^(\d{3})-/)?.[1]).filter(Boolean).sort();
+  return _archivo;
+}
+function siguienteArchivo(e) {
+  const u = usados(e);
+  return listaArchivo().map((n) => `archivo:${n}`).find((k) => !u.has(k)) || null;
+}
+
+/** El corto de John para esa fecha y franja (según temas/historial.json), si existe y no es de los largos ya publicados. */
+async function cortoDe(fecha, franja) {
+  const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
+  const v = h.find((x) => x.narrador === "john" && x.id.startsWith(fecha) && x.franja === franja && x.publicado !== true);
+  return v ? `corto:${v.id}` : null;
+}
+
+/** Baja video, portada y texto de Instagram de un item. */
+async function preparar(item) {
+  const [tipo, ref] = item.split(":");
+  let dir, mp4, portada, caption;
+  if (tipo === "corto") {
+    dir = ref.slice(0, 10);
+    const nombres = lsf(`${dir}/`, `${ref}-john-*`, `${ref}-portada.jpg`);
+    const n = nombres.find((x) => x.endsWith(".mp4"));
+    const d = nombres.find((x) => x.endsWith(".descripcion.txt"));
+    if (!n || !d) throw new Error(`no está en Drive (${dir}/${ref}-john-*)`);
+    mp4 = await bajar(dir, n);
+    if (nombres.includes(`${ref}-portada.jpg`)) portada = await bajar(dir, `${ref}-portada.jpg`);
+    const txt = await readFile(await bajar(dir, d), "utf8");
+    const m = txt.match(/===== INSTAGRAM[^\n]*=====\n([\s\S]*?)\n=====/);
+    if (!m) throw new Error(`${d} no tiene la sección INSTAGRAM`);
+    // Quita la línea de control "(685 caracteres de 2.200 · …)" que va debajo del texto.
+    caption = m[1].replace(/\n\(\d[\d.]* caracteres de [^\n]*\)\s*$/, "").trim();
+  } else {
+    dir = ARCHIVO;
+    const nombres = lsf(`${dir}/`, `${ref}-*`);
+    const n = nombres.find((x) => x.endsWith(".mp4"));
+    const t = nombres.find((x) => x.endsWith(".instagram.txt"));
+    if (!n || !t) throw new Error(`falta el video o el texto ${ref} en ${dir}`);
+    mp4 = await bajar(dir, n);
+    const p = nombres.find((x) => x.endsWith("-portada.jpg"));
+    if (p) portada = await bajar(dir, p);
+    caption = (await readFile(await bajar(dir, t), "utf8")).trim();
+  }
+  const duracion = duracionMp4(await readFile(mp4));
+  return { item, mp4, portada, caption, duracion, nombre: path.basename(mp4) };
+}
+
+/** Duración en segundos leyendo la caja mvhd del MP4. */
+function duracionMp4(buf) {
+  const i = buf.indexOf(Buffer.from("mvhd"));
+  if (i < 0) return 0;
+  const v = buf[i + 4];
+  // tipo(4) versión(1) flags(3) creación modificación escala duración
+  if (v === 1) return Number(buf.readBigUInt64BE(i + 28)) / buf.readUInt32BE(i + 24);
+  return buf.readUInt32BE(i + 20) / buf.readUInt32BE(i + 16);
+}
+
+// ---------- API de Meta ----------
+async function api(method, ruta, params = {}, token = TOKEN) {
+  const url = new URL(ruta.startsWith("http") ? ruta : `${G}/${ruta}`);
+  const body = new URLSearchParams({ ...params, access_token: token });
+  let res;
+  if (method === "GET") { for (const [k, v] of body) url.searchParams.set(k, v); res = await fetch(url); }
+  else res = await fetch(url, { method, body });
+  const j = await res.json().catch(() => ({}));
+  if (!res.ok || j.error) {
+    const e = j.error || {};
+    throw new Error(`${method} ${ruta.split("?")[0]}: ${e.message || res.status}${e.error_user_msg ? " · " + e.error_user_msg : ""}`);
+  }
+  return j;
+}
+async function subirBinario(url, archivo, token) {
+  const buf = await readFile(archivo);
+  const res = await fetch(url, { method: "POST", headers: { Authorization: `OAuth ${token}`, offset: "0", file_size: String(buf.length) }, body: buf });
+  const j = await res.json().catch(() => ({}));
+  if (!res.ok || j.error || j.success === false) throw new Error(`subida: ${j.error?.message || j.debug_info?.message || res.status}`);
+  return j;
+}
+async function multipart(url, campos, archivo, campoArchivo, tipo) {
+  const fd = new FormData();
+  for (const [k, v] of Object.entries(campos)) fd.set(k, v);
+  fd.set(campoArchivo, new Blob([await readFile(archivo)], { type: tipo }), path.basename(archivo));
+  const res = await fetch(url, { method: "POST", body: fd });
+  const j = await res.json().catch(() => ({}));
+  if (!res.ok || j.error) throw new Error(`${url.replace(/\?.*/, "").split("/").slice(-2).join("/")}: ${j.error?.message || res.status}`);
+  return j;
+}
+
+let _pageToken = null;
+async function tokenPagina() {
+  if (!_pageToken) {
+    _pageToken = (await api("GET", PAGE_ID, { fields: "access_token" })).access_token;
+    if (!_pageToken) throw new Error("no se pudo obtener el token de la Página");
+    if (process.env.GITHUB_ACTIONS) console.log(`::add-mask::${_pageToken}`);
+  }
+  return _pageToken;
+}
+
+/** URL pública de la portada: se sube como foto sin publicar de la Página (Instagram pide cover_url). */
+async function urlPortada(portada) {
+  const pt = await tokenPagina();
+  const f = await multipart(`${G}/${PAGE_ID}/photos`, { published: "false", temporary: "true", access_token: pt }, portada, "source", "image/jpeg");
+  const info = await api("GET", f.id, { fields: "images" }, pt);
+  return info.images?.[0]?.source;
+}
+
+async function publicarIG(v, ensayo) {
+  const params = { media_type: "REELS", upload_type: "resumable", caption: v.caption, share_to_feed: "true" };
+  if (v.portada) {
+    try { params.cover_url = await urlPortada(v.portada); } catch (e) { log(`  (IG sin portada: ${e.message})`); }
+  }
+  const c = await api("POST", `${IG_ID}/media`, params);
+  await subirBinario(c.uri || `https://rupload.facebook.com/ig-api-upload/${V}/${c.id}`, v.mp4, TOKEN);
+  for (let i = 0; ; i++) {
+    await sleep(10000);
+    const s = await api("GET", c.id, { fields: "status_code,status" });
+    if (s.status_code === "FINISHED") break;
+    if (s.status_code === "ERROR" || s.status_code === "EXPIRED") throw new Error(`IG no procesó el video: ${s.status}`);
+    if (i >= 40) throw new Error("IG tardó más de 7 minutos procesando");
+  }
+  if (ensayo) return { ensayo: true, contenedor: c.id };
+  const m = await api("POST", `${IG_ID}/media_publish`, { creation_id: c.id });
+  const info = await api("GET", m.id, { fields: "permalink" }).catch(() => ({}));
+  return { id: m.id, permalink: info.permalink || "" };
+}
+
+async function publicarFB(v, ensayo) {
+  const pt = await tokenPagina();
+  // Los Reels de Facebook aceptan hasta 90 s; los más largos salen como video normal de la Página.
+  if (v.duracion > 90) {
+    const r = await multipart(`${GV}/${PAGE_ID}/videos`, { description: v.caption, published: ensayo ? "false" : "true", access_token: pt }, v.mp4, "source", "video/mp4");
+    if (v.portada) await multipart(`${G}/${r.id}/thumbnails`, { is_preferred: "true", access_token: pt }, v.portada, "source", "image/jpeg").catch((e) => log(`  (FB sin portada: ${e.message})`));
+    if (ensayo) { await api("DELETE", r.id, {}, pt).catch(() => {}); return { ensayo: true, video: r.id, formato: "video" }; }
+    return { id: r.id, permalink: `https://www.facebook.com/${PAGE_ID}/videos/${r.id}`, formato: "video" };
+  }
+  const s = await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "start" }, pt);
+  await subirBinario(s.upload_url || `https://rupload.facebook.com/video-upload/${V}/${s.video_id}`, v.mp4, pt);
+  await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "finish", video_id: s.video_id, video_state: ensayo ? "DRAFT" : "PUBLISHED", description: v.caption }, pt);
+  if (v.portada) {
+    for (let i = 0; i < 3; i++) {
+      try { await multipart(`${G}/${s.video_id}/thumbnails`, { is_preferred: "true", access_token: pt }, v.portada, "source", "image/jpeg"); break; }
+      catch (e) { if (i === 2) log(`  (FB sin portada: ${e.message})`); else await sleep(15000); }
+    }
+  }
+  if (ensayo) { await sleep(5000); await api("DELETE", s.video_id, {}, pt).catch((e) => log(`  (no se pudo borrar el borrador: ${e.message})`)); return { ensayo: true, video: s.video_id, formato: "reel" }; }
+  return { id: s.video_id, permalink: `https://www.facebook.com/reel/${s.video_id}`, formato: "reel" };
+}
+
+const PUBLICAR = { ig: publicarIG, fb: publicarFB };
+
+/** Publica un item en las redes pendientes de `reg` (un registro de franja) y actualiza `reg`. */
+async function publicarEn(reg, v, ensayo) {
+  for (const red of REDES) {
+    if (terminada(reg[red])) continue;
+    const t0 = Date.now();
+    try {
+      const r = await PUBLICAR[red](v, ensayo);
+      reg[red] = { ok: !ensayo, ...r, en: new Date().toISOString() };
+      log(`  ${red.toUpperCase()} ✔ ${r.permalink || JSON.stringify(r)} (${Math.round((Date.now() - t0) / 1000)} s)`);
+      await resumen(`- ${red.toUpperCase()} ✔ ${v.item} ${r.permalink ? `[ver](${r.permalink})` : "(ensayo)"}`);
+    } catch (e) {
+      const intentos = (reg[red]?.intentos || 0) + 1;
+      reg[red] = { intentos, error: e.message, en: new Date().toISOString() };
+      log(`  ${red.toUpperCase()} ✘ intento ${intentos}: ${e.message}`);
+      await resumen(`- ${red.toUpperCase()} ✘ ${v.item}: ${e.message} (intento ${intentos} de ${MAX_INTENTOS})`);
+    }
+  }
+}
+
+// ---------- main ----------
+async function decidir() {
+  const e = await leerEstado();
+  const pend = MODO === "programado" ? vencidas(e) : [{ clave: "manual" }];
+  log(pend.length ? `Pendientes: ${pend.map((p) => p.clave).join(", ")}` : "Nada vencido por ahora.");
+  await salida("hay", pend.length ? "1" : "0");
+}
+
+async function publicar() {
+  if (!TOKEN) throw new Error("Falta META_TOKEN");
+  const e = await leerEstado();
+
+  if (MODO !== "programado") {
+    const item = ITEM ? (ITEM.includes(":") ? ITEM : `archivo:${ITEM}`) : siguienteArchivo(e);
+    if (!item) return log("No quedan videos en el archivo.");
+    if (MODO === "ahora" && usados(e).has(item)) throw new Error(`${item} ya está en el estado; no lo publico dos veces`);
+    const v = await preparar(item);
+    log(`${MODO === "ensayo" ? "ENSAYO" : "AHORA"} ${item}: ${v.nombre}, ${v.duracion.toFixed(1)} s, texto de ${v.caption.length} caracteres`);
+    const reg = { item };
+    await publicarEn(reg, v, MODO === "ensayo");
+    if (MODO === "ahora") { e.franjas[`manual ${new Date().toISOString().slice(0, 16)}`] = reg; await guardarEstado(e); }
+    return;
+  }
+
+  const [f] = vencidas(e);
+  if (!f) return log("Nada vencido por ahora.");
+  const reg = (e.franjas[f.clave] ||= {});
+  if (!reg.item) {
+    const u = usados(e);
+    let item = f.corto ? await cortoDe(f.fecha, f.corto) : null;
+    if (item && u.has(item)) item = null;
+    reg.item = item || siguienteArchivo(e) || "vacio";
+  }
+  if (reg.item === "vacio") {
+    for (const red of REDES) reg[red] = { omitido: "no quedan videos en el archivo" };
+    log(`${f.clave}: sin video (se acabó el archivo; desde ahora 3 al día)`);
+    return guardarEstado(e);
+  }
+  log(`${f.clave} → ${reg.item}`);
+  let v;
+  try { v = await preparar(reg.item); }
+  catch (err) {
+    // Si el corto del día no está en Drive, la franja se llena con el siguiente del archivo.
+    if (reg.item.startsWith("corto:")) {
+      const alt = siguienteArchivo(e);
+      log(`  ${err.message}; uso ${alt || "nada"} del archivo`);
+      reg.nota = `${reg.item} no estaba en Drive`;
+      reg.item = alt || "vacio";
+      if (!alt) { for (const red of REDES) reg[red] = { omitido: "sin video" }; return guardarEstado(e); }
+    }
+    try { v ||= await preparar(reg.item); }
+    catch (err2) {
+      for (const red of REDES) if (!terminada(reg[red])) reg[red] = { intentos: (reg[red]?.intentos || 0) + 1, error: err2.message };
+      log(`  ✘ ${err2.message}`);
+      await resumen(`- ✘ ${f.clave} ${reg.item}: ${err2.message}`);
+      return guardarEstado(e);
+    }
+  }
+  log(`  ${v.nombre}, ${v.duracion.toFixed(1)} s`);
+  await publicarEn(reg, v, false);
+  await guardarEstado(e);
+}
+
+const paso = process.argv[2];
+(paso === "decidir" ? decidir() : publicar())
+  .catch((err) => { console.error(`✘ ${err.message}`); process.exitCode = 1; })
+  .finally(() => existsSync(TMP) && rm(TMP, { recursive: true, force: true }));
