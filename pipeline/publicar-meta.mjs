@@ -206,30 +206,47 @@ async function urlPortada(portada) {
   return info.images?.[0]?.source;
 }
 
+/**
+ * URL pública del video para Instagram. La subida binaria de Instagram (rupload ig-api-upload) falla con este token
+ * (ProcessingFailedError / FILE_NOT_FOUND, probado el 2-dic-2026 con fetch y con curl), así que el video se sube a la
+ * Página como video SIN publicar, Instagram lo descarga con video_url y después se borra.
+ */
+async function videoTemporal(v) {
+  const pt = await tokenPagina();
+  const r = await multipart(`${GV}/${PAGE_ID}/videos`, { published: "false", access_token: pt }, v.mp4, "source", "video/mp4");
+  for (let i = 0; i < 30; i++) {
+    await sleep(10000);
+    const s = await api("GET", r.id, { fields: "source,status" }, pt).catch(() => ({}));
+    if (s.source && (!s.status || s.status.video_status === "ready")) return { id: r.id, url: s.source };
+    if (s.status?.video_status === "error") break;
+  }
+  await api("DELETE", r.id, {}, pt).catch(() => {});
+  throw new Error("Facebook no dejó listo el video temporal para Instagram");
+}
+
 async function publicarIG(v, ensayo) {
-  const params = { media_type: "REELS", upload_type: "resumable", caption: v.caption, share_to_feed: "true" };
+  const params = { media_type: "REELS", caption: v.caption, share_to_feed: "true" };
   if (v.portada) {
     try { params.cover_url = await urlPortada(v.portada); } catch (e) { log(`  (IG sin portada: ${e.message})`); }
   }
-  const c = await api("POST", `${IG_ID}/media`, params);
-  const destino = c.uri || `https://rupload.facebook.com/ig-api-upload/${V}/${c.id}`;
-  try { await subirBinario(destino, v.mp4, TOKEN); }
-  catch (e) {
-    // Segundo intento con el token de la Página (mismo contenedor).
-    log(`  (IG: ${e.message}; reintento con el token de la Página)`);
-    await subirBinario(destino, v.mp4, await tokenPagina());
+  const tmp = await videoTemporal(v);
+  try {
+    params.video_url = tmp.url;
+    const c = await api("POST", `${IG_ID}/media`, params);
+    for (let i = 0; ; i++) {
+      await sleep(10000);
+      const s = await api("GET", c.id, { fields: "status_code,status" });
+      if (s.status_code === "FINISHED") break;
+      if (s.status_code === "ERROR" || s.status_code === "EXPIRED") throw new Error(`IG no procesó el video: ${s.status}`);
+      if (i >= 40) throw new Error("IG tardó más de 7 minutos procesando");
+    }
+    if (ensayo) return { ensayo: true, contenedor: c.id };
+    const m = await api("POST", `${IG_ID}/media_publish`, { creation_id: c.id });
+    const info = await api("GET", m.id, { fields: "permalink" }).catch(() => ({}));
+    return { id: m.id, permalink: info.permalink || "" };
+  } finally {
+    await api("DELETE", tmp.id, {}, await tokenPagina()).catch((e) => log(`  (no se pudo borrar el video temporal: ${e.message})`));
   }
-  for (let i = 0; ; i++) {
-    await sleep(10000);
-    const s = await api("GET", c.id, { fields: "status_code,status" });
-    if (s.status_code === "FINISHED") break;
-    if (s.status_code === "ERROR" || s.status_code === "EXPIRED") throw new Error(`IG no procesó el video: ${s.status}`);
-    if (i >= 40) throw new Error("IG tardó más de 7 minutos procesando");
-  }
-  if (ensayo) return { ensayo: true, contenedor: c.id };
-  const m = await api("POST", `${IG_ID}/media_publish`, { creation_id: c.id });
-  const info = await api("GET", m.id, { fields: "permalink" }).catch(() => ({}));
-  return { id: m.id, permalink: info.permalink || "" };
 }
 
 async function publicarFB(v, ensayo) {
