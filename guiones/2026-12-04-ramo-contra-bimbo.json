@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-04-ramo-contra-bimbo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién manda en el [[ponqué]]?",
+    "dato": "Ramo vs. la más grande",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Ramo, empresa familiar nacida en Bogotá hacia 1950, tenía el 52,2 % de los ponqués empacados en 2021 (Euromonitor) y sigue de líder; Bimbo, grupo mexicano y la panificadora más grande del mundo, llegó a Colombia en 1996 y tiene seis plantas",
+  "pregunta_principal": "¿Ramo o Bimbo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] La panificadora más grande del mundo lleva 30 años en Colombia. Y en ponqués, la que manda sigue siendo Ramo.",
+      "imagenes": [
+        {
+          "busqueda": "sliced pound cake",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "chocolate covered cake",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sigue siendo Ramo"
+      ],
+      "titulo": "Ramo contra [[Bimbo]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es Bimbo, un grupo mexicano fundado en 1945.",
+      "imagenes": [
+        {
+          "busqueda": "Mexico City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mexicano"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "ciudad-de-mexico",
+          "etiqueta": "Grupo Bimbo · México"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó en 1996 y hoy tiene seis plantas en el país.",
+      "imagenes": [
+        {
+          "busqueda": "bakery industrial oven",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "seis plantas"
+      ],
+      "fecha": "1996",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "6 plantas en Colombia"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Desde 1996"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ramo nació en Bogotá hacia 1950: Rafael Molano vendía los ponqués que hacía su esposa, Ana Luisa Camacho.",
+      "imagenes": [
+        {
+          "busqueda": "homemade pound cake",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ana Luisa Camacho"
+      ],
+      "fecha": "1950"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 1969 se fue a Mosquera, y en 1972 sacó el Chocoramo.",
+      "imagenes": [
+        {
+          "busqueda": "Mosquera Cundinamarca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Chocoramo"
+      ],
+      "fecha": "1972"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 2021 tenía el 52,2 % de los ponqués empacados del país, según Euromonitor.",
+      "imagenes": [
+        {
+          "busqueda": "sliced pound cake",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "52,2 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "52,2 %",
+          "etiqueta": "de los ponqués empacados son de Ramo (2021)",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Más de la mitad. Y en 2025 seguía de primera.",
+      "imagenes": [
+        {
+          "busqueda": "chocolate covered cake",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "de primera"
+      ],
+      "segun": "según Valora Analitik"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Bimbo, en cambio, apostó por marcas creadas aquí, como Artesano y Vital, que ya se venden en más de 20 países.",
+      "imagenes": [
+        {
+          "busqueda": "bakery industrial oven",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Artesano",
+        "Vital"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Artesano · Vital"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Mr. Brown · Buenazo"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y Ramo sigue siendo una empresa de familia: la de los Molano.",
+      "imagenes": [
+        {
+          "busqueda": "homemade pound cake",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "los Molano"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Empresa de [[familia]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ramo o Bimbo?",
+      "imagenes": [
+        {
+          "busqueda": "chocolate covered cake",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién manda en el ponqué en Colombia? Productos Ramo: en 2021 tenía el 52,2 % del mercado de ponqués empacados, según Euromonitor (La República), y en 2025 seguía como líder de la categoría (Valora Analitik). Ramo cumplió 75 años en 2025; empezó en el barrio Los Alcázares de Bogotá, con los ponqués que hacía Ana Luisa Camacho y vendía su esposo, Rafael Molano; en 1969 trasladó su planta a Mosquera y en 1972 nació el Chocoramo (Portafolio). Es una empresa familiar (Forbes).\n\nGrupo Bimbo, el grupo mexicano fundado en 1945 que se convirtió en la panificadora más grande del mundo (La República), cumplió 30 años en Colombia en 2026, tiene seis plantas y ha creado aquí marcas como Artesano, Vital, Mr. Brown y Buenazo, que llegan a más de 20 mercados (Valora Analitik).\n\nFuentes: La República (2017 y 2022), Valora Analitik (nov. 2025 y nov. 2026), Portafolio (oct. 2025), Forbes (2020).\n\n¿Ramo o Bimbo?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Ramo",
+    "#Chocoramo",
+    "#Bimbo",
+    "#GuerraDeMarcas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ramo logró el 52,2 % del negocio de ponqués empacados en 2021, según Euromonitor; Chocoramo es el 25 % de sus ventas",
+      "url": "https://www.larepublica.co/empresas/con-un-52-2-de-mercado-productos-ramo-es-la-lider-de-ponques-en-colombia-3454466"
+    },
+    {
+      "afirmacion": "Ramo, con 52,2 % (2021), sigue siendo líder de la categoría de ponqués; nuevo presidente en noviembre de 2025",
+      "url": "https://www.valoraanalitik.com/?p=522565"
+    },
+    {
+      "afirmacion": "Ramo cumple 75 años (2025); Rafael Molano vendía los ponqués que hacía su esposa, Ana Luisa Camacho; empezó en Los Alcázares (Bogotá); planta a Mosquera en 1969; Chocoramo en 1972",
+      "url": "https://www.portafolio.co/negocios/empresas/la-nota-empresarial-la-historia-del-ponque-tajado-que-conquisto-a-colombia-642652"
+    },
+    {
+      "afirmacion": "Ramo es una empresa familiar; Santiago Molano, nieto del fundador; la familia lidera las decisiones de largo plazo",
+      "url": "https://forbes.co/2020/03/10/negocios/como-salio-ramo-de-su-peor-ano/"
+    },
+    {
+      "afirmacion": "Grupo Bimbo: fundado en 1945 por Lorenzo Servitje y otros empresarios mexicanos; la panificadora más grande del mundo",
+      "url": "https://www.larepublica.co/empresas/el-contador-publico-que-convirtio-a-bimbo-en-la-panificadora-mas-grande-del-mundo-2467581"
+    },
+    {
+      "afirmacion": "Bimbo cumple 30 años en Colombia (llegó en 1996); seis plantas; marcas creadas en Colombia: Artesano, Vital, Mr. Brown y Buenazo, en más de 20 mercados",
+      "url": "https://www.valoraanalitik.com/?p=621017"
+    }
+  ]
+}

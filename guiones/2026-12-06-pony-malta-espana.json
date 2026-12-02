@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-06-pony-malta-espana",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Pony Malta]]?",
+    "dato": "Se la quisieron registrar",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Pony Malta es de Bavaria (AB InBev); en agosto de 2024 un particular pidió en España una marca figurativa idéntica y Bavaria se opuso; el mismo solicitante había registrado Barrilete, y en 2025 la oficina española de marcas anuló ese registro por mala fe",
+  "pregunta_principal": "¿Qué marca colombiana crees que copiarían?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] En España, alguien pidió registrar Pony Malta. Con el mismo caballito.",
+      "imagenes": [
+        {
+          "busqueda": "Botella de pony malta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Madrid Gran Via",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el mismo caballito"
+      ],
+      "titulo": "Pony Malta en [[España]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pony Malta la hace Bavaria desde hace unos 70 años. Y Bavaria es de la belga AB InBev.",
+      "imagenes": [
+        {
+          "busqueda": "Botella de pony malta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "AB InBev"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lovaina",
+          "etiqueta": "AB InBev · Bélgica"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En agosto de 2024, un particular en Barcelona pidió el registro de una marca idéntica.",
+      "imagenes": [
+        {
+          "busqueda": "Barcelona skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "idéntica"
+      ],
+      "fecha": "2024",
+      "segun": "según El Tiempo"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Un abogado de marcas lo resumió así:",
+      "imagenes": [
+        {
+          "busqueda": "Botella de pony malta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [],
+      "motion": [
+        {
+          "tipo": "cita",
+          "texto": "Reproduce la figura del pony, el tipo de letra de la denominación",
+          "autor": "Carlos Amaya, Amaya Propiedad Intelectual (El Tiempo)"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Bavaria se opuso. En Europa tenía registrado el nombre, pero no el logo.",
+      "imagenes": [
+        {
+          "busqueda": "Parque Central Bavaria",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no el logo"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] El mismo solicitante había registrado otra marca colombiana: Barrilete.",
+      "imagenes": [
+        {
+          "busqueda": "colorful candies",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Barrilete"
+      ],
+      "segun": "según LexLatin"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2025, España anuló ese registro por mala fe.",
+      "imagenes": [
+        {
+          "busqueda": "Madrid Gran Via",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mala fe"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Anulada por [[mala fe]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La oficina de marcas dijo que no tenía ninguna lógica comercial legítima.",
+      "imagenes": [
+        {
+          "busqueda": "colorful candies",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "lógica comercial"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Una marca famosa aquí no está protegida allá si no la registras. En 2025, Quipitos, Golty y Fruco ni siquiera estaban registradas en Europa.",
+      "imagenes": [
+        {
+          "busqueda": "Botella de pony malta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Quipitos",
+        "Fruco"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "Quipitos"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Golty"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Fruco"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué marca colombiana crees que copiarían?",
+      "imagenes": [
+        {
+          "busqueda": "Botella de pony malta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Pony Malta? Bavaria, parte de AB InBev desde 2016 (Wikipedia). Pony Malta se produce desde los años cincuenta (El Tiempo y Noticias Caracol).\n\nEn agosto de 2024, un particular residente en Barcelona pidió ante la Oficina Española de Patentes y Marcas (OEPM) el registro de una marca figurativa idéntica a Pony Malta; según el abogado Carlos Amaya, \"reproduce la figura del pony, el tipo de letra de la denominación\". Bavaria se opuso con base en su marca nominativa registrada en la Unión Europea (El Tiempo, mayo de 2025). En mayo de 2025, Bavaria tenía registrado en la UE el nombre, no el logo; Quipitos, Golty y Salsas Fruco no tenían registro (Asuntos Legales).\n\nEl mismo solicitante había registrado en España la marca Barrilete, de Súper de Alimentos; en septiembre de 2025 la OEPM anuló ese registro por mala fe, porque carecía de \"toda lógica comercial legítima\" (LexLatin).\n\nFuentes: El Tiempo (18 may. 2025), Noticias Caracol (15 may. 2025), Asuntos Legales (16 may. 2025), LexLatin (15 oct. 2025), Wikipedia (Bavaria).\n\n¿Qué marca colombiana crees que copiarían?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#PonyMalta",
+    "#Bavaria",
+    "#Marcas",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "En agosto de 2024, un particular de Barcelona pidió ante la OEPM una marca figurativa idéntica a Pony Malta; Carlos Amaya: 'reproduce la figura del pony, el tipo de letra de la denominación'; Bavaria se opuso con su marca nominativa de la EUIPO; Pony Malta producida desde 1956",
+      "url": "https://www.eltiempo.com/economia/empresas/exclusivo-pony-malta-al-igual-que-frisby-enfrenta-batalla-juridica-en-espana-quien-quiere-registrar-su-marca-3454160"
+    },
+    {
+      "afirmacion": "Bavaria se opuso a la solicitud en España; Pony Malta surgió en 1953 y en 1956 llegó el eslogan 'bebida de campeones'",
+      "url": "https://www.noticiascaracol.com/economia/problema-de-frisby-en-espana-tambien-lo-tendria-pony-malta-bavaria-se-pronuncio-y-explico-el-caso-rg10"
+    },
+    {
+      "afirmacion": "Pony Malta solo tenía registro nominativo en la UE; Quipitos, Golty y Salsas Fruco no tenían registro en la EUIPO (mayo de 2025)",
+      "url": "https://www.asuntoslegales.com.co/actualidad/frutino-quipitos-y-golty-no-tienen-registrada-su-marca-en-la-comunidad-europea-4134939"
+    },
+    {
+      "afirmacion": "El mismo solicitante registró Barrilete (OEPM, julio de 2023); la OEPM lo anuló el 11 de septiembre de 2025 por mala fe: carecía de 'toda lógica comercial legítima'; su patrón incluía la marca Pony Malta",
+      "url": "https://lexlatin.com/noticias/super-alimentos-derrota-registro-barrilete-espa%C3%B1a"
+    },
+    {
+      "afirmacion": "Bavaria es parte de AB InBev desde el 10 de octubre de 2016",
+      "url": "https://en.wikipedia.org/wiki/Bavaria_Brewery_(Colombia)"
+    }
+  ]
+}

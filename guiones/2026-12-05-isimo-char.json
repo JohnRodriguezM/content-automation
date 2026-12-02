@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-05-isimo-char",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Ísimo]]?",
+    "dato": "Los mismos de Olímpica",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Ísimo, la cadena de descuento que arrancó en 2022 después del cierre de Justo & Bueno, es del Grupo Empresarial Olímpica, controlado por la familia Char; tenía 315 tiendas en marzo de 2026, espera cerrar el año con 330 y más de $1,1 billones en ventas, y aún no da ganancias",
+  "pregunta_principal": "¿D1, Ara o Ísimo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Las tiendas Ísimo son de los dueños de Olímpica.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Isimo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tienda Olímpica Chía",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Olímpica"
+      ],
+      "titulo": "Ísimo es de [[Olímpica]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Del Grupo Empresarial Olímpica, que controla la familia Char, de Barranquilla.",
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla Montage",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "familia Char"
+      ],
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El mismo grupo de los supermercados Olímpica, las droguerías y SAO.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Olímpica Chía",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "SAO"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Olímpica · SAO"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Droguerías"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Ísimo"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2022, cuando se cayó Justo & Bueno, Olímpica vio el hueco.",
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelves discount",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Justo & Bueno"
+      ],
+      "fecha": "2022"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Propuso rescatarla. Al final arrancó con marca propia: Ísimo.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Isimo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "marca propia"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En marzo de 2026 ya tenía 315 tiendas.",
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelves discount",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "315 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "315",
+          "etiqueta": "tiendas Ísimo (marzo de 2026)",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y espera cerrar el año con 330 y más de 1,1 billones de pesos en ventas.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Isimo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,1 billones"
+      ],
+      "segun": "según El Universal",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1,1",
+          "etiqueta": "billones de pesos en ventas esperadas (2026)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero todavía no da ganancias. Espera ser rentable en 2029.",
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelves discount",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2029"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Rentable en [[2029]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Le compite a D1, que es de los Santo Domingo, y a Ara, que es portuguesa.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Santo Domingo",
+        "portuguesa"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿D1, Ara o Ísimo?",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Isimo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Ísimo? El Grupo Empresarial Olímpica, controlado por la familia Char de Barranquilla, que también tiene los supermercados Olímpica, las droguerías y los hipermercados SAO. En 2022, tras el cierre de Justo & Bueno, Olímpica propuso rescatarla; en diciembre de ese año anunció tiendas con una marca nueva. En marzo de 2026 Ísimo tenía 315 tiendas (Portafolio, mayo de 2026).\n\nEn octubre de 2026, Ísimo dijo que espera cerrar el año con 330 tiendas y ventas de más de $1,1 billones, que aún no reporta resultados positivos y que espera ser rentable en 2029 (El Universal). D1 es en un 60,25 % de Valorem, de la familia Santo Domingo (Portafolio), y Ara es de la portuguesa Jerónimo Martins (Portafolio).\n\nFuentes: Portafolio (19 may. 2026), El Universal (29 oct. 2026), Portafolio (D1 y Ara).\n\n¿D1, Ara o Ísimo?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Isimo",
+    "#Olimpica",
+    "#Supermercados",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ísimo es del Grupo Empresarial Olímpica (controlado por la familia Char, de Barranquilla), que también tiene Olímpica, droguerías y SAO; en 2022, tras el cierre de Justo & Bueno, Olímpica propuso rescatarla y en diciembre anunció una marca nueva; 315 tiendas en marzo de 2026",
+      "url": "https://www.portafolio.co/negocios/empresas/isimo-alcanzo-ventas-mensuales-de-alrededor-de-80-mil-millones-y-se-expandio-a-315-tiendas-en-colombia-494277"
+    },
+    {
+      "afirmacion": "Ísimo espera cerrar 2026 con 330 tiendas y más de $1,1 billones en ventas; aún no tiene resultados positivos y espera ser rentable en 2029; operaciones desde 2022",
+      "url": "https://www.eluniversal.com.co/economica/2026/10/29/gondola-2026-isimo-duplicara-el-numero-de-tiendas-en-bolivar-en-2027/"
+    },
+    {
+      "afirmacion": "D1 es en un 60,25 % de Valorem (familia Santo Domingo)",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-el-dueno-de-tiendas-d1-y-como-obtuvo-la-empresa-en-colombia-633834"
+    },
+    {
+      "afirmacion": "Ara es de Jerónimo Martins, con sede en Lisboa; opera en Colombia desde 2013",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-jeronimo-martins-la-empresa-duena-de-tiendas-ara-que-donara-12-millones-de-euros-a-colombia-500848"
+    }
+  ]
+}

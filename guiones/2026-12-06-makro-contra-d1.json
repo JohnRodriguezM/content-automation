@@ -1,0 +1,255 @@
+{
+  "id": "2026-12-06-makro-contra-d1",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Makro]]?",
+    "dato": "Lo compró el dueño de Jumbo",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Cencosud, la chilena dueña de Jumbo, Metro y Easy, que llegó en 2012 comprando las 92 tiendas de Carrefour, acordó en junio de 2026 comprar el 100 % de Makro Colombia (21 tiendas en 16 ciudades) por US$158 millones; ante la SIC argumentó que D1, Ara e Ísimo ya tienen cerca del 20,4 % de las ventas minoristas",
+  "pregunta_principal": "¿Makro, Jumbo o D1?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] El dueño de Jumbo y Metro compró Makro. Y para defenderse, habló de D1.",
+      "imagenes": [
+        {
+          "busqueda": "Makro Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "habló de D1"
+      ],
+      "titulo": "Makro, ahora [[chileno]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es Cencosud, una empresa chilena.",
+      "imagenes": [
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "chilena"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "etiqueta": "Cencosud · Chile"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó en 2012 comprándole a Carrefour sus 92 tiendas. Hoy tiene Jumbo, Metro y Easy.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "92 tiendas"
+      ],
+      "fecha": "2012",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Jumbo · Metro"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Easy"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "+ Makro"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En junio acordó comprar el 100 % de Makro por 158 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Makro Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "158 millones"
+      ],
+      "fecha": "jun. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$158M",
+          "etiqueta": "por Makro Colombia (2026)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Son 21 tiendas en 16 ciudades, para comerciantes, restaurantes y hoteles.",
+      "imagenes": [
+        {
+          "busqueda": "Makro Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "21 tiendas"
+      ],
+      "segun": "según El Colombiano"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] La SIC abrió una revisión. Y Cencosud se defendió con un dato.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "revisión"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "D1, Ara e Ísimo ya suman cerca del 20,4 % de las ventas minoristas.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "20,4 %"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "20,4 %",
+          "etiqueta": "de las ventas minoristas: D1, Ara e Ísimo",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y dijo que D1 ya está en cerca de la mitad de los municipios del país.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la mitad de los municipios"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La pelea ya no es entre hipermercados. Es contra el descuento.",
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelves discount",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "contra el descuento"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La pelea es contra el [[descuento]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Makro, Jumbo o D1?",
+      "imagenes": [
+        {
+          "busqueda": "Makro Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Makro en Colombia? En junio de 2026, la chilena Cencosud acordó comprar el 100 % de Makro Supermayorista por cerca de US$158 millones; Makro tiene 21 tiendas en 16 ciudades y más de 25 años en el país (El Colombiano). El 24 de julio las empresas pidieron autorización a la SIC, que abrió una revisión; en su solicitud, Cencosud citó que D1, Ara e Ísimo concentran cerca del 20,4 % de las ventas minoristas y que D1 está en cerca de la mitad de los municipios (La República, agosto de 2026). En septiembre la operación seguía pendiente de la SIC (Forbes).\n\nCencosud llegó a Colombia en 2012, cuando le compró a Carrefour sus 92 tiendas (Cooperativa.cl); hoy opera Jumbo, Metro y Easy (Forbes).\n\nFuentes: El Colombiano (26 jun. 2026), La República (3 ago. 2026), Forbes (10 sep. 2026), Cooperativa.cl (2012).\n\n¿Makro, Jumbo o D1?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Makro",
+    "#Cencosud",
+    "#D1",
+    "#GuerraDeMarcas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cencosud (chilena) acordó comprar el 100 % de Makro Supermayorista Colombia por cerca de US$158 millones; 21 establecimientos en 16 ciudades; más de 25 años en Colombia; clientes profesionales, comerciantes, restaurantes y hoteles",
+      "url": "https://www.elcolombiano.com/negocios/cencosud-compra-makro-colombia-us158-millones-negocio-mayorista-PN38243369"
+    },
+    {
+      "afirmacion": "Solicitud a la SIC el 24 de julio de 2026; la SIC abrió una revisión; Cencosud citó que D1, Ara e Ísimo tienen cerca del 20,4 % de las ventas minoristas y que D1 está en cerca de la mitad de los municipios; marcas Jumbo, Metro y Easy",
+      "url": "https://www.larepublica.co/empresas/compra-de-makro-por-cencosud-entra-bajo-la-lupa-tras-defensa-sobre-la-competencia-4449742"
+    },
+    {
+      "afirmacion": "US$158 millones; 21 tiendas en 16 ciudades; pendiente de aprobación de la SIC; Cencosud tiene Jumbo, Easy y Metro",
+      "url": "https://forbes.co/2026/09/10/negocios/cencosud-compro-makro-colombia/"
+    },
+    {
+      "afirmacion": "Cencosud oficializó la compra de Carrefour Colombia en 2012: 92 tiendas",
+      "url": "https://cooperativa.cl/noticias/economia/retail/supermercados/cencosud-oficializo-compra-de-hipermercados-carrefour-en-colombia/2012-10-18/210943.html"
+    }
+  ]
+}

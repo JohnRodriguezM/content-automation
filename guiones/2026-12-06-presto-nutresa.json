@@ -1,0 +1,251 @@
+{
+  "id": "2026-12-06-presto-nutresa",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Presto]]?",
+    "dato": "Iba a cerrar en octubre",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Presto entró en liquidación judicial en octubre de 2026 y solo tenía caja hasta el 31 de octubre; la SIC autorizó sin condiciones que Nutresa (dueña de El Corral, controlada por el grupo Gilinski) se quedara con sus activos, y el 5 de noviembre tomó la operación de 86 restaurantes y anunció 12 reaperturas",
+  "pregunta_principal": "¿El Corral o Presto?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Presto estuvo a días de cerrar. Y se la quedó el dueño de El Corral.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "French fries",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el dueño de El Corral"
+      ],
+      "titulo": "Presto es de [[Nutresa]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En octubre, la Superintendencia de Sociedades le abrió liquidación judicial.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "liquidación"
+      ],
+      "fecha": "oct. 2026",
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El liquidador certificó que solo había plata para operar hasta el 31 de octubre.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "31 de octubre"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "31 oct.",
+          "etiqueta": "hasta ahí alcanzaba la plata de Presto",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Nutresa ofreció quedarse con los locales, los equipos y los contratos.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Nutresa"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y la SIC lo autorizó sin condiciones, sin esperar el plazo normal de publicación.",
+      "imagenes": [
+        {
+          "busqueda": "French fries",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin condiciones"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Dijo que, sin ese negocio, Presto salía igual del mercado y se perdían más de 700 empleos.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "700 empleos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "700+",
+          "etiqueta": "empleos en riesgo, según la SIC",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nutresa ya mandaba en esas zonas con El Corral y Papa John's.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "El Corral"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "El Corral"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Papa John's"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "+ Presto"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El 5 de noviembre tomó la operación: 86 restaurantes. Y va a reabrir 12.",
+      "imagenes": [
+        {
+          "busqueda": "French fries",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "reabrir 12"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "86 + 12",
+          "etiqueta": "restaurantes Presto con las reaperturas",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y a Nutresa hoy la controla el grupo Gilinski.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gilinski"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Presto, ahora de [[Gilinski]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿El Corral o Presto?",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Presto? Grupo Nutresa, a través de Industria de Restaurantes Casuales (IRCC). El 13 de octubre de 2026 la Superintendencia de Sociedades abrió la liquidación judicial de Franquicias y Concesiones S.A.S., dueña de la marca, y el liquidador certificó que había fondos solo hasta el 31 de octubre. El 26 de octubre la SIC autorizó la integración sin condiciones y sin el plazo usual de publicación: concluyó que Presto saldría del mercado de todas formas y que se perderían más de 700 empleos. Nutresa ya era el líder en las 24 zonas analizadas con El Corral y Papa John's (Portafolio, 30 oct. 2026).\n\nEl 5 de noviembre Nutresa asumió la operación de 86 puntos de venta y anunció la reapertura de 12, para llegar a 98 (Valora Analitik). Nutresa está bajo el control del grupo Gilinski desde el intercambio de acciones de 2023 (La República).\n\nFuentes: Portafolio (30 oct. 2026), Valora Analitik (5 nov. 2026), La República (2023).\n\n¿El Corral o Presto?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Presto",
+    "#Nutresa",
+    "#Gilinski",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Supersociedades abrió la liquidación judicial el 13 de octubre de 2026; fondos solo hasta el 31 de octubre; la SIC autorizó sin condiciones (radicado 26-450449, 26 oct. 2026) y sin el plazo de publicación; más de 700 empleos; Nutresa ya lideraba las 24 zonas con El Corral y Papa John's; compra vía IRCC de locales, equipos y contratos",
+      "url": "https://www.portafolio.co/negocios/empresas/la-sic-dio-luz-verde-a-nutresa-para-integrar-a-presto-estas-fueron-las-razones-detras-de-la-decision-505463"
+    },
+    {
+      "afirmacion": "El 5 de noviembre de 2026 Nutresa asumió Presto: 86 puntos de venta y reapertura de 12, para llegar a 98",
+      "url": "https://www.valoraanalitik.com/?p=621484"
+    },
+    {
+      "afirmacion": "El intercambio de acciones de 2023 (Acuerdo de Madrid) dio el control de Nutresa al grupo Gilinski",
+      "url": "https://www.larepublica.co/finanzas/luego-de-800-dias-desde-su-primera-opa-grupo-gilinski-tendra-el-control-de-nutresa-3795055"
+    }
+  ]
+}

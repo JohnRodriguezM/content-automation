@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-05-coca-cola-contra-pepsi",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién hace tu [[Coca-Cola]] y tu Pepsi?",
+    "dato": "México vs. los Ardila Lülle",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "En Colombia la Coca-Cola la embotella Coca-Cola FEMSA (mexicana; FEMSA 47,8 % y The Coca-Cola Company 27,8 %), que llegó en 2003 al comprar Panamco; Pepsi la produce Postobón, de la Organización Ardila Lülle, con la franquicia",
+  "pregunta_principal": "¿Coca-Cola o Pepsi?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] En Colombia, la guerra de las colas no es entre gringos.",
+      "imagenes": [
+        {
+          "busqueda": "6 Coca-Cola bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no es entre gringos"
+      ],
+      "titulo": "Coca-Cola vs. [[Pepsi]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La Coca-Cola que tomas la embotella una mexicana: Coca-Cola FEMSA.",
+      "imagenes": [
+        {
+          "busqueda": "Coca-Cola truck",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mexicana"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "ciudad-de-mexico",
+          "etiqueta": "Coca-Cola FEMSA · México"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "FEMSA tiene el 47,8 %. La Coca-Cola gringa, el 27,8 %.",
+      "imagenes": [
+        {
+          "busqueda": "6 Coca-Cola bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "47,8 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Dueños de Coca-Cola FEMSA",
+          "items": [
+            {
+              "texto": "FEMSA",
+              "valor": 47.8,
+              "etiqueta": "47,8 %"
+            },
+            {
+              "texto": "Coca-Cola Co.",
+              "valor": 27.8,
+              "etiqueta": "27,8 %"
+            },
+            {
+              "texto": "Bolsa",
+              "valor": 25,
+              "etiqueta": "25 %"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Llegó en 2003, cuando compró Panamco, el embotellador que había antes.",
+      "imagenes": [
+        {
+          "busqueda": "Coca-Cola truck",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2003"
+      ],
+      "fecha": "2003"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy tiene siete plantas y le vende a más de 480.000 tiendas, según la empresa.",
+      "imagenes": [
+        {
+          "busqueda": "6 Coca-Cola bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "480.000 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "7 plantas"
+            },
+            {
+              "icono": "documentos",
+              "texto": "480.000 tiendas"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] ¿Y Pepsi? Esa la hace Postobón.",
+      "imagenes": [
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Postobón"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Con la franquicia, dentro de la Organización Ardila Lülle.",
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ardila Lülle"
+      ],
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Los Ardila Lülle compraron Postobón en 1968 y la unieron con su Gaseosas Lux.",
+      "imagenes": [
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1968"
+      ],
+      "fecha": "1968"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Las colas son gringas. La pelea, aquí, es entre una mexicana y una familia colombiana.",
+      "imagenes": [
+        {
+          "busqueda": "6 Coca-Cola bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "familia colombiana"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "México contra [[Colombia]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Coca-Cola o Pepsi?",
+      "imagenes": [
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién hace la Coca-Cola y la Pepsi en Colombia? La Coca-Cola la embotella Coca-Cola FEMSA, con sede en Ciudad de México: FEMSA tiene el 47,8 %, The Coca-Cola Company el 27,8 % y el 25 % cotiza en bolsa (Wikipedia). Llegó a Colombia en 2003, cuando compró la operación de Panamco (La República). Hoy tiene siete plantas, 24 centros de distribución y trabaja con más de 480.000 tiendas, según la propia empresa (Forbes, contenido de la compañía, noviembre de 2026).\n\nLa Pepsi la produce Postobón con la franquicia. La Organización Ardila Lülle, dueña de Gaseosas Lux, compró Postobón en 1968 y fusionó las dos empresas (Portafolio).\n\nFuentes: Wikipedia (Coca-Cola FEMSA), La República (9 jul. 2013), Forbes (13 nov. 2026), Portafolio (historia de Postobón).\n\n¿Coca-Cola o Pepsi?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#CocaCola",
+    "#Pepsi",
+    "#Postobon",
+    "#GuerraDeMarcas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Coca-Cola FEMSA: sede en Ciudad de México; FEMSA 47,8 %, The Coca-Cola Company 27,8 %, 25 % en bolsa; compró Panamco en 2003",
+      "url": "https://en.wikipedia.org/wiki/Coca-Cola_FEMSA"
+    },
+    {
+      "afirmacion": "Coca-Cola FEMSA compró la operación de Panamco Colombia en 2003",
+      "url": "https://www.larepublica.co/empresas/colombia-se-consolida-como-el-tercer-pais-productor-de-femsa-2042407"
+    },
+    {
+      "afirmacion": "Coca-Cola FEMSA en Colombia: siete plantas, 24 centros de distribución, más de 480.000 tiendas (contenido patrocinado de la empresa)",
+      "url": "https://forbes.co/2026/11/13/sostenibilidad/andres-torres-colombia-es-nuestra-casa-y-estamos-profundamente-comprometidos-con-sus-territorios/"
+    },
+    {
+      "afirmacion": "Ardila Lülle (Gaseosas Lux) compró Postobón en 1968 y fusionó ambas; Postobón tiene la franquicia de Pepsi",
+      "url": "https://www.portafolio.co/negocios/empresas/esta-es-la-historia-de-postobon-icono-del-sector-de-bebidas-que-busca-alianzas-635415"
+    }
+  ]
+}

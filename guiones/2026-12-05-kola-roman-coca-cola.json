@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-05-kola-roman-coca-cola",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Kola Román]]?",
+    "dato": "Más vieja que Coca-Cola",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Kola Román nació en Cartagena en 1865, 21 años antes que Coca-Cola; los descendientes de Manuel Román y Picón conservan la marca y reciben regalías, pero la produce y la vende el embotellador de Coca-Cola, Coca-Cola FEMSA (mexicana), con un contrato de concesión de 50 años",
+  "pregunta_principal": "¿Kola Román o Coca-Cola?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Kola Román es 21 años más vieja que Coca-Cola. Y hoy la vende Coca-Cola.",
+      "imagenes": [
+        {
+          "busqueda": "Soda bubbles macro",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la vende Coca-Cola"
+      ],
+      "titulo": "Más vieja que [[Coca-Cola]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en 1865 en Cartagena, en la familia de Manuel Román y Picón, un boticario que llegó de Sevilla.",
+      "imagenes": [
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1865"
+      ],
+      "fecha": "1865"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Coca-Cola apareció en 1886. Pepsi, en 1898.",
+      "imagenes": [
+        {
+          "busqueda": "Soda bubbles macro",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1886"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "1865 · Kola Román"
+            },
+            {
+              "icono": "documentos",
+              "texto": "1886 · Coca-Cola"
+            },
+            {
+              "icono": "documentos",
+              "texto": "1898 · Pepsi"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero hoy no la embotella la familia.",
+      "imagenes": [
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no la embotella"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La produce y la vende el embotellador de Coca-Cola, con un contrato de concesión por 50 años.",
+      "imagenes": [
+        {
+          "busqueda": "6 Coca-Cola bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "50 años"
+      ],
+      "segun": "según Noticias Caracol",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "50 años",
+          "etiqueta": "de concesión con Coca-Cola",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy aparece entre las 15 marcas de Coca-Cola FEMSA en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Coca-Cola truck",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 marcas"
+      ],
+      "segun": "según Forbes"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Una empresa mexicana: la embotelladora de Coca-Cola más grande del mundo.",
+      "imagenes": [
+        {
+          "busqueda": "Mexico City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mexicana"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "ciudad-de-mexico",
+          "etiqueta": "Coca-Cola FEMSA · México"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "¿Y la marca? Sigue siendo de los descendientes de los Román. Ellos reciben regalías.",
+      "imagenes": [
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "regalías"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La marca sigue en [[familia]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La receta es de Cartagena. La que la mueve es una mexicana.",
+      "imagenes": [
+        {
+          "busqueda": "Soda bubbles macro",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "una mexicana"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Kola Román o Coca-Cola?",
+      "imagenes": [
+        {
+          "busqueda": "6 Coca-Cola bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Kola Román? La marca sigue siendo de los descendientes de Manuel Román y Picón, que reciben regalías; la bebida se produce y se vende bajo un contrato de concesión con Coca-Cola firmado por 50 años (Noticias Caracol, junio de 2026). Nació en 1865 en Cartagena, 21 años antes que Coca-Cola (1886) y 33 antes que Pepsi (1898) (Noticias Caracol; Pulzo).\n\nKola Román aparece entre las 15 marcas de Coca-Cola FEMSA en Colombia (Forbes, noviembre de 2026). Coca-Cola FEMSA, con sede en Ciudad de México, es la embotelladora de Coca-Cola más grande del mundo; FEMSA tiene el 47,8 % y The Coca-Cola Company el 27,8 % (Wikipedia).\n\nFuentes: Noticias Caracol (7 jun. 2026), Pulzo (11 jul. 2025), Forbes (13 nov. 2026), Wikipedia (Coca-Cola FEMSA).\n\n¿Kola Román o Coca-Cola?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#KolaRoman",
+    "#Cartagena",
+    "#CocaCola",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Kola Román nació en 1865 en Cartagena, 21 años antes que Coca-Cola (1886) y 33 antes que Pepsi (1898); Manuel Román y Picón, emprendedor con formación de boticario, de Sevilla; opera bajo un contrato de concesión con Coca-Cola firmado por 50 años; los descendientes conservan la propiedad de la marca y reciben regalías",
+      "url": "https://www.noticiascaracol.com/los-informantes/capitulos/kola-roman-la-gaseosa-que-se-creo-antes-que-coca-cola-y-tras-161-anos-sigue-siendo-simbolo-nacional-pr30"
+    },
+    {
+      "afirmacion": "Creada en 1865 por Manuel Román y Picón en Cartagena; el embotellador de Coca-Cola la produce y distribuye con un contrato de licencia de uso de marca, con su nombre y fórmula originales",
+      "url": "https://www.pulzo.com/economia/cual-es-gaseosa-antigua-colombia-mundo-mayor-que-postobon-PP4646928"
+    },
+    {
+      "afirmacion": "Coca-Cola FEMSA en Colombia: 15 marcas en 7 categorías, entre ellas Coca-Cola, Del Valle y Kola Román",
+      "url": "https://forbes.co/2026/11/13/sostenibilidad/andres-torres-colombia-es-nuestra-casa-y-estamos-profundamente-comprometidos-con-sus-territorios/"
+    },
+    {
+      "afirmacion": "Coca-Cola FEMSA: sede en Ciudad de México; FEMSA 47,8 %, The Coca-Cola Company 27,8 %; la embotelladora franquiciada de Coca-Cola más grande del mundo",
+      "url": "https://en.wikipedia.org/wiki/Coca-Cola_FEMSA"
+    }
+  ]
+}
