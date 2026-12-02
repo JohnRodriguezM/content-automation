@@ -18,7 +18,7 @@ jobs:
           [ -n "$TOKEN" ] || { echo "Falta el secreto META_TOKEN"; exit 1; }
           get() { curl -sS -G "$G/$1" --data-urlencode "access_token=$TOKEN" "${@:2}"; }
           echo "== Usuario del sistema"; get me --data-urlencode "fields=id,name" | jq -c '{id,name,error:.error.message}'
-          echo "== Permisos concedidos"; get me/permissions | jq -r '.data[]? | "\(.status)\t\(.permission)"; .error.message // empty'
+          echo "== Permisos concedidos"; get me/permissions | jq -r '(.data[]? | "\(.status) \(.permission)"), (.error.message // empty)'
 
       - name: Página e Instagram
         run: |
