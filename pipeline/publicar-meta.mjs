@@ -169,8 +169,13 @@ async function api(method, ruta, params = {}, token = TOKEN) {
 async function subirBinario(url, archivo, token) {
   const buf = await readFile(archivo);
   const res = await fetch(url, { method: "POST", headers: { Authorization: `OAuth ${token}`, offset: "0", file_size: String(buf.length) }, body: buf });
-  const j = await res.json().catch(() => ({}));
-  if (!res.ok || j.error || j.success === false) throw new Error(`subida: ${j.error?.message || j.debug_info?.message || res.status}`);
+  const texto = await res.text();
+  let j = {};
+  try { j = JSON.parse(texto); } catch {}
+  if (!res.ok || j.error || j.success === false) {
+    const det = j.debug_info ? JSON.stringify(j.debug_info) : j.error ? JSON.stringify(j.error) : texto.slice(0, 300);
+    throw new Error(`subida (${res.status}): ${det}`);
+  }
   return j;
 }
 async function multipart(url, campos, archivo, campoArchivo, tipo) {
@@ -207,7 +212,13 @@ async function publicarIG(v, ensayo) {
     try { params.cover_url = await urlPortada(v.portada); } catch (e) { log(`  (IG sin portada: ${e.message})`); }
   }
   const c = await api("POST", `${IG_ID}/media`, params);
-  await subirBinario(c.uri || `https://rupload.facebook.com/ig-api-upload/${V}/${c.id}`, v.mp4, TOKEN);
+  const destino = c.uri || `https://rupload.facebook.com/ig-api-upload/${V}/${c.id}`;
+  try { await subirBinario(destino, v.mp4, TOKEN); }
+  catch (e) {
+    // Segundo intento con el token de la Página (mismo contenedor).
+    log(`  (IG: ${e.message}; reintento con el token de la Página)`);
+    await subirBinario(destino, v.mp4, await tokenPagina());
+  }
   for (let i = 0; ; i++) {
     await sleep(10000);
     const s = await api("GET", c.id, { fields: "status_code,status" });
