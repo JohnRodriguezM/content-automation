@@ -209,18 +209,20 @@ async function urlPortada(portada) {
 /**
  * URL pública del video para Instagram. La subida binaria de Instagram (rupload ig-api-upload) falla con este token
  * (ProcessingFailedError / FILE_NOT_FOUND, probado el 2-dic-2026 con fetch y con curl), así que el video se sube a la
- * Página como video SIN publicar, Instagram lo descarga con video_url y después se borra.
+ * Página como borrador de Reel (no se publica), Instagram lo descarga con video_url y después se borra el borrador.
  */
 async function videoTemporal(v) {
   const pt = await tokenPagina();
-  const r = await multipart(`${GV}/${PAGE_ID}/videos`, { published: "false", access_token: pt }, v.mp4, "source", "video/mp4");
-  for (let i = 0; i < 30; i++) {
+  const st = await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "start" }, pt);
+  await subirBinario(st.upload_url || `https://rupload.facebook.com/video-upload/${V}/${st.video_id}`, v.mp4, pt);
+  await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "finish", video_id: st.video_id, video_state: "DRAFT" }, pt);
+  for (let i = 0; i < 36; i++) {
     await sleep(10000);
-    const s = await api("GET", r.id, { fields: "source,status" }, pt).catch(() => ({}));
-    if (s.source && (!s.status || s.status.video_status === "ready")) return { id: r.id, url: s.source };
+    const s = await api("GET", st.video_id, { fields: "source,status" }, pt).catch(() => ({}));
+    if (s.source) return { id: st.video_id, url: s.source };
     if (s.status?.video_status === "error") break;
   }
-  await api("DELETE", r.id, {}, pt).catch(() => {});
+  await api("DELETE", st.video_id, {}, pt).catch(() => {});
   throw new Error("Facebook no dejó listo el video temporal para Instagram");
 }
 
