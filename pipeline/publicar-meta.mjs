@@ -116,14 +116,14 @@ async function preparar(item) {
   let dir, mp4, portada, caption;
   if (tipo === "corto") {
     // Normalmente está en la carpeta de su fecha; si se movió (workflow "Organizar Drive"), se busca en todo Drive menos ig-john.
-    let rutas = lsf(`${ref.slice(0, 10)}/`, `${ref}-john-*`, `${ref}-portada.jpg`).map((n) => `${ref.slice(0, 10)}/${n}`);
+    let rutas = lsf(`${ref.slice(0, 10)}/`, `${ref}-john*`, `${ref}-portada.jpg`).map((n) => `${ref.slice(0, 10)}/${n}`);
     if (!rutas.some((x) => x.endsWith(".mp4"))) {
-      rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${ref}-john-*`, "--filter", `+ ${ref}-portada.jpg`, "--filter", "- **")
+      rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${ref}-john*`, "--filter", `+ ${ref}-portada.jpg`, "--filter", "- **")
         .split("\n").filter(Boolean);
     }
     const n = rutas.find((x) => x.endsWith(".mp4"));
     const d = rutas.find((x) => x.endsWith(".descripcion.txt") && path.dirname(x) === path.dirname(n || ""));
-    if (!n || !d) throw new Error(`no está en Drive (${ref}-john-*)`);
+    if (!n || !d) throw new Error(`no está en Drive (${ref}-john*)`);
     dir = path.dirname(n);
     mp4 = await bajar(dir, path.basename(n));
     const p = rutas.find((x) => x.endsWith(`${ref}-portada.jpg`));
