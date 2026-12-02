@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-03-mcdonalds-woods-staton",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[McDonald's]] en Colombia?",
+    "dato": "Lo maneja un colombiano",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "McDonald's en América Latina lo opera Arcos Dorados, fundada por el colombiano Woods Staton, que abrió su primer McDonald's en Buenos Aires en 1986 y compró la operación regional por cerca de US$700 millones",
+  "pregunta_principal": "¿De qué marca quieres saber el dueño?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] McDonald's en América Latina lo maneja un colombiano.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Atlantis, restaurante McDonald's",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un colombiano"
+      ],
+      "titulo": "McDonald's [[colombiano]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llama Woods Staton. Su abuelo fundó Panamco, que llegó a ser la segunda embotelladora de Coca-Cola del mundo.",
+      "imagenes": [
+        {
+          "busqueda": "Mc Donalds calle 138",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Woods Staton"
+      ],
+      "segun": "según El Espectador",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Woods [[Staton]]",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 1986 abrió su primer McDonald's, en Buenos Aires.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1986"
+      ],
+      "fecha": "1986",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "buenosaires",
+          "etiqueta": "De Buenos Aires a Colombia"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Luego llevó la marca a Chile, Uruguay, Perú, Ecuador y Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "MC Donalds Suba, Bogotá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Colombia"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y con otros socios le compró a McDonald's toda la operación de la región: cerca de 700 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Atlantis, restaurante McDonald's",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "700 millones"
+      ],
+      "fecha": "2007",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$700M",
+          "etiqueta": "pagaron por McDonald's en la región",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Así nació Arcos Dorados, el mayor franquiciado independiente de McDonald's en el mundo.",
+      "imagenes": [
+        {
+          "busqueda": "Mc Donalds calle 138",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Arcos Dorados"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy tiene más de 2.400 restaurantes en 20 países y más de 100.000 empleados.",
+      "imagenes": [
+        {
+          "busqueda": "MC Donalds Suba, Bogotá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.400 restaurantes"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "2.400+ restaurantes"
+            },
+            {
+              "icono": "edificio",
+              "texto": "20 países"
+            },
+            {
+              "icono": "documentos",
+              "texto": "100.000+ empleados"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2024 renovó la franquicia por 20 años: le paga a McDonald's el 6 % de sus ventas.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6 %"
+      ],
+      "fecha": "2024",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6 %",
+          "etiqueta": "de las ventas, para McDonald's",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La hamburguesa es gringa. Quien la vende en la región, no.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Atlantis, restaurante McDonald's",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿De qué marca quieres saber el dueño?",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de McDonald's en Colombia? La marca es de McDonald's, pero en América Latina la opera Arcos Dorados, el mayor franquiciado independiente de McDonald's en el mundo, presidida por el colombiano Woods Staton (Portafolio). Staton abrió su primer McDonald's en Buenos Aires en 1986, luego llevó la marca a Chile, Uruguay, Perú, Ecuador y Colombia, y con otros socios le compró la operación de la región a la multinacional por cerca de US$700 millones; su abuelo, Albert Staton, fundó Panamco, que llegó a ser la segunda embotelladora de Coca-Cola del mundo (El Espectador). Bloomberg Línea ubica la fundación de Arcos Dorados en 2007.\n\nArcos Dorados opera en 20 países, con más de 2.400 restaurantes y más de 100.000 empleados. El 30 de diciembre de 2024 renovó su acuerdo de franquicia con McDonald's por 20 años, con regalías del 6 % de las ventas brutas en los primeros diez (Portafolio).\n\nFuentes: Portafolio (3 ene. 2025), El Espectador (2 abr. 2014), Bloomberg Línea (2023).\n\n¿De qué marca quieres saber el dueño?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#McDonalds",
+    "#ArcosDorados",
+    "#Hamburguesas",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Arcos Dorados: el mayor franquiciado independiente de McDonald's, 20 países, más de 2.400 restaurantes, más de 100.000 empleados; renovó el acuerdo de franquicia el 30 de diciembre de 2024 por 20 años; regalías del 6 %; Woods Staton, colombiano, presidente ejecutivo",
+      "url": "https://www.portafolio.co/negocios/empresas/un-colombiano-y-su-empresa-arcos-dorados-renovo-la-franquicia-de-mc-donald-s-para-america-latina-620944"
+    },
+    {
+      "afirmacion": "Woods Staton, colombiano; su abuelo Albert Staton fundó Panamco, segunda embotelladora de Coca-Cola del mundo; primer restaurante en Buenos Aires en 1986; expansión a Chile, Uruguay, Perú, Ecuador y Colombia; compra de la operación por cerca de US$700 millones",
+      "url": "https://www.elespectador.com/especiales/la-imaginacion-en-forma-de-big-mac-484425/"
+    },
+    {
+      "afirmacion": "Woods Staton fundó Arcos Dorados en 2007 al liderar un consorcio que compró las operaciones de McDonald's en América Latina",
+      "url": "https://www.bloomberglinea.com/especiales/personajes-bloomberg-linea/woods-staton/"
+    }
+  ]
+}

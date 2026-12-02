@@ -1,0 +1,273 @@
+{
+  "id": "2026-12-02-d1-santo-domingo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[D1]]?",
+    "dato": "Los Santo Domingo",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "D1 es en un 60,25 % de Valorem, la empresa de inversiones de la familia Santo Domingo; en 2026 pasó de 2.850 tiendas y planea abrir entre 300 y 400 en el año",
+  "pregunta_principal": "¿D1 o Ara?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Las tiendas D1 son de los Santo Domingo.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas d1 Cll 80 Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Santo Domingo"
+      ],
+      "titulo": "D1 es de los [[Santo Domingo]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Valorem, la empresa de inversiones de esa familia, tiene el 60,25 %.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "60,25 %"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "60,25 %",
+          "etiqueta": "de D1 es de Valorem (Santo Domingo)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La misma familia que en 2005 unió Bavaria con SABMiller, en un negocio de 7.800 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Parque Central Bavaria",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7.800 millones"
+      ],
+      "fecha": "2005"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "D1 nació en Medellín en 2009, con una fórmula de descuento duro: tiendas pequeñas, poca variedad y mucha marca propia.",
+      "imagenes": [
+        {
+          "busqueda": "Valley of Medellín- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2009"
+      ],
+      "fecha": "2009"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Cerca del 80 % de lo que vende es marca propia.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas d1 Cll 80 Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "80 %"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "80 %",
+          "etiqueta": "de las ventas de D1 son marca propia",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2025 vendió 21,56 billones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "21,56 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "21,56",
+          "etiqueta": "billones de pesos vendidos en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy pasa de 2.850 tiendas y 28.000 empleados.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.850 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "2.850 tiendas (ago. 2026)"
+            },
+            {
+              "icono": "documentos",
+              "texto": "28.000 empleados"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y este año quería abrir entre 300 y 400 más: casi una por día.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas d1 Cll 80 Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "casi una por día"
+      ],
+      "segun": "según Valora Analitik"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "A comienzos de 2026 le sacaba más de mil tiendas a Ara, la portuguesa.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más de mil"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Tiendas · feb. 2026",
+          "items": [
+            {
+              "texto": "D1",
+              "valor": 2745,
+              "etiqueta": "2.745"
+            },
+            {
+              "texto": "Ara",
+              "valor": 1653,
+              "etiqueta": "1.653"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿D1 o Ara?",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de D1? Valorem, la empresa de inversiones de la familia Santo Domingo, tiene el 60,25 %; D1 nació en Medellín en 2009, fundada por Michel Olmi y Luis Abudei (Portafolio). Es la misma familia que en 2005 unió Bavaria con SABMiller en un negocio de US$7.800 millones (Semana).\n\nCerca del 80 % de las ventas de D1 son marcas propias (La República). En 2025 tuvo ingresos por $21,56 billones (Valora Analitik). En agosto de 2026 tenía unas 2.850 tiendas y 28.000 empleados, y planeaba abrir entre 300 y 400 tiendas en el año (Valora Analitik). En febrero de 2026, D1 tenía 2.745 tiendas y Ara, de la portuguesa Jerónimo Martins, 1.653 (La República).\n\nFuentes: Portafolio, La República (2026), Valora Analitik (2026), Semana (2005).\n\n¿D1 o Ara?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#D1",
+    "#SantoDomingo",
+    "#Supermercados",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Fundada en 2009 en Medellín por Michel Olmi y Luis Abudei; Valorem tiene el 60,25 %",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-el-dueno-de-tiendas-d1-y-como-obtuvo-la-empresa-en-colombia-633834"
+    },
+    {
+      "afirmacion": "Cerca del 80 % de las ventas de D1 son marcas propias",
+      "url": "https://www.larepublica.co/empresas/el-hard-discount-reina-en-marcas-propias-4241004"
+    },
+    {
+      "afirmacion": "Ingresos de 21,56 billones de pesos en 2025",
+      "url": "https://www.valoraanalitik.com/formula-d1-ganancias-200-tiendas-al-ano/"
+    },
+    {
+      "afirmacion": "2.850 tiendas, 28.000 empleados, meta de abrir entre 300 y 400 tiendas en 2026 ('casi una por día')",
+      "url": "https://www.valoraanalitik.com/?p=606497"
+    },
+    {
+      "afirmacion": "D1 2.745 tiendas y Ara 1.653 (febrero de 2026)",
+      "url": "https://www.larepublica.co/empresas/las-grandes-cadenas-del-formato-hard-discount-superaran-4-700-tiendas-este-ano-4326966"
+    },
+    {
+      "afirmacion": "Bavaria y SABMiller: negocio de 7.800 millones de dólares en 2005",
+      "url": "https://www.semana.com/economia/articulo/que-negociazo/86065-3"
+    }
+  ]
+}

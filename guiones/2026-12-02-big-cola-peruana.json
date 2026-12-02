@@ -1,0 +1,264 @@
+{
+  "id": "2026-12-02-big-cola-peruana",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Big Cola]]?",
+    "dato": "Entre Coca-Cola y Postobón",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Big Cola es de AJE, empresa de origen peruano que llegó a Colombia hacia 2007, montó plantas en Malambo y Funza y en 2014 ya era la tercera en gaseosas, detrás de Coca-Cola y Postobón",
+  "pregunta_principal": "¿Coca-Cola, Postobón o Big Cola?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Big Cola es peruana. Y se metió entre Coca-Cola y Postobón.",
+      "imagenes": [
+        {
+          "busqueda": "Big-Cola-3L",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "peruana"
+      ],
+      "titulo": "Gaseosa [[peruana]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es de AJE, una empresa de origen peruano que está en 20 países.",
+      "imagenes": [
+        {
+          "busqueda": "Big-Cola-3L",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "AJE"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lima",
+          "etiqueta": "AJE · Perú"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó a Colombia hace casi 20 años.",
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "casi 20 años"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Montó plantas en Malambo y en Funza.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Malambo",
+        "Funza"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Solo en la de Funza invirtió 13 millones de dólares, para llenar 70.000 botellas por hora.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "70.000 botellas"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "70.000",
+          "etiqueta": "botellas por hora en Funza (2014)",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 2014 ya era la tercera en gaseosas, detrás de Coca-Cola y Postobón.",
+      "imagenes": [
+        {
+          "busqueda": "Big-Cola-3L",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la tercera"
+      ],
+      "fecha": "2014",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "1. Coca-Cola"
+            },
+            {
+              "icono": "documentos",
+              "texto": "2. Postobón"
+            },
+            {
+              "icono": "documentos",
+              "texto": "3. AJE (Big Cola)"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Big Cola tenía el 13 % del mercado, según la propia empresa.",
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "13 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "13 %",
+          "etiqueta": "del mercado de gaseosas (2014, según AJE)",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy también vende Agua Cielo, Volt, Cifrut y Sporade.",
+      "imagenes": [
+        {
+          "busqueda": "Big-Cola-3L",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Volt",
+        "Cifrut"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Agua Cielo · Volt"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Cifrut · Sporade"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] En la tienda parecen marcas de aquí. El dueño está en Perú.",
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Perú"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El dueño está en [[Perú]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Coca-Cola, Postobón o Big Cola?",
+      "imagenes": [
+        {
+          "busqueda": "Big-Cola-3L",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Big Cola? AJE, una empresa de origen peruano que opera en 20 países y lleva casi 20 años produciendo y vendiendo en Colombia. Además de Big Cola, vende Agua Cielo, Volt, Cifrut, Sporade y DiLyte, y en 2024 creció 3 % en el país (Portafolio, 2025).\n\nEn 2014, AJE tenía plantas en Malambo y Funza; en la de Funza había invertido US$13 millones en una línea de 70.000 botellas por hora. Era la tercera empresa de gaseosas del país, detrás de Coca-Cola y Postobón, y según su gerente Big Cola tenía el 13 % del mercado (La República, 2014).\n\nFuentes: Portafolio (23 jul. 2025), La República (27 nov. 2014).\n\n¿Coca-Cola, Postobón o Big Cola?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#BigCola",
+    "#Gaseosas",
+    "#GuerraDeMarcas",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "AJE, empresa de origen peruano; casi 20 años en Colombia; 20 países; marcas Big Cola, Agua Cielo, Volt, Cifrut, Sporade, DiLyte; creció 3 % en 2024",
+      "url": "https://www.portafolio.co/negocios/empresas/este-es-el-plan-de-los-duenos-de-big-cola-para-crece-en-colombia-635991"
+    },
+    {
+      "afirmacion": "Plantas en Malambo y Funza; US$13 millones en Funza, 70.000 botellas por hora; tercera en gaseosas detrás de Coca-Cola y Postobón; Big Cola 13 % del mercado según su gerente (2014)",
+      "url": "https://www.larepublica.co/empresas/aje-amplio-la-distribucion-de-la-gaseosa-big-cola-pina-que-fabrica-en-funza-2196706"
+    }
+  ]
+}

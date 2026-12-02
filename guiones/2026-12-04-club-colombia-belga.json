@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-04-club-colombia-belga",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Club Colombia]]?",
+    "dato": "Lleva el país en el nombre",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Club Colombia es de Bavaria, que desde 2016 es parte de AB InBev; los Santo Domingo la unieron con SABMiller en 2005 por US$7.800 millones y Bavaria tiene más del 90 % de la cerveza",
+  "pregunta_principal": "¿Club Colombia o Andina?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Club Colombia lleva el país en el nombre. Pero es belga.",
+      "imagenes": [
+        {
+          "busqueda": "Cerveza Club Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cerveza el aguila 2019",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "belga"
+      ],
+      "titulo": "Club Colombia es [[belga]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es de Bavaria. Y Bavaria es de AB InBev desde 2016.",
+      "imagenes": [
+        {
+          "busqueda": "Cerveza Club Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "AB InBev"
+      ],
+      "fecha": "2016",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lovaina",
+          "etiqueta": "AB InBev · Bélgica"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La misma dueña de Águila, Póker y Pony Malta.",
+      "imagenes": [
+        {
+          "busqueda": "Cerveza Poker",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Águila",
+        "Póker"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Águila · Póker"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Club Colombia"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Pony Malta"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Bavaria la fundó en Bogotá el alemán Leo Kopp, en 1889.",
+      "imagenes": [
+        {
+          "busqueda": "Casa Leo Kopp Castello",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1889"
+      ],
+      "fecha": "1889"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2005, los Santo Domingo la unieron con SABMiller, en un negocio de 7.800 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Parque Central Bavaria",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7.800 millones"
+      ],
+      "fecha": "2005",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$7.800M",
+          "etiqueta": "Bavaria + SABMiller (2005)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La familia recibió acciones: el 15,1 % de SABMiller.",
+      "imagenes": [
+        {
+          "busqueda": "Parque Central Bavaria",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15,1 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en 2016, AB InBev compró SABMiller. Bavaria venía en el paquete.",
+      "imagenes": [
+        {
+          "busqueda": "Cerveza el aguila 2019",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "en el paquete"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy Bavaria tiene más del 90 % de la cerveza en Colombia, según Portafolio.",
+      "imagenes": [
+        {
+          "busqueda": "Cerveza Club Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "90 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "90 %+",
+          "etiqueta": "de la cerveza en Colombia es de Bavaria",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El nombre dice Colombia. La dueña es una multinacional belga.",
+      "imagenes": [
+        {
+          "busqueda": "Botella de pony malta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "multinacional belga"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Club Colombia o Andina?",
+      "imagenes": [
+        {
+          "busqueda": "Cerveza Club Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Club Colombia? Bavaria, que desde el 10 de octubre de 2016 es parte de AB InBev, la misma dueña de Águila, Póker y Pony Malta. Bavaria fue fundada el 4 de abril de 1889 por Leo S. Kopp (Wikipedia).\n\nEn 2005, los Santo Domingo unieron Bavaria con SABMiller en un negocio de US$7.800 millones y recibieron el 15,1 % de SABMiller en acciones (Semana). En 2016, AB InBev compró SABMiller. Hoy Bavaria tiene más del 90 % del mercado de cerveza en Colombia (Portafolio, octubre de 2026).\n\nFuentes: Wikipedia (Bavaria), Semana (2005), Portafolio (11 oct. 2026).\n\n¿Club Colombia o Andina?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#ClubColombia",
+    "#Bavaria",
+    "#Cerveza",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Bavaria fundada el 4 de abril de 1889 por Leo S. Kopp; parte de SABMiller desde 2005 y de AB InBev desde el 10 de octubre de 2016; marcas Águila, Póker, Club Colombia, Pony Malta",
+      "url": "https://en.wikipedia.org/wiki/Bavaria_Brewery_(Colombia)"
+    },
+    {
+      "afirmacion": "Negocio de 7.800 millones de dólares en 2005; la familia Santo Domingo recibió el 15,1 % de SABMiller",
+      "url": "https://www.semana.com/economia/articulo/que-negociazo/86065-3"
+    },
+    {
+      "afirmacion": "Bavaria tiene más del 90 % del mercado cervecero",
+      "url": "https://www.portafolio.co/negocios/empresas/bavaria-supera-el-90-del-mercado-cervecero-colombiano-y-central-cervecera-busca-ganar-espacio-504278"
+    }
+  ]
+}

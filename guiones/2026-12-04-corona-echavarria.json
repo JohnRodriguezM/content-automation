@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-04-corona-echavarria",
+  "pilar": "negocios",
+  "narrador": "john",
+  "logo": {
+    "busqueda": "Corona (Colombia) logo.svg",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Corona]]?",
+    "dato": "Sigue siendo colombiana",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Organización Corona, fundada en 1881 y comprada en 1935 por Gabriel Echavarría Misas, sigue siendo de la familia Echavarría y tiene el 51 % de Sodimac Colombia (Homecenter)",
+  "pregunta_principal": "¿Qué marca crees que sigue siendo colombiana?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Corona, la de los baños, sigue siendo colombiana.",
+      "imagenes": [
+        {
+          "busqueda": "Homecenter in Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "colombiana"
+      ],
+      "titulo": "Corona sigue siendo [[colombiana]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y es de las empresas más antiguas del país: nació en 1881.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1881"
+      ],
+      "fecha": "1881",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1881",
+          "etiqueta": "nace la empresa",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 1935 la compró Gabriel Echavarría Misas.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1935"
+      ],
+      "fecha": "1935"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y más de 90 años después, sigue siendo de la familia Echavarría.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "familia Echavarría"
+      ],
+      "segun": "según Wikipedia",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Dueña: familia [[Echavarría]]",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Tiene unos 12.500 empleados, opera en Colombia, Panamá, México y Estados Unidos, y exporta a más de 20 países.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12.500 empleados"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "12.500 empleados"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Operación en 4 países"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Exporta a 20+ países"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Entre sus marcas están Grival y Vajillas Corona.",
+      "imagenes": [
+        {
+          "busqueda": "Homecenter in Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Grival"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y tiene una jugada que pocos conocen: es dueña del 51 % de Homecenter.",
+      "imagenes": [
+        {
+          "busqueda": "Homecenter in Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "51 %"
+      ],
+      "segun": "según Bloomberg Línea",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "51 %",
+            "texto": "Corona",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "49 %",
+            "texto": "Falabella",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Falabella, la chilena, tiene el otro 49 %.",
+      "imagenes": [
+        {
+          "busqueda": "Sodimac Homecenter",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "49 %"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Cuando compras en Homecenter, la mayor parte queda en manos colombianas.",
+      "imagenes": [
+        {
+          "busqueda": "Homecenter in Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "manos colombianas"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué marca crees que sigue siendo colombiana?",
+      "imagenes": [
+        {
+          "busqueda": "Sodimac Homecenter",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Corona? La familia Echavarría. La Organización Corona fue fundada en 1881 por un grupo de inversionistas, entre ellos Victoriano Restrepo Uribe; en 1935 la compró Gabriel Echavarría Misas y sigue siendo de la familia. Tiene unos 12.500 empleados, opera en Colombia, Panamá, México y Estados Unidos, y exporta a más de 20 países; entre sus marcas están Grival y Vajillas Corona (Wikipedia).\n\nCorona tiene además el 51 % de Sodimac Colombia, la empresa de Homecenter y Constructor; Falabella tiene el 49 % (Bloomberg Línea, enero de 2026).\n\nFuentes: Wikipedia (Organización Corona), Bloomberg Línea (16 ene. 2026).\n\n¿Qué marca crees que sigue siendo colombiana?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Corona",
+    "#Homecenter",
+    "#MarcasColombianas",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Organización Corona: fundada en 1881 por inversionistas, entre ellos Victoriano Restrepo Uribe; comprada en 1935 por Gabriel Echavarría Misas; sigue siendo de la familia Echavarría; 12.500 empleados; operaciones en Colombia, Panamá, México, Estados Unidos y China; exporta a más de 20 países; Grival y Vajillas Corona",
+      "url": "https://en.wikipedia.org/wiki/Organizacion_Corona"
+    },
+    {
+      "afirmacion": "Sodimac Colombia (Homecenter y Constructor) sigue siendo 51 % de Corona y 49 % de Falabella",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/que-pasara-con-falabella-en-colombia-gigante-chileno-compra-la-parte-de-corona-por-us159-millones/"
+    }
+  ]
+}

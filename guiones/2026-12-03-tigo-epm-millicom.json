@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-03-tigo-epm-millicom",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Tigo]]?",
+    "dato": "Ya no es de EPM",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "EPM vendió en enero de 2026 su 50 % de UNE (Tigo) a Millicom, con sede en Luxemburgo, por unos $2,1 billones; Millicom también compró Movistar y con Claro sumaría casi el 90 % del mercado",
+  "pregunta_principal": "¿Claro o Tigo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tigo era mitad de EPM, la empresa de Medellín. Ya no.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio TIGO en Rivana Business Park de Medellín, Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ya no"
+      ],
+      "titulo": "Tigo ya no es [[paisa]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "EPM tenía el 50 % de UNE, la empresa que opera Tigo en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Tigo - 50556722143",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "50 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "50 %",
+          "etiqueta": "de Tigo-UNE era de EPM",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El otro 50 % era de Millicom, una multinacional con sede en Luxemburgo.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Luxemburgo"
+      ],
+      "segun": "según El Espectador",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "luxemburgo",
+          "etiqueta": "Millicom · Luxemburgo"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En enero de 2026, EPM vendió toda su parte.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio TIGO en Rivana Business Park de Medellín, Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "toda su parte"
+      ],
+      "fecha": "ENE. 2026"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Millicom la compró por unos 2,1 billones de pesos: cerca de 571 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,1 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$2,1 bill.",
+          "etiqueta": "pagó Millicom por la parte de EPM",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y no se detuvo ahí: también compró Movistar.",
+      "imagenes": [
+        {
+          "busqueda": "Mobile payment 03",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Movistar"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Le compró el 67,5 % a Telefónica y el 32,5 % al Estado.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "67,5 %",
+        "32,5 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "67,5 %",
+            "texto": "de Telefónica",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "32,5 %",
+            "texto": "del Estado",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según El Espectador, Tigo, Movistar y Claro sumarían casi el 90 % de la telefonía móvil e internet.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Claro Restrepo Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "90 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~90 %",
+          "etiqueta": "del mercado entre Tigo-Movistar y Claro",
+          "icono": "celular"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Casi toda la telefonía del país quedó en manos de dos grupos extranjeros.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Tigo - 50556722143",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos grupos extranjeros"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Claro o Tigo?",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Tigo? Millicom, una multinacional con sede en Luxemburgo. Hasta enero de 2026, EPM tenía la mitad de UNE EPM Telecomunicaciones, la empresa que opera Tigo; el 27 de enero de 2026, Millicom ganó la subasta de las acciones de EPM con una oferta de $418.741 por acción, unos $2,1 billones (cerca de US$571 millones) (El Espectador; Valora Analitik).\n\nEn 2026 Millicom también se quedó con Movistar Colombia: compró el 67,5 % a Telefónica y el 32,5 % al Estado (Forbes Colombia). Según El Espectador, el operador combinado y Claro sumarían casi el 90 % del mercado de telefonía móvil e internet.\n\nFuentes: El Espectador (27 ene. 2026), Valora Analitik (27 ene. 2026), Forbes Colombia (27 abr. 2026).\n\n¿Claro o Tigo?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Tigo",
+    "#Movistar",
+    "#Claro",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Millicom ganó la subasta de la participación de EPM en UNE (Tigo): $418.741 por acción, unos $2,1 billones (US$571 millones); Millicom con sede en Luxemburgo; Tigo-Movistar y Claro sumarían casi el 90 % del mercado",
+      "url": "https://www.elespectador.com/economia/empresas/millicom-compra-la-participacion-de-epm-en-tigo-y-avanza-en-plan-de-fusion-con-movistar-noticias-colombai/"
+    },
+    {
+      "afirmacion": "EPM ofreció 5.015.035 acciones, el 50,00001 % de UNE, y se adjudicaron a Millicom Colombia Holding el 27 de enero de 2026",
+      "url": "https://www.valoraanalitik.com/?p=547541"
+    },
+    {
+      "afirmacion": "Millicom compró el 67,5 % de Movistar Colombia a Telefónica y el 32,5 % al Estado por unos 856.000 millones",
+      "url": "https://forbes.co/2026/04/27/negocios/tigo-completa-compra-de-participacion-estatal-en-movistar-colombia-por-856-000-millones/"
+    }
+  ]
+}

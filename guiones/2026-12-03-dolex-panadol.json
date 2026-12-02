@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-03-dolex-panadol",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Dolex]]?",
+    "dato": "Es Panadol con otro nombre",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Dolex es el nombre que en Colombia tiene Panadol, de Haleon (la antigua unidad de consumo de GSK, separada en 2022); es el analgésico líder y Haleon facturó $723.616 millones en Colombia en 2025",
+  "pregunta_principal": "¿Qué marca de tu botiquín quieres que investigue?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Dolex es Panadol con otro nombre.",
+      "imagenes": [
+        {
+          "busqueda": "Panadol",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Assorted pills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Panadol"
+      ],
+      "titulo": "Dolex = [[Panadol]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Colombia es el único país donde se llama así, según el jefe de su dueña en la región.",
+      "imagenes": [
+        {
+          "busqueda": "Pills in blister pack",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "único país"
+      ],
+      "motion": [
+        {
+          "tipo": "cita",
+          "texto": "Es el único lugar del mundo donde la marca Panadol se llama Dolex",
+          "autor": "Andrés González, presidente de Haleon en América Latina (Portafolio)"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La dueña es Haleon, la empresa de salud del consumidor que se separó de GSK en 2022.",
+      "imagenes": [
+        {
+          "busqueda": "Panadol",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Haleon"
+      ],
+      "fecha": "2022"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La misma de Advil, Sensodyne, Centrum y Voltaren.",
+      "imagenes": [
+        {
+          "busqueda": "White pills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Advil"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Advil · Sensodyne"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Centrum · Voltaren"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Dolex = Panadol"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y en Colombia, Dolex es el analgésico líder.",
+      "imagenes": [
+        {
+          "busqueda": "Assorted pills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "líder"
+      ],
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2025, Haleon vendió aquí 723.616 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "723.616 millones"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$723.616M",
+          "etiqueta": "ventas de Haleon en Colombia (2025)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y ganó 61.218 millones, 42,5 % más que el año anterior.",
+      "imagenes": [
+        {
+          "busqueda": "Pills in blister pack",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "42,5 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+42,5 %",
+          "etiqueta": "utilidad de Haleon en Colombia (2025)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Cerca del 45 % de lo que vende aquí se fabrica en Colombia, con tres socios industriales.",
+      "imagenes": [
+        {
+          "busqueda": "White pills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "45 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "45 %",
+          "etiqueta": "de lo que vende se fabrica en Colombia",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El nombre es de aquí. La marca, no.",
+      "imagenes": [
+        {
+          "busqueda": "Panadol",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "La marca, no"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué marca de tu botiquín quieres que investigue?",
+      "imagenes": [
+        {
+          "busqueda": "Assorted pills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Dolex? Haleon, la compañía de salud del consumidor que nació de la separación de la unidad de consumo de GSK en 2022 (El Espectador). Dolex es el nombre que tiene en Colombia el analgésico Panadol: \"Es el único lugar del mundo donde la marca Panadol se llama Dolex\", dijo a Portafolio Andrés González, presidente de Haleon para América Latina.\n\nHaleon también es dueña de Advil, Sensodyne, Centrum y Voltaren. En Colombia, Dolex lidera el segmento de analgésicos; en 2025 la compañía tuvo ingresos por $723.616 millones (+3,9 %) y utilidades por $61.218 millones (+42,5 %), y cerca del 45 % de lo que vende aquí se fabrica en el país con tres socios industriales (Portafolio, 2026).\n\nFuentes: Portafolio (2 ago. 2026), El Espectador (11 mar. 2022).\n\n¿Qué marca de tu botiquín quieres que investigue?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Dolex",
+    "#Haleon",
+    "#Salud",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Dolex es el nombre de Panadol en Colombia; cita de Andrés González; Haleon dueña de Dolex, Advil, Sensodyne, Centrum, Voltaren; Dolex líder en analgésicos; ingresos 2025 $723.616 millones (+3,9 %), utilidad $61.218 millones (+42,5 %); 45 % fabricado localmente con tres socios",
+      "url": "https://www.portafolio.co/negocios/empresas/el-colombiano-que-ahora-lidera-la-duena-de-dolex-y-advil-en-toda-america-latina-499472"
+    },
+    {
+      "afirmacion": "Haleon es el nuevo nombre de la unidad de Consumer Healthcare de GSK, que se separó a mediados de 2022; marcas Sensodyne, Voltaren, Dolex, Centrum",
+      "url": "https://www.elespectador.com/especiales/gsk-anuncia-que-su-compania-independiente-de-consumo-ahora-se-llamara-haleon/"
+    }
+  ]
+}
