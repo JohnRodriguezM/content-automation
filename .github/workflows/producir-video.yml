@@ -92,6 +92,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           ESTILO: ${{ inputs.estilo || 'documental' }}
           SOLO_PORTADA: ${{ inputs.solo_portada || '0' }}
+          CANAL_WHATSAPP: ${{ vars.CANAL_WHATSAPP }}
         run: npx tsx pipeline/producir.ts "${{ matrix.guion }}"
 
       - name: ¿Hay voz para guardar?

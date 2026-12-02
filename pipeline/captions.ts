@@ -1,0 +1,106 @@
+/**
+ * Textos para publicar: uno para TikTok y otro para Instagram (desde el 2-dic-2026).
+ *
+ * TikTok: la búsqueda pesa más que el feed, así que la primera línea es la frase que la gente busca
+ * ("¿Quién es el dueño de X?"), luego el gancho y los datos con fuentes. Máximo 5 hashtags, específicos.
+ * Instagram: solo se ven ~125 caracteres antes del "más", así que arranca con el gancho; texto más corto,
+ * llamado a comentar, "enlace en el perfil" (los enlaces del texto no se pueden tocar) y máximo 5 hashtags,
+ * que es el límite de Instagram desde diciembre de 2025.
+ *
+ * Sirve también para guiones viejos: quita del caption la pregunta final y el "Síguenos…" que antes se pegaban adentro.
+ *
+ * Uso: npx tsx pipeline/captions.ts guiones/<id>.json [...]   → imprime los dos textos
+ *      npx tsx pipeline/captions.ts --dir <carpeta> guiones/<id>.json [...] → escribe <id>.tiktok.txt e <id>.instagram.txt
+ */
+import { readFile, writeFile, mkdir } from "node:fs/promises";
+import path from "node:path";
+import type { Guion } from "../src/schema";
+import { sinEtiquetas } from "../src/timing";
+
+// Cuando exista el canal de WhatsApp, se define CANAL_WHATSAPP=1 (variable del repo) y aparece la invitación.
+const hayCanal = () => !!process.env.CANAL_WHATSAPP;
+const LEMA = "Cada día, el dueño de una marca que usas en Colombia.";
+const GENERICOS = new Set(["#negocios", "#colombia", "#fyp", "#parati", "#viral", "#emprendimiento"]);
+
+const sinCorchetes = (t: string) => t.replace(/\[\[|\]\]/g, "");
+const norm = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+function partes(g: Guion) {
+  const pregunta = g.pregunta_principal.trim();
+  // Solo sirve como frase de búsqueda si es pregunta ("¿Quién es el dueño de X?"); "Cero créditos" no.
+  const titulo = g.portada?.texto && sinCorchetes(g.portada.texto).trim().endsWith("?") ? sinCorchetes(g.portada.texto).trim() : "";
+  const gancho = sinEtiquetas(g.escenas[0]?.narracion ?? "");
+  // Párrafos del caption sin lo que antes se pegaba al final (pregunta, "Síguenos…", créditos) y sin la línea de fuentes.
+  let fuentes = "";
+  const parrafos = g.caption.split(/\n\s*\n/).map((p) => p.trim()).filter((p) => {
+    if (!p) return false;
+    if (/^fuentes?:/i.test(p)) { fuentes = p; return false; }
+    if (/^s[ií]gue(nos|me)\b/i.test(p) || /^fotos:/i.test(p)) return false;
+    if (norm(p) === norm(pregunta)) return false;
+    return true;
+  });
+  // Si el primer párrafo arranca con la misma pregunta del título, no repetirla.
+  if (titulo && parrafos[0] && norm(parrafos[0]).startsWith(norm(titulo))) parrafos[0] = parrafos[0].slice(titulo.length).trim();
+  const tags: string[] = [];
+  for (const h of ["#DeQuienEs", ...g.hashtags]) {
+    if (GENERICOS.has(h.toLowerCase()) || tags.some((t) => t.toLowerCase() === h.toLowerCase())) continue;
+    tags.push(h);
+  }
+  if (tags.length < 5 && !tags.some((t) => /marcascolombianas/i.test(t))) tags.push("#MarcasColombianas");
+  return { pregunta, titulo, gancho, parrafos, fuentes, tags: tags.slice(0, 5) };
+}
+
+/** Recorta en el último punto antes de `max` caracteres. */
+function corto(t: string, max: number) {
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max);
+  const i = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(".)"));
+  return i > max * 0.4 ? cut.slice(0, i + 1) : cut.slice(0, cut.lastIndexOf(" ")) + "…";
+}
+
+export function captionTikTok(g: Guion) {
+  const p = partes(g);
+  const cabeza = [p.titulo, p.gancho].filter(Boolean).join(" ");
+  return [
+    cabeza,
+    p.parrafos.join("\n\n"),
+    `${p.pregunta} 👇`,
+    [p.fuentes, `${LEMA} Sígueme para la próxima.`, hayCanal() ? "La lista completa está en mi canal de WhatsApp (enlace en el perfil)." : ""].filter(Boolean).join("\n"),
+    p.tags.join(" "),
+  ].filter(Boolean).join("\n\n");
+}
+
+export function captionInstagram(g: Guion) {
+  const p = partes(g);
+  const cuerpo = corto(p.parrafos[0] ?? "", 480);
+  return [
+    p.gancho || p.titulo,
+    [p.titulo && p.gancho ? p.titulo : "", cuerpo].filter(Boolean).join(" "),
+    `${p.pregunta} Te leo en los comentarios 👇`,
+    [
+      "🔎 Busca el dueño de cualquier marca: enlace en el perfil.",
+      hayCanal() ? "📲 La lista completa, en mi canal de WhatsApp (enlace en el perfil)." : "",
+      LEMA,
+    ].filter(Boolean).join("\n"),
+    [p.fuentes, "Fotos: Wikimedia Commons (créditos en el video)."].filter(Boolean).join("\n"),
+    p.tags.join(" "),
+  ].filter(Boolean).join("\n\n");
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const i = args.indexOf("--dir");
+  const dir = i >= 0 ? args.splice(i, 2)[1] : null;
+  if (dir) await mkdir(dir, { recursive: true });
+  for (const f of args) {
+    const g = JSON.parse(await readFile(f, "utf8")) as Guion;
+    const tk = captionTikTok(g), ig = captionInstagram(g);
+    if (dir) {
+      await writeFile(path.join(dir, `${g.id}.tiktok.txt`), tk + "\n");
+      await writeFile(path.join(dir, `${g.id}.instagram.txt`), ig + "\n");
+    } else {
+      console.log(`===== ${g.id} · TIKTOK (${tk.length}) =====\n${tk}\n\n===== INSTAGRAM (${ig.length}) =====\n${ig}\n`);
+    }
+  }
+}
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) main();

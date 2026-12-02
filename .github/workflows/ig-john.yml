@@ -1,0 +1,73 @@
+name: Carpeta ig-john
+
+# Junta en la carpeta "ig-john" los videos de John que ya salieron en TikTok, para subirlos a Instagram.
+# Lee drive/ig-john.txt (carpeta_origen_id|guion|subcarpeta|orden), MUEVE el video y su descripción vieja,
+# COPIA la portada (puede ser compartida con otro narrador) y escribe un texto nuevo para Instagram.
+# Cada archivo queda con el número de orden adelante (001-, 002-…) para subirlos en ese orden.
+on:
+  workflow_dispatch:
+    inputs:
+      probar:
+        description: "1 = solo mostrar lo que haría, sin mover nada"
+        required: false
+        default: "0"
+
+jobs:
+  mover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+      RCLONE_CONFIG_SRC_TYPE: drive
+      RCLONE_CONFIG_SRC_SCOPE: drive
+      RCLONE_CONFIG_SRC_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_DRIVE_SERVER_SIDE_ACROSS_CONFIGS: "true"
+      CANAL_WHATSAPP: ${{ vars.CANAL_WHATSAPP }}
+      PROBAR: ${{ inputs.probar }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm ci
+      - name: Instalar rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash
+
+      - name: Textos para Instagram
+        run: |
+          ids=$(grep -v '^#' drive/ig-john.txt | cut -d'|' -f2 | sort -u)
+          files=""; for id in $ids; do [ -f "guiones/$id.json" ] && files="$files guiones/$id.json"; done
+          npx tsx pipeline/captions.ts --dir textos $files
+          ls textos | wc -l
+
+      - name: Mover a ig-john
+        run: |
+          set -e
+          q() { grep -viE "token|bearer" || true; }
+          for sub in 1-marcas-colombia 2-otros-temas 3-duplicados-no-subir; do rclone mkdir "drive:ig-john/$sub"; done
+          movidos=0
+          grep -v '^#' drive/ig-john.txt | while IFS='|' read -r pid id sub n; do
+            [ -z "$id" ] && continue
+            pre=""; [ "$n" != "000" ] && pre="$n-"
+            export RCLONE_CONFIG_SRC_ROOT_FOLDER_ID="$pid"
+            for f in $(rclone lsf src: --files-only --include "$id-john-*" --include "$id-portada.jpg" 2>/dev/null); do
+              if [ "$PROBAR" = "1" ]; then echo "[prueba] $f -> ig-john/$sub/$pre$f"; continue; fi
+              case "$f" in
+                *-portada.jpg) rclone copyto "src:$f" "drive:ig-john/$sub/$pre$f" 2>&1 | q ;;
+                *) rclone moveto "src:$f" "drive:ig-john/$sub/$pre$f" 2>&1 | q ;;
+              esac
+              echo "$sub/$pre$f"
+            done
+            if [ "$PROBAR" != "1" ] && [ -f "textos/$id.instagram.txt" ] && [ "$sub" != "3-duplicados-no-subir" ]; then
+              rclone copyto "textos/$id.instagram.txt" "drive:ig-john/$sub/$pre$id.instagram.txt" 2>&1 | q
+            fi
+          done
+
+      - name: Resumen
+        run: |
+          for sub in 1-marcas-colombia 2-otros-temas 3-duplicados-no-subir; do
+            echo "== ig-john/$sub: $(rclone lsf "drive:ig-john/$sub/" --include '*.mp4' | wc -l) videos, $(rclone lsf "drive:ig-john/$sub/" --include '*.instagram.txt' | wc -l) textos"
+          done
+          rclone lsf "drive:ig-john/1-marcas-colombia/" --include '*.mp4' | sort | head -20

@@ -110,9 +110,14 @@ En el formato mixto, cada escena abre con la foto y luego entra el gráfico sobr
 
 ## Texto para publicar
 
-- `caption`: ≤1.800 caracteres. **Mini-artículo** (estilo documental): 3-5 párrafos cortos con las cifras, fechas y citas del video, cada dato con su fuente ("según Forbes"), una línea final `Fuentes: medio (fecha), …` y termina con la pregunta del cierre. Si es una serie, primera línea "Parte N de M · …". En John, la primera línea es la frase de búsqueda ("¿Quién es el dueño de X?"). El pipeline agrega solo el crédito de fotos y los hashtags.
-- `hashtags`: 5-8, mezcla de amplios (#negocios #emprendimiento) y específicos del tema.
+- `caption`: ≤1.800 caracteres. **Mini-artículo**: 2-4 párrafos cortos con las cifras, fechas y citas del video, cada dato con su fuente ("según Forbes"), y una línea final `Fuentes: medio (fecha), …`. Desde el 2-dic **no** se pega la pregunta del cierre ni el "Síguenos…": los agrega el pipeline.
+- `hashtags`: 4-6 específicos del tema (#DeQuienEs, la marca, la categoría). Nada de #fyp, #viral ni genéricos; el pipeline deja máximo 5.
 - `destacar`: 1-3 palabras por escena que salen en serif dorada en los subtítulos (números, la palabra clave).
+- **Dos textos distintos** (`pipeline/captions.ts`, salen en el `.descripcion.txt`):
+  - **TikTok** (la búsqueda manda): 1.ª línea = `portada.texto` si es pregunta ("¿Quién es el dueño de X?") + el gancho; luego el mini-artículo, la pregunta con 👇, fuentes, el lema "Cada día, el dueño de una marca que usas en Colombia" y ≤5 hashtags.
+  - **Instagram** (se ven ~125 caracteres): arranca con el gancho; un solo párrafo de datos (~480 caracteres); pregunta + "Te leo en los comentarios"; "🔎 Busca el dueño de cualquier marca: enlace en el perfil"; fuentes; crédito de fotos; ≤5 hashtags (límite de Instagram desde dic. 2025).
+  - Con la variable del repo `CANAL_WHATSAPP=1` aparece en los dos la invitación al canal de WhatsApp ("enlace en el perfil": los enlaces del texto no se pueden tocar).
+- Para rehacer solo los textos de videos ya renderizados: despachar `producir-video.yml` con `solo_portada=1` (regenera portada y `.descripcion.txt`, no toca el video).
 
 ## Antes de subir
 

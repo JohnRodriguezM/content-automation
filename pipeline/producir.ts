@@ -26,6 +26,7 @@ import { bundle } from "@remotion/bundler";
 import { renderMedia, renderStill, selectComposition } from "@remotion/renderer";
 import { COLA_TARJETA, guionSchema, type Guion, type Timing, type VideoProps } from "../src/schema";
 import { resolverImagenes } from "./imagenes";
+import { captionInstagram, captionTikTok } from "./captions";
 import { estimarTiming, sinEtiquetas, textoNarracion, timingDesdeAlineacion, type Alineacion } from "../src/timing";
 
 const RAIZ = path.resolve(__dirname, "..");
@@ -47,15 +48,18 @@ const narradorDe = (g: Guion) => (flag("narrador") ?? g.narrador ?? process.env.
 /** Texto listo para pegar en TikTok/Instagram + fuentes y créditos para revisar. */
 export function descripcion(g: Guion) {
   const creditos = [...new Set(g.escenas.flatMap((e) => e.imagenes.map((i) => i.credito).filter(Boolean)))];
-  const caption = `${g.caption}\n\nFotos: Wikimedia Commons (créditos en el video).\n\n${g.hashtags.join(" ")}`;
+  const tk = captionTikTok(g), ig = captionInstagram(g);
   return [
     `TEMA: ${g.tema}`,
     `PILAR: ${g.pilar} · NARRADOR: ${narradorDe(g)}`,
     "",
-    "===== CAPTION (TikTok e Instagram) =====",
-    caption,
+    "===== TIKTOK (pega desde aquí) =====",
+    tk,
+    `(${tk.length} caracteres de 4.000)`,
     "",
-    `(${caption.length} caracteres · Instagram admite 2.200, TikTok 4.000)`,
+    "===== INSTAGRAM (pega desde aquí) =====",
+    ig,
+    `(${ig.length} caracteres de 2.200 · máximo 5 hashtags)`,
     "",
     "===== FUENTES (para revisar, no publicar) =====",
     ...g.fuentes.map((f) => `- ${f.afirmacion}\n  ${f.url}`),
@@ -292,6 +296,9 @@ async function main() {
 
   await mkdir(OUT, { recursive: true });
   await portada(guion, path.join(OUT, `${guion.id}-portada.jpg`));
+  // La descripción se escribe también en modo solo-portada: así se pueden rehacer los textos sin volver a renderizar.
+  const sufijo = flag("sin-voz") ? "sin-voz" : narradorDe(guion);
+  await writeFile(path.join(OUT, `${guion.id}-${sufijo}.descripcion.txt`), descripcion(guion) + "\n");
   if (flag("solo-portada") || process.env.SOLO_PORTADA === "1") return;
 
   console.log("→ voz");
@@ -302,9 +309,7 @@ async function main() {
   if (timing.duracion > 90) console.warn("  ⚠ más de 90 s: recorta el guion");
 
   console.log("→ render");
-  const sufijo = flag("sin-voz") ? "sin-voz" : narradorDe(guion);
   const video = path.join(OUT, `${guion.id}-${sufijo}-${estilo}.mp4`);
-  await writeFile(path.join(OUT, `${guion.id}-${sufijo}.descripcion.txt`), descripcion(guion) + "\n");
   // El estilo documental trae su propia música de tensión y efectos (public/sonidos/, ver pipeline/sonidos.ts)
   const doc = estilo === "documental";
   const musicaDoc = doc && (await existe(path.join(PUBLIC, "sonidos", "musica-tension.mp3"))) ? "sonidos/musica-tension.mp3" : null;
