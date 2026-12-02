@@ -34,6 +34,7 @@ jobs:
     timeout-minutes: 25
     env:
       META_TOKEN: ${{ secrets.META_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
       MODO: ${{ inputs.modo || 'programado' }}
       ITEM: ${{ inputs.item }}
       REDES: ${{ inputs.redes || 'ig,fb' }}
