@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-03-mudanza-patrocinada",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "Las marcas colombianas me pagan la [[mudanza]]",
+    "dato": "18 espacios en venta",
+    "foto": "4.1",
+    "serie": "Mudanza patrocinada"
+  },
+  "tema": "John vende 18 espacios de su oficina nueva a marcas 100 % colombianas para pagar los $5.000.000 que le costó la mudanza",
+  "pregunta_principal": "¿Qué marca colombiana quieres ver en mi pared?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Me mudé y se me fueron cinco millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Cajas de la mudanza",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "archivo": "propias/2026-12-03-mudanza-patrocinada/cajas.jpg",
+          "credito": "Foto: John Rodríguez",
+          "licencia": "Propia"
+        }
+      ],
+      "destacar": [
+        "cinco millones"
+      ],
+      "titulo": "[[$5.000.000]] en una mudanza"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Trasteo, dos escritorios, monitores… y una lavadora.",
+      "imagenes": [
+        {
+          "busqueda": "Armando la oficina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "archivo": "propias/2026-12-03-mudanza-patrocinada/armando.jpg",
+          "credito": "Foto: John Rodríguez",
+          "licencia": "Propia"
+        }
+      ],
+      "destacar": [
+        "lavadora"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$5.000.000",
+          "etiqueta": "trasteo, escritorios, monitores y lavadora",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Entonces se me ocurrió algo: que me los paguen las marcas colombianas.",
+      "imagenes": [
+        {
+          "busqueda": "Escritorio a medio armar",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "archivo": "propias/2026-12-03-mudanza-patrocinada/escritorio.jpg",
+          "credito": "Foto: John Rodríguez",
+          "licencia": "Propia"
+        }
+      ],
+      "destacar": [
+        "marcas colombianas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Que me los paguen las [[marcas colombianas]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Partí mi oficina en dieciocho espacios: la pared, la ventana, la silla y hasta la lavadora.",
+      "imagenes": [
+        {
+          "busqueda": "Dibujo de la oficina con los 18 espacios",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "archivo": "propias/2026-12-03-mudanza-patrocinada/oficina.png",
+          "credito": "Foto: John Rodríguez",
+          "licencia": "Propia"
+        }
+      ],
+      "destacar": [
+        "dieciocho espacios"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "18",
+          "etiqueta": "espacios en venta en mi oficina",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Cada marca que compre uno pone su logo en mi oficina de verdad, durante seis meses, y sale en mis videos.",
+      "imagenes": [
+        {
+          "busqueda": "Patas del escritorio",
+          "fuente": "commons",
+          "modo": "completa",
+          "filtro": "ninguno",
+          "archivo": "propias/2026-12-03-mudanza-patrocinada/patas.jpg",
+          "credito": "Foto: John Rodríguez",
+          "licencia": "Propia"
+        }
+      ],
+      "destacar": [
+        "seis meses"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Su logo en la oficina, 6 meses"
+            },
+            {
+              "icono": "celular",
+              "texto": "Videos en TikTok, IG y Facebook"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero hay una regla: solo marcas cien por ciento colombianas.",
+      "imagenes": [
+        {
+          "busqueda": "Dibujo de la oficina con los 18 espacios",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "archivo": "propias/2026-12-03-mudanza-patrocinada/oficina.png",
+          "credito": "Foto: John Rodríguez",
+          "licencia": "Propia"
+        }
+      ],
+      "destacar": [
+        "cien por ciento colombianas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Solo marcas [[100 % colombianas]]"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Antes de cobrar, reviso en la Cámara de Comercio quién es el dueño. Si es de un grupo extranjero, no entra, así pague.",
+      "imagenes": [
+        {
+          "busqueda": "Armando la oficina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "archivo": "propias/2026-12-03-mudanza-patrocinada/armando.jpg",
+          "credito": "Foto: John Rodríguez",
+          "licencia": "Propia"
+        }
+      ],
+      "destacar": [
+        "no entra"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "¿Quién es el dueño?"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Lo reviso en el RUES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Todo va marcado como publicidad, y la venta cierra el diecisiete de diciembre.",
+      "imagenes": [
+        {
+          "busqueda": "Página de la venta con el contador",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "archivo": "propias/2026-12-03-mudanza-patrocinada/pagina.png",
+          "credito": "Foto: John Rodríguez",
+          "licencia": "Propia"
+        }
+      ],
+      "destacar": [
+        "diecisiete de diciembre"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "17 dic.",
+          "etiqueta": "cierra la venta · enlace en el perfil",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué marca colombiana quieres ver en mi pared? Etiquétala en los comentarios.",
+      "imagenes": [
+        {
+          "busqueda": "Dibujo de la oficina con los 18 espacios",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "archivo": "propias/2026-12-03-mudanza-patrocinada/oficina.png",
+          "credito": "Foto: John Rodríguez",
+          "licencia": "Propia"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Entre el trasteo, dos escritorios, monitores y una lavadora, la mudanza me costó $5.000.000. Así que voy a hacer que me los paguen las marcas colombianas: partí mi oficina en 18 espacios y solo se los vendo a marcas 100 % colombianas.\n\nSon 4 grandes de $500.000, 6 medianos de $300.000 y 8 pequeños de $150.000. Cada marca que compre uno pone su logo en mi oficina de verdad durante seis meses y sale en mis videos de TikTok, Instagram y Facebook.\n\nLa regla: solo marcas de dueños colombianos. Antes de cobrar reviso en el RUES, el registro de las cámaras de comercio, quién es el dueño. Si es de un grupo extranjero, no entra, así pague. Todo lo pagado va marcado como publicidad, como pide la guía de la Superintendencia de Industria y Comercio. La venta cierra el 17 de diciembre.\n\n¿Tienes una marca colombiana? La página con los espacios está en el enlace de mi perfil.\n\nFuentes: Cámara de Comercio de Bogotá (RUES); Superintendencia de Industria y Comercio (2020).",
+  "hashtags": [
+    "#MarcasColombianas",
+    "#HechoEnColombia",
+    "#Mudanza",
+    "#MarcaColombiana"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "El RUES integra el registro mercantil de las cámaras de comercio y permite consultar datos básicos de las empresas colombianas",
+      "url": "https://www.ccb.org.co/tramites-y-consultas/sobre-registros/registro-unico-empresarial-y-social"
+    },
+    {
+      "afirmacion": "La SIC publicó en noviembre de 2020 una guía para que el consumidor identifique cuándo el contenido de un influenciador es publicidad",
+      "url": "https://sedeelectronica.sic.gov.co/international-relations/sic-publishes-influencer-advertising-good-practices-guide"
+    }
+  ]
+}

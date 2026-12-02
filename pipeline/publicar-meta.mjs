@@ -4,7 +4,7 @@
  *
  * Calendario (hora de Bogotá), 5 al día mientras quede archivo y luego 3 (paridad con TikTok):
  *   07:30 corto del día (franja 07:30)      11:30 archivo (ig-john/1-marcas-colombia, en orden)
- *   13:30 corto del día (franja 12:30)      17:30 archivo
+ *   13:30 corto del día (franja 12:30)      17:30 corto de las 16:30 si lo hay, si no archivo
  *   19:30 corto del día (franja 19:30, Guerra de marcas)
  * Si una franja de corto no tiene video ese día, o no está en Drive, se usa el siguiente del archivo.
  *
@@ -42,7 +42,7 @@ const FRANJAS = [
   { hora: "07:30", corto: "07:30" },
   { hora: "11:30" },
   { hora: "13:30", corto: "12:30" },
-  { hora: "17:30" },
+  { hora: "17:30", corto: "16:30" }, // la franja de 16:30 de TikTok (noticia o especial) si la hay; si no, archivo
   { hora: "19:30", corto: "19:30" },
 ];
 

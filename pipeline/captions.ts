@@ -52,6 +52,9 @@ function partes(g: Guion) {
   return { pregunta, titulo, gancho, parrafos, fuentes, tags: tags.slice(0, 5) };
 }
 
+/** ¿Todas las fotos del video son propias (licencia "Propia")? */
+const fotosPropias = (g: Guion) => g.escenas.every((e) => e.imagenes.every((i) => i.licencia === "Propia"));
+
 /** Recorta en el último punto antes de `max` caracteres. */
 function corto(t: string, max: number) {
   if (t.length <= max) return t;
@@ -84,7 +87,7 @@ export function captionInstagram(g: Guion) {
       hayCanal() ? INVITACION_CANAL : "",
       LEMA,
     ].filter(Boolean).join("\n"),
-    [p.fuentes, "Fotos: Wikimedia Commons (créditos en el video)."].filter(Boolean).join("\n"),
+    [p.fuentes, fotosPropias(g) ? "Fotos: John Rodríguez." : "Fotos: Wikimedia Commons (créditos en el video)."].filter(Boolean).join("\n"),
     p.tags.join(" "),
   ].filter(Boolean).join("\n\n");
 }
