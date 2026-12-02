@@ -5,7 +5,7 @@ name: Publicar en Instagram y Facebook
 # si no hay nada vencido termina en segundos. El estado queda en publicar/estado-john.json.
 on:
   schedule:
-    - cron: "2,32 0,1,12-23 * * *"
+    - cron: "3,33 0,1,12-23 * * *"
   workflow_dispatch:
     inputs:
       modo:
@@ -66,5 +66,5 @@ jobs:
           git config user.name "publicador-john"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add publicar/
-          git commit -m "Estado de publicación en IG y FB [skip ci]"
+          git commit -m "Estado de publicación en IG y FB"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
