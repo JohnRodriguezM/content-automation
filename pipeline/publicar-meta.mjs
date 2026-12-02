@@ -115,14 +115,20 @@ async function preparar(item) {
   const [tipo, ref] = item.split(":");
   let dir, mp4, portada, caption;
   if (tipo === "corto") {
-    dir = ref.slice(0, 10);
-    const nombres = lsf(`${dir}/`, `${ref}-john-*`, `${ref}-portada.jpg`);
-    const n = nombres.find((x) => x.endsWith(".mp4"));
-    const d = nombres.find((x) => x.endsWith(".descripcion.txt"));
-    if (!n || !d) throw new Error(`no está en Drive (${dir}/${ref}-john-*)`);
-    mp4 = await bajar(dir, n);
-    if (nombres.includes(`${ref}-portada.jpg`)) portada = await bajar(dir, `${ref}-portada.jpg`);
-    const txt = await readFile(await bajar(dir, d), "utf8");
+    // Normalmente está en la carpeta de su fecha; si se movió (workflow "Organizar Drive"), se busca en todo Drive menos ig-john.
+    let rutas = lsf(`${ref.slice(0, 10)}/`, `${ref}-john-*`, `${ref}-portada.jpg`).map((n) => `${ref.slice(0, 10)}/${n}`);
+    if (!rutas.some((x) => x.endsWith(".mp4"))) {
+      rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${ref}-john-*`, "--filter", `+ ${ref}-portada.jpg`, "--filter", "- **")
+        .split("\n").filter(Boolean);
+    }
+    const n = rutas.find((x) => x.endsWith(".mp4"));
+    const d = rutas.find((x) => x.endsWith(".descripcion.txt") && path.dirname(x) === path.dirname(n || ""));
+    if (!n || !d) throw new Error(`no está en Drive (${ref}-john-*)`);
+    dir = path.dirname(n);
+    mp4 = await bajar(dir, path.basename(n));
+    const p = rutas.find((x) => x.endsWith(`${ref}-portada.jpg`));
+    if (p) portada = await bajar(path.dirname(p), path.basename(p));
+    const txt = await readFile(await bajar(dir, path.basename(d)), "utf8");
     const m = txt.match(/===== INSTAGRAM[^\n]*=====\n([\s\S]*?)\n=====/);
     if (!m) throw new Error(`${d} no tiene la sección INSTAGRAM`);
     // Quita la línea de control "(685 caracteres de 2.200 · …)" que va debajo del texto.
