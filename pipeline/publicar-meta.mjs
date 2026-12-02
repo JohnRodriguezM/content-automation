@@ -281,7 +281,24 @@ async function reelFB(v, pt, ensayo) {
   return { id: s.video_id, permalink: `https://www.facebook.com/reel/${s.video_id}`, formato: "reel" };
 }
 
-const PUBLICAR = { ig: publicarIG, fb: publicarFB };
+/**
+ * Invitación al canal de WhatsApp para los textos que se escribieron antes de que existiera (archivo ig-john y cortos ya
+ * renderizados). Va antes de la línea de hashtags. En Facebook los enlaces del texto sí se pueden tocar, así que va el enlace.
+ */
+const CANAL_WHATSAPP = "https://whatsapp.com/channel/0029Vb9euuD7oQhZ81wa3J0y";
+function conCanal(caption, red) {
+  if (process.env.CANAL_WHATSAPP === "0") return caption;
+  const linea = red === "fb" ? `📲 Cada día un dueño nuevo en mi canal de WhatsApp: ${CANAL_WHATSAPP}` : "📲 Cada día un dueño nuevo en mi canal de WhatsApp (enlace en el perfil).";
+  let t = caption;
+  if (red === "fb") t = t.replace(/📲[^\n]*WhatsApp[^\n]*/g, "").replace(/\n{3,}/g, "\n\n");
+  else if (/WhatsApp/i.test(t)) return t;
+  const partes = t.trim().split(/\n\n/);
+  const i = partes.length && /^#/.test(partes[partes.length - 1]) ? partes.length - 1 : partes.length;
+  partes.splice(i, 0, linea);
+  return partes.join("\n\n");
+}
+
+const PUBLICAR = { ig: (v, e) => publicarIG({ ...v, caption: conCanal(v.caption, "ig") }, e), fb: (v, e) => publicarFB({ ...v, caption: conCanal(v.caption, "fb") }, e) };
 
 /** Publica un item en las redes pendientes de `reg` (un registro de franja) y actualiza `reg`. */
 async function publicarEn(reg, v, ensayo) {

@@ -116,7 +116,7 @@ En el formato mixto, cada escena abre con la foto y luego entra el gráfico sobr
 - **Dos textos distintos** (`pipeline/captions.ts`, salen en el `.descripcion.txt`):
   - **TikTok** (la búsqueda manda): 1.ª línea = `portada.texto` si es pregunta ("¿Quién es el dueño de X?") + el gancho; luego el mini-artículo, la pregunta con 👇, fuentes, el lema "Cada día, el dueño de una marca que usas en Colombia" y ≤5 hashtags.
   - **Instagram** (se ven ~125 caracteres): arranca con el gancho; un solo párrafo de datos (~480 caracteres); pregunta + "Te leo en los comentarios"; "🔎 Busca el dueño de cualquier marca: enlace en el perfil"; fuentes; crédito de fotos; ≤5 hashtags (límite de Instagram desde dic. 2025).
-  - Con la variable del repo `CANAL_WHATSAPP=1` aparece en los dos la invitación al canal de WhatsApp ("enlace en el perfil": los enlaces del texto no se pueden tocar).
+  - Desde el 2-dic los dos llevan la invitación al canal de WhatsApp "¿De quién es? · Marcas de Colombia" (https://whatsapp.com/channel/0029Vb9euuD7oQhZ81wa3J0y): "enlace en el perfil", porque en TikTok e Instagram los enlaces del texto no se pueden tocar. En Facebook el publicador pone el enlace directo. La variable del repo `CANAL_WHATSAPP=0` la apaga.
 - Para rehacer solo los textos de videos ya renderizados: despachar `producir-video.yml` con `solo_portada=1` (regenera portada y `.descripcion.txt`, no toca el video).
 
 ## Antes de subir

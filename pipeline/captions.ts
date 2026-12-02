@@ -17,8 +17,10 @@ import path from "node:path";
 import type { Guion } from "../src/schema";
 import { sinEtiquetas } from "../src/timing";
 
-// Cuando exista el canal de WhatsApp, se define CANAL_WHATSAPP=1 (variable del repo) y aparece la invitación.
-const hayCanal = () => !!process.env.CANAL_WHATSAPP;
+// Canal de WhatsApp "¿De quién es? · Marcas de Colombia" (creado el 2-dic-2026). CANAL_WHATSAPP=0 apaga la invitación.
+export const CANAL_WHATSAPP = "https://whatsapp.com/channel/0029Vb9euuD7oQhZ81wa3J0y";
+const hayCanal = () => process.env.CANAL_WHATSAPP !== "0";
+export const INVITACION_CANAL = "📲 Cada día un dueño nuevo en mi canal de WhatsApp (enlace en el perfil).";
 const LEMA = "Cada día, el dueño de una marca que usas en Colombia.";
 const GENERICOS = new Set(["#negocios", "#colombia", "#fyp", "#parati", "#viral", "#emprendimiento"]);
 
@@ -65,7 +67,7 @@ export function captionTikTok(g: Guion) {
     cabeza,
     p.parrafos.join("\n\n"),
     `${p.pregunta} 👇`,
-    [p.fuentes, `${LEMA} Sígueme para la próxima.`, hayCanal() ? "La lista completa está en mi canal de WhatsApp (enlace en el perfil)." : ""].filter(Boolean).join("\n"),
+    [p.fuentes, `${LEMA} Sígueme para la próxima.`, hayCanal() ? INVITACION_CANAL : ""].filter(Boolean).join("\n"),
     p.tags.join(" "),
   ].filter(Boolean).join("\n\n");
 }
@@ -79,7 +81,7 @@ export function captionInstagram(g: Guion) {
     `${p.pregunta} Te leo en los comentarios 👇`,
     [
       "🔎 Busca el dueño de cualquier marca: enlace en el perfil.",
-      hayCanal() ? "📲 La lista completa, en mi canal de WhatsApp (enlace en el perfil)." : "",
+      hayCanal() ? INVITACION_CANAL : "",
       LEMA,
     ].filter(Boolean).join("\n"),
     [p.fuentes, "Fotos: Wikimedia Commons (créditos en el video)."].filter(Boolean).join("\n"),
