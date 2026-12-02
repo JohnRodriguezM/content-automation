@@ -30,7 +30,7 @@ jobs:
           ig=$(echo "$cuentas" | jq -r '[.data[]?.instagram_business_account.id | select(.)][0] // empty')
           if [ -n "$ig" ]; then
             echo "== Instagram $ig"
-            get "$ig" --data-urlencode "Xfollowers_count,media_count,error:.error.message}'
+            get "$ig" --data-urlencode "fields=username,followers_count,media_count" | jq -c '{username,followers_count,media_count,error:.error.message}'
             echo "== Cupo de publicación (prueba de instagram_content_publish)"
             get "$ig/content_publishing_limit" --data-urlencode "fields=config,quota_usage" | jq -c '.data // .error.message'
           else
