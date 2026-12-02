@@ -252,13 +252,16 @@ async function publicarIG(v, ensayo) {
 
 async function publicarFB(v, ensayo) {
   const pt = await tokenPagina();
-  // Los Reels de Facebook aceptan hasta 90 s; los más largos salen como video normal de la Página.
+  // Los Reels de Facebook aceptan hasta 90 s según la documentación. Si uno más largo es rechazado, Facebook se omite
+  // para ese video (Instagram sí sale): el usuario del sistema no puede subir videos normales a la Página (#200).
   if (v.duracion > 90) {
-    const r = await multipart(`${GV}/${PAGE_ID}/videos`, { description: v.caption, published: ensayo ? "false" : "true", access_token: pt }, v.mp4, "source", "video/mp4");
-    if (v.portada) await multipart(`${G}/${r.id}/thumbnails`, { is_preferred: "true", access_token: pt }, v.portada, "source", "image/jpeg").catch((e) => log(`  (FB sin portada: ${e.message})`));
-    if (ensayo) { await api("DELETE", r.id, {}, pt).catch(() => {}); return { ensayo: true, video: r.id, formato: "video" }; }
-    return { id: r.id, permalink: `https://www.facebook.com/${PAGE_ID}/videos/${r.id}`, formato: "video" };
+    try { return await reelFB(v, pt, ensayo); }
+    catch (e) { const err = new Error(`video de ${Math.round(v.duracion)} s, Facebook no lo aceptó como Reel: ${e.message}`); err.omitir = true; throw err; }
   }
+  return reelFB(v, pt, ensayo);
+}
+
+async function reelFB(v, pt, ensayo) {
   const s = await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "start" }, pt);
   await subirBinario(s.upload_url || `https://rupload.facebook.com/video-upload/${V}/${s.video_id}`, v.mp4, pt);
   await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "finish", video_id: s.video_id, video_state: ensayo ? "DRAFT" : "PUBLISHED", description: v.caption }, pt);
@@ -285,6 +288,12 @@ async function publicarEn(reg, v, ensayo) {
       log(`  ${red.toUpperCase()} ✔ ${r.permalink || JSON.stringify(r)} (${Math.round((Date.now() - t0) / 1000)} s)`);
       await resumen(`- ${red.toUpperCase()} ✔ ${v.item} ${r.permalink ? `[ver](${r.permalink})` : "(ensayo)"}`);
     } catch (e) {
+      if (e.omitir) {
+        reg[red] = { omitido: e.message, en: new Date().toISOString() };
+        log(`  ${red.toUpperCase()} — omitido: ${e.message}`);
+        await resumen(`- ${red.toUpperCase()} — ${v.item} omitido: ${e.message} (súbelo a mano si quieres)`);
+        continue;
+      }
       const intentos = (reg[red]?.intentos || 0) + 1;
       reg[red] = { intentos, error: e.message, en: new Date().toISOString() };
       log(`  ${red.toUpperCase()} ✘ intento ${intentos}: ${e.message}`);
