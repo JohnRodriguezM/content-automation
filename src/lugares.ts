@@ -108,6 +108,8 @@ export const LUGARES: Record<string, [number, number, string]> = {
   rotterdam: [51.9244, 4.4777, "528"],
   cdmx: [19.4326, -99.1332, "484"],
   sansalvador: [13.6929, -89.2182, "222"],
+  buenosaires: [-34.6037, -58.3816, "032"],
+  luxemburgo: [49.6116, 6.1319, "442"],
   lovaina: [50.8798, 4.7005, "056"],
   lisboa: [38.7223, -9.1393, "620"],
   varsovia: [52.2297, 21.0122, "616"],
