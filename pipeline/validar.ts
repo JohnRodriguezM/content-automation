@@ -30,7 +30,14 @@ async function main() {
       const malas = etiquetas.filter((t) => !/^\[[a-z ]{2,30}\]$/.test(t));
       if (malas.length) errores.push(`etiquetas de voz mal escritas (deben ir en inglés, minúsculas, entre corchetes): ${malas.join(" ")}`);
       // Tope: 1:30. Según el ritmo del narrador salen entre 2,3 y 3,3 palabras por segundo, así que 210 palabras es el máximo seguro.
-      if (g.narrador === "john" && g.id >= "2026-11-30") {
+      // John: la tanda larga (30-nov a 6-dic, 12-16 escenas, más de 1 minuto) ya salió; desde el 2-dic vuelve a 35-50 s
+      // (7-10 escenas) porque la prueba larga no subió seguidores y casi nadie terminaba los videos.
+      const tandaLarga = g.narrador === "john" && g.id >= "2026-11-30" && g.escenas.length >= 12;
+      if (g.narrador === "john" && g.id >= "2026-12-02" && !tandaLarga) {
+        if (palabras < 95 || palabras > 140) errores.push(`${palabras} palabras de narración (John: 100-135 para quedar en 35-50 s)`);
+        else if (palabras > 135) avisos.push(`${palabras} palabras: puede pasar de 50 s; apunta a 100-135`);
+        if (g.escenas.length > 10) avisos.push(`${g.escenas.length} escenas: para 35-50 s bastan 7-10`);
+      } else if (tandaLarga) {
         // Desde la tanda del 30-nov, John publica videos de más de 1 minuto: con 2,8-3,2 palabras/s hacen falta ~185 palabras para pasar de 1:00.
         if (palabras < 175 || palabras > 210) errores.push(`${palabras} palabras de narración (John: 185-205 para pasar de 1:00 sin llegar a 1:30)`);
         else if (palabras < 185) avisos.push(`${palabras} palabras: puede quedar por debajo de 1:00; apunta a 185-205`);

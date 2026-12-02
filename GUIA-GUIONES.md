@@ -19,13 +19,20 @@ Salen de la revisión de TikTok Studio del 24-nov (90 videos del 6 al 24 de nov.
 
 1. **Un solo nicho:** quién es el dueño de las marcas que usa el colombiano y cómo gana plata. Nada de GTA, noticias de resultados (Tecnoglass, Braskem, eToro…) ni empresas globales sin ángulo colombiano.
 2. **Gancho = el dato sorpresa como afirmación, en voz y en texto, desde el primer segundo**, dejando una pregunta abierta. No una pregunta genérica ("¿De quién es Davivienda?"); sí el giro concreto ("Alpina tiene una lechera en California"). "¿De quién es?" queda como sello en `portada.serie`, no como gancho.
-3. **Más de 1 minuto:** 185-205 palabras (≈62-75 s con la tarjeta final; tope 1:30). El validador exige 175-210 para John y el render avisa si queda por debajo de 1:00. Más largo es más difícil de retener: 12-16 escenas cortas, un dato nuevo cada 3-4 s, **un giro cada ~15 s** ("Pero…", "Lo que nadie cuenta:", una cifra que contradice la anterior) y la respuesta completa del gancho en el último 20 %.
+3. **35-50 segundos (cambio del 2-dic; antes: más de 1 minuto):** 100-135 palabras, 7-10 escenas. El validador exige 95-140 para los guiones de John desde el 2026-12-02 (los de 12 o más escenas de la tanda larga del 30-nov al 6-dic siguen con la regla anterior). La prueba de más de 1 minuto (21 videos, 24-nov a 1-dic) no subió seguidores (1,1-1,7 por cada 1.000 vistas, igual que los cortos) y casi nadie los terminó (3-6 % vs. 27-34 % en los de 30-34 s); Creator Rewards, la razón para pasar del minuto, exige 10.000 seguidores. Un dato nuevo cada 3-4 s y un giro a la mitad; la respuesta del gancho antes del cierre. Las rivalidades que sostienen la atención pueden llegar a 60 s.
 4. **Cierre: pedir la próxima marca** en los videos de dueños ("¿De qué marca quieres saber el dueño?"), máx. 15 palabras y una sola llamada; en los demás, pregunta con bando. Cuando alguien pida una marca en los comentarios, se anota en `temas/pedidos.json` (`marca`, `fecha`, `comentario`, `video`) y ese video arranca diciendo que la pidieron ("Me preguntaron quién es el dueño de…"). Solo si el pedido es real.
 5. **Rivalidades y venganzas de marcas colombianas, mínimo 1 de cada 3 videos:** quién le quitó el mercado a quién, quién se burló y perdió. El de Lamborghini sacó 286 seguidores de 5.500 vistas (5,2 %), contra el 0,19 % del Éxito. Ideas para investigar (verificar antes): Postobón contra Coca-Cola, Bavaria y la chicha, Rappi contra los domicilios de siempre.
 6. **Títulos que la gente busca:** el texto en pantalla (portada o título del gancho) y la primera línea del `caption` usan la frase de búsqueda: "¿Quién es el dueño de X?", "¿De dónde es X?". Búsquedas que ya llegan: "tiendas d1 quiebra", "por qué dicen que Bancolombia quita la plata".
 
 - **Sin cara por ahora:** John no sale en cámara. La tarjeta final usa `public/marca/john.jpg` (primer plano de cara y hombros, cuadrada, ≥1080 px).
-- **Métrica para decidir** (revisar cada semana en TikTok Studio): seguidores por cada 1.000 vistas (base 2,6) y % promedio visto (base 24-48 %), por encima de las vistas.
+- **Métrica para decidir** (revisar cada semana en TikTok Studio): seguidores por cada 1.000 vistas (base 2,6; semana 25-nov a 1-dic: 0,8) y % promedio visto (base 24-48 %), por encima de las vistas. Desde el 2-dic también: personas que entran al canal de WhatsApp.
+
+### Decisiones del 2-dic (comunidad y primer producto)
+Semana 25-nov a 1-dic: 885.500 vistas pero **0 espectadores que volvieron** (445.900 nuevos de 445.900) y 99 % de For You: hay alcance, no comunidad. Lo que más piden los comentarios es saber qué marcas siguen siendo colombianas ("pensé que era colombiano, ya no compro ahí").
+- **Comunidad:** un canal de WhatsApp. El caption termina invitando al canal (no la voz: la voz sigue con una sola llamada).
+- **Primer producto (15 días):** el "Mapa de los dueños": marcas que usa el colombiano, quién es el dueño y cuáles siguen siendo colombianas, con alternativas por categoría. Gratis: el buscador ¿De quién es Colombia? y el regalo "20 marcas que crees que son colombianas y no lo son".
+- **Instagram:** los videos se suben también a la cuenta personal de John (johnjrodriguez09), con nombre y bio del nicho.
+- **Publicación:** tres por día, separados al menos 3 horas (el 1-dic salieron tres en el mismo minuto y se comieron entre sí). Los seguidores están más activos entre 6 y 7 p. m.
 
 ## Cómo elegir un tema
 
@@ -47,7 +54,7 @@ Un buen tema tiene: una **decisión concreta** de una persona o empresa real, un
 ## Estructura y longitud
 
 - Escenas en orden: gancho → contexto → decisión → consecuencia → aprendizaje → cierre (puede haber 2 escenas del mismo bloque seguidas).
-- **80 a 100 palabras** de narración (≈35-40 s) para Sebastián; el validador avisa desde 106. **John: 185-205 palabras (más de 1:00)**, ver lineamientos arriba. **Tope duro: 1:30 con la tarjeta final** → máximo 210 palabras.
+- **80 a 100 palabras** de narración (≈35-40 s) para Sebastián; el validador avisa desde 106. **John: 100-135 palabras (35-50 s)**, ver lineamientos arriba. **Tope duro: 1:30 con la tarjeta final** → máximo 210 palabras.
 - **Narración dinámica:** frases cortas (idealmente ≤12 palabras), un dato concreto por escena (cifra, fecha, nombre), nada de relleno. Cada frase debe aportar información nueva para que la gente siga pendiente.
 - **Gancho:** la primera frase tiene máximo 10 palabras, con un número o un contraste concreto, y deja una pregunta abierta. Nada de arrancar con contexto ("Una empresa peruana acaba de..."). Ej.: "Vendió 45% más. Y la bolsa lo castigó."
 - **Título del gancho:** sale arriba de la foto en el arranque, debajo del logo: 2-5 palabras, idealmente con el número ("De $140 a $9", "1.000 tiendas por $53M"). Obligatorio.

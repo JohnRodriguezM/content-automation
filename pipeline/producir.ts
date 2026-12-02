@@ -319,7 +319,9 @@ async function main() {
   if (doc) console.log(`  tarjeta final: ${usuario ? usuario + (perfil ? " con foto" : " sin foto (botón Seguir animado)") : "no"}`);
   const total = timing.duracion + (usuario ? COLA_TARJETA : 0.6); // mismo cálculo que src/Root.tsx
   if (total > 90) console.log(`  ⚠ dura ${total.toFixed(1)} s con la tarjeta final: pasa de 1:30`);
-  if (guion.narrador === "john" && guion.id >= "2026-11-30" && total < 61) console.log(`  ⚠ dura ${total.toFixed(1)} s: John publica videos de más de 1:00 (alarga el guion)`);
+  const tandaLarga = guion.narrador === "john" && guion.id >= "2026-11-30" && guion.escenas.length >= 12;
+  if (tandaLarga && total < 61) console.log(`  ⚠ dura ${total.toFixed(1)} s: la tanda larga de John pasa de 1:00 (alarga el guion)`);
+  if (!tandaLarga && guion.narrador === "john" && guion.id >= "2026-12-02" && total > 55) console.log(`  ⚠ dura ${total.toFixed(1)} s: desde el 2-dic John publica de 35 a 50 s (recorta el guion)`);
   const comp = ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
   await render({ guion, timing, audio, musica, efectos, perfil, usuario }, video, comp);
   await normalizarVolumen(video);
