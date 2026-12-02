@@ -1,0 +1,28 @@
+name: Diagnóstico subida IG (temporal)
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    env:
+      T: ${{ secrets.META_TOKEN }}
+      IG: "17841400545777008"
+      V: v24.0
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - run: |
+          f=$(rclone lsf drive:ig-john/1-marcas-colombia/ --include "001-*.mp4" | head -1)
+          rclone copyto "drive:ig-john/1-marcas-colombia/$f" v.mp4
+          ls -l v.mp4; ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,bit_rate:format=duration,size,bit_rate -of compact v.mp4 || true
+          size=$(stat -c %s v.mp4)
+          echo "== contenedor (query params)"
+          c=$(curl -sS -X POST "https://graph.facebook.com/$V/$IG/media?media_type=REELS&upload_type=resumable" -H "Authorization: OAuth $T")
+          echo "$c" | jq -c '{id, uri, error: .error.message}'
+          id=$(echo "$c" | jq -r .id); uri=$(echo "$c" | jq -r '.uri // empty')
+          echo "== subida curl --data-binary ($size bytes)"
+          curl -sS -X POST "${uri:-https://rupload.facebook.com/ig-api-upload/$V/$id}" -H "Authorization: OAuth $T" -H "offset: 0" -H "file_size: $size" --data-binary @v.mp4; echo
+          echo "== estado"
+          curl -sS -G "https://graph.facebook.com/$V/$id" --data-urlencode "fields=status_code,status,video_status" -H "Authorization: OAuth $T" | jq -c .
