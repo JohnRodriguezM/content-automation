@@ -1,10 +1,13 @@
 name: Diagnóstico IG (temporal)
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   d:
     runs-on: ubuntu-latest
     env:
       META_TOKEN: ${{ secrets.META_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
@@ -13,6 +16,17 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null 2>&1
-      - run: rclone copyto "drive:ig-john/1-marcas-colombia/$(rclone lsf drive:ig-john/1-marcas-colombia/ --include '001-*.mp4' | head -1)" v.mp4 && ls -l v.mp4
+      - run: (curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null 2>&1) & sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; wait
+      - run: |
+          rclone copyto "drive:ig-john/1-marcas-colombia/$(rclone lsf drive:ig-john/1-marcas-colombia/ --include '001-*.mp4' | head -1)" v.mp4
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate:format=duration,bit_rate -of compact v.mp4
+          for s in 20 38 45; do ffmpeg -v error -y -i v.mp4 -t $s -c copy -movflags +faststart c$s.mp4; done; ls -l *.mp4
+      - name: Copias temporales públicas (release de prueba)
+        run: |
+          gh release create tmp-ig-diag --prerelease --title "temporal" --notes "Diagnóstico IG, se borra" c20.mp4 v.mp4 >/dev/null
+          u20=$(curl -sI "https://github.com/${{ github.repository }}/releases/download/tmp-ig-diag/c20.mp4" | awk 'tolower($1)=="location:"{print $2}' | tr -d '\r')
+          uv=$(curl -sI "https://github.com/${{ github.repository }}/releases/download/tmp-ig-diag/v.mp4" | awk 'tolower($1)=="location:"{print $2}' | tr -d '\r')
+          echo "URLS={\"release-redir-20s\":\"https://github.com/${{ github.repository }}/releases/download/tmp-ig-diag/c20.mp4\",\"release-final-20s\":\"$u20\",\"release-final-61s\":\"$uv\"}" >> $GITHUB_ENV
       - run: node scripts/diag-ig.mjs
+      - if: always()
+        run: gh release delete tmp-ig-diag --yes --cleanup-tag || true
