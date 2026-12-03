@@ -2,18 +2,18 @@ import "@fontsource/oswald/700.css";
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import type { VideoProps } from "./schema";
+import { AMARILLO, ROJO, TINTA, usarMarca } from "./colores";
 
 /**
  * Portada de la serie (1080×1920, un cuadro). Instagram y TikTok muestran el perfil recortado a 3:4
  * (franja central de 1080×1440, de y=240 a y=1680): todo el texto vive dentro de esa franja.
  */
 
-const ROJO = "#E5372B";
-const AMARILLO = "#FFD43B";
 const GRUESA = "Oswald, sans-serif";
 const src = (s: string) => (s.startsWith("http") ? s : staticFile(s));
 
 export const Portada: React.FC<VideoProps> = ({ guion }) => {
+  usarMarca(guion.marca);
   const p = guion.portada ?? {};
   const [e, i] = (p.foto ?? "1.1").split(".").map((n) => Number(n) - 1);
   const img = guion.escenas[e]?.imagenes[i] ?? guion.escenas[0].imagenes[0];
@@ -38,7 +38,7 @@ export const Portada: React.FC<VideoProps> = ({ guion }) => {
           </div>
         ) : <div />}
         {p.serie && (
-          <div style={{ background: AMARILLO, color: "#0a111c", fontFamily: GRUESA, fontWeight: 700, fontSize: 52, letterSpacing: 1, textTransform: "uppercase", padding: "6px 22px" }}>
+          <div style={{ background: AMARILLO, color: TINTA, fontFamily: GRUESA, fontWeight: 700, fontSize: 52, letterSpacing: 1, textTransform: "uppercase", padding: "6px 22px" }}>
             {p.serie}
           </div>
         )}

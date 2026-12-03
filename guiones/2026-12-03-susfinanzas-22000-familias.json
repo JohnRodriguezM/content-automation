@@ -1,0 +1,362 @@
+{
+  "id": "2026-12-03-susfinanzas-22000-familias",
+  "pilar": "negocios",
+  "narrador": "john",
+  "logo": {
+    "busqueda": "Logo Susfinanzas",
+    "url": "https://susfinanzas.info/img/Logo-Susfinanzas-Principal-Blanco%20(3).webp",
+    "credito": "Logo: Susfinanzas",
+    "licencia": "Uso solo para muestra al cliente",
+    "pagina": "https://susfinanzas.info/",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "marca": {
+    "primario": "#1F368A",
+    "acento": "#F0C202",
+    "tinta": "#13286B",
+    "cierre": "Estudio gratis de tu extracto",
+    "contacto": "susfinanzas.info"
+  },
+  "portada": {
+    "texto": "Menos años de [[crédito]], mismo banco",
+    "dato": "+22.000 familias",
+    "foto": "1.1",
+    "serie": "Existimos para ayudar"
+  },
+  "tema": "Susfinanzas: más de 14 años ayudando a más de 22.000 familias a reducir el plazo de su crédito de vivienda con la Ley 546 de 1999, sin cambiar de banco",
+  "pregunta_principal": "¿Cuántos años le faltan a tu crédito?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] 22.000 familias le recortaron años a su crédito de vivienda. Sin cambiar de banco.",
+      "destacar": [
+        "22.000",
+        "Sin cambiar de banco"
+      ],
+      "titulo": "Sin cambiar de [[banco]]",
+      "contador": {
+        "valor": "22.000",
+        "etiqueta": "familias"
+      },
+      "orden": "ff",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Torres del Parque Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En Colombia, un crédito de vivienda puede durar 30 años.",
+      "destacar": [
+        "30 años"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 años",
+          "etiqueta": "puede durar un crédito de vivienda",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[thoughtful] Pero una ley de 1999 te da una salida.",
+      "destacar": [
+        "1999"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ley [[546]] de 1999",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Según la Ley 546, puedes abonar a tu crédito cuando quieras, sin multa.",
+      "destacar": [
+        "sin multa"
+      ],
+      "segun": "según la Ley 546 de 1999",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Abonos cuando quieras"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Sin multa"
+            }
+          ]
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y tú eliges si el abono baja la cuota o recorta el plazo.",
+      "destacar": [
+        "recorta el plazo"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Baja la cuota"
+            },
+            {
+              "icono": "reloj",
+              "texto": "O recorta el plazo"
+            }
+          ]
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Torres del Parque Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hace más de 14 años, Susfinanzas se dedica a eso.",
+      "destacar": [
+        "14 años"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+14",
+          "etiqueta": "años en Colombia",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Estudian tu extracto gratis, radican la propuesta ante tu banco y le hacen seguimiento.",
+      "destacar": [
+        "gratis"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Estudio gratis del extracto"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Propuesta ante tu banco"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Seguimiento"
+            }
+          ]
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Cero anticipos: solo cobran si lo logran.",
+      "destacar": [
+        "Cero anticipos"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Honorarios solo al [[éxito]]"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá at night",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Según sus reseñas, una clienta pasó de 30 a 10 años de crédito.",
+      "destacar": [
+        "30",
+        "10 años"
+      ],
+      "segun": "según sus reseñas",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "30",
+            "texto": "años de crédito",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "10",
+            "texto": "años de crédito",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Torres del Parque Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Pide gratis el estudio de tu extracto en Susfinanzas.",
+      "destacar": [
+        "gratis"
+      ],
+      "orden": "f",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Más de 22.000 familias en Colombia han trabajado con Susfinanzas para recortar el plazo de su crédito de vivienda sin cambiar de banco, según la empresa.\n\nLa base es la Ley 546 de 1999: los créditos de vivienda se pueden prepagar total o parcialmente en cualquier momento sin penalidad, y el deudor elige si el abono disminuye la cuota o el plazo.\n\nSusfinanzas estudia el extracto gratis, radica la propuesta ante el banco y hace el seguimiento. No cobra anticipos: sus honorarios son solo al éxito.\n\nFuentes: Susfinanzas (susfinanzas.info), Ley 546 de 1999, art. 17.",
+  "hashtags": [
+    "#Susfinanzas",
+    "#CreditoDeVivienda",
+    "#Ley546",
+    "#FinanzasPersonales",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "+22.000 familias, +14 años en Colombia, estudio gratuito del extracto, radicación y seguimiento, cero anticipos, honorarios al éxito, sin cambiar de banco",
+      "url": "https://susfinanzas.info/"
+    },
+    {
+      "afirmacion": "Reseña: Jineth Arias redujo su crédito hipotecario de 30 a 10 años (testimonio publicado por la empresa)",
+      "url": "https://susfinanzas.info/"
+    },
+    {
+      "afirmacion": "Ley 546 de 1999, art. 17 num. 8: prepago total o parcial en cualquier momento sin penalidad; el deudor elige si el abono disminuye la cuota o el plazo",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_0546_1999.htm"
+    },
+    {
+      "afirmacion": "Ley 546 de 1999, art. 17 num. 3: plazo máximo fijado por el Gobierno, no inferior a 30 años",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_0546_1999.htm"
+    }
+  ]
+}

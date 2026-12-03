@@ -1,0 +1,330 @@
+{
+  "id": "2026-12-03-susfinanzas-credito-uvr",
+  "pilar": "negocios",
+  "narrador": "john",
+  "logo": {
+    "busqueda": "Logo Susfinanzas",
+    "url": "https://susfinanzas.info/img/Logo-Susfinanzas-Principal-Blanco%20(3).webp",
+    "credito": "Logo: Susfinanzas",
+    "licencia": "Uso solo para muestra al cliente",
+    "pagina": "https://susfinanzas.info/",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "marca": {
+    "primario": "#1F368A",
+    "acento": "#F0C202",
+    "tinta": "#13286B",
+    "cierre": "Estudio gratis de tu extracto",
+    "contacto": "susfinanzas.info"
+  },
+  "portada": {
+    "texto": "Pagas y la deuda [[sube]]",
+    "dato": "Tu crédito en UVR",
+    "foto": "1.1",
+    "serie": "Existimos para ayudar"
+  },
+  "tema": "Por qué en un crédito de vivienda en UVR la deuda en pesos puede subir aunque se pague, y cómo la Ley 546 de 1999 permite abonar sin multa y elegir reducir cuota o plazo",
+  "pregunta_principal": "¿Tu crédito está en UVR?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Pagas tu cuota cada mes. Y aun así, la deuda en pesos puede subir.",
+      "destacar": [
+        "puede subir"
+      ],
+      "titulo": "Pagas y la deuda [[sube]]",
+      "orden": "ff",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pasa con los créditos de vivienda en UVR.",
+      "destacar": [
+        "UVR"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Créditos en [[UVR]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Torres del Parque Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según el Banco de la República, la UVR se mueve con la inflación.",
+      "destacar": [
+        "inflación"
+      ],
+      "segun": "según el Banco de la República",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Certifica: Banco de la República"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Se ajusta con el IPC"
+            }
+          ]
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Bancolombia lo explica con un ejemplo: 100 millones eran 310.231 UVR.",
+      "destacar": [
+        "310.231"
+      ],
+      "segun": "según Bancolombia",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "310.231",
+          "etiqueta": "UVR por un préstamo de $100 millones",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Un día después, esa deuda ya era de 100.024.819 pesos.",
+      "destacar": [
+        "100.024.819"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$100 M",
+            "texto": "el primer día",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$100,02 M",
+            "texto": "un día después",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[sighs] Sin hacer nada, debías casi 25.000 pesos más.",
+      "destacar": [
+        "25.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+$24.819",
+          "etiqueta": "en un solo día",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero la Ley 546 de 1999 te deja abonar a capital cuando quieras, sin multa.",
+      "destacar": [
+        "sin multa"
+      ],
+      "segun": "según la Ley 546 de 1999",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Abonos [[sin multa]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y tú eliges si el abono baja la cuota o recorta el plazo.",
+      "destacar": [
+        "recorta el plazo"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Baja la cuota"
+            },
+            {
+              "icono": "reloj",
+              "texto": "O recorta el plazo"
+            }
+          ]
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Susfinanzas estudia tu extracto gratis y le lleva la propuesta a tu banco.",
+      "destacar": [
+        "gratis"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Estudio gratis del extracto"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Propuesta ante tu banco"
+            }
+          ]
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Pide gratis el estudio de tu extracto en Susfinanzas.",
+      "destacar": [
+        "gratis"
+      ],
+      "orden": "f",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá at night",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "En un crédito de vivienda en UVR, la deuda en pesos puede subir aunque pagues: la UVR la certifica el Banco de la República y se ajusta con la inflación (IPC).\n\nBancolombia lo explica con un ejemplo: un préstamo de $100.000.000 equivalía a 310.231 UVR; cuando la UVR subió al día siguiente, la deuda pasó a $100.024.819.\n\nLa Ley 546 de 1999 permite prepagar el crédito total o parcialmente en cualquier momento sin penalidad, y el deudor elige si el abono reduce la cuota o el plazo. Susfinanzas estudia el extracto gratis y radica la propuesta ante el banco.\n\nFuentes: Banco de la República (glosario UVR), Bancolombia (29 may 2024), Ley 546 de 1999, Susfinanzas.",
+  "hashtags": [
+    "#Susfinanzas",
+    "#UVR",
+    "#CreditoDeVivienda",
+    "#Ley546",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "La UVR la certifica el Banco de la República y refleja el poder adquisitivo con base en la variación del IPC; se usa para calcular el costo de los créditos de vivienda",
+      "url": "https://www.banrep.gov.co/es/glosario/uvr"
+    },
+    {
+      "afirmacion": "Ejemplo: $100.000.000 = 310.231 UVR; al subir la UVR al día siguiente, la deuda pasa a $100.024.819; la UVR se reajusta diariamente con la inflación (29 may 2024)",
+      "url": "https://blog.bancolombia.com/educacion-financiera/recomendaciones-credito-uvr/"
+    },
+    {
+      "afirmacion": "Ley 546 de 1999, art. 17 num. 8: prepago total o parcial sin penalidad; el deudor elige si el abono disminuye la cuota o el plazo",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_0546_1999.htm"
+    },
+    {
+      "afirmacion": "Susfinanzas: estudio gratuito del extracto y radicación de la propuesta ante el banco",
+      "url": "https://susfinanzas.info/"
+    }
+  ]
+}

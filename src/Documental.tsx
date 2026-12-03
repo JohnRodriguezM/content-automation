@@ -15,6 +15,7 @@ import { LUGARES } from "./lugares";
 import { Barras3D, Globo } from "./Tres";
 import { Credito, Textura, norm } from "./Video";
 import { Destello, FiltrosMovimiento, Grade, Salida, barrido, desenfoqueX, velocidad, volumenMusica } from "./Efectos";
+import { AMARILLO, ROJO, TINTA, usarMarca } from "./colores";
 import { COLA_TARJETA, type Escena, type Imagen, type Motion, type Palabra, type VideoProps } from "./schema";
 
 /**
@@ -24,8 +25,6 @@ import { COLA_TARJETA, type Escena, type Imagen, type Motion, type Palabra, type
  */
 
 const W = 1080;
-const ROJO = "#E5372B";
-const AMARILLO = "#FFD43B";
 const PAPEL = "#F3EEE3";
 const GRUESA = "Oswald, sans-serif";
 const MONO = "'IBM Plex Mono', monospace";
@@ -505,6 +504,26 @@ const Persona: React.FC<{ nombre: string; cargo: string }> = ({ nombre, cargo })
   );
 };
 
+/** Tarjeta final de un video para cliente: su logo, una llamada en caja de su color de acento y su contacto. */
+const TarjetaMarca: React.FC<{ logo?: string; cierre?: string; contacto?: string }> = ({ logo, cierre, contacto }) => {
+  const f = useCurrentFrame();
+  const e = salida(f / 10);
+  const e2 = salida((f - 6) / 10);
+  return (
+    <AbsoluteFill style={{ background: ROJO, justifyContent: "center", alignItems: "center", opacity: Math.min(1, f / 6) }}>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 56, padding: "0 70px", textAlign: "center", transform: `scale(${interpolate(e, [0, 1], [0.9, 1])})` }}>
+        {logo && <Img src={src(logo)} style={{ maxWidth: 680, maxHeight: 320, objectFit: "contain" }} />}
+        {cierre && (
+          <div style={{ background: AMARILLO, color: TINTA, fontFamily: GRUESA, fontWeight: 700, fontSize: 70, lineHeight: 1.08, textTransform: "uppercase", padding: "18px 44px 22px", borderRadius: 60, opacity: e2, transform: `translateY(${interpolate(e2, [0, 1], [30, 0])}px)` }}>
+            {cierre}
+          </div>
+        )}
+        {contacto && <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 42, color: "#fff", opacity: e2 }}>{contacto}</div>}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 /** Tarjeta final: foto y @ del narrador para que lo sigan. */
 /** Tarjeta final de "sígueme". Con foto del narrador: foto + @. Sin foto: botón "Seguir" que se toca y pasa a "Siguiendo". */
 const TarjetaFinal: React.FC<{ foto: string | null; usuario: string; efectos?: boolean }> = ({ foto, usuario, efectos }) => {
@@ -723,6 +742,7 @@ const Subs: React.FC<{ palabras: Palabra[]; destacar: Set<string>; desde: number
 /* ───────────────────────────── Video ───────────────────────────── */
 
 export const DocumentalVideo: React.FC<VideoProps> = ({ guion, timing, audio, musica, efectos, perfil, usuario }) => {
+  usarMarca(guion.marca); // videos para clientes: sus colores en vez de los del canal
   const { fps, durationInFrames } = useVideoConfig();
   const destacar = React.useMemo(
     // "19 de noviembre" → "19", "noviembre": sin artículos ni preposiciones, que si no salen grandes en todo el video
@@ -771,7 +791,7 @@ export const DocumentalVideo: React.FC<VideoProps> = ({ guion, timing, audio, mu
       <Subs palabras={timing.palabras} destacar={destacar} desde={tituloHasta} />
       {cola > 0 && (
         <Sequence from={durationInFrames - cola}>
-          <TarjetaFinal foto={perfil ?? null} usuario={usuario!} efectos={efectos} />
+          {guion.marca ? <TarjetaMarca logo={logo} cierre={guion.marca.cierre} contacto={guion.marca.contacto} /> : <TarjetaFinal foto={perfil ?? null} usuario={usuario!} efectos={efectos} />}
           <Sfx n="swish" v={0.3} on={efectos} />
         </Sequence>
       )}

@@ -15,11 +15,10 @@ import { geoInterpolate } from "d3-geo";
 import mundo from "world-atlas/countries-110m.json";
 import { LUGARES } from "./lugares";
 import TIERRA from "./puntos-tierra.json";
+import { AMARILLO, ROJO } from "./colores";
 
 const W = 1080;
 const H = 1920;
-const AMARILLO = "#FFD43B";
-const ROJO = "#E5372B";
 const GRUESA = "Oswald, sans-serif";
 const MONO = "'IBM Plex Mono', monospace";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -241,7 +240,7 @@ const textoSprite = (texto: string, color: string, fuente: string, ancho = 1024,
 };
 
 type ItemBarra = { texto: string; valor: number; etiqueta: string };
-const COLORES = [AMARILLO, "#5b8def", "#e5372b", "#9aa3ad"];
+const colores = () => [AMARILLO, "#5b8def", "#e5372b", "#9aa3ad"]; // se lee al pintar: AMARILLO cambia con la marca
 
 const EscenaBarras: React.FC<{ items: ItemBarra[]; dur: number }> = ({ items, dur }) => {
   const f = useCurrentFrame();
@@ -273,7 +272,7 @@ const EscenaBarras: React.FC<{ items: ItemBarra[]; dur: number }> = ({ items, du
           <group key={i} position={[x, 0, 0]}>
             <mesh position={[0, alto / 2, 0]}>
               <boxGeometry args={[0.72, alto, 0.72]} />
-              <meshStandardMaterial color={COLORES[i % COLORES.length]} roughness={0.45} metalness={0.1} />
+              <meshStandardMaterial color={colores()[i % colores().length]} roughness={0.45} metalness={0.1} />
             </mesh>
             <sprite material={mats[i].valor} position={[0, alto + 0.32, 0]} scale={[1.6 * crece + 0.001, 0.4 * crece + 0.001, 1]} />
             <sprite material={mats[i].nombre} position={[0, -0.36, 0.5]} scale={[1.7, 0.425, 1]} />

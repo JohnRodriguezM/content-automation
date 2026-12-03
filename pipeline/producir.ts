@@ -319,8 +319,9 @@ async function main() {
   // Tarjeta final de "sígueme" (solo estilo documental): foto en public/marca/<narrador>.jpg + su @
   const PERFILES: Record<string, string> = { john: "@johnjrodriguez_" };
   const fotoPerfil = `marca/${guion.narrador}.jpg`;
-  const usuario = doc ? PERFILES[guion.narrador ?? ""] ?? null : null;
-  const perfil = usuario && (await existe(path.join(PUBLIC, fotoPerfil))) ? fotoPerfil : null;
+  // Video para un cliente (`marca`): su tarjeta final, no la del narrador
+  const usuario = doc ? (guion.marca ? guion.marca.contacto ?? guion.marca.cierre ?? "marca" : PERFILES[guion.narrador ?? ""] ?? null) : null;
+  const perfil = !guion.marca && usuario && (await existe(path.join(PUBLIC, fotoPerfil))) ? fotoPerfil : null;
   if (doc) console.log(`  tarjeta final: ${usuario ? usuario + (perfil ? " con foto" : " sin foto (botón Seguir animado)") : "no"}`);
   const total = timing.duracion + (usuario ? COLA_TARJETA : 0.6); // mismo cálculo que src/Root.tsx
   if (total > 90) console.log(`  ⚠ dura ${total.toFixed(1)} s con la tarjeta final: pasa de 1:30`);

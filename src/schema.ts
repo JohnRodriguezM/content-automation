@@ -102,6 +102,15 @@ export const guionSchema = z.object({
   // Logo de la empresa protagonista: sale en la portada (primer segundo y medio). Mejor fijarlo con `url`
   // (Special:FilePath del archivo de Commons, SVG o PNG) para no traer el logo equivocado.
   logo: imagenSchema.optional(),
+  // Videos para clientes: sus colores (primario reemplaza el rojo, acento el amarillo, tinta = texto sobre el acento)
+  // y una tarjeta final con su logo, una llamada (`cierre`) y su contacto, en vez de la del narrador.
+  marca: z.object({
+    primario: z.string().regex(/^#[0-9a-fA-F]{6}$/),
+    acento: z.string().regex(/^#[0-9a-fA-F]{6}$/),
+    tinta: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
+    cierre: z.string().max(40).optional(),
+    contacto: z.string().max(40).optional(),
+  }).optional(),
   // Portada (JPG para la cuadrícula del perfil). Por defecto: título del gancho sobre la primera foto.
   // texto admite [[palabra]] resaltada; foto = "escena.imagen" (ej. "1.1"); dato = franja roja debajo.
   portada: z.object({
