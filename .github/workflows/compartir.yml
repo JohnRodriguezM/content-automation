@@ -1,0 +1,43 @@
+name: Copia liviana para compartir
+
+# Hace copias de menos de 9 MB de videos que están en Drive (para mandarlos por chat o WhatsApp sin el original de 20 MB).
+# Quedan en Drive, en compartir/<nombre>-liviano.mp4.
+on:
+  workflow_dispatch:
+    inputs:
+      archivos:
+        description: "Rutas en Drive separadas por espacio (ej. 2026-12-03/2026-12-03-x-john-documental.mp4)"
+        required: true
+
+jobs:
+  compartir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+      ARCHIVOS: ${{ inputs.archivos }}
+    steps:
+      - name: Instalar rclone y ffmpeg
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
+
+      - name: Comprimir
+        run: |
+          mkdir -p in out
+          for r in $ARCHIVOS; do
+            n=$(basename "$r" .mp4)
+            rclone copyto "drive:$r" "in/$n.mp4"
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "in/$n.mp4")
+            # Cabe en ~8,5 MB: el video toma lo que deja el audio (128 kb/s)
+            vb=$(python3 -c "print(int((8.5*8*1024*1024/float('$d') - 128000)/1000))")
+            ffmpeg -y -v error -i "in/$n.mp4" -c:v libx264 -preset medium -b:v ${vb}k -maxrate ${vb}k -bufsize $((vb*2))k \
+              -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "out/$n-liviano.mp4"
+            ls -la "out/$n-liviano.mp4"
+          done
+
+      - name: Subir a Drive
+        run: rclone copy out/ "drive:compartir/" -v
