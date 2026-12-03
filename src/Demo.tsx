@@ -19,7 +19,7 @@ export type DemoProps = {
 };
 
 const CIERRES = {
-  planes: { pregunta: "¿Hacemos el de", linea: "Videos con guion, voz y edición que se publican solos en tu Instagram y tu Facebook." },
+  planes: { pregunta: "¿Hacemos el de", linea: "Videos con guion, voz y edición, listos para tu Instagram, tu Facebook y tu TikTok." },
   historia: { pregunta: "¿Contamos la de", linea: "Un video documental sobre tu marca, en TikTok, Instagram y Facebook." },
 };
 
