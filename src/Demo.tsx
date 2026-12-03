@@ -15,7 +15,7 @@ export type DemoProps = {
   ciudad?: string;
   muestra: string; // ruta dentro de public/ (p. ej. "demo/muestra.mp4")
   inicio?: number; // segundo del video del canal donde empieza el pedazo
-  oferta?: "planes" | "historia"; // planes: negocios (videos que se publican solos); historia: marcas (video documental)
+  oferta?: "planes" | "historia"; // planes: negocios (videos entregados en Drive); historia: marcas (video documental)
 };
 
 const CIERRES = {
