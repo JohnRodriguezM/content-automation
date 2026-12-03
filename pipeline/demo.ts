@@ -31,8 +31,9 @@ function negocios(texto: string): Omit<DemoProps, "muestra" | "inicio">[] {
       const [negocio, categoria, ciudad, oferta] = l.split("|").map((x) => x.trim());
       return {
         negocio,
-        categoria: categoria || undefined,
-        ciudad: ciudad || undefined,
+        // Cadena vacía y no undefined: Remotion completa los campos que faltan con los defaultProps de Root.tsx
+        categoria: categoria || "",
+        ciudad: ciudad || "",
         oferta: oferta?.toLowerCase().startsWith("hist") || oferta?.toLowerCase().startsWith("marca") ? ("historia" as const) : ("planes" as const),
       };
     })
