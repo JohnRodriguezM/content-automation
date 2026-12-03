@@ -6,6 +6,7 @@ import { MixtoVideo } from "./Mixto";
 import { TableroVideo } from "./Tablero";
 import { DocumentalVideo } from "./Documental";
 import { Portada } from "./Portada";
+import { Demo, DURACION_DEMO, FPS_DEMO, type DemoProps } from "./Demo";
 import { COLA_TARJETA, guionSchema, type VideoProps } from "./schema";
 import ejemplo from "../guiones/2026-11-05-kodak-camara-digital.json";
 import { estimarTiming } from "./timing";
@@ -36,6 +37,16 @@ const Root: React.FC = () => {
       <Composition id="Tablero" component={TableroVideo} {...comun} />
       {/* Documental premium: mapas, recortes de prensa, cifras y fotos de archivo con sonido */}
       <Composition id="Documental" component={DocumentalVideo} {...comun} />
+      {/* Clip de 10 s para escribirle a un negocio: su nombre + un pedazo real del canal + cierre */}
+      <Composition
+        id="Demo"
+        component={Demo}
+        width={1080}
+        height={1920}
+        fps={FPS_DEMO}
+        durationInFrames={DURACION_DEMO}
+        defaultProps={{ negocio: "Panadería La Espiga", categoria: "Panadería", ciudad: "Bogotá", muestra: "demo/muestra.mp4", inicio: 0 } satisfies DemoProps}
+      />
       {/* Portada para la cuadrícula del perfil (un cuadro, se exporta como JPG) */}
       <Composition id="Portada" component={Portada} {...comun} durationInFrames={1} calculateMetadata={undefined} />
     </>

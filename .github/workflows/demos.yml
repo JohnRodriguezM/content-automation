@@ -1,0 +1,57 @@
+name: Clips de muestra para negocios
+
+# Clips de 10 s (src/Demo.tsx) con el nombre de cada negocio y un pedazo real del canal, para mandarles por
+# WhatsApp, Instagram, LinkedIn o correo. Quedan en Drive, en demos/AAAA-MM-DD/, y 3 días como artefacto.
+on:
+  workflow_dispatch:
+    inputs:
+      negocios:
+        description: "Un negocio por línea o separados por ';': Nombre | Categoría | Ciudad"
+        required: true
+      muestra:
+        description: "Video del canal en Drive (ruta dentro de la carpeta del canal)"
+        required: false
+        default: "2026-12-02/2026-12-02-d1-santo-domingo-john-documental.mp4"
+      inicio:
+        description: "Segundo del video del canal donde empieza el pedazo de 6 s"
+        required: false
+        default: "0"
+
+jobs:
+  demos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+      DEMOS: ${{ inputs.negocios }}
+      MUESTRA_DRIVE: ${{ inputs.muestra }}
+      INICIO: ${{ inputs.inicio }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+
+      - name: Instalar rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+
+      - name: Traer el video de muestra
+        run: |
+          mkdir -p public/demo
+          rclone copyto "drive:$MUESTRA_DRIVE" public/demo/muestra.mp4
+          ls -la public/demo
+
+      - name: Hacer los clips
+        run: npx tsx pipeline/demo.ts
+
+      - name: Subir a Drive
+        run: rclone copy out/demos/ "drive:demos/$(TZ=America/Bogota date +%F)/" --include "*.mp4" -v
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: demos
+          path: out/demos/*.mp4
+          retention-days: 3
