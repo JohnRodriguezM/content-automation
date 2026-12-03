@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       negocios:
-        description: "Un negocio por línea o separados por ';': Nombre | Categoría | Ciudad"
+        description: "Un negocio por línea o separados por ';': Nombre | Categoría | Ciudad | planes o historia"
         required: true
       muestra:
         description: "Video del canal en Drive (ruta dentro de la carpeta del canal)"

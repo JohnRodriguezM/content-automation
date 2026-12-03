@@ -2,7 +2,8 @@
  * Clips de muestra de 10 s para escribirle a negocios (src/Demo.tsx).
  *
  * Entrada (variable DEMOS o primer argumento): un negocio por línea o separados por ";",
- * cada uno "Nombre | Categoría | Ciudad" (categoría y ciudad son opcionales).
+ * cada uno "Nombre | Categoría | Ciudad | Oferta" (todo opcional menos el nombre). Oferta: "planes" (negocios, por
+ * defecto) o "historia" (marcas: cierra con el video documental de la marca).
  * MUESTRA: ruta dentro de public/ del video del canal (por defecto demo/muestra.mp4).
  * INICIO: segundo del video del canal donde empieza el pedazo (por defecto 0).
  * Salida: out/demos/<nombre-en-minusculas>.mp4
@@ -27,8 +28,13 @@ function negocios(texto: string): Omit<DemoProps, "muestra" | "inicio">[] {
     .map((l) => l.trim())
     .filter(Boolean)
     .map((l) => {
-      const [negocio, categoria, ciudad] = l.split("|").map((x) => x.trim());
-      return { negocio, categoria: categoria || undefined, ciudad: ciudad || undefined };
+      const [negocio, categoria, ciudad, oferta] = l.split("|").map((x) => x.trim());
+      return {
+        negocio,
+        categoria: categoria || undefined,
+        ciudad: ciudad || undefined,
+        oferta: oferta?.toLowerCase().startsWith("hist") || oferta?.toLowerCase().startsWith("marca") ? ("historia" as const) : ("planes" as const),
+      };
     })
     .filter((n) => n.negocio);
 }

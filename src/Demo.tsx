@@ -15,6 +15,12 @@ export type DemoProps = {
   ciudad?: string;
   muestra: string; // ruta dentro de public/ (p. ej. "demo/muestra.mp4")
   inicio?: number; // segundo del video del canal donde empieza el pedazo
+  oferta?: "planes" | "historia"; // planes: negocios (videos que se publican solos); historia: marcas (video documental)
+};
+
+const CIERRES = {
+  planes: { pregunta: "¿Hacemos el de", linea: "Videos con guion, voz y edición que se publican solos en tu Instagram y tu Facebook." },
+  historia: { pregunta: "¿Contamos la de", linea: "Un video documental sobre tu marca, en TikTok, Instagram y Facebook." },
 };
 
 const ROJO = "#E5372B";
@@ -99,18 +105,18 @@ const Muestra: React.FC<DemoProps> = ({ muestra, inicio = 0 }) => {
   );
 };
 
-const Cierre: React.FC<DemoProps> = ({ negocio }) => (
+const Cierre: React.FC<DemoProps> = ({ negocio, oferta = "planes" }) => (
   <AbsoluteFill>
     <Fondo />
     <AbsoluteFill style={{ justifyContent: "center", padding: "0 80px", gap: 30 }}>
       <Entra desde={0}>
-        <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: 132, lineHeight: 1.02, color: "#fff", textTransform: "uppercase", letterSpacing: -1 }}>¿Hacemos el de</div>
+        <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: CIERRES[oferta].pregunta.length > 14 ? 116 : 132, lineHeight: 1.02, color: "#fff", textTransform: "uppercase", letterSpacing: -1, whiteSpace: "nowrap" }}>{CIERRES[oferta].pregunta}</div>
       </Entra>
       <Entra desde={4}>
         <Caja fondo={AMARILLO} color={FONDO} tam={tamNombre(negocio)}>{negocio}?</Caja>
       </Entra>
       <Entra desde={10} style={{ marginTop: 30 }}>
-        <div style={{ fontFamily: TEXTO, fontWeight: 400, fontSize: 44, lineHeight: 1.3, color: "#c9d4e3" }}>Videos con guion, voz y edición que se publican solos en tu Instagram y tu Facebook.</div>
+        <div style={{ fontFamily: TEXTO, fontWeight: 400, fontSize: 44, lineHeight: 1.3, color: "#c9d4e3" }}>{CIERRES[oferta].linea}</div>
       </Entra>
       <Entra desde={14} style={{ marginTop: 40 }}>
         <div style={{ fontFamily: TEXTO, fontWeight: 600, fontSize: 36, color: "#9fb0c8" }}>John · Marcas de Colombia</div>
@@ -123,7 +129,7 @@ export const Demo: React.FC<DemoProps> = (props) => (
   <AbsoluteFill style={{ background: FONDO }}>
     <Sequence durationInFrames={INTRO}>
       <Intro {...props} />
-      <Audio src={staticFile("sonidos/musica-tension.mp3")} volume={(f) => interpolate(f, [0, 10, INTRO - 10, INTRO], [0, 0.35, 0.35, 0], { extrapolateRight: "clamp" })} />
+      <Audio src={staticFile("sonidos/musica-tension.mp3")} startFrom={600} volume={(f) => interpolate(f, [0, 6, INTRO - 10, INTRO], [0, 1, 1, 0], { extrapolateRight: "clamp" })} />
     </Sequence>
     <Sequence from={INTRO - 6} durationInFrames={20}>
       <Audio src={staticFile("sonidos/whoosh.mp3")} volume={0.6} />
@@ -133,7 +139,8 @@ export const Demo: React.FC<DemoProps> = (props) => (
     </Sequence>
     <Sequence from={INTRO + MUESTRA} durationInFrames={CIERRE}>
       <Cierre {...props} />
-      <Audio src={staticFile("sonidos/ping.mp3")} volume={0.5} />
+      <Audio src={staticFile("sonidos/ping.mp3")} volume={0.7} />
+      <Audio src={staticFile("sonidos/musica-tension.mp3")} startFrom={660} volume={(f) => interpolate(f, [0, 6, CIERRE - 8, CIERRE], [0, 0.9, 0.9, 0], { extrapolateRight: "clamp" })} />
     </Sequence>
   </AbsoluteFill>
 );
