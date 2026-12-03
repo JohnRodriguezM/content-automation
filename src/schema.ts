@@ -108,6 +108,7 @@ export const guionSchema = z.object({
     primario: z.string().regex(/^#[0-9a-fA-F]{6}$/),
     acento: z.string().regex(/^#[0-9a-fA-F]{6}$/),
     tinta: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
+    fondoLogo: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(), // por defecto, el primario (logos blancos)
     cierre: z.string().max(40).optional(),
     contacto: z.string().max(40).optional(),
   }).optional(),

@@ -15,7 +15,7 @@ import { LUGARES } from "./lugares";
 import { Barras3D, Globo } from "./Tres";
 import { Credito, Textura, norm } from "./Video";
 import { Destello, FiltrosMovimiento, Grade, Salida, barrido, desenfoqueX, velocidad, volumenMusica } from "./Efectos";
-import { AMARILLO, ROJO, TINTA, usarMarca } from "./colores";
+import { AMARILLO, FONDO_LOGO, ROJO, TINTA, usarMarca } from "./colores";
 import { COLA_TARJETA, type Escena, type Imagen, type Motion, type Palabra, type VideoProps } from "./schema";
 
 /**
@@ -446,7 +446,7 @@ const Contador: React.FC<{ valor: string; etiqueta?: string; logo?: string; dur:
     <div style={{ position: "absolute", top: 300, left: 110, right: 110, opacity: o }}>
       <div style={{ display: "flex", alignItems: "center", gap: 22, background: "rgba(10,11,14,0.92)", borderRadius: 16, padding: "14px 26px 14px 14px" }}>
         {logo ? (
-          <div style={{ background: "#fff", borderRadius: 12, width: 92, height: 92, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+          <div style={{ background: FONDO_LOGO, borderRadius: 12, width: 92, height: 92, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
             <Img src={src(logo)} style={{ maxWidth: 78, maxHeight: 78, objectFit: "contain" }} />
           </div>
         ) : (
@@ -607,7 +607,7 @@ const Logo: React.FC<{ archivo: string; dur: number }> = ({ archivo, dur }) => {
   const o = interpolate(f, [dur - 8, dur], [1, 0], clamp);
   return (
     <div style={{ position: "absolute", top: 110, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: o }}>
-      <div style={{ background: "#fff", borderRadius: 22, padding: "16px 30px", boxShadow: "0 10px 36px rgba(0,0,0,0.45)" }}>
+      <div style={{ background: FONDO_LOGO, borderRadius: 22, padding: "16px 30px", boxShadow: "0 10px 36px rgba(0,0,0,0.45)" }}>
         <Img src={src(archivo)} style={{ maxHeight: 120, maxWidth: 520, objectFit: "contain", display: "block" }} />
       </div>
     </div>
