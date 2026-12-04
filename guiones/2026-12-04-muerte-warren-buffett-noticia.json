@@ -1,0 +1,311 @@
+{
+  "id": "2026-12-04-muerte-warren-buffett-noticia",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién se queda la fortuna de [[Buffett]]?",
+    "dato": "158.800 millones de dólares",
+    "foto": "1.1"
+  },
+  "tema": "Murió Warren Buffett a los 96 años: su fortuna, Berkshire Hathaway, las marcas en las que invirtió y a dónde va su dinero",
+  "pregunta_principal": "¿Tú habrías aguantado 60 años sin vender?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Murió Warren Buffett. Tenía 96 años y, según Bloomberg, 158.800 millones de dólares.",
+      "destacar": [
+        "96 años",
+        "158.800 millones"
+      ],
+      "segun": "según Bloomberg",
+      "titulo": "Murió el [[Oráculo]] de Omaha",
+      "contador": {
+        "valor": "158.800",
+        "etiqueta": "millones de dólares"
+      },
+      "orden": "ff",
+      "imagenes": [
+        {
+          "busqueda": "Omaha skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "money dollar bills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Vivió desde 1958 en la misma casa de Omaha, que le costó 31.500 dólares.",
+      "destacar": [
+        "31.500 dólares"
+      ],
+      "fecha": "1958",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$31.500",
+          "etiqueta": "le costó su casa en 1958",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Omaha skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y se pagaba un salario de 100.000 dólares al año.",
+      "destacar": [
+        "100.000 dólares"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$100.000",
+          "etiqueta": "su salario al año",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "money dollar bills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 1965 tomó el control de Berkshire Hathaway, una textil en decadencia.",
+      "destacar": [
+        "textil en decadencia"
+      ],
+      "fecha": "1965",
+      "orden": "fp",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una textil en [[decadencia]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Kiewit Plaza Omaha",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La convirtió en un conglomerado de un billón de dólares: seguros, trenes y energía.",
+      "destacar": [
+        "un billón de dólares"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Seguros"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Trenes"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Energía"
+            }
+          ]
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "BNSF locomotive",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Kiewit Plaza Omaha",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y compró pedazos de marcas que usas: Coca-Cola, Apple y American Express.",
+      "destacar": [
+        "Coca-Cola",
+        "Apple"
+      ],
+      "orden": "fp",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Coca-Cola"
+            },
+            {
+              "icono": "celular",
+              "texto": "Apple"
+            },
+            {
+              "icono": "documentos",
+              "texto": "American Express"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Coca-Cola truck",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Apple Park",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "American Express Tower",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según El Financiero, 10.000 dólares invertidos con él en 1965 llegaron a casi 450 millones.",
+      "destacar": [
+        "450 millones"
+      ],
+      "segun": "según El Financiero",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "US$10.000",
+            "texto": "en 1965",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "US$450 M",
+            "texto": "en 2025",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "money dollar bills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] ¿Y su fortuna? Prometió donar la mayor parte, y sus acciones irán a fundaciones de sus hijos antes de 2034.",
+      "destacar": [
+        "donar la mayor parte"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2034",
+          "etiqueta": "sus acciones, a fundaciones de sus hijos",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Omaha skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Hoy Berkshire la dirige Greg Abel.",
+      "destacar": [
+        "Greg Abel"
+      ],
+      "orden": "f",
+      "imagenes": [
+        {
+          "busqueda": "Kiewit Plaza Omaha",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú habrías aguantado 60 años sin vender?",
+      "destacar": [
+        "60 años"
+      ],
+      "orden": "f",
+      "imagenes": [
+        {
+          "busqueda": "Coca-Cola",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Warren Buffett murió el 1 de diciembre de 2026, a los 96 años. Nació en Omaha y vivió desde 1958 en la misma casa de esa ciudad, comprada por 31.500 dólares (Infobae). Según el índice de Bloomberg citado por El Financiero, su fortuna era de 158.800 millones de dólares.\n\nEn 1965 tomó el control de Berkshire Hathaway, una textil en decadencia, y la convirtió en un conglomerado valorado en un billón de dólares, con seguros, trenes y energía, y participaciones en Coca-Cola, Apple y American Express. Una inversión de 10.000 dólares en 1965 habría llegado a casi 450 millones en 2025 (El Financiero).\n\nPlaneaba entregar sus acciones restantes antes de 2034 a fundaciones dirigidas por sus hijos (Infobae). Greg Abel es hoy el director ejecutivo de Berkshire.\n\nFuentes: Infobae (1 dic 2026), El Financiero (1 dic 2026).",
+  "hashtags": [
+    "#WarrenBuffett",
+    "#BerkshireHathaway",
+    "#Inversion",
+    "#CocaCola",
+    "#Noticias"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Murió el 1 de diciembre de 2026 a los 96 años; fortuna de 158.800 millones de dólares según Bloomberg; Berkshire valuada en un billón; 10.000 dólares en 1965 = casi 450 millones en 2025; Coca-Cola, Apple y American Express en su cartera; Greg Abel director ejecutivo; seguros, trenes y energía",
+      "url": "https://www.elfinanciero.com.mx/mundo/2026/12/01/muere-warren-buffett-el-oraculo-de-omaha-y-presidente-emerito-de-berkshire-hathaway-a-los-96-anos/"
+    },
+    {
+      "afirmacion": "Casa de Omaha desde 1958 por 31.500 dólares; salario de 100.000 dólares; tomó el control de Berkshire en 1965 cuando era una textil en decadencia; acciones restantes a organizaciones benéficas de sus hijos antes de fines de 2034; liderazgo a Greg Abel",
+      "url": "https://www.infobae.com/estados-unidos/2026/12/01/murio-warren-buffett-uno-de-los-inversores-mas-exitosos-de-la-historia/"
+    }
+  ]
+}

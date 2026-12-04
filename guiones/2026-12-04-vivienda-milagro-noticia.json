@@ -1,0 +1,296 @@
+{
+  "id": "2026-12-04-vivienda-milagro-noticia",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Alcanza la plata del plan [[Milagro]]?",
+    "dato": "58,9 billones para reconstruir",
+    "foto": "1.1"
+  },
+  "tema": "Plan Vivienda Milagro y Fondo Milagro tras el terremoto del 10 de agosto de 2026: costo de la reconstrucción, metas de viviendas, compra de casas, subsidios y retrasos",
+  "pregunta_principal": "¿Crees que las casas llegan antes de fin de año?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] 58,9 billones de pesos. Eso cuesta reconstruir lo que tumbó el terremoto.",
+      "destacar": [
+        "58,9 billones"
+      ],
+      "titulo": "El plan [[Milagro]]",
+      "contador": {
+        "valor": "58,9",
+        "etiqueta": "billones de pesos"
+      },
+      "orden": "ff",
+      "imagenes": [
+        {
+          "busqueda": "Pereira Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Pereira Risaralda cathedral",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El 10 de agosto, un sismo de magnitud 7,4 sacudió el país.",
+      "destacar": [
+        "7,4"
+      ],
+      "fecha": "10 AGO 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7,4",
+          "etiqueta": "magnitud del sismo",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Armenia, Quindio, Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según la UNGRD, más de 120.000 familias quedaron registradas como afectadas.",
+      "destacar": [
+        "120.000 familias"
+      ],
+      "segun": "según la UNGRD",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+120.000",
+          "etiqueta": "familias afectadas",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Quibdó Chocó",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Buenaventura Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El Gobierno respondió con el plan Vivienda Milagro y un fondo propio: el Fondo Milagro.",
+      "destacar": [
+        "Fondo Milagro"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Plan Vivienda [[Milagro]]",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Casa de Nariño Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Su meta: entregar 2.700 viviendas antes de que termine diciembre.",
+      "destacar": [
+        "2.700 viviendas"
+      ],
+      "fecha": "DIC 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2.700",
+          "etiqueta": "viviendas, meta de diciembre",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Casa de ladrillo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y el Ministerio de Vivienda quiere comprar 4.699 casas ya construidas: unos 192 millones por familia.",
+      "destacar": [
+        "4.699 casas",
+        "192 millones"
+      ],
+      "segun": "según el Ministerio de Vivienda",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "4.699 casas"
+            },
+            {
+              "icono": "dinero",
+              "texto": "$1,8 billones"
+            },
+            {
+              "icono": "dinero",
+              "texto": "$192 M por familia"
+            }
+          ]
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Pereira Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Pero el mismo Gobierno admitió en el Senado que la plata no alcanza para todos.",
+      "destacar": [
+        "no alcanza"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La plata no [[alcanza]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "A mediados de noviembre, la UNGRD todavía no había pagado subsidios de arriendo.",
+      "destacar": [
+        "no había pagado"
+      ],
+      "orden": "fp",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$0",
+          "etiqueta": "en arriendos pagados a mitad de noviembre",
+          "icono": "documentos"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Armenia, Quindio, Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y esta semana, en Pereira, anunciaron subsidios de hasta 25 millones para reparar casas.",
+      "destacar": [
+        "25 millones"
+      ],
+      "segun": "según La Patria",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$25 M",
+          "etiqueta": "tope del subsidio para reparar",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Pereira Risaralda cathedral",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Crees que las casas llegan antes de fin de año?",
+      "destacar": [
+        "fin de año"
+      ],
+      "orden": "f",
+      "imagenes": [
+        {
+          "busqueda": "Pereira Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "El terremoto de magnitud 7,4 del 10 de agosto de 2026 dejó más de 120.000 familias registradas como afectadas, según la UNGRD (El Tiempo). El Gobierno respondió con el plan Vivienda Milagro y ordenó crear el Fondo Milagro.\n\nSegún el Plan de Acción Específico para la Recuperación, reconstruir cuesta 58,9 billones de pesos. El Fondo Milagro se fijó la meta de entregar al menos 2.700 viviendas antes de que termine diciembre, y el Ministerio de Vivienda proyecta comprar 4.699 casas ya construidas por 1,8 billones, unos 192 millones por hogar. En el Senado, el Gobierno admitió que el dinero no alcanza para todos, y a mediados de noviembre la UNGRD dijo que aún no se habían pagado subsidios de arriendo (Diario La Libertad, 19 nov 2026).\n\nEl 3 de diciembre, el Fondo Milagro anunció en Pereira subsidios de hasta 25 millones para reparar viviendas (La Patria). Quien resultó afectado debe estar en el Registro Único de Damnificados de su alcaldía.\n\nFuentes: El Tiempo (17 ago 2026), Diario La Libertad (19 nov 2026), La Patria (3 dic 2026).",
+  "hashtags": [
+    "#ViviendaMilagro",
+    "#FondoMilagro",
+    "#Terremoto",
+    "#Vivienda",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Sismo de magnitud 7,4 el 10 de agosto de 2026; más de 120.000 familias afectadas según la UNGRD; anuncio del plan Vivienda Milagro y creación del Fondo Milagro",
+      "url": "https://www.eltiempo.com/amp/politica/gobierno/plan-vivienda-milagro-subsidios-de-arriendo-alivios-en-servicios-publicos-y-otros-anuncios-de-de-la-espriella-tras-el-terremoto-3578953"
+    },
+    {
+      "afirmacion": "Costo de reconstrucción 58,9 billones (Plan de Acción Específico para la Recuperación); meta de 2.700 viviendas en diciembre (gerente del Fondo Milagro); compra de 4.699 casas por 1,8 billones, ~192 millones por hogar (viceministro de Vivienda); el Gobierno admitió que el dinero no alcanza; UNGRD: aún no se han pagado subsidios de arriendo",
+      "url": "https://diariolalibertad.com/2026/11/19/fondo-milagro-se-fija-la-meta-de-entregar-2-700-viviendas-en-diciembre-mientras-minvivienda-proyecta-comprar-4-699-casas-para-damnificados-del-terremoto/"
+    },
+    {
+      "afirmacion": "Subsidios de hasta $25 millones para reparar viviendas en Pereira, anunciados el 3 de diciembre de 2026 por el gerente del Fondo Milagro",
+      "url": "https://www.lapatria.com/eje-cafetero/fondo-milagro-anuncia-subsidios-de-hasta-25-millones-para-viviendas-en-pereira"
+    },
+    {
+      "afirmacion": "Inscripción en el Registro Único de Damnificados (RUD) ante la alcaldía para acceder a las ayudas",
+      "url": "https://www.estrenarvivienda.com/blog/noticias-del-sector/vivienda-milagro-programa-damnificados-subsidios-terremoto-colombia"
+    }
+  ]
+}
