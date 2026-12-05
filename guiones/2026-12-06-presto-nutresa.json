@@ -13,7 +13,7 @@
   "escenas": [
     {
       "bloque": "gancho",
-      "narracion": "[serious] Presto estuvo a días de cerrar. Y se la quedó el dueño de El Corral.",
+      "narracion": "[serious] Presto estaba a días de cerrar. Y la rescató su competencia. ¿Sabes quién?",
       "imagenes": [
         {
           "busqueda": "Hamburger (black bg)",
@@ -29,10 +29,9 @@
         }
       ],
       "destacar": [
-        "el dueño de El Corral"
+        "su competencia"
       ],
-      "titulo": "Presto es de [[Nutresa]]",
-      "orden": "ff"
+      "titulo": "A días de [[cerrar]]"
     },
     {
       "bloque": "contexto",
@@ -53,7 +52,7 @@
     },
     {
       "bloque": "contexto",
-      "narracion": "El liquidador certificó que solo había plata para operar hasta el 31 de octubre.",
+      "narracion": "Solo había plata para operar hasta el 31 de octubre.",
       "imagenes": [
         {
           "busqueda": "Citizen SLD-100NR calculator",
@@ -72,12 +71,49 @@
           "etiqueta": "hasta ahí alcanzaba la plata de Presto",
           "icono": "dinero"
         }
-      ],
-      "orden": "fp"
+      ]
     },
     {
       "bloque": "decision",
-      "narracion": "[pause] Nutresa ofreció quedarse con los locales, los equipos y los contratos.",
+      "narracion": "[pause] Entonces apareció un comprador: se quedaba con locales, equipos y contratos.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un comprador"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La SIC lo autorizó sin condiciones: sin ese negocio, se perdían más de 700 empleos.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin condiciones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "700+",
+          "etiqueta": "empleos en riesgo, según la SIC",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El comprador es Nutresa, la dueña de El Corral y Papa John's.",
       "imagenes": [
         {
           "busqueda": "Hamburger (black bg)",
@@ -88,60 +124,6 @@
       ],
       "destacar": [
         "Nutresa"
-      ]
-    },
-    {
-      "bloque": "decision",
-      "narracion": "Y la SIC lo autorizó sin condiciones, sin esperar el plazo normal de publicación.",
-      "imagenes": [
-        {
-          "busqueda": "Panorama del Centro Internacional de Bogotá",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        }
-      ],
-      "destacar": [
-        "sin condiciones"
-      ]
-    },
-    {
-      "bloque": "consecuencia",
-      "narracion": "Dijo que, sin ese negocio, Presto salía igual del mercado y se perdían más de 700 empleos.",
-      "imagenes": [
-        {
-          "busqueda": "Hamburger (black bg)",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        }
-      ],
-      "destacar": [
-        "700 empleos"
-      ],
-      "motion": [
-        {
-          "tipo": "dato",
-          "valor": "700+",
-          "etiqueta": "empleos en riesgo, según la SIC",
-          "icono": "documentos"
-        }
-      ],
-      "orden": "fp"
-    },
-    {
-      "bloque": "contexto",
-      "narracion": "Nutresa ya mandaba en esas zonas con El Corral y Papa John's.",
-      "imagenes": [
-        {
-          "busqueda": "Hamburger (black bg)",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        }
-      ],
-      "destacar": [
-        "El Corral"
       ],
       "motion": [
         {
@@ -161,12 +143,11 @@
             }
           ]
         }
-      ],
-      "orden": "fp"
+      ]
     },
     {
       "bloque": "consecuencia",
-      "narracion": "El 5 de noviembre tomó la operación: 86 restaurantes. Y va a reabrir 12.",
+      "narracion": "El 5 de noviembre tomó 86 restaurantes. Y va a reabrir 12.",
       "imagenes": [
         {
           "busqueda": "Skyline downtown Bogota",
@@ -186,8 +167,7 @@
           "etiqueta": "restaurantes Presto con las reaperturas",
           "icono": "edificio"
         }
-      ],
-      "orden": "fp"
+      ]
     },
     {
       "bloque": "aprendizaje",
@@ -208,8 +188,7 @@
           "tipo": "titulo",
           "texto": "Presto, ahora de [[Gilinski]]"
         }
-      ],
-      "orden": "fp"
+      ]
     },
     {
       "bloque": "cierre",
@@ -247,5 +226,8 @@
       "afirmacion": "El intercambio de acciones de 2023 (Acuerdo de Madrid) dio el control de Nutresa al grupo Gilinski",
       "url": "https://www.larepublica.co/finanzas/luego-de-800-dias-desde-su-primera-opa-grupo-gilinski-tendra-el-control-de-nutresa-3795055"
     }
+  ],
+  "respuesta": [
+    "Nutresa"
   ]
 }

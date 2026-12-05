@@ -13,7 +13,7 @@
   "escenas": [
     {
       "bloque": "gancho",
-      "narracion": "[serious] En España, alguien pidió registrar Pony Malta. Con el mismo caballito.",
+      "narracion": "[serious] En España, alguien pidió registrar Pony Malta. Con el mismo caballito. ¿Sabes qué más pidió?",
       "imagenes": [
         {
           "busqueda": "Botella de pony malta",
@@ -31,12 +31,11 @@
       "destacar": [
         "el mismo caballito"
       ],
-      "titulo": "Pony Malta en [[España]]",
-      "orden": "ff"
+      "titulo": "Pony Malta en [[España]]"
     },
     {
       "bloque": "contexto",
-      "narracion": "Pony Malta la hace Bavaria desde hace unos 70 años. Y Bavaria es de la belga AB InBev.",
+      "narracion": "Pony Malta es de Bavaria. Y Bavaria es de la belga AB InBev.",
       "imagenes": [
         {
           "busqueda": "Botella de pony malta",
@@ -54,12 +53,11 @@
           "desde": "lovaina",
           "etiqueta": "AB InBev · Bélgica"
         }
-      ],
-      "orden": "fp"
+      ]
     },
     {
       "bloque": "decision",
-      "narracion": "En agosto de 2024, un particular en Barcelona pidió el registro de una marca idéntica.",
+      "narracion": "En agosto de 2024, un particular en Barcelona pidió una marca idéntica.",
       "imagenes": [
         {
           "busqueda": "Barcelona skyline",
@@ -73,27 +71,6 @@
       ],
       "fecha": "2024",
       "segun": "según El Tiempo"
-    },
-    {
-      "bloque": "contexto",
-      "narracion": "Un abogado de marcas lo resumió así:",
-      "imagenes": [
-        {
-          "busqueda": "Botella de pony malta",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        }
-      ],
-      "destacar": [],
-      "motion": [
-        {
-          "tipo": "cita",
-          "texto": "Reproduce la figura del pony, el tipo de letra de la denominación",
-          "autor": "Carlos Amaya, Amaya Propiedad Intelectual (El Tiempo)"
-        }
-      ],
-      "orden": "fp"
     },
     {
       "bloque": "decision",
@@ -112,7 +89,22 @@
     },
     {
       "bloque": "consecuencia",
-      "narracion": "[pause] El mismo solicitante había registrado otra marca colombiana: Barrilete.",
+      "narracion": "[pause] Pero no era la primera marca colombiana que pedía esa persona.",
+      "imagenes": [
+        {
+          "busqueda": "Botella de pony malta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la primera"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Antes había registrado Barrilete.",
       "imagenes": [
         {
           "busqueda": "colorful candies",
@@ -146,27 +138,11 @@
           "tipo": "titulo",
           "texto": "Anulada por [[mala fe]]"
         }
-      ],
-      "orden": "fp"
-    },
-    {
-      "bloque": "consecuencia",
-      "narracion": "La oficina de marcas dijo que no tenía ninguna lógica comercial legítima.",
-      "imagenes": [
-        {
-          "busqueda": "colorful candies",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        }
-      ],
-      "destacar": [
-        "lógica comercial"
       ]
     },
     {
       "bloque": "aprendizaje",
-      "narracion": "[thoughtful] Una marca famosa aquí no está protegida allá si no la registras. En 2025, Quipitos, Golty y Fruco ni siquiera estaban registradas en Europa.",
+      "narracion": "[thoughtful] Ser famosa aquí no te protege allá. Quipitos, Golty y Fruco no estaban registradas en Europa.",
       "imagenes": [
         {
           "busqueda": "Botella de pony malta",
@@ -197,8 +173,7 @@
             }
           ]
         }
-      ],
-      "orden": "fp"
+      ]
     },
     {
       "bloque": "cierre",
@@ -244,5 +219,8 @@
       "afirmacion": "Bavaria es parte de AB InBev desde el 10 de octubre de 2016",
       "url": "https://en.wikipedia.org/wiki/Bavaria_Brewery_(Colombia)"
     }
+  ],
+  "respuesta": [
+    "Barrilete"
   ]
 }
