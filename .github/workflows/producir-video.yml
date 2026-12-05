@@ -62,6 +62,8 @@ jobs:
         run: curl -fsSL https://rclone.org/install.sh | sudo bash && rclone version
 
       - name: Validar
+        # Solo para videos: rehacer la portada de un guion viejo no necesita pasar las reglas de guiones nuevas.
+        if: inputs.solo_portada != '1'
         run: npx tsx pipeline/validar.ts "${{ matrix.guion }}"
 
       # La voz se guarda en caché por guion + texto de la narración: si solo cambian

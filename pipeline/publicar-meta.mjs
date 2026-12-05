@@ -2,10 +2,13 @@
  * Publica los videos de John en Instagram (@johnjrodriguez09) y en la Página de Facebook "John - Marcas de Colombia"
  * con la API de Meta, desde Google Drive. Sin dependencias: Node 20 (fetch) + rclone.
  *
- * Calendario (hora de Bogotá), 5 al día mientras quede archivo y luego 3 (paridad con TikTok):
+ * Calendario (hora de Bogotá), 6 al día mientras quede archivo (desde el 6-dic; antes 5) y luego 3 (paridad con TikTok):
  *   07:30 corto del día (franja 07:30)      11:30 archivo (ig-john/1-marcas-colombia, en orden)
- *   13:30 corto del día (franja 12:30)      17:30 corto de las 16:30 si lo hay, si no archivo
+ *   13:30 corto del día (franja 12:30)      15:30 archivo
+ *   17:30 corto de las 16:30 si lo hay, si no archivo
  *   19:30 corto del día (franja 19:30, Guerra de marcas)
+ * Portada: la del item; si falta en ig-john, se busca <id>-portada.jpg en el resto de Drive. Si no hay ninguna, el log dice
+ * "⚠ sin portada" (la tarea programada que dispara el publicador se lo avisa a John).
  * Si una franja de corto no tiene video ese día, o no está en Drive, se usa el siguiente del archivo.
  *
  * Modos (variable MODO):
@@ -42,6 +45,7 @@ const FRANJAS = [
   { hora: "07:30", corto: "07:30" },
   { hora: "11:30" },
   { hora: "13:30", corto: "12:30" },
+  { hora: "15:30", desde: "2026-12-06" }, // sexta del día, del archivo (el documental largo es lo que más rinde en Instagram)
   { hora: "17:30", corto: "16:30" }, // la franja de 16:30 de TikTok (noticia o especial) si la hay; si no, archivo
   { hora: "19:30", corto: "19:30" },
 ];
@@ -76,7 +80,7 @@ function vencidas(e, ahora = new Date()) {
   const out = [];
   for (const fecha of [ayer, hoy]) for (const f of FRANJAS) {
     const t = horaFranja(fecha, f.hora);
-    if (t > ahora || t < INICIO || ahora - t > 24 * 3600e3) continue;
+    if (t > ahora || t < INICIO || ahora - t > 24 * 3600e3 || (f.desde && fecha < f.desde)) continue;
     const clave = `${fecha} ${f.hora}`;
     if (!franjaLista(e.franjas[clave])) out.push({ clave, fecha, ...f });
   }
@@ -142,7 +146,18 @@ async function preparar(item) {
     mp4 = await bajar(dir, n);
     const p = nombres.find((x) => x.endsWith("-portada.jpg"));
     if (p) portada = await bajar(dir, p);
+    else {
+      // Los del archivo más viejos (008-017) no traían portada: se usa la de su guion, renderizada en la carpeta de su fecha.
+      const id = n.replace(/^\d{3}-/, "").replace(/-john-[a-z]+\.mp4$/, "");
+      const otra = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-portada.jpg`, "--filter", "- **")
+        .split("\n").filter(Boolean)[0];
+      if (otra) portada = await bajar(path.dirname(otra), path.basename(otra));
+    }
     caption = (await readFile(await bajar(dir, t), "utf8")).trim();
+  }
+  if (!portada) {
+    log(`  ⚠ sin portada: ${item} sale con el primer cuadro del video`);
+    await resumen(`- ⚠ sin portada: ${item}`);
   }
   const duracion = duracionMp4(await readFile(mp4));
   return { item, mp4, portada, caption, duracion, nombre: path.basename(mp4) };
@@ -336,6 +351,24 @@ async function decidir() {
 async function publicar() {
   if (!TOKEN) throw new Error("Falta META_TOKEN");
   const e = await leerEstado();
+
+  if (MODO === "portada") {
+    // Pone la portada a un item ya publicado en Facebook. Instagram no deja cambiarla por la API: eso se hace en la app
+    // (reel → ⋯ → Editar → Portada → Agregar desde el carrete).
+    const item = ITEM.includes(":") ? ITEM : `archivo:${ITEM}`;
+    const regs = Object.entries(e.franjas).filter(([, f]) => f.item === item && f.fb?.ok && f.fb.id);
+    if (!regs.length) throw new Error(`${item} no está publicado en Facebook según el estado`);
+    const v = await preparar(item);
+    if (!v.portada) throw new Error(`${item} sigue sin portada en Drive`);
+    const pt = await tokenPagina();
+    for (const [clave, f] of regs) {
+      await multipart(`${G}/${f.fb.id}/thumbnails`, { is_preferred: "true", access_token: pt }, v.portada, "source", "image/jpeg");
+      f.fb.portada = new Date().toISOString();
+      log(`  FB ✔ portada puesta a ${item} (${clave}): ${f.fb.permalink}`);
+      if (f.ig?.ok) log(`  IG: cámbiala en la app (${f.ig.permalink}): ⋯ → Editar → Portada → Agregar desde el carrete`);
+    }
+    return guardarEstado(e);
+  }
 
   if (MODO !== "programado") {
     const item = ITEM ? (ITEM.includes(":") ? ITEM : `archivo:${ITEM}`) : siguienteArchivo(e);
