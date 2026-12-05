@@ -32,8 +32,14 @@ async function main() {
       // Tope: 1:30. Según el ritmo del narrador salen entre 2,3 y 3,3 palabras por segundo, así que 210 palabras es el máximo seguro.
       // John: la tanda larga (30-nov a 6-dic, 12-16 escenas, más de 1 minuto) ya salió; desde el 2-dic vuelve a 35-50 s
       // (7-10 escenas) porque la prueba larga no subió seguidores y casi nadie terminaba los videos.
-      const tandaLarga = g.narrador === "john" && g.id >= "2026-11-30" && g.escenas.length >= 12;
-      if (g.narrador === "john" && g.id >= "2026-12-02" && !tandaLarga) {
+      const tandaLarga = g.narrador === "john" && g.id >= "2026-11-30" && g.id <= "2026-12-06" && g.escenas.length >= 12;
+      const john6dic = g.narrador === "john" && g.id >= "2026-12-06" && !tandaLarga && !g.marca;
+      if (john6dic) {
+        // 5-dic: los cortos que pegaron tenían 83-96 palabras (31-39 s) y los terminaba el 25-33 %; los de 44-55 s, el 2-8 %.
+        if (palabras < 75 || palabras > 105) errores.push(`${palabras} palabras de narración (John: 78-100 para quedar en 30-38 s)`);
+        else if (palabras > 100) avisos.push(`${palabras} palabras: puede pasar de 38 s; apunta a 78-100`);
+        if (g.escenas.length < 7 || g.escenas.length > 9) avisos.push(`${g.escenas.length} escenas: para 30-38 s van 8 (7-9)`);
+      } else if (g.narrador === "john" && g.id >= "2026-12-02" && !tandaLarga) {
         if (palabras < 95 || palabras > 140) errores.push(`${palabras} palabras de narración (John: 100-135 para quedar en 35-50 s)`);
         else if (palabras > 135) avisos.push(`${palabras} palabras: puede pasar de 50 s; apunta a 100-135`);
         if (g.escenas.length > 10) avisos.push(`${g.escenas.length} escenas: para 35-50 s bastan 7-10`);
@@ -48,6 +54,24 @@ async function main() {
       const primera = sinEtiquetas(gancho?.narracion ?? "").split(/(?<=[.!?…])\s/)[0] ?? "";
       const nPrimera = primera.split(/\s+/).filter(Boolean).length;
       if (nPrimera > 12) avisos.push(`gancho: la primera frase tiene ${nPrimera} palabras (máx. 10): "${primera}"`);
+      // 5-dic: el gancho deja la pregunta abierta y no dice la respuesta (con la respuesta en la primera frase, la retención
+      // a los 5 s cayó de 55 % a 40 % y ningún video volvió a pasar de 5.000 vistas).
+      if (john6dic) {
+        const escenasGancho = g.escenas.filter((e) => e.bloque === "gancho");
+        const textoGancho = sinEtiquetas(escenasGancho.map((e) => e.narracion).join(" "));
+        if (!textoGancho.includes("?")) errores.push('el gancho no deja pregunta abierta: termina con "¿Sabes quién?", "¿Cuál?", "¿Adivinas de dónde?"');
+        if (!g.respuesta) errores.push("falta `respuesta`: 1-3 palabras clave de lo que el video revela al final (dueño, país o giro)");
+        else {
+          const n = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+          const dice = (t: string) => g.respuesta!.some((r) => n(t).includes(n(r)));
+          if (dice(textoGancho) || dice(gancho?.titulo ?? "") || dice(g.portada?.dato ?? "") || dice(g.portada?.texto ?? ""))
+            errores.push(`el gancho, su título o la portada ya dicen la respuesta (${g.respuesta.join(", ")}): se revela al final`);
+          const escenaResp = g.escenas.findIndex((e) => dice(sinEtiquetas(e.narracion)));
+          if (escenaResp === -1) errores.push(`la respuesta (${g.respuesta.join(", ")}) no aparece en la narración`);
+          else if (escenaResp < Math.floor(g.escenas.length / 2)) errores.push(`la respuesta sale en la escena ${escenaResp + 1} de ${g.escenas.length}: va en la segunda mitad (ideal 6-7 de 8)`);
+          else if (escenaResp < g.escenas.length - 3) avisos.push(`la respuesta sale en la escena ${escenaResp + 1} de ${g.escenas.length}: los que pegaron la decían en la 7 de 8`);
+        }
+      }
       if (!gancho?.titulo) errores.push("el gancho necesita `titulo`: sale arriba en el arranque (2-5 palabras, idealmente con el número)");
       else if (gancho.titulo.length > 40) avisos.push(`título del gancho largo (${gancho.titulo.length} caracteres): mejor 2-5 palabras`);
       // Cierre corto con UNA sola llamada: pregunta con bando o "Mándaselo a alguien que…"

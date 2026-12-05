@@ -41,8 +41,13 @@ function partes(g: Guion) {
     if (norm(p) === norm(pregunta)) return false;
     return true;
   });
-  // Si el primer párrafo arranca con la misma pregunta del título, no repetirla.
-  if (titulo && parrafos[0] && norm(parrafos[0]).startsWith(norm(titulo))) parrafos[0] = parrafos[0].slice(titulo.length).trim();
+  // Si el primer párrafo arranca con la misma pregunta del título ("¿Quién es el dueño de X en Colombia?"), se quita la
+  // pregunta entera, hasta su "?". Antes se cortaba por el largo del título y quedaba "… en Colombia?" pegado al gancho.
+  if (titulo && parrafos[0]) {
+    const q = parrafos[0].match(/^¿[^?]*\?\s*/);
+    if (q && norm(q[0]).startsWith(norm(titulo))) parrafos[0] = parrafos[0].slice(q[0].length).trim();
+    if (!parrafos[0]) parrafos.shift();
+  }
   const tags: string[] = [];
   for (const h of ["#DeQuienEs", ...g.hashtags]) {
     if (GENERICOS.has(h.toLowerCase()) || tags.some((t) => t.toLowerCase() === h.toLowerCase())) continue;

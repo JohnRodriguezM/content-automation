@@ -123,6 +123,9 @@ export const guionSchema = z.object({
   }).optional(),
   tema: z.string(),
   pregunta_principal: z.string(),
+  // Lo que el gancho pregunta y el video revela al final (1-3 palabras clave: dueño, país, giro). John desde el 6-dic:
+  // no puede salir en el gancho ni en la primera mitad de las escenas (pipeline/validar.ts).
+  respuesta: z.array(z.string().min(2)).min(1).max(3).optional(),
   escenas: z.array(escenaSchema).min(5).max(16), // John (videos de más de 1 min): 12-16 escenas
   caption: z.string().max(1800), // + crédito + hashtags debe quedar bajo 2.200 (Instagram)
   hashtags: z.array(z.string().regex(/^#\S+$/)).min(3).max(10),
