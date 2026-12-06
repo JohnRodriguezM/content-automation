@@ -8,6 +8,8 @@
  * publica a la hora. Si una franja ya pasó (la corrida llegó tarde), sale una sola por corrida para no amontonarlas, y
  * si pasó hace más de TARDE horas se omite y se avisa. También revisa el estado de lo programado.
  * Un post por red (si YouTube falla, TikTok no se entera); el video se sube una vez a Zernio y sirve para las dos.
+ * Archivo de YouTube (desde el 6-dic, pedido de John): además, 1 video al día a las 21:30 solo en YouTube con lo que ya
+ * salió en TikTok antes de que existiera el canal, mientras dure (orden y exclusiones en listaArchivoYT).
  *
  * Modos (variable MODO):
  *   programado  lo de arriba
@@ -189,13 +191,91 @@ async function avisarHuecos(e, ahora) {
   }
 }
 
+// ---------- archivo de YouTube ----------
+const ARCHIVO = "ig-john/1-marcas-colombia"; // los documentales que ya salieron en TikTok (los mismos del archivo de IG)
+const FRANJA_ARCHIVO = "21:30";
+const VENTANA_ARCHIVO = 4; // horas: la última corrida del día (17:47) ya lo deja programado
+// Los que pasaron de 17.000 vistas en TikTok (5-dic), primero; igual que en Instagram.
+const PRIORIDAD = ["carrefour-contra-exito", "bancolombia-sura", "oxxo-femsa", "avianca-abra", "falabella-compra-corona",
+  "coca-cola-femsa", "cencosud-makro", "claro-carlos-slim", "primax-uno-corp"];
+// No van: resultados de una empresa que la gente no usa (Tecnoglass), una norma que puede haber cambiado (IVA de Shein y
+// Temu), el Presto viejo (sale la versión nueva) y las noticias (Buffett, Vivienda Milagro).
+const EXCLUIR = ["tecnoglass-aranceles", "shein-temu-iva", "presto-rescate"];
+
+/** [{ id, ig?: "NNN-...mp4" }] en orden: PRIORIDAD, cortos de TikTok que no están en ig-john, el resto, formatos viejos al final. */
+async function listaArchivoYT() {
+  const nombres = rclone("lsf", `drive:${ARCHIVO}/`, "--files-only", "--include", "*.mp4").split("\n")
+    .filter((n) => /^\d{3}-/.test(n) && !EXCLUIR.some((x) => n.includes(x)));
+  const idDe = (n) => n.replace(/^\d{3}-/, "").replace(/-john-[a-z]+\.mp4$/, "");
+  const viejo = (n) => (/-john-(mixto|tablero)\.mp4$/.test(n) ? 1 : 0);
+  const p = (n) => { const i = PRIORIDAD.findIndex((x) => n.includes(x)); return i < 0 ? PRIORIDAD.length : i; };
+  nombres.sort((a, b) => p(a) - p(b) || viejo(a) - viejo(b) || a.localeCompare(b));
+  const enIg = new Set(nombres.map(idDe));
+  const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
+  const extra = h.filter((x) => x.narrador === "john" && x.categoria === "marcas-colombia" && x.tipo !== "noticia"
+    && x.id >= "2026-12-02" && (x.id < INICIO || x.publicado === true) && !enIg.has(x.id) && !EXCLUIR.some((s) => x.id.includes(s)))
+    .map((x) => ({ id: x.id }));
+  const top = nombres.filter((n) => p(n) < PRIORIDAD.length), resto = nombres.filter((n) => p(n) >= PRIORIDAD.length);
+  return [...top.map((n) => ({ id: idDe(n), ig: n })), ...extra, ...resto.map((n) => ({ id: idDe(n), ig: n }))];
+}
+
+/** Video, texto (el de Instagram) y título de un documental del archivo de ig-john. */
+async function prepararIg(it) {
+  const nnn = it.ig.slice(0, 3);
+  const nombres = rclone("lsf", `drive:${ARCHIVO}/`, "--files-only", "--include", `${nnn}-*`).split("\n").filter(Boolean);
+  const txt = nombres.find((x) => x.endsWith(".instagram.txt"));
+  if (!txt) throw new Error(`falta el texto ${nnn}-*.instagram.txt en ${ARCHIVO}`);
+  const texto = (await readFile(await bajar(`${ARCHIVO}/${txt}`), "utf8")).trim();
+  let titulo = "";
+  try { titulo = (JSON.parse(await readFile(`guiones/${it.id}.json`, "utf8")).portada?.texto || "").replace(/\[\[|\]\]/g, "").trim(); } catch {}
+  // Las portadas viejas a veces son una etiqueta sin la marca ("Cero créditos"): entonces va la primera frase del texto.
+  if (!/[¿?]| contra /.test(titulo)) titulo = texto.split("\n")[0].split(/(?<=[?.!])\s/)[0];
+  return { id: it.id, video: await bajar(`${ARCHIVO}/${it.ig}`), nombre: it.ig, texto, titulo: titulo.slice(0, 100) };
+}
+
+/** Programa en YouTube el siguiente del archivo para las 21:30 de hoy (uno por día). */
+async function archivoYouTube(e, ahora) {
+  if (!REDES.includes("youtube")) return;
+  const hoy = fechaBogota(ahora);
+  if (hoy < INICIO) return;
+  const cuando = `${hoy}T${FRANJA_ARCHIVO}`;
+  if (Object.values(e.posts.youtube).some((r) => r.cuando === cuando || r.franja === `archivo ${hoy}`)) return;
+  const horas = (horaFranja(hoy, FRANJA_ARCHIVO) - ahora) / 3600e3;
+  if (horas > VENTANA_ARCHIVO || horas < -TARDE) return;
+  const lista = (await listaArchivoYT()).filter((it) => !hecho(e, "youtube", it.id));
+  if (!lista.length) { log("Archivo de YouTube: no quedan videos."); return; }
+  for (const it of lista.slice(0, 3)) {
+    log(`${FRANJA_ARCHIVO} archivo YT → ${it.id} (quedan ${lista.length})`);
+    try {
+      const v = it.ig ? await prepararIg(it) : await preparar(it.id);
+      const c = horas < 0 ? "ahora" : cuando;
+      const post = await crear(v, c, "youtube");
+      e.posts.youtube[it.id] = { postId: post?._id, franja: `archivo ${hoy}`, cuando: c, estado: post?.status, url: entrada(post, "youtube").platformPostUrl || "", en: ahora.toISOString() };
+      log(`  YT ✔ ${c === "ahora" ? "publicado ya (llegó tarde)" : `programado para las ${FRANJA_ARCHIVO}`}: ${it.id} "${v.titulo}" (${post?.status})`);
+      await resumen(`- YT ✔ archivo ${FRANJA_ARCHIVO} ${it.id} (${post?.status})`);
+      return;
+    } catch (err) {
+      log(`  YT ✘ archivo ${it.id}: ${err.message}`);
+      await resumen(`- YT ✘ archivo ${it.id}: ${err.message}`);
+      // Si el video o su texto no están en Drive, se salta para siempre y se prueba el siguiente; si falló Zernio, se
+      // reintenta en la próxima corrida.
+      if (!/no está en Drive|falta /.test(err.message)) return;
+      e.posts.youtube[it.id] = { estado: "omitido", motivo: err.message, en: ahora.toISOString() };
+    }
+  }
+}
+
 async function main() {
   if (!KEY) { log("Falta ZERNIO_API_KEY (secreto ZERNIO_API_KEY_JOHN): no se publica nada."); return; }
   const e = await leerEstado();
 
   if (MODO !== "programado") {
     if (!ITEM) throw new Error("Falta ITEM (id del guion)");
-    const v = await preparar(ITEM);
+    // "archivo:<id>" toma el video y el texto de ig-john (como el archivo de YouTube de las 21:30).
+    const deArchivo = ITEM.startsWith("archivo:") ? (await listaArchivoYT()).find((it) => it.id === ITEM.slice(8)) : null;
+    if (ITEM.startsWith("archivo:") && !deArchivo) throw new Error(`${ITEM} no está en el archivo de YouTube`);
+    const v = deArchivo ? (deArchivo.ig ? await prepararIg(deArchivo) : await preparar(deArchivo.id)) : await preparar(ITEM);
+    const clave = deArchivo?.id || ITEM;
     log(`${MODO.toUpperCase()} ${ITEM}: ${v.nombre}, texto de ${v.texto.length} caracteres, título de YouTube "${v.titulo}"`);
     for (const red of REDES) {
       if (MODO === "ensayo") {
@@ -204,10 +284,10 @@ async function main() {
         await z("DELETE", `/posts/${post._id}`).then(() => log("  borrador borrado")).catch((err) => log(`  (no se pudo borrar el borrador: ${err.message})`));
         continue;
       }
-      if (hecho(e, red, ITEM)) { log(`  ${SIGLA[red]}: ${ITEM} ya está en el estado; no lo publico dos veces`); continue; }
+      if (hecho(e, red, clave)) { log(`  ${SIGLA[red]}: ${clave} ya está en el estado; no lo publico dos veces`); continue; }
       const post = await crear(v, "ahora", red);
-      e.posts[red][ITEM] = { postId: post?._id, cuando: "ahora", estado: post?.status, url: entrada(post, red).platformPostUrl || "", en: new Date().toISOString() };
-      log(`  ${SIGLA[red]} ${post?.status === "published" ? "✔" : "→"} ${ITEM} ${post?.status} ${e.posts[red][ITEM].url}`);
+      e.posts[red][clave] = { postId: post?._id, cuando: "ahora", estado: post?.status, url: entrada(post, red).platformPostUrl || "", en: new Date().toISOString() };
+      log(`  ${SIGLA[red]} ${post?.status === "published" ? "✔" : "→"} ${clave} ${post?.status} ${e.posts[red][clave].url}`);
     }
     return MODO === "ahora" && guardarEstado(e);
   }
@@ -215,6 +295,7 @@ async function main() {
   const ahora = new Date();
   await revisar(e);
   await avisarHuecos(e, ahora);
+  await archivoYouTube(e, ahora);
   const pend = await cortosDeHoy(e, ahora);
   log(pend.length ? `Pendientes de hoy: ${pend.map((p) => `${p.franja} ${p.id} (${p.faltan.join("+")})`).join(", ")}` : "Nada pendiente hoy.");
   let atrasadas = 0;

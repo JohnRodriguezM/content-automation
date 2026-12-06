@@ -2,11 +2,11 @@
  * Publica los videos de John en Instagram (@johnjrodriguez09) y en la Página de Facebook "John - Marcas de Colombia"
  * con la API de Meta, desde Google Drive. Sin dependencias: Node 20 (fetch) + rclone.
  *
- * Calendario (hora de Bogotá), desde el 6-dic: los 5 cortos diarios de TikTok + 1 del archivo (paridad con TikTok;
+ * Calendario (hora de Bogotá), desde el 6-dic: los 5 cortos diarios de TikTok + 2 del archivo (paridad con TikTok;
  * el archivo son los videos que ya salieron en TikTok y todavía no en Instagram):
  *   07:30 corto 07:30     10:30 corto 10:30     13:30 corto 12:30
  *   15:30 corto 14:30 (el que desplaza la noticia) si lo hay, si no archivo
- *   17:30 corto 16:30     19:30 corto 19:30 (Guerra de marcas)
+ *   17:30 corto 16:30     19:30 corto 19:30 (Guerra de marcas)     21:30 archivo
  * Si una franja de corto no tiene video ese día, o no está en Drive, se usa el siguiente del archivo. Cuando el archivo
  * se acabe, quedan solo los cortos: lo mismo que TikTok.
  * Portada: la del item; si falta en ig-john, se busca <id>-portada.jpg en el resto de Drive. Si no hay ninguna, el log dice
@@ -50,6 +50,7 @@ const FRANJAS = [
   { hora: "15:30", corto: "14:30", desde: "2026-12-06" }, // el corto que desplaza la noticia; si no hay, archivo
   { hora: "17:30", corto: "16:30" },
   { hora: "19:30", corto: "19:30" },
+  { hora: "21:30", desde: "2026-12-06" }, // archivo (pedido de John el 6-dic: uno más al día mientras dure el archivo)
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -102,7 +103,13 @@ async function bajar(dir, nombre) {
 // Temas que pasaron de 17.000 vistas en TikTok (TikTok Studio, 5-dic-2026), de más a menos.
 const PRIORIDAD = ["carrefour-contra-exito", "bancolombia-sura", "oxxo-femsa", "avianca-abra", "falabella-compra-corona",
   "coca-cola-femsa", "cencosud-makro", "claro-carlos-slim", "primax-uno-corp"];
+// 6-dic: no salen del archivo los que ya no sirven: resultados de una empresa que la gente no usa (Tecnoglass), una norma
+// que puede haber cambiado (IVA de Shein y Temu) y el Presto viejo (sale la versión nueva, presto-nutresa).
+const EXCLUIR = ["tecnoglass-aranceles", "shein-temu-iva", "presto-rescate"];
+// Cortos que salieron en TikTok pero no están en ig-john: van al archivo justo después de los de PRIORIDAD.
+const EXTRA = ["2026-12-06-pony-malta-espana", "2026-12-06-presto-nutresa", "2026-12-06-makro-contra-d1"];
 let _archivo = null;
+/** Claves del archivo en orden ("archivo:NNN" de ig-john y "corto:<id>" de EXTRA). */
 function listaArchivo() {
   if (!_archivo) {
     // 5-dic: primero los documentales (en Instagram sacan ~5 veces más vistas que los cortos); los de formatos viejos
@@ -110,14 +117,16 @@ function listaArchivo() {
     // Y antes que todos, los que ya pegaron en TikTok (más de 17.000 vistas), de más a menos vistas.
     const viejo = (n) => (/-john-(mixto|tablero)\.mp4$/.test(n) ? 1 : 0);
     const p = (n) => { const i = PRIORIDAD.findIndex((s) => n.includes(s)); return i < 0 ? PRIORIDAD.length : i; };
-    _archivo = lsf(`${ARCHIVO}/`, "*.mp4").filter((n) => /^\d{3}-/.test(n))
-      .sort((a, b) => p(a) - p(b) || viejo(a) - viejo(b) || a.localeCompare(b)).map((n) => n.slice(0, 3));
+    const ig = lsf(`${ARCHIVO}/`, "*.mp4").filter((n) => /^\d{3}-/.test(n) && !EXCLUIR.some((x) => n.includes(x)))
+      .sort((a, b) => p(a) - p(b) || viejo(a) - viejo(b) || a.localeCompare(b));
+    const top = ig.filter((n) => p(n) < PRIORIDAD.length), resto = ig.filter((n) => p(n) >= PRIORIDAD.length);
+    _archivo = [...top.map((n) => `archivo:${n.slice(0, 3)}`), ...EXTRA.map((id) => `corto:${id}`), ...resto.map((n) => `archivo:${n.slice(0, 3)}`)];
   }
   return _archivo;
 }
 function siguienteArchivo(e) {
   const u = usados(e);
-  return listaArchivo().map((n) => `archivo:${n}`).find((k) => !u.has(k)) || null;
+  return listaArchivo().find((k) => !u.has(k)) || null;
 }
 
 /** El corto de John para esa fecha y franja (según temas/historial.json), si existe y no es de los largos ya publicados. */
