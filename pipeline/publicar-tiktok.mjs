@@ -170,6 +170,25 @@ async function cortosDeHoy(e, ahora) {
     .sort((a, b) => a.t - b.t);
 }
 
+// Las 5 franjas fijas del día. Si a una le faltan menos de VENTANA horas y no tiene corto en el historial, se avisa una vez
+// ("⚠ sin video"), para que John sepa que ese día no salen 5. (12:30 puede ser la noticia, y su corto pasa a 14:30.)
+const FRANJAS = ["07:30", "10:30", "12:30", "16:30", "19:30"];
+async function avisarHuecos(e, ahora) {
+  const hoy = fechaBogota(ahora);
+  if (hoy < INICIO) return;
+  const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
+  const deHoy = h.filter((x) => x.narrador === "john" && x.categoria === "marcas-colombia" && x.id.startsWith(hoy));
+  e.avisos ||= {};
+  for (const f of FRANJAS) {
+    const horas = (horaFranja(hoy, f) - ahora) / 3600e3;
+    if (horas > VENTANA || horas < -TARDE || e.avisos[`${hoy} ${f}`]) continue;
+    if (deHoy.some((x) => x.franja === f)) continue;
+    e.avisos[`${hoy} ${f}`] = ahora.toISOString();
+    log(`  ⚠ sin video para la franja ${f} de hoy: no hay guion en el calendario`);
+    await resumen(`- ⚠ sin video para la franja ${f}`);
+  }
+}
+
 async function main() {
   if (!KEY) { log("Falta ZERNIO_API_KEY (secreto ZERNIO_API_KEY_JOHN): no se publica nada."); return; }
   const e = await leerEstado();
@@ -195,6 +214,7 @@ async function main() {
 
   const ahora = new Date();
   await revisar(e);
+  await avisarHuecos(e, ahora);
   const pend = await cortosDeHoy(e, ahora);
   log(pend.length ? `Pendientes de hoy: ${pend.map((p) => `${p.franja} ${p.id} (${p.faltan.join("+")})`).join(", ")}` : "Nada pendiente hoy.");
   let atrasadas = 0;
