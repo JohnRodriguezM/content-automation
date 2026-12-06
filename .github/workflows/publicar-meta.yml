@@ -1,11 +1,11 @@
 name: Publicar en Instagram y Facebook
 
 # Publica los videos de John en Instagram y en su Página de Facebook según el calendario de pipeline/publicar-meta.mjs
-# (07:30, 10:30, 13:30, 15:30, 17:30 y 19:30 de Bogotá). Corre cada 30 minutos entre las 7 a. m. y las 8:30 p. m. de Bogotá;
+# (07:30, 10:30, 13:30, 15:30, 17:30, 19:30 y 21:30 de Bogotá). Corre cada 30 minutos entre las 7 a. m. y las 9:30 p. m. de Bogotá;
 # si no hay nada vencido termina en segundos. El estado queda en publicar/estado-john.json.
 on:
   schedule:
-    - cron: "3,33 0,1,12-23 * * *"
+    - cron: "3,33 0-2,12-23 * * *"
   workflow_dispatch:
     inputs:
       modo:
