@@ -1,0 +1,231 @@
+{
+  "id": "2026-12-06-imusa-seb",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Imusa]]?",
+    "dato": "Nació en Antioquia en 1934",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Imusa nació en 1934 en Copacabana, Antioquia; en 2010-2011 el francés Groupe SEB (T-fal, Krups, Moulinex, Rowenta) compró el 99,4 %; según el grupo tiene el 60 % de la categoría de cocina, y Samurái, también de SEB, el 80 % de ventilación",
+  "pregunta_principal": "¿Imusa o T-fal?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Las ollas Imusa nacieron en Antioquia en 1934. Pero hoy su dueño no es paisa. ¿Adivinas de dónde es?",
+      "imagenes": [
+        {
+          "busqueda": "pressure cooker",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Copacabana Antioquia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no es paisa"
+      ],
+      "titulo": "Su dueño no es [[paisa]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La primera fábrica arrancó en Copacabana, con 18 obreros y ocho máquinas.",
+      "imagenes": [
+        {
+          "busqueda": "Copacabana Antioquia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18 obreros"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Copacabana, [[1934]]"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy tiene el 60 % de la categoría de cocina en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "aluminium cooking pots",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "60 %"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "60 %",
+          "etiqueta": "de la categoría de cocina en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En diciembre de 2010, un grupo extranjero acordó comprarla.",
+      "imagenes": [
+        {
+          "busqueda": "Rionegro Antioquia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "grupo extranjero"
+      ],
+      "fecha": "2010",
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "El Colombiano",
+          "fecha": "24 ago. 2011",
+          "titular": "Imusa y SEB ya cocinan juntos",
+          "resaltar": "SEB"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2011 ya tenía el 99 % de sus acciones.",
+      "imagenes": [
+        {
+          "busqueda": "pressure cooker",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "99 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "99,4 %",
+          "etiqueta": "de Imusa quedó en manos del grupo",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Es Groupe SEB, de Francia: los mismos de T-fal, Krups y Moulinex.",
+      "imagenes": [
+        {
+          "busqueda": "Selongey",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Groupe SEB"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "paris",
+          "hasta": "medellin",
+          "etiqueta": "Groupe SEB · Francia"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y también son dueños de Samurái, la marca de ventiladores número uno del país.",
+      "imagenes": [
+        {
+          "busqueda": "electric fan",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Samurái"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Imusa · cocina"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Samurái · ventiladores"
+            },
+            {
+              "icono": "edificio",
+              "texto": "T-fal · sartenes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Imusa o T-fal?",
+      "imagenes": [
+        {
+          "busqueda": "aluminium cooking pots",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Imusa? Groupe SEB, el grupo francés de electrodomésticos y menaje dueño de marcas como T-fal, Krups, Rowenta y Moulinex. Imusa nació en agosto de 1934 en Copacabana, Antioquia, fundada por empresarios paisas con 18 trabajadores y ocho máquinas; hoy su principal planta está en Rionegro (Las2orillas).\n\nEn diciembre de 2010 SEB acordó comprar la mayoría de Imusa, que en los nueve meses a septiembre de ese año vendió cerca de US$85 millones (Housewares Live, 21 dic. 2010). En agosto de 2011 ya tenía el 99,4 % de Industrias Metalúrgicas Unidas S.A., la sociedad de Imusa (El Colombiano, 24 ago. 2011).\n\nSegún el grupo, Imusa tiene el 60 % de la categoría de cocina en Colombia, y Samurái, también de SEB, cerca del 80 % del mercado de ventilación (Valora Analitik, 3 dic. 2023).\n\nFuentes: Las2orillas, Housewares Live (21 dic. 2010), El Colombiano (24 ago. 2011), Valora Analitik (3 dic. 2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Imusa",
+    "#Samurai",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Imusa: planta montada en agosto de 1934 en Copacabana, Antioquia, por empresarios paisas, con 18 trabajadores y 8 máquinas; Groupe SEB la adquirió en 2011; marcas del grupo: Tefal, Krups, Moulinex, Rowenta, Samurai; principal planta en Rionegro",
+      "url": "https://www.las2orillas.co/de-la-olla-de-aluminio-a-freidora-de-aire-imusa-la-marca-paisa-que-en-manos-francesas-no-para-de-crecer/"
+    },
+    {
+      "afirmacion": "21 dic. 2010: Groupe SEB acordó adquirir la mayoría de Imusa (cerca del 94 %); ventas de casi US$85 millones en nueve meses a sept. 2010",
+      "url": "https://housewareslive.net/groupe-seb-acquires-colombian-cookware-company/"
+    },
+    {
+      "afirmacion": "SEB adquirió el 99,4 % de Industrias Metalúrgicas Unidas S.A. (Imusa); titular 'Imusa y SEB ya cocinan juntos'",
+      "url": "https://www.elcolombiano.com/historico/imusa_y_seb_ya_cocinan_juntos-PAEC_146988"
+    },
+    {
+      "afirmacion": "Imusa tiene 60 % de participación en la categoría de cocina; Samurái es la marca número uno con 80 % de participación en ventilación",
+      "url": "https://www.valoraanalitik.com/colombia-representa-85-de-las-ventas-de-grupo-seb-imusa/"
+    }
+  ],
+  "respuesta": [
+    "SEB",
+    "Francia"
+  ]
+}

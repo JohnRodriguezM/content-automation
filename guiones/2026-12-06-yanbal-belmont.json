@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-06-yanbal-belmont",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde es [[Yanbal]]?",
+    "dato": "No es colombiana",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Yanbal no es colombiana: la creó el peruano Fernando Belmont (el nombre viene de su hija Janine); su hermano Eduardo se separó en 1988 y fundó Belcorp (Ésika, L'Bel, Cyzone); hoy son competidoras, y las joyas de Yanbal se fabrican en Facatativá",
+  "pregunta_principal": "¿Yanbal o Ésika?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Yanbal se vende de puerta en puerta en todo el país. Pero no es colombiana. ¿Adivinas de dónde es?",
+      "imagenes": [
+        {
+          "busqueda": "lipsticks",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no es colombiana"
+      ],
+      "titulo": "No es [[colombiana]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su nombre viene de Janine, la hija de su fundador.",
+      "imagenes": [
+        {
+          "busqueda": "perfume bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Janine"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Yan + bal = [[Janine]]"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Él, Fernando Belmont, arrancó en 1967 en la empresa de su papá.",
+      "imagenes": [
+        {
+          "busqueda": "cosmetics",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1967"
+      ],
+      "fecha": "1967",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1967",
+          "etiqueta": "Fernando Belmont empieza a fabricar",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y aquí viene lo raro: su hermano menor, Eduardo, trabajaba con él.",
+      "imagenes": [
+        {
+          "busqueda": "perfume bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "su hermano menor"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Fernando"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Eduardo"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "¿Juntos?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 1988 se separaron. Eduardo fundó Belcorp: Ésika, L'Bel y Cyzone.",
+      "imagenes": [
+        {
+          "busqueda": "lipsticks",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Belcorp"
+      ],
+      "fecha": "1988",
+      "segun": "según Gestión",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1967",
+            "texto": "Fernando: Yanbal",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "1988",
+            "texto": "Eduardo: Ésika, L'Bel, Cyzone",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Las dos son peruanas, y hoy son competidoras directas.",
+      "imagenes": [
+        {
+          "busqueda": "Lima skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "peruanas"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lima",
+          "etiqueta": "Yanbal y Belcorp · Perú"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Eso sí: las joyas de Yanbal se fabrican en Facatativá, Cundinamarca.",
+      "imagenes": [
+        {
+          "busqueda": "Facatativá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Facatativá"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "8 M",
+          "etiqueta": "joyas al año hechas en Facatativá",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Yanbal o Ésika?",
+      "imagenes": [
+        {
+          "busqueda": "perfume bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De dónde es Yanbal? De Perú. Nació de la idea de Fernando Belmont de fabricar cosméticos en su país, a partir de 1967, en la Botica Francesa de su padre; el nombre homenajea a su hija Janine, hoy presidenta ejecutiva. Su hermano menor, Eduardo, entró en 1968 como gerente de ventas; en 1985 lanzó Ebel en Colombia y en 1988 se separó y fundó Belcorp, dueña de L'Bel, Ésika y Cyzone. Pasaron de socios a competidores directos (Gestión, 4 feb. 2024).\n\nYanbal llegó a Colombia hace unos 30 años, y la joyería que vende en sus mercados se fabrica en Facatativá, Cundinamarca: unos 8 millones de piezas al año. Colombia es su tercer mercado, después de Ecuador y Perú (Forbes Colombia, 21 mar. 2024).\n\nFuentes: Gestión (4 feb. 2024), Forbes Colombia (21 mar. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Yanbal",
+    "#Esika",
+    "#Belcorp",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Fernando Belmont, 1967, Botica Francesa de su padre; Yanbal por su hija Janine (hoy CEO); Eduardo entró en 1968 como gerente de ventas; lanzó Ebel en Colombia en 1985; en 1988 fundó Belcorp (L'Bel, Ésika, Cyzone); de socios a competidores directos",
+      "url": "https://gestion.pe/economia/empresas/de-socios-a-competidores-directos-la-historia-de-los-hermanos-belmont-tras-la-creacion-de-yanbal-cosmeticos-exportaciones-europa-estados-unidos-noticia/"
+    },
+    {
+      "afirmacion": "Yanbal, multilatina peruana, llegó a Colombia hace unos 30 años; su joyería se fabrica en Facatativá (cerca de 8 millones de piezas al año); Colombia es su tercer mercado, después de Ecuador y Perú",
+      "url": "https://forbes.co/negocios/yanbal-fabrica-el-100-de-sus-joyas-en-colombia-el-pais-es-clave-en-su-estrategia-para-el-2024"
+    }
+  ],
+  "respuesta": [
+    "peruana"
+  ]
+}
