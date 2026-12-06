@@ -15,7 +15,7 @@ on:
         default: "[]"
 
 concurrency:
-  group: comentarios-meta
+  group: comentarios-meta-${{ inputs.modo || 'leer' }} # los likes van aparte: no frenan la lectura ni las respuestas
   cancel-in-progress: false
 
 permissions:
