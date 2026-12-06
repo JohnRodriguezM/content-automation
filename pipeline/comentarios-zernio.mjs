@@ -20,7 +20,9 @@ const MODO = process.env.MODO || "leer";
 const MAX_RESPUESTAS = 60;
 const MAX_TEXTO = 150; // TikTok no deja respuestas más largas
 
-async function z(method, ruta, body) {
+const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
+async function z(method, ruta, body, intento = 0) {
+  if (method === "GET") await espera(700); // Zernio limita las lecturas seguidas
   const res = await fetch(`${API}${ruta}`, {
     method,
     headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json", ...(body?.commentId ? { "Idempotency-Key": `resp-${body.commentId}` } : {}) },
@@ -29,6 +31,11 @@ async function z(method, ruta, body) {
   const t = await res.text();
   let j = {};
   try { j = JSON.parse(t); } catch {}
+  if (res.status === 429 && intento < 6) {
+    const seg = Number((t.match(/after (\d+) second/) || [])[1] || 15);
+    await espera((seg + 1) * 1000);
+    return z(method, ruta, body, intento + 1);
+  }
   if (!res.ok) throw new Error(`${method} ${ruta.split("?")[0]}: ${res.status} ${j.error || j.message || t.slice(0, 200)}`);
   return j;
 }
@@ -121,7 +128,7 @@ async function main() {
         (actual.replies ||= []).push({ from: { isOwner: true } });
         console.log(`✔ ${r.red} ${r.id} → ${j.data?.commentId || "ok"}`);
       } catch (e) { console.log(`✘ ${r.red} ${r.id}: ${e.message}`); }
-      await new Promise((ok) => setTimeout(ok, 4000)); // despacio: muchas respuestas seguidas parecen spam
+      await espera(4000); // despacio: muchas respuestas seguidas parecen spam
     }
     return;
   }
