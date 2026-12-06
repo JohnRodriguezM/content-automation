@@ -80,6 +80,11 @@ async function main() {
       const nCierre = cierre.split(/\s+/).filter(Boolean).length;
       if (nCierre > 15) errores.push(`cierre de ${nCierre} palabras (máx. 15): una sola llamada, pregunta con bando o envío dirigido`);
       if (/te leo en los comentarios/i.test(cierre)) errores.push('el cierre ya no lleva "Te leo en los comentarios": es relleno; usa una pregunta con bando o "Mándaselo a…"');
+      if (g.promesa) {
+        const n = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+        if (!n(cierre).includes(n(g.promesa)) || !/pr[oó]xim/i.test(cierre))
+          errores.push(`cierre de promesa: debe decir el próximo video con la marca (${g.promesa}), ej. "Sígueme: en el próximo, el dueño de ${g.promesa}."`);
+      }
       if (/coment[aá]\s+(s[ií]|no|\S+)\s+si\b/i.test(cierre)) errores.push('nada de "comenta X si…": las plataformas lo castigan como cebo de interacción');
       if (g.escenas.some((e) => /lecci[oó]n es esta/i.test(e.narracion))) errores.push('frase fija prohibida: "La lección es esta"');
       const orden = ["gancho", "contexto", "decision", "consecuencia", "aprendizaje", "cierre"];

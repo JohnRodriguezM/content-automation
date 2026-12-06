@@ -99,7 +99,13 @@ async function bajar(dir, nombre) {
 
 let _archivo = null;
 function listaArchivo() {
-  if (!_archivo) _archivo = lsf(`${ARCHIVO}/`, "*.mp4").map((n) => n.match(/^(\d{3})-/)?.[1]).filter(Boolean).sort();
+  if (!_archivo) {
+    // 5-dic: primero los documentales (en Instagram sacan ~5 veces más vistas que los cortos); los de formatos viejos
+    // (mixto, tablero: 008-017) quedan al final del archivo.
+    const viejo = (n) => (/-john-(mixto|tablero)\.mp4$/.test(n) ? 1 : 0);
+    _archivo = lsf(`${ARCHIVO}/`, "*.mp4").filter((n) => /^\d{3}-/.test(n))
+      .sort((a, b) => viejo(a) - viejo(b) || a.localeCompare(b)).map((n) => n.slice(0, 3));
+  }
   return _archivo;
 }
 function siguienteArchivo(e) {
