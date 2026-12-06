@@ -8,7 +8,9 @@
  *                          "video":<inicio del texto del video>,"texto":…,"fecha":…,"likes":…}
  *              (sin nombres de usuario: el log de un repo público lo ve cualquiera)
  *   responder  publica RESPUESTAS (JSON: [{"red":"tiktok"|"youtube","post":"…","id":"<id del comentario>","texto":"…"}]).
- *              Antes de cada una vuelve a mirar que el comentario no tenga ya respuesta de la cuenta.
+ *              Antes de cada una vuelve a mirar que el comentario no tenga ya respuesta de la cuenta. En TikTok, además, le da like.
+ *   megusta    le da like a los comentarios de TikTok que todavía no lo tienen (YouTube no deja dar like a comentarios por
+ *              la API), menos los que tienen enlaces, spam o insultos. Máximo MAX_LIKES por corrida, despacio.
  * Sin dependencias: Node 20.
  */
 import { readFile, readdir } from "node:fs/promises";
@@ -19,6 +21,9 @@ const CUENTAS = { tiktok: "6b14a9272b679400eb148bc6", youtube: "6b14a9667892f7a2
 const MODO = process.env.MODO || "leer";
 const MAX_RESPUESTAS = 60;
 const MAX_TEXTO = 150; // TikTok no deja respuestas más largas
+const MAX_LIKES = Number(process.env.MAX_LIKES || 250);
+// No se les da like a enlaces, spam ni insultos (un like se ve como que la cuenta está de acuerdo).
+const NO_LIKE = /https?:\/\/|www\.|\.com\b|direct|dirесt|te ayudamos|cancelar tu servicio|ladr[oó]n|ladrones|ratas?\b|porquer[ií]a|\bkk\b|cafres?|hp\b|hijueputa|malparid|gonorrea|estafa|mierda/i;
 
 const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
 async function z(method, ruta, body, intento = 0) {
@@ -127,9 +132,28 @@ async function main() {
         const j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto });
         (actual.replies ||= []).push({ from: { isOwner: true } });
         console.log(`✔ ${r.red} ${r.id} → ${j.data?.commentId || "ok"}`);
+        if (r.red === "tiktok" && !actual.isLiked && !NO_LIKE.test(actual.message || "")) {
+          try { await z("POST", `/inbox/comments/${r.post}/${r.id}/like`, { accountId: cuenta }); actual.isLiked = true; console.log(`♥ ${r.red} ${r.id}`); }
+          catch (e) { console.log(`  (sin like: ${e.message})`); }
+        }
       } catch (e) { console.log(`✘ ${r.red} ${r.id}: ${e.message}`); }
       await espera(4000); // despacio: muchas respuestas seguidas parecen spam
     }
+    return;
+  }
+  if (MODO === "megusta") {
+    let n = 0, fallas = 0;
+    const cuenta = CUENTAS.tiktok;
+    for (const p of await postsConComentarios(cuenta)) {
+      for (const c of await comentarios(p.id, cuenta)) {
+        if (n >= MAX_LIKES || fallas >= 5) break;
+        if (c.from?.isOwner || c.isLiked || c.isHidden || NO_LIKE.test(c.message || "")) continue;
+        try { await z("POST", `/inbox/comments/${p.id}/${c.id}/like`, { accountId: cuenta }); n++; console.log(`♥ tiktok ${c.id}`); }
+        catch (e) { fallas++; console.log(`✘ like tiktok ${c.id}: ${e.message}`); }
+        await espera(2500);
+      }
+    }
+    console.log(`== likes dados: ${n}${n >= MAX_LIKES ? " (tope de la corrida; quedan más)" : ""}`);
     return;
   }
   throw new Error(`MODO desconocido: ${MODO}`);

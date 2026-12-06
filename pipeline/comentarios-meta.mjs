@@ -8,6 +8,9 @@
  *              (sin nombres de usuario: el log de un repo público lo ve cualquiera)
  *   responder  publica las respuestas de RESPUESTAS (JSON: [{"red":"ig"|"fb","id":"<id del comentario>","texto":"…"}]).
  *              Antes de cada una vuelve a mirar que no tenga ya respuesta de la cuenta, para no contestar dos veces.
+ *              En Facebook, además, la Página le da like al comentario.
+ *   megusta    la Página le da like a los comentarios de Facebook que todavía no lo tienen, menos enlaces, spam o insultos.
+ *              (Instagram no deja dar like a comentarios por la API: eso solo se puede en la app.)
  * Sin dependencias: Node 20 + (opcional) rclone para saber el guion de los videos del archivo.
  */
 import { readFile } from "node:fs/promises";
@@ -22,6 +25,7 @@ const TOKEN = process.env.META_TOKEN || "";
 const MODO = process.env.MODO || "leer";
 const MEDIOS = Number(process.env.MEDIOS || 60); // cuántas publicaciones recientes revisar en cada red
 const MAX_RESPUESTAS = 60;
+const NO_LIKE = /https?:\/\/|www\.|\.com\b|direct|dirесt|te ayudamos|cancelar tu servicio|ladr[oó]n|ladrones|ratas?\b|porquer[ií]a|\bkk\b|cafres?|hp\b|hijueputa|malparid|gonorrea|estafa|mierda/i;
 
 async function api(method, ruta, params = {}, token = TOKEN) {
   const url = new URL(ruta.startsWith("http") ? ruta : `${G}/${ruta}`);
@@ -138,9 +142,26 @@ async function main() {
           ? await api("POST", `${r.id}/replies`, { message: texto })
           : await api("POST", `${r.id}/comments`, { message: texto }, await tokenPagina());
         console.log(`✔ ${r.red} ${r.id} → ${j.id}`);
+        if (r.red === "fb") await api("POST", `${r.id}/likes`, {}, await tokenPagina()).then(() => console.log(`♥ fb ${r.id}`)).catch((e) => console.log(`  (sin like: ${e.message})`));
       } catch (e) { console.log(`✘ ${r.red} ${r.id}: ${e.message}`); }
       await new Promise((ok) => setTimeout(ok, 1500));
     }
+    return;
+  }
+  if (MODO === "megusta") {
+    const pt = await tokenPagina();
+    let n = 0;
+    const videos = await todas(`${PAGE_ID}/videos`, { fields: "id", limit: "50" }, pt, MEDIOS);
+    for (const v of videos) {
+      const cs = await todas(`${v.id}/comments`, { fields: "id,message,from{id},user_likes", limit: "50", filter: "toplevel" }, pt);
+      for (const c of cs) {
+        if (c.from?.id === PAGE_ID || c.user_likes || NO_LIKE.test(c.message || "")) continue;
+        try { await api("POST", `${c.id}/likes`, {}, pt); n++; console.log(`♥ fb ${c.id}`); }
+        catch (e) { console.log(`✘ like fb ${c.id}: ${e.message}`); }
+        await new Promise((ok) => setTimeout(ok, 1500));
+      }
+    }
+    console.log(`== likes dados en Facebook: ${n}`);
     return;
   }
   throw new Error(`MODO desconocido: ${MODO}`);

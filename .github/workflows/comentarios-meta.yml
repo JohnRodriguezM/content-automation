@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "leer | responder"
+        description: "leer | responder | megusta (likes a los comentarios que no lo tienen)"
         required: false
         default: leer
       respuestas:
@@ -24,7 +24,7 @@ permissions:
 jobs:
   comentarios:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     env:
       META_TOKEN: ${{ secrets.META_TOKEN }}
       MODO: ${{ inputs.modo || 'leer' }}
