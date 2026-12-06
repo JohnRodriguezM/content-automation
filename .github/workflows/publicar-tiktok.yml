@@ -1,0 +1,59 @@
+name: Publicar en TikTok
+
+# Programa en Zernio los cortos de John de cada franja (07:30, 10:30, 12:30, 14:30, 16:30, 19:30 de Bogotá) unas
+# 2,5 horas antes y revisa que hayan salido (pipeline/publicar-tiktok.mjs). Corre cada hora de 6 a. m. a 8 p. m. de
+# Bogotá. El estado queda en publicar/estado-tiktok.json. Sin el secreto ZERNIO_API_KEY_JOHN no hace nada.
+on:
+  schedule:
+    - cron: "7 0,1,11-23 * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "programado | ensayo (borrador en Zernio que se borra) | ahora (publica ya el item)"
+        required: false
+        default: programado
+      item:
+        description: "id del guion (ej. 2026-12-06-presto-nutresa), para ensayo o ahora"
+        required: false
+        default: ""
+
+concurrency:
+  group: publicar-tiktok
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY_JOHN }}
+      MODO: ${{ inputs.modo || 'programado' }}
+      ITEM: ${{ inputs.item }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+
+      - name: Instalar rclone
+        if: env.ZERNIO_API_KEY != ''
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+
+      - name: Publicar
+        run: node pipeline/publicar-tiktok.mjs
+
+      - name: Guardar estado
+        if: always()
+        run: |
+          [ -z "$(git status --porcelain publicar/)" ] && exit 0
+          git config user.name "publicador-john"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publicar/
+          git commit -m "Estado de publicación en TikTok"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
