@@ -3,7 +3,7 @@
   "pilar": "negocios",
   "narrador": "john",
   "logo": {
-    "busqueda": "Avianca logo",
+    "busqueda": "Avianca 2023 wordmark.svg",
     "fuente": "commons",
     "modo": "relleno",
     "filtro": "ninguno"
@@ -19,7 +19,7 @@
   "escenas": [
     {
       "bloque": "gancho",
-      "narracion": "[serious] Avianca y LATAM pelean por el cielo colombiano. Pero en 2025, la que más creció fue otra. ¿Sabes cuál?",
+      "narracion": "[serious] Avianca y LATAM pelean el cielo colombiano. Pero en 2025, la que más creció fue otra. ¿Sabes cuál?",
       "imagenes": [
         {
           "busqueda": "Aviones de Avianca y LATAM (Colombia)",
@@ -41,7 +41,7 @@
     },
     {
       "bloque": "contexto",
-      "narracion": "Avianca sigue siendo la más grande: movió 22,1 millones de pasajeros.",
+      "narracion": "Avianca sigue siendo la más grande: 22 millones de pasajeros.",
       "imagenes": [
         {
           "busqueda": "A320-Avianca",
@@ -51,7 +51,7 @@
         }
       ],
       "destacar": [
-        "22,1 millones"
+        "la más grande"
       ],
       "segun": "según la Aerocivil",
       "motion": [
@@ -65,7 +65,7 @@
     },
     {
       "bloque": "contexto",
-      "narracion": "Pero fueron 3,3 % menos que en 2024.",
+      "narracion": "Pero perdió pasajeros frente a 2024.",
       "imagenes": [
         {
           "busqueda": "Avianca Airbus A320",
@@ -75,7 +75,7 @@
         }
       ],
       "destacar": [
-        "3,3 % menos"
+        "perdió pasajeros"
       ],
       "motion": [
         {
@@ -88,7 +88,7 @@
     },
     {
       "bloque": "decision",
-      "narracion": "LATAM quedó segunda, con 9,7 millones. Y cayó todavía más: 6,6 %.",
+      "narracion": "LATAM quedó segunda, con casi 10 millones. Y cayó todavía más.",
       "imagenes": [
         {
           "busqueda": "A320 NEO LATAM SBPA (36886103586)",
@@ -98,7 +98,7 @@
         }
       ],
       "destacar": [
-        "6,6 %"
+        "cayó todavía más"
       ],
       "motion": [
         {
@@ -118,7 +118,7 @@
     },
     {
       "bloque": "decision",
-      "narracion": "[pause] Entre las dos todavía tienen el 55 % de los pasajeros del país.",
+      "narracion": "[pause] Aun así, entre las dos tienen más de la mitad de los pasajeros.",
       "imagenes": [
         {
           "busqueda": "El Dorado airport Bogotá terminal",
@@ -128,7 +128,7 @@
         }
       ],
       "destacar": [
-        "55 %"
+        "más de la mitad"
       ],
       "motion": [
         {
@@ -141,7 +141,7 @@
     },
     {
       "bloque": "consecuencia",
-      "narracion": "La que más creció fue JetSMART: llegó a 4,4 millones, un 132 % más.",
+      "narracion": "La que más creció fue JetSMART: más que duplicó sus pasajeros.",
       "imagenes": [
         {
           "busqueda": "CC-AWJ JetSMART A320neo golden 24.04.2022",
@@ -151,7 +151,7 @@
         }
       ],
       "destacar": [
-        "132 %"
+        "más que duplicó"
       ],
       "segun": "según la Aerocivil",
       "motion": [
