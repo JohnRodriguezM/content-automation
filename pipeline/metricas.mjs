@@ -172,10 +172,11 @@ async function filasMeta(desde, ahora) {
     const id = item.startsWith("corto:") ? item.slice(6) : item.startsWith("archivo:") ? archivo[item.slice(8)] || "" : "";
     const base = id && guiones.has(id) ? datosGuion(id) : { guion: id };
     const origen = item.startsWith("archivo:") ? "archivo" : "corto";
+    const fp = /^\d{4}-\d{2}-\d{2} \d\d:\d\d$/.test(franja) ? franja.slice(11) : "manual";
     if (r.ig?.ok && r.ig.en && new Date(r.ig.en) >= desde) {
       const m = await metricasMeta(`${r.ig.id}/insights`, ["views", "reach", "likes", "comments", "shares", "saved", "ig_reels_avg_watch_time"], META);
       filas.push({
-        red: "ig", publicado: bogota(r.ig.en), franja_publicacion: franja.slice(11), origen, horas: Math.round(((ahora - new Date(r.ig.en)) / 3600e3) * 10) / 10,
+        red: "ig", publicado: bogota(r.ig.en), franja_publicacion: fp, origen, horas: Math.round(((ahora - new Date(r.ig.en)) / 3600e3) * 10) / 10,
         vistas: m.views, alcance: m.reach, likes: m.likes, comentarios: m.comments, compartidos: m.shares, guardados: m.saved, seguidores: null,
         promedio_s: m.ig_reels_avg_watch_time != null ? Math.round(m.ig_reels_avg_watch_time / 100) / 10 : null, url: r.ig.permalink || "", ...base,
       });
@@ -183,7 +184,7 @@ async function filasMeta(desde, ahora) {
     if (r.fb?.ok && r.fb.en && new Date(r.fb.en) >= desde) {
       const m = await metricasMeta(`${r.fb.id}/video_insights`, ["blue_reels_play_count", "post_impressions_unique", "post_video_avg_time_watched"], pt, { period: "lifetime" });
       filas.push({
-        red: "fb", publicado: bogota(r.fb.en), franja_publicacion: franja.slice(11), origen, horas: Math.round(((ahora - new Date(r.fb.en)) / 3600e3) * 10) / 10,
+        red: "fb", publicado: bogota(r.fb.en), franja_publicacion: fp, origen, horas: Math.round(((ahora - new Date(r.fb.en)) / 3600e3) * 10) / 10,
         vistas: m.blue_reels_play_count, alcance: m.post_impressions_unique, seguidores: null,
         promedio_s: m.post_video_avg_time_watched != null ? Math.round(m.post_video_avg_time_watched / 100) / 10 : null, url: r.fb.permalink || "", ...base,
       });

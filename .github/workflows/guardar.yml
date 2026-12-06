@@ -33,7 +33,6 @@ jobs:
     timeout-minutes: 15
     env:
       TIPO: ${{ inputs.tipo || 'guion' }}
-      DATOS: ${{ inputs.datos }}
       ENSAYO: ${{ inputs.ensayo || '0' }}
     steps:
       - uses: actions/checkout@v5
@@ -45,6 +44,8 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Escribir
         id: g
+        env:
+          DATOS: ${{ inputs.datos }}
         run: node pipeline/guardar.mjs
       - name: Validar
         if: env.TIPO == 'guion' && steps.g.outputs.archivos != ''

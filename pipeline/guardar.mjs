@@ -61,6 +61,7 @@ if (TIPO === "revision") {
       const ordenada = { id, ...Object.fromEntries(Object.entries(nueva).filter(([k]) => k !== "id")) };
       if (i >= 0) h[i] = ordenada; else h.push(ordenada);
     } else if (!existe || i < 0) throw new Error(`${id}: falta la entrada del historial`);
+    g.id = id; // el validador exige que coincida con el nombre del archivo
     await writeFile(ruta, JSON.stringify(g, null, 2) + "\n");
     escritos.push(ruta);
     console.log(`GUARDADO ${ruta}${existe ? " (reemplazado)" : ""}`);
