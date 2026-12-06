@@ -48,3 +48,17 @@ jobs:
           get "$ig/media" --data-urlencode "fields=timestamp,caption,media_product_type" --data-urlencode "limit=80" | jq -r '.data[]? | "\(.timestamp[0:16]) \(.media_product_type) \((.caption // "") | split("\n")[0] | .[0:90])"'
           echo "== Facebook (últimos 80 videos)"
           curl -sS -G "$G/$pid/videos" --data-urlencode "access_token=$pt" --data-urlencode "fields=created_time,description,title" --data-urlencode "limit=80" | jq -r '.data[]? | "\(.created_time[0:16]) \((.title // .description // "") | split("\n")[0] | .[0:90])"'
+
+      - name: Comentarios recientes (prueba de lectura)
+        run: |
+          get() { curl -sS -G "$G/$1" --data-urlencode "access_token=$TOKEN" "${@:2}"; }
+          cuentas=$(get me/accounts --data-urlencode "fields=id,access_token,instagram_business_account{id}")
+          ig=$(echo "$cuentas" | jq -r '[.data[]?.instagram_business_account.id | select(.)][0] // empty')
+          pid=$(echo "$cuentas" | jq -r '.data[0].id // empty')
+          pt=$(echo "$cuentas" | jq -r '.data[0].access_token // empty'); [ -n "$pt" ] && echo "::add-mask::$pt"
+          echo "== IG: comentarios de los últimos 10 reels"
+          get "$ig/media" --data-urlencode "fields=id,timestamp,comments_count,comments.limit(5){id,text,timestamp,username,replies{text,username}}" --data-urlencode "limit=10" \
+            | jq -r '.data[]? | "\(.timestamp[0:16]) \(.id) comentarios=\(.comments_count)", (.comments.data[]? | "    · \(.timestamp[0:16]) \(.text[0:80]) (respuestas: \([.replies.data[]?.username] | join(",")))"), (.error.message // empty)'
+          echo "== FB: comentarios de los últimos 10 videos de la página"
+          curl -sS -G "$G/$pid/videos" --data-urlencode "access_token=$pt" --data-urlencode "fields=id,created_time,comments.limit(5).summary(true){id,message,created_time,comments{message}}" --data-urlencode "limit=10" \
+            | jq -r '.data[]? | "\(.created_time[0:16]) \(.id) comentarios=\(.comments.summary.total_count // 0)", (.comments.data[]? | "    · \(.created_time[0:16]) \(.message[0:80]) (respuestas: \([.comments.data[]?.message] | length))"), (.error.message // empty)'
