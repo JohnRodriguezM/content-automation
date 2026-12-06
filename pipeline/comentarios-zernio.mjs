@@ -1,0 +1,131 @@
+/**
+ * Comentarios de TikTok (@johnjrodriguez_) y YouTube (johnrodriguez1433) con Zernio.
+ * Lo usa la tarea programada "Responder comentarios · John" (Instagram y Facebook: pipeline/comentarios-meta.mjs).
+ *
+ * Modos (variable MODO):
+ *   leer       imprime los comentarios de primer nivel que todavía no tienen respuesta de la cuenta, del más nuevo al más viejo:
+ *              COMENTARIO {"red":"tiktok"|"youtube","post":<id del video>,"id":<id del comentario>,"guion":<id del guion o "">,
+ *                          "video":<inicio del texto del video>,"texto":…,"fecha":…,"likes":…}
+ *              (sin nombres de usuario: el log de un repo público lo ve cualquiera)
+ *   responder  publica RESPUESTAS (JSON: [{"red":"tiktok"|"youtube","post":"…","id":"<id del comentario>","texto":"…"}]).
+ *              Antes de cada una vuelve a mirar que el comentario no tenga ya respuesta de la cuenta.
+ * Sin dependencias: Node 20.
+ */
+import { readFile, readdir } from "node:fs/promises";
+
+const API = "https://zernio.com/api/v1";
+const KEY = process.env.ZERNIO_API_KEY || "";
+const CUENTAS = { tiktok: "6b14a9272b679400eb148bc6", youtube: "6b14a9667892f7a2b48259aa" };
+const MODO = process.env.MODO || "leer";
+const MAX_RESPUESTAS = 60;
+const MAX_TEXTO = 150; // TikTok no deja respuestas más largas
+
+async function z(method, ruta, body) {
+  const res = await fetch(`${API}${ruta}`, {
+    method,
+    headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json", ...(body?.commentId ? { "Idempotency-Key": `resp-${body.commentId}` } : {}) },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  const t = await res.text();
+  let j = {};
+  try { j = JSON.parse(t); } catch {}
+  if (!res.ok) throw new Error(`${method} ${ruta.split("?")[0]}: ${res.status} ${j.error || j.message || t.slice(0, 200)}`);
+  return j;
+}
+
+/** Inicio del texto de cada video → id del guion (para los que John subió a mano, que no están en el estado). */
+async function indiceGuiones() {
+  const norm = (s) => String(s || "").replace(/\[\[|\]\]/g, "").replace(/\[[a-z ]+\]\s*/g, "").toLowerCase().replace(/\s+/g, " ").trim();
+  const claves = [];
+  for (const f of await readdir("guiones")) {
+    if (!f.endsWith(".json")) continue;
+    try {
+      const g = JSON.parse(await readFile(`guiones/${f}`, "utf8"));
+      if (g.narrador !== "john") continue;
+      const id = f.replace(/\.json$/, "");
+      for (const c of [g.portada?.texto, g.escenas?.[0]?.narracion, (g.caption || "").slice(0, 80)]) {
+        const k = norm(c).slice(0, 50);
+        if (k.length >= 20) claves.push([k, id]);
+      }
+    } catch {}
+  }
+  return (texto) => {
+    const t = norm(texto);
+    let mejor = "";
+    for (const [k, id] of claves) if (t.includes(k) && id > mejor) mejor = id; // si hay varias, la versión más nueva
+    return mejor;
+  };
+}
+
+async function postsConComentarios(cuenta) {
+  const out = [];
+  let cursor = "";
+  for (let i = 0; i < 10; i++) {
+    const j = await z("GET", `/inbox/comments?accountId=${cuenta}&minComments=1&limit=50${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ""}`);
+    out.push(...(j.data || []).filter((p) => p.commentCount > 0));
+    if (!j.pagination?.hasMore || !j.pagination?.nextCursor) break;
+    cursor = j.pagination.nextCursor;
+  }
+  return out;
+}
+
+async function comentarios(post, cuenta) {
+  const out = [];
+  let cursor = "";
+  for (let i = 0; i < 10; i++) {
+    const j = await z("GET", `/inbox/comments/${post}?accountId=${cuenta}&limit=100&view=full${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ""}`);
+    out.push(...(j.comments || []));
+    if (!j.pagination?.hasMore || !(j.pagination?.cursor || j.pagination?.nextCursor)) break;
+    cursor = j.pagination.cursor || j.pagination.nextCursor;
+  }
+  return out;
+}
+const respondido = (c) => (c.replies || []).some((r) => r.from?.isOwner);
+
+async function main() {
+  if (!KEY) throw new Error("Falta ZERNIO_API_KEY");
+  if (MODO === "leer") {
+    const guionDe = await indiceGuiones();
+    for (const [red, cuenta] of Object.entries(CUENTAS)) {
+      try {
+        const lista = [];
+        for (const p of await postsConComentarios(cuenta)) {
+          const guion = guionDe(p.content);
+          for (const c of await comentarios(p.id, cuenta)) {
+            if (c.from?.isOwner || respondido(c) || c.isHidden) continue;
+            lista.push({ red, post: p.id, id: c.id, guion, video: String(p.content || "").slice(0, 120), texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0 });
+          }
+        }
+        console.log(`== ${red}: ${lista.length} comentario(s) sin respuesta`);
+        for (const c of lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)))) console.log(`COMENTARIO ${JSON.stringify(c)}`);
+      } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
+    }
+    return;
+  }
+  if (MODO === "responder") {
+    let lista = [];
+    try { lista = JSON.parse(process.env.RESPUESTAS || "[]"); } catch { throw new Error("RESPUESTAS no es JSON válido"); }
+    if (lista.length > MAX_RESPUESTAS) throw new Error(`máximo ${MAX_RESPUESTAS} respuestas por corrida`);
+    const cache = new Map(); // comentarios de cada video, leídos una vez por corrida
+    for (const r of lista) {
+      const texto = String(r.texto || "").trim();
+      const cuenta = CUENTAS[r.red];
+      if (!cuenta || !r.post || !r.id || !texto) { console.log(`✘ respuesta inválida: ${JSON.stringify(r).slice(0, 120)}`); continue; }
+      if (texto.length > MAX_TEXTO || /https?:\/\//i.test(texto)) { console.log(`✘ ${r.red} ${r.id}: más de ${MAX_TEXTO} caracteres o con enlace; no se publica`); continue; }
+      try {
+        if (!cache.has(r.post)) cache.set(r.post, await comentarios(r.post, cuenta));
+        const actual = cache.get(r.post).find((c) => c.id === r.id);
+        if (!actual) { console.log(`= ${r.red} ${r.id}: el comentario ya no está`); continue; }
+        if (respondido(actual)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
+        const j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto });
+        (actual.replies ||= []).push({ from: { isOwner: true } });
+        console.log(`✔ ${r.red} ${r.id} → ${j.data?.commentId || "ok"}`);
+      } catch (e) { console.log(`✘ ${r.red} ${r.id}: ${e.message}`); }
+      await new Promise((ok) => setTimeout(ok, 4000)); // despacio: muchas respuestas seguidas parecen spam
+    }
+    return;
+  }
+  throw new Error(`MODO desconocido: ${MODO}`);
+}
+
+main().catch((e) => { console.error(`✘ ${e.message}`); process.exitCode = 1; });

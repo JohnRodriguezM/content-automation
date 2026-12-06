@@ -1,0 +1,37 @@
+name: Comentarios de TikTok y YouTube
+
+# Lee los comentarios sin respuesta de TikTok y YouTube (Zernio), o publica respuestas (pipeline/comentarios-zernio.mjs).
+# Lo dispara la tarea programada "Responder comentarios · John".
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "leer | responder"
+        required: false
+        default: leer
+      respuestas:
+        description: 'Solo para responder: JSON [{"red":"tiktok|youtube","post":"<id del video>","id":"<id del comentario>","texto":"…"}]'
+        required: false
+        default: "[]"
+
+concurrency:
+  group: comentarios-zernio
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  comentarios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY_JOHN }}
+      MODO: ${{ inputs.modo || 'leer' }}
+      RESPUESTAS: ${{ inputs.respuestas }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Comentarios
+        run: node pipeline/comentarios-zernio.mjs
