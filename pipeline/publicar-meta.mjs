@@ -2,14 +2,15 @@
  * Publica los videos de John en Instagram (@johnjrodriguez09) y en la Página de Facebook "John - Marcas de Colombia"
  * con la API de Meta, desde Google Drive. Sin dependencias: Node 20 (fetch) + rclone.
  *
- * Calendario (hora de Bogotá), 6 al día mientras quede archivo (desde el 6-dic; antes 5) y luego 3 (paridad con TikTok):
- *   07:30 corto del día (franja 07:30)      11:30 archivo (ig-john/1-marcas-colombia, en orden)
- *   13:30 corto del día (franja 12:30)      15:30 archivo
- *   17:30 corto de las 16:30 si lo hay, si no archivo
- *   19:30 corto del día (franja 19:30, Guerra de marcas)
+ * Calendario (hora de Bogotá), desde el 6-dic: los 5 cortos diarios de TikTok + 1 del archivo (paridad con TikTok;
+ * el archivo son los videos que ya salieron en TikTok y todavía no en Instagram):
+ *   07:30 corto 07:30     10:30 corto 10:30     13:30 corto 12:30
+ *   15:30 corto 14:30 (el que desplaza la noticia) si lo hay, si no archivo
+ *   17:30 corto 16:30     19:30 corto 19:30 (Guerra de marcas)
+ * Si una franja de corto no tiene video ese día, o no está en Drive, se usa el siguiente del archivo. Cuando el archivo
+ * se acabe, quedan solo los cortos: lo mismo que TikTok.
  * Portada: la del item; si falta en ig-john, se busca <id>-portada.jpg en el resto de Drive. Si no hay ninguna, el log dice
  * "⚠ sin portada" (la tarea programada que dispara el publicador se lo avisa a John).
- * Si una franja de corto no tiene video ese día, o no está en Drive, se usa el siguiente del archivo.
  *
  * Modos (variable MODO):
  *   programado  publica la franja vencida más antigua que falte (una por corrida) y guarda el estado
@@ -43,10 +44,11 @@ const INICIO = new Date("2026-12-02T13:00:00-05:00"); // las franjas anteriores 
 const MAX_INTENTOS = 3;
 const FRANJAS = [
   { hora: "07:30", corto: "07:30" },
-  { hora: "11:30" },
+  { hora: "11:30", hasta: "2026-12-05" }, // archivo (hasta el 5-dic)
+  { hora: "10:30", corto: "10:30", desde: "2026-12-06" },
   { hora: "13:30", corto: "12:30" },
-  { hora: "15:30", desde: "2026-12-06" }, // sexta del día, del archivo (el documental largo es lo que más rinde en Instagram)
-  { hora: "17:30", corto: "16:30" }, // la franja de 16:30 de TikTok (noticia o especial) si la hay; si no, archivo
+  { hora: "15:30", corto: "14:30", desde: "2026-12-06" }, // el corto que desplaza la noticia; si no hay, archivo
+  { hora: "17:30", corto: "16:30" },
   { hora: "19:30", corto: "19:30" },
 ];
 
@@ -80,7 +82,7 @@ function vencidas(e, ahora = new Date()) {
   const out = [];
   for (const fecha of [ayer, hoy]) for (const f of FRANJAS) {
     const t = horaFranja(fecha, f.hora);
-    if (t > ahora || t < INICIO || ahora - t > 24 * 3600e3 || (f.desde && fecha < f.desde)) continue;
+    if (t > ahora || t < INICIO || ahora - t > 24 * 3600e3 || (f.desde && fecha < f.desde) || (f.hasta && fecha > f.hasta)) continue;
     const clave = `${fecha} ${f.hora}`;
     if (!franjaLista(e.franjas[clave])) out.push({ clave, fecha, ...f });
   }
