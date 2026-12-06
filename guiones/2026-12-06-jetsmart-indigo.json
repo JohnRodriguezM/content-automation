@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-06-jetsmart-indigo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[JetSMART]]?",
+    "dato": "Nació en Chile",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "JetSMART nació en Chile y vuela rutas nacionales en Colombia desde 2024 (cerca del 24 % del mercado de Medellín en 2025); su matriz, registrada en Reino Unido, es 64,62 % de Indigo Partners (fondo de Phoenix, Arizona, que invirtió en Frontier y Volaris) y 35,38 % de American Airlines, que pagó US$115 millones en 2022",
+  "pregunta_principal": "¿Tú has volado en JetSMART?",
+  "promesa": "Avianca contra LATAM",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] JetSMART nació en Chile. Pero su dueño no es chileno. ¿Adivinas de dónde es?",
+      "imagenes": [
+        {
+          "busqueda": "Jet Smart Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "José María Córdova International Airport",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no es chileno"
+      ],
+      "titulo": "Su dueño no es [[chileno]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hace rutas nacionales en Colombia desde 2024, con bases en Bogotá y Medellín.",
+      "imagenes": [
+        {
+          "busqueda": "JetSmart Airbus A320-232(WL) CC-AWC at Santiago Airport.",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "desde 2024"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "etiqueta": "JetSMART · Chile"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025 ya tenía cerca del 24 % del mercado de Medellín.",
+      "imagenes": [
+        {
+          "busqueda": "José María Córdova International Airport",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "24 %"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "24 %",
+          "etiqueta": "del mercado de Medellín (2025)",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero sus papeles, presentados en Londres, muestran quién manda.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "quién manda"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La Tercera",
+          "fecha": "30 jun. 2024",
+          "titular": "JetSMART Airlines transparenta sus números y sus accionistas",
+          "resaltar": "sus accionistas"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Un 35 % es de American Airlines, que pagó 115 millones de dólares en 2022.",
+      "imagenes": [
+        {
+          "busqueda": "American Airlines Airbus A321",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "American Airlines"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "35 %",
+          "etiqueta": "de JetSMART es de American Airlines",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El otro 65 % es de Indigo Partners, un fondo de Phoenix, Arizona.",
+      "imagenes": [
+        {
+          "busqueda": "Downtown Phoenix skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Indigo Partners"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "phoenix",
+          "hasta": "medellin",
+          "etiqueta": "Indigo · Arizona"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El mismo fondo que invirtió en Frontier y en Volaris.",
+      "imagenes": [
+        {
+          "busqueda": "CC-AWJ JetSMART A320neo golden 24.04.2022",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Frontier",
+        "Volaris"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Frontier · EE. UU."
+            },
+            {
+              "icono": "edificio",
+              "texto": "Volaris · México"
+            },
+            {
+              "icono": "edificio",
+              "texto": "JetSMART · Sudamérica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Avianca contra LATAM.",
+      "imagenes": [
+        {
+          "busqueda": "Aviones de Avianca y LATAM (Colombia)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de JetSMART? Según los estados financieros de 2022 de su matriz, JetSmart Holdings Limited, registrada en el Reino Unido, el 64,62 % es de Indigo Andean Partner, vehículo de Indigo Partners, y el 35,38 % de American Airlines, que pagó US$115 millones el 28 de diciembre de 2022 (La Tercera, 30 jun. 2024).\n\nIndigo Partners es un fondo de capital privado de Phoenix, Arizona, cofundado por Bill Franke en 2002, que ha invertido en aerolíneas de bajo costo como Frontier (Estados Unidos), Volaris (México), Wizz Air y JetSMART (Diario Financiero, 2021).\n\nEn Colombia, JetSMART vuela rutas nacionales desde 2024, con bases en Bogotá y Rionegro; en junio de 2025 tenía el 12 % de las operaciones domésticas y cerca del 24 % del mercado de Medellín (Valora Analitik).\n\nFuentes: La Tercera (30 jun. 2024), Diario Financiero (29 jul. 2021), Valora Analitik (25 jun. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#JetSMART",
+    "#Aerolineas",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "JetSmart Holdings Limited (Reino Unido): 64,62 % Indigo Andean Partner LLC y 35,38 % American Airlines, que pagó US$115 millones el 28 de diciembre de 2022; Colombia se sumó a sus operaciones en 2024",
+      "url": "https://www.latercera.com/pulso/noticia/jetsmart-airlines-transparenta-sus-numeros-y-sus-accionistas/NOOOH5TFYFGD5J56EMYYOIGYUI/"
+    },
+    {
+      "afirmacion": "Indigo Partners es un fondo de Phoenix, Arizona, cofundado por Bill Franke en 2002, con inversiones en Wizz Air, Frontier, Volaris, JetSMART y Cebu Pacific",
+      "url": "https://www.df.cl/empresas/multinacionales/indigo-partners-el-fondo-detras-de-los-planes-de-crecimiento-de-la"
+    },
+    {
+      "afirmacion": "Junio de 2025: JetSMART llevaba poco más de 12 meses en el mercado doméstico colombiano, con 12 % de las operaciones locales y cerca del 24 % del mercado de Medellín; bases en Bogotá y Rionegro",
+      "url": "https://www.valoraanalitik.com/jetsmart-llegaria-a-cinco-millones-de-pasajeros-en-colombia/"
+    }
+  ],
+  "respuesta": [
+    "Indigo",
+    "Arizona"
+  ]
+}

@@ -2192,7 +2192,8 @@
       "Barrilete"
     ],
     "categoria": "marcas-colombia",
-    "franja": "07:30"
+    "franja": "07:30",
+    "cierre": "bando"
   },
   {
     "id": "2026-12-06-presto-nutresa",
@@ -2206,7 +2207,51 @@
       "Gilinski"
     ],
     "categoria": "marcas-colombia",
-    "franja": "12:30"
+    "franja": "12:30",
+    "cierre": "bando"
+  },
+  {
+    "id": "2026-12-06-dominos-alsea",
+    "tema": "Domino's no opera directamente en Colombia: desde 2008 la franquicia maestra es de la mexicana Alsea, que opera 106 tiendas y subfranquicia 54; Alsea también maneja los 71 Starbucks del país y en julio de 2026 vendió Archie's a una empresa de Cali",
+    "pilar": "negocios",
+    "narrador": "john",
+    "protagonistas": [
+      "Domino's",
+      "Alsea",
+      "Starbucks",
+      "Archie's"
+    ],
+    "categoria": "marcas-colombia",
+    "franja": "10:30",
+    "cierre": "bando"
+  },
+  {
+    "id": "2026-12-06-jetsmart-indigo",
+    "tema": "JetSMART nació en Chile y vuela rutas nacionales en Colombia desde 2024 (cerca del 24 % del mercado de Medellín en 2025); su matriz, registrada en Reino Unido, es 64,62 % de Indigo Partners (fondo de Phoenix, Arizona, que invirtió en Frontier y Volaris) y 35,38 % de American Airlines, que pagó US$115 millones en 2022",
+    "pilar": "negocios",
+    "narrador": "john",
+    "protagonistas": [
+      "JetSMART",
+      "Indigo Partners",
+      "American Airlines"
+    ],
+    "categoria": "marcas-colombia",
+    "franja": "16:30",
+    "cierre": "promesa"
+  },
+  {
+    "id": "2026-12-06-avianca-contra-latam",
+    "tema": "En 2025 Avianca movió 22,1 millones de pasajeros (−3,3 %) y LATAM 9,7 millones (−6,6 %); juntas tienen el 55,4 %. JetSMART fue tercera con 4,4 millones (+132,3 %), y entre enero y octubre de 2026 JetSMART y Wingo lideraron el crecimiento doméstico (19,8 % en promedio)",
+    "pilar": "negocios",
+    "narrador": "john",
+    "protagonistas": [
+      "Avianca",
+      "LATAM",
+      "JetSMART"
+    ],
+    "categoria": "marcas-colombia",
+    "franja": "19:30",
+    "cierre": "bando"
   },
   {
     "id": "2026-12-06-makro-contra-d1",

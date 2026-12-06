@@ -1,0 +1,239 @@
+{
+  "id": "2026-12-06-avianca-contra-latam",
+  "pilar": "negocios",
+  "narrador": "john",
+  "logo": {
+    "busqueda": "Avianca logo",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "portada": {
+    "texto": "Avianca contra [[LATAM]]",
+    "dato": "Las dos perdieron en 2025",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "En 2025 Avianca movió 22,1 millones de pasajeros (−3,3 %) y LATAM 9,7 millones (−6,6 %); juntas tienen el 55,4 %. JetSMART fue tercera con 4,4 millones (+132,3 %), y entre enero y octubre de 2026 JetSMART y Wingo lideraron el crecimiento doméstico (19,8 % en promedio)",
+  "pregunta_principal": "¿Tú vuelas Avianca, LATAM o JetSMART?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Avianca y LATAM pelean por el cielo colombiano. Pero en 2025, la que más creció fue otra. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Aviones de Avianca y LATAM (Colombia)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "fue otra"
+      ],
+      "titulo": "Creció [[otra]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Avianca sigue siendo la más grande: movió 22,1 millones de pasajeros.",
+      "imagenes": [
+        {
+          "busqueda": "A320-Avianca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "22,1 millones"
+      ],
+      "segun": "según la Aerocivil",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "22,1 M",
+          "etiqueta": "pasajeros de Avianca en 2025",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pero fueron 3,3 % menos que en 2024.",
+      "imagenes": [
+        {
+          "busqueda": "Avianca Airbus A320",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3,3 % menos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "−3,3 %",
+          "etiqueta": "pasajeros de Avianca frente a 2024",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "LATAM quedó segunda, con 9,7 millones. Y cayó todavía más: 6,6 %.",
+      "imagenes": [
+        {
+          "busqueda": "A320 NEO LATAM SBPA (36886103586)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,6 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "−3,3 %",
+            "texto": "Avianca",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "−6,6 %",
+            "texto": "LATAM",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Entre las dos todavía tienen el 55 % de los pasajeros del país.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "55 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "55,4 %",
+          "etiqueta": "de los pasajeros: Avianca + LATAM",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La que más creció fue JetSMART: llegó a 4,4 millones, un 132 % más.",
+      "imagenes": [
+        {
+          "busqueda": "CC-AWJ JetSMART A320neo golden 24.04.2022",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "132 %"
+      ],
+      "segun": "según la Aerocivil",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Pasajeros en 2025 (millones)",
+          "items": [
+            {
+              "texto": "Avianca",
+              "valor": 22.1,
+              "etiqueta": "22,1"
+            },
+            {
+              "texto": "LATAM",
+              "valor": 9.7,
+              "etiqueta": "9,7"
+            },
+            {
+              "texto": "JetSMART",
+              "valor": 4.4,
+              "etiqueta": "4,4 ↑132%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y en 2026 sigue: JetSMART y Wingo lideran el crecimiento en vuelos nacionales.",
+      "imagenes": [
+        {
+          "busqueda": "Jet Smart Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Wingo"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Las de bajo costo [[avanzan]]"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú vuelas Avianca, LATAM o JetSMART?",
+      "imagenes": [
+        {
+          "busqueda": "José María Córdova International Airport",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Avianca contra LATAM: ¿quién manda en el cielo colombiano? Según el boletín de la Aeronáutica Civil, en 2025 se movilizaron 57,5 millones de pasajeros (+1,7 %). Avianca fue primera con 22,1 millones (38,4 % del total), 3,3 % menos que en 2024; el 52,9 % fueron pasajeros nacionales. LATAM fue segunda con 9,7 millones (−6,6 %), 8,9 millones de ellos en vuelos nacionales. Entre las dos sumaron el 55,4 % de los pasajeros (La República, 24 feb. 2026).\n\nJetSMART fue tercera con 4,4 millones, 132,3 % más que en 2024 (2,5 millones de pasajeros adicionales); Wingo (3,4 millones) y Copa (2,8 millones) completaron los cinco primeros. Entre enero y octubre de 2026, JetSMART y Wingo tuvieron los mayores aumentos en el mercado doméstico, con un crecimiento promedio de 19,8 % (La República, 30 nov. 2026, con datos de la Aerocivil).\n\nFuentes: La República (24 feb. 2026), La República (30 nov. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Avianca",
+    "#LATAM",
+    "#JetSMART",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "2025 (Aerocivil): 57,5 millones de pasajeros; Avianca 22,1 millones (38,4 %, −3,3 %, 52,9 % nacionales); LATAM 9,7 millones (−6,6 %, 8,9 millones nacionales); juntas 55,4 %; JetSMART 4,4 millones (+132,3 %); Wingo 3,4 millones; Copa 2,8 millones",
+      "url": "https://www.larepublica.co/especiales/colombia-en-el-mundo/avianca-latam-y-jetsmart-fueron-las-aerolineas-que-mas-pasajeros-movilizaron-en-2025-4333861"
+    },
+    {
+      "afirmacion": "Enero-octubre de 2026: JetSMART y Wingo, los mayores aumentos de pasajeros en el mercado doméstico, con un crecimiento promedio de 19,8 %",
+      "url": "https://www.larepublica.co/empresas/aerolineas-han-movilizado-49-1-millones-de-pasajeros-con-jetsmart-y-wingo-al-frente-4537588"
+    }
+  ],
+  "respuesta": [
+    "JetSMART"
+  ]
+}

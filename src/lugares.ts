@@ -35,6 +35,7 @@ export const LUGARES: Record<string, [number, number, string]> = {
   // Norteamérica
   "nueva-york": [40.7128, -74.006, "840"],
   miami: [25.7617, -80.1918, "840"],
+  phoenix: [33.4484, -112.074, "840"],
   "cayo-hueso": [24.5551, -81.78, "840"],
   everglades: [25.2866, -80.8987, "840"],
   "panama-city-fl": [30.1588, -85.6602, "840"],

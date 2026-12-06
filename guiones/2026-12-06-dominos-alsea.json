@@ -1,0 +1,239 @@
+{
+  "id": "2026-12-06-dominos-alsea",
+  "pilar": "negocios",
+  "narrador": "john",
+  "logo": {
+    "busqueda": "DominosPizza.svg",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Domino's]]?",
+    "dato": "160 tiendas en Colombia",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Domino's no opera directamente en Colombia: desde 2008 la franquicia maestra es de la mexicana Alsea, que opera 106 tiendas y subfranquicia 54; Alsea también maneja los 71 Starbucks del país y en julio de 2026 vendió Archie's a una empresa de Cali",
+  "pregunta_principal": "¿Domino's o Jeno's?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] El Domino's que pides en Colombia no lo maneja Domino's. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "busqueda": "Domino's Pizza Tuxtla",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no lo maneja Domino's"
+      ],
+      "titulo": "No lo maneja [[Domino's]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Domino's nació en Michigan en 1960. Pero aquí no opera ni una sola tienda.",
+      "imagenes": [
+        {
+          "busqueda": "Pizza margherita",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ni una sola tienda"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Michigan, [[1960]]"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2008 le entregó la franquicia maestra del país a otra empresa.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "franquicia maestra"
+      ],
+      "fecha": "2008",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2008",
+          "etiqueta": "llega la franquicia maestra a Colombia",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Esa empresa opera 106 Domino's y les cede otros 54 a franquiciados.",
+      "imagenes": [
+        {
+          "busqueda": "Domino's Pizza Tuxtla",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "106",
+        "54"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "160",
+          "etiqueta": "Domino's en Colombia: 106 propios y 54 cedidos",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y no solo pizza: también maneja los 71 Starbucks del país.",
+      "imagenes": [
+        {
+          "busqueda": "Starbucks Coffee, Bogotá, Colombia (20315988750)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "71 Starbucks"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Domino's · 160"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Starbucks · 71"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "¿Quién está detrás?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Es Alsea, de México. Colombia es su quinto mercado más importante.",
+      "imagenes": [
+        {
+          "busqueda": "Mexico City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Alsea"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "ciudad-de-mexico",
+          "etiqueta": "Alsea · México"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] También fue dueña de Archie's. En 2026 se la vendió a una empresa de Cali.",
+      "imagenes": [
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Archie's"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2016",
+            "texto": "Alsea compra Archie's",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "2026",
+            "texto": "la vende a una empresa de Cali",
+            "icono": "documentos"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Domino's o Jeno's?",
+      "imagenes": [
+        {
+          "busqueda": "Pizza margherita",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Domino's en Colombia? Alsea, la operadora mexicana de restaurantes. Llegó al país en 2008, cuando adquirió la franquicia maestra de Domino's; en 2014 trajo Starbucks y en 2016 compró Archie's (La República, dic. 2023). Domino's nació en 1960 en Michigan, Estados Unidos.\n\nEn julio de 2026 Alsea vendió Archie's (27 locales) a Archie's Company S.A.S., una sociedad creada en Cali en 2025. Sin Archie's, Alsea opera en Colombia 106 tiendas de Domino's y tiene otras 54 bajo subfranquicia, además de 71 Starbucks propios: es la única dueña de Estrella Andina, la operadora de Starbucks en el país, tras comprar la parte de Grupo Nutresa. Colombia era su quinto mercado más relevante (Valora Analitik, 8 jul. 2026).\n\nFuentes: La República (4 dic. 2023), Valora Analitik (8 jul. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Dominos",
+    "#Alsea",
+    "#Pizza",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Alsea llegó a Colombia en 2008 al adquirir la franquicia maestra de Domino's; trajo Starbucks en 2014 y compró Archie's en 2016",
+      "url": "https://www.larepublica.co/empresas/alsea-cumplio-15-anos-de-operacion-en-colombia-y-completo-las-250-tiendas-fisicas-3761467"
+    },
+    {
+      "afirmacion": "Alsea vendió Archie's (27 locales) en julio de 2026 a Archie's Company S.A.S., creada en Cali en 2025; Domino's: 106 propios y 54 subfranquiciados; 71 Starbucks propios; Alsea es única dueña de Estrella Andina tras comprar la parte de Nutresa; Colombia es su quinto mercado más relevante",
+      "url": "https://www.valoraanalitik.com/mexicana-alsea-vendio-archies-a-colombianos/"
+    },
+    {
+      "afirmacion": "Domino's nació en 1960 en Ypsilanti, Michigan",
+      "url": "https://en.wikipedia.org/wiki/Domino%27s"
+    }
+  ],
+  "respuesta": [
+    "Alsea"
+  ]
+}
