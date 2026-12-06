@@ -36,3 +36,15 @@ jobs:
           else
             echo "No apareció una cuenta de Instagram vinculada a la Página"
           fi
+
+      - name: Últimas publicaciones (fecha y primera línea)
+        run: |
+          get() { curl -sS -G "$G/$1" --data-urlencode "access_token=$TOKEN" "${@:2}"; }
+          cuentas=$(get me/accounts --data-urlencode "fields=id,access_token,instagram_business_account{id}")
+          ig=$(echo "$cuentas" | jq -r '[.data[]?.instagram_business_account.id | select(.)][0] // empty')
+          pid=$(echo "$cuentas" | jq -r '.data[0].id // empty')
+          pt=$(echo "$cuentas" | jq -r '.data[0].access_token // empty'); [ -n "$pt" ] && echo "::add-mask::$pt"
+          echo "== Instagram (últimas 80)"
+          get "$ig/media" --data-urlencode "fields=timestamp,caption,media_product_type" --data-urlencode "limit=80" | jq -r '.data[]? | "\(.timestamp[0:16]) \(.media_product_type) \((.caption // "") | split("\n")[0] | .[0:90])"'
+          echo "== Facebook (últimos 80 videos)"
+          curl -sS -G "$G/$pid/videos" --data-urlencode "access_token=$pt" --data-urlencode "fields=created_time,description,title" --data-urlencode "limit=80" | jq -r '.data[]? | "\(.created_time[0:16]) \((.title // .description // "") | split("\n")[0] | .[0:90])"'
