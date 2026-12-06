@@ -12,6 +12,7 @@ export const LUGARES: Record<string, [number, number, string]> = {
   cartagena: [10.391, -75.4794, "170"],
   bucaramanga: [7.1193, -73.1227, "170"],
   cucuta: [7.8939, -72.5078, "170"],
+  manizales: [5.0703, -75.5138, "170"],
   pereira: [4.8133, -75.6961, "170"],
   colombia: [4.6, -74.08, "170"],
   // Latinoamérica

@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-07-mabe-mexicana",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Mabe]]?",
+    "dato": "3.800 neveras al día",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Mabe hace 3.800 neveras al día en Manizales (55 % se exporta) desde que en 1993 compró Polarix; es mexicana (1946, Egon Mabardi y Francisco Berrondo) y casi la mitad (48 %) es de la china Haier desde 2016",
+  "pregunta_principal": "¿Mabe o Haceb?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] En Manizales salen 3.800 neveras cada día. Pero la empresa que las hace no es colombiana. ¿Adivinas de dónde es?",
+      "imagenes": [
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "refrigerator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no es colombiana"
+      ],
+      "titulo": "No es [[colombiana]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó en 1993, cuando compró una fábrica de neveras en Manizales.",
+      "imagenes": [
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1993"
+      ],
+      "fecha": "1993",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Manizales, [[1993]]"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Más de la mitad de lo que produce allí se exporta.",
+      "imagenes": [
+        {
+          "busqueda": "refrigerator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se exporta"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "55 %",
+          "etiqueta": "de las neveras de Manizales se exporta",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Allí trabajan unas 1.500 personas.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.500 personas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1.500",
+          "etiqueta": "empleos directos en la planta",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Su nombre sale de los apellidos de sus fundadores: Mabardi y Berrondo.",
+      "imagenes": [
+        {
+          "busqueda": "refrigerator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Mabardi y Berrondo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Ma]]bardi + [[Be]]rrondo"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Mabe es mexicana: nació en 1946 en Ciudad de México.",
+      "imagenes": [
+        {
+          "busqueda": "Mexico City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mexicana"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "ciudad-de-mexico",
+          "hasta": "manizales",
+          "etiqueta": "Mabe · México"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y casi la mitad es de la china Haier, que en 2016 compró el negocio de electrodomésticos de GE.",
+      "imagenes": [
+        {
+          "busqueda": "Haier",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Haier"
+      ],
+      "segun": "según Expansión",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "48 %",
+          "etiqueta": "de Mabe es de la china Haier",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Mabe o Haceb?",
+      "imagenes": [
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Mabe? Controladora Mabe, una empresa mexicana fundada en 1946 en Ciudad de México por Egon Mabardi y Francisco Berrondo: el nombre sale de las primeras letras de sus apellidos (Las2orillas; Tus Buenas Noticias, 26 may. 2026). El grupo mayoritario es de inversionistas mexicanos, y la china Haier tiene el 48 %: lo heredó en 2016, cuando compró el negocio de electrodomésticos de General Electric por US$5.400 millones (Expansión, 21 nov. 2019).\n\nEn Colombia, Mabe llegó a finales de 1993 con la compra de Polarix, la antigua fábrica de electrodomésticos de Philips en Manizales (Las2orillas). Esa planta produce unas 3.800 neveras al día, exporta cerca del 55 % y emplea a unas 1.500 personas directamente (Forbes Colombia, 21 nov. 2022).\n\nFuentes: Las2orillas, Tus Buenas Noticias (26 may. 2026), Expansión (21 nov. 2019), Forbes Colombia (21 nov. 2022).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Mabe",
+    "#Haier",
+    "#Manizales",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Mabe fue fundada en 1946 en Ciudad de México por Egon Mabardi y Francisco Berrondo; el nombre viene de sus apellidos; a finales de 1993 compró Polarix (antigua operación de Philips) en Manizales",
+      "url": "https://www.las2orillas.co/los-mexicanos-y-chinos-duenos-de-mabe-que-llenaron-de-electrodomesticos-baratos-a-colombia/"
+    },
+    {
+      "afirmacion": "Egon Mabardi y Francisco Berrondo fundaron Mabe en 1946; en 2016 Haier compró la participación que GE tenía en Mabe",
+      "url": "https://www.tusbuenasnoticias.com/noticias/economia/2026/05/26/60349-quien-es-dueno-de-mabe-la-compania-de-electrodomesticos"
+    },
+    {
+      "afirmacion": "Haier tiene 48 % de Controladora Mabe, heredado al comprar el negocio de electrodomésticos de GE en 2016 por US$5.400 millones; la mayoría es de inversionistas mexicanos",
+      "url": "https://expansion.mx/empresas/2019/11/21/la-china-haier-busca-adquirir-la-totalidad-de-la-mexicana-mabe"
+    },
+    {
+      "afirmacion": "Planta de Manizales: unas 3.800 neveras al día, cerca del 55 % se exporta, unas 1.500 personas empleadas directamente; Mabe, multinacional mexicana",
+      "url": "https://forbes.co/2022/11/21/empresas/mabe-la-empresa-mexicana-que-produce-3-800-neveras-al-dia-en-colombia"
+    }
+  ],
+  "respuesta": [
+    "mexicana",
+    "México"
+  ]
+}

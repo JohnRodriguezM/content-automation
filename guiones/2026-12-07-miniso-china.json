@@ -1,0 +1,227 @@
+{
+  "id": "2026-12-07-miniso-china",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde es [[Miniso]]?",
+    "dato": "Más de 100 tiendas en Colombia",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Miniso parece japonesa (y en 2019 la prensa la llamó así), pero nació en 2013 en Cantón, China, fundada por Ye Guofu; llegó a Colombia en 2018 y ya pasa de 100 tiendas; tiene unas 8.000 en más de 100 países",
+  "pregunta_principal": "¿Miniso o Dollarcity?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Miniso parece una tienda japonesa: el nombre, el diseño, las letras. Pero no es japonesa. ¿Adivinas de dónde es?",
+      "imagenes": [
+        {
+          "busqueda": "Miniso store in Santiago, Chile",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no es japonesa"
+      ],
+      "titulo": "No es [[japonesa]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó a Colombia en agosto de 2018, con dos tiendas en Bogotá.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2018"
+      ],
+      "fecha": "2018",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Bogotá, [[2018]]"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hasta la prensa la llamó japonesa.",
+      "imagenes": [
+        {
+          "busqueda": "Miniso store in Santiago, Chile",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "japonesa"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La República",
+          "fecha": "15 feb. 2019",
+          "titular": "Japonesa Miniso planea la apertura de 150 puntos en Colombia dentro de dos años",
+          "resaltar": "Japonesa"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hoy ya pasa de 100 tiendas en el país.",
+      "imagenes": [
+        {
+          "busqueda": "Miniso Nanjing",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 tiendas"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100+",
+          "etiqueta": "tiendas de Miniso en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Su fundador se inspiró en las tiendas que vio en un viaje a Japón.",
+      "imagenes": [
+        {
+          "busqueda": "Tokyo skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un viaje a Japón"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "bombilla",
+              "texto": "La idea: Japón"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Precios bajos"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "¿El dueño?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero Miniso es china: nació en 2013 en Cantón, fundada por Ye Guofu.",
+      "imagenes": [
+        {
+          "busqueda": "Guangzhou skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "china"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "guangzhou",
+          "etiqueta": "Miniso · Cantón, China"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Hoy tiene unas 8.000 tiendas en más de 100 países, y cotiza en Nueva York.",
+      "imagenes": [
+        {
+          "busqueda": "MINISO's PINK theme store on Huaihai Road, Shanghai, China in 2024",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "8.000 tiendas"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "8.000",
+          "etiqueta": "tiendas de Miniso en el mundo",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Miniso o Dollarcity?",
+      "imagenes": [
+        {
+          "busqueda": "Miniso store at Beijing apm 4F (20211201183600)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De dónde es Miniso? De China. La fundó Ye Guofu en 2013 y su primera tienda abrió en Cantón (Guangzhou); la idea le vino de un viaje a Japón, donde vio tiendas de artículos para el hogar con diseño llamativo y precios bajos. Hoy tiene unas 8.000 tiendas en más de 100 países, casi todas franquiciadas, y cotiza en la Bolsa de Nueva York desde 2020 (Forbes Chile, 6 oct. 2026).\n\nLlegó a Colombia en agosto de 2018 con dos tiendas en Bogotá, en Zona T y Titán Plaza, y en febrero de 2019 la prensa la presentaba como \"japonesa\" (La República, 15 feb. 2019). En julio de 2026 ya pasaba de 100 tiendas en el país y planeaba cerrar el año con 104 (Valora Analitik, 18 jul. 2026).\n\nFuentes: Forbes Chile (6 oct. 2026), La República (15 feb. 2019), Valora Analitik (18 jul. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Miniso",
+    "#Retail",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Miniso fue fundada en 2013 por Ye Guofu; primera tienda en Guangzhou; inspiración en tiendas que vio en Japón; unas 8.000 tiendas en más de 100 países; cotiza en Nueva York desde 2020",
+      "url": "https://forbes.cl/nuestra-revista/2026-10-06/mundo-miniso-la-estrategia-del-minorista-chino-que-quiere-copar-america-latina/"
+    },
+    {
+      "afirmacion": "Titular 'Japonesa Miniso planea la apertura de 150 puntos en Colombia dentro de dos años' (15 feb. 2019); llegó en agosto de 2018 con dos locales en Zona T y Titán Plaza",
+      "url": "https://www.larepublica.co/empresas/japonesa-miniso-planea-la-apertura-de-150-puntos-en-colombia-dentro-de-dos-anos-2828235"
+    },
+    {
+      "afirmacion": "Miniso superó las 100 tiendas en Colombia y planea llegar a 104 a fin de 2026",
+      "url": "https://www.valoraanalitik.com/?p=597889"
+    }
+  ],
+  "respuesta": [
+    "china",
+    "Cantón"
+  ]
+}

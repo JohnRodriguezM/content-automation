@@ -1,0 +1,242 @@
+{
+  "id": "2026-12-07-claro-contra-tigo-movistar",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "Claro contra [[Tigo y Movistar]]",
+    "dato": "Datos de la CRC, 2026",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Primer trimestre de 2026 (CRC): Claro 43,1 millones de líneas (45,6 %); Tigo 23,1 y Movistar cerca de 17: juntos 40,2 millones (42,5 %), a unos 3 millones de Claro; en ingresos 2025 Claro facturó 16,3 billones y Tigo + Movistar unos 9,3",
+  "pregunta_principal": "¿Claro, Tigo o Movistar?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Claro manda en celulares. Pero Tigo y Movistar se están juntando. ¿Sabes cuánto les falta para alcanzarlo?",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Claro Restrepo Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Edificio Tigo - 50556722143",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se están juntando"
+      ],
+      "titulo": "¿Cuánto les [[falta]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "A comienzos de 2026, Claro tenía 43,1 millones de líneas móviles.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Claro Restrepo Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "43,1 millones"
+      ],
+      "segun": "según la CRC",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "43,1 M",
+          "etiqueta": "líneas móviles de Claro (1T 2026)",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Casi la mitad del país: el 45,6 %.",
+      "imagenes": [
+        {
+          "busqueda": "cell tower antenna",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "45,6 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "45,6 %",
+          "etiqueta": "del mercado móvil es de Claro",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Tigo tenía 23,1 millones. Movistar, cerca de 17.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Tigo - 50556722143",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "23,1",
+        "17"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "23,1 M",
+            "texto": "Tigo",
+            "icono": "celular"
+          },
+          "despues": {
+            "valor": "17 M",
+            "texto": "Movistar",
+            "icono": "celular"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Juntos suman 40,2 millones: el 42,5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Sede Movistar Btá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40,2 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Líneas móviles, 1T 2026 (millones)",
+          "items": [
+            {
+              "texto": "Claro",
+              "valor": 43.1,
+              "etiqueta": "43,1"
+            },
+            {
+              "texto": "Tigo+Movistar",
+              "valor": 40.2,
+              "etiqueta": "40,2"
+            },
+            {
+              "texto": "WOM",
+              "valor": 5.1,
+              "etiqueta": "5,1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La diferencia con Claro queda en apenas 3 millones de líneas.",
+      "imagenes": [
+        {
+          "busqueda": "cell tower antenna",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "3 M",
+          "etiqueta": "líneas de diferencia",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Pero en plata no hay pelea: en 2025 Claro facturó 16,3 billones. Los dos juntos, 9,3.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Claro Restrepo Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "16,3 billones"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$16,3 B",
+            "texto": "Claro (ingresos 2025)",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$9,3 B",
+            "texto": "Tigo + Movistar",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Claro, Tigo o Movistar?",
+      "imagenes": [
+        {
+          "busqueda": "Antena Movistar tv en Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Claro contra Tigo y Movistar: así va la pelea por los celulares. Según los datos de la CRC del primer trimestre de 2026, en Colombia hay 94,6 millones de líneas móviles. Claro tenía 43,1 millones (45,6 %); Tigo, 23,1 millones, y Movistar, cerca de 17 millones. Si se suman, Tigo y Movistar llegan a unos 40,2 millones (42,5 %) y la diferencia con Claro queda en unos 3 millones de líneas; entre los tres tendrían cerca de 88 de cada 100 líneas. WOM tenía 5,1 millones (-30,7 % anual) y Virgin Mobile 3,3 millones (La República, 15 oct. 2026).\n\nEn plata la distancia es mayor: en 2025 Claro tuvo ingresos por $16,3 billones; Colombia Telecomunicaciones (Movistar) $6,1 billones y Colombia Móvil (Tigo) $3,1 billones, unos $9,3 billones sumados. Movistar perdió $1,6 billones y Tigo ganó $374.783 millones (La República, 15 oct. 2026).\n\nFuentes: La República (15 oct. 2026), CRC (Data Flash servicios móviles, 1T 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Claro",
+    "#Tigo",
+    "#Movistar",
+    "#Telecomunicaciones",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "1T 2026 (CRC): 94,6 millones de líneas; Claro 43,1 millones (~45,6 %); Tigo 23,1 millones; Movistar ~17 millones; Tigo + Movistar ~40,2 millones (~42,5 %); brecha de unos 3 millones; WOM 5,1 millones (-30,7 %); ingresos 2025: Claro $16,3 billones, Movistar $6,1 billones, Tigo $3,1 billones (~$9,3 billones juntos); Movistar perdió $1,6 billones; Tigo ganó $374.783 millones",
+      "url": "https://www.larepublica.co/empresas/asi-se-mueve-el-mercado-de-las-telecomunicaciones-con-la-integracion-de-tigo-y-movistar-4503303"
+    },
+    {
+      "afirmacion": "Data Flash CRC, servicios móviles 1T 2026: Claro tiene la mayor participación en líneas/accesos móviles",
+      "url": "https://www.postdata.gov.co/sites/default/files/2026-07/Data%20Flash%20Servicios%20M%C3%B3viles%202026-1T_Publicacion.pdf"
+    }
+  ],
+  "respuesta": [
+    "3 millones"
+  ]
+}

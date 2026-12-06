@@ -1,0 +1,208 @@
+{
+  "id": "2026-12-07-wom-sur-holding",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[WOM]]?",
+    "dato": "Casi quiebra en 2024",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "WOM Colombia entró en reorganización en 2024 (el Estado era su mayor acreedor) y la rescató SUR Holding, de Stan Chudnovsky (exdirectivo de Meta que lideró Messenger) y el empresario ruso radicado en Londres Alexey Reznikovich; en 2026 tiene 5,1 millones de líneas (-30,7 %)",
+  "pregunta_principal": "¿Tú tienes WOM?",
+  "promesa": "Claro contra Tigo y Movistar",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] WOM casi quiebra en Colombia. Y lo rescató un grupo que casi nadie conoce. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "cell tower antenna",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "casi quiebra"
+      ],
+      "titulo": "¿Quién lo [[rescató]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2024 entró en reorganización, y su mayor acreedor era el Estado.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el Estado"
+      ],
+      "segun": "según Diario Financiero",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "45 %",
+          "etiqueta": "de su deuda era con el Estado",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] En 2025 apareció un comprador con plata para seguir operando.",
+      "imagenes": [
+        {
+          "busqueda": "cell tower antenna",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un comprador"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "grafica_baja",
+              "texto": "Reorganización"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Nuevo dueño"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "¿Quién?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Los nuevos dueños vienen de Silicon Valley y de Londres.",
+      "imagenes": [
+        {
+          "busqueda": "London skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Silicon Valley",
+        "Londres"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Silicon Valley + [[Londres]]"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Es SUR Holding, de Stan Chudnovsky, que dirigió Messenger en Meta, y del empresario ruso Alexey Reznikovich.",
+      "imagenes": [
+        {
+          "busqueda": "London skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "SUR Holding"
+      ],
+      "segun": "según Diario Financiero",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "londres",
+          "etiqueta": "SUR Holding · Londres"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y todavía no despega: en 2026 tiene 5,1 millones de líneas, 30 % menos.",
+      "imagenes": [
+        {
+          "busqueda": "smartphone",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 % menos"
+      ],
+      "segun": "según la CRC",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-30,7 %",
+          "etiqueta": "líneas de WOM en un año (5,1 M)",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Claro contra Tigo y Movistar.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Claro Restrepo Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de WOM en Colombia? SUR Holding, un grupo de inversionistas de Estados Unidos y el Reino Unido. Detrás están Stan Chudnovsky, empresario estadounidense que pasó por PayPal y Meta, donde lideró el desarrollo de Messenger; Alexey Reznikovich, empresario nacido en Rusia y radicado en el Reino Unido; Vitaliy Podolskiy y Mat Travizano (Diario Financiero; La República, 15 ene. 2025).\n\nWOM entró en reorganización en 2024. El Estado era su principal acreedor, con cerca del 45 % de la deuda, y el Gobierno le dio tres años de gracia para pagar el espectro (Diario Financiero). En agosto de 2025, tras el acuerdo de reorganización con SUR como comprador, lanzó un plan de $29.900 (La República, 4 ago. 2025). En el primer trimestre de 2026 tenía 5,1 millones de líneas móviles, 30,7 % menos que un año antes (La República con datos de la CRC, 15 oct. 2026).\n\nFuentes: Diario Financiero, La República (15 ene. 2025), La República (4 ago. 2025), La República (15 oct. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#WOM",
+    "#Telecomunicaciones",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "SUR Holding, nuevo controlante de WOM Colombia: Stan Chudnovsky (ex PayPal y Meta, lideró Messenger), Alexey Reznikovich (nacido en Rusia, radicado en Reino Unido), Vitaliy Podolskiy, Mat Travizano; el Estado es el principal acreedor con cerca del 45 % de la deuda; tres años de gracia para pagar el espectro",
+      "url": "https://www.df.cl/df-mas/quienes-son-los-nuevos-duenos-de-wom-en-colombia"
+    },
+    {
+      "afirmacion": "15 ene. 2025: SUR Holdings, grupo de empresarios de EE. UU. y Reino Unido, adquirió WOM Colombia, que entró en reorganización el año anterior; más de 7 millones de usuarios",
+      "url": "https://www.larepublica.co/empresas/wom-colombia-fue-adquirida-por-sur-holdings-y-continuara-operando-en-el-pais-4037018"
+    },
+    {
+      "afirmacion": "Supersociedades aprobó el acuerdo de reorganización con SUR Holdings como comprador; plan desde $29.900",
+      "url": "https://www.larepublica.co/empresas/tras-adquisicion-por-sur-holdings-wom-presento-su-nueva-estrategia-de-negocio-4195895"
+    },
+    {
+      "afirmacion": "Primer trimestre de 2026 (CRC): WOM 5,1 millones de líneas, 5,44 %, -30,7 % anual",
+      "url": "https://www.larepublica.co/empresas/asi-se-mueve-el-mercado-de-las-telecomunicaciones-con-la-integracion-de-tigo-y-movistar-4503303"
+    }
+  ],
+  "respuesta": [
+    "SUR Holding"
+  ]
+}

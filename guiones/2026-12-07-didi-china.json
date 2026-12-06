@@ -1,0 +1,210 @@
+{
+  "id": "2026-12-07-didi-china",
+  "pilar": "negocios",
+  "narrador": "john",
+  "logo": {
+    "busqueda": "DiDi Logo.svg",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "portada": {
+    "texto": "¿De dónde es [[DiDi]]?",
+    "dato": "Llegó a Bogotá en 2019",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "DiDi nació en 2012 en Pekín (Cheng Wei) y en 2016 compró las operaciones de Uber en China; llegó a Bogotá en 2019 y en 2025 sumó más de 2 millones de usuarios nuevos en Colombia; opera en 18 países",
+  "pregunta_principal": "¿DiDi, Uber o inDrive?",
+  "promesa": "Miniso",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Millones de colombianos usan DiDi para moverse. Pero casi nadie sabe de dónde salió. ¿Adivinas?",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "de dónde salió"
+      ],
+      "titulo": "¿De dónde [[salió]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó a Bogotá en 2019, a pelearle a Uber, Beat y Cabify.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2019"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Bogotá, [[2019]]"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Solo en 2025 sumó más de 2 millones de usuarios nuevos aquí.",
+      "imagenes": [
+        {
+          "busqueda": "smartphone map navigation",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2 millones"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2 M",
+          "etiqueta": "usuarios nuevos de DiDi en Colombia (2025)",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En su país hizo algo que pocos logran: le compró el negocio a Uber.",
+      "imagenes": [
+        {
+          "busqueda": "Uber headquarters San Francisco",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "le compró el negocio a Uber"
+      ],
+      "fecha": "2016",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Uber",
+            "texto": "operaba en su país",
+            "icono": "celular"
+          },
+          "despues": {
+            "valor": "2016",
+            "texto": "DiDi se queda con el negocio",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "DiDi es china: nació en 2012 en Pekín.",
+      "imagenes": [
+        {
+          "busqueda": "Beijing CBD skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "china"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "pekin",
+          "etiqueta": "DiDi · Pekín, China"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Hoy está en 18 países, y aquí también reparte comida con DiDi Food.",
+      "imagenes": [
+        {
+          "busqueda": "taxi sign night",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18 países"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "18",
+          "etiqueta": "países donde opera DiDi",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el dueño de Miniso.",
+      "imagenes": [
+        {
+          "busqueda": "Miniso store in Santiago, Chile",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De dónde es DiDi? De China. Didi Chuxing nació en junio de 2012 en Pekín, fundada por Cheng Wei, y en 2016 se quedó con las operaciones de Uber en China a cambio de acciones (Wikipedia). Llegó a Bogotá en 2019 a competir con Uber, Beat, Cabify e InDriver, cobrando a los conductores una comisión del 10 % (La República, 5 jun. 2019).\n\nEn 2025 sumó más de 2 millones de usuarios nuevos de movilidad en Colombia, sus viajes recorrieron más de 1.370 millones de kilómetros y los conductores activos crecieron más del 12 %; DiDi Food ha sumado unos 8 millones de comensales nuevos desde que llegó. La empresa opera en 18 países (Valora Analitik, 19 feb. 2026).\n\nFuentes: Wikipedia (DiDi), La República (5 jun. 2019), Valora Analitik (19 feb. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#DiDi",
+    "#Apps",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "DiDi fue fundada en Pekín en junio de 2012 por Cheng Wei; en 2016 adquirió las operaciones de Uber en China a cambio de acciones",
+      "url": "https://en.wikipedia.org/wiki/DiDi"
+    },
+    {
+      "afirmacion": "DiDi, multinacional china, empezó a operar en Bogotá en 2019; compite con Uber, Beat, Cabify e InDriver; comisión del 10 %",
+      "url": "https://www.larepublica.co/empresas/la-app-china-de-movilidad-sostenible-didi-inicio-operaciones-en-bogota-2870120"
+    },
+    {
+      "afirmacion": "DiDi compró la operación de Uber en China",
+      "url": "https://www.eltiempo.com/tecnosfera/novedades-tecnologia/didi-colombia-el-nuevo-uber-chino-que-llega-al-pais-352318"
+    },
+    {
+      "afirmacion": "2025 en Colombia: más de 2 millones de usuarios nuevos, más de 1.370 millones de km, conductores activos +12 %; DiDi Food: unos 8 millones de comensales nuevos; opera en 18 países",
+      "url": "https://www.valoraanalitik.com/didi-fortalece-su-operacion-en-colombia-con-2-millones-de-nuevos-usuarios-y-mayor-adopcion-en-ciudades-intermedias/"
+    }
+  ],
+  "respuesta": [
+    "china",
+    "Pekín"
+  ]
+}
