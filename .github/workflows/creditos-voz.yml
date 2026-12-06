@@ -8,8 +8,8 @@ jobs:
   creditos:
     runs-on: ubuntu-latest
     env:
-      KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      KEY: ${{ secrets.ELEVENLABS_API_KEY_JOHN }}
     steps:
       - run: |
           curl -sS https://api.elevenlabs.io/v1/user/subscription -H "xi-api-key: $KEY" \
-            | jq -c '{plan: .tier, usados: .character_count, limite: .character_limit, quedan: (.character_limit - .character_count), renueva: (.next_character_count_reset_unix | todate? // .next_character_count_reset_unix), error: .detail}'
+            | jq -c '{plan: .tier, usados: .character_count, limite: .character_limit, quedan: ((.character_limit // 0) - (.character_count // 0)), renueva: (.next_character_count_reset_unix | todate? // .next_character_count_reset_unix), error: .detail}'
