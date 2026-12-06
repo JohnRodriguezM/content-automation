@@ -97,14 +97,19 @@ async function bajar(dir, nombre) {
   return dst;
 }
 
+// Temas que pasaron de 17.000 vistas en TikTok (TikTok Studio, 5-dic-2026), de más a menos.
+const PRIORIDAD = ["carrefour-contra-exito", "bancolombia-sura", "oxxo-femsa", "avianca-abra", "falabella-compra-corona",
+  "coca-cola-femsa", "cencosud-makro", "claro-carlos-slim", "primax-uno-corp"];
 let _archivo = null;
 function listaArchivo() {
   if (!_archivo) {
     // 5-dic: primero los documentales (en Instagram sacan ~5 veces más vistas que los cortos); los de formatos viejos
     // (mixto, tablero: 008-017) quedan al final del archivo.
+    // Y antes que todos, los que ya pegaron en TikTok (más de 17.000 vistas), de más a menos vistas.
     const viejo = (n) => (/-john-(mixto|tablero)\.mp4$/.test(n) ? 1 : 0);
+    const p = (n) => { const i = PRIORIDAD.findIndex((s) => n.includes(s)); return i < 0 ? PRIORIDAD.length : i; };
     _archivo = lsf(`${ARCHIVO}/`, "*.mp4").filter((n) => /^\d{3}-/.test(n))
-      .sort((a, b) => viejo(a) - viejo(b) || a.localeCompare(b)).map((n) => n.slice(0, 3));
+      .sort((a, b) => p(a) - p(b) || viejo(a) - viejo(b) || a.localeCompare(b)).map((n) => n.slice(0, 3));
   }
   return _archivo;
 }
