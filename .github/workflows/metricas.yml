@@ -1,0 +1,56 @@
+name: Métricas por video
+
+# Números por video para las tareas programadas "Parte 2 de los hits · John" (modo hits: lo que pasa de 10.000 vistas en
+# menos de 36 h) y "Revisión semanal · John" (modo semana: los últimos 14 días en las 4 redes y los seguidores de cada cuenta).
+# pipeline/metricas.mjs. Nunca imprime claves ni nombres de usuario.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "hits | semana"
+        required: false
+        default: hits
+      umbral:
+        description: "Vistas para contar como hit (modo hits)"
+        required: false
+        default: "10000"
+      horas:
+        description: "Edad máxima del video en horas (modo hits)"
+        required: false
+        default: "36"
+      dias:
+        description: "Días hacia atrás (modo semana)"
+        required: false
+        default: "14"
+
+concurrency:
+  group: metricas-${{ inputs.modo || 'hits' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY_JOHN }}
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+      MODO: ${{ inputs.modo || 'hits' }}
+      UMBRAL: ${{ inputs.umbral || '10000' }}
+      HORAS: ${{ inputs.horas || '36' }}
+      DIAS: ${{ inputs.dias || '14' }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Instalar rclone (para saber qué video del archivo salió en IG y FB)
+        if: env.MODO == 'semana'
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Métricas
+        run: node pipeline/metricas.mjs

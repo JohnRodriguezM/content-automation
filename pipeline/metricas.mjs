@@ -1,0 +1,246 @@
+/**
+ * Métricas por video para las tareas programadas "Parte 2 de los hits · John" y "Revisión semanal · John".
+ * TikTok y YouTube con Zernio; Instagram y Facebook con la API de Meta (lo que salió por el publicador, publicar/estado-john.json).
+ *
+ * Modos (variable MODO):
+ *   hits    videos de TikTok y YouTube publicados hace menos de HORAS (36) horas. Imprime una línea por video:
+ *             VIDEO {...}  y, si pasa de UMBRAL (10.000) vistas, también  HIT {...}
+ *           Cada línea trae el guion (id, o "" si no se reconoce), su franja y tipo, y `parte2`: el id del guion que ya es
+ *           su continuación (historial con "parte_de" = ese guion), o "" si todavía no tiene.
+ *   semana  todos los videos de los últimos DIAS (14) días en las 4 redes:  VIDEO {...}, y los seguidores de cada cuenta:
+ *           CUENTA {...}. Las métricas que una red no da salen como null.
+ * Nunca imprime claves ni nombres de usuario. Sin dependencias: Node 20.
+ */
+import { readFile, readdir } from "node:fs/promises";
+import { existsSync } from "node:fs";
+
+const API = "https://zernio.com/api/v1";
+const KEY = process.env.ZERNIO_API_KEY || "";
+const CUENTAS = { tiktok: "6b14a9272b679400eb148bc6", youtube: "6b14a9667892f7a2b48259aa" };
+const G = "https://graph.facebook.com/v24.0";
+const PAGE_ID = "1410419578829120";
+const IG_ID = "17841400545777008";
+const META = process.env.META_TOKEN || "";
+const MODO = process.env.MODO || "hits";
+const HORAS = Number(process.env.HORAS || 36);
+const UMBRAL = Number(process.env.UMBRAL || 10000);
+const DIAS = Number(process.env.DIAS || 14);
+
+const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
+const bogota = (iso) => (iso ? new Date(new Date(iso).getTime() - 5 * 3600e3).toISOString().slice(0, 16).replace("T", " ") : "");
+const fechaUTC = (d) => d.toISOString().slice(0, 10);
+
+async function z(ruta, intento = 0) {
+  await espera(700); // Zernio limita las lecturas seguidas
+  const res = await fetch(`${API}${ruta}`, { headers: { Authorization: `Bearer ${KEY}` } });
+  const t = await res.text();
+  let j = {};
+  try { j = JSON.parse(t); } catch {}
+  if (res.status === 429 && intento < 6) {
+    await espera((Number((t.match(/after (\d+) second/) || [])[1] || 15) + 1) * 1000);
+    return z(ruta, intento + 1);
+  }
+  if (res.status === 202 && intento < 3) { await espera(5000); return z(ruta, intento + 1); } // sincronizando
+  if (!res.ok) throw new Error(`GET ${ruta.split("?")[0]}: ${res.status} ${j.error || j.message || t.slice(0, 150)}`);
+  return j;
+}
+
+async function meta(ruta, params = {}, token = META) {
+  const u = new URL(`${G}/${ruta}`);
+  for (const [k, v] of Object.entries({ ...params, access_token: token })) u.searchParams.set(k, v);
+  const j = await (await fetch(u)).json().catch(() => ({}));
+  if (j.error) throw new Error(j.error.message);
+  return j;
+}
+
+// ---------- guiones e historial ----------
+const historial = existsSync("temas/historial.json") ? JSON.parse(await readFile("temas/historial.json", "utf8")) : [];
+const entrada = new Map(historial.map((x) => [x.id, x]));
+const continuacion = new Map(); // id del guion → id de su parte 2 (o 3…)
+for (const x of historial) if (x.parte_de) continuacion.set(x.parte_de, x.id);
+
+const guiones = new Map();
+for (const f of await readdir("guiones")) {
+  if (!f.endsWith(".json")) continue;
+  try { guiones.set(f.replace(/\.json$/, ""), JSON.parse(await readFile(`guiones/${f}`, "utf8"))); } catch {}
+}
+const norm = (s) => String(s || "").replace(/\[\[|\]\]/g, "").replace(/\[[a-z ]+\]\s*/g, "").toLowerCase().replace(/\s+/g, " ").trim();
+const claves = [];
+for (const [id, g] of guiones) {
+  if (g.narrador !== "john") continue;
+  for (const c of [g.portada?.texto, g.escenas?.[0]?.narracion, (g.caption || "").slice(0, 80)]) {
+    const k = norm(c).slice(0, 50);
+    if (k.length >= 20) claves.push([k, id]);
+  }
+}
+/** Texto del post → id del guion (para lo que John subió a mano, que no está en el estado del publicador). */
+function guionPorTexto(texto) {
+  const t = norm(texto);
+  let mejor = "";
+  for (const [k, id] of claves) if (t.includes(k) && id > mejor) mejor = id;
+  return mejor;
+}
+// Lo que publicó el publicador de TikTok y YouTube: id del video en la red → id del guion.
+const porVideo = new Map();
+if (existsSync("publicar/estado-tiktok.json")) {
+  const e = JSON.parse(await readFile("publicar/estado-tiktok.json", "utf8"));
+  for (const posts of Object.values(e.posts || {})) for (const [id, p] of Object.entries(posts)) {
+    const v = videoId(p.url);
+    if (v && guiones.has(id)) porVideo.set(v, id);
+  }
+}
+function videoId(url = "") {
+  return (String(url).match(/\/video\/(\d+)/) || String(url).match(/[?&]v=([\w-]{6,})/) || String(url).match(/shorts\/([\w-]{6,})/) || [])[1] || "";
+}
+function datosGuion(id) {
+  const h = entrada.get(id) || {};
+  const g = guiones.get(id) || {};
+  return {
+    guion: id,
+    portada: norm(g.portada?.texto).slice(0, 80),
+    franja: h.franja || "",
+    categoria: h.categoria || "",
+    tipo: h.tipo || "",
+    cierre: h.cierre || "",
+    parte_de: h.parte_de || "",
+    parte2: continuacion.get(id) || "",
+  };
+}
+
+// ---------- Zernio (TikTok y YouTube) ----------
+async function postsZernio(red, desde) {
+  const out = [];
+  for (let page = 1; page <= 10; page++) {
+    const j = await z(`/analytics?accountId=${CUENTAS[red]}&fromDate=${fechaUTC(desde)}&sortBy=date&order=desc&limit=40&page=${page}&view=summary`);
+    const posts = j.posts || [];
+    if (page === 1) console.log(`SYNC ${JSON.stringify({ red, ultima: j.overview?.lastSync || null, total: j.overview?.totalPosts ?? null })}`);
+    out.push(...posts);
+    if (!posts.length || page >= (j.pagination?.pages || 1)) break;
+  }
+  return out.filter((p) => p.publishedAt && new Date(p.publishedAt) >= desde && (p.status || "published") === "published");
+}
+function filaZernio(red, p, ahora) {
+  const a = p.analytics || {};
+  const url = p.platformPostUrl || p.platforms?.[0]?.platformPostUrl || "";
+  const id = porVideo.get(videoId(url)) || guionPorTexto(p.content);
+  const vistas = a.views ?? null;
+  return {
+    red,
+    post: p._id,
+    url: url.split("?")[0],
+    publicado: bogota(p.publishedAt),
+    horas: Math.round(((ahora - new Date(p.publishedAt)) / 3600e3) * 10) / 10,
+    vistas,
+    likes: a.likes ?? null,
+    comentarios: a.comments ?? null,
+    compartidos: a.shares ?? null,
+    guardados: a.saves ?? null,
+    seguidores: a.follows ?? null,
+    seg_por_mil: vistas ? Math.round(((a.follows || 0) / vistas) * 10000) / 10 : null,
+    completado: a.completionRate != null ? Math.round(a.completionRate * 1000) / 10 : null,
+    promedio_s: a.igReelsAvgWatchTime ? Math.round(a.igReelsAvgWatchTime / 100) / 10 : null,
+    duracion_s: a.videoDurationSeconds ? Math.round(a.videoDurationSeconds * 10) / 10 : null,
+    ...(id ? datosGuion(id) : { guion: "", texto: String(p.content || "").slice(0, 80) }),
+  };
+}
+
+// ---------- Meta (Instagram y Facebook) ----------
+async function metricasMeta(ruta, nombres, token, extra = {}) {
+  const out = {};
+  for (const m of nombres) {
+    try {
+      const j = await meta(ruta, { metric: m, ...extra }, token);
+      out[m] = j.data?.[0]?.values?.[0]?.value ?? j.data?.[0]?.total_value?.value ?? null;
+    } catch { out[m] = null; }
+  }
+  return out;
+}
+async function filasMeta(desde, ahora) {
+  if (!META || !existsSync("publicar/estado-john.json")) return [];
+  const e = JSON.parse(await readFile("publicar/estado-john.json", "utf8"));
+  const pt = (await meta(PAGE_ID, { fields: "access_token" })).access_token;
+  if (process.env.GITHUB_ACTIONS && pt) console.log(`::add-mask::${pt}`);
+  let archivo = {};
+  try {
+    const { execFileSync } = await import("node:child_process");
+    for (const n of execFileSync("rclone", ["lsf", "drive:ig-john/1-marcas-colombia/", "--files-only", "--include", "*.mp4"], { encoding: "utf8" }).split("\n"))
+      if (/^\d{3}-/.test(n)) archivo[n.slice(0, 3)] = n.replace(/^\d{3}-/, "").replace(/-john-[a-z]+\.mp4$/, "");
+  } catch {}
+  const filas = [];
+  for (const [franja, r] of Object.entries(e.franjas || {})) {
+    const item = r.item || "";
+    const id = item.startsWith("corto:") ? item.slice(6) : item.startsWith("archivo:") ? archivo[item.slice(8)] || "" : "";
+    const base = id && guiones.has(id) ? datosGuion(id) : { guion: id };
+    const origen = item.startsWith("archivo:") ? "archivo" : "corto";
+    if (r.ig?.ok && r.ig.en && new Date(r.ig.en) >= desde) {
+      const m = await metricasMeta(`${r.ig.id}/insights`, ["views", "reach", "likes", "comments", "shares", "saved", "ig_reels_avg_watch_time"], META);
+      filas.push({
+        red: "ig", publicado: bogota(r.ig.en), franja_publicacion: franja.slice(11), origen, horas: Math.round(((ahora - new Date(r.ig.en)) / 3600e3) * 10) / 10,
+        vistas: m.views, alcance: m.reach, likes: m.likes, comentarios: m.comments, compartidos: m.shares, guardados: m.saved, seguidores: null,
+        promedio_s: m.ig_reels_avg_watch_time != null ? Math.round(m.ig_reels_avg_watch_time / 100) / 10 : null, url: r.ig.permalink || "", ...base,
+      });
+    }
+    if (r.fb?.ok && r.fb.en && new Date(r.fb.en) >= desde) {
+      const m = await metricasMeta(`${r.fb.id}/video_insights`, ["blue_reels_play_count", "post_impressions_unique", "post_video_avg_time_watched"], pt, { period: "lifetime" });
+      filas.push({
+        red: "fb", publicado: bogota(r.fb.en), franja_publicacion: franja.slice(11), origen, horas: Math.round(((ahora - new Date(r.fb.en)) / 3600e3) * 10) / 10,
+        vistas: m.blue_reels_play_count, alcance: m.post_impressions_unique, seguidores: null,
+        promedio_s: m.post_video_avg_time_watched != null ? Math.round(m.post_video_avg_time_watched / 100) / 10 : null, url: r.fb.permalink || "", ...base,
+      });
+    }
+  }
+  return filas;
+}
+
+async function cuentas() {
+  const out = [];
+  try {
+    const j = await z(`/accounts/follower-stats?accountIds=${Object.values(CUENTAS).join(",")}`);
+    for (const a of j.accounts || []) out.push({ red: a.platform, seguidores: a.currentFollowers ?? null, videos: a.accountStats?.videoCount ?? null, likes_total: a.accountStats?.likesCount ?? null, al: a.lastUpdated || null });
+  } catch (e) { out.push({ red: "tiktok/youtube", error: e.message }); }
+  if (META) {
+    try { const ig = await meta(IG_ID, { fields: "followers_count,media_count" }); out.push({ red: "ig", seguidores: ig.followers_count ?? null, videos: ig.media_count ?? null }); }
+    catch (e) { out.push({ red: "ig", error: e.message }); }
+    try {
+      const pt = (await meta(PAGE_ID, { fields: "access_token" })).access_token;
+      const fb = await meta(PAGE_ID, { fields: "followers_count" }, pt);
+      out.push({ red: "fb", seguidores: fb.followers_count ?? null });
+    } catch (e) { out.push({ red: "fb", error: e.message }); }
+  }
+  return out;
+}
+
+async function main() {
+  if (!KEY) throw new Error("Falta ZERNIO_API_KEY");
+  const ahora = new Date();
+  if (MODO === "hits") {
+    const desde = new Date(ahora.getTime() - HORAS * 3600e3);
+    let n = 0;
+    for (const red of Object.keys(CUENTAS)) {
+      try {
+        for (const p of await postsZernio(red, desde)) {
+          const f = filaZernio(red, p, ahora);
+          console.log(`VIDEO ${JSON.stringify(f)}`);
+          if ((f.vistas || 0) >= UMBRAL) { console.log(`HIT ${JSON.stringify(f)}`); n++; }
+        }
+      } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
+    }
+    console.log(`== hits (${UMBRAL}+ vistas en menos de ${HORAS} h): ${n}`);
+    return;
+  }
+  if (MODO === "semana") {
+    const desde = new Date(ahora.getTime() - DIAS * 24 * 3600e3);
+    for (const red of Object.keys(CUENTAS)) {
+      try { for (const p of await postsZernio(red, desde)) console.log(`VIDEO ${JSON.stringify(filaZernio(red, p, ahora))}`); }
+      catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
+    }
+    try { for (const f of await filasMeta(desde, ahora)) console.log(`VIDEO ${JSON.stringify(f)}`); }
+    catch (e) { console.log(`== ig/fb: ✘ ${e.message}`); }
+    for (const c of await cuentas()) console.log(`CUENTA ${JSON.stringify(c)}`);
+    console.log(`== semana: últimos ${DIAS} días (hasta ${bogota(ahora.toISOString())} de Bogotá)`);
+    return;
+  }
+  throw new Error(`MODO desconocido: ${MODO}`);
+}
+
+main().catch((e) => { console.error(`✘ ${e.message}`); process.exitCode = 1; });

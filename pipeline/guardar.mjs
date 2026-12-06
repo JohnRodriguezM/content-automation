@@ -1,0 +1,82 @@
+/**
+ * Guarda en el repo lo que escriben las tareas programadas, sin que ellas hagan git push (desde la tarea el push no
+ * funciona; lanzar un workflow sí). Lo usa el workflow guardar.yml, que después valida, hace commit y lanza el render.
+ *
+ * TIPO=guion   DATOS (JSON):
+ *   { "items": [ { "id": "AAAA-MM-DD-slug", "guion": {…}, "historial": {…}, "reemplazar": false } ],
+ *     "mover": [ { "id": "<id en el historial>", "franja": "14:30" } ],   (opcional: solo cambia la franja)
+ *     "mensaje": "Radar 2026-12-08" }                                      (opcional: mensaje del commit)
+ *   - `guion` es el contenido completo de guiones/<id>.json. Sin `reemplazar`, un id que ya existe es un error.
+ *   - `historial` es la entrada de temas/historial.json (sin id: se pone solo). Obligatoria para un guion nuevo; con
+ *     `reemplazar` es opcional (si viene, se mezcla con la entrada que ya existe).
+ * TIPO=revision   DATOS: { "fecha": "AAAA-MM-DD", "texto": "<markdown>" } → revisiones/<fecha>.md
+ *
+ * Escribe en GITHUB_OUTPUT: archivos=<guiones escritos, separados por espacio> y mensaje=<mensaje del commit>.
+ */
+import { readFile, writeFile, mkdir, appendFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
+
+const TIPO = process.env.TIPO || "guion";
+const ID = /^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const FRANJA = /^(?:[01]\d|2[0-3]):[0-5]\d$/;
+const salida = async (k, v) => process.env.GITHUB_OUTPUT && appendFile(process.env.GITHUB_OUTPUT, `${k}=${String(v).replace(/\n/g, " ")}\n`);
+
+let datos;
+try { datos = JSON.parse(process.env.DATOS || ""); } catch { throw new Error("DATOS no es JSON válido"); }
+
+if (TIPO === "revision") {
+  const { fecha, texto } = datos || {};
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(fecha || "")) throw new Error("revision: falta fecha AAAA-MM-DD");
+  if (typeof texto !== "string" || !texto.trim() || texto.length > 30000) throw new Error("revision: texto vacío o de más de 30.000 caracteres");
+  await mkdir("revisiones", { recursive: true });
+  await writeFile(`revisiones/${fecha}.md`, texto.trim() + "\n");
+  console.log(`GUARDADO revisiones/${fecha}.md`);
+  await salida("archivos", "");
+  await salida("mensaje", `Revisión semanal ${fecha} [skip ci]`);
+} else if (TIPO === "guion") {
+  const items = Array.isArray(datos) ? datos : datos?.items || [];
+  const mover = Array.isArray(datos) ? [] : datos?.mover || [];
+  if (!items.length && !mover.length) throw new Error("guion: no hay items ni cambios de franja");
+  if (items.length > 8) throw new Error("guion: máximo 8 guiones por llamada");
+  const h = JSON.parse(await readFile("temas/historial.json", "utf8"));
+  const escritos = [];
+  for (const it of items) {
+    const id = String(it?.id || "");
+    if (!ID.test(id) || id.length > 90) throw new Error(`id inválido: "${id}" (AAAA-MM-DD-slug, minúsculas y guiones)`);
+    const g = it.guion;
+    if (!g || typeof g !== "object" || Array.isArray(g) || !Array.isArray(g.escenas) || !g.escenas.length || !g.narrador)
+      throw new Error(`${id}: el guion tiene que ser un objeto con narrador y escenas`);
+    const ruta = `guiones/${id}.json`;
+    const existe = existsSync(ruta);
+    if (existe && !it.reemplazar) throw new Error(`${id}: ya existe (manda "reemplazar": true para cambiarlo)`);
+    const i = h.findIndex((x) => x.id === id);
+    if (it.historial) {
+      const e = it.historial;
+      if (typeof e !== "object" || Array.isArray(e)) throw new Error(`${id}: historial tiene que ser un objeto`);
+      const nueva = { ...(i >= 0 ? h[i] : {}), ...e, id };
+      if (!nueva.narrador || !nueva.categoria || !(FRANJA.test(nueva.franja || "") || nueva.franja === "pausado"))
+        throw new Error(`${id}: el historial necesita narrador, categoria y franja (HH:MM o "pausado")`);
+      if (i >= 0 && !it.reemplazar) throw new Error(`${id}: ya está en el historial`);
+      // el id primero, como en el resto del archivo
+      const ordenada = { id, ...Object.fromEntries(Object.entries(nueva).filter(([k]) => k !== "id")) };
+      if (i >= 0) h[i] = ordenada; else h.push(ordenada);
+    } else if (!existe || i < 0) throw new Error(`${id}: falta la entrada del historial`);
+    await writeFile(ruta, JSON.stringify(g, null, 2) + "\n");
+    escritos.push(ruta);
+    console.log(`GUARDADO ${ruta}${existe ? " (reemplazado)" : ""}`);
+  }
+  for (const m of mover) {
+    const i = h.findIndex((x) => x.id === m?.id);
+    if (i < 0) throw new Error(`mover: "${m?.id}" no está en el historial`);
+    if (!FRANJA.test(m.franja || "") && m.franja !== "pausado") throw new Error(`mover: franja inválida "${m.franja}"`);
+    console.log(`FRANJA ${m.id}: ${h[i].franja || "—"} → ${m.franja}`);
+    h[i].franja = m.franja;
+  }
+  await writeFile("temas/historial.json", JSON.stringify(h, null, 2) + "\n");
+  await salida("archivos", escritos.join(" "));
+  const def = escritos.length ? `Guiones: ${escritos.map((r) => r.slice(8, -5)).join(", ")}` : "Calendario: cambio de franjas [skip ci]";
+  const msg = String(datos?.mensaje || def).replace(/[\r\n]+/g, " ").slice(0, 200);
+  await salida("mensaje", msg);
+} else {
+  throw new Error(`TIPO desconocido: ${TIPO}`);
+}

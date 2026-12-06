@@ -1,0 +1,80 @@
+name: Guardar guiones o revisión
+
+# Las tareas programadas (Radar, Parte 2 de los hits, Revisión semanal) no pueden hacer git push; lanzan este workflow con lo
+# que escribieron (pipeline/guardar.mjs explica el formato de `datos`). Valida los guiones, hace commit en main y lanza el
+# render de los guiones nuevos o cambiados (producir-video.yml). Un push hecho con GITHUB_TOKEN no dispara el render solo,
+# por eso se lanza aquí y no hay render doble.
+on:
+  workflow_dispatch:
+    inputs:
+      tipo:
+        description: "guion | revision"
+        required: false
+        default: guion
+      datos:
+        description: "JSON (ver pipeline/guardar.mjs)"
+        required: true
+      ensayo:
+        description: "1 = solo valida, no guarda ni renderiza"
+        required: false
+        default: "0"
+
+concurrency:
+  group: guardar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  guardar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TIPO: ${{ inputs.tipo || 'guion' }}
+      DATOS: ${{ inputs.datos }}
+      ENSAYO: ${{ inputs.ensayo || '0' }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - name: Instalar dependencias (para el validador)
+        if: env.TIPO == 'guion'
+        run: npm ci --no-audit --no-fund
+      - name: Escribir
+        id: g
+        run: node pipeline/guardar.mjs
+      - name: Validar
+        if: env.TIPO == 'guion' && steps.g.outputs.archivos != ''
+        env:
+          ARCHIVOS: ${{ steps.g.outputs.archivos }}
+        run: |
+          read -ra A <<< "$ARCHIVOS"
+          npx tsx pipeline/validar.ts "${A[@]}"
+      - name: Commit y push
+        if: env.ENSAYO != '1'
+        env:
+          MENSAJE: ${{ steps.g.outputs.mensaje }}
+        run: |
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          git add guiones temas/historial.json
+          if [ -d revisiones ]; then git add revisiones; fi
+          if git diff --cached --quiet; then echo "Sin cambios: nada que guardar"; exit 0; fi
+          git commit -q -m "$MENSAJE"
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:main && { echo "PUSH ok: $(git rev-parse --short HEAD)"; exit 0; }
+            sleep $((i * 3)); git pull -q --rebase origin main
+          done
+          echo "✘ no se pudo hacer push"; exit 1
+      - name: Lanzar el render
+        if: env.TIPO == 'guion' && env.ENSAYO != '1' && steps.g.outputs.archivos != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARCHIVOS: ${{ steps.g.outputs.archivos }}
+        run: |
+          gh workflow run producir-video.yml --ref main -f guiones="$ARCHIVOS"
+          sleep 8
+          echo "RENDER $(gh run list --workflow producir-video.yml -L 1 --json databaseId,url -q '.[0] | "\(.databaseId) \(.url)"')"
