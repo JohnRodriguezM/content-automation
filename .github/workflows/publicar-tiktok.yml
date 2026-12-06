@@ -1,8 +1,9 @@
 name: Publicar en TikTok y YouTube
 
 # Programa en Zernio (TikTok y YouTube Shorts) los cortos de John de cada franja (07:30, 10:30, 12:30, 14:30, 16:30, 19:30 de Bogotá) unas
-# 2,5 horas antes y revisa que hayan salido (pipeline/publicar-tiktok.mjs). Corre cada hora de 6 a. m. a 8 p. m. de
-# Bogotá. El estado queda en publicar/estado-tiktok.json. Sin el secreto ZERNIO_API_KEY_JOHN no hace nada.
+# 2,5 horas antes y revisa que hayan salido (pipeline/publicar-tiktok.mjs). Lo dispara la tarea programada "Disparar publicador
+# TikTok y YouTube · John" (6:47, 8:47, 10:47, 12:47, 14:47 y 17:47 de Bogotá); el cron de GitHub es solo respaldo (GitHub
+# se salta la mayoría de corridas programadas). El estado queda en publicar/estado-tiktok.json. Sin ZERNIO_API_KEY_JOHN no hace nada.
 on:
   schedule:
     - cron: "7 0,1,11-23 * * *"
