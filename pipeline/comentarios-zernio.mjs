@@ -19,13 +19,14 @@ const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
 const CUENTAS = { tiktok: "6b14a9272b679400eb148bc6", youtube: "6b14a9667892f7a2b48259aa" };
 const MODO = process.env.MODO || "leer";
-const MAX_RESPUESTAS = 60;
+const MAX_RESPUESTAS = 20; // por corrida: más seguidas parecen un bot (6-dic, TikTok ocultó una respuesta)
 const MAX_TEXTO = 150; // TikTok no deja respuestas más largas
-const MAX_LIKES = Number(process.env.MAX_LIKES || 250);
+const MAX_LIKES = Number(process.env.MAX_LIKES || 60);
 // No se les da like a enlaces, spam ni insultos (un like se ve como que la cuenta está de acuerdo).
 const NO_LIKE = /https?:\/\/|www\.|\.com\b|direct|dirесt|te ayudamos|cancelar tu servicio|ladr[oó]n|ladrones|ratas?\b|porquer[ií]a|\bkk\b|cafres?|hp\b|hijueputa|malparid|gonorrea|estafa|mierda/i;
 
 const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
+const pausa = (min, max) => espera((min + Math.random() * (max - min)) * 1000); // intervalos irregulares, como una persona
 async function z(method, ruta, body, intento = 0) {
   if (method === "GET") await espera(700); // Zernio limita las lecturas seguidas
   const res = await fetch(`${API}${ruta}`, {
@@ -117,7 +118,7 @@ async function main() {
   if (MODO === "responder") {
     let lista = [];
     try { lista = JSON.parse(process.env.RESPUESTAS || "[]"); } catch { throw new Error("RESPUESTAS no es JSON válido"); }
-    if (lista.length > MAX_RESPUESTAS) throw new Error(`máximo ${MAX_RESPUESTAS} respuestas por corrida`);
+    if (lista.length > MAX_RESPUESTAS) { console.log(`== llegaron ${lista.length}; se publican ${MAX_RESPUESTAS} y el resto queda para la próxima corrida`); lista = lista.slice(0, MAX_RESPUESTAS); }
     const cache = new Map(); // comentarios de cada video, leídos una vez por corrida
     for (const r of lista) {
       const texto = String(r.texto || "").trim();
@@ -137,7 +138,7 @@ async function main() {
           catch (e) { console.log(`  (sin like: ${e.message})`); }
         }
       } catch (e) { console.log(`✘ ${r.red} ${r.id}: ${e.message}`); }
-      await espera(4000); // despacio: muchas respuestas seguidas parecen spam
+      await pausa(20, 30); // despacio: muchas respuestas seguidas parecen spam
     }
     return;
   }
@@ -150,7 +151,7 @@ async function main() {
         if (c.from?.isOwner || c.isLiked || c.isHidden || NO_LIKE.test(c.message || "")) continue;
         try { await z("POST", `/inbox/comments/${p.id}/${c.id}/like`, { accountId: cuenta }); n++; console.log(`♥ tiktok ${c.id}`); }
         catch (e) { fallas++; console.log(`✘ like tiktok ${c.id}: ${e.message}`); }
-        await espera(2500);
+        await pausa(8, 12);
       }
     }
     console.log(`== likes dados: ${n}${n >= MAX_LIKES ? " (tope de la corrida; quedan más)" : ""}`);
