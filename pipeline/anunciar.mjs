@@ -98,6 +98,12 @@ function salio(id) {
   return fechas.filter(Boolean).sort()[0] || null;
 }
 
+/** ¿Ya salió la parte 2 en esa red? (el anuncio dice "está en el perfil": tiene que estar en el perfil de esa red) */
+function salioEn(id, red) {
+  if (red === "tiktok" || red === "youtube") return estTT.posts?.[red]?.[id]?.estado === "published";
+  return Object.values(estMeta.franjas || {}).some((f) => f.item === `corto:${id}` && f[red]?.ok);
+}
+
 /** Dónde está la parte 1 en cada red: [{red, post}] (post = id del video en TikTok/YouTube, del medio en IG/FB). */
 let _zernio = null;
 async function postsZernio() {
@@ -179,6 +185,7 @@ async function main() {
     for (const d of destinos) {
       if (d.red === "fb" && !META) continue;
       if (d.red === "ig" && !META) continue;
+      if (!ENSAYO && !salioEn(p.id, d.red)) { console.log(`· ${d.red}: la parte 2 todavía no sale en esta red`); continue; }
       try {
         if (await yaAnunciado(d)) { console.log(`= ${d.red} ${d.post}: ya tiene el anuncio de ${p.id}`); continue; }
         if (ENSAYO) { console.log(`(ensayo) ${d.red} ${d.post} ← "${texto}"`); continue; }
