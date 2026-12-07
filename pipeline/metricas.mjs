@@ -147,7 +147,13 @@ function filaZernio(red, p, ahora) {
 // ---------- Meta (Instagram y Facebook) ----------
 async function metricasMeta(ruta, nombres, token, extra = {}) {
   const out = {};
+  try { // una sola llamada con todas las métricas; si alguna no aplica a ese medio, una por una
+    const j = await meta(ruta, { metric: nombres.join(","), ...extra }, token);
+    for (const d of j.data || []) out[d.name] = d.values?.[0]?.value ?? d.total_value?.value ?? null;
+    if (nombres.every((m) => m in out)) return out;
+  } catch {}
   for (const m of nombres) {
+    if (m in out) continue;
     try {
       const j = await meta(ruta, { metric: m, ...extra }, token);
       out[m] = j.data?.[0]?.values?.[0]?.value ?? j.data?.[0]?.total_value?.value ?? null;
