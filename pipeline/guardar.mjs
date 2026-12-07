@@ -10,6 +10,8 @@
  *   - `historial` es la entrada de temas/historial.json (sin id: se pone solo). Obligatoria para un guion nuevo; con
  *     `reemplazar` es opcional (si viene, se mezcla con la entrada que ya existe).
  * TIPO=revision   DATOS: { "fecha": "AAAA-MM-DD", "texto": "<markdown>" } → revisiones/<fecha>.md
+ * TIPO=pedidos    DATOS: { "pedidos": [ { "marca": "Frisby", "fecha": "AAAA-MM-DD", "comentario": "<texto>", "video": "<id del guion o url>", "red": "tiktok" } ] }
+ *                 → se agregan a temas/pedidos.json (sin nombres de usuario; un mismo comentario no se repite).
  *
  * Escribe en GITHUB_OUTPUT: archivos=<guiones escritos, separados por espacio> y mensaje=<mensaje del commit>.
  */
@@ -33,6 +35,32 @@ if (TIPO === "revision") {
   console.log(`GUARDADO revisiones/${fecha}.md`);
   await salida("archivos", "");
   await salida("mensaje", `Revisión semanal ${fecha} [skip ci]`);
+} else if (TIPO === "pedidos") {
+  const nuevos = Array.isArray(datos) ? datos : datos?.pedidos || [];
+  if (!nuevos.length || nuevos.length > 50) throw new Error("pedidos: entre 1 y 50 por llamada");
+  const ruta = "temas/pedidos.json";
+  const lista = existsSync(ruta) ? JSON.parse(await readFile(ruta, "utf8")) : [];
+  const clave = (p) => `${String(p.marca).toLowerCase().trim()}|${String(p.comentario || "").toLowerCase().trim()}`;
+  const ya = new Set(lista.map(clave));
+  let n = 0;
+  for (const p of nuevos) {
+    const marca = String(p?.marca || "").trim();
+    if (!marca || marca.length > 60) { console.log(`✘ pedido sin marca o con marca muy larga: ${JSON.stringify(p).slice(0, 100)}`); continue; }
+    const e = {
+      marca,
+      fecha: /^\d{4}-\d{2}-\d{2}$/.test(p.fecha || "") ? p.fecha : new Date().toISOString().slice(0, 10),
+      comentario: String(p.comentario || "").replace(/@\S+/g, "@…").slice(0, 300),
+      video: String(p.video || "").slice(0, 120),
+      red: String(p.red || "").slice(0, 10),
+    };
+    if (ya.has(clave(e))) continue;
+    ya.add(clave(e)); lista.push(e); n++;
+    console.log(`PEDIDO ${e.marca} (${e.red})`);
+  }
+  await writeFile(ruta, JSON.stringify(lista, null, 2) + "\n");
+  console.log(`== pedidos nuevos: ${n} (total ${lista.length})`);
+  await salida("archivos", "");
+  await salida("mensaje", `Pedidos de marcas: ${n} nuevo(s) [skip ci]`);
 } else if (TIPO === "guion") {
   const items = Array.isArray(datos) ? datos : datos?.items || [];
   const mover = Array.isArray(datos) ? [] : datos?.mover || [];

@@ -1,0 +1,194 @@
+/**
+ * Anuncia cada parte 2 en su parte 1: cuando la parte 2 ya salió, deja un comentario de la cuenta en la parte 1
+ * ("La parte 2 ya salió: … Está en el perfil") en TikTok, YouTube, Instagram y Facebook, y en TikTok lo fija.
+ * La gente que sigue llegando a la parte 1 (el hit) pasa al perfil, que es donde se sigue.
+ * Lo lanza la tarea "Responder comentarios · John" cada 30 minutos (workflow anunciar.yml).
+ *
+ * Idempotente: antes de comentar mira si la cuenta ya dejó en ese video un comentario con "parte 2" (o "parte 3").
+ * Solo partes 2 publicadas en los últimos DIAS (3) días. ENSAYO=1 imprime lo que haría sin publicar.
+ * Sin dependencias: Node 20 + rclone (para saber qué video del archivo salió en Instagram y Facebook).
+ */
+import { readFile, readdir } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+
+const API = "https://zernio.com/api/v1";
+const KEY = process.env.ZERNIO_API_KEY || "";
+const CUENTAS = { tiktok: "6b14a9272b679400eb148bc6", youtube: "6b14a9667892f7a2b48259aa" };
+const G = "https://graph.facebook.com/v24.0";
+const PAGE_ID = "1410419578829120";
+const IG_USUARIO = "johnjrodriguez09";
+const META = process.env.META_TOKEN || "";
+const DIAS = Number(process.env.DIAS || 3);
+const ENSAYO = process.env.ENSAYO === "1";
+const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
+
+async function z(method, ruta, body, intento = 0) {
+  if (method === "GET") await espera(700);
+  const res = await fetch(`${API}${ruta}`, {
+    method,
+    headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json", ...(body?.message ? { "Idempotency-Key": `anuncio-${ruta.split("?")[0].split("/")[3]}-${body.message.length}` } : {}) },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  const t = await res.text();
+  let j = {};
+  try { j = JSON.parse(t); } catch {}
+  if (res.status === 429 && intento < 6) {
+    await espera((Number((t.match(/after (\d+) second/) || [])[1] || 15) + 1) * 1000);
+    return z(method, ruta, body, intento + 1);
+  }
+  if (!res.ok) throw new Error(`${method} ${ruta.split("?")[0]}: ${res.status} ${j.error || j.message || t.slice(0, 150)}`);
+  return j;
+}
+async function meta(method, ruta, params = {}, token = META) {
+  const u = new URL(`${G}/${ruta}`);
+  const body = new URLSearchParams({ ...params, access_token: token });
+  let res;
+  if (method === "GET") { for (const [k, v] of body) u.searchParams.set(k, v); res = await fetch(u); }
+  else res = await fetch(u, { method, body });
+  const j = await res.json().catch(() => ({}));
+  if (!res.ok || j.error) throw new Error(`${method} ${ruta}: ${j.error?.message || res.status}`);
+  return j;
+}
+
+// ---------- guiones, historial y estado de los publicadores ----------
+const h = JSON.parse(await readFile("temas/historial.json", "utf8"));
+const guiones = new Map();
+for (const f of await readdir("guiones")) if (f.endsWith(".json")) {
+  try { guiones.set(f.slice(0, -5), JSON.parse(await readFile(`guiones/${f}`, "utf8"))); } catch {}
+}
+const leer = async (f) => (existsSync(f) ? JSON.parse(await readFile(f, "utf8")) : {});
+const estTT = await leer("publicar/estado-tiktok.json");
+const estMeta = await leer("publicar/estado-john.json");
+const limpio = (s) => String(s || "").replace(/\[\[|\]\]/g, "").replace(/\[[a-z ]+\]\s*/g, "").replace(/\s+/g, " ").trim();
+const norm = (s) => limpio(s).toLowerCase();
+const videoId = (url = "") => (String(url).match(/\/video\/(\d+)/) || String(url).match(/[?&]v=([\w-]{6,})/) || String(url).match(/shorts\/([\w-]{6,})/) || [])[1] || "";
+
+// Texto del post → guion (para lo que John subió a mano, que no está en el estado del publicador).
+const claves = [];
+for (const [id, g] of guiones) {
+  if (g.narrador !== "john") continue;
+  for (const c of [g.portada?.texto, g.escenas?.[0]?.narracion, (g.caption || "").slice(0, 80)]) {
+    const k = norm(c).slice(0, 50);
+    if (k.length >= 20) claves.push([k, id]);
+  }
+}
+const guionPorTexto = (t) => { const n = norm(t); let m = ""; for (const [k, id] of claves) if (n.includes(k) && id > m) m = id; return m; };
+
+let archivo = null;
+function archivoIg() {
+  if (archivo) return archivo;
+  archivo = {};
+  try {
+    for (const n of execFileSync("rclone", ["lsf", "drive:ig-john/1-marcas-colombia/", "--files-only", "--include", "*.mp4"], { encoding: "utf8" }).split("\n"))
+      if (/^\d{3}-/.test(n)) archivo[n.slice(0, 3)] = n.replace(/^\d{3}-/, "").replace(/-john-[a-z]+\.mp4$/, "");
+  } catch {}
+  return archivo;
+}
+const idDeItem = (item = "") => (item.startsWith("corto:") ? item.slice(6) : item.startsWith("archivo:") ? archivoIg()[item.slice(8)] || "" : "");
+
+/** ¿Ya salió la parte 2? Devuelve la fecha de publicación más temprana en cualquier red, o null. */
+function salio(id) {
+  const fechas = [];
+  for (const red of ["tiktok", "youtube"]) {
+    const p = estTT.posts?.[red]?.[id];
+    if (p?.estado === "published" && p.url) fechas.push(p.en || p.cuando);
+  }
+  for (const f of Object.values(estMeta.franjas || {})) if (f.item === `corto:${id}` && (f.ig?.ok || f.fb?.ok)) fechas.push(f.ig?.en || f.fb?.en);
+  return fechas.filter(Boolean).sort()[0] || null;
+}
+
+/** Dónde está la parte 1 en cada red: [{red, post}] (post = id del video en TikTok/YouTube, del medio en IG/FB). */
+let _zernio = null;
+async function postsZernio() {
+  if (_zernio) return _zernio;
+  _zernio = [];
+  const desde = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
+  for (const [red, cuenta] of Object.entries(CUENTAS)) {
+    for (let page = 1; page <= 8; page++) {
+      const j = await z("GET", `/analytics?accountId=${cuenta}&fromDate=${desde}&sortBy=date&order=desc&limit=40&page=${page}&view=summary`);
+      for (const p of j.posts || []) {
+        const url = p.platformPostUrl || p.platforms?.[0]?.platformPostUrl || "";
+        _zernio.push({ red, post: videoId(url), guion: guionPorTexto(p.content) });
+      }
+      if (!(j.posts || []).length || page >= (j.pagination?.pages || 1)) break;
+    }
+  }
+  return _zernio;
+}
+async function dondeEsta(id) {
+  const out = [];
+  for (const red of ["tiktok", "youtube"]) {
+    const v = videoId(estTT.posts?.[red]?.[id]?.url);
+    if (v) out.push({ red, post: v });
+  }
+  for (const p of await postsZernio()) if (p.guion === id && p.post && !out.some((o) => o.red === p.red && o.post === p.post)) out.push({ red: p.red, post: p.post });
+  for (const f of Object.values(estMeta.franjas || {})) {
+    if (idDeItem(f.item) !== id) continue;
+    if (f.ig?.ok && f.ig.id) out.push({ red: "ig", post: String(f.ig.id) });
+    if (f.fb?.ok && f.fb.id) out.push({ red: "fb", post: String(f.fb.id) });
+  }
+  return out;
+}
+
+const YA = /parte\s*[23]/i;
+let _pt = null;
+const tokenPagina = async () => (_pt ||= (await meta("GET", PAGE_ID, { fields: "access_token" })).access_token);
+
+async function yaAnunciado({ red, post }) {
+  if (red === "tiktok" || red === "youtube") {
+    const j = await z("GET", `/inbox/comments/${post}?accountId=${CUENTAS[red]}&limit=100&view=summary`);
+    return (j.comments || []).some((c) => c.from?.isOwner && YA.test(c.message || ""));
+  }
+  if (red === "ig") {
+    const j = await meta("GET", `${post}/comments`, { fields: "username,text", limit: "100" });
+    return (j.data || []).some((c) => c.username === IG_USUARIO && YA.test(c.text || ""));
+  }
+  const j = await meta("GET", `${post}/comments`, { fields: "from{id},message", limit: "100", filter: "toplevel" }, await tokenPagina());
+  return (j.data || []).some((c) => c.from?.id === PAGE_ID && YA.test(c.message || ""));
+}
+
+async function comentar({ red, post }, texto) {
+  if (red === "tiktok" || red === "youtube") {
+    const j = await z("POST", `/inbox/comments/${post}`, { accountId: CUENTAS[red], message: texto });
+    const cid = j.data?.commentId;
+    if (red === "tiktok" && cid) {
+      try { await z("POST", `/inbox/comments/${post}/${cid}/pin`, { accountId: CUENTAS.tiktok }); return `${cid} (fijado)`; }
+      catch (e) { return `${cid} (sin fijar: ${e.message})`; }
+    }
+    return cid || "ok";
+  }
+  if (red === "ig") return (await meta("POST", `${post}/comments`, { message: texto })).id;
+  return (await meta("POST", `${post}/comments`, { message: texto }, await tokenPagina())).id;
+}
+
+async function main() {
+  if (!KEY) throw new Error("Falta ZERNIO_API_KEY");
+  const limite = new Date(Date.now() - DIAS * 864e5).toISOString();
+  const partes = h.filter((x) => x.parte_de && guiones.has(x.id));
+  let n = 0;
+  for (const p of partes) {
+    const fecha = salio(p.id);
+    if (!fecha && !ENSAYO) { console.log(`· ${p.id}: todavía no sale`); continue; }
+    if (fecha && fecha < limite) continue;
+    const num = (p.id.match(/parte-(\d)$/) || [])[1] || "2";
+    const tema = limpio(guiones.get(p.id).portada?.texto) || "otra capa de esta historia";
+    const texto = `La parte ${num} ya salió: ${tema} 👀 Está en el perfil.`.slice(0, 150);
+    const destinos = await dondeEsta(p.parte_de);
+    if (!destinos.length) { console.log(`· ${p.id}: no encontré la parte 1 (${p.parte_de}) en ninguna red`); continue; }
+    for (const d of destinos) {
+      if (d.red === "fb" && !META) continue;
+      if (d.red === "ig" && !META) continue;
+      try {
+        if (await yaAnunciado(d)) { console.log(`= ${d.red} ${d.post}: ya tiene el anuncio de ${p.id}`); continue; }
+        if (ENSAYO) { console.log(`(ensayo) ${d.red} ${d.post} ← "${texto}"`); continue; }
+        console.log(`✔ ${d.red} ${d.post} ← ${p.id}: ${await comentar(d, texto)}`);
+        n++;
+        await espera(8000);
+      } catch (e) { console.log(`✘ ${d.red} ${d.post}: ${e.message}`); }
+    }
+  }
+  console.log(`== anuncios publicados: ${n}`);
+}
+
+main().catch((e) => { console.error(`✘ ${e.message}`); process.exitCode = 1; });

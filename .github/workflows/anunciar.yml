@@ -1,0 +1,39 @@
+name: Anunciar partes 2
+
+# Cuando una parte 2 ya salió, deja un comentario de la cuenta en su parte 1 ("La parte 2 ya salió… Está en el perfil")
+# en TikTok (fijado), YouTube, Instagram y Facebook. pipeline/anunciar.mjs. Lo lanza la tarea de comentarios.
+on:
+  workflow_dispatch:
+    inputs:
+      ensayo:
+        description: "1 = solo muestra qué haría"
+        required: false
+        default: "0"
+
+concurrency:
+  group: anunciar
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  anunciar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY_JOHN }}
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+      ENSAYO: ${{ inputs.ensayo || '0' }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Instalar rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Anunciar
+        run: node pipeline/anunciar.mjs
