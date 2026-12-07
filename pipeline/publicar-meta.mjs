@@ -50,7 +50,7 @@ const FRANJAS = [
   { hora: "15:30", corto: "14:30", desde: "2026-12-06" }, // el corto que desplaza la noticia; si no hay, archivo
   { hora: "17:30", corto: "16:30" },
   { hora: "19:30", corto: "19:30" },
-  { hora: "21:30", desde: "2026-12-06" }, // archivo (pedido de John el 6-dic: uno más al día mientras dure el archivo)
+  { hora: "21:30", corto: "21:45", desde: "2026-12-06" }, // archivo (pedido de John el 6-dic), salvo que haya parte 2 de las 21:45
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

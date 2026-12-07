@@ -3,7 +3,7 @@
  * TikTok y YouTube con Zernio; Instagram y Facebook con la API de Meta (lo que salió por el publicador, publicar/estado-john.json).
  *
  * Modos (variable MODO):
- *   hits    videos de TikTok y YouTube publicados hace menos de HORAS (36) horas. Imprime una línea por video:
+ *   hits    videos de TikTok, YouTube, Instagram y Facebook publicados hace menos de HORAS (36) horas. Una línea por video:
  *             VIDEO {...}  y, si pasa de UMBRAL (10.000) vistas, también  HIT {...}
  *           Cada línea trae el guion (id, o "" si no se reconoce), su franja y tipo, y `parte2`: el id del guion que ya es
  *           su continuación (historial con "parte_de" = ese guion), o "" si todavía no tiene.
@@ -226,6 +226,14 @@ async function main() {
         }
       } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
     }
+    // Instagram y Facebook (lo que salió por el publicador de Meta, cortos y archivo): un video del archivo puede pegar en IG
+    // aunque en TikTok ya sea viejo (Carrefour contra Éxito: 31.700 vistas en IG en menos de un día, el 6-dic).
+    try {
+      for (const f of await filasMeta(desde, ahora)) {
+        console.log(`VIDEO ${JSON.stringify(f)}`);
+        if ((f.vistas || 0) >= UMBRAL) { console.log(`HIT ${JSON.stringify(f)}`); n++; }
+      }
+    } catch (e) { console.log(`== ig/fb: ✘ ${e.message}`); }
     console.log(`== hits (${UMBRAL}+ vistas en menos de ${HORAS} h): ${n}`);
     return;
   }

@@ -1,7 +1,7 @@
 name: Métricas por video
 
 # Números por video para las tareas programadas "Parte 2 de los hits · John" (modo hits: lo que pasa de 10.000 vistas en
-# menos de 36 h) y "Revisión semanal · John" (modo semana: los últimos 14 días en las 4 redes y los seguidores de cada cuenta).
+# menos de 36 h en TikTok, YouTube, Instagram o Facebook) y "Revisión semanal · John" (modo semana: los últimos 14 días en las 4 redes y los seguidores de cada cuenta).
 # pipeline/metricas.mjs. Nunca imprime claves ni nombres de usuario.
 on:
   workflow_dispatch:
@@ -50,7 +50,6 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - name: Instalar rclone (para saber qué video del archivo salió en IG y FB)
-        if: env.MODO == 'semana'
         run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
       - name: Métricas
         run: node pipeline/metricas.mjs
