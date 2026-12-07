@@ -1,0 +1,241 @@
+{
+  "id": "2026-12-08-exito-contra-ara",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "Éxito contra [[Ara]]",
+    "dato": "Ventas 2025",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "En 2025 Almacenes Éxito vendió $16,9 billones (+5,2 %) y Ara (Jerónimo Martins) $16,4 billones (+18,4 %); la brecha bajó de $2,25 billones a $549.000 millones; D1 lidera con $21,6 billones. Pero el Éxito ganó $592.108 millones y Ara perdió $579.417 millones",
+  "pregunta_principal": "¿Éxito o Ara?",
+  "respuesta": [
+    "perdió"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Ara ya casi alcanza al Éxito en ventas. Pero un dato cambia la pelea. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Éxito Tunal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "casi alcanza"
+      ],
+      "titulo": "Éxito contra [[Ara]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, el Éxito vendió 16,9 billones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Éxito Tunal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "16,9 billones"
+      ],
+      "fecha": "2025",
+      "segun": "según Supersociedades",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$16,9 B",
+          "etiqueta": "ventas del Éxito en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara vendió 16,4 billones. Creció 18 %, más del triple que el Éxito.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "+5,2 %",
+            "texto": "Éxito",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "+18,4 %",
+            "texto": "Ara",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] La distancia bajó de 2,2 billones a medio billón.",
+      "imagenes": [
+        {
+          "busqueda": "Ara supermercado Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "medio billón"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$2,2 B",
+            "texto": "brecha 2024",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$0,5 B",
+            "texto": "brecha 2025",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y arriba de los dos está D1, con 21,6 billones.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "D1"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · billones",
+          "items": [
+            {
+              "texto": "D1",
+              "valor": 21.6,
+              "etiqueta": "21,6"
+            },
+            {
+              "texto": "Éxito",
+              "valor": 16.9,
+              "etiqueta": "16,9"
+            },
+            {
+              "texto": "Ara",
+              "valor": 16.4,
+              "etiqueta": "16,4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Pero mira la ganancia: el Éxito ganó 592.000 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Supermercado Éxito",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "592.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "592.000 M",
+          "etiqueta": "utilidad del Éxito en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ara perdió 579.000 millones. Vende casi lo mismo, pero pierde plata.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "perdió"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-579.000 M",
+          "etiqueta": "resultado de Ara en 2025",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras en Éxito o en Ara?",
+      "imagenes": [
+        {
+          "busqueda": "Éxito Tunal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Éxito contra Ara: ¿quién va ganando? En 2025, Almacenes Éxito tuvo ingresos por $16,92 billones (5,2 % más que en 2024) y Ara, de la portuguesa Jerónimo Martins, $16,37 billones (18,4 % más). La distancia entre los dos pasó de unos $2,25 billones a cerca de $549.000 millones (Revista C-Level con datos de Supersociedades, 7 sep. 2026).\n\nArriba de los dos está Tiendas D1, con $21,6 billones, primera en el Mapa Nacional de Retail 2026 de Mall & Retail; Éxito y Ara completan el podio (El Colombiano, 17 jul. 2026).\n\nPero en utilidad la pelea es otra: el Éxito ganó $592.108 millones en 2025 y Ara perdió $579.417 millones (Revista C-Level).\n\nFuentes: Revista C-Level (7 sep. 2026), El Colombiano (17 jul. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Exito",
+    "#TiendasAra",
+    "#Supermercados",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ingresos 2025: D1 $21,61 billones; Éxito $16,92 billones (+5,2 %), utilidad $592.108 millones; Ara $16,37 billones (+18,4 %), pérdida $579.417 millones; brecha de $2,25 billones (2024) a $549.451 millones (2025); datos Supersociedades",
+      "url": "https://revistaclevel.com/d1-exito-y-ara-los-supermercados-mas-grandes-de-colombia-por-ingresos-en-2025"
+    },
+    {
+      "afirmacion": "Mapa Nacional de Retail 2026: D1 $21,6 billones, Almacenes Éxito $16,9 billones, Ara $16,4 billones (2025)",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    }
+  ]
+}

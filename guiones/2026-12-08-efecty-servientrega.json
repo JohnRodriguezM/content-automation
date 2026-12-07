@@ -1,0 +1,222 @@
+{
+  "id": "2026-12-08-efecty-servientrega",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Efecty]]?",
+    "dato": "10.000 puntos en Colombia",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Efecty (unos 10.000 puntos, 95 % del país) la dirige Vanessa Rodríguez Guerrero, que la recibió de su mamá, Luz Mary Guerrero, señalada como principal accionista; Luz Mary fundó Servientrega con su hermano Jesús hacia 1982. Son empresas distintas de la misma familia",
+  "pregunta_principal": "¿Efecty o Servientrega?",
+  "respuesta": [
+    "Servientrega"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Efecty tiene 10.000 puntos en Colombia. Y detrás está la familia de otra marca que conoces. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10.000 puntos"
+      ],
+      "titulo": "[[10.000]] puntos"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llega al 95 % del país.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "95 %"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "95 %",
+          "etiqueta": "del país con un punto Efecty",
+          "progreso": 0.95
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy la dirige Vanessa Rodríguez Guerrero, que la recibió de su mamá.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "su mamá"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una empresa [[de familia]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Su mamá, Luz Mary Guerrero, figuraba como la principal accionista.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Luz Mary Guerrero"
+      ],
+      "segun": "según El Espectador",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Luz Mary Guerrero"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Principal accionista"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y Luz Mary fundó otro negocio hacia 1982, con su hermano Jesús.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1982"
+      ],
+      "fecha": "1982",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1982",
+          "etiqueta": "nace el otro negocio",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Llegó a mover hasta 150 millones de envíos al año.",
+      "imagenes": [
+        {
+          "busqueda": "warehouse parcels",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "150 millones"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "150 M",
+          "etiqueta": "envíos al año (2016)",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es Servientrega. Las dos empresas son distintas, pero de la misma familia.",
+      "imagenes": [
+        {
+          "busqueda": "Servientrega",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Servientrega"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Efecty + [[Servientrega]]: una familia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú usas más Efecty o Servientrega?",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Efecty? Detrás está la familia Guerrero, la misma de Servientrega. Efecty tiene cerca de 10.000 puntos de atención y cobertura en el 95 % del país; la dirige como CEO Vanessa Rodríguez Guerrero, que recibió la empresa de su mamá (Portafolio, 6 oct. 2026). El Espectador describió a Luz Mary Guerrero como la principal accionista de Efecty (27 oct. 2017).\n\nLuz Mary Guerrero es presidenta de Servientrega, que fundó con su hermano Jesús Guerrero; en 2016 contaba que llevaba 34 años al frente. Ese año Servientrega tenía 5.000 centros de servicio y movía hasta 150 millones de envíos al año (La República, 23 jul. 2016).\n\nSegún su CEO, Efecty y Servientrega son \"dos empresas totalmente diferentes\" que tienen una relación de franquicia (Portafolio, 6 oct. 2026).\n\nFuentes: Portafolio (6 oct. 2026), La República (23 jul. 2016), El Espectador (27 oct. 2017).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Efecty",
+    "#Servientrega",
+    "#EmpresasColombianas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Efecty: unos 10.000 puntos, cobertura 95 %; CEO Vanessa Rodríguez Guerrero la recibió de su mamá; Servientrega ligada a su mamá; 'dos empresas totalmente diferentes' con relación de franquicia",
+      "url": "https://www.portafolio.co/negocios/empresas/en-colombia-todavia-existe-el-trueque-la-heredera-que-dirige-los-10-000-puntos-de-efecty-503953"
+    },
+    {
+      "afirmacion": "Luz Mary Guerrero, presidenta de Servientrega, la fundó con su hermano Jesús Guerrero hace 34 años (2016 → hacia 1982); 5.000 centros, hasta 150 millones de envíos al año",
+      "url": "https://www.larepublica.co/empresas/tres-mujeres-estan-a-la-cabeza-del-mercado-de-los-envios-de-paquetes-2402861"
+    },
+    {
+      "afirmacion": "Luz Mary Guerrero, principal accionista de Efecty",
+      "url": "https://www.elespectador.com/judicial/luz-mary-guerrero-duena-de-efecty-pago-millonaria-multa-a-la-dian-article-720111/"
+    }
+  ]
+}

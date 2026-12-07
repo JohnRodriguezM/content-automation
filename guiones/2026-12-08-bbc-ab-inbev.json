@@ -1,0 +1,215 @@
+{
+  "id": "2026-12-08-bbc-ab-inbev",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[BBC]]?",
+    "dato": "Nació como cerveza artesanal",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "La Bogotá Beer Company (BBC), cerveza artesanal colombiana que empezó como proyecto de grado de Berny Silberwasser, recibió en 2013 al fondo Tribeca (40 %), pasó de 13 a 27 pubs y creció 61 % en ventas (2012-2014); en 2015 pasó a AB InBev, el gigante belga y brasileño",
+  "pregunta_principal": "¿Sabías que BBC es de AB InBev?",
+  "promesa": "Éxito contra Ara",
+  "respuesta": [
+    "AB InBev"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] BBC nació como cerveza artesanal colombiana. Pero en 2015 pasó a un gigante. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Bogota Beer Company",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá Parque de la 93",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un gigante"
+      ],
+      "titulo": "¿De quién es la [[BBC]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La Bogotá Beer Company empezó como el proyecto de grado de Berny Silberwasser.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Zona Rosa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "proyecto de grado"
+      ],
+      "segun": "según El País",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un [[proyecto de grado]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2013 entró un fondo colombiano, Tribeca, con el 40 %.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 %"
+      ],
+      "fecha": "2013",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40 %",
+          "etiqueta": "compró el fondo Tribeca",
+          "progreso": 0.4
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En dos años pasó de 13 a 27 pubs.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Parque de la 93",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "27 pubs"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "13",
+            "texto": "pubs en 2013",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "27",
+            "texto": "pubs en 2015",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y sus ventas crecieron 61 % entre 2012 y 2014.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Zona Rosa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "61 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+61 %",
+          "etiqueta": "ventas 2012-2014",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2015, Tribeca vendió. Y el comprador no fue cualquiera.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota Beer Company",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no fue cualquiera"
+      ],
+      "fecha": "2015"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Fue AB InBev, el gigante belga y brasileño.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Parque de la 93",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "AB InBev"
+      ],
+      "segun": "según El País",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lovaina",
+          "etiqueta": "AB InBev · Bélgica"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Éxito contra Ara.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Zona Rosa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de BBC, la Bogotá Beer Company? Desde 2015 es parte de AB InBev, la cervecera de origen belga y brasileño (El País, 4 may. 2015). La compra la hizo Ambev, la filial brasileña de AB InBev, y el valor no se reveló (Finance Colombia, 9 may. 2015; Just Drinks, 6 may. 2015).\n\nLa BBC empezó como el proyecto de grado de su socio fundador, Berny Silberwasser (El País). En 2013 el fondo colombiano Tribeca tomó el 40 %; desde entonces pasó de 13 a 27 locales, sumó Medellín, Barranquilla, Cartagena y Santa Marta, y abrió una planta en Tocancipá con 14 veces la capacidad anterior. Sus ventas crecieron 61 % entre 2012 y 2014 (Finance Colombia).\n\nFuentes: El País Cali (4 may. 2015), Finance Colombia (9 may. 2015), Just Drinks (6 may. 2015).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#BBC",
+    "#BogotaBeerCompany",
+    "#Cerveza",
+    "#ABInBev"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "BBC ahora es parte de AB InBev (de origen belga y brasileño); compró el 40 % de Tribeca; proyecto de grado del socio fundador Berny Silberwasser; valor no revelado",
+      "url": "https://www.elpais.com.co/economia/bogota-beer-company-ahora-es-parte-del-imperio-ab-inbev.html"
+    },
+    {
+      "afirmacion": "Ambev (AB InBev) compró BBC en 2015; Tribeca tomó 40 % en 2013; de 13 a 27 locales; planta en Tocancipá 14 veces la capacidad; ventas +61 % 2012-2014",
+      "url": "https://www.financecolombia.com/budweiser-in-bbc-bogota-beer-company-acquired-by-inbevs-ambev-unit/"
+    },
+    {
+      "afirmacion": "La unidad latinoamericana de AB InBev compró Bogotá Beer Co (6 may. 2015)",
+      "url": "https://www.just-drinks.com/news/anheuser-busch-inbev-snaps-up-bogota-beer-co-in-colombia/"
+    }
+  ]
+}

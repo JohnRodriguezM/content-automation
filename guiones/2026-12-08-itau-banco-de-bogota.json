@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-08-itau-banco-de-bogota",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién se quedó con los clientes de [[Itaú]]?",
+    "dato": "Más de 250.000 clientes",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Itaú vendió su banca de personas en Colombia (anunciado en diciembre de 2025, aprobado por la Superfinanciera en 2026): más de 250.000 clientes pasaron al Banco de Bogotá (Grupo Aval) entre el 31 de julio y el 1 de agosto de 2026; Itaú se quedó con la banca de empresas",
+  "pregunta_principal": "¿Tú eras cliente de Itaú?",
+  "promesa": "Virgin Mobile",
+  "respuesta": [
+    "Banco de Bogotá"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Si tenías cuenta en Itaú, ya no estás en Itaú. ¿Sabes dónde quedaste?",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ya no estás"
+      ],
+      "titulo": "¿Dónde quedaron sus [[clientes]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Itaú, el banco brasileño, operaba en Colombia desde 2017.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2017"
+      ],
+      "fecha": "2017",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2017",
+          "etiqueta": "llega Itaú a Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En diciembre de 2025 anunció que vendía su banca de personas.",
+      "imagenes": [
+        {
+          "busqueda": "Superintendencia Financiera de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "vendía"
+      ],
+      "fecha": "DIC. 2025",
+      "segun": "según Infobae",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Cuentas de ahorro"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Tarjetas de crédito"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Créditos de vivienda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Eran más de 250.000 clientes, con sus tarjetas y créditos.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "250.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "250.000",
+          "etiqueta": "clientes de banca personas",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Itaú se quedó con la banca de empresas.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "empresas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Itaú se queda con [[empresas]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El negocio supera los 400 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "400 millones"
+      ],
+      "segun": "según Infobae",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$400 M",
+          "etiqueta": "o más, según el comprador",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es el Banco de Bogotá, del Grupo Aval. Los saldos pasaron en agosto.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de Bogotá Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Banco de Bogotá"
+      ],
+      "fecha": "AGO. 2026",
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ahora eres del [[Banco de Bogotá]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el dueño de Virgin Mobile.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién se quedó con los clientes de Itaú en Colombia? El Banco de Bogotá, del Grupo Aval. Itaú anunció en diciembre de 2025 la venta de su banca de personas en Colombia y Panamá, y la Superintendencia Financiera la aprobó en 2026 (Infobae, 16 jun. 2026).\n\nPasaron más de 250.000 clientes con sus cuentas de ahorro, tarjetas de crédito e hipotecas, con una cartera cercana a $6,5 billones y depósitos de $4,1 billones. Juan Carlos Echeverry, presidente del Banco de Bogotá, dijo que el valor es superior a los US$400 millones y se calcula al cierre (Infobae, 16 jul. 2026). El traslado se hizo entre la tarde del 31 de julio y la medianoche del 1 de agosto de 2026 (La República, 31 jul. 2026).\n\nItaú, que opera en Colombia desde 2017, se queda con la banca corporativa y de tesorería para empresas e instituciones (Infobae, 16 jun. 2026).\n\nFuentes: Infobae (16 jun. 2026), Infobae (16 jul. 2026), La República (31 jul. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Itau",
+    "#BancoDeBogota",
+    "#Bancos",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Venta anunciada en diciembre de 2025; Superfinanciera aprobó; más de 270.000 clientes; Itaú opera en Colombia desde 2017; Itaú conserva banca corporativa y de tesorería; Banco de Bogotá, del Grupo Aval",
+      "url": "https://www.infobae.com/colombia/2026/06/16/superfinanciera-aprobo-la-venta-de-la-banca-minorista-de-itau-a-banco-de-bogota-mas-de-270000-clientes-pasaran-a-la-entidad/"
+    },
+    {
+      "afirmacion": "Más de 250.000 clientes de banca personas; cartera cercana a $6,5 billones y depósitos de $4,1 billones; Echeverry: valor superior a US$400 millones; pasan cuentas, tarjetas e hipotecas",
+      "url": "https://www.infobae.com/colombia/2026/07/16/mas-de-250000-clientes-del-banco-itau-pasaran-al-banco-de-bogota-desde-agosto-de-2026-es-como-cuando-te-bajas-de-un-avion-y-te-montas-en-otro/"
+    },
+    {
+      "afirmacion": "Se oficializó la adquisición; traslado entre el 31 de julio y el 1 de agosto de 2026; más de 250.000 clientes",
+      "url": "https://www.larepublica.co/finanzas/banco-de-bogota-oficializo-la-adquisicion-del-segmento-de-banca-personas-de-itau-4448779"
+    }
+  ]
+}

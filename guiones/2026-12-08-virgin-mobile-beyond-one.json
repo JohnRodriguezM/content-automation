@@ -1,0 +1,235 @@
+{
+  "id": "2026-12-08-virgin-mobile-beyond-one",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Virgin Mobile]]?",
+    "dato": "Ya no lo maneja Branson",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Virgin Mobile usa la marca de Richard Branson, pero desde agosto de 2023 su operación en Latinoamérica (Colombia, Chile, México) es de Beyond ONE, grupo con sede en Dubái que ya tenía Virgin Mobile en Arabia Saudita, Emiratos, Omán y Kuwait; en Colombia es operador virtual con casi 2,8 millones de usuarios (2023)",
+  "pregunta_principal": "¿Tú tienes Virgin?",
+  "respuesta": [
+    "Beyond ONE",
+    "Dubái"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Virgin Mobile usa la marca de Richard Branson. Pero aquí la maneja otro. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otro"
+      ],
+      "titulo": "¿Quién maneja [[Virgin]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En Colombia es un operador virtual: no tiene antenas propias.",
+      "imagenes": [
+        {
+          "busqueda": "cell tower antenna",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "virtual"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Operador [[virtual]]",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Usa la red de otro operador y te vende el plan.",
+      "imagenes": [
+        {
+          "busqueda": "Smartphone display screen",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "red de otro"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "celular",
+              "texto": "Sin antenas propias"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Vende el plan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] En 2023 tenía casi 2,8 millones de usuarios en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,8 millones"
+      ],
+      "fecha": "2023",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2,8 M",
+          "etiqueta": "usuarios en Colombia (MinTIC)",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ese mismo año cambió de manos, sin precio revelado.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cambió de manos"
+      ],
+      "fecha": "AGO. 2023",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Venta en agosto de 2023"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Precio sin revelar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El comprador ya tenía Virgin Mobile en Arabia Saudita, Emiratos, Omán y Kuwait.",
+      "imagenes": [
+        {
+          "busqueda": "Dubai skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Arabia Saudita",
+        "Kuwait"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Arabia Saudita y Emiratos"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Omán y Kuwait"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es Beyond ONE, un grupo con sede en Dubái.",
+      "imagenes": [
+        {
+          "busqueda": "Burj Khalifa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Beyond ONE",
+        "Dubái"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Beyond ONE]] · Dubái",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Virgin o Claro? ¿Con cuál te quedas?",
+      "imagenes": [
+        {
+          "busqueda": "Smartphone display screen",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Virgin Mobile en Colombia? La marca es del Virgin Group de Richard Branson, pero la operación de Virgin Mobile en Latinoamérica la compró en agosto de 2023 Beyond ONE, un grupo con sede en Dubái. No se reveló el precio (Forbes, 22 ago. 2023; La República, 23 ago. 2023).\n\nBeyond ONE ya había comprado Virgin Mobile Medio Oriente y África, con operación en Arabia Saudita, Emiratos Árabes Unidos, Omán y Kuwait (La República). En Colombia, Virgin Mobile es un operador móvil virtual: no tiene espectro ni infraestructura propia (Forbes). Según cifras del MinTIC citadas por La República, en 2023 tenía cerca de 2,79 millones de usuarios de telefonía móvil en el país.\n\nFuentes: Forbes Colombia (22 ago. 2023), La República (23 ago. 2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#VirginMobile",
+    "#Telefonia",
+    "#Celulares",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Beyond ONE, con sede en Dubái, compró Virgin Mobile Latinoamérica el 22 ago. 2023; valor no revelado; Virgin Mobile es OMV sin espectro ni infraestructura propia; casi 2,8 millones de usuarios; Branson dueño de Virgin Group",
+      "url": "https://forbes.co/2023/08/22/negocios/virgin-mobile-tiene-nuevo-dueno-en-en-latinoamerica-la-compro-beyond-one/"
+    },
+    {
+      "afirmacion": "Beyond ONE ya tenía Virgin Mobile Middle East and Africa (Arabia Saudita, Emiratos, Omán, Kuwait); 2,79 millones de usuarios móviles en Colombia según MinTIC",
+      "url": "https://www.larepublica.co/empresas/los-arabes-entran-al-negocio-de-la-telefonia-tras-adquirir-virgin-mobile-latinoamerica-3685593"
+    }
+  ]
+}
