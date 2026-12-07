@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-09-directv-werthein",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[DirecTV]]?",
+    "dato": "Ya no es de AT&T",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "AT&T vendió en 2021 DirecTV Latinoamérica (Vrio: unos 10 millones de clientes en 11 países, Sky Brasil, DirecTV GO y Win Sports en Colombia) al Grupo Werthein, de Argentina; Bloomberg estimó unos 500 millones de dólares; la familia empezó con un almacén en Riglos en 1917",
+  "pregunta_principal": "¿Tú tienes DirecTV?",
+  "respuesta": [
+    "Werthein",
+    "Argentina"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] DirecTV parece una marca gringa. Pero en Colombia su dueño es de otro país. ¿Adivinas cuál?",
+      "imagenes": [
+        {
+          "busqueda": "satellite dish",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otro país"
+      ],
+      "titulo": "¿De dónde es su [[dueño]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hasta 2021, DirecTV en Latinoamérica era de AT&T.",
+      "imagenes": [
+        {
+          "busqueda": "satellite dish",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "AT&T"
+      ],
+      "fecha": "2021",
+      "segun": "según El Cronista",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Hasta 2021: [[AT&T]]",
+          "icono": "tv"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ese año la vendió, con unos 10 millones de clientes.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10 M",
+          "etiqueta": "clientes en 11 países",
+          "icono": "tv"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En el paquete iba un canal que seguro ves: Win Sports.",
+      "imagenes": [
+        {
+          "busqueda": "Estadio El Campín Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Win Sports"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "tv",
+              "texto": "DirecTV"
+            },
+            {
+              "icono": "tv",
+              "texto": "Win Sports"
+            },
+            {
+              "icono": "celular",
+              "texto": "DirecTV GO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Bloomberg estimó el precio en unos 500 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "500 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$500 M",
+          "etiqueta": "precio estimado por Bloomberg",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El comprador es una familia que arrancó con un almacén en 1917.",
+      "imagenes": [
+        {
+          "busqueda": "Buenos Aires skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1917"
+      ],
+      "fecha": "1917",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1917",
+          "etiqueta": "abre el almacén de la familia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es el Grupo Werthein, de Argentina.",
+      "imagenes": [
+        {
+          "busqueda": "Buenos Aires skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Werthein",
+        "Argentina"
+      ],
+      "segun": "según iProfesional",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "buenosaires",
+          "etiqueta": "Grupo Werthein · Argentina"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú tienes DirecTV o ya te pasaste al streaming?",
+      "imagenes": [
+        {
+          "busqueda": "satellite dish",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de DirecTV en Colombia? El Grupo Werthein, de Argentina. AT&T anunció en julio de 2021 la venta de su unidad Vrio: DirecTV en Latinoamérica, Sky Brasil, DirecTV GO y Win Sports en Colombia, con unos 10,3 millones de suscriptores en 11 países (El Cronista, 21 jul. 2021). Werthein tomó el 100 % de Vrio el 15 de noviembre de 2021; el precio no se reveló y Bloomberg lo estimó en unos 500 millones de dólares (iProfesional, 16 nov. 2021). En 2025 Vrio pasó a la holding de los Werthein (Wikipedia).\n\nLa historia de la familia empieza con León Werthein, inmigrante que en 1917 abrió un almacén de ramos generales en Riglos, La Pampa. El grupo llegó a controlar Telecom Argentina y hoy está en agro, finanzas, seguros, energía e inmobiliario (El Cronista; iProfesional).\n\nFuentes: El Cronista (21 jul. 2021), iProfesional (16 nov. 2021), Wikipedia (Vrio Corp.).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#DirecTV",
+    "#WinSports",
+    "#Television",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "AT&T vende Vrio (DirecTV Latinoamérica, Sky Brasil, DirecTV GO, Win Sports en Colombia) al Grupo Werthein, argentino; 10,3 millones de suscriptores en 11 países; León Werthein abrió un almacén en Riglos en 1917",
+      "url": "https://www.cronista.com/negocios/el-grupo-werthein-compra-los-activos-de-directv-en-america-latina/"
+    },
+    {
+      "afirmacion": "Werthein toma el 100 % de Vrio el 15 nov. 2021; Colombia incluida; Bloomberg estimó unos US$500 millones; capitales 100 % argentinos",
+      "url": "https://www.iprofesional.com/tecnologia/351999-ya-es-oficial-el-grupo-werthein-toma-posesion-de-directv-latam"
+    },
+    {
+      "afirmacion": "Vrio vendida a Grupo Werthein en 2021; en 2025 pasó a la holding Waiken ILW; DirecTV Colombia subsidiaria",
+      "url": "https://en.wikipedia.org/wiki/Vrio_Corp."
+    }
+  ]
+}

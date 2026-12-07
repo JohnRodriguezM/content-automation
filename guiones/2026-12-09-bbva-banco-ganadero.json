@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-09-bbva-banco-ganadero",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué banco compró [[BBVA]] en Colombia?",
+    "dato": "Llegó en 1996",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "BBVA llegó a Colombia en 1996 comprando el 34,7 % del Banco Ganadero (nacido en 1956 en una feria agropecuaria) por unos 327 millones de dólares; en 2004 pasó a llamarse BBVA Colombia y en 2005 compró Granahorrar",
+  "pregunta_principal": "¿Tu familia tuvo cuenta en el Ganadero?",
+  "promesa": "DirecTV",
+  "respuesta": [
+    "Banco Ganadero"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] BBVA llegó a Colombia en 1996. Pero no empezó de cero. ¿Sabes qué banco compró?",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1996"
+      ],
+      "titulo": "¿Qué banco [[compró]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Era un banco colombiano nacido en 1956, en una feria agropecuaria.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Carrera Séptima",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1956"
+      ],
+      "fecha": "1956",
+      "segun": "según BBVA",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1956",
+          "etiqueta": "nace en una feria agropecuaria",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] El grupo español pagó unos 327 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "327 millones"
+      ],
+      "fecha": "1996",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$327 M",
+          "etiqueta": "pagó el grupo español",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Así compró el 34,7 % del banco.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "34,7 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "34,7 %",
+          "etiqueta": "de las acciones en 1996",
+          "progreso": 0.347
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Después compró otro banco: Granahorrar, en 2005.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Granahorrar"
+      ],
+      "fecha": "2005",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "1996: el primer banco"
+            },
+            {
+              "icono": "edificio",
+              "texto": "2005: Granahorrar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2021 era el mayor inversionista extranjero de la banca en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Carrera Séptima",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mayor inversionista"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Primer inversionista [[extranjero]] de la banca",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Era el Banco Ganadero. En 2004 pasó a llamarse BBVA.",
+      "imagenes": [
+        {
+          "busqueda": "BBVA Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Banco Ganadero"
+      ],
+      "fecha": "2004",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Ganadero",
+            "texto": "hasta 2004",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "BBVA",
+            "texto": "desde 2004",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el dueño de DirecTV.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Qué banco compró BBVA en Colombia? El Banco Ganadero. BBVA llegó al país en 1996 (Portafolio, 28 dic. 2021): ese año el BBV compró el 34,7 % de las acciones del Banco Ganadero en una operación de unos 327 millones de dólares. El Ganadero había nacido en 1956 como Banco Ganadero Popular, anunciado en la Primera Feria Exposición Agropecuaria (BBVA, 18 abr. 2016).\n\nEn abril de 2004 el banco pasó a llamarse BBVA Colombia, y el 31 de octubre de 2005 ganó la subasta de Granahorrar por unos $970.000 millones; los dos bancos se fusionaron en 2006 (BBVA). En 2021, BBVA era el primer inversionista extranjero del sector financiero en Colombia, con unos tres millones de clientes (Portafolio).\n\nFuentes: BBVA (18 abr. 2016), Portafolio (28 dic. 2021).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#BBVA",
+    "#BancoGanadero",
+    "#Bancos",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Banco Ganadero Popular nació en 1956 en la Primera Feria Exposición Agropecuaria; en 1996 BBV compró el 34,7 % por unos US$327 millones; abril de 2004 pasa a BBVA Colombia; 31 oct. 2005 gana subasta de Granahorrar; fusión en 2006",
+      "url": "https://www.bbva.com/es/co/bbva-colombia-60-anos-historia/"
+    },
+    {
+      "afirmacion": "BBVA llegó a Colombia en 1996, adquirió el Banco Ganadero y luego Granahorrar; primer inversionista extranjero del sector financiero; unos tres millones de clientes (2021)",
+      "url": "https://www.portafolio.co/negocios/empresas/bbva-cumplio-25-anos-en-colombia-logros-y-razones-para-invertir-en-el-pais-560054"
+    }
+  ]
+}

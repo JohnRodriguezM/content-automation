@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-09-crem-helado-fundador",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién fundó [[Crem Helado]]?",
+    "dato": "Empezó vendiendo hamburguesas",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Crem Helado nació en Bogotá en los sesenta (Tropicrem, 1964; local de la calle 34, 1965) como restaurante al estilo estadounidense del norteamericano Horacio Day, con pedidos por citófono desde el carro; en 2006 el Grupo Nacional de Chocolates (hoy Nutresa, controlada por los Gilinski) compró el 100 %",
+  "pregunta_principal": "¿Crem Helado o Mimo's?",
+  "respuesta": [
+    "norteamericano"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Crem Helado nació en Bogotá como restaurante de hamburguesas. Y su fundador era extranjero. ¿Sabes de dónde?",
+      "imagenes": [
+        {
+          "busqueda": "Crem Helado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá street",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "extranjero"
+      ],
+      "titulo": "Empezó con [[hamburguesas]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su primer local quedaba en la avenida Caracas con calle 63.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Carrera Séptima",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "calle 63"
+      ],
+      "fecha": "1964",
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá · Caracas con 63"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Vendía perros calientes, pollo en canasta y helado.",
+      "imagenes": [
+        {
+          "busqueda": "ice cream sundae",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pollo en canasta"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "bombilla",
+              "texto": "Hamburguesas y perros"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Pollo en canasta"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Helado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pedías desde el carro, por citófono.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá street",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "citófono"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Pedías desde el [[carro]]",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2006 la compró el Grupo Nacional de Chocolates, hoy Nutresa.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Nutresa"
+      ],
+      "fecha": "2006",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100 %",
+          "etiqueta": "de la empresa, comprado en 2006",
+          "progreso": 1
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y Nutresa es controlada por los Gilinski.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gilinski"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Hoy: [[Gilinski]]",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Su fundador fue Horacio Day, un norteamericano que vivía en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Crem Helado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "norteamericano"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "nuevayork",
+          "etiqueta": "Horacio Day · Estados Unidos"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Crem Helado o de Mimo's?",
+      "imagenes": [
+        {
+          "busqueda": "ice cream sundae",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién fundó Crem Helado? Horacio Day, un norteamericano que vivía en Colombia y quiso traer un restaurante al estilo de su país. La empresa Tropicrem Ltda. se creó en 1964; el primer local estaba en la avenida Caracas con calle 63 y en 1965 abrió el de la calle 34. Vendía hamburguesas, perros calientes y pollo en canasta, además de helado, y los clientes pedían por citófono desde el parqueadero (Portafolio, 22 ene. 2023; Pulzo, 20 may. 2023).\n\nEn 2006, Meals de Colombia vendió el 100 % de sus acciones al Grupo Nacional de Chocolates, que luego tomó el nombre de Grupo Nutresa (Portafolio). Nutresa está controlada por el banquero Jaime Gilinski, que en 2025 también firmó la compra de Mimo's (El Colombiano, 11 ago. 2025).\n\nFuentes: Portafolio (22 ene. 2023), Pulzo (20 may. 2023), El Colombiano (11 ago. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#CremHelado",
+    "#Nutresa",
+    "#Helados",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Horacio Day, norteamericano residente en Colombia; Tropicrem Ltda. 1964; local de la calle 34 en 1965, antes Caracas con 63; restaurante tipo estadounidense con hamburguesas, perros, pollo en canasta y helado; pedidos por citófono; 2006 Meals vende 100 % a GNC, hoy Nutresa",
+      "url": "https://www.portafolio.co/negocios/crem-helado-de-autoservicio-a-una-de-las-marcas-mas-importantes-del-pais-577264"
+    },
+    {
+      "afirmacion": "Fundador Horacio Day, estadounidense; primer local en Caracas con 63; dueño actual Grupo Nutresa, que compró el 100 % en 2006",
+      "url": "https://www.pulzo.com/economia/crem-helado-quienes-duenos-origen-foto-primer-local-bogota-PP2811545"
+    },
+    {
+      "afirmacion": "Grupo Nutresa, controlado por Jaime Gilinski; compra de Mimo's (agosto 2025); Crem Helado es de Meals de Colombia, unidad de Nutresa",
+      "url": "https://www.elcolombiano.com/negocios/gilinski-compra-a-mimos-en-colombia-HL28540645"
+    }
+  ]
+}

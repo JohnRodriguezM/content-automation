@@ -1,0 +1,237 @@
+{
+  "id": "2026-12-09-terpel-contra-primax",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "Terpel contra [[Primax y Biomax]]",
+    "dato": "La SIC aprobó la unión",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Terpel tiene 2.031 estaciones (34,3 %) y más del 43 % de las ventas de combustible; Biomax (802) y Primax (795) se integraron con autorización condicionada de la SIC (Resolución 44041, 12 jun. 2026): unas 1.600 estaciones y poco más del 30 % de las ventas; les faltan unas 430 estaciones",
+  "pregunta_principal": "¿Terpel, Primax o Biomax?",
+  "respuesta": [
+    "430"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Primax y Biomax se juntaron para pelearle a Terpel. ¿Sabes cuántas estaciones les faltan para alcanzarlo?",
+      "imagenes": [
+        {
+          "busqueda": "Terpel Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Primax Petrol Station, Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se juntaron"
+      ],
+      "titulo": "¿Cuánto les [[falta]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Terpel es el más grande: 2.031 estaciones en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Terpel Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.031"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2.031",
+          "etiqueta": "estaciones de Terpel",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Biomax tenía 802. Primax, 795.",
+      "imagenes": [
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "802",
+        "795"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "802",
+            "texto": "Biomax",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "795",
+            "texto": "Primax",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En junio de 2026, la SIC autorizó que se integraran, con condiciones.",
+      "imagenes": [
+        {
+          "busqueda": "Bomba de gasolina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "SIC"
+      ],
+      "fecha": "JUN. 2026",
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La SIC dijo [[sí]], con condiciones",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Juntas suman unas 1.600 estaciones.",
+      "imagenes": [
+        {
+          "busqueda": "Primax Petrol Station, Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.600"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Estaciones de servicio",
+          "items": [
+            {
+              "texto": "Terpel",
+              "valor": 2031,
+              "etiqueta": "2.031"
+            },
+            {
+              "texto": "Primax+Biomax",
+              "valor": 1597,
+              "etiqueta": "1.597"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La diferencia con Terpel queda en unas 430 estaciones.",
+      "imagenes": [
+        {
+          "busqueda": "Filling station refueling a car",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "430"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "430",
+          "etiqueta": "estaciones de diferencia",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y en galones, Terpel vende más del 43 %. Las dos juntas, poco más del 30 %.",
+      "imagenes": [
+        {
+          "busqueda": "Terpel Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "43 %",
+        "30 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "43 %",
+            "texto": "Terpel",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "30 %",
+            "texto": "Primax + Biomax",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú tanqueas en Terpel, Primax o Biomax?",
+      "imagenes": [
+        {
+          "busqueda": "fuel pump nozzle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Terpel contra Primax y Biomax: ¿quién manda en las gasolineras? Según un estudio de la Universidad Externado citado por Valora Analitik, Terpel tiene 2.031 estaciones (34,3 % del total), Biomax 802 (13,5 %) y Primax 795 (13,4 %) (Valora Analitik, 25 ene. 2026).\n\nLa Superintendencia de Industria y Comercio autorizó con condiciones la integración de Biomax y Primax (Resolución 44041 del 12 de junio de 2026): acceso de terceros a su almacenamiento y venta del control de estaciones en dos zonas. Juntas suman cerca de 1.600 estaciones, unas 430 menos que Terpel. En ventas de combustible, Terpel tiene más del 43 % y las dos juntas superarían el 30 % (El Colombiano, 25 jun. 2026).\n\nFuentes: Valora Analitik (25 ene. 2026), El Colombiano (25 jun. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Terpel",
+    "#Primax",
+    "#Biomax",
+    "#Gasolina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Estaciones (estudio Universidad Externado): Terpel 2.031 (34,3 %), Biomax 802 (13,5 %), Primax 795 (13,4 %)",
+      "url": "https://www.valoraanalitik.com/terpel-combustibles-primax-biomax/"
+    },
+    {
+      "afirmacion": "SIC autorizó con condiciones la integración de Biomax y Primax (Resolución 44041, 12 jun. 2026); unas 1.600 estaciones juntas; Terpel más del 43 % de las ventas de combustible; Primax y Biomax juntas más del 30 %",
+      "url": "https://www.elcolombiano.com/negocios/biomax-primax-fusion-combustibles-gasolina-OD38199061"
+    }
+  ]
+}

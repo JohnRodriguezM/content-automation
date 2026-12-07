@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-09-serfinanza-olimpica",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién está detrás de la [[tarjeta Olímpica]]?",
+    "dato": "850.000 tarjetas",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "La tarjeta de crédito Olímpica la emite el Banco Serfinanza: más de 40 años como compañía de financiamiento, la Superfinanciera aprobó su conversión en banco el 21 de dic. de 2018 (primer banco nacido en la Costa Caribe), Tiendas Olímpica tenía el 84 %; atiende estratos 1 a 3; en 2026 compró el 30 % de Tpaga; es de la familia Char",
+  "pregunta_principal": "¿Tienes la tarjeta Olímpica?",
+  "promesa": "Terpel contra Primax",
+  "respuesta": [
+    "Serfinanza"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La tarjeta de crédito Olímpica no la da un banco cualquiera. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Olímpica Av 7 Bog 2018",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Barranquilla skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no la da"
+      ],
+      "titulo": "¿Qué banco está [[detrás]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su emisor fue por más de 40 años una compañía de financiamiento.",
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 años"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40+",
+          "etiqueta": "años como financiera",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En diciembre de 2018, la Superfinanciera la dejó convertirse en banco.",
+      "imagenes": [
+        {
+          "busqueda": "Superintendencia Financiera de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "banco"
+      ],
+      "fecha": "DIC. 2018",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Financiera",
+            "texto": "hasta 2018",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "Banco",
+            "texto": "desde 2019",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Fue el primer banco nacido en la Costa Caribe.",
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Costa Caribe"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla · primer banco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Tiendas Olímpica tenía el 84 %. Y atiende sobre todo estratos 1 a 3.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Olímpica Chía sep 2018",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "84 %",
+        "estratos 1 a 3"
+      ],
+      "segun": "según Bloomberg Línea",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "84 %",
+          "etiqueta": "del banco era de Tiendas Olímpica",
+          "progreso": 0.84
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2026 compró el 30 % de la fintech Tpaga.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Tpaga"
+      ],
+      "fecha": "2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 %",
+          "etiqueta": "de Tpaga, comprado en 2026",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es el Banco Serfinanza, de la familia Char.",
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Serfinanza"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Banco [[Serfinanza]] · familia Char",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Terpel contra Primax.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Olímpica Av 7 Bog 2018",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién está detrás de la tarjeta de crédito Olímpica? El Banco Serfinanza, del grupo Olímpica de la familia Char. Serfinansa llevaba más de 40 años como compañía de financiamiento y era la octava en tarjetas de crédito; el 21 de diciembre de 2018 la Superintendencia Financiera aprobó su conversión en banco, el primero constituido en la Costa Caribe. Entonces tenía cerca de 850.000 clientes con tarjeta Olímpica y Mastercard, y Tiendas Olímpica era dueña del 84 % (Portafolio, 12 feb. 2019).\n\nSus clientes son sobre todo hogares de estratos 1 a 3 del Caribe y el interior (Bloomberg Línea, 25 nov. 2024). En marzo de 2026 compró el 30 % de la fintech colombiana Tpaga para impulsar pagos digitales (Valora Analitik, 3 mar. 2026).\n\nFuentes: Portafolio (12 feb. 2019), Bloomberg Línea (25 nov. 2024), Valora Analitik (3 mar. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Serfinanza",
+    "#Olimpica",
+    "#Bancos",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Serfinansa: más de 40 años como compañía de financiamiento; Superfinanciera aprobó su conversión en banco el 21 dic. 2018; primer banco constituido en la Costa Caribe; Tiendas Olímpica 84 %, Inversiones Olímpica (familia Char) 6,3 %; 850.000 clientes con tarjeta Olímpica y Mastercard",
+      "url": "https://www.portafolio.co/negocios/grupo-olimpica-estrena-su-propio-banco-526243"
+    },
+    {
+      "afirmacion": "Banco de la familia Char; matriz Supertiendas y Droguerías Olímpica; clientes de estratos 1 a 3",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-de-la-familia-char-apostara-en-2025-por-creditos-de-vivienda-y-libranzas/"
+    },
+    {
+      "afirmacion": "Serfinanza (familia Char, Grupo Olímpica) compró el 30 % de Tpaga (3 mar. 2026)",
+      "url": "https://www.valoraanalitik.com/?p=559540"
+    }
+  ]
+}
