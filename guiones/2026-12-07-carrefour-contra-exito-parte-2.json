@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-07-carrefour-contra-exito-parte-2",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién creó [[Cencosud]]?",
+    "dato": "Empezó con un supermercado",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Detrás de Cencosud, la que compró Carrefour Colombia: Horst Paulmann, nacido en Kassel (Alemania) en 1935, llegó a Chile en 1950, convirtió el restaurante familiar en el primer supermercado de Temuco, abrió el primer Jumbo en 1976 y murió en 2025 a los 89 años",
+  "pregunta_principal": "¿Quién creó Cencosud?",
+  "respuesta": [
+    "Paulmann"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Carrefour le vendió a Cencosud. Pero detrás hay un hombre. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un hombre"
+      ],
+      "titulo": "Un solo [[hombre]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en Kassel, Alemania, en 1935. En 1950 llegó a Chile.",
+      "imagenes": [
+        {
+          "busqueda": "Kassel Herkules",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Temuco",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Kassel",
+        "1950"
+      ],
+      "fecha": "1950",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1935",
+            "texto": "nace en Kassel",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "1950",
+            "texto": "llega a Chile",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Con su hermano, cambió el restaurante familiar por el primer supermercado de Temuco.",
+      "imagenes": [
+        {
+          "busqueda": "Temuco",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primer supermercado"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Restaurante familiar"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Primer supermercado de Temuco"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] En 1976 abrió su primer Jumbo, en Santiago.",
+      "imagenes": [
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1976",
+        "Jumbo"
+      ],
+      "fecha": "1976",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "4.000 m²",
+          "etiqueta": "el primer Jumbo, en Santiago",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy Cencosud está en cinco países, con unos 120.000 empleados.",
+      "imagenes": [
+        {
+          "busqueda": "Costanera Center",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "120.000"
+      ],
+      "segun": "según Bloomberg Línea",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "etiqueta": "Cencosud · Chile"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Se llamaba Horst Paulmann. Murió en 2025, a los 89 años.",
+      "imagenes": [
+        {
+          "busqueda": "Costanera Center",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Horst Paulmann"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Horst [[Paulmann]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Un supermercado de provincia terminó en tu Jumbo y tu Metro.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Jumbo",
+        "Metro"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "De Temuco a tu [[Jumbo]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién creó Cencosud, la chilena dueña de Jumbo, Metro y Easy en Colombia? Horst Paulmann nació en 1935 en Kassel, Alemania, y en 1950 llegó a Chile con sus padres, huyendo de los estragos de la Segunda Guerra Mundial (Portafolio/EFE). En Temuco la familia tenía un restaurante; él y su hermano Jürgen lo cerraron y abrieron Las Brisas, el primer supermercado de la ciudad (Portafolio; El Colombiano).\n\nEn 1976 abrió el primer hipermercado Jumbo, de unos 4.000 metros cuadrados, en la avenida Kennedy de Santiago (El Colombiano; Bloomberg Línea), y ese mismo año fundó Cencosud (Portafolio). Su salida a bolsa en 2004 le abrió mercados como Perú, Brasil y Colombia (Portafolio), y en 2012 se quedó con la operación de Carrefour en Colombia (El Colombiano).\n\nPaulmann murió en marzo de 2025, a los 89 años. Cencosud opera en Chile, Perú, Brasil, Argentina y Colombia con unos 120.000 empleados, y el Índice de multimillonarios de Bloomberg le calculaba un patrimonio de US$5.500 millones (Bloomberg Línea).\n\nFuentes: Portafolio/EFE (11 mar. 2025), El Colombiano (11 mar. 2025), Bloomberg Línea (11 mar. 2025).",
+  "hashtags": [
+    "#Cencosud",
+    "#Jumbo",
+    "#Carrefour",
+    "#DeQuienEs",
+    "#Supermercados"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Paulmann nació en 1935 en Kassel, Alemania; llegó a Chile en 1950 con sus padres; con su hermano Jürgen cerró el restaurante familiar de Temuco y abrió Las Brisas, el primer supermercado de Temuco; primer Jumbo en 1976 y ese año fundó Cencosud; la salida a bolsa en 2004 le permitió entrar a Colombia",
+      "url": "https://www.portafolio.co/internacional/empresario-chileno-que-fundo-imperio-cencosud-muere-a-los-89-anos-625555"
+    },
+    {
+      "afirmacion": "Nació el 22 de marzo de 1935 en Kassel; familia asentada en Temuco en 1950; Las Brisas, primer supermercado de Temuco; primer Jumbo en 1976 en la avenida Kennedy de Santiago, de 4.000 m²; en 2012 compró la operación de Carrefour en Colombia; en Colombia tiene Jumbo, Metro y Easy; murió a los 89 años",
+      "url": "https://www.elcolombiano.com/negocios/empresas/murio-fundador-de-cencosud-jumbo-horst-paulmann-GO26828482"
+    },
+    {
+      "afirmacion": "Murió el 11 de marzo de 2025; primer Jumbo en 1976 en la avenida Kennedy, de unos 4.000 m²; Cencosud opera en Chile, Perú, Brasil, Argentina y Colombia con unos 120.000 empleados; patrimonio de US$5.500 millones según Bloomberg",
+      "url": "https://www.bloomberglinea.com/latinoamerica/chile/fallece-a-los-89-anos-horst-paulmann-fundador-de-cencosud-asi-edifico-su-emporio/"
+    }
+  ]
+}
