@@ -10,10 +10,10 @@
  *   responder  publica RESPUESTAS (JSON: [{"red":"tiktok"|"youtube","post":"…","id":"<id del comentario>","texto":"…"}]).
  *              Antes de cada una vuelve a mirar que el comentario no tenga ya respuesta de la cuenta. En TikTok, además, le da like.
  *   megusta    le da like a los comentarios de TikTok que todavía no lo tienen (YouTube no deja dar like a comentarios por
- *              la API), menos los que tienen enlaces, spam o insultos. Máximo MAX_LIKES por corrida, despacio.
+ *              la API), menos los que tienen enlaces, spam o insultos. Máximo MAX_LIKES (20) por corrida, uno cada 15-30 s.
  * Sin dependencias: Node 20.
  */
-import { readFile, readdir } from "node:fs/promises";
+import { readFile, readdir, writeFile, mkdir } from "node:fs/promises";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -21,7 +21,18 @@ const CUENTAS = { tiktok: "6b14a9272b679400eb148bc6", youtube: "6b14a9667892f7a2
 const MODO = process.env.MODO || "leer";
 const MAX_RESPUESTAS = 20; // por corrida: más seguidas parecen un bot (6-dic, TikTok ocultó una respuesta)
 const MAX_TEXTO = 150; // TikTok no deja respuestas más largas
-const MAX_LIKES = Number(process.env.MAX_LIKES || 60);
+const MAX_LIKES = Number(process.env.MAX_LIKES || 20); // 7-dic: 60 por corrida daba ráfagas de 90 likes en una hora
+
+// Comentarios que ya respondimos aunque TikTok ya no muestre la respuesta (la oculta su filtro de spam).
+// Sin esto, la tarea los vuelve a ver "sin respuesta" cada 30 minutos (7-dic: 10 comentarios, 96 intentos con 422).
+// Se guarda entre corridas con actions/cache (ver comentarios-zernio.yml).
+const RESPONDIDOS = ".estado/respondidos-zernio.json";
+let respondidos = new Set();
+try { respondidos = new Set(JSON.parse(await readFile(RESPONDIDOS, "utf8"))); } catch {}
+async function guardarRespondidos() {
+  await mkdir(".estado", { recursive: true });
+  await writeFile(RESPONDIDOS, JSON.stringify([...respondidos].slice(-3000)));
+}
 // No se les da like a enlaces, spam ni insultos (un like se ve como que la cuenta está de acuerdo).
 const NO_LIKE = /https?:\/\/|www\.|\.com\b|direct|dirесt|te ayudamos|cancelar tu servicio|ladr[oó]n|ladrones|ratas?\b|porquer[ií]a|\bkk\b|cafres?|hp\b|hijueputa|malparid|gonorrea|estafa|mierda/i;
 
@@ -105,7 +116,7 @@ async function main() {
         for (const p of await postsConComentarios(cuenta)) {
           const guion = guionDe(p.content);
           for (const c of await comentarios(p.id, cuenta)) {
-            if (c.from?.isOwner || respondido(c) || c.isHidden) continue;
+            if (c.from?.isOwner || respondido(c) || c.isHidden || respondidos.has(c.id)) continue;
             lista.push({ red, post: p.id, id: c.id, guion, video: String(p.content || "").slice(0, 120), texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0 });
           }
         }
@@ -129,8 +140,16 @@ async function main() {
         if (!cache.has(r.post)) cache.set(r.post, await comentarios(r.post, cuenta));
         const actual = cache.get(r.post).find((c) => c.id === r.id);
         if (!actual) { console.log(`= ${r.red} ${r.id}: el comentario ya no está`); continue; }
-        if (respondido(actual)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
-        const j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto });
+        if (respondido(actual) || respondidos.has(r.id)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
+        let j;
+        try { j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto }); }
+        catch (e) {
+          if (!/Idempotency-Key was already used/i.test(e.message)) throw e;
+          respondidos.add(r.id);
+          console.log(`= ${r.red} ${r.id}: ya le habíamos respondido (la respuesta no se ve: oculta)`);
+          continue;
+        }
+        respondidos.add(r.id);
         (actual.replies ||= []).push({ from: { isOwner: true } });
         console.log(`✔ ${r.red} ${r.id} → ${j.data?.commentId || "ok"}`);
         if (r.red === "tiktok" && !actual.isLiked && !NO_LIKE.test(actual.message || "")) {
@@ -140,6 +159,7 @@ async function main() {
       } catch (e) { console.log(`✘ ${r.red} ${r.id}: ${e.message}`); }
       await pausa(20, 30); // despacio: muchas respuestas seguidas parecen spam
     }
+    await guardarRespondidos();
     return;
   }
   if (MODO === "megusta") {
@@ -151,7 +171,7 @@ async function main() {
         if (c.from?.isOwner || c.isLiked || c.isHidden || NO_LIKE.test(c.message || "")) continue;
         try { await z("POST", `/inbox/comments/${p.id}/${c.id}/like`, { accountId: cuenta }); n++; console.log(`♥ tiktok ${c.id}`); }
         catch (e) { fallas++; console.log(`✘ like tiktok ${c.id}: ${e.message}`); }
-        await pausa(8, 12);
+        await pausa(15, 30);
       }
     }
     console.log(`== likes dados: ${n}${n >= MAX_LIKES ? " (tope de la corrida; quedan más)" : ""}`);
