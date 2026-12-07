@@ -1,0 +1,284 @@
+{
+  "id": "2026-12-07-jetsmart-indigo-parte-2",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién creó [[JetSMART]]?",
+    "dato": "Antes trabajó en Avianca",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Quién fundó JetSMART: Estuardo Ortiz, ingeniero químico guatemalteco(-chileno), exdirectivo de Avianca Holdings que lideró la integración de Avianca y TACA; arrancó JetSMART en julio de 2016 con un empleado, primer vuelo el 25 de julio de 2017, y ahora anuncia US$1.500 millones más para Colombia",
+  "pregunta_principal": "¿Quién creó JetSMART?",
+  "respuesta": [
+    "Estuardo Ortiz",
+    "Guatemala"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que JetSMART es de un fondo gringo. Pero su fundador salió de Avianca. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "busqueda": "CC-AWJ JetSMART A320neo golden 24.04.2022",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Avianca Airbus A320neo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "salió de Avianca"
+      ],
+      "titulo": "Salió de [[Avianca]]",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Avianca",
+            "texto": "donde trabajaba",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "JetSMART",
+            "texto": "la que fundó",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Arrancó en 2016 en Santiago, con un solo empleado.",
+      "imagenes": [
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "JetSmart Airbus A320-232(WL) CC-AWC at Santiago Airport.",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un solo empleado"
+      ],
+      "segun": "según Estrategia & Negocios",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1",
+          "etiqueta": "empleado en julio de 2016",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El 25 de julio de 2017 despegó su primer vuelo.",
+      "imagenes": [
+        {
+          "busqueda": "JetSmart Airbus A320-232(WL) CC-AWC at Santiago Airport.",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "CC-AWJ JetSMART A320neo golden 24.04.2022",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2017"
+      ],
+      "fecha": "2017",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2016",
+            "texto": "1 empleado",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "2017",
+            "texto": "primer vuelo",
+            "icono": "reloj"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero antes fue directivo de Avianca Holdings.",
+      "imagenes": [
+        {
+          "busqueda": "Avianca Bogotá El Dorado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Avianca Holdings"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La República",
+          "fecha": "2 dic. 2026",
+          "titular": "Inside LR con Estuardo Ortiz, CEO y fundador de JetSMART Airlines",
+          "resaltar": "fundador de JetSMART"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Allí lideró la integración de Avianca con TACA.",
+      "imagenes": [
+        {
+          "busqueda": "Avianca Airbus A320",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Avianca aircraft",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "TACA"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Avianca · Colombia"
+            },
+            {
+              "icono": "edificio",
+              "texto": "TACA · Centroamérica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Se llama Estuardo Ortiz, un ingeniero químico de Guatemala.",
+      "imagenes": [
+        {
+          "busqueda": "Guatemala City",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Ciudad de Guatemala",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Estuardo Ortiz",
+        "Guatemala"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "ciudad-de-guatemala",
+          "hasta": "santiago",
+          "etiqueta": "Estuardo Ortiz · Guatemala"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Hoy le compite a Avianca y anunció 1.500 millones de dólares más para Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "José María Córdova International Airport",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Jet Smart Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.500 millones"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$1.500M",
+          "etiqueta": "más para crecer en Colombia",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "busqueda": "Aviones de Avianca y LATAM (Colombia)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién creó JetSMART? Estuardo Ortiz, ingeniero químico e industrial guatemalteco, que antes trabajó en Philip Morris y Kraft Foods y en 2005 llegó a TACA (Estrategia & Negocios). Fue vicepresidente comercial de TACA y ocupó cargos directivos en Avianca Holdings, donde lideró la integración operativa y comercial de Avianca y TACA (La República).\n\nIndigo Partners, el fondo de Arizona que hoy controla JetSMART, lo contactó para montar una ultra low cost en Chile. Ortiz arrancó el 25 de julio de 2016 con un solo empleado, cuando el proyecto se llamaba Transportes Futuro, y el primer vuelo despegó el 25 de julio de 2017 (Estrategia & Negocios).\n\nHoy compite con Avianca en Colombia: en diciembre de 2026 anunció US$1.500 millones adicionales para el país, con la meta de llegar a 30 aviones en 2030, y espera superar los seis millones de pasajeros en Colombia este año (La República).\n\nFuentes: La República (2 dic. 2026), Estrategia & Negocios (10 feb. 2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#JetSMART",
+    "#Avianca",
+    "#Aerolineas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Estuardo Ortiz, ejecutivo guatemalteco-chileno, fue vicepresidente comercial de TACA y ocupó cargos directivos en Avianca Holdings, donde lideró la integración operativa y comercial de Avianca y Taca; fundó JetSMART en 2016; invertirá US$1.500 millones adicionales en Colombia, meta de 30 aviones en 2030 y más de seis millones de pasajeros en Colombia en 2026",
+      "url": "https://www.larepublica.co/empresas/inside-lr-con-estuardo-ortiz-ceo-y-fundador-de-jetsmart-airlines-sobre-nuevas-inversiones-4537802"
+    },
+    {
+      "afirmacion": "Ortiz, guatemalteco, ingeniero químico e industrial, exPhilip Morris y Kraft, llegó a TACA en 2005 y trabajó en su integración con Avianca; Indigo Partners lo contactó; empezó JetSMART el 25 de julio de 2016 con un empleado (proyecto Transportes Futuro) y el primer vuelo fue el 25 de julio de 2017, con sede en Santiago",
+      "url": "https://www.revistaeyn.com/empresasymanagement/estuardo-ortiz-el-centroamericano-que-conquista-cielos-en-el-sur-BD12115136"
+    },
+    {
+      "afirmacion": "JetSMART es 64,62 % de Indigo Partners (fondo de Phoenix, Arizona) y 35,38 % de American Airlines",
+      "url": "https://www.latercera.com/pulso/noticia/jetsmart-airlines-transparenta-sus-numeros-y-sus-accionistas/NOOOH5TFYFGD5J56EMYYOIGYUI/"
+    }
+  ]
+}
