@@ -1,0 +1,300 @@
+{
+  "id": "2026-12-08-avianca-contra-latam-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué aerolínea colombiana compró [[LATAM]]?",
+    "dato": "Era la segunda del país",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Cómo llegó LATAM a Colombia: en 2010 LAN compró el 98,9 % de una aerolínea colombiana (segunda del mercado doméstico con 22 %) por US$12 millones en efectivo más ~US$100 millones en pasivos; en 2011 operaba como LAN Colombia con 22 rutas nacionales. Hoy Delta y Qatar tienen 10 % cada una y la familia Cueto 5 %",
+  "pregunta_principal": "¿Qué aerolínea colombiana compró LATAM?",
+  "respuesta": [
+    "Aires"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que LATAM es la segunda aerolínea de Colombia. Pero llegó comprando una colombiana. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "A320 NEO LATAM SBPA (36886103586)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Aviones de Avianca y LATAM (Colombia)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "comprando una colombiana"
+      ],
+      "titulo": "Compró una [[colombiana]]",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "LATAM",
+            "texto": "la que compró",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "?",
+            "texto": "la colombiana",
+            "icono": "pregunta"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Era la segunda del país, con el 22 % del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "José María Córdova International Airport",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "22 %"
+      ],
+      "segun": "según Diario Financiero",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "22 %",
+          "etiqueta": "del mercado nacional en 2010",
+          "progreso": 0.22
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2010, la chilena LAN compró casi el 99 %.",
+      "imagenes": [
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "A320 NEO LATAM SBPA (36886103586)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "99 %"
+      ],
+      "fecha": "2010",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "hasta": "bogota",
+          "etiqueta": "LAN · Chile"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pagó 12 millones de dólares en efectivo. Y asumió unos 100 millones en pasivos.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Aviones de Avianca y LATAM (Colombia)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12 millones",
+        "100 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "US$12M",
+            "texto": "en efectivo",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "US$100M",
+            "texto": "en pasivos",
+            "icono": "documentos"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2011 ya volaba como LAN Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "José María Córdova International Airport",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "A320 NEO LATAM SBPA (36886103586)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "LAN Colombia"
+      ],
+      "fecha": "2011",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "22",
+          "etiqueta": "rutas nacionales en 2011",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Hoy LATAM tiene varios dueños: Delta y Qatar, con 10 % cada una.",
+      "imagenes": [
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "A320 NEO LATAM SBPA (36886103586)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Delta",
+        "Qatar"
+      ],
+      "segun": "según Diario Financiero",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Accionistas de LATAM",
+          "items": [
+            {
+              "texto": "Delta",
+              "valor": 10,
+              "etiqueta": "10 %"
+            },
+            {
+              "texto": "Qatar",
+              "valor": 10,
+              "etiqueta": "10 %"
+            },
+            {
+              "texto": "Familia Cueto",
+              "valor": 5,
+              "etiqueta": "5 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] ¿Y la colombiana que compraron? Se llamaba Aires.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Aires"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Se llamaba [[Aires]]"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien alguna vez voló en Aires.",
+      "imagenes": [
+        {
+          "busqueda": "Aviones de Avianca y LATAM (Colombia)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Qué aerolínea colombiana compró LATAM? Aires. En noviembre de 2010, la chilena LAN formalizó la compra del 98,942 % de las acciones de Aires, entonces la segunda aerolínea del mercado doméstico colombiano con 22 % de participación. Pagó US$12 millones en efectivo y asumió pasivos netos por unos US$100 millones, de ellos US$18 millones en deuda bancaria (Diario Financiero, 26 nov. 2010). Al anunciar el acuerdo, en octubre, el precio era de US$32,5 millones, sujeto a ajuste por deuda (Cooperativa, 28 oct. 2010; El Colombiano, 27 oct. 2010).\n\nEn diciembre de 2011, LAN Colombia ya operaba con 22 rutas nacionales y una internacional, con base en Bogotá, y renovaba la flota de la antigua Aires (Colombia.com, 5 dic. 2011). Aires quedó dentro de LATAM Airlines Group tras la unión de LAN y TAM.\n\n¿Y de quién es LATAM hoy? Tras su reorganización por el Capítulo 11, la familia Cueto pasó de 16,39 % a 5,15 % y Delta y Qatar Airways quedaron con cerca de 10 % cada una (La Tercera, 13 dic. 2022). A diciembre de 2025, Delta y Qatar mantenían 10 % cada una y los Cueto 5 % (Diario Financiero, 5 dic. 2025).\n\nFuentes: Diario Financiero (26 nov. 2010; 5 dic. 2025), Cooperativa (28 oct. 2010), El Colombiano (27 oct. 2010), Colombia.com (5 dic. 2011), La Tercera (13 dic. 2022).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#LATAM",
+    "#Aires",
+    "#Aerolineas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "26 nov. 2010: LAN formaliza la compra del 98,942 % de las acciones de Aires por US$12 millones en efectivo y asume pasivos netos por unos US$100 millones (US$18 millones deuda bancaria); Aires era el segundo operador del mercado interno colombiano con 22 %",
+      "url": "https://www.df.cl/empresas/lan-formaliza-compra-de-aerolinea-colombiana-aires"
+    },
+    {
+      "afirmacion": "Oct. 2010: precio de US$32,5 millones sujeto a ajuste por la deuda neta, 98,94 % de Aires, segundo operador doméstico con 22 %; Aires pasaría a LATAM Airlines Group si se concreta LAN-TAM",
+      "url": "https://cooperativa.cl/noticias/economia/empresas/lan/lan-comprara-aerolinea-colombiana-por-32-5-millones-de-dola/2010-10-28/091145.html"
+    },
+    {
+      "afirmacion": "LAN acordó comprar el 99 % de Aires, segundo mayor operador del mercado doméstico colombiano",
+      "url": "https://www.elcolombiano.com/historico/lan_acordo_la_compra_de_aires-CEEC_109812"
+    },
+    {
+      "afirmacion": "Dic. 2011: LAN Colombia abre operaciones con 22 rutas nacionales y una internacional, renovando la flota de la antigua Aires",
+      "url": "https://www.colombia.com/actualidad/economia/sdi/26507/lan-colombia-abre-operaciones-con-22-rutas-nacionales"
+    },
+    {
+      "afirmacion": "Tras el Capítulo 11, familia Cueto de 16,39 % a 5,15 %; Delta 10,29 %, Qatar 10,28 %",
+      "url": "https://www.latercera.com/pulso-pm/noticia/la-nueva-estructura-de-propiedad-de-latam-tras-el-chapter-11-la-familia-cueto-baja-de-164-a-515-y-qatar-y-delta-quedan-con-10-cada-una/YWSLXAAN2VDHZPYOJJGHAHQZZU/"
+    },
+    {
+      "afirmacion": "Dic. 2025: Delta y Qatar mantienen 10 % cada una de Latam; la familia Cueto redujo su participación al 5 %",
+      "url": "https://www.df.cl/senal-df/el-deal/delta-y-qatar-los-planes-de-los-socios-estrategicos-de-latam-en-la-region"
+    },
+    {
+      "afirmacion": "2025 (Aerocivil): LATAM segunda aerolínea en pasajeros en Colombia, con 9,7 millones",
+      "url": "https://www.larepublica.co/especiales/colombia-en-el-mundo/avianca-latam-y-jetsmart-fueron-las-aerolineas-que-mas-pasajeros-movilizaron-en-2025-4333861"
+    }
+  ]
+}
