@@ -1,6 +1,6 @@
 name: Guardar guiones o revisión
 
-# Las tareas programadas (Radar, Parte 2 de los hits, Revisión semanal, Comentarios) no pueden hacer git push; lanzan este workflow con lo
+# Las tareas programadas (Radar, Parte 2 de los hits, Revisión semanal, Comentarios, Aprendizaje diario) no pueden hacer git push; lanzan este workflow con lo
 # que escribieron (pipeline/guardar.mjs explica el formato de `datos`). Valida los guiones, hace commit en main y lanza el
 # render de los guiones nuevos o cambiados (producir-video.yml). Un push hecho con GITHUB_TOKEN no dispara el render solo,
 # por eso se lanza aquí y no hay render doble.
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       tipo:
-        description: "guion | revision | pedidos"
+        description: "guion | revision | pedidos | estrategia"
         required: false
         default: guion
       datos:
@@ -63,7 +63,7 @@ jobs:
           git config user.name "Claude"
           git config user.email "noreply@anthropic.com"
           git add guiones temas/historial.json temas/pedidos.json
-          if [ -d revisiones ]; then git add revisiones; fi
+          for d in revisiones aprendizajes estrategia.md; do if [ -e "$d" ]; then git add "$d"; fi; done
           if git diff --cached --quiet; then echo "Sin cambios: nada que guardar"; echo "cambios=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "cambios=1" >> "$GITHUB_OUTPUT"
           git commit -q -m "$MENSAJE"

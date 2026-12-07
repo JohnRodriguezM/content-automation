@@ -10,6 +10,9 @@
  *   - `historial` es la entrada de temas/historial.json (sin id: se pone solo). Obligatoria para un guion nuevo; con
  *     `reemplazar` es opcional (si viene, se mezcla con la entrada que ya existe).
  * TIPO=revision   DATOS: { "fecha": "AAAA-MM-DD", "texto": "<markdown>" } → revisiones/<fecha>.md
+ * TIPO=estrategia DATOS: { "fecha": "AAAA-MM-DD", "estrategia": "<markdown>", "bitacora": "<markdown>" }   (cualquiera de los dos)
+ *                 → estrategia.md (la estrategia vigente, la reescribe completa la tarea "Aprendizaje diario")
+ *                   y aprendizajes/<fecha>.md (lo que se aprendió ese día). Sin nombres de usuario.
  * TIPO=pedidos    DATOS: { "pedidos": [ { "marca": "Frisby", "fecha": "AAAA-MM-DD", "comentario": "<texto>", "video": "<id del guion o url>", "red": "tiktok" } ] }
  *                 → se agregan a temas/pedidos.json (sin nombres de usuario; un mismo comentario no se repite).
  *
@@ -35,6 +38,25 @@ if (TIPO === "revision") {
   console.log(`GUARDADO revisiones/${fecha}.md`);
   await salida("archivos", "");
   await salida("mensaje", `Revisión semanal ${fecha} [skip ci]`);
+} else if (TIPO === "estrategia") {
+  const { fecha, estrategia, bitacora } = datos || {};
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(fecha || "")) throw new Error("estrategia: falta fecha AAAA-MM-DD");
+  if (!estrategia && !bitacora) throw new Error("estrategia: manda estrategia, bitacora o las dos");
+  const sinUsuarios = (t) => t.replace(/@(?!johnjrodriguez)[\w.]{2,}/gi, "@…").trim() + "\n";
+  if (estrategia !== undefined) {
+    if (typeof estrategia !== "string" || !/^# Estrategia/.test(estrategia.trim()) || estrategia.length > 25000)
+      throw new Error('estrategia: tiene que empezar con "# Estrategia" y tener menos de 25.000 caracteres');
+    await writeFile("estrategia.md", sinUsuarios(estrategia));
+    console.log("GUARDADO estrategia.md");
+  }
+  if (bitacora !== undefined) {
+    if (typeof bitacora !== "string" || !bitacora.trim() || bitacora.length > 20000) throw new Error("estrategia: bitacora vacía o de más de 20.000 caracteres");
+    await mkdir("aprendizajes", { recursive: true });
+    await writeFile(`aprendizajes/${fecha}.md`, sinUsuarios(bitacora));
+    console.log(`GUARDADO aprendizajes/${fecha}.md`);
+  }
+  await salida("archivos", "");
+  await salida("mensaje", `Aprendizaje diario ${fecha} [skip ci]`);
 } else if (TIPO === "pedidos") {
   const nuevos = Array.isArray(datos) ? datos : datos?.pedidos || [];
   if (!nuevos.length || nuevos.length > 50) throw new Error("pedidos: entre 1 y 50 por llamada");

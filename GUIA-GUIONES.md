@@ -4,6 +4,8 @@ La sigue la sesión programada que corre cada mañana (5:41 am, Bogotá): radar 
 
 Antes de escribir, lee [`personalidad.md`](personalidad.md) completo (línea editorial, voz, reglas de veracidad, visual) y `temas/historial.json`.
 
+**Primero lee [`estrategia.md`](estrategia.md)** (desde el 7-dic): la estrategia vigente que la tarea "Aprendizaje diario" reescribe cada noche con los datos. Sus "Reglas vigentes" y "Experimentos activos" mandan sobre esta guía donde choquen; en lo demás, esta guía sigue igual. Lo que nunca cambia está en su sección "Límites".
+
 ## Foco y calendario (desde el 18-nov)
 
 **Categoría única: marcas y plata de Colombia.** Marcas que la gente usa en Colombia: quién es el dueño, cómo gana plata, qué decisión las cambió, cómo le toca al bolsillo de quien ve. Trae el 91 % de las vistas de la cuenta; GTA y marcas globales sin ángulo colombiano no van.
