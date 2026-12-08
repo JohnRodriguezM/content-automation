@@ -1,0 +1,219 @@
+{
+  "id": "2026-12-11-burger-king-el-salvador",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Burger King]] en Colombia?",
+    "dato": "No es gringo",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Burger King en Colombia: la operación estuvo partida (Alsea, mexicana, en Bogotá; otro grupo en el resto del país); en 2019 Alsea acordó vender sus 16 restaurantes; hoy A Food Holding, de origen salvadoreño, tiene el 100 % de la operación colombiana, vendió US$25 millones en 2024 y también opera la marca en El Salvador y Costa Rica",
+  "pregunta_principal": "¿Tú eres de Burger King o de McDonald's?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Burger King es gringo. Pero el que lo maneja en Colombia es de otro país. ¿Adivinas cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otro país"
+      ],
+      "titulo": "¿Quién lo [[maneja]] aquí?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Antes, la marca estaba partida en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "partida"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Bogotá: un operador"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Resto del país: otro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La mexicana Alsea manejaba Bogotá. Otro grupo, el resto del país.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Zona Rosa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Alsea"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "cdmx",
+          "etiqueta": "Alsea · México"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2019, Alsea anunció que vendía sus 16 restaurantes.",
+      "imagenes": [
+        {
+          "busqueda": "hamburger and fries",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "16 restaurantes"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Portafolio",
+          "fecha": "28 ago. 2019",
+          "titular": "Alsea acuerda venta de operación de la marca Burger King en Colombia",
+          "resaltar": "venta de operación"
+        }
+      ],
+      "fecha": "2019"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy un solo grupo tiene el 100 % de la operación.",
+      "imagenes": [
+        {
+          "busqueda": "Centro Comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100 %",
+          "etiqueta": "de Burger King Colombia, un solo dueño",
+          "icono": "documentos",
+          "progreso": 1
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2024 vendió 25 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Homemade hamburger with french fries in Argentina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$25 M",
+          "etiqueta": "ventas en Colombia (2024)",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según Forbes",
+      "fecha": "2024"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es A Food Holding, de El Salvador. También lo opera allá y en Costa Rica.",
+      "imagenes": [
+        {
+          "busqueda": "San Salvador historic center",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "El Salvador"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "sansalvador",
+          "etiqueta": "A Food · El Salvador"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Burger King o de McDonald's?",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Burger King en Colombia? La operación estuvo partida: un grupo de empresarios manejaba Medellín y el resto del país, y la mexicana Alsea manejaba Bogotá. En agosto de 2019 Alsea acordó vender su operación de Burger King en Colombia, que tenía 16 restaurantes (Portafolio, 28 ago. 2019).\n\nHoy A Food Holding, empresa de origen salvadoreño, tiene el 100 % de la operación colombiana. Su división de comida rápida también opera Burger King en El Salvador y Costa Rica. En Colombia vendió US$25 millones en 2024, más de 40 % por encima de 2021, tiene unos 600 empleados y esperaba cerrar 2025 con 42 restaurantes (Forbes Colombia, 17 jul. 2025).\n\nFuentes: Portafolio (28 ago. 2019), Forbes Colombia (17 jul. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#BurgerKing",
+    "#ComidaRapida",
+    "#Hamburguesas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "A Food Holding, de origen salvadoreño, tiene el 100 % de la operación de Burger King en Colombia; opera también en El Salvador y Costa Rica; antes la operación estaba partida (empresarios en Medellín y el resto del país, Alsea en Bogotá); ventas de US$25 millones en 2024, más de 40 % sobre 2021; unos 600 empleados; 42 puntos esperados en 2025",
+      "url": "https://forbes.co/2025/07/17/negocios/burger-king-busca-ser-el-rey-de-las-hamburguesas-en-colombia-y-una-mujer-esta-detras-de-su-estrategia/"
+    },
+    {
+      "afirmacion": "En agosto de 2019 Alsea, mexicana, acordó vender su operación de Burger King en Colombia, con 16 unidades al cierre del segundo trimestre de 2019",
+      "url": "https://www.portafolio.co/negocios/alsea-acuerda-venta-de-operacion-de-la-marca-burger-king-en-colombia-533007"
+    }
+  ],
+  "respuesta": [
+    "El Salvador"
+  ]
+}

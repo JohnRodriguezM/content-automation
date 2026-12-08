@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-10-cafam-caja-compensacion",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Cafam]]?",
+    "dato": "Lo pidieron en comentarios",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Droguerías Cafam (pedido en comentarios): Cafam existe desde 1957; en 2010 hizo alianza con el Éxito, que se quedó con sus 31 almacenes y Cafam con sus 91 droguerías; ingresos de $3,56 billones en 2024 y 718.165 afiliados (4.ª caja); no tiene dueño: es una caja de compensación privada sin ánimo de lucro que vive del 4 % de la nómina que pagan las empresas",
+  "pregunta_principal": "¿Sabías que Cafam no tiene dueño?",
+  "promesa": "Parmalat",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Me pidieron el dueño de Cafam. La respuesta está en tu sueldo. ¿Sabes por qué?",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tu sueldo"
+      ],
+      "titulo": "¿Quién es su [[dueño]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Cafam nació en 1957. En 2012 tenía 91 droguerías.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1957",
+        "91 droguerías"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "91",
+          "etiqueta": "droguerías en 30 ciudades (2012)",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "1957"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tenía supermercados, hasta su alianza con el Éxito en 2010.",
+      "imagenes": [
+        {
+          "busqueda": "Supermercado Éxito",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Almacenes Éxito",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "supermercados",
+        "2010"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La República",
+          "fecha": "2 jun. 2012",
+          "titular": "El Éxito finalizó la reconversión de marca de los almacenes Cafam",
+          "resaltar": "almacenes Cafam"
+        }
+      ],
+      "fecha": "2010"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] El Éxito se quedó con 31 almacenes. Cafam, con las droguerías.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Éxito Country Bogotá sep 2018 - 1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "31 almacenes"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "31",
+            "texto": "almacenes al Éxito",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "91",
+            "texto": "droguerías siguen con Cafam",
+            "icono": "documentos"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2024 le entraron 3,56 billones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3,56 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$3,56 B",
+          "etiqueta": "ingresos de Cafam en 2024",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según La República",
+      "fecha": "2024"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Es una caja de compensación: privada y sin ánimo de lucro.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "caja de compensación"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sin dueño: una [[caja de compensación]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si estás afiliado, tu empresa le aporta el 4 % de tu sueldo.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "4 %",
+          "etiqueta": "de la nómina lo paga tu empresa",
+          "icono": "dinero",
+          "progreso": 0.04
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el dueño de Parmalat.",
+      "imagenes": [
+        {
+          "busqueda": "Glass of Milk (33657535532)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Cafam? Nadie en particular: Cafam es una Caja de Compensación Familiar, una entidad privada sin fines de lucro que existe desde 1957 y vive de los aportes de las empresas: cada empleador aporta el 4 % de su nómina mensual a la caja de sus trabajadores (Cafam).\n\nEn 2010 Cafam firmó una alianza con el Grupo Éxito, aprobada por la SIC: el Éxito se quedó con 31 almacenes Cafam en Bogotá, Chía y Soacha, y Cafam conservó sus 91 droguerías en 30 ciudades. La conversión terminó en junio de 2012 (La República, 2 jun. 2012).\n\nCafam tuvo 718.165 afiliados en el primer trimestre de 2025, la cuarta caja más grande del país, con ingresos de $3,56 billones y utilidades de $5.952 millones en 2024 (La República, 24 oct. 2025).\n\nFuentes: Cafam (sitio oficial), La República (2 jun. 2012), La República (24 oct. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Cafam",
+    "#Droguerias",
+    "#CajaDeCompensacion",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Las cajas de compensación son instituciones privadas, entidades sin fines de lucro; el empleador aporta el 4 % de la nómina mensual",
+      "url": "https://www.cafam.com.co/personas/noticias/que-es-una-caja-de-compensacion-y-para-que-sirve"
+    },
+    {
+      "afirmacion": "Cafam es una Caja de Compensación Familiar y trabaja desde 1957",
+      "url": "https://www.cafam.com.co/conoce-cafam/sobre-cafam/que-es-cafam"
+    },
+    {
+      "afirmacion": "Alianza de 2010 aprobada por la SIC: el Éxito convirtió 31 almacenes Cafam (Bogotá, Chía, Soacha); Cafam conservó 91 droguerías en 30 ciudades; terminó en junio de 2012",
+      "url": "https://www.larepublica.co/empresas/el-exito-finalizo-la-reconversion-de-marca-de-los-almacenes-cafam-2011875"
+    },
+    {
+      "afirmacion": "Cafam: 718.165 afiliados en el primer trimestre de 2025 (cuarta caja), ingresos de $3,56 billones y utilidades de $5.952 millones en 2024; empleadores aportan 4 % del salario",
+      "url": "https://www.larepublica.co/especiales/los-aportes-de-las-cajas-de-compensacion/principales-cajas-de-compensacion-suman-70-9-de-los-afiliados-4254793"
+    }
+  ],
+  "respuesta": [
+    "caja de compensación"
+  ]
+}

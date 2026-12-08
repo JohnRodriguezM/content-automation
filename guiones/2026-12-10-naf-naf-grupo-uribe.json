@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-10-naf-naf-grupo-uribe",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién está detrás de [[Naf Naf y Esprit]]?",
+    "dato": "Suenan a Europa",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Chevignon, Naf Naf, Esprit y Americanino en Colombia las maneja el Grupo Uribe (GCO), de Medellín: Naf Naf es francesa, llegó con licencia hace más de 25 años, tiene 102 tiendas y el 80 % se fabrica en Medellín; Esprit quebró en Alemania en 2024 pero en Colombia siguió con 59 tiendas gracias a la licencia; el grupo vendió $1,2 billones en 2022",
+  "pregunta_principal": "¿Sabías que Naf Naf se hace en Medellín?",
+  "promesa": "Antioqueño contra Amarillo",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Chevignon, Naf Naf y Esprit suenan a Europa. Pero aquí las maneja una familia. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Centro Comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "una familia"
+      ],
+      "titulo": "¿Qué [[familia]] las maneja?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Naf Naf es francesa y llegó hace más de 25 años.",
+      "imagenes": [
+        {
+          "busqueda": "shopping mall Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "francesa"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "paris",
+          "etiqueta": "Naf Naf · Francia"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tiene 102 tiendas, y el 80 % se fabrica en Medellín.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "102 tiendas",
+        "80 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "80 %",
+          "etiqueta": "de Naf Naf se hace en Medellín",
+          "icono": "edificio",
+          "progreso": 0.8
+        }
+      ],
+      "segun": "según Forbes"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2024, Esprit se declaró insolvente en Alemania.",
+      "imagenes": [
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Alemania"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La República",
+          "fecha": "7 sep. 2024",
+          "titular": "Operación de Esprit en Colombia no depende de Europa, hemos crecido en el país",
+          "resaltar": "no depende de Europa"
+        }
+      ],
+      "fecha": "2024"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En Colombia no cerró: 59 tiendas y licencia propia.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "59 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "59",
+          "etiqueta": "tiendas de Esprit en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Las tres las maneja un mismo grupo: vendió 1,2 billones en 2022.",
+      "imagenes": [
+        {
+          "busqueda": "Valley of Medellín- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,2 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1,2 B",
+          "etiqueta": "ventas del grupo en 2022",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es el Grupo Uribe, de Medellín, que también tiene Americanino.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín panorámica",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Grupo Uribe"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Chevignon · Naf Naf"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Esprit · Americanino"
+            },
+            {
+              "icono": "edificio",
+              "texto": "American Eagle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Antioqueño contra Amarillo.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién está detrás de Chevignon, Naf Naf y Esprit en Colombia? El Grupo Uribe (GCO), de Medellín, maneja Chevignon, Naf Naf, Americanino, Esprit, Rifle y American Eagle, entre otras. Viene de una tienda de telas de la familia en Medellín (1907) y en 2022 reportó ventas por $1,2 billones (Pulzo, jun. 2024).\n\nNaf Naf es una marca francesa que el grupo trajo con licencia hace 26 años (contados a 2024): hoy tiene 102 tiendas y 600 empleados en Colombia, y cerca del 80 % de lo que vende se fabrica en Medellín (Forbes, 17 dic. 2024).\n\nEn 2024 Esprit cerró su operación europea y se declaró insolvente en Alemania; en Colombia siguió funcionando porque opera con licencia propia: 59 tiendas y ventas de $179.000 millones en 2023 (La República, 7 sep. 2024).\n\nFuentes: Pulzo (jun. 2024), Forbes Colombia (17 dic. 2024), La República (7 sep. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#NafNaf",
+    "#Chevignon",
+    "#Moda",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Grupo Uribe maneja Chevignon, Naf Naf, Americanino, Esprit, Rifle y American Eagle; familia antioqueña con negocio desde 1907 en Medellín; ventas de $1,2 billones en 2022",
+      "url": "https://www.pulzo.com/economia/quienes-estan-detras-chevignon-naf-naf-marcas-ropa-colombia-PP3699571"
+    },
+    {
+      "afirmacion": "Naf Naf, marca francesa, llegó a Colombia con licencia del Grupo Uribe (GCO) hace 26 años (a 2024); 102 tiendas y 600 empleados; cerca del 80 % se fabrica en Medellín",
+      "url": "https://forbes.co/2024/12/17/negocios/con-diseno-colombiano-esta-marca-francesa-logro-reconvertirse-ya-tiene-mas-de-100-locales-en-el-pais"
+    },
+    {
+      "afirmacion": "Esprit cerró su operación europea e hizo insolvencia en Alemania; en Colombia, parte de GCO, opera con licencia: 59 tiendas y ventas de $179.000 millones en 2023; GCO incluye Chevignon, Americanino, Naf Naf y American Eagle",
+      "url": "https://www.larepublica.co/empresas/operacion-de-esprit-en-colombia-no-depende-de-europa-hemos-crecido-en-el-pais-3947390"
+    }
+  ],
+  "respuesta": [
+    "Grupo Uribe"
+  ]
+}

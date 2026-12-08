@@ -1,0 +1,231 @@
+{
+  "id": "2026-12-11-hatsu-postobon",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Hatsu]]?",
+    "dato": "Suena japonesa",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Hatsu suena japonesa (significa 'principio de algo') pero nació en Colombia y vende té listo desde 2010; sus ingresos se multiplicaron por más de 20 hasta 2015, cuando (2015-2016) la compró Postobón, de la Organización Ardila Lülle; después triplicó su presencia en tiendas y llega a más de 21 mercados",
+  "pregunta_principal": "¿Sabías que Hatsu es de Postobón?",
+  "promesa": "Burger King",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Hatsu suena japonesa. Pero la hace una empresa que seguro conoces. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "japonesa"
+      ],
+      "titulo": "¿Quién hace [[Hatsu]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En japonés, Hatsu significa el principio de algo.",
+      "imagenes": [
+        {
+          "busqueda": "Teatro San Jorge Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "principio"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Hatsu: «el [[principio]] de algo»",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en Colombia y empezó a vender té listo para tomar en 2010.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2010"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2010",
+          "etiqueta": "primeras ventas de té Hatsu",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "2010"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En cinco años, sus ventas se multiplicaron por más de 20.",
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "20"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1x",
+            "texto": "ventas en 2010",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "20x",
+            "texto": "ventas en 2015",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hacia 2015, un gigante de las bebidas la compró.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la compró"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un gigante la [[compró]]",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "2015"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Después llegó al triple de tiendas y a más de 21 países.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "21 países"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "21+",
+          "etiqueta": "mercados fuera de Colombia",
+          "icono": "edificio"
+        }
+      ],
+      "segun": "según Tetra Pak"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es Postobón, de la Organización Ardila Lülle.",
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Postobón Cúcuta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Postobón"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Hatsu es de [[Postobón]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el dueño de Burger King.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburger (black bg)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Hatsu? Su fundador, Julián Oquendo, cuenta que el nombre significa 'principio de algo' en japonés; la marca arrancó en Colombia en 2010 y se vende en varios países de América Latina (Pulzo, 17 jun. 2023).\n\nHatsu nació en Colombia en 2009 y empezó a vender té listo para tomar en 2010; para 2015 sus ingresos se habían multiplicado por más de 20. Tras la compra de Postobón, su presencia en tiendas se triplicó y hoy llega a más de 21 mercados internacionales (Tetra Pak). La Organización Ardila Lülle compró el negocio a través de Postobón en 2015, según Valora Analitik; Tetra Pak fecha la compra en 2016.\n\nFuentes: Pulzo (17 jun. 2023), Tetra Pak (caso Hatsu), Valora Analitik (27 sep. 2021), La República (3 sep. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Hatsu",
+    "#Postobon",
+    "#Bebidas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Hatsu significa 'principio de algo' en japonés según su fundador, Julián Oquendo; la marca empieza en 2010",
+      "url": "https://www.pulzo.com/economia/donde-salio-nombre-bebida-hatsu-PP2855801"
+    },
+    {
+      "afirmacion": "Hatsu se fundó en Colombia en 2009 y vende té listo desde 2010; ingresos de 2015 más de 20 veces los de 2010; comprada por Postobón (2016 según Tetra Pak); presencia en tiendas triplicada; más de 21 mercados internacionales",
+      "url": "https://www.tetrapak.com/es-co/insights/cases-articles/hatsu-leading-lifestyle-iced-tea-brand"
+    },
+    {
+      "afirmacion": "En 2015 la Organización Ardila Lülle, a través de Postobón, compró el negocio de Hatsu, marca colombiana",
+      "url": "https://www.valoraanalitik.com/?p=142356"
+    },
+    {
+      "afirmacion": "Hatsu es una marca de Postobón",
+      "url": "https://www.larepublica.co/empresas/hatsu-segunda-marca-de-postobon-que-fue-certificada-en-neutralidad-de-materiales-3943497"
+    }
+  ],
+  "respuesta": [
+    "Postobón"
+  ]
+}

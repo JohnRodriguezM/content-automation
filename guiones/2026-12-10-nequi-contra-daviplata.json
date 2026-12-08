@@ -1,0 +1,231 @@
+{
+  "id": "2026-12-10-nequi-contra-daviplata",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "portada": {
+    "texto": "Nequi contra [[Daviplata]]",
+    "dato": "¿Quién va ganando?",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Nequi contra Daviplata en 2026: Daviplata (Davivienda) cumplió 15 años, pasó de billetera a neobanco y tiene más de 20 millones de clientes; Nequi, separada de Bancolombia pero en el mismo grupo (Cibest), cerrará 2026 con casi 30 millones de usuarios y 23 millones transaccionales al mes: casi 10 millones de diferencia",
+  "pregunta_principal": "¿Tú eres de Nequi o de Daviplata?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Nequi y Daviplata se pelean tu plata. Una ya le saca ventaja. ¿Sabes de cuánto?",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "smartphone payment",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ventaja"
+      ],
+      "titulo": "¿Quién va [[ganando]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Daviplata llegó primero: este año cumplió 15 años.",
+      "imagenes": [
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 años"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "15 años",
+          "etiqueta": "cumplió Daviplata en 2026",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es de Davivienda, y pasó de billetera a neobanco.",
+      "imagenes": [
+        {
+          "busqueda": "Davivienda Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "neobanco"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Semana",
+          "fecha": "jul. 2026",
+          "titular": "DaviPlata se convierte en neobanco y amplía su apuesta crediticia",
+          "resaltar": "neobanco"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ya tiene más de 20 millones de clientes.",
+      "imagenes": [
+        {
+          "busqueda": "smartphone banking app",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "20 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+20 M",
+          "etiqueta": "clientes de Daviplata",
+          "icono": "celular"
+        }
+      ],
+      "segun": "según Semana"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Nequi se separó de Bancolombia, pero sigue en su mismo grupo, Cibest.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Cibest"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Nequi sigue en el grupo [[Cibest]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Y cerrará 2026 con casi 30 millones de usuarios, 23 millones activos cada mes.",
+      "imagenes": [
+        {
+          "busqueda": "QR code payment",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "contactless payment smartphone",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~30 M",
+          "etiqueta": "usuarios de Nequi a fin de 2026",
+          "icono": "celular"
+        }
+      ],
+      "segun": "según Valora Analitik"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] La diferencia ya es de casi 10 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Usuarios · 2026",
+          "items": [
+            {
+              "texto": "Nequi",
+              "valor": 30,
+              "etiqueta": "~30 M"
+            },
+            {
+              "texto": "Daviplata",
+              "valor": 20,
+              "etiqueta": "+20 M"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Nequi o de Daviplata?",
+      "imagenes": [
+        {
+          "busqueda": "smartphone payment",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Nequi contra Daviplata: ¿quién va ganando? Daviplata, de Davivienda, cumplió 15 años y pasó de billetera digital a neobanco: tiene más de 20 millones de clientes, cerca de 1 millón ya ha recibido crédito y más de 1 millón de pequeños negocios reciben pagos con ella (Semana, jul. 2026).\n\nNequi se separó de Bancolombia y quedó dentro de la estructura del Grupo Cibest, el mismo grupo empresarial. Según su presidente, cerrará 2026 con cerca de 30 millones de usuarios, de los cuales unos 23 millones hacen transacciones cada mes (Valora Analitik, 30 nov. 2026).\n\nLa diferencia entre las dos queda cerca de los 10 millones de usuarios (comparación aproximada: más de 20 millones contra casi 30 millones).\n\nFuentes: Semana (jul. 2026), Valora Analitik (30 nov. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Nequi",
+    "#Daviplata",
+    "#Billeteras",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "DaviPlata cumplió 15 años, se convierte en neobanco, tiene más de 20 millones de clientes y es parte de Davivienda",
+      "url": "https://www.semana.com/economia/empresas/articulo/daviplata-se-convierte-en-neobanco-y-amplia-su-apuesta-crediticia/202600/"
+    },
+    {
+      "afirmacion": "Nequi cerrará 2026 con cerca de 30 millones de usuarios y unos 23 millones transaccionales al mes; se separó de Bancolombia y sigue dentro del Grupo Cibest",
+      "url": "https://www.valoraanalitik.com/?p=625812"
+    },
+    {
+      "afirmacion": "Daviplata tenía 19 millones de clientes en octubre de 2025 (referencia del crecimiento)",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/la-apuesta-de-daviplata-al-convertirse-en-neobanco-es-sumar-clientes-extranjeros-habla-su-ceo/"
+    }
+  ],
+  "respuesta": [
+    "10 millones"
+  ]
+}

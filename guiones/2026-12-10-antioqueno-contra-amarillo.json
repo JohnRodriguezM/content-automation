@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-10-antioqueno-contra-amarillo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "Antioqueño contra [[Amarillo]]",
+    "dato": "La guerra del aguardiente",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Guerra del aguardiente: la Corte tumbó en febrero de 2025 la barrera con la que cada departamento podía vetar licor de otro, tras demanda de la Industria Licorera de Caldas; la FLA (estatal antioqueña) vendió 73,2 millones de botellas en 2025 y la ILC 51,5 millones, creció 56 % en el primer semestre de 2026 y ya tendría cerca del 28 % del mercado antioqueño (meta 32 %)",
+  "pregunta_principal": "¿Tú eres de Antioqueño o de Amarillo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El Amarillo se metió a la casa del Antioqueño. ¿Sabes cuánto le ha quitado?",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la casa"
+      ],
+      "titulo": "¿Cuánto le ha [[quitado]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Antes, cada departamento podía vetar el licor de otro.",
+      "imagenes": [
+        {
+          "busqueda": "Antioquia landscape",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "vetar"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "manizales",
+              "etiqueta": "Caldas · Amarillo"
+            },
+            {
+              "lugar": "medellin",
+              "etiqueta": "Antioquia · Antioqueño"
+            }
+          ],
+          "ruta": true
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] La licorera de Caldas demandó y en 2025 la Corte tumbó esa barrera.",
+      "imagenes": [
+        {
+          "busqueda": "Corte Constitucional Escudo 2022",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la Corte"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La República",
+          "fecha": "6 dic. 2025",
+          "titular": "Llega la primera Navidad sin ninguna frontera para la venta de los aguardientes",
+          "resaltar": "sin ninguna frontera"
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La fábrica del Antioqueño vendió 73 millones de botellas en 2025.",
+      "imagenes": [
+        {
+          "busqueda": "Valley of Medellín- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "73 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "73,2 M",
+          "etiqueta": "botellas de la FLA en 2025",
+          "icono": "grafica_baja"
+        }
+      ],
+      "segun": "según El Colombiano"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La de Caldas, 51,5 millones. Y en 2026 creció 56 % en el semestre.",
+      "imagenes": [
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "56 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Botellas 2025 (millones)",
+          "items": [
+            {
+              "texto": "Antioquia FLA",
+              "valor": 73.2,
+              "etiqueta": "73,2 M"
+            },
+            {
+              "texto": "Caldas ILC",
+              "valor": 51.5,
+              "etiqueta": "51,5 M"
+            }
+          ]
+        }
+      ],
+      "segun": "según La Patria"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] En Antioquia ya tendría el 28 % del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "Guarne Antioquia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "28 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "28 %",
+          "etiqueta": "del mercado antioqueño para Caldas",
+          "icono": "grafica_baja",
+          "progreso": 0.28
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Lo curioso: las dos licoreras son públicas.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales de noche",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "públicas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Pelean dos [[departamentos]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Antioqueño o de Amarillo?",
+      "imagenes": [
+        {
+          "busqueda": "Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Antioqueño contra Amarillo: la guerra del aguardiente. Durante años, cada departamento podía aprobar o rechazar la entrada de licores de otros. La Industria Licorera de Caldas demandó y en febrero de 2025 la Corte Constitucional tumbó esa barrera (La República, 6 dic. 2025).\n\nLa Fábrica de Licores de Antioquia, empresa estatal antioqueña, vendió 73,2 millones de botellas en 2025 (+4,5 %) y aportó $1,05 billones en impuesto al consumo (El Colombiano, 19 mar. 2026); en 2024 tenía el 53 % del mercado nacional de aguardiente (Forbes, 12 jun. 2025).\n\nLa licorera de Caldas, empresa pública, vendió 51,5 millones de botellas en 2025 y 25,7 millones en el primer semestre de 2026, 56 % más que un año antes (La Patria, 7 jul. 2026). En Antioquia ya tendría cerca del 28 % del mercado de aguardientes y rones, y apunta al 32 % en 2026 (Valor & Negocios, 18 mar. 2026).\n\nFuentes: La República (6 dic. 2025), El Colombiano (19 mar. 2026), Forbes (12 jun. 2025), La Patria (7 jul. 2026), Valor & Negocios (18 mar. 2026), La República (28 nov. 2019).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Aguardiente",
+    "#Antioqueño",
+    "#Amarillo",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "La Corte Constitucional tumbó en febrero de 2025 los incisos de la Ley 1816 que dejaban a cada departamento aprobar o rechazar licores de otros; la demanda la puso la Industria Licorera de Caldas",
+      "url": "https://www.larepublica.co/empresas/llega-la-primera-navidad-sin-ninguna-frontera-para-la-venta-de-los-aguardientes-4284619"
+    },
+    {
+      "afirmacion": "La FLA vendió 73,2 millones de botellas de 750 ml en 2025 (+4,5 %) y aportó $1,05 billones en impuesto al consumo",
+      "url": "https://www.elcolombiano.com/negocios/fabrica-licores-antioquia-record-historico-ventas-2025-JH34775792"
+    },
+    {
+      "afirmacion": "La FLA es una empresa estatal antioqueña; Aguardiente Antioqueño tiene el 53 % del mercado nacional de aguardiente",
+      "url": "https://forbes.co/2025/06/12/negocios/la-fla-inicia-su-expansion-a-departamentos-a-los-que-tenia-prohibido-entrar/"
+    },
+    {
+      "afirmacion": "ILC: 51,5 millones de botellas en 2025; 25,7 millones en el primer semestre de 2026, 56 % más",
+      "url": "https://www.lapatria.com/economia/industria-licorera-de-caldas-bate-record-en-ventas-y-ganancias-en-el-primer-semestre-del"
+    },
+    {
+      "afirmacion": "La ILC tendría cerca del 28 % del mercado antioqueño de aguardientes y rones y va por el 32 % en 2026",
+      "url": "https://valorynegocios.com/industria-licorera-caldas-va-por-antioquia-2026/"
+    },
+    {
+      "afirmacion": "La Industria Licorera de Caldas es una de las compañías públicas más relevantes del departamento",
+      "url": "https://www.larepublica.co/especiales/especial-caldas-noviembre-2019/chec-y-la-industria-licorera-de-caldas-entre-las-empresas-publicas-que-sacan-la-cara-2938263"
+    }
+  ],
+  "respuesta": [
+    "28 %"
+  ]
+}

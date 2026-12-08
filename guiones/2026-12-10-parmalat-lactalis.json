@@ -1,0 +1,234 @@
+{
+  "id": "2026-12-10-parmalat-lactalis",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Parmalat]]?",
+    "dato": "Ya no es italiano",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Parmalat nació en 1961 en Collecchio (Italia), quebró en 2003 con un hueco de más de €14.000 millones y en 2011 la compró la francesa Lactalis, la mayor lechera del mundo; en Colombia tiene plantas en Chía, Medellín y Cereté, le vende a Tiendas D1 y con Proleche, President y Kraft facturó cerca de $600.000 millones en 2023",
+  "pregunta_principal": "¿Tú compras Parmalat o Alpina?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Parmalat es italiana. Pero hoy su dueño es de otro país. ¿Adivinas cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Glass of Milk (33657535532)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "dairy products supermarket",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otro país"
+      ],
+      "titulo": "Ya no es [[italiana]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en 1961 en Collecchio, Italia.",
+      "imagenes": [
+        {
+          "busqueda": "Milk churns",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1961"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1961",
+          "etiqueta": "nace Parmalat en Italia",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "1961"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2003 quebró: un hueco de más de 14.000 millones de euros.",
+      "imagenes": [
+        {
+          "busqueda": "Milk churn stand with churns",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "14.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "€14.000 M",
+          "etiqueta": "el hueco que la quebró en 2003",
+          "icono": "grafica_baja"
+        }
+      ],
+      "fecha": "2003"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[sighs] Y en 2011, otro gigante lácteo se la quedó.",
+      "imagenes": [
+        {
+          "busqueda": "Holstein cows pasture",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2011"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "En 2011 cambió de [[dueño]]",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "2011"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Aquí tiene plantas en Chía, Medellín y Cereté, y le vende a Tiendas D1.",
+      "imagenes": [
+        {
+          "busqueda": "Interior de una Tienda D1 en Ábrego",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Milk tank truck Mercedes-Benz",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Tiendas D1"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Planta en Chía"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Planta en Medellín"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Planta en Cereté"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Con Proleche, President y Kraft, facturó cerca de 600.000 millones de pesos en 2023.",
+      "imagenes": [
+        {
+          "busqueda": "dairy products supermarket",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "600.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$600.000 M",
+          "etiqueta": "ventas en Colombia (2023)",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según La República"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Su dueño es Lactalis, de Francia: la lechera más grande del mundo.",
+      "imagenes": [
+        {
+          "busqueda": "Montbéliard dairy cows",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Lactalis",
+        "Francia"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "paris",
+          "etiqueta": "Lactalis · Francia"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras Parmalat o Alpina?",
+      "imagenes": [
+        {
+          "busqueda": "Glass of Milk (33657535532)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Parmalat? Parmalat nació en 1961 en Collecchio, Italia, fundada por Calisto Tanzi. En diciembre de 2003 quebró tras descubrirse un hueco financiero de más de 14.000 millones de euros, y en 2011 la compró la multinacional francesa Lactalis (Pulzo, 2 may. 2025).\n\nLactalis es la mayor vendedora de lácteos del mundo y en 2023 fue la décima compañía de alimentos más grande del planeta. En Colombia vende Parmalat, Proleche, President y Kraft; uno de sus mayores clientes es Tiendas D1 (Valora Analitik, 4 ago. 2024).\n\nCon esas marcas facturó cerca de $600.000 millones en 2023, con plantas en Chía, Medellín y Cereté y leche que compra a unos 1.300 ganaderos colombianos (La República, 24 abr. 2024).\n\nFuentes: Pulzo (2 may. 2025), Valora Analitik (4 ago. 2024), La República (24 abr. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Parmalat",
+    "#Lactalis",
+    "#Lacteos",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Parmalat fue fundada en 1961 por Calisto Tanzi en Collecchio, Italia; quebró en diciembre de 2003 con un hueco de más de €14.000 millones; Lactalis, multinacional francesa, la adquirió en 2011",
+      "url": "https://www.pulzo.com/economia/quien-es-dueno-parmalat-historia-empresas-reconocidas-PP4487984"
+    },
+    {
+      "afirmacion": "Lactalis, dueña de Parmalat, es la mayor vendedora de lácteos del mundo; en Colombia vende Parmalat, Kraft, Proleche y President; Tiendas D1 es uno de sus mayores clientes",
+      "url": "https://www.valoraanalitik.com/?p=395624"
+    },
+    {
+      "afirmacion": "Con Parmalat, Proleche, President y Kraft facturó cerca de $600.000 millones en 2023; plantas en Chía, Medellín y Cereté; 1.300 ganaderos proveedores",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-juan-camilo-velasquez-ceo-del-grupo-lactalis-sobre-la-actualidad-de-la-marca-en-colombia-3846829"
+    }
+  ],
+  "respuesta": [
+    "Lactalis",
+    "Francia"
+  ]
+}
