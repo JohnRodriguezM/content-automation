@@ -51,6 +51,7 @@ Una variable por experimento; cada uno con métrica, tamaño mínimo y fecha de 
 
 ## Ideas por probar (en orden)
 
+- **"La balota" (idea de John, 8-dic):** abrir con 1-1,5 s de una balotera que saca una balota con el logo de la marca y de una vez el gancho con dato y pregunta. Probar en 4 videos contra 4 normales del mismo formato cuando haya cupo de experimentos; métrica: % visto y seguidores por cada 1.000 vistas. Riesgo: retrasa el dato del gancho. Sin premios ni sorteos (Coljuegos exige autorización para rifas en redes).
 1. Gancho con número concreto en la primera frase ("3.800 neveras cada día") contra gancho sin número (ver Observaciones). Candidato a experimento cuando E2 termine el 10-dic.
 2. Series de 3 partes desde el guion (no solo cuando hay hit).
 3. Rehacer con otro gancho los temas que fallaron por gancho (menos de 20 % visto) y probarlos de nuevo una semana después.
