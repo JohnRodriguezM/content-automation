@@ -5,8 +5,9 @@
  * Calendario (hora de Bogotá), desde el 6-dic: los 5 cortos diarios de TikTok + 2 del archivo (paridad con TikTok;
  * el archivo son los videos que ya salieron en TikTok y todavía no en Instagram):
  *   07:30 corto 07:30     10:30 corto 10:30     13:30 corto 12:30
- *   15:30 corto 14:30 (el que desplaza la noticia) si lo hay, si no archivo
- *   17:30 corto 16:30     19:30 corto 19:30 (Guerra de marcas)     21:30 archivo
+ *   14:30 corto 14:30 (parte 2 o el que desplaza la noticia), solo si lo hay     15:30 archivo
+ *   17:30 corto 16:30     19:30 corto 19:30 (Guerra de marcas)     21:30 archivo     22:30 parte 2 de las 21:45, solo si la hay
+ * (Hasta el 7-dic la parte 2 ocupaba el puesto del archivo de las 15:30 o de las 21:30.)
  * Si una franja de corto no tiene video ese día, o no está en Drive, se usa el siguiente del archivo. Cuando el archivo
  * se acabe, quedan solo los cortos: lo mismo que TikTok.
  * Portada: la del item; si falta en ig-john, se busca <id>-portada.jpg en el resto de Drive. Si no hay ninguna, el log dice
@@ -47,10 +48,16 @@ const FRANJAS = [
   { hora: "11:30", hasta: "2026-12-05" }, // archivo (hasta el 5-dic)
   { hora: "10:30", corto: "10:30", desde: "2026-12-06" },
   { hora: "13:30", corto: "12:30" },
-  { hora: "15:30", corto: "14:30", desde: "2026-12-06" }, // el corto que desplaza la noticia; si no hay, archivo
+  { hora: "15:30", corto: "14:30", desde: "2026-12-06", hasta: "2026-12-07" }, // hasta el 7-dic: la parte 2 desplazaba al archivo
+  // Desde el 8-dic las partes 2 (y la noticia desplazada) salen en su propia franja y no le quitan el puesto al archivo,
+  // que es lo que más rinde en Instagram (6-dic: 63.000 de 112.000 vistas). Si ese día no hay, la franja se salta.
+  { hora: "14:30", corto: "14:30", soloCorto: true, desde: "2026-12-08" },
+  { hora: "15:30", desde: "2026-12-08" }, // archivo
   { hora: "17:30", corto: "16:30" },
   { hora: "19:30", corto: "19:30" },
-  { hora: "21:30", corto: "21:45", desde: "2026-12-06" }, // archivo (pedido de John el 6-dic), salvo que haya parte 2 de las 21:45
+  { hora: "21:30", corto: "21:45", desde: "2026-12-06", hasta: "2026-12-07" }, // hasta el 7-dic: archivo salvo parte 2
+  { hora: "21:30", desde: "2026-12-08" }, // archivo
+  { hora: "22:30", corto: "21:45", soloCorto: true, desde: "2026-12-08" }, // parte 2 de las 21:45 de TikTok
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -404,14 +411,26 @@ async function publicar() {
     return;
   }
 
-  const [f] = vencidas(e);
-  if (!f) return log("Nada vencido por ahora.");
-  const reg = (e.franjas[f.clave] ||= {});
-  if (!reg.item) {
-    const u = usados(e);
-    let item = f.corto ? await cortoDe(f.fecha, f.corto) : null;
-    if (item && u.has(item)) item = null;
-    reg.item = item || siguienteArchivo(e) || "vacio";
+  let f, reg;
+  for (;;) {
+    [f] = vencidas(e);
+    if (!f) return log("Nada vencido por ahora.");
+    reg = (e.franjas[f.clave] ||= {});
+    if (!reg.item) {
+      const u = usados(e);
+      let item = f.corto ? await cortoDe(f.fecha, f.corto) : null;
+      if (item && u.has(item)) item = null;
+      if (!item && f.soloCorto) {
+        // Franja solo para parte 2 o noticia desplazada: si ese día no hay, se salta y se sigue con la siguiente vencida.
+        reg.item = "ninguno";
+        for (const red of REDES) reg[red] = { omitido: "no hay parte 2 ni noticia para esta franja" };
+        log(`${f.clave}: sin parte 2 ni noticia; se salta`);
+        await guardarEstado(e);
+        continue;
+      }
+      reg.item = item || siguienteArchivo(e) || "vacio";
+    }
+    break;
   }
   if (reg.item === "vacio") {
     for (const red of REDES) reg[red] = { omitido: "no quedan videos en el archivo" };
@@ -422,7 +441,13 @@ async function publicar() {
   let v;
   try { v = await preparar(reg.item); }
   catch (err) {
-    // Si el corto del día no está en Drive, la franja se llena con el siguiente del archivo.
+    // Si el corto del día no está en Drive, la franja se llena con el siguiente del archivo (salvo en las franjas
+    // solo para partes 2: ahí se reintenta en la próxima corrida, hasta MAX_INTENTOS, para no duplicar el archivo).
+    if (reg.item.startsWith("corto:") && f.soloCorto) {
+      for (const red of REDES) if (!terminada(reg[red])) reg[red] = { intentos: (reg[red]?.intentos || 0) + 1, error: err.message };
+      log(`  ${err.message}; se reintenta en la próxima corrida`);
+      return guardarEstado(e);
+    }
     if (reg.item.startsWith("corto:")) {
       const alt = siguienteArchivo(e);
       log(`  ${err.message}; uso ${alt || "nada"} del archivo`);
