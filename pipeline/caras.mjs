@@ -190,7 +190,15 @@ async function elegir(rutaGuion) {
 const [paso, arg] = process.argv.slice(2);
 if (paso === "indexar") await indexar();
 else if (paso === "elegir") await elegir(arg);
-else if (paso === "probar") {
+else if (paso === "stt") {
+  // Prueba de la clave: transcribe un archivo de Drive sin tocar el índice (workflow caras.yml, input "probar")
+  await mkdir(TMP, { recursive: true });
+  const local = path.join(TMP, "prueba" + path.extname(arg));
+  rclone("copyto", `drive:${arg}`, local);
+  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", local, "-vn", "-t", "8", "-ac", "1", "-ar", "16000", `${local}.wav`]);
+  const t = await transcribir(`${local}.wav`);
+  log(`STT ok: "${t.texto.slice(0, 100)}" (palabras de ${t.inicio} s a ${t.fin} s) → ${reconocer(t.texto)?.numero ?? "sin frase de la lista"}`);
+} else if (paso === "probar") {
   for (const t of ["Sabías esto", "esto casi nadie lo sabe", "Si tienes plata en este banco mira esto", "parte dos porque me la pidieron", "hola cómo estás"]) {
     const r = reconocer(t); log(`"${t}" → ${r ? `#${r.numero} (${r.puntaje.toFixed(2)})` : "sin coincidencia"}`);
   }

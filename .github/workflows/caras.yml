@@ -6,6 +6,11 @@ name: Clips con la cara de John
 # caras/indice.json. El render los usa cuando un guion trae "cara": true. Nunca imprime claves.
 on:
   workflow_dispatch:
+    inputs:
+      probar:
+        description: "Ruta en Drive de un video para probar solo la transcripción (sin indexar)"
+        required: false
+        default: ""
   schedule:
     - cron: "23 0-3,12-23 * * *" # cada hora de 7:23 a. m. a 10:23 p. m. de Bogotá
 
@@ -26,6 +31,18 @@ jobs:
         with: { node-version: 22 }
       - name: Instalar rclone
         run: curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null && rclone version | head -1
+      - name: Probar la transcripción
+        if: inputs.probar != ''
+        env:
+          ELEVENLABS_API_KEY_JOHN: ${{ secrets.ELEVENLABS_API_KEY_JOHN }}
+          RCLONE_CONFIG_DRIVE_TYPE: drive
+          RCLONE_CONFIG_DRIVE_SCOPE: drive
+          RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+          RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+          PROBAR: ${{ inputs.probar }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          node pipeline/caras.mjs stt "$PROBAR"
       - name: ¿Hay clips nuevos?
         id: hay
         env:
