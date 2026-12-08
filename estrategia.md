@@ -17,7 +17,7 @@ Actualizada: 2026-12-07 (primera versión, escrita a mano). La reescribe complet
   2. Fotos: sin personas, sin marcas competidoras ajenas a la historia, sin calles de otros países sin relación.
   3. Solo orgánico: nada de pagar, comprar seguidores, seguir y dejar de seguir, ni pedir "sígueme y te sigo".
   4. El formato técnico del guion y el validador (`pipeline/validar.ts`): 75-105 palabras, 7-9 escenas, `respuesta` en la segunda mitad, cierre de máximo 15 palabras.
-  5. Franjas y volumen: 5 de calendario (07:30, 10:30, 12:30, 16:30, 19:30) más 14:30 y 21:45 para partes 2 y noticia; máximo 2 partes 2 por día. **Volumen: John aprobó (7-dic) subir hasta 7 de calendario por día cuando los datos lo justifiquen.** Las 2 extra van a las 09:00 y 18:00, solo en TikTok y YouTube (Instagram y Facebook ya publican 7 al día con el archivo y las partes 2; cambiar eso necesita código), y cierran con pregunta de bando. Mientras siga E1 (hasta el 19-dic) no se usan: quedarían entre un video con promesa y el video prometido.
+  5. Franjas y volumen: 5 de calendario (07:30, 10:30, 12:30, 16:30, 19:30) más 14:30 y 21:45 para partes 2 y noticia; máximo 2 partes 2 por día. **Volumen: John aprobó (7-dic) hasta 7 de calendario por día y dejó la decisión a la estrategia.** Las 2 extra van a las 13:30 y 21:00, solo en TikTok y YouTube (Instagram y Facebook ya publican 7 al día con el archivo y las partes 2; cambiar eso necesita código), con cierre de bando. No pueden quedar entre un video con promesa y el video prometido (07:30→10:30 y 16:30→19:30): por eso no van a las 09:00 ni a las 18:00.
   6. Pruebas en curso: no se cambian antes de su fecha de decisión.
 
 ## Reglas vigentes (con su evidencia)
@@ -39,7 +39,7 @@ Una variable por experimento; cada uno con métrica, tamaño mínimo y fecha de 
 - **E3 · Cara de John** (arranca cuando estén los clips en Drive `caras`). Días alternos con y sin apertura con cara durante 7 días. Métrica: seguidores por cada 1.000 vistas y % visto. Los cierres con cara, desde el 20-dic.
 - **E4 · Dos rivalidades al día** (10-dic → decide el 14-dic; el 8 y el 9 ya están escritos). Además de la de 19:30, la de 12:30 también es "Guerra de marcas" (rivalidad entre marcas grandes que se venden en Colombia, cierre de bando: no choca con E1). Métrica: mediana de vistas y seguidores por cada 1.000 vistas de las rivalidades contra los "¿Quién es el dueño?" de los mismos días. Si ganan, pasan a 3 de 5.
 
-- **E5 · 7 videos al día en TikTok y YouTube** (programado: 20-dic → decide el 24-dic; arranca cuando termina E1). En esas fechas el Radar escribe 7 de calendario: las 5 de siempre más 09:00 y 18:00. Métrica: seguidores de TikTok y YouTube por día y mediana de vistas por video contra los 4 días anteriores con 5. Si los seguidores por día suben y la mediana no cae más de 30 %, se queda en 7; si la mediana se desploma (los videos se canibalizan), vuelve a 5.
+- **E5 · 7 videos al día en TikTok y YouTube** (11-dic → decide el 15-dic). Esos días el Radar escribe 7 de calendario: las 5 de siempre más 13:30 y 21:00 ("¿Quién es el dueño?" con cierre de bando). Métrica: seguidores de TikTok y YouTube por día, y mediana de vistas a 24 h de los "¿Quién es el dueño?" en días de 7 contra los de días de 5 (8-10 dic), para no mezclarlo con E4. Si los seguidores por día suben y esa mediana no cae más de 30 %, se queda en 7; si los videos se quitan vistas entre sí, vuelve a 5.
 
 ## Observaciones (todavía sin conclusión)
 
