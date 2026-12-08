@@ -58,6 +58,7 @@ Una variable por experimento; cada uno con métrica, tamaño mínimo y fecha de 
 
 ## Cambios que necesitan código o a John
 
+- (John) Colaboraciones con otros creadores: la palanca externa más grande para la curva del 7-feb. Lista de 15 creadores, formatos (post Collab de Instagram y Guerra de marcas con su cara o su voz) y el mensaje listo en el doc "Colaboraciones para crecer · John" (https://claude.ai/artifact/UYuPcRRms1C39B2GxwChnA). Meta: 2 por semana desde el 14-dic, a las 19:30. Medir seguidores de las 48 h siguientes contra un día normal.
 - (John, urgente) YouTube: 6 de los últimos 7 Shorts tienen 0-4 vistas (desde JetSMART, 6-dic 16:30); antes daban 400-1.350. Revisar en YouTube Studio si salen como privados, restringidos, "hecho para niños" o con algún aviso, y si el publicador cambió algo el 6-dic.
 - (Código) Una tercera franja de archivo en Instagram y mover la franja de 07:30 (la más floja): los horarios están fijos en `pipeline/publicar-meta.mjs`. (Hecho el 7-dic: las partes 2 ya no le quitan el puesto al archivo.)
 - (Código) Insertar los clips con cara en el render cuando John los suba.
