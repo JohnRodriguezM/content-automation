@@ -1,0 +1,97 @@
+name: Producir videos de clientes
+
+# Videos para empresas (plan mensual o historia de su marca; ver el plan de ingresos de John). Nada del cliente
+# entra a este repo público: los guiones y el material viven en Google Drive, dentro de "Content Automation · Videos":
+#   clientes/<cliente>/guiones/<id>.json   → los escribe Claude
+#   clientes/<cliente>/material/            → fotos y logo que manda la empresa (los guiones los usan como
+#                                             "archivo": "clientes/<cliente>/<nombre>")
+#   clientes/<cliente>/entregas/<fecha>/    → aquí quedan el video, su portada y el texto para publicar
+# Nunca se publica nada desde aquí: la empresa sube sus videos a sus redes. Sin artefactos de GitHub (el repo es
+# público) y el log no muestra el contacto de la tarjeta final.
+on:
+  workflow_dispatch:
+    inputs:
+      cliente:
+        description: "Carpeta del cliente en Drive (clientes/<cliente>), en minúsculas y con guiones"
+        required: true
+      guiones:
+        description: "Ids separados por espacio (sin .json). Vacío = todos los que todavía no tienen entrega"
+        required: false
+        default: ""
+
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.lista.outputs.matriz }}
+    steps:
+      - name: Instalar rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+      - id: lista
+        env:
+          RCLONE_CONFIG_DRIVE_TYPE: drive
+          RCLONE_CONFIG_DRIVE_SCOPE: drive
+          RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+          RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+          CLIENTE: ${{ inputs.cliente }}
+          GUIONES: ${{ inputs.guiones }}
+        run: |
+          [[ "$CLIENTE" =~ ^[a-z0-9-]+$ ]] || { echo "::error::cliente inválido"; exit 1; }
+          if [ -n "$GUIONES" ]; then ids="$GUIONES"
+          else
+            todos=$(rclone lsf "drive:clientes/$CLIENTE/guiones/" --files-only --include "*.json" | sed 's/\.json$//')
+            hechos=$(rclone lsf "drive:clientes/$CLIENTE/entregas/" -R --files-only --include "*.mp4" 2>/dev/null | xargs -n1 basename 2>/dev/null | sed 's/-john-.*//' | sort -u)
+            ids=$(comm -23 <(echo "$todos" | sort -u) <(echo "$hechos" | sort -u) | tr '\n' ' ')
+          fi
+          echo "Guiones: $(echo $ids | wc -w)"
+          echo "matriz=$(printf '%s\n' $ids | jq -R . | jq -sc 'map(select(length>0))')" >> "$GITHUB_OUTPUT"
+
+  producir:
+    needs: listar
+    if: needs.listar.outputs.matriz != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        id: ${{ fromJson(needs.listar.outputs.matriz) }}
+    env:
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+      CLIENTE: ${{ inputs.cliente }}
+      ID: ${{ matrix.id }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - name: Instalar ffmpeg y rclone
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+      - name: Traer el guion y el material del cliente
+        run: |
+          [[ "$CLIENTE" =~ ^[a-z0-9-]+$ && "$ID" =~ ^[a-z0-9-]+$ ]] || { echo "::error::nombre inválido"; exit 1; }
+          mkdir -p .cliente "public/clientes/$CLIENTE"
+          rclone copyto "drive:clientes/$CLIENTE/guiones/$ID.json" ".cliente/$ID.json"
+          rclone copy "drive:clientes/$CLIENTE/material/" "public/clientes/$CLIENTE/" 2>/dev/null || echo "Sin carpeta de material"
+          echo "Material: $(ls public/clientes/$CLIENTE | wc -l) archivos"
+      - name: Imágenes, voz y render
+        timeout-minutes: 50
+        env:
+          ELEVENLABS_API_KEY_JOHN: ${{ secrets.ELEVENLABS_API_KEY_JOHN }}
+          ELEVENLABS_VOICE_ID_JOHN: ${{ secrets.ELEVENLABS_VOICE_ID_JOHN }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          ESTILO: documental
+          CANAL_WHATSAPP: "0"
+          VIDEO_CLIENTE: "1"
+        run: npx tsx pipeline/producir.ts ".cliente/$ID.json"
+      - name: Entregar en Drive
+        run: |
+          fecha=$(TZ=America/Bogota date +%F)
+          rclone copy out/ "drive:clientes/$CLIENTE/entregas/$fecha/" --include "$ID-*.mp4" --include "$ID-*.descripcion.txt" --include "$ID-portada.jpg"
+          echo "Entregado en clientes/$CLIENTE/entregas/$fecha/"

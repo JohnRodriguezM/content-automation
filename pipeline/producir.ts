@@ -47,6 +47,11 @@ const narradorDe = (g: Guion) => (flag("narrador") ?? g.narrador ?? process.env.
 
 /** Texto listo para pegar en TikTok/Instagram + fuentes y créditos para revisar. */
 export function descripcion(g: Guion) {
+  // Videos de clientes (workflow producir-cliente.yml): su caption y sus hashtags tal cual, sin nada del canal de John
+  if (process.env.VIDEO_CLIENTE === "1") {
+    const tags = g.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`)).join(" ");
+    return ["===== TEXTO PARA PUBLICAR (TikTok, Instagram y Facebook) =====", g.caption.trim(), "", tags].join("\n");
+  }
   const creditos = [...new Set(g.escenas.flatMap((e) => e.imagenes.map((i) => i.credito).filter(Boolean)))];
   const tk = captionTikTok(g), ig = captionInstagram(g);
   return [
@@ -322,7 +327,7 @@ async function main() {
   // Video para un cliente (`marca`): su tarjeta final, no la del narrador
   const usuario = doc ? (guion.marca ? guion.marca.contacto ?? guion.marca.cierre ?? "marca" : PERFILES[guion.narrador ?? ""] ?? null) : null;
   const perfil = !guion.marca && usuario && (await existe(path.join(PUBLIC, fotoPerfil))) ? fotoPerfil : null;
-  if (doc) console.log(`  tarjeta final: ${usuario ? usuario + (perfil ? " con foto" : " sin foto (botón Seguir animado)") : "no"}`);
+  if (doc) console.log(`  tarjeta final: ${process.env.VIDEO_CLIENTE === "1" ? "la de la marca" : usuario ? usuario + (perfil ? " con foto" : " sin foto (botón Seguir animado)") : "no"}`);
   const total = timing.duracion + (usuario ? COLA_TARJETA : 0.6); // mismo cálculo que src/Root.tsx
   if (total > 90) console.log(`  ⚠ dura ${total.toFixed(1)} s con la tarjeta final: pasa de 1:30`);
   const tandaLarga = guion.narrador === "john" && guion.id >= "2026-11-30" && guion.escenas.length >= 12;
