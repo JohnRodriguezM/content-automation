@@ -1,0 +1,48 @@
+import React from "react";
+import { AbsoluteFill, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import type { VideoProps } from "./schema";
+
+/**
+ * Abre el video con un clip real de John (experimento E3 de estrategia.md): el clip va primero, con su frase como
+ * subtítulo, y después el video de siempre corrido esos segundos. Dentro de la Sequence, useVideoConfig() del video
+ * devuelve su propia duración, así que la tarjeta final y la música quedan donde siempre.
+ */
+const Frase: React.FC<{ texto: string; cuadros: number }> = ({ texto, cuadros }) => {
+  const f = useCurrentFrame();
+  const entra = interpolate(f, [0, 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const sale = interpolate(f, [cuadros - 4, cuadros], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 420 }}>
+      <div
+        style={{
+          maxWidth: 940, textAlign: "center", fontFamily: "Oswald, sans-serif", fontWeight: 700, fontSize: 84, lineHeight: 1.08,
+          color: "#fff", textTransform: "uppercase", letterSpacing: -1, opacity: Math.min(entra, sale),
+          transform: `translateY(${(1 - entra) * 24}px)`, textShadow: "0 6px 26px rgba(0,0,0,0.9), 0 0 4px rgba(0,0,0,0.9)",
+        }}
+      >
+        {texto}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export function conApertura(Video: React.FC<VideoProps>): React.FC<VideoProps> {
+  const ConApertura: React.FC<VideoProps> = (props) => {
+    const { fps, durationInFrames } = useVideoConfig();
+    const a = props.apertura;
+    if (!a) return <Video {...props} />;
+    const n = Math.round(a.duracion * fps);
+    return (
+      <AbsoluteFill style={{ background: "#000" }}>
+        <Sequence durationInFrames={n}>
+          <OffthreadVideo src={staticFile(a.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          <Frase texto={a.texto} cuadros={n} />
+        </Sequence>
+        <Sequence from={n} durationInFrames={durationInFrames - n}>
+          <Video {...props} />
+        </Sequence>
+      </AbsoluteFill>
+    );
+  };
+  return ConApertura;
+}

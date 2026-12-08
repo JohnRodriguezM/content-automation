@@ -5,6 +5,7 @@ import { MotionVideo } from "./Motion";
 import { MixtoVideo } from "./Mixto";
 import { TableroVideo } from "./Tablero";
 import { DocumentalVideo } from "./Documental";
+import { conApertura } from "./Apertura";
 import { Portada } from "./Portada";
 import { Demo, DURACION_DEMO, FPS_DEMO, type DemoProps } from "./Demo";
 import { COLA_TARJETA, guionSchema, type VideoProps } from "./schema";
@@ -12,6 +13,7 @@ import ejemplo from "../guiones/2026-11-05-kodak-camara-digital.json";
 import { estimarTiming } from "./timing";
 
 const FPS = 30;
+const DocumentalConApertura = conApertura(DocumentalVideo);
 
 const Root: React.FC = () => {
   const guion = guionSchema.parse(ejemplo);
@@ -22,7 +24,8 @@ const Root: React.FC = () => {
     durationInFrames: FPS * 10,
     defaultProps: { guion, timing: estimarTiming(guion), audio: null, musica: null } satisfies VideoProps,
     calculateMetadata: ({ props }: { props: VideoProps }) => ({
-      durationInFrames: Math.ceil((props.timing.duracion + (props.usuario ? COLA_TARJETA : 0.6)) * FPS), // con tarjeta final, COLA_TARJETA s más
+      // con tarjeta final, COLA_TARJETA s más; con apertura (clip de John, E3), su duración antes del video
+      durationInFrames: Math.round((props.apertura?.duracion ?? 0) * FPS) + Math.ceil((props.timing.duracion + (props.usuario ? COLA_TARJETA : 0.6)) * FPS),
     }),
   };
   return (
@@ -36,7 +39,7 @@ const Root: React.FC = () => {
       {/* Tablero de investigación: pruebas clavadas, hilo rojo y cámara que recorre el tablero */}
       <Composition id="Tablero" component={TableroVideo} {...comun} />
       {/* Documental premium: mapas, recortes de prensa, cifras y fotos de archivo con sonido */}
-      <Composition id="Documental" component={DocumentalVideo} {...comun} />
+      <Composition id="Documental" component={DocumentalConApertura} {...comun} />
       {/* Clip de 10 s para escribirle a un negocio: su nombre + un pedazo real del canal + cierre */}
       <Composition
         id="Demo"

@@ -329,7 +329,20 @@ async function main() {
   if (tandaLarga && total < 61) console.log(`  ⚠ dura ${total.toFixed(1)} s: la tanda larga de John pasa de 1:00 (alarga el guion)`);
   if (!tandaLarga && guion.narrador === "john" && guion.id >= "2026-12-02" && total > 55) console.log(`  ⚠ dura ${total.toFixed(1)} s: desde el 2-dic John publica de 35 a 50 s (recorta el guion)`);
   const comp = ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
-  await render({ guion, timing, audio, musica, efectos, perfil, usuario }, video, comp);
+  // E3: clip real de John al inicio, si el guion lo pide y pipeline/caras.mjs (paso anterior del workflow) dejó uno listo
+  let apertura: VideoProps["apertura"] = null;
+  if (guion.cara && doc) {
+    try {
+      const elegida = JSON.parse(await readFile(path.join(PUBLIC, "caras", "elegida.json"), "utf8"));
+      if (elegida.id === guion.id && (await existe(path.join(PUBLIC, elegida.src)))) {
+        apertura = { src: elegida.src, duracion: elegida.duracion, texto: elegida.texto };
+        await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: Math.round(elegida.duracion * 1000), numero: elegida.numero, archivo: elegida.archivo }) + "\n");
+        console.log(`  apertura con cara: #${elegida.numero} "${elegida.texto}" (${elegida.duracion.toFixed(1)} s)`);
+      }
+    } catch {}
+    if (!apertura) console.log("  ⚠ el guion pide cara pero no hay clip listo: sale sin apertura");
+  }
+  await render({ guion, timing, audio, musica, efectos, perfil, usuario, apertura }, video, comp);
   await normalizarVolumen(video);
 
   const modo = (flag("publicar") ?? "no") as "borrador" | "programar" | "no";

@@ -89,7 +89,11 @@ async function preparar(id) {
     titulo = (g.portada?.texto || "").replace(/\[\[|\]\]/g, "").trim();
   } catch {}
   if (!titulo) titulo = texto.split("\n")[0].split(/(?<=[?.!])\s/)[0];
-  return { id, video: await bajar(mp4), nombre: path.basename(mp4), texto, titulo: titulo.slice(0, 100) };
+  // Con apertura de cara (E3) el video arranca con John: la portada de TikTok se corre esos milisegundos.
+  let portadaMs = PORTADA_MS;
+  const ap = rutas.find((x) => x.endsWith(".apertura.json"));
+  if (ap) try { portadaMs += Number(JSON.parse(await readFile(await bajar(ap), "utf8")).ms) || 0; } catch {}
+  return { id, video: await bajar(mp4), nombre: path.basename(mp4), texto, titulo: titulo.slice(0, 100), portadaMs };
 }
 
 // ---------- Zernio ----------
@@ -123,7 +127,7 @@ async function crear(v, cuando, red) {
     privacy_level: "PUBLIC_TO_EVERYONE",
     allow_comment: true, allow_duet: true, allow_stitch: true,
     content_preview_confirmed: true, express_consent_given: true,
-    video_cover_timestamp_ms: PORTADA_MS,
+    video_cover_timestamp_ms: v.portadaMs ?? PORTADA_MS,
   };
   // Vertical y de menos de 3 min: YouTube lo clasifica como Short solo. La voz clonada de John no requiere la
   // etiqueta de contenido sintético (YouTube exime "clonar tu propia voz para voz en off").

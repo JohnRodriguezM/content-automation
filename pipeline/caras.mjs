@@ -1,0 +1,197 @@
+/**
+ * Clips con la cara de John (experimento E3 de estrategia.md).
+ *
+ *   node pipeline/caras.mjs indexar          → procesa los clips nuevos que John sube a Drive (carpeta caras/)
+ *   node pipeline/caras.mjs elegir <guion>   → si el guion trae "cara": true, elige un clip y lo baja a public/caras/
+ *
+ * indexar: John graba cada frase de la lista (proyecto: clips-cara-john.md) y sube los archivos tal cual, sin
+ * renombrar. Para cada archivo nuevo: transcribe la voz con ElevenLabs (speech-to-text), reconoce cuál de las 45
+ * frases es, recorta desde 0,12 s antes de la primera palabra hasta 0,5 s después de la última, lo deja vertical
+ * 1080x1920 a 30 fps con volumen de redes y lo sube a caras/listos/<NN>-<k>.mp4. El índice queda en caras/indice.json
+ * (lo sube el workflow caras.yml). Un archivo que no se reconoce queda en el índice con numero null y su transcripción,
+ * para no procesarlo otra vez; el log lo avisa.
+ *
+ * elegir: sección según el video (parte 2 → D, noticia → E, Guerra de marcas → C; si no, la frase de su categoría
+ * cuando hay clip para ella, y si no, una genérica A). Entre los clips de la sección elige uno fijo por guion (hash del
+ * id), así un re-render sale igual. Los cierres (F) no se usan todavía (desde el 20-dic, cuando termine la prueba E1).
+ *
+ * Necesita rclone (remoto "drive:", raíz = carpeta "Content Automation · Videos") y ffmpeg; indexar además
+ * ELEVENLABS_API_KEY_JOHN. Nunca imprime claves.
+ */
+import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import path from "node:path";
+
+const INDICE = "caras/indice.json";
+const TMP = ".tmp-caras";
+
+// La lista que John graba (proyecto marca-personal: clips-cara-john.md). claves = palabras del tema del guion que
+// eligen esa apertura de categoría (sección B).
+export const FRASES = [
+  [1, "A", "¿Sabías esto?"],
+  [2, "A", "Esto casi nadie lo sabe."],
+  [3, "A", "Te va a sorprender de quién es."],
+  [4, "A", "Seguro la usas y no sabías esto."],
+  [5, "A", "Adivina de dónde es esta marca."],
+  [6, "A", "Te apuesto a que no sabías esto."],
+  [7, "A", "Mira esto."],
+  [8, "A", "Esto me dejó loco cuando lo investigué."],
+  [9, "A", "Nadie te cuenta esto."],
+  [10, "A", "Esta te la tengo que contar."],
+  [11, "A", "¿Tú creías que era colombiana?"],
+  [12, "A", "Esto pocos colombianos lo saben."],
+  [13, "A", "Ojo con esta marca."],
+  [14, "A", "Esta historia es buenísima."],
+  [15, "A", "¿De quién crees que es?"],
+  [16, "B", "Si tienes plata en este banco, mira esto.", /\b(banco|bancolombia|davivienda|bbva|nequi|daviplata|nu\b|billetera|ita[uú]|scotiabank|av villas|popular|occidente|serfinanza|falabella financiero)/i],
+  [17, "B", "¿Tú mercas aquí? Mira esto.", /\b(supermercado|\bd1\b|\bara\b|[ée]xito|carulla|olímpica|olimpica|jumbo|metro|makro|isimo|justo y bueno|surtimax|alkosto)/i],
+  [18, "B", "Si vuelas con esta aerolínea, mira esto.", /\b(aerol[ií]nea|avianca|latam|jetsmart|wingo|satena|clic)\b/i],
+  [19, "B", "Si eres de este operador, mira esto.", /\b(operador|claro|movistar|tigo|wom|virgin mobile|etb|telefon)/i],
+  [20, "B", "Esto te lo has comido mil veces.", /\b(galleta|chocolate|helado|crem helado|snack|papas|margarita|ramo|zen[uú]|alpina|colanta|nutresa|noel|jet\b|chocoramo)/i],
+  [21, "B", "Seguro tienes esta app en el celular.", /\b(app|rappi|didi|uber|indriver|cabify|picap|temu|shein|mercado libre)/i],
+  [22, "B", "Esta te la tomas desde chiquito.", /\b(gaseosa|postob[oó]n|colombiana|coca-cola|pony malta|cerveza|bavaria|aguila|águila|poker|jugos? hit|h2o|hatsu|cifrut)/i],
+  [23, "B", "Seguro has pedido domicilio de aquí.", /\b(restaurante|domicilio|frisby|kokoriko|el corral|crepes|burger king|mcdonald|domino|papa john|presto|subway|kfc|qbano|jeno)/i],
+  [24, "B", "A esta empresa le pagas todos los meses.", /\b(servicios p[uú]blicos|epm|enel|codensa|vanti|gas natural|acueducto|directv|internet|eps|sura|caja de compensaci[oó]n|cafam|colsubsidio|compensar)/i],
+  [25, "B", "Esta la ves en todas las esquinas.", /\b(gasolinera|terpel|primax|biomax|texaco|oxxo|tienda de barrio|droguer[ií]a|farmatodo|cruz verde)/i],
+  [26, "B", "Seguro tienes algo de esta marca en tu casa.", /\b(hogar|mabe|haceb|imusa|challenger|samsung|lg\b|electrodom[eé]stico|colchon|homecenter|sodimac|tugo)/i],
+  [27, "B", "Esta marca es más vieja que tu abuela.", /\b(fundad[ao] en 1[89]\d\d|desde 1[89]\d\d|centenari|m[aá]s de 100 a[nñ]os)/i],
+  [28, "B", "Esta la creías paisa, ¿cierto?", /\b(paisa|antioque[nñ]|medell[ií]n)/i],
+  [29, "B", "Esta empresa mueve más plata de la que crees.", /\b(billones|grupo empresarial|holding|conglomerado|gea\b|grupo aval|sarmiento)/i],
+  [30, "C", "Esta pelea está buenísima."],
+  [31, "C", "Una de estas dos va ganando. ¿Cuál?"],
+  [32, "C", "¿De qué lado estás?"],
+  [33, "C", "Estas dos no se pueden ver."],
+  [34, "C", "Esta pelea la pagas tú."],
+  [35, "D", "Parte 2, porque me la pidieron."],
+  [36, "D", "Esto no cupo en el video anterior."],
+  [37, "D", "La historia no terminó ahí."],
+  [38, "D", "Me pidieron la segunda parte. Aquí va."],
+  [39, "E", "Esto acaba de pasar."],
+  [40, "E", "Ojo con esta noticia."],
+  [41, "F", "Sígueme, que mañana te cuento otra."],
+  [42, "F", "Si te sorprendió, sígueme."],
+  [43, "F", "Mándaselo a alguien que use esta marca."],
+  [44, "F", "Nos vemos en el próximo."],
+  [45, "F", "¿De qué marca quieres que te cuente?"],
+].map(([numero, seccion, texto, claves]) => ({ numero, seccion, texto, claves }));
+
+const log = (...a) => console.log(...a);
+const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ ]+/g, " ").replace(/\s+/g, " ").trim();
+const rclone = (...args) => execFileSync("rclone", args, { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+const leerIndice = async () => (existsSync(INDICE) ? JSON.parse(await readFile(INDICE, "utf8")) : []);
+
+/** La frase de la lista más parecida a lo que dijo (palabras en común sobre las de la frase y sobre las dichas). */
+export function reconocer(dicho) {
+  const d = new Set(norm(dicho).split(" ").filter(Boolean));
+  let mejor = null;
+  for (const f of FRASES) {
+    const p = norm(f.texto).split(" ").filter(Boolean);
+    const comunes = p.filter((w) => d.has(w)).length;
+    const puntaje = (2 * comunes) / (p.length + d.size || 1);
+    if (!mejor || puntaje > mejor.puntaje) mejor = { ...f, puntaje };
+  }
+  return mejor && mejor.puntaje >= 0.6 ? mejor : null;
+}
+
+async function transcribir(audio) {
+  const key = process.env.ELEVENLABS_API_KEY_JOHN;
+  if (!key) throw new Error("Falta ELEVENLABS_API_KEY_JOHN");
+  const form = new FormData();
+  form.append("model_id", "scribe_v1");
+  form.append("language_code", "spa");
+  form.append("timestamps_granularity", "word");
+  form.append("file", new Blob([await readFile(audio)], { type: "audio/wav" }), "clip.wav");
+  const res = await fetch("https://api.elevenlabs.io/v1/speech-to-text", { method: "POST", headers: { "xi-api-key": key }, body: form });
+  const j = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(`ElevenLabs speech-to-text ${res.status}: ${j.detail?.message || j.detail?.status || JSON.stringify(j).slice(0, 160)}`);
+  const palabras = (j.words || []).filter((w) => w.type === "word");
+  return { texto: j.text || "", inicio: palabras[0]?.start, fin: palabras[palabras.length - 1]?.end };
+}
+
+async function indexar() {
+  const indice = await leerIndice();
+  const hechos = new Set(indice.map((x) => `${x.origen}|${x.tam}`));
+  let lista = [];
+  try { lista = JSON.parse(rclone("lsjson", "drive:caras/", "--files-only")); }
+  catch (e) { log("No hay carpeta caras/ en Drive todavía (o rclone no la pudo leer)."); return; }
+  const nuevos = lista.filter((f) => /\.(mov|mp4|m4v|webm)$/i.test(f.Name) && !hechos.has(`${f.Name}|${f.Size}`)).slice(0, 30);
+  if (!nuevos.length) return log(`Sin clips nuevos (${indice.filter((x) => x.numero).length} listos en el índice).`);
+  await mkdir(TMP, { recursive: true });
+  for (const f of nuevos) {
+    const crudo = path.join(TMP, f.Name.replace(/[^\w.-]+/g, "_"));
+    try {
+      rclone("copyto", `drive:caras/${f.Name}`, crudo);
+      const wav = `${crudo}.wav`;
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", crudo, "-vn", "-ac", "1", "-ar", "16000", wav]);
+      const t = await transcribir(wav);
+      const frase = reconocer(t.texto);
+      if (!frase || t.inicio == null) {
+        indice.push({ origen: f.Name, tam: f.Size, numero: null, dicho: t.texto.slice(0, 120), motivo: "no se reconoció la frase" });
+        log(`? ${f.Name}: dijo "${t.texto.slice(0, 80)}" y no coincide con ninguna frase de la lista`);
+        continue;
+      }
+      const desde = Math.max(0, t.inicio - 0.12);
+      const hasta = Math.min(t.fin + 0.5, desde + 5);
+      const k = indice.filter((x) => x.numero === frase.numero).length + 1;
+      const archivo = `${String(frase.numero).padStart(2, "0")}-${k}.mp4`;
+      const listo = path.join(TMP, archivo);
+      execFileSync("ffmpeg", [
+        "-y", "-loglevel", "error", "-ss", desde.toFixed(2), "-to", hasta.toFixed(2), "-i", crudo,
+        "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1,format=yuv420p",
+        "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-ac", "2",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", listo,
+      ]);
+      rclone("copyto", listo, `drive:caras/listos/${archivo}`);
+      const duracion = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", listo], { encoding: "utf8" }).trim());
+      indice.push({ origen: f.Name, tam: f.Size, numero: frase.numero, seccion: frase.seccion, texto: frase.texto, dicho: t.texto.slice(0, 120), archivo, duracion: Math.round(duracion * 100) / 100 });
+      log(`✔ ${f.Name} → #${frase.numero} "${frase.texto}" (${duracion.toFixed(1)} s) → caras/listos/${archivo}`);
+    } catch (e) {
+      log(`✘ ${f.Name}: ${e.message.split("\n")[0]}`);
+    } finally {
+      await rm(crudo, { force: true });
+      await rm(`${crudo}.wav`, { force: true });
+    }
+  }
+  await mkdir("caras", { recursive: true });
+  await writeFile(INDICE, JSON.stringify(indice, null, 2) + "\n");
+  const listos = indice.filter((x) => x.numero);
+  log(`== índice: ${listos.length} clips listos (${["A", "B", "C", "D", "E", "F"].map((s) => `${s} ${listos.filter((x) => x.seccion === s).length}`).join(", ")})`);
+}
+
+async function elegir(rutaGuion) {
+  await rm("public/caras/elegida.json", { force: true });
+  const g = JSON.parse(await readFile(rutaGuion, "utf8"));
+  if (!g.cara) return log(`${g.id}: sin cara (el guion no la pide)`);
+  const listos = (await leerIndice()).filter((x) => x.numero && x.archivo);
+  let tipo = "";
+  try { tipo = JSON.parse(await readFile("temas/historial.json", "utf8")).find((x) => x.id === g.id)?.tipo || ""; } catch {}
+  const rivalidad = /guerra de marcas/i.test(g.portada?.serie || "") || /\bcontra\b/i.test(g.portada?.texto || "");
+  const de = (s) => listos.filter((x) => x.seccion === s);
+  let candidatos = tipo === "parte2" ? de("D") : tipo === "noticia" ? de("E") : rivalidad ? de("C") : [];
+  if (!candidatos.length) {
+    const tema = `${g.tema} ${g.portada?.texto || ""} ${(g.respuesta || []).join(" ")}`;
+    const cat = FRASES.filter((f) => f.seccion === "B" && f.claves?.test(tema)).map((f) => f.numero);
+    const deCategoria = listos.filter((x) => cat.includes(x.numero));
+    const h = parseInt(createHash("sha1").update(g.id).digest("hex").slice(0, 8), 16);
+    // Mitad y mitad entre la frase de su categoría y una genérica, para que no se repita siempre la misma
+    candidatos = deCategoria.length && h % 2 === 0 ? deCategoria : de("A");
+  }
+  if (!candidatos.length) return log(`${g.id}: pide cara pero no hay clips listos de esa sección ni genéricos`);
+  const h = parseInt(createHash("sha1").update(`${g.id}#clip`).digest("hex").slice(0, 8), 16);
+  const c = candidatos[h % candidatos.length];
+  await mkdir("public/caras", { recursive: true });
+  rclone("copyto", `drive:caras/listos/${c.archivo}`, `public/caras/${c.archivo}`);
+  await writeFile("public/caras/elegida.json", JSON.stringify({ id: g.id, src: `caras/${c.archivo}`, duracion: c.duracion, texto: c.texto, numero: c.numero, archivo: c.archivo }) + "\n");
+  log(`${g.id}: apertura #${c.numero} "${c.texto}" (${c.archivo}, ${c.duracion} s)`);
+}
+
+const [paso, arg] = process.argv.slice(2);
+if (paso === "indexar") await indexar();
+else if (paso === "elegir") await elegir(arg);
+else if (paso === "probar") {
+  for (const t of ["Sabías esto", "esto casi nadie lo sabe", "Si tienes plata en este banco mira esto", "parte dos porque me la pidieron", "hola cómo estás"]) {
+    const r = reconocer(t); log(`"${t}" → ${r ? `#${r.numero} (${r.puntaje.toFixed(2)})` : "sin coincidencia"}`);
+  }
+} else { console.error("Uso: node pipeline/caras.mjs indexar | elegir <guion.json> | probar"); process.exitCode = 1; }

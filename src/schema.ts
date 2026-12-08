@@ -129,6 +129,9 @@ export const guionSchema = z.object({
   // Prueba del 6-dic: cierre que promete el siguiente video ("Sígueme: en el próximo, el dueño de X"). Es la marca X,
   // que tiene que ser el guion de la franja siguiente del calendario.
   promesa: z.string().min(2).max(40).optional(),
+  // E3 (estrategia.md): en los días "con cara" el Radar pone true y el render abre el video con un clip real de John
+  // (caras/indice.json, lo elige pipeline/caras.mjs). Sin clips disponibles, el video sale igual que siempre.
+  cara: z.boolean().optional(),
   escenas: z.array(escenaSchema).min(5).max(16), // John (videos de más de 1 min): 12-16 escenas
   caption: z.string().max(1800), // + crédito + hashtags debe quedar bajo 2.200 (Instagram)
   hashtags: z.array(z.string().regex(/^#\S+$/)).min(3).max(10),
@@ -152,4 +155,6 @@ export type Timing = {
 // Segundos que dura la tarjeta final de "sígueme" (estilo documental) al final del video
 export const COLA_TARJETA = 3;
 // perfil/usuario: foto (opcional) y @ del narrador para la tarjeta final de "sígueme" (estilo documental)
-export type VideoProps = { guion: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; perfil?: string | null; usuario?: string | null };
+// apertura: clip de John (2-4 s, en public/) que va antes del video; texto = la frase que dice, como subtítulo
+export type Apertura = { src: string; duracion: number; texto: string };
+export type VideoProps = { guion: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; perfil?: string | null; usuario?: string | null; apertura?: Apertura | null };
