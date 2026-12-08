@@ -4,7 +4,8 @@ Actualizada: 2026-12-07 (primera versión, escrita a mano). La reescribe complet
 
 ## Objetivo
 
-**100.000 seguidores sumando las cuatro redes, lo más rápido posible, solo orgánico** (pedido de John, 7-dic). Hito intermedio al 27-dic: 10.000 en Instagram, 10.000 en TikTok, 500 en Facebook y 500 en YouTube.
+**100.000 seguidores sumando todas las cuentas, a más tardar el 7 de febrero de 2027, solo orgánico** (John, 7-dic: "lo importante es que cumplas el objetivo en 2 meses"). Desde 2.650 (7-dic) son ~1.570 seguidores por día de promedio; hoy entran ~320. Hace falta multiplicar por 5: eso no sale de ajustes finos sino de más hits, más grandes, y de convertir mejor a quien ve un hit. Hito intermedio al 27-dic (puesto antes): 10.000 en Instagram, 10.000 en TikTok, 500 en Facebook y 500 en YouTube.
+- **Curva a cumplir (total de todas las cuentas):** 14-dic 6.000 · 21-dic 12.000 · 31-dic 25.000 · 15-ene 50.000 · 7-feb 100.000. Si vamos por debajo de la curva, la estrategia toma más riesgo: más volumen, más de lo que esté pegando, experimentos más cortos (3-4 días), siempre dentro de los Límites.
 - La métrica que manda es **seguidores nuevos por día**. Para juzgar un video: seguidores por cada 1.000 vistas; después, % del video visto y compartidos.
 - Instagram es hoy el motor (unos 2,5 seguidores por cada 1.000 vistas contra 1,7 de TikTok desde el 28-nov): lo que funcione allá pesa más.
 
