@@ -1,0 +1,249 @@
+{
+  "id": "2026-12-09-bancolombia-sura-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién fue dueño del banco que se volvió [[Bancolombia]]?",
+    "dato": "Tenía el 11 % de la banca",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Antes de Bancolombia: los Gilinski compraron el Banco de Colombia (fundado en 1875) en 1994 y con él llegaron al 11 % de la banca; en 1998 se fusionó con el Banco Industrial Colombiano (BIC) y nació Bancolombia, que cotiza en Nueva York como CIB porque la sigla BIC ya era de los bolígrafos",
+  "pregunta_principal": "¿Quién fue dueño del banco que se volvió Bancolombia?",
+  "respuesta": [
+    "Gilinski"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes de quién es Bancolombia. Pero nació de un banco con otro dueño. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Edificio Bancolombia - luces",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otro dueño"
+      ],
+      "titulo": "Tuvo [[otro dueño]]",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Hoy",
+            "texto": "Bancolombia",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "?",
+            "texto": "el dueño de antes",
+            "icono": "pregunta"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Era el Banco de Colombia, fundado en 1875.",
+      "imagenes": [
+        {
+          "busqueda": "Bancolombia headquarters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1875"
+      ],
+      "fecha": "1875",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Banco de Colombia]]",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Venía golpeado por una crisis.",
+      "imagenes": [
+        {
+          "busqueda": "stock exchange board",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "crisis"
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 1994 lo compró una familia que llegó al 11 % de la banca.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia - entorno",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "11 %"
+      ],
+      "fecha": "1994",
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "11%",
+          "etiqueta": "del mercado bancario (1994)",
+          "progreso": 0.11
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero en 1998 se fusionó con el Banco Industrial Colombiano. Así nació Bancolombia.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Bancolombia"
+      ],
+      "fecha": "1998",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Banco de Colombia"
+            },
+            {
+              "icono": "edificio",
+              "texto": "BIC"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Bancolombia"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] ¿Y esa familia? Los Gilinski, dueños de Nutresa.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gilinski"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Los [[Gilinski]]"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Por eso cotiza en Nueva York como CIB: BIC ya era de los bolígrafos.",
+      "imagenes": [
+        {
+          "busqueda": "Bolsa de Valores de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "CIB"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "BIC",
+            "texto": "ya tenía dueño",
+            "icono": "pregunta"
+          },
+          "despues": {
+            "valor": "CIB",
+            "texto": "al revés",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién fue dueño del banco que se volvió Bancolombia? Los Gilinski. La historia de Bancolombia empieza en 1875 con el Banco de Colombia (La República, 30 ene. 2025). Tras quedar al borde de la quiebra en una crisis, Jaime Gilinski lo compró en 1994 (Valora Analitik, 29 abr. 2025), una movida que le dio a su familia el control del 11 % del mercado bancario del país (La República, 24 jul. 2023).\n\nEl 4 de diciembre de 1997 se anunció la fusión del Banco de Colombia con el Banco Industrial Colombiano (BIC), de Medellín y respaldado por el Grupo Empresarial Antioqueño (Valora Analitik). De esa fusión, en 1998, nació el Bancolombia de hoy (La República, 30 ene. 2025). Los Gilinski, que vendieron parte de su participación al BIC (La República, 24 jul. 2023), controlan hoy Nutresa (La República, 2023).\n\nUn detalle: el banco quiso cotizar en Nueva York con la sigla BIC, pero ya la tenía la fabricante de bolígrafos Société Bic. Le dio la vuelta a las letras y quedó CIB (Valora Analitik, 29 abr. 2025).\n\nFuentes: La República (30 ene. 2025; 24 jul. 2023), Valora Analitik (29 abr. 2025).\n\nMándaselo a quien vio la parte 1.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Bancolombia",
+    "#Gilinski",
+    "#Bancos",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "La historia de Bancolombia empieza en 1875 con el Banco de Colombia; la fusión con el BIC en 1998 dio origen al Bancolombia de hoy",
+      "url": "https://www.larepublica.co/finanzas/bancolombia-cumple-150-anos-de-trayectoria-4049387"
+    },
+    {
+      "afirmacion": "El Banco de Colombia (1875) quedó cerca de la quiebra en una crisis; Jaime Gilinski lo compró en 1994; el 4 dic. 1997 se anunció la fusión con el BIC; cotiza como CIB porque Société Bic ya tenía la sigla BIC",
+      "url": "https://www.valoraanalitik.com/?p=461141"
+    },
+    {
+      "afirmacion": "En 1994 el Banco de Colombia pasó a manos de los Gilinski, con el 11 % del mercado bancario; en 1998 vendieron parte de su participación al BIC, del Sindicato Antioqueño",
+      "url": "https://www.larepublica.co/empresas/este-es-el-emporio-de-casi-100-anos-que-ha-venido-construyendo-la-familia-gilinski-3663071"
+    },
+    {
+      "afirmacion": "El grupo Gilinski tomó el control de Nutresa (2023)",
+      "url": "https://www.larepublica.co/finanzas/luego-de-800-dias-desde-su-primera-opa-grupo-gilinski-tendra-el-control-de-nutresa-3795055"
+    }
+  ]
+}
