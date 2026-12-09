@@ -11,7 +11,7 @@
  * nunca el guion ni el video de otro.
  *
  * Límites de Instagram: máximo 30 hashtags distintos por semana; las vistas de videos ajenos no salen por la API
- * (se ordena por likes + 3 × comentarios).
+ * (se ordena por likes: los comentarios no sirven, porque muchos piden "comenta X" para mandar un enlace).
  */
 import { execFileSync } from "node:child_process";
 
@@ -19,7 +19,7 @@ const G = "https://graph.facebook.com/v24.0";
 const IG_ID = "17841400545777008";
 const TOKEN = process.env.META_TOKEN || "";
 const DIAS = Number(process.env.DIAS || 60);
-const MAX = Number(process.env.MAX || 40);
+const MAX = Number(process.env.MAX || 60);
 // 9-dic: la búsqueda por hashtag pide "Instagram Public Content Access" (revisión de Meta); mientras no esté aprobada,
 // solo se usan las cuentas. Para probarla: input hashtags del workflow.
 const HASHTAGS = (process.env.HASHTAGS || "")
@@ -43,7 +43,7 @@ function sumar(m, fuente) {
   const likes = m.like_count ?? 0, comentarios = m.comments_count ?? 0;
   vistos.set(m.permalink, {
     fuente, fecha: (m.timestamp || "").slice(0, 10), likes, comentarios,
-    tipo: m.media_product_type || m.media_type || "", texto: limpio(m.caption), url: m.permalink, puntaje: likes + 3 * comentarios,
+    tipo: m.media_product_type || m.media_type || "", texto: limpio(m.caption), url: m.permalink, puntaje: likes,
   });
 }
 
@@ -80,5 +80,5 @@ for (const c of cuentas) {
 }
 
 const lista = [...vistos.values()].sort((a, b) => b.puntaje - a.puntaje).slice(0, MAX);
-console.log(`== ${vistos.size} publicaciones del nicho; las ${lista.length} con más likes y comentarios:`);
+console.log(`== ${vistos.size} publicaciones del nicho; las ${lista.length} con más likes:`);
 for (const { puntaje, ...x } of lista) console.log(`NICHO ${JSON.stringify(x)}`);
