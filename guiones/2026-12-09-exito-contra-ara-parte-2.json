@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-09-exito-contra-ara-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué otra cadena tiene el dueño de [[Ara]]?",
+    "dato": "Abrió en 2017",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "El dueño de Ara, la portuguesa Jerónimo Martins, tiene otra cadena en Colombia: Bodega del Canasto, formato inspirado en el cash and carry que abrió en 2017 en Cúcuta para atender a los venezolanos que cruzaban la frontera; a fines de 2025 eran 70 de las 1.653 tiendas del grupo",
+  "pregunta_principal": "¿Qué otra cadena tiene el dueño de Ara?",
+  "respuesta": [
+    "Bodega del Canasto"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Ara casi alcanza al Éxito. Pero su dueño tiene otra cadena aquí. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otra cadena"
+      ],
+      "titulo": "La otra cadena de [[Ara]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara es de la portuguesa Jerónimo Martins. Llegó en 2013.",
+      "imagenes": [
+        {
+          "busqueda": "View of Lisbon Tejo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2013"
+      ],
+      "fecha": "2013",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2013",
+          "etiqueta": "primera tienda Ara en Colombia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2017, el grupo probó otra cosa en Cúcuta.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Cúcuta"
+      ],
+      "fecha": "2017",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2017",
+          "etiqueta": "el grupo prueba otro formato en Cúcuta",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] Muchos venezolanos cruzaban la frontera buscando comida barata.",
+      "imagenes": [
+        {
+          "busqueda": "Caracas skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "supermarket shelves discount",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "frontera"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Para ellos abrió una bodega distinta, estilo mayorista y con precios muy bajos.",
+      "imagenes": [
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "precios muy bajos"
+      ],
+      "segun": "según Jerónimo Martins"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Se llama Bodega del Canasto.",
+      "imagenes": [
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Bodega del Canasto"
+      ],
+      "titulo": "Bodega del Canasto"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Al cierre de 2025 ya eran 70, dentro de las 1.653 tiendas del grupo en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "70"
+      ],
+      "segun": "según Jerónimo Martins",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1.583",
+            "texto": "tiendas Ara",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "70",
+            "texto": "Bodega del Canasto",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Qué otra cadena tiene el dueño de Ara? Tiendas Ara es de la portuguesa Jerónimo Martins, que abrió sus primeras tres tiendas en Colombia en marzo de 2013 (Jerónimo Martins).\n\nEn 2017 el grupo abrió en Cúcuta su primera Bodega del Canasto, un formato inspirado en el cash and carry, con foco en eficiencia y precios muy bajos, pensado al comienzo para los venezolanos que cruzaban la frontera en busca de comida básica barata (ESM Magazine, 15 mar. 2017; Jerónimo Martins).\n\nAl cierre de 2025 el grupo tenía 1.653 tiendas en Colombia, 70 de ellas Bodegas del Canasto. Ese año Ara vendió 3.228 millones de euros (+17,4 % en pesos) y abrió 225 tiendas, entre ellas las que operaba Colsubsidio (Informe anual 2025 de Jerónimo Martins; Valora Analitik, 19 mar. 2026).\n\nFuentes: Jerónimo Martins, Informe anual 2025; Jerónimo Martins, \"Ara: ten years of spreading wings\"; ESM Magazine (15 mar. 2017); Valora Analitik (19 mar. 2026).",
+  "hashtags": [
+    "#TiendasAra",
+    "#BodegaDelCanasto",
+    "#JeronimoMartins",
+    "#Supermercados",
+    "#Cucuta"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ara 2025: 1.653 tiendas al cierre, incluidas 70 Bodegas del Canasto; 225 aperturas (incluidas las tiendas que operaba Colsubsidio); ventas de 3.228 millones de euros, +17,4 % en moneda local",
+      "url": "https://reports.jeronimomartins.com/annual-report/2025/management-report/performance-of-the-business-areas/food-distribution/ara.html"
+    },
+    {
+      "afirmacion": "Primeras tiendas Ara el 13 de marzo de 2013; Bodega del Canasto abrió en 2017, formato inspirado en el cash and carry con foco en eficiencia y precios muy bajos, para atender a venezolanos que cruzaban la frontera en busca de comida básica a bajo precio",
+      "url": "https://feed.jeronimomartins.com/business/our-business/ara-ten-years-of-spreading-wings"
+    },
+    {
+      "afirmacion": "Jerónimo Martins abrió en Cúcuta, en la frontera con Venezuela, su primera tienda cash & carry en Colombia, Bodega del Canasto, cuatro años después de llegar al país (15 mar. 2017)",
+      "url": "https://www.esmmagazine.com/retail/jeronimo-martins-opens-first-cash-carry-colombia-40359"
+    },
+    {
+      "afirmacion": "Ventas de Ara 2025 +17,4 %, 1.653 tiendas, 225 nuevos locales incluidos los de Colsubsidio",
+      "url": "https://www.valoraanalitik.com/?p=565018"
+    }
+  ]
+}
