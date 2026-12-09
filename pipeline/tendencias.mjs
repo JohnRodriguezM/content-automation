@@ -4,7 +4,7 @@
  * Las lee el Radar: solo le sirven las que se pueden conectar con una marca o empresa que la gente usa en Colombia.
  */
 const URLS = ["https://trends.google.com/trending/rss?geo=CO", "https://trends.google.com/trends/trendingsearches/daily/rss?geo=CO"];
-const quitar = (s = "") => s.replace(/<!\[CDATA\[|\]\]>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim();
+const quitar = (s = "") => s.replace(/<!\[CDATA\[|\]\]>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").trim();
 const tag = (xml, t) => [...xml.matchAll(new RegExp(`<${t}>([\\s\\S]*?)</${t}>`, "g"))].map((m) => quitar(m[1]));
 
 let xml = "";
