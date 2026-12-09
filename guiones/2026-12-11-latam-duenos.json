@@ -1,0 +1,255 @@
+{
+  "id": "2026-12-11-latam-duenos",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[LATAM]]?",
+    "dato": "No es una aerolínea",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "LATAM llegó a Colombia en 2010 al comprar Aires (2.ª aerolínea, 22 %) por US$32,5 millones; tuvo 27,7 % del mercado nacional en el 1S-2025; tras el Capítulo 11 (2020-2022) la familia Cueto quedó con cerca del 5 %, Delta y Qatar con 10 % cada una, Sixth Street 13,83 % y las AFP chilenas 20,52 % (feb. 2026), el mayor bloque",
+  "pregunta_principal": "¿Tú vuelas LATAM o Avianca?",
+  "promesa": "JetSMART contra Wingo",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Uno de cada cuatro pasajeros nacionales vuela en LATAM. Pero su mayor dueño no es una aerolínea. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "busqueda": "Aviones de Avianca y LATAM (Colombia)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "uno de cada cuatro"
+      ],
+      "titulo": "¿Quién manda en [[LATAM]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó en 2010, cuando LAN compró a Aires.",
+      "imagenes": [
+        {
+          "busqueda": "AIRES-737-700",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "AIRES Colombia Boeing 737-700 PAOC",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Aires"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$32,5 M",
+          "etiqueta": "pagó LAN por Aires",
+          "icono": "dinero"
+        }
+      ],
+      "fecha": "2010"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Era la segunda aerolínea del país.",
+      "imagenes": [
+        {
+          "busqueda": "AIRES Colombia Boeing 737-700 PAOC",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "22 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "22 %",
+          "etiqueta": "del mercado nacional tenía Aires",
+          "progreso": 0.22,
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[sighs] En 2020 se acogió a la ley de quiebras de Estados Unidos.",
+      "imagenes": [
+        {
+          "busqueda": "empty airport terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2020"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "2020: [[Capítulo 11]]",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "2020"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La familia chilena Cueto quedó con un 5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Cueto",
+            "texto": "familia Cueto",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "5 %",
+            "texto": "de las acciones",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "fecha": "2022"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Delta y Qatar tienen un 10 % cada una.",
+      "imagenes": [
+        {
+          "busqueda": "A320 NEO LATAM SBPA (36886103586)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 %"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Delta · 10 %"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Qatar Airways · 10 %"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Sixth Street · 13,8 %"
+            }
+          ]
+        }
+      ],
+      "segun": "según La Tercera"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] El bloque más grande: los fondos de pensiones de Chile, con más del 20 %.",
+      "imagenes": [
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Aviones de Avianca y LATAM (Colombia)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "fondos de pensiones"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "etiqueta": "AFP chilenas · 20,5 %"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, JetSMART contra Wingo.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de LATAM? En Colombia, LATAM tenía el 27,7 % del mercado doméstico en el primer semestre de 2025 (El Colombiano). Llegó al país en 2010, cuando LAN firmó la compra del 98,94 % de Aires, entonces la segunda aerolínea doméstica con cerca del 22 % del mercado, por US$32,5 millones (Cooperativa, 28 oct. 2010).\n\nEn mayo de 2020 LATAM se acogió al Capítulo 11 en Estados Unidos y salió en 2022 (Wikipedia). Tras la reestructuración, la familia Cueto quedó con algo más del 5 %; Delta y Qatar Airways tienen 10 % cada una; Sixth Street, 13,83 %, y las AFP chilenas, en conjunto, 20,52 % a febrero de 2026 (La Tercera, 15 mar. 2026). Diario Financiero reportaba en noviembre de 2025 que las AFP tenían 18,6 % y Sixth Street 16,5 %.\n\nFuentes: La Tercera (15 mar. 2026), Diario Financiero (21 nov. 2025), Cooperativa (28 oct. 2010), El Colombiano (27 ago. 2025), Wikipedia (LATAM Airlines Group).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#LATAM",
+    "#Aerolineas",
+    "#Vuelos",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cueto algo más del 5 %, Delta 10 %, Qatar 10 %, AFP 20,52 % (feb. 2026), Sixth Street 13,83 %",
+      "url": "https://www.latercera.com/pulso/noticia/la-renovacion-del-directorio-de-latam-que-viene-las-afp-definen-candidatos-y-los-cueto-van-a-la-reeleccion/"
+    },
+    {
+      "afirmacion": "Cueto 5 % tras el Capítulo 11; AFP 18,6 % (oct. 2025); Sixth Street 16,5 %",
+      "url": "https://www.df.cl/senal-df/el-deal/enrique-cueto-latam-esta-en-su-mejor-momento"
+    },
+    {
+      "afirmacion": "LAN compra 98,94 % de Aires por US$32,5 millones (oct. 2010); Aires segunda operadora doméstica con cerca de 22 %",
+      "url": "https://cooperativa.cl/noticias/economia/empresas/lan/lan-comprara-aerolinea-colombiana-por-32-5-millones-de-dola/2010-10-28/091145.html"
+    },
+    {
+      "afirmacion": "LATAM 27,7 % del mercado doméstico colombiano en el primer semestre de 2025",
+      "url": "https://www.elcolombiano.com/negocios/jetsmart-mueve-mercado-aerolineas-y-vuelos-en-colombia-ND28810793"
+    },
+    {
+      "afirmacion": "Capítulo 11 en EE. UU. el 26 de mayo de 2020; salió en 2022",
+      "url": "https://en.wikipedia.org/wiki/LATAM_Airlines_Group"
+    }
+  ],
+  "respuesta": [
+    "fondos de pensiones"
+  ]
+}

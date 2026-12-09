@@ -1,0 +1,234 @@
+{
+  "id": "2026-12-11-millonarios-amber-capital",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Millonarios]]?",
+    "dato": "Oferta: hasta US$80 millones",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Millonarios: en 2026 hubo una oferta de US$70-80 millones por el 86 % de Azul & Blanco; Kapital Football Group se retiró en octubre; en febrero la Supersociedades multó con $40 millones al francés Joseph Oughourlian por no revelar a tiempo que controla el club; su fondo Amber Capital fundó en 2005 Amber Capital, que compró 20 % en 2011 y 85,48 % en 2015",
+  "pregunta_principal": "¿Tú venderías a Millonarios?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Este año ofrecieron hasta 80 millones de dólares por Millonarios. Y quien decide no es colombiano. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "busqueda": "Estadio El Campín Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "80 millones"
+      ],
+      "titulo": "US$80 millones por [[Millonarios]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La oferta era por el 86 % del club.",
+      "imagenes": [
+        {
+          "busqueda": "Estadio El Campín Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "86 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "86 %",
+          "etiqueta": "de las acciones, en la oferta",
+          "progreso": 0.86,
+          "icono": "documentos"
+        }
+      ],
+      "segun": "según Valora Analitik",
+      "fecha": "JUL. 2026"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En octubre, un grupo interesado se retiró.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se retiró"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La venta se [[cayó]]",
+          "icono": "grafica_baja"
+        }
+      ],
+      "fecha": "OCT. 2026"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En febrero, la Supersociedades multó a un francés con 40 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Portafolio",
+          "fecha": "21 feb. 2026",
+          "titular": "Supersociedades multó a Joseph Oughourlian por no decir oportunamente que controla Azul & Blanco Millonarios FC",
+          "resaltar": "controla"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "No avisó a tiempo que controla el club.",
+      "imagenes": [
+        {
+          "busqueda": "Estadio El Campín Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "controla"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$40 M",
+          "etiqueta": "multa de la Supersociedades",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Es Joseph Oughourlian. Desde 2015, su fondo tiene más del 85 %.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "85 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "20 %",
+            "texto": "2011",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "85,48 %",
+            "texto": "2015",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "fecha": "2015"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Ese fondo se llama Amber Capital, y lo fundó él mismo.",
+      "imagenes": [
+        {
+          "busqueda": "Estadio El Campín Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Amber Capital"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Millonarios es de [[Amber Capital]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú lo venderías o no?",
+      "imagenes": [
+        {
+          "busqueda": "Estadio El Campín Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Millonarios? En julio de 2026, Gustavo Serpa, presidente de la junta y representante de Amber Capital, confirmó una oferta formal de entre US$70 y 80 millones por el 86 % de Azul & Blanco S.A., aunque negó que la venta estuviera cerrada (Valora Analitik, 2 jul. 2026). En octubre, Kapital Football Group se retiró de la negociación (Noticias RCN, 27 oct. 2026).\n\nEn febrero, la Superintendencia de Sociedades multó con $40 millones al francés Joseph Oughourlian por no revelar a tiempo que controla Azul & Blanco Millonarios FC, a través de Blas de Lezo Inversiones (Portafolio, 21 feb. 2026).\n\nSegún Gol Caracol, Amber Capital, el fondo que Oughourlian fundó en 2005, compró el 20 % del club en 2011 y el 85,48 % en 2015.\n\nFuentes: Valora Analitik (2 jul. 2026), Noticias RCN (27 oct. 2026), Portafolio (21 feb. 2026), Gol Caracol (20 sep. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Millonarios",
+    "#FutbolColombiano",
+    "#Bogota",
+    "#Negocios"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Oferta de US$70-80 millones por el 86 % de Azul & Blanco; Amber Capital tiene la mayoría; Serpa niega venta cerrada",
+      "url": "https://www.valoraanalitik.com/?p=594137"
+    },
+    {
+      "afirmacion": "Kapital Football Group se retiró de la compra de Millonarios (oct. 2026)",
+      "url": "https://www.noticiasrcn.com/deportes/kapital-football-group-se-retira-compra-millonarios-1075672"
+    },
+    {
+      "afirmacion": "Supersociedades multó con $40 millones a Joseph Oughourlian por no revelar a tiempo su control sobre Azul & Blanco Millonarios FC; titular",
+      "url": "https://www.portafolio.co/negocios/empresas/supersociedades-multo-a-joseph-oughourlian-por-no-decir-oportunamente-que-controla-azul-blanco-millonarios-fc-488774"
+    },
+    {
+      "afirmacion": "Amber Capital, fundado en 2005 por Joseph Oughourlian, compró 20 % en 2011 y 85,48 % en 2015",
+      "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/quien-es-el-dueno-de-millonarios-so35"
+    }
+  ],
+  "respuesta": [
+    "Amber Capital"
+  ]
+}

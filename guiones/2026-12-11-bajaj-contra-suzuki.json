@@ -1,0 +1,283 @@
+{
+  "id": "2026-12-11-bajaj-contra-suzuki",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "Bajaj contra [[Suzuki]]",
+    "dato": "¿Quién va ganando?",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Guerra de las motos 2026: Colombia pasó el millón de motos nuevas hasta septiembre (899.078 a agosto + 127.098 en septiembre, ANDI-Fenalco); Suzuki ganó septiembre por 71 motos, Bajaj volvió a ganar octubre (15,6 %) y lidera el año a agosto con 17,25 % contra 15,39 % de Suzuki; la moto más vendida es la AKT NKD 125",
+  "pregunta_principal": "¿Tu moto es Bajaj o Suzuki?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Colombia ya pasó el millón de motos nuevas este año. Dos marcas pelean el primer puesto. ¿Cuál va ganando?",
+      "imagenes": [
+        {
+          "busqueda": "Bajaj Boxer BM 150 X",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Suzuki GN125 red 01",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "millón"
+      ],
+      "titulo": "+1 millón de [[motos]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Bajaj, de India, y Suzuki, de Japón, van casi empatadas.",
+      "imagenes": [
+        {
+          "busqueda": "Moto Bajaj",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Suzuki GN 125 Seite",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "empatadas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Bajaj · India"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Suzuki · Japón"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En septiembre ganó Suzuki, por apenas 71 motos.",
+      "imagenes": [
+        {
+          "busqueda": "Suzuki GN125 red 02",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "71 motos"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "19.996",
+            "texto": "Bajaj · septiembre",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "20.067",
+            "texto": "Suzuki · septiembre",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "segun": "según la ANDI y Fenalco",
+      "fecha": "SEPT. 2026"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En octubre, Bajaj recuperó el primer lugar.",
+      "imagenes": [
+        {
+          "busqueda": "Bajaj-ct-110-2019",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "octubre"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "15,6 %",
+          "etiqueta": "Bajaj en octubre",
+          "progreso": 0.156,
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "OCT. 2026"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Detrás vienen pegadas AKT, Honda y Yamaha.",
+      "imagenes": [
+        {
+          "busqueda": "Taller akt motos 1 mayo Btá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pegadas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "grafica_baja",
+              "texto": "AKT · 14,4 %"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Honda · 14,3 %"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Yamaha · 12,8 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo curioso: la moto más vendida es la NKD de AKT, colombiana.",
+      "imagenes": [
+        {
+          "busqueda": "Moto AKT 125",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "NKD"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7.830",
+          "etiqueta": "AKT NKD vendidas en septiembre",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] En el año, hasta agosto, Bajaj manda con 17 %. Suzuki, 15 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bajaj Boxer S",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Suzuki GN 125 DSCF0735",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "17 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Motos · ene-ago 2026",
+          "items": [
+            {
+              "texto": "Bajaj",
+              "valor": 17.25,
+              "etiqueta": "17,25 %"
+            },
+            {
+              "texto": "Suzuki",
+              "valor": 15.39,
+              "etiqueta": "15,39 %"
+            },
+            {
+              "texto": "AKT",
+              "valor": 14.44,
+              "etiqueta": "14,44 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu moto es Bajaj o Suzuki?",
+      "imagenes": [
+        {
+          "busqueda": "Bajaj Boxer BM 150 X",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién va ganando la guerra de las motos en Colombia? De enero a agosto de 2026 se matricularon 899.078 motos nuevas, 28,94 % más que en 2025; Bajaj lideró con 155.091 (17,25 %), seguida de Suzuki con 138.391 (15,39 %), AKT con 129.846 (14,44 %), Honda (14,33 %) y Yamaha (12,84 %), según la Cámara de la Industria de Motocicletas de la ANDI y Fenalco (LA FM, 4 sep. 2026).\n\nEn septiembre se matricularon 127.098 motos: Suzuki ganó el mes con 20.067 unidades (15,8 %) contra 19.996 de Bajaj (15,7 %), según el boletín de la ANDI y Fenalco; con eso el año pasó el millón. En octubre Bajaj volvió al primer lugar con 15,6 % (Noticias RCN, 3 nov. 2026).\n\nEl modelo más vendido no es de ninguna de las dos: la AKT NKD 125 vendió 7.830 unidades en septiembre (Portafolio, 2 oct. 2026) y volvió a encabezar en octubre. AKT es una marca de capital 100 % colombiano (La República).\n\nFuentes: LA FM (4 sep. 2026), ANDI y Fenalco (boletín sep. 2026), Portafolio (2 oct. 2026), Noticias RCN (3 nov. 2026), La República (18 nov. 2024).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Motos",
+    "#Bajaj",
+    "#Suzuki",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ene-ago 2026: 899.078 motos (+28,94 %); Bajaj 155.091 (17,25 %), Suzuki 138.391 (15,39 %), AKT 129.846 (14,44 %), Honda 14,33 %, Yamaha 12,84 %",
+      "url": "https://www.lafm.com.co/economia/estas-son-las-motos-mas-vendidas-en-colombia-en-2026-inesperada-marca-lidera-el-mercado-409932"
+    },
+    {
+      "afirmacion": "Septiembre 2026: 127.098 motos; Suzuki 20.067 (15,8 %), Bajaj 19.996 (15,7 %), AKT 18.323, Honda 18.127, Yamaha 17.695; AKT AK125NKD 7.830 unidades, modelo más vendido",
+      "url": "https://www.andi.com.co/Uploads/09%20BOLETIN%20INDUSTRIA%20MOTOCICLETAS_ANDI_Fenalco_Sept2026_v2.pdf"
+    },
+    {
+      "afirmacion": "Suzuki quedó de primera en septiembre; AKT NKD 125 fue el modelo más vendido con 7.830",
+      "url": "https://www.portafolio.co/negocios/vehiculo/estas-fueron-las-motos-mas-vendidas-en-colombia-durante-septiembre-suzuki-quedo-de-primera-y-honda-se-acerca-503750"
+    },
+    {
+      "afirmacion": "Octubre 2026: 123.214 motos; Bajaj encabezó con 15,6 %; AKT AK125NKD fue el modelo más vendido (5.966)",
+      "url": "https://www.noticiasrcn.com/economia/las-10-motos-mas-vendidas-en-colombia-en-octubre-de-2026-1078242"
+    },
+    {
+      "afirmacion": "AKT es de capital 100 % colombiano",
+      "url": "https://www.larepublica.co/empresas/ricardo-molina-gerente-general-de-akt-motos-hablo-sobre-la-importancia-de-la-marca-en-colombia-3999893"
+    }
+  ],
+  "respuesta": [
+    "17 %"
+  ]
+}

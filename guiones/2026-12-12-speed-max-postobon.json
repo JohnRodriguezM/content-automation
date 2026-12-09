@@ -1,0 +1,249 @@
+{
+  "id": "2026-12-12-speed-max-postobon",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Speed Max]]?",
+    "dato": "Le gana a Red Bull",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Speed Max es el energizante líder en Colombia: según Nielsen (2023) su fabricante tenía 55 % del volumen y 51 % del valor, Quala (Vive 100) 35,4 % y Red Bull 11,3 %; el mercado pasó de 73 a 157,6 millones de litros entre 2017 y 2022 (Euromonitor); lo hace Postobón, de la Organización Ardila Lülle",
+  "pregunta_principal": "¿Tú eres de Speed Max o de Vive 100?",
+  "promesa": "Qbano",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El energizante más vendido de Colombia no es Red Bull. ¿Sabes quién lo hace?",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Red Bull"
+      ],
+      "titulo": "Le gana a [[Red Bull]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llama Speed Max. Según Nielsen, en 2023 su fabricante tenía el 55 % del volumen.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "55 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "55 %",
+          "etiqueta": "del volumen de energizantes, 2023",
+          "progreso": 0.55,
+          "icono": "grafica_baja"
+        }
+      ],
+      "segun": "según Nielsen",
+      "fecha": "2023"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Red Bull tenía apenas el 11 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá street",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "11 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "11,3 %",
+            "texto": "Red Bull",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "55 %",
+            "texto": "Speed Max",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] El segundo es Vive 100, de Quala.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Vive 100"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "35,4 %",
+          "etiqueta": "Quala (Vive 100)",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El mercado se duplicó en cinco años, hasta 158 millones de litros.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "158 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "73 M",
+            "texto": "litros en 2017",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "157,6 M",
+            "texto": "litros en 2022",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "segun": "según Euromonitor",
+      "fecha": "2022"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo curioso: quien lo hace también te vende gaseosas y el té Hatsu.",
+      "imagenes": [
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Hatsu"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "bombilla",
+              "texto": "Speed Max"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Gaseosas"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Té Hatsu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es Postobón, de la Organización Ardila Lülle.",
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Postobón Cúcuta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Postobón"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Speed Max es de [[Postobón]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el dueño de Qbano.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Speed Max? Según datos de Nielsen citados por La República, en 2023 Postobón, con SpeedMax, tenía el 55 % del volumen y el 51 % del valor del mercado de bebidas energizantes en Colombia; Quala, dueña de Vive 100, tenía 35,4 % y Red Bull 11,3 %. El mercado pasó de unos 73 millones de litros en 2017 a 157,6 millones en 2022, según Euromonitor (La República, 28 mar. 2023).\n\nEn 2024, El Colombiano ubicaba en ese orden a los líderes: Postobón (SpeedMax), Quala (Vive100) y Red Bull (El Colombiano, 13 feb. 2024). Postobón, de la Organización Ardila Lülle, también es dueña del té Hatsu (La República).\n\nFuentes: La República (28 mar. 2023), El Colombiano (13 feb. 2024), La República (3 sep. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#SpeedMax",
+    "#Postobon",
+    "#Energizantes",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Nielsen: Postobón (SpeedMax) 55 % del volumen y 51 % del valor; Quala 35,4 %; Red Bull 11,3 %; Euromonitor: 73 millones de litros (2017) a 157,6 millones (2022)",
+      "url": "https://www.larepublica.co/empresas/quienes-lideran-en-las-bebidas-energizantes-3578134"
+    },
+    {
+      "afirmacion": "Líderes en orden: Postobón (SpeedMax), Quala (Vive100) y Red Bull",
+      "url": "https://www.elcolombiano.com/negocios/fusion-nueva-bebida-energizante-de-bavaria-en-colombia-inicia-ventas-en-medellin-EE23728158"
+    },
+    {
+      "afirmacion": "Hatsu es una marca de Postobón",
+      "url": "https://www.larepublica.co/empresas/hatsu-segunda-marca-de-postobon-que-fue-certificada-en-neutralidad-de-materiales-3943497"
+    }
+  ],
+  "respuesta": [
+    "Postobón"
+  ]
+}

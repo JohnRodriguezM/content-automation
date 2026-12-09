@@ -1,0 +1,233 @@
+{
+  "id": "2026-12-11-inter-rapidisimo-chaparro",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Inter Rapidísimo]]?",
+    "dato": "Empezó en bicicleta",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Inter Rapidísimo nació en Villavicencio hace más de 38 años: su fundador, Norman Chaparro, juntó $20.000 y compró una bicicleta usada (Luz Marina) para hacer mandados; desde 2009 llega a todos los municipios; mueve 40-50 millones de envíos por semestre, más de 8.000 mensajeros e ingresos de unos $1,5 billones; sigue en la familia",
+  "pregunta_principal": "¿Tú envías por Inter Rapidísimo o por Servientrega?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Inter Rapidísimo mueve más de 40 millones de envíos por semestre. Y empezó con una bicicleta usada. ¿Sabes de quién?",
+      "imagenes": [
+        {
+          "busqueda": "parcel delivery boxes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "bicicleta"
+      ],
+      "titulo": "De una [[bicicleta]] a 40 millones"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su fundador la compró de segunda y la llamó Luz Marina.",
+      "imagenes": [
+        {
+          "busqueda": "Old bicycle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Luz Marina"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La bicicleta [[Luz Marina]]",
+          "icono": "bombilla"
+        }
+      ],
+      "segun": "según Noticias RCN"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hacía mandados en Villavicencio, hace más de 38 años.",
+      "imagenes": [
+        {
+          "busqueda": "CENTRO DE VILLAVICENCIO",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Monumento a Las Arpas",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Villavicencio"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Todo empezó con [[mandados]]",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Luego se regó por los Llanos y el país.",
+      "imagenes": [
+        {
+          "busqueda": "Paisaje desde una montaña en Villavicencio meta Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "todo el país"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá"
+            },
+            {
+              "lugar": "medellin",
+              "etiqueta": "Medellín"
+            },
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla"
+            }
+          ],
+          "ruta": true
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Desde 2009 llega a todos los municipios.",
+      "imagenes": [
+        {
+          "busqueda": "parcel delivery boxes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2009"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100 %",
+          "etiqueta": "de los municipios, desde 2009",
+          "progreso": 1,
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "2009"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Hoy tiene más de 8.000 mensajeros y factura unos 1,5 billones.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,5 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1,5 bill.",
+          "etiqueta": "ingresos operacionales",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según Portafolio",
+      "fecha": "2026"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es de la familia de su fundador, aquel mensajero: Norman Chaparro.",
+      "imagenes": [
+        {
+          "busqueda": "CENTRO DE VILLAVICENCIO",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Norman Chaparro"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es de la familia [[Chaparro]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú envías por Inter o por Servientrega?",
+      "imagenes": [
+        {
+          "busqueda": "parcel delivery boxes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Inter Rapidísimo? Nació en Villavicencio hace más de 35 años con mandados en una bicicleta de segunda; primero se extendió por los Llanos Orientales y luego por todo el país, y según la empresa llegó al último municipio de Colombia en 2009 (Valora Analitik).\n\nSu fundador, Norman Chaparro, reunió $20.000 con su liquidación y un préstamo de una hermana, le compró una bicicleta a un señor llamado Pastor y la bautizó Luz Marina (Noticias RCN, 9 ago. 2026).\n\nHoy mueve entre 40 y 50 millones de envíos por semestre, tiene más de 8.000 mensajeros e ingresos operacionales de unos $1,5 billones; la empresa familiar pasó a manos de dos hermanos de la familia Chaparro, según Isaac Chaparro, su CMO (Portafolio, 6 oct. 2026).\n\nFuentes: Valora Analitik (1 oct. 2023), Noticias RCN (9 ago. 2026), Portafolio (6 oct. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#InterRapidisimo",
+    "#Envios",
+    "#Emprendimiento",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Fundada por Norman Chaparro en Villavicencio, con mandados en bicicleta de segunda; se expandió por los Llanos y luego al país; llegó al último municipio en 2009; líder del sector",
+      "url": "https://www.valoraanalitik.com/?p=320748"
+    },
+    {
+      "afirmacion": "Norman Chaparro juntó $20.000 y compró una bicicleta que llamó Luz Marina",
+      "url": "https://www.noticiasrcn.com/colombia/la-historia-de-norman-chaparro-fundador-de-inter-rapidisimo-1048356"
+    },
+    {
+      "afirmacion": "40-50 millones de envíos por semestre, ingresos de unos $1,5 billones, más de 8.000 mensajeros, cobertura total desde 2009, más de 38 años; relevo en dos hermanos de la empresa familiar",
+      "url": "https://www.portafolio.co/negocios/empresas/cualquier-persona-puede-ser-mensajero-la-app-con-la-que-inter-rapidisimo-pondra-a-los-viajeros-a-llevar-paquetes-503962"
+    }
+  ],
+  "respuesta": [
+    "Norman Chaparro"
+  ]
+}

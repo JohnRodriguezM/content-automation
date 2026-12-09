@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-11-jetsmart-contra-wingo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "JetSMART contra [[Wingo]]",
+    "dato": "¿Cuál vuela más?",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "JetSMART contra Wingo: Wingo (de Copa) llevó 1,3 millones de pasajeros nacionales en el 1S-2026 (+21 %); JetSMART, con dos años de operación doméstica, es el tercer operador y bajó tarifas 15-20 %; en ene-oct 2026 las dos crecieron en promedio 19,8 % (Aerocivil); en el 1S-2025 JetSMART tenía 12,5 % del mercado nacional y Wingo 7,5 %",
+  "pregunta_principal": "¿Tú vuelas JetSMART o Wingo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] JetSMART y Wingo se pelean tu tiquete barato. Una ya le saca ventaja a la otra. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "CC-AWJ JetSMART A320neo golden 24.04.2022",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Wingo Boeing 737-800",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tiquete barato"
+      ],
+      "titulo": "La guerra del [[tiquete barato]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Wingo es de la panameña Copa.",
+      "imagenes": [
+        {
+          "busqueda": "Wingo Boeing 737-800",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Copa Airlines Colombia Boeing 737-700 HP-1371CMP (6156496950)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Copa"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Wingo es de [[Copa]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En el primer semestre llevó 1,3 millones de pasajeros nacionales.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,3 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1,3 M",
+          "etiqueta": "pasajeros nacionales de Wingo, 1S-2026",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "1S-2026"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] JetSMART apenas lleva dos años volando dentro del país.",
+      "imagenes": [
+        {
+          "busqueda": "JetSmart Airbus A320-232(WL) CC-AWC at Santiago Airport.",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos años"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2 años",
+          "etiqueta": "de vuelos nacionales",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Según su CEO, las tarifas bajaron hasta 20 % en sus rutas.",
+      "imagenes": [
+        {
+          "busqueda": "José María Córdova International Airport",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "20 %"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "El Colombiano",
+          "fecha": "11 ago. 2026",
+          "titular": "“Ya tenemos 20% del mercado doméstico en el José María Córdova”, CEO de JetSmart",
+          "resaltar": "20% del mercado"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Este año, las dos crecieron casi 20 % en promedio.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Wingo Boeing 737-800",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "20 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "19,8 %",
+          "etiqueta": "crecimiento promedio, ene-oct 2026",
+          "icono": "grafica_baja"
+        }
+      ],
+      "segun": "según la Aerocivil"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Pero en el mercado nacional, JetSMART ya tenía el 12,5 %. Wingo, el 7,5 %.",
+      "imagenes": [
+        {
+          "busqueda": "CC-AWJ JetSMART A320neo golden 24.04.2022",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12,5 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Mercado nacional · 1S-2025",
+          "items": [
+            {
+              "texto": "JetSMART",
+              "valor": 12.5,
+              "etiqueta": "12,5 %"
+            },
+            {
+              "texto": "Wingo",
+              "valor": 7.5,
+              "etiqueta": "7,5 %"
+            }
+          ]
+        }
+      ],
+      "segun": "según El Colombiano",
+      "fecha": "1S-2025"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú vuelas JetSMART o Wingo?",
+      "imagenes": [
+        {
+          "busqueda": "José María Córdova International Airport",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "JetSMART contra Wingo: ¿cuál vuela más en Colombia? En el primer semestre de 2025, JetSMART pasó del 1,3 % al 12,5 % del mercado doméstico en un año, mientras Wingo subió del 6,2 % al 7,5 % (El Colombiano, 27 ago. 2025). En agosto de 2026, JetSMART se describía como el tercer operador doméstico del país, con cerca del 12 % del mercado, dos años de operación y una baja de tarifas de 15 a 20 % en sus rutas, según su CEO (El Colombiano, 11 ago. 2026).\n\nWingo, filial de Copa Holdings, transportó más de 1,8 millones de pasajeros en el primer semestre de 2026 (+12 %), 1,3 millones de ellos en vuelos nacionales (+21 %) (Aviacionline, 30 jul. 2026).\n\nDe enero a octubre de 2026 el mercado doméstico movió 27,9 millones de pasajeros (+3,8 %) y JetSMART y Wingo registraron un crecimiento promedio de 19,8 % (Aerocivil, 30 nov. 2026; La República).\n\nFuentes: El Colombiano (27 ago. 2025 y 11 ago. 2026), Aviacionline (30 jul. 2026), Aerocivil (30 nov. 2026), La República (30 nov. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#JetSMART",
+    "#Wingo",
+    "#Aerolineas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "1S-2025: JetSMART de 1,3 % a 12,5 % del mercado doméstico; Wingo de 6,2 % a 7,5 %",
+      "url": "https://www.elcolombiano.com/negocios/jetsmart-mueve-mercado-aerolineas-y-vuelos-en-colombia-ND28810793"
+    },
+    {
+      "afirmacion": "JetSMART: dos años de operación doméstica, tercer operador, ~12 % del mercado, tarifas 15-20 % más bajas en sus rutas; titular textual",
+      "url": "https://www.elcolombiano.com/negocios/jetsmart-jose-maria-cordova-20-del-mercado-AA39827447"
+    },
+    {
+      "afirmacion": "Wingo, filial de Copa Holdings: 1,8 millones de pasajeros en 1S-2026 (+12 %), 1,3 millones nacionales (+21 %)",
+      "url": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/wingo-incrementa-un-12-por-ciento-su-trafico-de-pasajeros-en-colombia_a6a6b71f472ebf7a48e86c88a"
+    },
+    {
+      "afirmacion": "Ene-oct 2026: 27,9 millones de pasajeros nacionales (+3,8 %); JetSMART y Wingo crecieron en promedio 19,8 %",
+      "url": "https://www.aerocivil.gov.co/publicaciones/4653/colombia-movilizo-491-millones-de-pasajeros-por-via-aerea-entre-enero-y-octubre-de-2026/"
+    },
+    {
+      "afirmacion": "JetSMART y Wingo al frente del crecimiento, 19,8 % promedio",
+      "url": "https://www.larepublica.co/empresas/aerolineas-han-movilizado-49-1-millones-de-pasajeros-con-jetsmart-y-wingo-al-frente-4537588"
+    }
+  ],
+  "respuesta": [
+    "12,5 %"
+  ]
+}

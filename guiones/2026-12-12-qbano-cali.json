@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-12-qbano-cali",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde es [[Sándwich Qbano]]?",
+    "dato": "Suena a Cuba",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Sándwich Qbano suena cubano pero nació en Cali en 1979: dos mensajeros de droguería (Mario Maya y Pablo Gómez) compraron el negocio de sándwiches que un cubano dejaba al irse, en un garaje de la Avenida Sexta; en 2023 vendió $300.000 millones con 220 restaurantes y en 2026 proyecta más de 10 millones de sándwiches",
+  "pregunta_principal": "¿Qbano o Subway?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Sándwich Qbano suena a Cuba. Pero nació en una ciudad colombiana. ¿Adivinas cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Cuban sandwich",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Cuba"
+      ],
+      "titulo": "¿De dónde es [[Qbano]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Este año espera vender más de 10 millones de sándwiches en el país.",
+      "imagenes": [
+        {
+          "busqueda": "Cubano sandwich",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+10 M",
+          "etiqueta": "sándwiches en 2026",
+          "icono": "documentos"
+        }
+      ],
+      "segun": "según Portafolio",
+      "fecha": "2026"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2023 vendió 300.000 millones de pesos, con 220 restaurantes.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "300.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$300.000 M",
+          "etiqueta": "ventas en 2023",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según Forbes",
+      "fecha": "2023"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Todo empezó en 1979, con dos mensajeros de una droguería.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá street",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1979"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Dos [[mensajeros]] de droguería",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "1979"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Compraron un negocio de sándwiches que un cubano dejaba al irse del país.",
+      "imagenes": [
+        {
+          "busqueda": "Tampa Cuban sandwich",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un cubano"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El nombre viene de [[un cubano]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Funcionaba en el garaje de una casa tradicional.",
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Casa de ladrillo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "garaje"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Un garaje"
+            },
+            {
+              "icono": "dinero",
+              "texto": "220 restaurantes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Ese garaje quedaba en la Avenida Sexta de Cali.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Engel visto desde el Paseo de la Sexta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Cali"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Qbano nació en [[Cali]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú pides Qbano o Subway?",
+      "imagenes": [
+        {
+          "busqueda": "Cuban sandwich",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De dónde es Sándwich Qbano? Nació en 1979 en Cali: Mario Maya y Pablo Gómez, que se conocieron a los 18 años como mensajeros de una droguería, compraron un negocio de sándwiches que funcionaba en el garaje de una casa tradicional de la Avenida Sexta y que un cubano dejaba al irse del país (El País Cali).\n\nEn 2023 la cadena vendió $300.000 millones y tenía 220 restaurantes, con 1.500 empleos directos (Forbes, 14 jun. 2024). Para el cierre de 2026 proyecta vender más de 10 millones de sándwiches en Colombia; la opera FSQ Group (Portafolio, 3 nov. 2026).\n\nFuentes: El País Cali (2019, act. 2023), Forbes Colombia (14 jun. 2024), Portafolio (3 nov. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Qbano",
+    "#Cali",
+    "#Restaurantes",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Fundado en 1979 por Mario Maya y Pablo Gómez, mensajeros de droguería, que compraron el negocio de un cubano en un garaje de la Avenida Sexta de Cali",
+      "url": "https://www.elpais.com.co/economia/sandwich-qbano-la-historia-de-la-empresa-calena-que-nacio-en-la-avenida-sexta.html"
+    },
+    {
+      "afirmacion": "Ventas de $300.000 millones en 2023, 220 restaurantes, 1.500 empleos directos; nació en un garaje de la Avenida Sexta de Cali",
+      "url": "https://forbes.co/negocios/esta-famosa-cadena-de-sandwiches-vendio-300-000-millones-durante-el-2023"
+    },
+    {
+      "afirmacion": "Proyecta más de 10 millones de sándwiches en 2026; operada por FSQ Group",
+      "url": "https://www.portafolio.co/negocios/comercio/qbano-proyecta-vender-mas-de-10-millones-de-sandwiches-en-colombia-al-cierre-de-505641"
+    }
+  ],
+  "respuesta": [
+    "Cali"
+  ]
+}
