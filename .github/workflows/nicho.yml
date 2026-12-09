@@ -1,0 +1,40 @@
+name: Lo que pega en el nicho (Instagram)
+
+# Publicaciones del nicho con más likes y comentarios en Instagram, por la API oficial (pipeline/nicho.mjs):
+# los "top" de los hashtags del nicho y, si hay lista en Drive (nicho/cuentas.txt), las de esas cuentas.
+# Lo dispara el Radar para elegir temas. No imprime nombres de usuario.
+on:
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Antigüedad máxima de las publicaciones, en días"
+        required: false
+        default: "60"
+      hashtags:
+        description: "Hashtags separados por coma (vacío = los del script). Máximo 30 distintos por semana."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  nicho:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+      DIAS: ${{ inputs.dias || '60' }}
+      HASHTAGS: ${{ inputs.hashtags }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Instalar rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Buscar
+        run: node pipeline/nicho.mjs
