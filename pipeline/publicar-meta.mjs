@@ -7,6 +7,8 @@
  *   07:30 corto 07:30     10:30 corto 10:30     13:30 corto 12:30
  *   14:30 corto 14:30 (parte 2 o el que desplaza la noticia), solo si lo hay     15:30 archivo
  *   17:30 corto 16:30     19:30 corto 19:30 (Guerra de marcas)     21:30 archivo     22:30 parte 2 de las 21:45, solo si la hay
+ *   Desde el 14-dic, solo si ese día existen (extra de calendario): 11:30 corto 11:30, 12:30 corto 13:30,
+ *   16:15 corto 15:30, 20:15 corto 20:15 y 21:00 corto 21:00.
  * (Hasta el 7-dic la parte 2 ocupaba el puesto del archivo de las 15:30 o de las 21:30.)
  * Si una franja de corto no tiene video ese día, o no está en Drive, se usa el siguiente del archivo. Cuando el archivo
  * se acabe, quedan solo los cortos: lo mismo que TikTok.
@@ -58,6 +60,13 @@ const FRANJAS = [
   { hora: "21:30", corto: "21:45", desde: "2026-12-06", hasta: "2026-12-07" }, // hasta el 7-dic: archivo salvo parte 2
   { hora: "21:30", desde: "2026-12-08" }, // archivo
   { hora: "22:30", corto: "21:45", soloCorto: true, desde: "2026-12-08" }, // parte 2 de las 21:45 de TikTok
+  // Desde el 14-dic: los extra de calendario (hasta 10 por día, si la prueba E5 de estrategia.md sale bien) también salen
+  // aquí. Solo si ese día existen: si el Radar no escribió el extra, la franja se salta (no se rellena con archivo).
+  { hora: "11:30", corto: "11:30", soloCorto: true, desde: "2026-12-14" },
+  { hora: "12:30", corto: "13:30", soloCorto: true, desde: "2026-12-14" },
+  { hora: "16:15", corto: "15:30", soloCorto: true, desde: "2026-12-14" },
+  { hora: "20:15", corto: "20:15", soloCorto: true, desde: "2026-12-14" },
+  { hora: "21:00", corto: "21:00", soloCorto: true, desde: "2026-12-14" },
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -92,9 +101,9 @@ function vencidas(e, ahora = new Date()) {
     const t = horaFranja(fecha, f.hora);
     if (t > ahora || t < INICIO || ahora - t > 24 * 3600e3 || (f.desde && fecha < f.desde) || (f.hasta && fecha > f.hasta)) continue;
     const clave = `${fecha} ${f.hora}`;
-    if (!franjaLista(e.franjas[clave])) out.push({ clave, fecha, ...f });
+    if (!franjaLista(e.franjas[clave])) out.push({ clave, fecha, t, ...f });
   }
-  return out;
+  return out.sort((a, b) => a.t - b.t); // FRANJAS no está en orden de hora desde que hay extra (14-dic)
 }
 
 // ---------- Drive (rclone con la configuración del entorno) ----------
@@ -423,8 +432,8 @@ async function publicar() {
       if (!item && f.soloCorto) {
         // Franja solo para parte 2 o noticia desplazada: si ese día no hay, se salta y se sigue con la siguiente vencida.
         reg.item = "ninguno";
-        for (const red of REDES) reg[red] = { omitido: "no hay parte 2 ni noticia para esta franja" };
-        log(`${f.clave}: sin parte 2 ni noticia; se salta`);
+        for (const red of REDES) reg[red] = { omitido: "ese día no hay video para esta franja" };
+        log(`${f.clave}: ese día no hay video para esta franja (parte 2, noticia o extra); se salta`);
         await guardarEstado(e);
         continue;
       }
