@@ -20,7 +20,9 @@ const IG_ID = "17841400545777008";
 const TOKEN = process.env.META_TOKEN || "";
 const DIAS = Number(process.env.DIAS || 60);
 const MAX = Number(process.env.MAX || 40);
-const HASHTAGS = (process.env.HASHTAGS || "marcascolombianas,empresascolombianas,dequienes,negocioscolombia,emprendimientocolombia")
+// 9-dic: la búsqueda por hashtag pide "Instagram Public Content Access" (revisión de Meta); mientras no esté aprobada,
+// solo se usan las cuentas. Para probarla: input hashtags del workflow.
+const HASHTAGS = (process.env.HASHTAGS || "")
   .split(",").map((h) => h.trim().replace(/^#/, "").toLowerCase()).filter(Boolean);
 
 async function api(ruta, params = {}) {

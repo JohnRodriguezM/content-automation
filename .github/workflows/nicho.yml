@@ -11,7 +11,7 @@ on:
         required: false
         default: "60"
       hashtags:
-        description: "Hashtags separados por coma (vacío = los del script). Máximo 30 distintos por semana."
+        description: "Hashtags separados por coma (necesita la revisión de Meta para Public Content Access). Máximo 30 distintos por semana."
         required: false
         default: ""
 
