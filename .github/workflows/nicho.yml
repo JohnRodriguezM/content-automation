@@ -1,7 +1,8 @@
-name: Lo que pega en el nicho (Instagram)
+name: Lo que pega en el nicho y lo que es tendencia
 
 # Publicaciones del nicho con más likes y comentarios en Instagram, por la API oficial (pipeline/nicho.mjs):
 # los "top" de los hashtags del nicho y, si hay lista en Drive (nicho/cuentas.txt), las de esas cuentas.
+# Además, las búsquedas en tendencia en Colombia (Google Trends, pipeline/tendencias.mjs).
 # Lo dispara el Radar para elegir temas. No imprime nombres de usuario.
 on:
   workflow_dispatch:
@@ -38,3 +39,6 @@ jobs:
         run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
       - name: Buscar
         run: node pipeline/nicho.mjs
+      - name: Tendencias en Colombia
+        if: always()
+        run: node pipeline/tendencias.mjs
