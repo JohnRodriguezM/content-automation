@@ -1,0 +1,41 @@
+/**
+ * Carrusel de Instagram (1080×1350) a partir de un guion: resuelve sus imágenes igual que el video y renderiza
+ * cada lámina con la composición "Carrusel" (src/Carrusel.tsx). Salida: out/<id>-<narrador>-carrusel-NN.jpg
+ *
+ *   npx tsx pipeline/carrusel.ts guiones/<id>.json [guiones/<otro>.json ...]
+ */
+import { readFile, mkdir } from "node:fs/promises";
+import path from "node:path";
+import { bundle } from "@remotion/bundler";
+import { renderStill, selectComposition } from "@remotion/renderer";
+import { guionSchema } from "../src/schema";
+import { laminasDe, USUARIOS } from "../src/carrusel-laminas";
+import { resolverImagenes } from "./imagenes";
+
+const RAIZ = path.resolve(__dirname, "..");
+try { process.loadEnvFile(path.join(RAIZ, ".env")); } catch { /* en Actions vienen del entorno */ }
+const OUT = path.join(RAIZ, "out");
+
+async function main() {
+  const rutas = process.argv.slice(2);
+  if (!rutas.length) throw new Error("uso: npx tsx pipeline/carrusel.ts guiones/<id>.json ...");
+  await mkdir(OUT, { recursive: true });
+  const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: path.join(RAIZ, "public") });
+  const browserExecutable = process.env.REMOTION_BROWSER || null;
+  for (const r of rutas) {
+    const guion = guionSchema.parse(JSON.parse(await readFile(r, "utf8")));
+    await resolverImagenes(guion);
+    const narrador = (guion.narrador ?? "sebas").toLowerCase();
+    const usuario = USUARIOS[narrador] ?? null;
+    const total = laminasDe(guion);
+    for (let lamina = 1; lamina <= total; lamina++) {
+      const inputProps = { guion, lamina, usuario };
+      const composition = await selectComposition({ serveUrl, id: "Carrusel", inputProps, browserExecutable });
+      const output = path.join(OUT, `${guion.id}-${narrador}-carrusel-${String(lamina).padStart(2, "0")}.jpg`);
+      await renderStill({ composition, serveUrl, frame: 0, output, inputProps, browserExecutable, imageFormat: "jpeg", jpegQuality: 92 });
+    }
+    console.log(`✓ ${guion.id}: ${total} láminas`);
+  }
+}
+
+main().catch((e) => { console.error(e); process.exit(1); });

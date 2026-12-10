@@ -1,0 +1,47 @@
+name: Carruseles
+
+# Carrusel de Instagram (4:5) de uno o varios guiones del canal: mismas fotos, cifras y gráficas del video.
+# Quedan en Drive junto al video: JOHN/<fecha>/ o SEBASTIAN/<fecha>/, como <id>-<narrador>-carrusel-NN.jpg.
+on:
+  workflow_dispatch:
+    inputs:
+      guiones:
+        description: "Guiones separados por espacio (ej. guiones/2026-12-10-arriendo-local-2027.json)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  carrusel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - name: rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+      - name: Láminas
+        env:
+          GUIONES: ${{ inputs.guiones }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          for g in $GUIONES; do [[ "$g" =~ ^guiones/[a-z0-9-]+\.json$ && -f "$g" ]] || { echo "::error::guion inválido: $g"; exit 1; }; done
+          npx tsx pipeline/carrusel.ts $GUIONES
+      - name: Subir a Drive
+        env:
+          RCLONE_CONFIG_DRIVE_TYPE: drive
+          RCLONE_CONFIG_DRIVE_SCOPE: drive
+          RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+          RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+          GUIONES: ${{ inputs.guiones }}
+        run: |
+          for g in $GUIONES; do
+            id=$(basename "$g" .json); fecha=${id:0:10}
+            if ls out/"$id"-john-carrusel* >/dev/null 2>&1; then dueno=JOHN; elif ls out/"$id"-sebas-carrusel* >/dev/null 2>&1; then dueno=SEBASTIAN; else dueno="Sin dueño"; fi
+            rclone copy out/ "drive:$dueno/$fecha/" --include "$id-*carrusel-*.jpg"
+            echo "$id → $dueno/$fecha ($(ls out/$id-*carrusel-*.jpg | wc -l) láminas)"
+          done

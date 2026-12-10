@@ -9,6 +9,7 @@ import { EditorialVideo } from "./Editorial";
 import { ProVideo } from "./Pro";
 import { conApertura } from "./Apertura";
 import { Portada } from "./Portada";
+import { Carrusel, type CarruselProps } from "./Carrusel";
 import { Demo, DURACION_DEMO, FPS_DEMO, type DemoProps } from "./Demo";
 import { COLA_TARJETA, guionSchema, type VideoProps } from "./schema";
 import ejemplo from "../guiones/2026-11-05-kodak-camara-digital.json";
@@ -58,6 +59,8 @@ const Root: React.FC = () => {
       />
       {/* Portada para la cuadrícula del perfil (un cuadro, se exporta como JPG) */}
       <Composition id="Portada" component={Portada} {...comun} durationInFrames={1} calculateMetadata={undefined} />
+      {/* Carrusel de Instagram 4:5 sacado del guion: una lámina por render (pipeline/carrusel.ts) */}
+      <Composition id="Carrusel" component={Carrusel} width={1080} height={1350} fps={FPS} durationInFrames={1} defaultProps={{ guion, lamina: 1, usuario: null } satisfies CarruselProps} />
     </>
   );
 };
