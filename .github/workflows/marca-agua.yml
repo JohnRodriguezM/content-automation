@@ -1,0 +1,46 @@
+name: Marca de agua (muestras)
+
+# Muestras para propuestas que se comparten antes de que el cliente pague: superpone una marca de agua (PNG
+# transparente de 720 px de ancho, hecho a la medida de la salida) a videos o imágenes de Drive y deja la muestra
+# en 720 px de ancho. Los originales limpios no se tocan. Nada del cliente pasa por el repo ni por artefactos.
+on:
+  workflow_dispatch:
+    inputs:
+      trios:
+        description: "origen>marca>destino separados por espacio (rutas dentro de la carpeta de Drive; destino .mp4 o .jpg)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  marcar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+      TRIOS: ${{ inputs.trios }}
+    steps:
+      - name: rclone y ffmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+      - name: Marcar
+        run: |
+          for t in $TRIOS; do
+            [[ "$t" =~ ^[a-zA-Z0-9_./-]+\>[a-zA-Z0-9_./-]+\>[a-zA-Z0-9_./-]+$ && "$t" != *..* ]] || { echo "::error::trío inválido"; exit 1; }
+            IFS='>' read -r o m d <<< "$t"
+            ext="${o##*.}"; rm -f in.* m.png out.*
+            rclone copyto "drive:$o" "in.$ext" && rclone copyto "drive:$m" m.png || { echo "::error::no se pudo bajar $(basename "$o")"; exit 1; }
+            f="[0:v]scale=720:-2,setsar=1[v];[v][1:v]overlay=0:0"
+            case "$d" in
+              *.mp4) ffmpeg -v error -y -i "in.$ext" -i m.png -filter_complex "$f,format=yuv420p" -c:v libx264 -preset medium -crf 24 \
+                       -maxrate 1.6M -bufsize 3.2M -c:a aac -b:a 96k -movflags +faststart out.mp4 && rclone copyto out.mp4 "drive:$d" ;;
+              *.jpg) ffmpeg -v error -y -i "in.$ext" -i m.png -filter_complex "$f" -frames:v 1 -q:v 3 out.jpg && rclone copyto out.jpg "drive:$d" ;;
+              *) echo "::error::destino debe ser .mp4 o .jpg"; exit 1 ;;
+            esac
+            echo "listo: $(basename "$d")"
+          done
