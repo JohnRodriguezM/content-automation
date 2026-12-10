@@ -93,5 +93,5 @@ jobs:
       - name: Entregar en Drive
         run: |
           fecha=$(TZ=America/Bogota date +%F)
-          rclone copy out/ "drive:clientes/$CLIENTE/entregas/$fecha/" --include "$ID-*.mp4" --include "$ID-*.descripcion.txt" --include "$ID-portada.jpg"
+          rclone copy out/ "drive:clientes/$CLIENTE/entregas/$fecha/" --include "$ID-*.mp4" --include "$ID-*.descripcion.txt" --include "$ID-*portada.jpg"
           echo "Entregado en clientes/$CLIENTE/entregas/$fecha/"

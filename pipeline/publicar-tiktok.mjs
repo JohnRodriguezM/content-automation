@@ -72,7 +72,11 @@ async function bajar(ruta) {
 /** Video, texto de TikTok y título para YouTube de un corto (carpeta de su fecha; si se movió, en todo Drive menos ig-john). */
 async function preparar(id) {
   const fecha = id.slice(0, 10);
-  let rutas = rclone("lsf", `drive:${fecha}/`, "--files-only", "--include", `${id}-john*`).split("\n").filter(Boolean).map((n) => `${fecha}/${n}`);
+  let rutas = [];
+  for (const carpeta of [`JOHN/${fecha}`, fecha]) {
+    try { rutas = rclone("lsf", `drive:${carpeta}/`, "--files-only", "--include", `${id}-john*`).split("\n").filter(Boolean).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
+    if (rutas.some((x) => x.endsWith(".mp4"))) break;
+  }
   if (!rutas.some((x) => x.endsWith(".mp4")))
     rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-john*`, "--filter", "- **").split("\n").filter(Boolean);
   const mp4 = rutas.find((x) => x.endsWith(".mp4"));

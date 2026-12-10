@@ -157,8 +157,12 @@ async function preparar(item) {
   const [tipo, ref] = item.split(":");
   let dir, mp4, portada, caption;
   if (tipo === "corto") {
-    // Normalmente está en la carpeta de su fecha; si se movió (workflow "Organizar Drive"), se busca en todo Drive menos ig-john.
-    let rutas = lsf(`${ref.slice(0, 10)}/`, `${ref}-john*`, `${ref}-portada.jpg`).map((n) => `${ref.slice(0, 10)}/${n}`);
+    // Normalmente está en JOHN/<fecha>/ (antes, en <fecha>/); si se movió, se busca en todo Drive menos ig-john.
+    let rutas = [];
+    for (const carpeta of [`JOHN/${ref.slice(0, 10)}`, ref.slice(0, 10)]) {
+      try { rutas = lsf(`${carpeta}/`, `${ref}-john*`, `${ref}-portada.jpg`).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
+      if (rutas.some((x) => x.endsWith(".mp4"))) break;
+    }
     if (!rutas.some((x) => x.endsWith(".mp4"))) {
       rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${ref}-john*`, "--filter", `+ ${ref}-portada.jpg`, "--filter", "- **")
         .split("\n").filter(Boolean);
@@ -168,7 +172,7 @@ async function preparar(item) {
     if (!n || !d) throw new Error(`no está en Drive (${ref}-john*)`);
     dir = path.dirname(n);
     mp4 = await bajar(dir, path.basename(n));
-    const p = rutas.find((x) => x.endsWith(`${ref}-portada.jpg`));
+    const p = rutas.find((x) => x.endsWith(`${ref}-john-portada.jpg`)) ?? rutas.find((x) => x.endsWith(`${ref}-portada.jpg`));
     if (p) portada = await bajar(path.dirname(p), path.basename(p));
     const txt = await readFile(await bajar(dir, path.basename(d)), "utf8");
     const m = txt.match(/===== INSTAGRAM[^\n]*=====\n([\s\S]*?)\n=====/);
@@ -187,7 +191,7 @@ async function preparar(item) {
     else {
       // Los del archivo más viejos (008-017) no traían portada: se usa la de su guion, renderizada en la carpeta de su fecha.
       const id = n.replace(/^\d{3}-/, "").replace(/-john-[a-z]+\.mp4$/, "");
-      const otra = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-portada.jpg`, "--filter", "- **")
+      const otra = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-portada.jpg`, "--filter", `+ ${id}-john-portada.jpg`, "--filter", "- **")
         .split("\n").filter(Boolean)[0];
       if (otra) portada = await bajar(path.dirname(otra), path.basename(otra));
     }

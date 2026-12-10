@@ -57,7 +57,7 @@ Cada hecho sobre una empresa o persona real va con su fuente en `fuentes`.
 
 1. **11 pm (Bogotá):** una tarea programada de Claude escribe 4 guiones para el día siguiente siguiendo [`GUIA-GUIONES.md`](GUIA-GUIONES.md) (2 negocios, 1 biografías, 1 tecnología; 2 con voz de sebas y 2 con voz de john), los valida y hace push a `main`.
 2. **Push → GitHub Actions** (`.github/workflows/producir-video.yml`): produce los 4 en paralelo (imágenes, voz, render en formato mixto).
-3. **Google Drive:** cada video y su `descripcion.txt` (caption listo para pegar, fuentes y créditos) quedan en `Content Automation · Videos/<fecha>/`.
+3. **Google Drive:** cada video, su portada y su `descripcion.txt` (textos para Instagram, TikTok, YouTube Shorts y Facebook, fuentes y créditos) llevan el dueño en el nombre (`-john-` o `-sebas-`) y quedan en `Content Automation · Videos/JOHN/<fecha>/` o `SEBASTIAN/<fecha>/` (si no se sabe de quién es, en `Sin dueño/<fecha>/`).
 4. Revisas y publicas.
 
 Para producir a mano uno o varios guiones ya subidos: pestaña Actions → "Producir videos" → Run workflow.

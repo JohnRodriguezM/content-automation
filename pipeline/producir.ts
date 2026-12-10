@@ -314,9 +314,10 @@ async function main() {
   }
 
   await mkdir(OUT, { recursive: true });
-  await portada(guion, path.join(OUT, `${guion.id}-portada.jpg`));
+  await portada(guion, path.join(OUT, `${guion.id}-${narradorDe(guion)}-portada.jpg`));
   // La descripción se escribe también en modo solo-portada: así se pueden rehacer los textos sin volver a renderizar.
-  const sufijo = flag("sin-voz") ? "sin-voz" : narradorDe(guion);
+  // El dueño (john/sebas) va siempre en el nombre: video, portada y descripción; con eso cada archivo cae en su carpeta de Drive.
+  const sufijo = flag("sin-voz") ? `${narradorDe(guion)}-sin-voz` : narradorDe(guion);
   await writeFile(path.join(OUT, `${guion.id}-${sufijo}.descripcion.txt`), descripcion(guion) + "\n");
   if (flag("solo-portada") || process.env.SOLO_PORTADA === "1") return;
 
