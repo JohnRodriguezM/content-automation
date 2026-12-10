@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-13-frisby-contra-kfc",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién gana: [[Frisby]] o KFC?",
+    "dato": "290 locales contra 180",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Frisby (Pereira, 1977) cerró 2025 con 290 restaurantes en 61 municipios, ventas de más de un billón de pesos y cerca de un millón de pollos al mes; KFC tiene unos 180 restaurantes en Colombia, también vende cerca de un millón de pollos al mes, la opera desde 2011 un grupo ecuatoriano (Grupo KFC) y su meta es liderar en ventas en cuatro o cinco años",
+  "pregunta_principal": "¿Tú eres de Frisby o de KFC?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Frisby tiene 290 restaurantes. KFC, unos 180. Pero venden casi los mismos pollos. ¿Sabes quién maneja KFC?",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Frisby Suba, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "KFC restaurant",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "290",
+        "180"
+      ],
+      "titulo": "290 contra [[180]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Frisby nació en Pereira en 1977.",
+      "imagenes": [
+        {
+          "busqueda": "Pereira Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Pereira Risaralda cathedral",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Pereira"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "pereira",
+              "etiqueta": "Pereira · Frisby, 1977"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Valora Analitik, en 2025 vendió más de un billón de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Frisby Suba, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "fried chicken meal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un billón"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+$1 billón",
+          "etiqueta": "ventas de Frisby en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y cerca de un millón de pollos al mes.",
+      "imagenes": [
+        {
+          "busqueda": "fried chicken bucket",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "fried chicken",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un millón"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 millón",
+          "etiqueta": "pollos al mes de Frisby",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero KFC, con 110 locales menos, vende cerca de un millón.",
+      "imagenes": [
+        {
+          "busqueda": "KFC restaurant",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "fried chicken bucket",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "110 locales menos"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Restaurantes en Colombia",
+          "items": [
+            {
+              "texto": "Frisby",
+              "valor": 290,
+              "etiqueta": "290"
+            },
+            {
+              "texto": "KFC",
+              "valor": 180,
+              "etiqueta": "~180"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La marca es gringa, pero aquí la opera un grupo ecuatoriano.",
+      "imagenes": [
+        {
+          "busqueda": "Almacenes Tía Ecuador",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Guayaquil",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ecuatoriano"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "quito",
+          "etiqueta": "Grupo KFC · desde 2011"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Su meta: liderar en ventas en cuatro o cinco años.",
+      "imagenes": [
+        {
+          "busqueda": "KFC restaurant",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuatro o cinco años"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "KFC va por el [[trono]]",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Frisby o de KFC?",
+      "imagenes": [
+        {
+          "busqueda": "fried chicken meal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién gana la guerra del pollo frito en Colombia: Frisby o KFC? Frisby, que nació en Pereira en 1977 (Valora Analitik, 24 ene. 2024), cerró 2025 con 290 restaurantes en 61 municipios, según Forbes Colombia (4 mar. 2026) y Valora Analitik (26 feb. 2026). Valora Analitik reportó que sus ventas de 2025 superaron el billón de pesos, con crecimiento de doble dígito, y su presidenta, Liliana Restrepo, le dijo a La República (16 jun. 2026) que venden alrededor de un millón de pollos al mes.\n\nKFC llegó a 180 puntos en Colombia, según La República (20 mar. 2026) y Portafolio (26 mar. 2026). En julio de 2026, su CEO en Colombia, Jaime Gómez, le dijo a La República que la cadena vende cerca de un millón de pollos al mes, que tiene la venta más alta por restaurante y que su meta es liderar en ventas totales en cuatro o cinco años; hoy reconoce que no es el líder.\n\nLa marca KFC es de la estadounidense Yum! Brands, pero en Colombia la opera desde el 1 de septiembre de 2011 Grupo KFC, un grupo empresarial ecuatoriano (La República, 7 sep. 2012).\n\nFuentes: Forbes Colombia (4 mar. 2026), Valora Analitik (26 feb. 2026), La República (16 jun. 2026), La República (20 mar. 2026), Portafolio (26 mar. 2026), La República (2 jul. 2026), La República (7 sep. 2012), Valora Analitik (24 ene. 2024).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Frisby",
+    "#KFC",
+    "#PolloFrito",
+    "#ComidaRapida",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Frisby cerró 2025 con 290 restaurantes en 61 municipios",
+      "url": "https://forbes.co/2026/03/04/negocios/frisby-cerro-el-2025-con-290-restaurantes-en-colombia/"
+    },
+    {
+      "afirmacion": "Frisby: 290 establecimientos en 61 municipios al cierre de 2025; ventas de 2025 que superan el billón de pesos, con crecimiento de doble dígito",
+      "url": "https://www.valoraanalitik.com/?p=557927"
+    },
+    {
+      "afirmacion": "Frisby vende alrededor de un millón de pollos al mes (Liliana Restrepo, junio de 2026)",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-liliana-restrepo-presidente-y-cofundadora-de-frisby-4412675"
+    },
+    {
+      "afirmacion": "Frisby se fundó en 1977 en Pereira, como una pizzería de Alfredo Hoyos",
+      "url": "https://www.valoraanalitik.com/?p=352856"
+    },
+    {
+      "afirmacion": "KFC llegó a 180 puntos en Colombia (marzo de 2026)",
+      "url": "https://www.larepublica.co/empresas/puntos-de-kfc-en-colombia-4354816"
+    },
+    {
+      "afirmacion": "KFC tiene 180 puntos de venta en Colombia; el negocio se adquirió en 2011 con menos de cinco tiendas",
+      "url": "https://www.portafolio.co/negocios/empresas/kfc-pisa-el-acelerador-en-colombia-planea-crecimiento-de-doble-digito-y-prepara-aperturas-490857"
+    },
+    {
+      "afirmacion": "KFC Colombia vende cerca de un millón de pollos al mes, dice tener la venta más alta por restaurante y su meta es liderar en ventas totales en cuatro a cinco años (hoy no es el líder)",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-jaime-gomez-ceo-de-kfc-colombia-4426455"
+    },
+    {
+      "afirmacion": "Grupo KFC, grupo empresarial ecuatoriano, asumió la operación de KFC en Colombia el 1 de septiembre de 2011, invitado por Yum! Brands",
+      "url": "https://www.larepublica.co/empresas/plan-de-expansion-de-nuevo-operador-de-kfc-preve-60-restaurantes-en-cinco-anos-2020106"
+    }
+  ],
+  "respuesta": [
+    "ecuatoriano"
+  ]
+}

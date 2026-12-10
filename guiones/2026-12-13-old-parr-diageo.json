@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-13-old-parr-diageo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Old Parr]]?",
+    "dato": "El whisky n.º 1 de Colombia",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Old Parr, whisky escocés lanzado en 1909, es el whisky número uno de Colombia (Diageo); entró de contrabando por Maicao en los años sesenta y se distribuye legalmente desde 1971; en 2014 se vendían 2,4 millones de botellas al año, casi la mitad en la Costa; es de la británica Diageo (dueña desde 1997, también de Buchanan's y Johnnie Walker), cuyas ventas netas en Colombia crecieron cerca de 22 % en el año fiscal 2026",
+  "pregunta_principal": "¿Old Parr o Buchanan's?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Old Parr es el whisky número uno de Colombia. ¿Sabes de quién es?",
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "número uno"
+      ],
+      "titulo": "El whisky [[número uno]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Escocés, nacido en 1909.",
+      "imagenes": [
+        {
+          "busqueda": "Edinburgh Old Town",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1909"
+      ],
+      "fecha": "1909",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1909",
+          "etiqueta": "nace Old Parr, whisky escocés",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] En los sesenta entraba de contrabando por Maicao. Legal, desde 1971.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Maicao",
+        "1971"
+      ],
+      "fecha": "1971",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Años 60",
+            "texto": "contrabando por Maicao",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "1971",
+            "texto": "distribución legal",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Portafolio, en 2014 se vendían aquí 2,4 millones de botellas al año.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Olímpica Av 7 Bog 2018",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,4 millones"
+      ],
+      "fecha": "2014",
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2,4 M",
+          "etiqueta": "botellas al año en Colombia (2014)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Casi la mitad, en la Costa.",
+      "imagenes": [
+        {
+          "busqueda": "Vista de la ciudad de Barranquilla desde el río Magdalena",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la Costa"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Costa · casi 50 % de ventas"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero Old Parr es de Diageo, una multinacional británica.",
+      "imagenes": [
+        {
+          "busqueda": "London skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Diageo"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "londres",
+          "etiqueta": "Diageo · Reino Unido"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "La de Buchanan's y Johnnie Walker. En su año fiscal 2026, sus ventas aquí crecieron cerca de 22 %.",
+      "imagenes": [
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "22 %"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+22 %",
+          "etiqueta": "ventas de Diageo en Colombia (año fiscal 2026)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Old Parr o de Buchanan's?",
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla panoramica",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿[[Old Parr]] o Buchanan's?",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    }
+  ],
+  "caption": "¿Quién es el dueño de Old Parr? La multinacional británica Diageo, que la tiene desde 1997 y también es dueña de Buchanan's y Johnnie Walker. Diageo presenta a Old Parr como el whisky número uno de Colombia.\n\nOld Parr nació en 1909 como whisky escocés. Según la revista Punch (2019), en los años sesenta entraba a Colombia de contrabando por Maicao y se distribuyó legalmente desde 1971; Portafolio (11 sept. 2014) también ubica en 1971 sus primeros registros en el país. Ese año, según Portafolio, en Colombia se vendían cerca de 2,4 millones de botellas al año, casi la mitad en la Costa Atlántica, y los colombianos eran los mayores consumidores de la marca.\n\nEn el año fiscal 2026 (cerrado en junio), las ventas netas orgánicas de Diageo en Colombia crecieron cerca de 22 % y el volumen alrededor de 23 %, con crecimientos de doble dígito de Buchanan's, Old Parr y Smirnoff, según Valora Analitik (27 sept. 2026).\n\nFuentes: Diageo (sitio oficial), Portafolio (11 sept. 2014), Punch (29 abr. 2019), La República (11 mar. 2016), Forbes Colombia (19 ago. 2025), Valora Analitik (27 sept. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#OldParr",
+    "#Diageo",
+    "#Whisky",
+    "#Navidad"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Old Parr, 'Colombia's no. 1 whisky' según Diageo",
+      "url": "https://www.diageo.com/en/our-business/where-we-operate/latin-america-and-caribbean"
+    },
+    {
+      "afirmacion": "Old Parr se lanzó en 1909; entró a Colombia de contrabando por Maicao en los años sesenta; distribución legal desde 1971; Diageo es dueña desde 1997; Diageo llama a Colombia el mayor mercado de la marca",
+      "url": "https://punchdrink.com/articles/grand-old-parr-scotch-whisky-captivated-colombia/"
+    },
+    {
+      "afirmacion": "Primeros registros de Old Parr en Colombia en 1971; cerca de 2,4 millones de botellas al año; casi el 50 % de las ventas en la Costa Atlántica; los colombianos son los mayores consumidores de este whisky (2014)",
+      "url": "https://www.portafolio.co/tendencias/old-parr-tribute-whisky-inspirado-colombia-46014"
+    },
+    {
+      "afirmacion": "Old Parr, Buchanan's y Johnnie Walker pertenecen a Diageo",
+      "url": "https://www.larepublica.co/empresas/old-parr-y-buchanan-s-los-lideres-del-whisky-2358261"
+    },
+    {
+      "afirmacion": "Diageo es una multinacional británica",
+      "url": "https://forbes.co/negocios/gonzalo-aguirre-es-el-nuevo-gerente-general-de-diageo-colombia"
+    },
+    {
+      "afirmacion": "Ventas netas orgánicas de Diageo en Colombia crecieron cerca de 22 % en el año fiscal 2026 (cerrado en junio); volumen ~23 %; doble dígito en Buchanan's, Old Parr y Smirnoff",
+      "url": "https://www.valoraanalitik.com/colombia-mercado-clave-buchanans-pinnaple/"
+    }
+  ],
+  "respuesta": [
+    "Diageo",
+    "británica"
+  ]
+}

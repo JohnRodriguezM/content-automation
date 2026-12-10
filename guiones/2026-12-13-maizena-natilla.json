@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-13-maizena-natilla",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Maizena]]?",
+    "dato": "80 % se vende en 2 meses",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Cerca del 80 % de las ventas de Maizena en Colombia se hacen en noviembre y diciembre (natilla y buñuelos); proyectó 5,4 millones de unidades de mezclas para la Navidad de 2024, tiene el 76 % del mercado de fécula de maíz y coladas y se produce en el Valle del Cauca; la marca es de Unilever, que acordó integrar su negocio de alimentos con McCormick (revisión de la SIC, cierre esperado a mediados de 2027)",
+  "pregunta_principal": "¿De quién es Maizena?",
+  "promesa": "Old Parr",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Cerca del 80 % de Maizena se vende en dos meses. ¿Sabes de quién es?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Glass of Milk (33657535532)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "80 %"
+      ],
+      "titulo": "[[80 %]] en dos meses",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Noviembre y diciembre: natilla y buñuelos.",
+      "imagenes": [
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "natilla"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "80 %",
+          "etiqueta": "de las ventas, en noviembre y diciembre",
+          "progreso": 0.8
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Forbes, para la Navidad de 2024 proyectaba 5,4 millones de unidades.",
+      "imagenes": [
+        {
+          "busqueda": "Carulla supermercado Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5,4 millones"
+      ],
+      "fecha": "DIC. 2024",
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "5,4 M",
+          "etiqueta": "unidades de natilla y buñuelos (2024)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y tiene el 76 % del mercado de fécula de maíz y coladas.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Olímpica Chía",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "76 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "76 %",
+          "etiqueta": "del mercado de fécula de maíz y coladas",
+          "progreso": 0.76
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Se produce en el Valle del Cauca.",
+      "imagenes": [
+        {
+          "busqueda": "Zarzal Valle del Cauca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "sugar cane Valle del Cauca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Valle del Cauca"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "cali",
+              "etiqueta": "Valle del Cauca · Maizena"
+            }
+          ]
+        }
+      ],
+      "orden": "ffp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Pero la marca es de Unilever, la de Fruco y Knorr.",
+      "imagenes": [
+        {
+          "busqueda": "Unilever House, London",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Unilever"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Maizena"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Fruco"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Knorr"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Y acordó juntar su negocio de comida con McCormick, para 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Indian spice market",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "McCormick"
+      ],
+      "fecha": "2027",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Maizena, rumbo a [[McCormick]]",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el dueño de Old Parr.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Próximo: el dueño de [[Old Parr]]",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    }
+  ],
+  "caption": "¿Quién es el dueño de Maizena? Hoy, Unilever. Según La República (30 nov. 2024), entre noviembre y diciembre se hacen cerca del 80 % de las ventas de la marca en Colombia, por la natilla y los buñuelos; la marca tiene el 76 % del mercado de fécula de maíz y coladas, vende unos 4,4 millones de unidades de temporada al año y su producción está concentrada en el Valle del Cauca.\n\nPara la Navidad de 2024, Maizena proyectaba vender 5,4 millones de unidades de sus mezclas para natilla y buñuelos, 700.000 más que en 2023, según Forbes Colombia (2 dic. 2024).\n\nY viene un cambio: Unilever acordó integrar su negocio de alimentos con McCormick. En Colombia, marcas como Fruco, Knorr, Hellmann's y Maizena pasarían a la empresa combinada; la operación está en revisión de la Superintendencia de Industria y Comercio y el cierre se espera para mediados de 2027, según Valora Analitik (13 oct. 2026).\n\nFuentes: La República (30 nov. 2024), Forbes Colombia (2 dic. 2024), Valora Analitik (13 oct. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Maizena",
+    "#Unilever",
+    "#Natilla",
+    "#Navidad"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Entre noviembre y diciembre se hacen cerca del 80 % de las ventas de Maizena; 76 % del mercado de coladas y fécula de maíz; producción concentrada en el Valle del Cauca; unos 4,4 millones de unidades de temporada al año; marca de Unilever",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-tatiana-vivas-gerente-de-maizena-en-unilever-sobre-las-ventas-en-navidad-4010593"
+    },
+    {
+      "afirmacion": "Maizena (Unilever) proyectaba vender 5,4 millones de unidades de sus mezclas para natilla y buñuelos en la Navidad de 2024 (4,7 millones en 2023)",
+      "url": "https://forbes.co/negocios/maizena-proyecta-vender-54-millones-de-unidades-de-sus-mezclas-para-natilla-y-bunuelos-esta-navidad"
+    },
+    {
+      "afirmacion": "Fruco, Knorr, Hellmann's y Maizena (Unilever) pasarán a la empresa combinada con McCormick; revisión de la SIC; cierre esperado a mediados de 2027",
+      "url": "https://www.valoraanalitik.com/fusion-negocio-alimentos-unilever-colombia/"
+    },
+    {
+      "afirmacion": "Unilever anunció la combinación de Unilever Foods con McCormick",
+      "url": "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
+    }
+  ],
+  "respuesta": [
+    "Unilever",
+    "McCormick"
+  ]
+}

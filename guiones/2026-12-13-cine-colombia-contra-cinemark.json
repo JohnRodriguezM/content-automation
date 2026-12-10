@@ -1,0 +1,251 @@
+{
+  "id": "2026-12-13-cine-colombia-contra-cinemark",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "Cine Colombia contra [[Cinemark]]",
+    "dato": "¿Quién va segundo?",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Cine Colombia contra Cinemark: Cine Colombia tiene más del 40 % del mercado, 340 pantallas y 48 múltiplex (Forbes, 2025); Cinemark tiene 185 pantallas en 31 complejos y apunta a 10 millones de espectadores en 2026 de un mercado de 52 millones (Valora Analitik); pero el segundo en pantallas es Royal Films, con 278 en Colombia (Portafolio); en 2025 fueron 49,5 millones de espectadores, 23 millones menos que en 2019",
+  "pregunta_principal": "¿Tú vas a Cine Colombia, Cinemark o Royal Films?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Cine Colombia y Cinemark se pelean tu boleta. Pero el segundo en pantallas es otro. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Popcorn bag popped",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Teatro San Jorge Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "es otro"
+      ],
+      "titulo": "El segundo es [[otro]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Cine Colombia manda: más del 40 % del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "Teatro Faenza Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 %"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+40 %",
+          "etiqueta": "del mercado es de Cine Colombia",
+          "progreso": 0.4
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tiene 340 pantallas en 48 múltiplex.",
+      "imagenes": [
+        {
+          "busqueda": "Centro Comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "340 pantallas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "340",
+          "etiqueta": "pantallas de Cine Colombia",
+          "icono": "tv"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Cinemark tiene 185 pantallas en 31 complejos.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "185 pantallas"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "340",
+            "texto": "Cine Colombia",
+            "icono": "tv"
+          },
+          "despues": {
+            "valor": "185",
+            "texto": "Cinemark",
+            "icono": "tv"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y para 2026 apunta a 10 millones de espectadores, de unos 52 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Popcorn bag popped",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10 M",
+          "etiqueta": "meta de Cinemark en 2026, de 52 M",
+          "icono": "rollo"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero en pantallas la supera otra: Royal Films, con 278.",
+      "imagenes": [
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Royal Films",
+        "278"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Pantallas en Colombia",
+          "items": [
+            {
+              "texto": "Cine Colombia",
+              "valor": 340,
+              "etiqueta": "340"
+            },
+            {
+              "texto": "Royal Films",
+              "valor": 278,
+              "etiqueta": "278"
+            },
+            {
+              "texto": "Cinemark",
+              "valor": 185,
+              "etiqueta": "185"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y todos pelean un público más chico: 23 millones menos que en 2019.",
+      "imagenes": [
+        {
+          "busqueda": "Teatro San Jorge Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "23 millones menos"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-23 M",
+          "etiqueta": "espectadores en 2025 frente a 2019",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú vas a Cine Colombia, Cinemark o Royal Films?",
+      "imagenes": [
+        {
+          "busqueda": "Popcorn bag popped",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Cine Colombia contra Cinemark: ¿quién manda en las salas? Según Forbes Colombia (20 jun. 2025), Cine Colombia tiene más del 40 % del mercado (dato de Cadbox), 48 múltiplex, 340 pantallas y más de 64.500 sillas; en 2024 tuvo ingresos operacionales de 526.684 millones de pesos.\n\nCinemark tiene en Colombia 31 complejos, 185 pantallas y cerca de 34.000 sillas; facturó cerca de 300.000 millones en 2025 y apunta a cerrar 2026 con 10 millones de espectadores, en un mercado estimado de 52 millones (Valora Analitik, 28 nov. 2026). Pero la segunda cadena en pantallas es Royal Films: 278 en Colombia, en 47 complejos (Portafolio, 18 may. 2026).\n\nEl público se achicó: en 2025 fueron 49,55 millones de espectadores, unos 23 millones menos que el récord de 2019, según Proimágenes citado por La República (28 may. 2026).\n\nFuentes: Forbes Colombia (20 jun. 2025), Valora Analitik (28 nov. 2026), Portafolio (18 may. 2026), La República (28 may. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#CineColombia",
+    "#Cinemark",
+    "#RoyalFilms",
+    "#Cine"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cine Colombia: más del 40 % del mercado (Cadbox), 48 múltiplex, 340 pantallas, más de 64.500 sillas; ingresos operacionales de 526.684 millones en 2024",
+      "url": "https://forbes.co/2025/06/20/editors-picks/cine-colombia-munir-falah/"
+    },
+    {
+      "afirmacion": "Cinemark en Colombia: 31 complejos, 185 pantallas, cerca de 34.000 sillas; ingresos cercanos a 300.000 millones en 2025; meta de 10 millones de espectadores en 2026 en un mercado estimado de 52 millones",
+      "url": "https://www.valoraanalitik.com/?p=625524"
+    },
+    {
+      "afirmacion": "Royal Films: 278 pantallas y 47 complejos en Colombia",
+      "url": "https://www.portafolio.co/negocios/empresas/el-cine-vive-un-nuevo-auge-asi-quiere-royal-films-aprovechar-la-fiebre-del-mundial-para-crecer-este-ano-494159"
+    },
+    {
+      "afirmacion": "2025: 49,55 millones de espectadores (Proimágenes), unos 23 millones por debajo del récord de 2019",
+      "url": "https://www.larepublica.co/ocio/colombia-tuvo-en-2025-mas-estrenos-pero-menos-espectadores-en-las-diferentes-salas-4402176"
+    }
+  ],
+  "respuesta": [
+    "Royal Films"
+  ]
+}

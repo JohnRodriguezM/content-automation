@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-13-arroz-diana-dueno",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Arroz Diana]]?",
+    "dato": "Vendió $2,4 billones",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Grupo Diana, dueño de Arroz Diana, vendió $2,4 billones en 2024 (La República), más que Organización Roa Flor Huila ($1,6 billones); nació con un molino en El Espinal (Tolima) en 1964, la marca Diana nació en 1982, tiene 11 marcas y es de la familia Murra, tres generaciones; su fundador Jaime Abraham Murra Hilsaca murió en marzo de 2025 a los 80 años",
+  "pregunta_principal": "¿Diana o Roa?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La empresa de Arroz Diana vendió 2,4 billones en 2024. ¿Sabes de quién es?",
+      "imagenes": [
+        {
+          "busqueda": "Comidas tipicas colombianas",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carulla supermercado Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,4 billones"
+      ],
+      "titulo": "[[2,4]] billones en arroz"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es la marca de arroz que más recuerdan en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más recuerdan"
+      ],
+      "segun": "según La República",
+      "fecha": "2024",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Líder en [[top of mind]] del arroz",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su gran rival, Roa, vendió 1,6 billones.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,6 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$1,6 bill.",
+            "texto": "Roa Flor Huila, ventas 2024",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$2,4 bill.",
+            "texto": "Grupo Diana, ventas 2024",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero todo empezó con un solo molino en El Espinal, Tolima, en 1964.",
+      "imagenes": [
+        {
+          "busqueda": "Paisaje desde una montaña en Villavicencio meta Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "food factory",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1964"
+      ],
+      "fecha": "1964",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "1 molino"
+            },
+            {
+              "icono": "documentos",
+              "texto": "El Espinal, Tolima · 1964"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La marca Diana nació en 1982.",
+      "imagenes": [
+        {
+          "busqueda": "Comidas tipicas colombianas",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1982"
+      ],
+      "fecha": "1982",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "11",
+          "etiqueta": "marcas tiene hoy el Grupo Diana",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El dueño es la familia Murra: tres generaciones de una empresa familiar.",
+      "imagenes": [
+        {
+          "busqueda": "Antioquia farm",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "food factory",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "familia Murra"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Diana es de la familia [[Murra]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Su fundador, Jaime Murra, murió en 2025, a los 80.",
+      "imagenes": [
+        {
+          "busqueda": "Sancocho de gallina yopal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Jaime Murra"
+      ],
+      "fecha": "mar. 2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "60 años",
+          "etiqueta": "y tres generaciones de la familia Murra",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Frisby contra KFC.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Frisby Suba, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Arroz Diana? La familia Murra. Grupo Diana vendió $2,4 billones en 2024, 4 % menos que en 2023, y es dueño de un portafolio de 11 marcas; La República lo describe como el líder del top of mind de los consumidores colombianos en arroz. Su gran rival, Organización Roa Flor Huila, vendió unos $1,6 billones ese año (La República, julio de 2025).\n\nTodo empezó en 1964 con un molino de arroz en El Espinal (Tolima), según Noticias Caracol y Valora Analitik; la marca Diana nació en 1982. Es una empresa familiar de tres generaciones. Su fundador, Jaime Abraham Murra Hilsaca, nacido en Cartagena en 1944, murió en marzo de 2025 a los 80 años; bajo su dirección el grupo abrió la planta arrocera de Yopal (2006) y compró Procearroz y la Embotelladora de Bebidas del Tolima (Valora Analitik). Semana contaba en 2020 que Jaime Murra presidía la Corporación Diana.\n\nFuentes: La República (14 jul. 2025), Valora Analitik (12 mar. 2025), Noticias Caracol (13 mar. 2025), Semana (18 dic. 2020).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#ArrozDiana",
+    "#GrupoDiana",
+    "#Arroz",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Grupo Diana vendió $2,4 billones en 2024 (-4 %); portafolio de 11 marcas; líder del top of mind de los consumidores; primer molino en 1964; Organización Roa Flor Huila vendió unos $1,6 billones en 2024",
+      "url": "https://www.larepublica.co/empresas/las-tres-companias-que-mas-comercializan-arroz-venden-mas-de-4-billones-al-ano-4179587"
+    },
+    {
+      "afirmacion": "Jaime Abraham Murra Hilsaca, fundador de Grupo Diana, murió a los 80 años (anuncio del 12 de marzo de 2025); nació en Cartagena en 1944; Molino Murra 1964; planta de Yopal 2006; Procearroz y Embotelladora de Bebidas del Tolima; 60 años, tres generaciones",
+      "url": "https://www.valoraanalitik.com/?p=446213"
+    },
+    {
+      "afirmacion": "En 1964 creó su primer molino de arroz en El Espinal (Tolima); la marca Diana nació en 1982; empresa familiar de tres generaciones",
+      "url": "https://www.noticiascaracol.com/economia/murio-jaime-abraham-murra-fundador-del-grupo-diana-esta-es-su-historia-rg10"
+    },
+    {
+      "afirmacion": "Familia Murra dueña de la Corporación Diana; primer molino en El Espinal",
+      "url": "https://www.semana.com/economia/articulo/solidaridad-que-crecio-como-arroz/202000/"
+    }
+  ],
+  "respuesta": [
+    "Murra"
+  ],
+  "promesa": "Frisby contra KFC"
+}
