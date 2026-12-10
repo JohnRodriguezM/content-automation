@@ -29,7 +29,9 @@ jobs:
       RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
     steps:
       - name: Validar
-        run: '[[ "$CLIENTE" =~ ^[a-z0-9-]+$ ]] && [[ "$PATRON" =~ ^[a-zA-Z0-9_.*/,?\[\]-]+$ ]] || { echo "entrada inválida"; exit 1; }'
+        run: |
+          re='^[][a-zA-Z0-9_.*/,?-]+$'
+          [[ "$CLIENTE" =~ ^[a-z0-9-]+$ ]] && [[ "$PATRON" =~ $re ]] || { echo "entrada inválida"; exit 1; }
       - name: Instalar rclone e ImageMagick
         run: |
           curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
