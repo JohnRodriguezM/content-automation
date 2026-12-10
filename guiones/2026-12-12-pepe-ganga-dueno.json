@@ -1,0 +1,271 @@
+{
+  "id": "2026-12-12-pepe-ganga-dueno",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Pepe Ganga]]?",
+    "dato": "Empezó con retazos",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Pepe Ganga nació de El Remate, la tienda de retazos que los hermanos Chehebar abrieron en 1971; la primera Pepe Ganga abrió en 1992 junto al Parque de la 93 y en 2012 tenía 55 tiendas en 13 ciudades; en diciembre de 2024 la familia Chehebar la vendió a Continente S.A.S., empresa de Barranquilla de la familia Milhem, dueña de ToySmart (distribuidor oficial de Lego), que la opera desde enero de 2025",
+  "pregunta_principal": "¿Pepe Ganga o ToySmart?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Pepe Ganga empezó vendiendo retazos de tela. Hoy tiene otro dueño. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "busqueda": "sewing pattern fabric",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "retazos"
+      ],
+      "titulo": "Empezó con [[retazos]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 1971, los hermanos Chehebar abrieron El Remate, una tienda de retazos.",
+      "imagenes": [
+        {
+          "busqueda": "sewing pattern fabric",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá street",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "El Remate"
+      ],
+      "fecha": "1971",
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1971",
+          "etiqueta": "El Remate: retazos de tela",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 1992 abrió la primera Pepe Ganga, junto al Parque de la 93.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Parque de la 93",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1992"
+      ],
+      "fecha": "1992",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1992",
+          "etiqueta": "primera Pepe Ganga, Parque de la 93",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2012 tenía 55 tiendas en 13 ciudades.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Centro Comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "55 tiendas"
+      ],
+      "fecha": "2012",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "55",
+          "etiqueta": "tiendas en 13 ciudades (2012)",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[sighs] Pero en diciembre de 2024, la familia fundadora la vendió.",
+      "imagenes": [
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la vendió"
+      ],
+      "fecha": "dic. 2024",
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "dic. 2024",
+          "etiqueta": "los Chehebar venden Pepe Ganga",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] El comprador es Continente, una empresa barranquillera de la familia Milhem.",
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Barranquilla",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Barranquilla"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá · Chehebar"
+            },
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla · Milhem"
+            }
+          ],
+          "ruta": true
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "También es dueña de ToySmart, distribuidor oficial de Lego.",
+      "imagenes": [
+        {
+          "busqueda": "Lego bricks",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Lego 2x4 brick",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ToySmart"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Pepe Ganga"
+            },
+            {
+              "icono": "edificio",
+              "texto": "ToySmart"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Lego oficial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Pepe Ganga o de ToySmart?",
+      "imagenes": [
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Pepe Ganga? Desde enero de 2025, Continente S.A.S., la empresa que también es dueña de ToySmart, distribuidor oficial de Lego en Colombia, según Valora Analitik y Portafolio (19 dic. 2024). Continente es de Barranquilla y la controla la familia Milhem: Jaime Milhem de La Rosa y su hijo Eli Milhem Setton, según Las2orillas (27 nov. 2025). Con la compra pasó a manejar unos 100 puntos de venta de juguetería y hogar en el país (Portafolio).\n\nLa historia empezó con retazos: en 1971 los hermanos Moisés, Simón y Roberto Chehebar abrieron El Remate para vender sobrantes de tela, y la primera Pepe Ganga abrió junto al Parque de la 93, en Bogotá (Portafolio, 17 nov. 2012). En 2012 la cadena tenía 55 tiendas en 13 ciudades. Al venderse, según Valora Analitik, eran 47 tiendas en 17 ciudades.\n\nFuentes: Valora Analitik (19 dic. 2024), Portafolio (19 dic. 2024; 17 nov. 2012), Las2orillas (27 nov. 2025), Noticias RCN (19 dic. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#PepeGanga",
+    "#Jugueterias",
+    "#Navidad",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Pepe Ganga vendió sus operaciones a Continente S.A.S. (desde 1953), dueña de ToySmart y distribuidor oficial de Lego; el cambio rige desde enero de 2025; Pepe Ganga tenía 47 tiendas en 17 ciudades; fundadores Moisés, Simón y Roberto Chehebar",
+      "url": "https://www.valoraanalitik.com/?p=423186"
+    },
+    {
+      "afirmacion": "Continente S.A.S. es la nueva dueña de Pepe Ganga desde 2025, también dueña de ToySmart (Lego); manejará cerca de 100 puntos de venta",
+      "url": "https://www.portafolio.co/negocios/tiendas-pepe-ganga-tendra-cambios-en-el-2025-620030"
+    },
+    {
+      "afirmacion": "En 1971 los hermanos Moisés, Simón y Roberto Chehebar abrieron El Remate para vender retazos; la primera Pepe Ganga abrió junto al Parque de la 93; en 2012 tenía 55 tiendas en 13 ciudades",
+      "url": "https://www.portafolio.co/negocios/empresas/pepe-ganga-gigante-empezo-retazos-96566"
+    },
+    {
+      "afirmacion": "Continente S.A.S. es de la familia Milhem de Barranquilla (Jaime Milhem de La Rosa y Eli Milhem Setton); en diciembre de 2024 cerró la compra con la familia Chehebar; la primera tienda Pepe Ganga abrió en 1992",
+      "url": "https://www.las2orillas.co/los-barranquilleros-que-compraron-pepa-ganga-un-negocio-que-los-convirtio-en-los-zares-de-los-juguetes-importados/"
+    },
+    {
+      "afirmacion": "La primera tienda Pepe Ganga abrió en 1992; la familia fundadora es Chehebar; venta anunciada el 19 de diciembre de 2024",
+      "url": "https://www.noticiasrcn.com/economia/pepe-ganga-vendio-sus-operaciones-y-tiene-nuevo-dueno-788589"
+    }
+  ],
+  "respuesta": [
+    "Continente",
+    "Milhem"
+  ]
+}

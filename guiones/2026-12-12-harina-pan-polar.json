@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-12-harina-pan-polar",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Harina PAN]]?",
+    "dato": "Se hace en Facatativá",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Harina PAN se produce en Colombia en la planta de Alimentos Polar en Facatativá (más de 140.000 toneladas de harina al año, según Las2orillas 2023); en 2020 tenía 49 % de las harinas de maíz (Portafolio); en abril de 2025 su dueño compró dos plantas de pasta y harinas precocidas en Barranquilla a 3 Castillos; la marca salió a la venta en 1960 y su dueña es Empresas Polar, grupo venezolano fundado en Caracas en 1941 por la familia Mendoza",
+  "pregunta_principal": "¿PAN o Areparina?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La Harina PAN de tus arepas se hace en Facatativá. Pero su dueño no es colombiano. ¿Adivinas de dónde?",
+      "imagenes": [
+        {
+          "busqueda": "2017 Bogota comidas rápidas arepas boyacenses Autopista Norta con calle 85",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Mosquera Cundinamarca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Facatativá"
+      ],
+      "titulo": "Hecha en [[Facatativá]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Esa planta hace más de 140.000 toneladas al año.",
+      "imagenes": [
+        {
+          "busqueda": "food factory",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Mosquera Cundinamarca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "140.000 toneladas"
+      ],
+      "segun": "según Las2orillas",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "140.000 t",
+          "etiqueta": "de harina al año en Facatativá",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2020, PAN tenía el 49 % de las harinas de maíz.",
+      "imagenes": [
+        {
+          "busqueda": "Carulla supermercado Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "49 %"
+      ],
+      "segun": "según Portafolio",
+      "fecha": "2020",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "49 %",
+          "etiqueta": "de las harinas de maíz en 2020",
+          "progreso": 0.49
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y en 2025 su dueño compró dos plantas en Barranquilla.",
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Puerto Mocho, Barranquilla",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Barranquilla"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla · 2 plantas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero PAN no nació aquí. Salió a la venta en 1960.",
+      "imagenes": [
+        {
+          "busqueda": "2017 Bogota comidas rápidas arepas boyacenses Autopista Norta con calle 85",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "food factory",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1960"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1960",
+          "etiqueta": "Harina PAN sale a la venta",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Su dueño es Empresas Polar, el grupo venezolano de la cerveza.",
+      "imagenes": [
+        {
+          "busqueda": "Caracas skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "venezolano"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "caracas",
+          "etiqueta": "Empresas Polar · Venezuela"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Es de la familia Mendoza desde 1941.",
+      "imagenes": [
+        {
+          "busqueda": "Caracas skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Mendoza"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "PAN, de la familia [[Mendoza]]"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras PAN o Areparina?",
+      "imagenes": [
+        {
+          "busqueda": "2017 Bogota comidas rápidas arepas boyacenses Autopista Norta con calle 85",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Harina PAN? Empresas Polar, el conglomerado venezolano fundado en Caracas en 1941 que empezó haciendo cerveza y hoy está en alimentos, bebidas y productos de limpieza (La República, 24 abr. 2025). La harina precocida P.A.N. salió a la venta en Venezuela el 10 de diciembre de 1960, según la propia marca. El grupo lo preside Lorenzo Mendoza, tercera generación de la familia (Las2orillas, 15 jul. 2023).\n\nEn Colombia, su filial Alimentos Polar llegó en los años noventa comprando Promasa y produce en Facatativá (La República, 19 abr. 2018). Esa planta saca algo más de 140.000 toneladas de harina al año y la filial facturó $917.129 millones en 2022 (Las2orillas). En 2020, P.A.N. pasó de 37 % a 49 % del mercado de harinas de maíz, según Portafolio (16 feb. 2021).\n\nEn abril de 2025, Empresas Polar compró a 3 Castillos dos plantas de pasta y harinas precocidas en Barranquilla (Portafolio y La República, 24 abr. 2025).\n\nFuentes: La República (24 abr. 2025; 19 abr. 2018), Portafolio (24 abr. 2025; 16 feb. 2021), Las2orillas (15 jul. 2023), P.A.N. Colombia (sitio oficial).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#HarinaPAN",
+    "#EmpresasPolar",
+    "#Arepas",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "La planta principal de Alimentos Polar está en Facatativá y produce algo más de 140.000 toneladas de harina al año; Lorenzo Mendoza preside Empresas Polar, familia de tercera generación; ingresos de $917.129 millones en 2022; llegó a Colombia comprando Promasa",
+      "url": "https://www.las2orillas.co/un-millonario-venezolano-lorenzo-mendoza-dueno-de-harina-p-a-n-se-ha-tomado-las-cocinas-colombianas/"
+    },
+    {
+      "afirmacion": "Alimentos Polar amplía su planta de Facatativá (US$15 millones); opera en Colombia desde hace 21 años, empezó comprando Promasa",
+      "url": "https://www.larepublica.co/empresas/con-us15-millones-alimentos-polar-inicia-ampliacion-de-planta-2715796"
+    },
+    {
+      "afirmacion": "En 2020 P.A.N. pasó de 37 % a 49 % de participación en harinas de maíz",
+      "url": "https://www.portafolio.co/negocios/empresas/empresas-alimentos-polar-amplia-planta-que-produce-harina-pan-en-el-pais-549207"
+    },
+    {
+      "afirmacion": "En abril de 2025 Empresas Polar compró a 3 Castillos dos plantas de pasta y harinas precocidas en Barranquilla; Empresas Polar es venezolana, fundada en 1941 en Caracas por Lorenzo Alejandro Mendoza Fleury y socios, y empezó con cerveza",
+      "url": "https://www.larepublica.co/empresas/empresas-polar-compro-dos-plantas-de-pasta-y-harinas-precocidas-en-barranquilla-4118410"
+    },
+    {
+      "afirmacion": "Los dueños de Harina PAN compraron dos plantas de producción en Barranquilla (24 abr. 2025)",
+      "url": "https://www.portafolio.co/negocios/empresas/adquisicion-alimentos-polar-compro-dos-plantas-en-barranquilla-628668"
+    },
+    {
+      "afirmacion": "Harina P.A.N. salió a la venta el 10 de diciembre de 1960; Alimentos Polar inició su operación internacional en Colombia en los noventa con planta propia",
+      "url": "https://co.allofpan.com/nosotros/"
+    }
+  ],
+  "respuesta": [
+    "Polar",
+    "venezolano"
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": "2026-12-12-mercado-libre-contra-temu",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "logo": {
+    "busqueda": "MercadoLibre logo",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MercadoLibre_logo.PNG?width=800",
+    "credito": "Foto: MercadoLibre · Public domain · Wikimedia Commons",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MercadoLibre_logo.PNG"
+  },
+  "portada": {
+    "texto": "¿Quién gana: [[Mercado Libre]] o Temu?",
+    "dato": "Temu: 4 veces más menciones",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Temu tuvo casi cuatro veces más menciones en Instagram que Mercado Libre en Colombia (2.860 contra 747, Kolsquare), manda unos 100.000 paquetes diarios y en septiembre de 2026 pasó los 27 millones de visitas, casi cinco veces las de cada gran cadena; pero Mercado Libre tenía 38,2 millones de visitas al mes y en octubre de 2026 seguía primera en el ranking de e-commerce de Similarweb en Colombia, con Temu segunda",
+  "pregunta_principal": "¿Tú compras en Mercado Libre o en Temu?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Temu tiene casi cuatro veces más menciones que Mercado Libre. ¿Sabes cuál va ganando en visitas?",
+      "imagenes": [
+        {
+          "busqueda": "Mercadolibre edificio saavedra",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "smartphone shopping app",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuatro veces"
+      ],
+      "titulo": "4 veces más [[menciones]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Portafolio, fueron 2.860 menciones en Instagram contra 747.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.860",
+        "747"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2.860",
+            "texto": "menciones de Temu",
+            "icono": "celular"
+          },
+          "despues": {
+            "valor": "747",
+            "texto": "menciones de Mercado Libre",
+            "icono": "celular"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se calcula que Temu manda 100.000 paquetes diarios.",
+      "imagenes": [
+        {
+          "busqueda": "parcel delivery boxes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá El Dorado airport cargo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100.000",
+          "etiqueta": "paquetes de Temu al día a Colombia",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y en septiembre de 2026 pasó los 27 millones de visitas.",
+      "imagenes": [
+        {
+          "busqueda": "smartphone shopping app",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "27 millones"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "27,6 M",
+          "etiqueta": "visitas a Temu desde Colombia, sep. 2026",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Casi cinco veces las de cada gran cadena del país.",
+      "imagenes": [
+        {
+          "busqueda": "Carulla supermercado Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cinco veces"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Temu [[x5]] las grandes cadenas"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Pero Mercado Libre tenía 38 millones de visitas al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Mercadolibre edificio saavedra",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "MercadoLibre logo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "38 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Visitas al mes (millones)",
+          "items": [
+            {
+              "texto": "Mercado Libre",
+              "valor": 38.2,
+              "etiqueta": "38,2"
+            },
+            {
+              "texto": "Temu",
+              "valor": 24.8,
+              "etiqueta": "24,8"
+            },
+            {
+              "texto": "Amazon",
+              "valor": 22.4,
+              "etiqueta": "22,4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y según Similarweb, en octubre seguía primera en Colombia. Temu, segunda.",
+      "imagenes": [
+        {
+          "busqueda": "Mercadolibre edificio saavedra",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primera"
+      ],
+      "segun": "según Similarweb",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Mercado Libre sigue [[primera]]"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras en Mercado Libre o en Temu?",
+      "imagenes": [
+        {
+          "busqueda": "parcel delivery boxes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién gana las compras en línea en Colombia: Mercado Libre o Temu? En redes, Temu: según un análisis de Kolsquare publicado por Portafolio (16 nov. 2026), entre noviembre de 2025 y octubre de 2026 Temu tuvo 2.860 menciones en Instagram en Colombia, contra 747 de Mercado Libre. Se estima que Temu mueve unos 100.000 envíos diarios hacia Colombia (La República, 31 may. 2025; Valora Analitik, 19 feb. 2026), y en septiembre de 2026 recibió 27,57 millones de visitas web desde Colombia, casi cinco veces las de cada una de las grandes cadenas, según datos de Semrush citados por La República (20 nov. 2026).\n\nEn visitas, Mercado Libre sigue adelante: tenía 38,2 millones de visitas mensuales, contra 24,8 millones de Temu y 22,4 millones de Amazon (La República, 13 jun. 2025, con datos de Semrush; Valora Analitik, 19 feb. 2026, con el informe de BlackSip). En el ranking de comercio electrónico de Similarweb para Colombia de octubre de 2026, mercadolibre.com.co es primero y temu.com, segundo. Los medidores no siempre coinciden: otras mediciones de 2026 ponen a Temu adelante en tráfico.\n\nFuentes: Portafolio (16 nov. 2026), La República (20 nov. 2026), La República (13 jun. 2025), La República (31 may. 2025), Valora Analitik (19 feb. 2026), Similarweb (oct. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#MercadoLibre",
+    "#Temu",
+    "#ComprasOnline",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Kolsquare (nov. 2025-oct. 2026, Instagram, Colombia): Temu 2.860 menciones, Mercado Libre 747",
+      "url": "https://www.portafolio.co/tendencias/mercado-libre-vs-temu-en-black-friday-2026-logra-98-de-su-valor-mediatico-en-instagram-con-74-menos-menciones-506446"
+    },
+    {
+      "afirmacion": "Temu: 27,57 millones de visitas web desde Colombia en septiembre de 2026 (Semrush vía Zero Azul), casi cinco veces las de cada una de las grandes cadenas",
+      "url": "https://www.larepublica.co/consumo/la-pelea-por-el-carrito-del-black-friday-4529096"
+    },
+    {
+      "afirmacion": "Temu mueve en promedio unos 100.000 envíos diarios hacia Colombia (fuentes cercanas a la Cámara Colombo China)",
+      "url": "https://www.larepublica.co/internet-economy/temu-esta-llevando-mas-de-100-000-paquetes-diariamente-hacia-colombia-4146889"
+    },
+    {
+      "afirmacion": "Visitas: Mercado Libre 38,2 millones, Temu 24,8 millones, Amazon 22,4 millones (Semrush)",
+      "url": "https://www.larepublica.co/empresas/mercado-libre-temu-y-amazon-son-los-ecommerce-con-mas-trafico-de-usuarios-4156768"
+    },
+    {
+      "afirmacion": "BlackSip: Mercado Libre 38,2 millones de visitas mensuales, Temu 24,8 millones, Amazon 22,4 millones; volumen estimado de Temu de 100.000 envíos diarios",
+      "url": "https://www.valoraanalitik.com/temu-lidera-sobre-amazon-y-mercado-libre-en-frecuencia-de-compra-en-colombia/"
+    },
+    {
+      "afirmacion": "Ranking de e-commerce en Colombia, octubre de 2026: 1 mercadolibre.com.co, 2 temu.com",
+      "url": "https://www.similarweb.com/top-websites/colombia/e-commerce-and-shopping/"
+    }
+  ],
+  "respuesta": [
+    "primera"
+  ]
+}

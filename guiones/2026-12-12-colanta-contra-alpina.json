@@ -1,0 +1,288 @@
+{
+  "id": "2026-12-12-colanta-contra-alpina",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién gana: Colanta o [[Alpina]]?",
+    "dato": "Una vende casi el doble",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Colanta contra Alpina: Colanta facturó 4,68 billones en 2025 (+13,2 %) y Alpina espera cerca de 4 billones como grupo en 2026, pero Alpina Colombia ya es solo cerca del 60 % de sus ventas (antes 85-90 %); en el mercado lácteo colombiano Colanta tiene el 21,9 % y Alpina el 12 % (Euromonitor)",
+  "pregunta_principal": "¿Tú eres de Colanta o de Alpina?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Colanta y Alpina se pelean tu nevera. Una vende casi el doble. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Glass of Milk (33657535532)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Montbéliard dairy cows",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "casi el doble"
+      ],
+      "titulo": "Casi [[el doble]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Colanta, la cooperativa paisa, facturó 4,68 billones en 2025.",
+      "imagenes": [
+        {
+          "busqueda": "Parque de Donmatías",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Milk tank truck Mercedes-Benz",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4,68 billones"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$4,68 B",
+          "etiqueta": "ingresos de Colanta en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fpf"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Creció 13 %, el triple que su sector.",
+      "imagenes": [
+        {
+          "busqueda": "Holstein cows",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "13 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "4,3 %",
+            "texto": "alimentos y bebidas",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "13,2 %",
+            "texto": "Colanta",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Alpina espera cerca de 4 billones como grupo en 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Sopó Cundinamarca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$4 B",
+          "etiqueta": "meta de Alpina como grupo en 2026",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Parecen parejas. Pero Colombia ya es cerca del 60 % de sus ventas.",
+      "imagenes": [
+        {
+          "busqueda": "Sopó Cundinamarca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Sonoma County",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "60 %"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "85-90 %",
+            "texto": "ventas en Colombia, antes",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "~60 %",
+            "texto": "ventas en Colombia, hoy",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] En lácteos en Colombia, Colanta tiene el 21,9 %. Alpina, el 12 %.",
+      "imagenes": [
+        {
+          "busqueda": "Montbéliard dairy cows in Mont Pèlerin",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "21,9 %",
+        "12 %"
+      ],
+      "segun": "según Euromonitor",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Lácteos en Colombia · participación",
+          "items": [
+            {
+              "texto": "Colanta",
+              "valor": 21.9,
+              "etiqueta": "21,9 %"
+            },
+            {
+              "texto": "Alpina",
+              "valor": 12,
+              "etiqueta": "12 %"
+            },
+            {
+              "texto": "Alquería",
+              "valor": 10.6,
+              "etiqueta": "10,6 %"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Colanta manda en casa. Alpina crece afuera.",
+      "imagenes": [
+        {
+          "busqueda": "Milk churns",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Sonoma County",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "en casa",
+        "afuera"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "ruta": true,
+          "puntos": [
+            {
+              "lugar": "sopo",
+              "etiqueta": "Sopó · Alpina"
+            },
+            {
+              "lugar": "quito",
+              "etiqueta": "Ecuador"
+            },
+            {
+              "lugar": "petaluma",
+              "etiqueta": "Estados Unidos"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Colanta o de Alpina?",
+      "imagenes": [
+        {
+          "busqueda": "Glass of Milk (33657535532)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Colanta contra Alpina: ¿quién manda en la leche de Colombia? Según El Colombiano (18 mar. 2026), Colanta, la cooperativa antioqueña, facturó 4,68 billones de pesos en 2025, 13,2 % más que en 2024, cuando el sector de alimentos y bebidas creció 4,3 %; acopió 866,8 millones de litros, el 25 % de la producción formal del país.\n\nAlpina espera cerrar 2026 con ingresos cercanos a 4 billones de pesos como grupo, según su presidente, Ernesto Fajardo, en El Colombiano (1 ago. 2026). Antes, Alpina Colombia representaba entre el 85 % y el 90 % de las ventas; hoy es cerca del 60 %. Más del 20 % de su Ebitda de 2024 vino de Estados Unidos y Ecuador (La República, 14 may. 2025).\n\nEn el mercado lácteo colombiano, Colanta tiene el 21,9 % de participación, Alpina el 12 % y Alquería el 10,6 %, según Euromonitor citado por La República (1 jun. 2026).\n\nFuentes: El Colombiano (18 mar. 2026), El Colombiano (1 ago. 2026), La República (14 may. 2025), La República (1 jun. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Colanta",
+    "#Alpina",
+    "#Leche",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Colanta 2025: ingresos de 4,68 billones (+13,2 %, frente a 4,3 % del sector de alimentos y bebidas); 866,8 millones de litros, 25 % de la producción formal; cooperativa de Antioquia",
+      "url": "https://www.elcolombiano.com/negocios/colanta-resultados-2025-crecimiento-ingresos-sector-lacteo-colombia-AD34731742"
+    },
+    {
+      "afirmacion": "Alpina estima ingresos cercanos a 4 billones como grupo en 2026; Alpina Colombia pasó de 85-90 % de las ventas a cerca del 60 %; tiene el 70 % de Clover Sonoma",
+      "url": "https://www.elcolombiano.com/negocios/grupo-alpina-inversiones-300000-millones-ingresos-4-billones-2026-JH39499653"
+    },
+    {
+      "afirmacion": "Grupo Alpina cerró 2024 con ventas netas de 3,6 billones; más del 20 % del Ebitda vino de Estados Unidos y Ecuador",
+      "url": "https://www.larepublica.co/empresas/grupo-alpina-cerro-2024-con-ventas-netas-por-3-6-billones-y-aumento-de-su-ebitda-4133690"
+    },
+    {
+      "afirmacion": "Participación en el mercado lácteo de Colombia (Euromonitor): Colanta 21,9 %, Alpina 12 %, Alquería 10,6 %",
+      "url": "https://www.larepublica.co/empresas/quien-es-quien-en-el-negocio-de-la-leche-y-el-mercado-lacteo-4403797"
+    }
+  ],
+  "respuesta": [
+    "21,9"
+  ]
+}

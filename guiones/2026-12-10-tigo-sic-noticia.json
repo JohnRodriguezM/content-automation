@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-10-tigo-sic-noticia",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién revisa las alzas de [[Tigo]]?",
+    "dato": "Planes hasta 50 % más caros",
+    "foto": "1.1"
+  },
+  "tema": "La SIC ordenó el 9-dic-2026 una visita de inspección a Tigo por denuncias de alzas de 20-50 % (casos de hasta 88 %) en planes de usuarios de la antigua Movistar desde el cambio de marca del 14-oct, cambios de plan y trabas para cancelar; revisará si cumple las condiciones de la integración (Resolución 94169 de 2025), entre ellas mantener la oferta vigente; no es sanción; Tigo dice que avisa los ajustes",
+  "pregunta_principal": "¿Te subieron el plan?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Si eras de Movistar, tu plan pudo subir hasta 50 %. ¿Sabes quién lo revisa?",
+      "imagenes": [
+        {
+          "busqueda": "Sede Movistar Btá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "50 %"
+      ],
+      "titulo": "Hasta [[50 %]] más",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Desde octubre, Tigo reemplazó a Movistar en tiendas y recibos.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Tigo - 50556722143",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Antena Movistar tv en Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "octubre"
+      ],
+      "fecha": "OCT. 2026",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Movistar",
+            "texto": "la marca de tu plan",
+            "icono": "celular"
+          },
+          "despues": {
+            "valor": "Tigo",
+            "texto": "desde el 14 de octubre",
+            "icono": "celular"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[sighs] Un plan pasó de 48.000 a 65.900 pesos en un mes.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "65.900"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$65.900",
+          "etiqueta": "antes $48.000",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Otro, de 41.940 a 78.900. Casi 88 % más.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "88 %"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+88 %",
+          "etiqueta": "de $41.940 a $78.900",
+          "progreso": 0.88
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero la fusión se aprobó con una condición: mantener los planes vigentes.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio TIGO en Rivana Business Park de Medellín, Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "una condición"
+      ],
+      "fecha": "NOV. 2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Mantener los [[planes vigentes]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Por eso la Superintendencia de Industria y Comercio ordenó inspeccionar a Tigo.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Superintendencia"
+      ],
+      "fecha": "9 DIC. 2026",
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "El Tiempo",
+          "fecha": "10 dic. 2026",
+          "titular": "SIC ordena inspección a Tigo por alzas en tarifas y revisión al cumplimiento de condiciones de su integración con Movistar tras quejas de usuarios",
+          "resaltar": "SIC ordena inspección a Tigo"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Revisará alzas y trabas para cancelar. Tigo dice que avisa antes.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Tigo - 50556722143",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "trabas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Alzas de tarifas"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Cambios de plan"
+            },
+            {
+              "icono": "celular",
+              "texto": "Trabas para cancelar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Te subieron el plan: sí o no?",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién revisa las alzas de Tigo? El 9 de diciembre de 2026 la Superintendencia de Industria y Comercio (SIC) ordenó una visita de inspección a Tigo y una revisión prioritaria de las condiciones con que aprobó su integración con Movistar (Resolución 94169 del 13 de noviembre de 2025), según El Tiempo. La inspección no es una sanción: sirve para reunir información y decidir si abre una investigación.\n\nLas quejas se acumulan desde el 14 de octubre, cuando Tigo reemplazó a Movistar en locales y recibos (El Tiempo). Usuarios reportan alzas de entre 20 % y 50 % en sus planes móviles: uno pasó de $48.000 a $65.900 de un mes a otro y otro de $41.940 a $78.900 con IVA, cerca de 88 % más (El Colombiano). Una de las condiciones de la integración es mantener la oferta comercial vigente, sin eliminar ni restringir planes (El Colombiano).\n\nLa SIC revisará los aumentos, los cambios en los planes y si hubo trabas para cancelar. Tigo afirma que los clientes heredados de Movistar mantienen servicios, tarifas y beneficios, y que los ajustes se notifican antes de aplicarse (El Tiempo).\n\nFuentes: El Tiempo (10 dic. 2026), El Colombiano (7 dic. 2026), Semana (9 dic. 2026).",
+  "hashtags": [
+    "#Tigo",
+    "#Movistar",
+    "#SIC",
+    "#Telefonia",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "La SIC ordenó el 9 de diciembre una visita de inspección a Tigo y revisión prioritaria de los condicionamientos de su integración con Movistar (Resolución 94169 de 2025); revisará alzas, cambios de planes y obstáculos para cancelar; no es sanción; quejas desde el 14 de octubre cuando Tigo reemplazó a Movistar en locales y recibos; alzas de hasta 50 %, plan de 48.000 a 65.900; Tigo dice que los ajustes se notifican antes",
+      "url": "https://www.eltiempo.com/tecnosfera/sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas-y-revision-al-cumplimiento-de-condiciones-de-su-integracion-con-movistar-tras-quejas-de-usuarios-3608301"
+    },
+    {
+      "afirmacion": "Alzas de 20 % a 50 %; plan de $41.940 a $69.900 y luego $78.900 con IVA (~88 %); condición de la integración: mantener la oferta comercial vigente sin eliminar ni restringir planes",
+      "url": "https://www.elcolombiano.com/negocios/tigo-usuarios-denuncian-aumentos-planes-sic-investigacion-GD44568952"
+    },
+    {
+      "afirmacion": "SIC ordena inspección a Tigo tras integración con Movistar; pide soportes de alzas, cambios de planes y dificultades para cancelar",
+      "url": "https://www.semana.com/economia/empresas/articulo/superindustria-ordena-inspeccion-a-tigo-tras-integracion-con-movistar-para-resolver-denuncias-de-usuarios/202633/"
+    }
+  ],
+  "respuesta": [
+    "Superintendencia"
+  ]
+}

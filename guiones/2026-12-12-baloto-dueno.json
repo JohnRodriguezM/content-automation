@@ -1,0 +1,267 @@
+{
+  "id": "2026-12-12-baloto-dueno",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Baloto]]?",
+    "dato": "$61.600 millones a uno",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Baloto entregó el 3 de octubre de 2026 en Nobsa (Boyacá) un acumulado de $61.600 millones, el más grande desde 2017; el juego es del Estado (monopolio de juegos de suerte y azar que explota Coljuegos, empresa industrial y comercial del Estado) y desde el 25 de mayo de 2022 lo opera por concesión de 5 años Operador Nacional de Juegos S.A.S., 50 % Grupo Empresarial en Línea (Gelsa) y 50 % Redcolsa; entre mayo de 2022 y septiembre de 2026 transfirió más de $268.982 millones a la salud",
+  "pregunta_principal": "¿Tú juegas Baloto?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Baloto le pagó 61.600 millones a un solo jugador. ¿Sabes quién es el dueño del juego?",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "61.600 millones"
+      ],
+      "titulo": "[[61.600]] millones a uno"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fue el 3 de octubre, en Nobsa, Boyacá.",
+      "imagenes": [
+        {
+          "busqueda": "small town Colombia street",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Nobsa"
+      ],
+      "fecha": "3 oct. 2026",
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Portafolio",
+          "fecha": "4 oct. 2026",
+          "titular": "Cayó el Baloto más grande en 9 años: jugador ganó $61.600 millones en este municipio de Boyacá",
+          "resaltar": "más grande en 9 años"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ese día ganaron premios más de 40.000 personas.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40.239",
+          "etiqueta": "ganadores en el sorteo del 3 de octubre",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero cada tiquete también le deja plata a la salud.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la salud"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Cada tiquete de Baloto"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Una parte va a la salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Desde mayo de 2022 van más de 268.000 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "268.000 millones"
+      ],
+      "fecha": "may. 2022",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$268.982M",
+          "etiqueta": "de Baloto a la salud, may. 2022-sep. 2026",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Porque el dueño de Baloto es el Estado, a través de Coljuegos.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el Estado"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Baloto es del [[Estado]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y lo operan dos empresas colombianas: Gelsa y Redcolsa, mitad y mitad.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gelsa",
+        "Redcolsa"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Gelsa · 50 %"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Redcolsa · 50 %"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Concesión desde mayo de 2022"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Mercado Libre contra Temu.",
+      "imagenes": [
+        {
+          "busqueda": "MercadoLibre logo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Baloto? El Estado colombiano. Baloto es un juego de suerte y azar del monopolio que explota Coljuegos, empresa industrial y comercial del Estado (Acuerdo 5 de 2016 de Coljuegos). Coljuegos no lo vende directamente: lo entrega en concesión. El 2 de mayo de 2022 adjudicó la operación por cinco años a Operador Nacional de Juegos S.A.S., de Grupo Empresarial en Línea (Gelsa) y Redcolsa, 50 % cada una, según El Tiempo e Infobae. Fue la primera vez en 23 años que el juego cambió de administrador, y La República destacó que por primera vez lo manejaría una empresa 100 % colombiana. La concesión arrancó el 25 de mayo de 2022.\n\nEl sábado 3 de octubre de 2026 cayó en Nobsa (Boyacá) un acumulado de $61.600 millones, el más grande desde 2017 y el cuarto más alto de la historia del juego; ese día 40.239 personas ganaron algún premio, según Portafolio. Entre el 25 de mayo de 2022 y el 27 de septiembre de 2026, Baloto transfirió más de $268.982 millones al sistema de salud, de acuerdo con la misma nota.\n\nFuentes: Portafolio (4 oct. 2026), La República (3 may. 2022), El Tiempo (2 may. 2022), Infobae (3 may. 2022), Coljuegos, Acuerdo 5 de 2016.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Baloto",
+    "#Coljuegos",
+    "#Loterias",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Acumulado de $61.600 millones el 3 de octubre de 2026 en Nobsa, Boyacá; el mayor desde 2017 (9 años); 40.239 ganadores ese día; titular literal del recorte (4 oct. 2026)",
+      "url": "https://www.portafolio.co/tendencias/lujo/cayo-el-baloto-mas-grande-en-9-anos-jugador-gano-61-600-millones-en-este-municipio-de-boyaca-503836"
+    },
+    {
+      "afirmacion": "La concesión actual inició el 25 de mayo de 2022; más de $268.982 millones transferidos a la salud entre el 25 de mayo de 2022 y el 27 de septiembre de 2026",
+      "url": "https://www.portafolio.co/tendencias/lujo/cayo-el-baloto-mas-grande-en-9-anos-jugador-gano-61-600-millones-en-este-municipio-de-boyaca-503836"
+    },
+    {
+      "afirmacion": "Coljuegos adjudicó por 5 años a Operador Nacional de Juegos S.A.S., 50 % Redcolsa y 50 % Grupo Empresarial En Línea; primer cambio en 23 años",
+      "url": "https://www.eltiempo.com/economia/empresas/baloto-colombia-quien-es-el-nuevo-administrador-del-juego-669391"
+    },
+    {
+      "afirmacion": "Operador Nacional de Juegos: Grupo Gelsa y Redcolsa, empresa 100 % colombiana, opera desde el 25 de mayo por cinco años",
+      "url": "https://www.larepublica.co/empresas/baloto-cambio-de-operador-y-se-anticipo-distintos-cambios-para-su-funcionamiento-3355966"
+    },
+    {
+      "afirmacion": "Resolución de adjudicación del 2 de mayo de 2022; socios 50 % y 50 %; contrato de concesión de Coljuegos",
+      "url": "https://www.infobae.com/america/colombia/2022/05/03/baloto-ya-tiene-operador-y-el-contrato-sera-por-cinco-anos/"
+    },
+    {
+      "afirmacion": "Baloto es un juego de suerte y azar del monopolio del Estado; Coljuegos es empresa industrial y comercial del Estado y explota esos juegos",
+      "url": "https://normograma.supersalud.gov.co/compilacion/docs/acuerdo_coljuegos_0005_2016.htm"
+    }
+  ],
+  "respuesta": [
+    "Estado",
+    "Coljuegos"
+  ],
+  "promesa": "Mercado Libre contra Temu"
+}
