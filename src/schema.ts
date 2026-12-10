@@ -90,6 +90,7 @@ export const editorialSchema = z.object({
 export const clipSchema = z.object({
   archivo: z.string(), // ruta en public/ (clientes/<cliente>/instagram/clips/<código>.mp4, clientes/<cliente>/3d/<nombre>.mp4)
   desde: z.number().min(0), // segundo del video donde arranca
+  hasta: z.number().min(0).optional(), // segundo que no se puede pasar (texto o logo quemado después): si la escena dura más, el clip va más lento
   vel: z.number().min(0.25).max(3).optional(), // velocidad (0.5 = cámara lenta)
   zoom: z.number().min(1).max(2.5).optional(), // recorte para tapar textos o logos quemados en el video original
   foco: z.string().max(20).optional(), // object-position del recorte ("50% 30%")

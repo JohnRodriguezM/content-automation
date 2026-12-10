@@ -61,6 +61,13 @@ const Sube: React.FC<{ d?: number; style?: React.CSSProperties; children: React.
   return <div style={{ ...style, opacity: e, transform: `translateY(${interpolate(e, [0, 1], [50, 0])}px)` }}>{children}</div>;
 };
 
+/** Velocidad del clip: la pedida, pero más lenta si así no alcanza a pasar de `hasta` dentro de la escena. */
+const velocidad = (c: { desde: number; hasta?: number; vel?: number }, cuadros: number, fps: number) => {
+  const v = c.vel ?? 1;
+  if (c.hasta === undefined) return v;
+  return Math.max(0.2, Math.min(v, ((c.hasta - c.desde) * fps) / Math.max(1, cuadros)));
+};
+
 /** Fondo: pedazos de video que se cortan dentro de la escena, o fotos con un acercamiento lento. */
 const Fondo: React.FC<{ e: Escena; dur: number; tema: Tema }> = ({ e, dur, tema }) => {
   const f = useCurrentFrame();
@@ -71,7 +78,7 @@ const Fondo: React.FC<{ e: Escena; dur: number; tema: Tema }> = ({ e, dur, tema 
   // Versus: pantalla partida en diagonal, el primer carro arriba y el segundo abajo
   if (e.pro?.capa === "versus" && clips.length + fotos.length >= 2) {
     const medios: React.ReactNode[] = [
-      ...clips.map((c, i) => <OffthreadVideo key={`c${i}`} src={src(c.archivo)} startFrom={Math.round(c.desde * fps)} playbackRate={c.vel ?? 1} muted style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: c.foco ?? "50% 50%", transform: `scale(${c.zoom ?? 1})` }} />),
+      ...clips.map((c, i) => <OffthreadVideo key={`c${i}`} src={src(c.archivo)} startFrom={Math.round(c.desde * fps)} playbackRate={velocidad(c, dur, fps)} muted style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: c.foco ?? "50% 50%", transform: `scale(${c.zoom ?? 1})` }} />),
       ...fotos.map((im, i) => <Img key={`f${i}`} src={src(im.archivo!)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(f, [0, dur], [1.05, 1.12], clamp)})` }} />),
     ];
     const caja = (top: number, poligono: string, m: React.ReactNode, d: number) => (
@@ -96,7 +103,7 @@ const Fondo: React.FC<{ e: Escena; dur: number; tema: Tema }> = ({ e, dur, tema 
                 <OffthreadVideo
                   src={src(c.archivo)}
                   startFrom={Math.round(c.desde * fps)}
-                  playbackRate={c.vel ?? 1}
+                  playbackRate={velocidad(c, i === clips.length - 1 ? dur - i * tramo : tramo, fps)}
                   muted
                   style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: c.foco ?? "50% 50%", transform: `scale(${z})`, transformOrigin: c.foco ?? "50% 50%" }}
                 />
