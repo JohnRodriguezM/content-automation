@@ -1,0 +1,216 @@
+{
+  "id": "2026-12-11-exito-contra-ara-parte-3",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De qué año es el dueño de [[Ara]]?",
+    "dato": "Empezó como una tiendita",
+    "foto": "1.1",
+    "serie": "Parte 3"
+  },
+  "tema": "El dueño de Ara, Jerónimo Martins, empezó en 1792 como una tiendita en el Chiado de Lisboa que abrió un joven gallego, Jerónimo Martins, y que vendía embutidos, trigo, velas, vino y escobas; desde 1921 la maneja la familia Soares dos Santos, que en 2013 abrió Ara en Colombia",
+  "pregunta_principal": "¿De qué año es el dueño de Ara?",
+  "respuesta": [
+    "1792"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Ara casi alcanza al Éxito. Pero su dueño es más viejo que la Colombia independiente. ¿De qué año?",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "View of Lisbon Tejo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más viejo"
+      ],
+      "titulo": "El dueño de [[Ara]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara es del grupo portugués Jerónimo Martins.",
+      "imagenes": [
+        {
+          "busqueda": "View of Lisbon Tejo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Jerónimo Martins"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Jerónimo Martins era un muchacho gallego, de España.",
+      "imagenes": [
+        {
+          "busqueda": "Catedral de Santiago de Compostela",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "gallego"
+      ],
+      "segun": "según Jerónimo Martins"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Se fue a Lisboa y abrió una tiendita.",
+      "imagenes": [
+        {
+          "busqueda": "View of Lisbon Tejo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tiendita"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Vendía embutidos, trigo, velas, vino y escobas.",
+      "imagenes": [
+        {
+          "busqueda": "sacks of wheat grain",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "tallow candles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "velas"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Fue en 1792, antes del grito de independencia.",
+      "imagenes": [
+        {
+          "busqueda": "View of Lisbon Tejo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1792"
+      ],
+      "fecha": "1792",
+      "titulo": "Desde 1792",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1792",
+          "etiqueta": "abre la primera tienda en Lisboa",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "En 1921 pasó a la familia Soares dos Santos, que todavía la dirige y en 2013 trajo Ara.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1921"
+      ],
+      "segun": "según Jerónimo Martins",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1792",
+            "texto": "tiendita en Lisboa",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "2013",
+            "texto": "llega Ara a Colombia",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De qué año es el dueño de Ara? Tiendas Ara es del grupo portugués Jerónimo Martins, y su historia empieza en 1792: un joven gallego llamado Jerónimo Martins llegó a Lisboa buscando una vida mejor y abrió una pequeña tienda en el barrio del Chiado, donde vendía embutidos, sacos de trigo y maíz, velas de sebo, vino y escobas (Jerónimo Martins, historia oficial; Publimetro, 17 may. 2023).\n\nEn 1921 Francisco Manuel dos Santos llegó a Lisboa y reabrió el negocio; desde entonces lo maneja su familia, los Soares dos Santos. Pedro Soares dos Santos preside el grupo desde 2013, el mismo año en que abrió las primeras tiendas Ara en Colombia, el 13 de marzo (Jerónimo Martins; Noticias RCN, 20 ago. 2026).\n\nHoy Ara tiene más de 1.700 tiendas en el país y en el primer semestre de 2026 vendió 8,5 billones de pesos (Noticias RCN, 20 ago. 2026).\n\nFuentes: Jerónimo Martins, \"Jerónimo Martins History\"; Publimetro (17 may. 2023); Noticias RCN (20 ago. 2026).",
+  "hashtags": [
+    "#TiendasAra",
+    "#JeronimoMartins",
+    "#Supermercados",
+    "#HistoriaDeMarcas",
+    "#Lisboa"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Jerónimo Martins nace en 1792: un joven gallego, Jerónimo Martins, llegó a Lisboa en busca de mejores tiempos y abrió una pequeña tienda en el Chiado que vendía embutidos, sacos de trigo y maíz, velas de sebo, vino y escobas; en 1921 Francisco Manuel dos Santos reabrió el negocio; Pedro Soares dos Santos preside desde 2013; primeras tiendas Ara el 13 de marzo de 2013",
+      "url": "https://feed.jeronimomartins.com/business/our-business/jeronimo-martins-history"
+    },
+    {
+      "afirmacion": "Jerónimo Martins, originario de Galicia, abrió su primera tienda en Lisboa (Chiado) en 1792; en 1921 la empresa pasó a la familia Soares dos Santos, que la administra; Pedro Soares dos Santos la dirige desde 2013",
+      "url": "https://www.publimetro.co/noticias/2023/05/17/este-es-el-poderoso-dueno-de-tiendas-ara-hace-una-fortuna-con-millonarios-negocios/"
+    },
+    {
+      "afirmacion": "Jerónimo Martins fue fundado en Lisboa en 1792; Ara tiene más de 1.700 tiendas y vendió $8,5 billones en el primer semestre de 2026",
+      "url": "https://www.noticiasrcn.com/economia/tiendas-ara-dueno-quien-es-1052487"
+    }
+  ]
+}
