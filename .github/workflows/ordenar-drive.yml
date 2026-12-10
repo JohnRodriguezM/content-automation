@@ -2,6 +2,7 @@ name: Ordenar Drive
 
 # Ordena la carpeta raíz de Drive por dueño (JOHN/, SEBASTIAN/, Sin dueño/) y fecha, sin pasar nombres por el log público:
 #   paso=inventario → lista todo (menos las carpetas de insumos y de clientes) en _organizar/inventario.tsv
+#   paso=limpiar    → manda a la papelera las carpetas vacías listadas en _organizar/vacias.txt (rmdir falla si no está vacía)
 #   paso=aplicar    → lee el plan (líneas "origen<TAB>destino") de Drive y mueve del lado del servidor;
 #                     el detalle queda en _organizar/resultado.tsv y el log solo muestra cuántos.
 # Mover no borra nada: las carpetas que queden vacías se dejan para que John decida.
@@ -9,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       paso:
-        description: "inventario o aplicar"
+        description: "inventario, aplicar o limpiar"
         required: true
         default: inventario
       plan:
@@ -62,3 +63,18 @@ jobs:
           done < plan.tsv
           rclone copyto resultado.tsv "drive:_organizar/resultado.tsv"
           echo "Movidos: $(grep -c '^OK' resultado.tsv) · errores: $(grep -c '^ERROR' resultado.tsv)"
+
+      - name: Quitar carpetas vacías
+        if: inputs.paso == 'limpiar'
+        run: |
+          rclone copyto "drive:_organizar/vacias.txt" vacias.txt
+          ok=0; no=0; : > limpieza.tsv
+          # de la más profunda a la más corta, para que las de adentro se vayan primero
+          awk '{ print gsub("/","/") "\t" $0 }' vacias.txt | sort -rn | cut -f2- | while IFS= read -r d; do
+            [ -z "$d" ] && continue
+            case "$d" in caras|caras/*|clientes*|nicho*|demos*|compartir*|ig-john*|_organizar*|*..*) echo "SALTADA	$d" >> limpieza.tsv; continue ;; esac
+            if [ -n "$(rclone lsf "drive:$d" -R --files-only 2>/dev/null | head -1)" ]; then echo "NO VACÍA	$d" >> limpieza.tsv; continue; fi
+            if rclone rmdir "drive:$d" 2> err.txt; then echo "OK	$d" >> limpieza.tsv; else echo "ERROR	$d	$(grep -viE 'token|bearer' err.txt | tr '\n' ' ' | tail -c 200)" >> limpieza.tsv; fi
+          done
+          rclone copyto limpieza.tsv "drive:_organizar/limpieza.tsv"
+          echo "Quitadas: $(grep -c '^OK' limpieza.tsv) · no vacías: $(grep -c '^NO' limpieza.tsv) · errores: $(grep -c '^ERROR' limpieza.tsv)"
