@@ -33,7 +33,8 @@ async function main() {
       // John: la tanda larga (30-nov a 6-dic, 12-16 escenas, más de 1 minuto) ya salió; desde el 2-dic vuelve a 35-50 s
       // (7-10 escenas) porque la prueba larga no subió seguidores y casi nadie terminaba los videos.
       const tandaLarga = g.narrador === "john" && g.id >= "2026-11-30" && g.id <= "2026-12-06" && g.escenas.length >= 12;
-      const john6dic = g.narrador === "john" && g.id >= "2026-12-06" && !tandaLarga && !g.marca;
+      // Videos de clientes (con `marca`): mismo largo que los cortos del canal (30-38 s), según la oferta de 30 a 40 s.
+      const john6dic = g.narrador === "john" && g.id >= "2026-12-06" && !tandaLarga;
       if (john6dic) {
         // 5-dic: los cortos que pegaron tenían 83-96 palabras (31-39 s) y los terminaba el 25-33 %; los de 44-55 s, el 2-8 %.
         if (palabras < 75 || palabras > 105) errores.push(`${palabras} palabras de narración (John: 78-100 para quedar en 30-38 s)`);
@@ -91,7 +92,8 @@ async function main() {
       const bloques: string[] = [...new Set(g.escenas.map((e) => e.bloque as string))];
       if (bloques.join() !== orden.filter((b) => bloques.includes(b)).join() || !orden.every((b) => bloques.includes(b)))
         errores.push(`bloques fuera de orden o incompletos: ${bloques.join(" → ")}`);
-      if (g.pilar !== "tecnologia" && g.fuentes.length < 2) errores.push("menos de 2 fuentes: cada dato sobre empresas o personas reales necesita fuente");
+      // Videos de clientes: sus precios, productos y condiciones salen de la empresa misma (una fuente basta).
+      if (g.pilar !== "tecnologia" && g.fuentes.length < (g.marca ? 1 : 2)) errores.push("menos de 2 fuentes: cada dato sobre empresas o personas reales necesita fuente");
       const sinMotion = g.escenas.filter((e) => !e.motion).length;
       if (sinMotion > 1) avisos.push(`${sinMotion} escenas sin gráficos (motion)`);
       if (!g.narrador) errores.push("falta narrador (sebas | john)");
