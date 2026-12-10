@@ -6,6 +6,7 @@ name: Producir videos de clientes
 #   clientes/<cliente>/material/            → fotos y logo que manda la empresa (los guiones los usan como
 #                                             "archivo": "clientes/<cliente>/<nombre>")
 #   clientes/<cliente>/entregas/<fecha>/    → aquí quedan el video, su portada y el texto para publicar
+# Cada video sale con su enlace de WhatsApp y un código para contar los chats que trae (pipeline/seguimiento.ts).
 # Nunca se publica nada desde aquí: la empresa sube sus videos a sus redes. Sin artefactos de GitHub (el repo es
 # público) y el log no muestra el contacto de la tarjeta final.
 on:

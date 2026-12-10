@@ -162,6 +162,14 @@ export const guionSchema = z.object({
     contacto: z.string().max(40).optional(),
     detalle: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(), // plantilla editorial: la línea bajo el logo del cierre
   }).optional(),
+  // Videos para clientes: enlace de WhatsApp por video con un código para contar los chats (pipeline/seguimiento.ts).
+  // Todo es opcional: el número sale de marca.contacto, el producto de la primera línea del caption y el código del id.
+  seguimiento: z.object({
+    whatsapp: z.string().optional(), // con o sin indicativo; un celular colombiano de 10 dígitos lleva el 57
+    producto: z.string().max(60).optional(), // "la BMW X4 2024" → "Vi el video de la BMW X4 2024"
+    pregunta: z.string().max(60).optional(), // por defecto "¿Me das más información?"
+    codigo: z.string().regex(/^[A-Z0-9-]{3,12}$/).optional(),
+  }).optional(),
   // Plantilla del video. "editorial": fondo blanco y diseño de revista (clientes como JJ Autos). Sin plantilla: la del estilo.
   plantilla: z.enum(["editorial", "pro"]).optional(),
   pro: z.object({

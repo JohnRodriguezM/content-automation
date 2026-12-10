@@ -17,6 +17,7 @@
  *   ZERNIO_API_KEY, ZERNIO_TIKTOK_ID, ZERNIO_INSTAGRAM_ID
  *   REMOTION_BROWSER (opcional: ruta a un Chrome/Chromium ya instalado)
  */
+import { textosCliente } from "./seguimiento";
 import { access, mkdir, readFile, writeFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { randomUUID } from "node:crypto";
@@ -48,10 +49,8 @@ const narradorDe = (g: Guion) => (flag("narrador") ?? g.narrador ?? process.env.
 /** Texto listo para pegar en TikTok/Instagram + fuentes y créditos para revisar. */
 export function descripcion(g: Guion) {
   // Videos de clientes (workflow producir-cliente.yml): su caption y sus hashtags tal cual, sin nada del canal de John
-  if (process.env.VIDEO_CLIENTE === "1") {
-    const tags = g.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`)).join(" ");
-    return ["===== TEXTO PARA PUBLICAR (TikTok, Instagram y Facebook) =====", g.caption.trim(), "", tags].join("\n");
-  }
+  // con su enlace de WhatsApp y su código de seguimiento por video (pipeline/seguimiento.ts)
+  if (process.env.VIDEO_CLIENTE === "1") return textosCliente(g);
   const creditos = [...new Set(g.escenas.flatMap((e) => e.imagenes.map((i) => i.credito).filter(Boolean)))];
   const tk = captionTikTok(g), ig = captionInstagram(g);
   return [
