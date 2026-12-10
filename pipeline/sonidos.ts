@@ -25,16 +25,30 @@ const EFECTOS: { archivo: string; texto: string; segundos: number }[] = [
   { archivo: "obturador.mp3", texto: "Analog camera shutter click, single, crisp", segundos: 0.5 },
   { archivo: "subida.mp3", texto: "Short tense cinematic riser swelling up and cutting to silence", segundos: 2.0 },
   { archivo: "caja.mp3", texto: "Cash register cha-ching with coins, short, retro", segundos: 1.0 },
+  // Videos de carros para clientes (plantilla Pro, 9-dic)
+  { archivo: "motor.mp3", texto: "Powerful turbocharged luxury car engine starting and revving twice, close mic, cinematic, clean, no music", segundos: 3.0 },
+  { archivo: "puerta.mp3", texto: "Heavy luxury car door closing with a solid deep thud, close, clean", segundos: 1.0 },
+  { archivo: "llave.mp3", texto: "Car key fob remote lock chirp, double beep, clean", segundos: 0.8 },
+  { archivo: "paso.mp3", texto: "Fast sports car passing by at high speed, doppler whoosh, cinematic", segundos: 2.0 },
+  { archivo: "tic.mp3", texto: "Single bright game show countdown tick, short and clean", segundos: 0.5 },
+  { archivo: "revelar.mp3", texto: "Bright game show reveal sting, winning chime with a short sparkle, clean", segundos: 1.5 },
+  { archivo: "redoble.mp3", texto: "Short snare drum roll building up quickly, ends abruptly", segundos: 2.0 },
 ];
 
-const MUSICA = {
+const MUSICAS = [{
   archivo: "musica-tension.mp3",
   texto:
     "Instrumental dark investigative documentary underscore for narration. Low pulsing synth bass, " +
     "subtle ticking clock percussion, sparse low piano notes, steady suspense, no melody hooks, no vocals, " +
     "constant energy from start to end, 95 bpm, mixed quietly so a voice can sit on top.",
   ms: 90_000,
-};
+},
+// Plantilla Pro (videos de carros para clientes): fondos sin voz cantada
+{ archivo: "musica-lujo.mp3", ms: 60_000, texto: "Instrumental luxury car commercial: dark cinematic trap beat, deep 808 bass, crisp hi-hats, atmospheric pads, confident and premium, half-time feel, no vocals, steady energy from start to end, mixed so a voice-over can sit on top." },
+{ archivo: "musica-cine.mp3", ms: 60_000, texto: "Instrumental cinematic luxury car film score: elegant slow build with warm strings, felt piano and deep pulses, soft percussion swells, emotional and premium, no vocals, rises to a strong ending." },
+{ archivo: "musica-juego.mp3", ms: 45_000, texto: "Instrumental upbeat playful game show quiz background: plucky synths, light claps and percussion, suspenseful but fun, 120 bpm, no vocals, steady energy." },
+{ archivo: "musica-energia.mp3", ms: 45_000, texto: "Instrumental high energy automotive reel music: punchy four on the floor kick, rolling bass, bright synth stabs, modern house, 124 bpm, no vocals." },
+];
 
 async function pedir(url: string, cuerpo: unknown) {
   const r = await fetch(url, {
@@ -58,6 +72,7 @@ async function main() {
     await writeFile(f, audio);
     console.log(`✓ ${e.archivo} (${(audio.length / 1024).toFixed(0)} KB)`);
   }
+  for (const MUSICA of MUSICAS) {
   const fm = path.join(DIR, MUSICA.archivo);
   if (rehacer || !(await existe(fm))) {
     try {
@@ -76,6 +91,7 @@ async function main() {
       await writeFile(fm, audio);
       console.log(`✓ ${MUSICA.archivo} en bucle (${(audio.length / 1024).toFixed(0)} KB)`);
     }
+  }
   }
 }
 main().catch((e) => { console.error(e); process.exit(1); });
