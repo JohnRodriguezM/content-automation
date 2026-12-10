@@ -294,11 +294,11 @@ const Capa: React.FC<{ e: Escena; dur: number; tema: Tema; logo?: string; contac
           const marca = ultimo ? interpolate(f, [8, 18], [0, 1], clamp) : 1;
           return (
             <Sube key={i} d={ultimo ? 4 : 0}>
-              <div style={{ display: "flex", alignItems: "center", gap: 26, background: ultimo ? "rgba(255,255,255,0.12)" : "rgba(255,255,255,0.05)", border: `2px solid ${ultimo ? acento : "rgba(255,255,255,0.15)"}`, borderRadius: 26, padding: "22px 30px" }}>
-                <div style={{ width: 64, height: 64, borderRadius: 32, border: `4px solid ${acento}`, background: marca > 0.5 ? acento : "transparent", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+              <div style={{ display: "flex", alignItems: "center", gap: 28, background: ultimo ? "rgba(0,0,0,0.55)" : "rgba(0,0,0,0.35)", border: `3px solid ${ultimo ? acento : "rgba(255,255,255,0.18)"}`, borderRadius: 30, padding: "28px 34px" }}>
+                <div style={{ width: 72, height: 72, borderRadius: 36, border: `4px solid ${acento}`, background: marca > 0.5 ? acento : "transparent", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
                   <svg width="36" height="36" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" stroke="#111" strokeWidth="3.4" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="30" strokeDashoffset={30 * (1 - marca)} /></svg>
                 </div>
-                <div style={{ fontFamily: INTER, fontWeight: 700, fontSize: 46, color: ultimo ? pal.texto : "rgba(255,255,255,0.7)", textAlign: "left", lineHeight: 1.2 }}>{it}</div>
+                <div style={{ fontFamily: POP, fontWeight: 800, fontSize: 54, color: ultimo ? pal.texto : "rgba(255,255,255,0.72)", textAlign: "left", lineHeight: 1.15 }}>{it}</div>
               </div>
             </Sube>
           );
@@ -444,7 +444,7 @@ export const ProVideo: React.FC<VideoProps> = ({ guion, timing, audio, musica })
             <Escenario e={e} dur={dur} tema={tema} />
             <Tratamiento tema={tema} capa={e.pro?.capa} />
             <Capa e={e} dur={dur} tema={tema} logo={logo} contacto={contacto} web={web} acento={acento} />
-            {ajustes.subtitulos !== false && tema !== "cine" && audio && e.pro?.capa !== "cierre" && (
+            {ajustes.subtitulos !== false && tema !== "cine" && audio && e.pro?.capa !== "cierre" && e.pro?.capa !== "versus" && (
               <Subtitulos palabras={timing.palabras} desde={desde / fps} hasta={finVoz} tema={tema} acento={acento} />
             )}
             {ajustes.marcaAgua && e.pro?.capa !== "cierre" && !e.pro?.nota && (
