@@ -351,8 +351,8 @@ const Capa: React.FC<{ e: Escena; dur: number; tema: Tema; logo?: string; contac
     const o = interpolate(f, [0, 14, dur - 10, dur], [0, 1, 1, 0], clamp);
     return (
       <div style={{ position: "absolute", left: 80, right: 80, top: p.posicion === "arriba" ? 280 : p.posicion === "centro" ? 820 : 1380, textAlign: "center", opacity: o }}>
-        {p.sobre && <div style={{ fontFamily: INTER, fontWeight: 500, fontSize: 28, letterSpacing: 14, color: pal.texto, textTransform: "uppercase", marginBottom: 16, textShadow: sombra }}>{p.sobre}</div>}
-        {p.grande && <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 96, lineHeight: 1.05, color: pal.texto, textShadow: sombra }}><Rico t={p.grande} acento={acento} /></div>}
+        {p.sobre && <div style={{ fontFamily: INTER, fontWeight: 500, fontSize: 32, letterSpacing: 14, color: pal.texto, textTransform: "uppercase", marginBottom: 16, textShadow: sombra }}>{p.sobre}</div>}
+        {p.grande && <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 120, lineHeight: 1.02, color: pal.texto, textShadow: sombra }}><Rico t={p.grande} acento={acento} /></div>}
         {p.texto && <div style={{ fontFamily: INTER, fontWeight: 500, fontSize: 34, letterSpacing: 2, color: pal.texto, marginTop: 18, textShadow: sombra }}>{p.texto}</div>}
       </div>
     );
@@ -452,7 +452,7 @@ export const ProVideo: React.FC<VideoProps> = ({ guion, timing, audio, musica })
                 <Img src={src(ajustes.marcaAgua)} style={{ height: 92, objectFit: "contain" }} />
               </div>
             )}
-            {e.pro?.nota && <div style={{ position: "absolute", left: 100, right: 100, top: tema === "cine" ? 1640 : 1740, textAlign: "center", fontFamily: INTER, fontWeight: 500, fontSize: 26, color: "rgba(255,255,255,0.75)" }}>{e.pro.nota}</div>}
+            {e.pro?.nota && <div style={{ position: "absolute", left: 100, right: 100, top: tema === "cine" ? 1640 : 1650, textAlign: "center", fontFamily: INTER, fontWeight: 500, fontSize: 26, color: "rgba(255,255,255,0.75)" }}>{e.pro.nota}</div>}
             <Transicion tipo={e.pro?.transicion} />
             {e.pro?.sonido && <Audio src={staticFile(`sonidos/${e.pro.sonido}.mp3`)} volume={0.55} />}
           </Sequence>
