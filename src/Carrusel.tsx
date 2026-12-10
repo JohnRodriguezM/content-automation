@@ -1,6 +1,7 @@
 import "@fontsource/oswald/500.css";
 import "@fontsource/oswald/700.css";
 import "@fontsource/ibm-plex-mono/500.css";
+import "@fontsource/playfair-display/800.css";
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { AMARILLO, ROJO, usarMarca } from "./colores";
@@ -137,10 +138,40 @@ const Iconos: React.FC<{ m: Extract<Motion, { tipo: "iconos" }> }> = ({ m }) => 
   </div>
 );
 
-const Grafica: React.FC<{ m: Motion }> = ({ m }) =>
-  m.tipo === "dato" ? <Dato m={m} /> : m.tipo === "contraste" ? <Contraste m={m} /> : m.tipo === "barras3d" ? <Barras m={m} /> : m.tipo === "iconos" ? <Iconos m={m} /> : null;
+const Recorte: React.FC<{ m: Extract<Motion, { tipo: "recorte" }> }> = ({ m }) => {
+  const partes = m.resaltar && m.titular.includes(m.resaltar) ? m.titular.split(m.resaltar) : [m.titular];
+  return (
+    <div style={{ background: "#F4EFE6", borderRadius: 10, padding: "44px 46px 50px", transform: "rotate(-1.5deg)", boxShadow: "0 30px 70px rgba(0,0,0,0.5)" }}>
+      <div style={{ display: "flex", justifyContent: "space-between", fontFamily: MONO, fontWeight: 500, fontSize: 26, color: "#4b4741", textTransform: "uppercase", letterSpacing: 2 }}>
+        <span>{m.medio}</span><span>{m.fecha}</span>
+      </div>
+      <div style={{ height: 3, background: "#141210", margin: "18px 0 26px" }} />
+      <div style={{ fontFamily: "'Playfair Display', serif", fontWeight: 800, fontSize: m.titular.length <= 70 ? 64 : 52, lineHeight: 1.12, color: "#141210" }}>
+        {partes.length > 1 ? (<>{partes[0]}<span style={{ background: `linear-gradient(transparent 55%, ${AMARILLO} 55%)` }}>{m.resaltar}</span>{partes.slice(1).join(m.resaltar!)}</>) : m.titular}
+      </div>
+    </div>
+  );
+};
 
-const GRAFICAS = new Set(["dato", "contraste", "barras3d", "iconos"]);
+const Titulo: React.FC<{ m: Extract<Motion, { tipo: "titulo" }> }> = ({ m }) => (
+  <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: m.texto.length <= 30 ? 120 : 92, lineHeight: 1.04, color: "#fff", textTransform: "uppercase", textAlign: "center" }}>
+    <Resaltado texto={m.texto} />
+  </div>
+);
+
+const Cita: React.FC<{ m: Extract<Motion, { tipo: "cita" }> }> = ({ m }) => (
+  <div>
+    <div style={{ fontFamily: "'Playfair Display', serif", fontWeight: 800, fontSize: 160, lineHeight: 0.6, color: AMARILLO }}>“</div>
+    <div style={{ fontFamily: "'Playfair Display', serif", fontWeight: 800, fontSize: 64, lineHeight: 1.18, color: "#fff", marginTop: 10 }}>{m.texto}</div>
+    <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 28, color: "rgba(255,255,255,0.75)", marginTop: 26, textTransform: "uppercase", letterSpacing: 2 }}>— {m.autor}</div>
+  </div>
+);
+
+const Grafica: React.FC<{ m: Motion }> = ({ m }) =>
+  m.tipo === "dato" ? <Dato m={m} /> : m.tipo === "contraste" ? <Contraste m={m} /> : m.tipo === "barras3d" ? <Barras m={m} /> : m.tipo === "iconos" ? <Iconos m={m} />
+    : m.tipo === "recorte" ? <Recorte m={m} /> : m.tipo === "titulo" ? <Titulo m={m} /> : m.tipo === "cita" ? <Cita m={m} /> : null;
+
+const GRAFICAS = new Set(["dato", "contraste", "barras3d", "iconos", "recorte", "titulo", "cita"]);
 
 const LaminaEscena: React.FC<{ g: Guion; e: Escena; lamina: number; total: number }> = ({ g, e, lamina, total }) => {
   const img = e.imagenes[0];
