@@ -85,6 +85,33 @@ export const editorialSchema = z.object({
   nota: z.string().max(160).optional(), // letra pequeña abajo (condiciones, "proyecto en trámite")
 });
 
+// Plantilla "pro" (clientes, 9-dic, ver src/Pro.tsx): video real o 3D a pantalla completa con capas encima.
+// Cada escena puede traer pedazos de video (`clips`, cortes rápidos dentro de la escena) o usa sus fotos.
+export const clipSchema = z.object({
+  archivo: z.string(), // ruta en public/ (clientes/<cliente>/instagram/clips/<código>.mp4, clientes/<cliente>/3d/<nombre>.mp4)
+  desde: z.number().min(0), // segundo del video donde arranca
+  vel: z.number().min(0.25).max(3).optional(), // velocidad (0.5 = cámara lenta)
+  zoom: z.number().min(1).max(2.5).optional(), // recorte para tapar textos o logos quemados en el video original
+  foco: z.string().max(20).optional(), // object-position del recorte ("50% 30%")
+});
+export const proSchema = z.object({
+  clips: z.array(clipSchema).max(8).optional(),
+  capa: z.enum(["ninguna", "titulo", "dato", "precio", "pregunta", "lista", "versus", "cierre", "ficha", "cine"]).optional(),
+  sobre: z.string().max(40).optional(), // línea corta encima (mayúsculas espaciadas)
+  grande: z.string().max(40).optional(), // número o título grande ("252", "BMW X4"); [[x]] en el acento
+  unidad: z.string().max(20).optional(), // al lado del número ("HP", "KM")
+  texto: z.string().max(90).optional(),
+  valor: z.number().optional(), // "precio": el contador sube hasta aquí
+  items: z.array(z.string().max(48)).max(6).optional(), // "lista": se marcan uno por uno
+  filas: z.array(z.object({ k: z.string().max(18), a: z.string().max(20), b: z.string().max(20) })).max(5).optional(), // "versus"
+  opciones: z.array(z.string().max(24)).max(3).optional(), // "pregunta" y "versus": nombres de cada lado
+  posicion: z.enum(["arriba", "centro", "abajo"]).optional(),
+  duracion: z.number().min(0.4).max(20).optional(), // segundos, solo en videos sin voz
+  transicion: z.enum(["corte", "flash", "barrido", "fundido", "zoom"]).optional(),
+  sonido: z.enum(["motor", "puerta", "llave", "paso", "tic", "revelar", "redoble", "impacto", "whoosh", "swish", "caja"]).optional(),
+  nota: z.string().max(160).optional(),
+});
+
 export const escenaSchema = z.object({
   bloque: z.enum(["gancho", "contexto", "decision", "consecuencia", "aprendizaje", "cierre"]),
   narracion: z.string().min(1),
@@ -110,6 +137,7 @@ export const escenaSchema = z.object({
   orden: z.string().regex(/^[fp]+$/).optional(),
   // Plantilla editorial: qué mostrar en esta escena
   editorial: editorialSchema.optional(),
+  pro: proSchema.optional(),
 });
 
 export const guionSchema = z.object({
@@ -134,7 +162,15 @@ export const guionSchema = z.object({
     detalle: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(), // plantilla editorial: la línea bajo el logo del cierre
   }).optional(),
   // Plantilla del video. "editorial": fondo blanco y diseño de revista (clientes como JJ Autos). Sin plantilla: la del estilo.
-  plantilla: z.enum(["editorial"]).optional(),
+  plantilla: z.enum(["editorial", "pro"]).optional(),
+  pro: z.object({
+    tema: z.enum(["recorrido", "cine", "juego", "noche"]).default("recorrido"),
+    musica: z.enum(["lujo", "cine", "juego", "energia", "tension"]).optional(),
+    volumenMusica: z.number().min(0).max(1).optional(),
+    subtitulos: z.boolean().default(true),
+    sinVoz: z.boolean().default(false),
+    marcaAgua: z.string().optional(), // logo blanco con transparencia, abajo al centro (como en sus reels)
+  }).optional(),
   // Portada (JPG para la cuadrícula del perfil). Por defecto: título del gancho sobre la primera foto.
   // texto admite [[palabra]] resaltada; foto = "escena.imagen" (ej. "1.1"); dato = franja roja debajo.
   portada: z.object({
@@ -161,7 +197,7 @@ export const guionSchema = z.object({
   fuentes: z.array(z.object({ afirmacion: z.string(), url: z.string().url() })),
 }).superRefine((g, ctx) => {
   g.escenas.forEach((e, i) => {
-    if (!e.imagenes.length && !(g.plantilla === "editorial" && e.editorial))
+    if (!e.imagenes.length && !(g.plantilla === "editorial" && e.editorial) && !(g.plantilla === "pro" && (e.pro?.clips?.length || e.pro?.capa)))
       ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["escenas", i, "imagenes"], message: "cada escena necesita al menos 1 imagen" });
   });
 });

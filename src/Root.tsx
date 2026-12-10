@@ -6,6 +6,7 @@ import { MixtoVideo } from "./Mixto";
 import { TableroVideo } from "./Tablero";
 import { DocumentalVideo } from "./Documental";
 import { EditorialVideo } from "./Editorial";
+import { ProVideo } from "./Pro";
 import { conApertura } from "./Apertura";
 import { Portada } from "./Portada";
 import { Demo, DURACION_DEMO, FPS_DEMO, type DemoProps } from "./Demo";
@@ -43,6 +44,8 @@ const Root: React.FC = () => {
       <Composition id="Documental" component={DocumentalConApertura} {...comun} />
       {/* Editorial: fondo blanco y diseño de revista, para clientes (plantilla "editorial" en el guion) */}
       <Composition id="Editorial" component={EditorialVideo} {...comun} />
+      {/* Pro: video real o 3D a pantalla completa con datos, precio, versus y cierre (plantilla "pro", clientes) */}
+      <Composition id="Pro" component={ProVideo} {...comun} />
       {/* Clip de 10 s para escribirle a un negocio: su nombre + un pedazo real del canal + cierre */}
       <Composition
         id="Demo"

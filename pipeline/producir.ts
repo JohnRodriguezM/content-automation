@@ -28,6 +28,7 @@ import { COLA_TARJETA, guionSchema, type Guion, type Timing, type VideoProps } f
 import { resolverImagenes } from "./imagenes";
 import { captionInstagram, captionTikTok } from "./captions";
 import { estimarTiming, sinEtiquetas, textoNarracion, timingDesdeAlineacion, type Alineacion } from "../src/timing";
+import { timingSinVoz } from "../src/Pro";
 
 const RAIZ = path.resolve(__dirname, "..");
 try { process.loadEnvFile(path.join(RAIZ, ".env")); } catch { /* sin .env: se usan las variables del entorno */ }
@@ -176,7 +177,7 @@ function acelerar(audio: string | null, timing: Timing): { audio: string | null;
   };
 }
 
-async function render(props: VideoProps, salida: string, id: "Video" | "Motion" | "Mixto" | "Tablero" | "Documental" | "Editorial") {
+async function render(props: VideoProps, salida: string, id: "Video" | "Motion" | "Mixto" | "Tablero" | "Documental" | "Editorial" | "Pro") {
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: PUBLIC });
   const browserExecutable = process.env.REMOTION_BROWSER || null;
   // WebGL por software (SwiftShader vía ANGLE) para las piezas 3D de src/Tres.tsx: funciona sin GPU en el runner
@@ -216,6 +217,15 @@ async function portada(guion: Guion, salida: string) {
   const browserExecutable = process.env.REMOTION_BROWSER || null;
   // Plantilla editorial: la portada es un cuadro del propio video (la primera escena ya armada), no la del canal
   const editorial = guion.plantilla === "editorial";
+  // Plantilla pro: la portada es el primer segundo del video (fondo real + la capa de la primera escena)
+  if (guion.plantilla === "pro") {
+    const timing = guion.pro?.sinVoz ? timingSinVoz(guion) : { ...estimarTiming(guion), palabras: [] };
+    const props: VideoProps = { guion, timing, audio: null, musica: null, usuario: null };
+    const comp = await selectComposition({ serveUrl, id: "Pro", inputProps: props, browserExecutable });
+    await renderStill({ composition: comp, serveUrl, frame: Math.min(36, comp.durationInFrames - 1), output: salida, inputProps: props, browserExecutable, imageFormat: "jpeg", jpegQuality: 90 });
+    console.log(`✓ portada: ${salida}`);
+    return;
+  }
   const inputProps: VideoProps = editorial
     ? { guion, timing: { ...estimarTiming(guion), palabras: [] }, audio: null, musica: null, usuario: guion.marca?.contacto ?? "marca" }
     : { guion, timing: { duracion: 1, escenas: guion.escenas.map(() => ({ inicio: 0, fin: 1 })), palabras: [] }, audio: null, musica: null };
@@ -294,7 +304,7 @@ async function main() {
       e.imagenes.filter((im) => !im.archivo).forEach((im) => sinImagen.push(`${i + 1}: "${im.busqueda}"`));
       e.imagenes = buenas;
     });
-    const editorialSinFoto = (e: Guion["escenas"][number]) => guion.plantilla === "editorial" && Boolean(e.editorial);
+    const editorialSinFoto = (e: Guion["escenas"][number]) => (guion.plantilla === "editorial" && Boolean(e.editorial)) || (guion.plantilla === "pro" && Boolean(e.pro?.clips?.length || e.pro?.capa));
     guion.escenas.forEach((e, i) => {
       if (e.imagenes.length || editorialSinFoto(e)) return;
       const vecina = [...guion.escenas.slice(0, i)].reverse().find((x) => x.imagenes.length) ?? guion.escenas.slice(i + 1).find((x) => x.imagenes.length);
@@ -312,8 +322,10 @@ async function main() {
   if (flag("solo-portada") || process.env.SOLO_PORTADA === "1") return;
 
   console.log("→ voz");
-  const original = await voz(guion);
-  const { timing, audio } = acelerar(original.audio, original.timing);
+  const sinVoz = guion.plantilla === "pro" && guion.pro?.sinVoz;
+  const original = sinVoz ? { timing: timingSinVoz(guion), audio: null } : await voz(guion);
+  const { timing, audio } = sinVoz ? original : acelerar(original.audio, original.timing);
+  if (sinVoz) console.log("  sin voz: cada escena dura su pro.duracion");
   await writeFile(path.join(OUT, `${guion.id}.timing.json`), JSON.stringify(timing, null, 2));
   console.log(`  ${timing.duracion.toFixed(1)} s, ${timing.palabras.length} palabras`);
   if (timing.duracion > 90) console.warn("  ⚠ más de 90 s: recorta el guion");
@@ -338,7 +350,7 @@ async function main() {
   const tandaLarga = guion.narrador === "john" && guion.id >= "2026-11-30" && guion.escenas.length >= 12;
   if (tandaLarga && total < 61) console.log(`  ⚠ dura ${total.toFixed(1)} s: la tanda larga de John pasa de 1:00 (alarga el guion)`);
   if (!tandaLarga && guion.narrador === "john" && guion.id >= "2026-12-02" && total > 55) console.log(`  ⚠ dura ${total.toFixed(1)} s: desde el 2-dic John publica de 35 a 50 s (recorta el guion)`);
-  const comp = guion.plantilla === "editorial" ? "Editorial" as const : ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
+  const comp = guion.plantilla === "pro" ? "Pro" as const : guion.plantilla === "editorial" ? "Editorial" as const : ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
   // E3: clip real de John al inicio, si el guion lo pide y pipeline/caras.mjs (paso anterior del workflow) dejó uno listo
   let apertura: VideoProps["apertura"] = null;
   if (guion.cara && doc) {
@@ -352,7 +364,12 @@ async function main() {
     } catch {}
     if (!apertura) console.log("  ⚠ el guion pide cara pero no hay clip listo: sale sin apertura");
   }
-  if (comp === "Editorial") {
+  if (comp === "Pro") {
+    const m = guion.pro?.musica ? `sonidos/musica-${guion.pro.musica}.mp3` : null;
+    const musicaPro = m && (await existe(path.join(PUBLIC, m))) ? m : null;
+    console.log(`  plantilla: pro (${guion.pro?.tema ?? "recorrido"}) · música: ${musicaPro ?? "ninguna"}`);
+    await render({ guion, timing, audio, musica: musicaPro, efectos: false, perfil: null, usuario: null, apertura: null }, video, comp);
+  } else if (comp === "Editorial") {
     // Sin la música de tensión del documental ni efectos; la cola del cierre (COLA_TARJETA) la da `usuario`
     console.log("  plantilla: editorial (fondo blanco, diseño de la marca)");
     await render({ guion, timing, audio, musica: null, efectos: false, perfil: null, usuario: guion.marca?.contacto ?? "marca", apertura: null }, video, comp);
