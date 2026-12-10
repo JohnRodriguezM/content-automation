@@ -1,0 +1,38 @@
+name: Material de un cliente desde su Instagram
+
+# Baja el logo (foto de perfil), fotos recientes y los textos de las publicaciones del Instagram público de un
+# cliente (pipeline/cliente-ig.mjs) y los deja en drive:clientes/<cliente>/material/instagram/.
+# La cuenta está en drive:clientes/<cliente>/instagram.txt. Nada del cliente queda en el repo ni en el log.
+on:
+  workflow_dispatch:
+    inputs:
+      cliente:
+        description: "Carpeta del cliente en Drive (clientes/<cliente>), solo minúsculas, números y guiones"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  material:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+      CLIENTE: ${{ inputs.cliente }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - name: Validar cliente
+        run: '[[ "$CLIENTE" =~ ^[a-z0-9-]+$ ]] || { echo "cliente inválido"; exit 1; }'
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Instalar rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Bajar de Instagram
+        run: node pipeline/cliente-ig.mjs
+      - name: Subir a Drive
+        run: rclone copy .cliente-ig "drive:clientes/$CLIENTE/material/instagram" && echo "SUBIDO $(ls .cliente-ig | wc -l) archivos"
