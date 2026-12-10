@@ -1,0 +1,45 @@
+name: Hoja de cuadros de un video en Drive
+
+# Para revisar un video ya entregado sin bajarlo entero: 12 cuadros repartidos (o los que pidas) en una hoja,
+# que queda junto al video como <nombre>.hoja.jpg. Sirve para videos del canal y de clientes.
+on:
+  workflow_dispatch:
+    inputs:
+      rutas:
+        description: "Rutas dentro de la carpeta de Drive, separadas por espacio (ej.: 2026-12-09/<id>-sebas-documental.mp4)"
+        required: true
+      cuadros:
+        description: "Cuántos cuadros (múltiplo de 6)"
+        required: false
+        default: "18"
+
+permissions:
+  contents: read
+
+jobs:
+  hoja:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      RUTAS: ${{ inputs.rutas }}
+      CUADROS: ${{ inputs.cuadros }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - name: Instalar rclone y ffmpeg
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Hojas
+        run: |
+          [[ "$CUADROS" =~ ^[0-9]+$ ]] || exit 1
+          for r in $RUTAS; do
+            [[ "$r" =~ ^[A-Za-z0-9_./-]+\.(mp4|mov)$ && "$r" != *..* ]] || { echo "ruta inválida"; exit 1; }
+            rclone copyto "drive:$r" v.mp4
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 v.mp4)
+            ffmpeg -v error -y -i v.mp4 -vf "fps=$CUADROS/$d,scale=270:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x$((CUADROS/6))" -frames:v 1 -q:v 4 h.jpg
+            rclone copyto h.jpg "drive:${r%.*}.hoja.jpg"
+            echo "Hoja: ${d%.*} s"
+          done
