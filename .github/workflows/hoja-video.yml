@@ -12,6 +12,10 @@ on:
         description: "Cuántos cuadros (múltiplo de 6)"
         required: false
         default: "18"
+      ultimos:
+        description: "Solo los últimos N segundos (ej.: 4 para revisar la tarjeta final). Vacío = todo el video"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -23,6 +27,7 @@ jobs:
     env:
       RUTAS: ${{ inputs.rutas }}
       CUADROS: ${{ inputs.cuadros }}
+      ULTIMOS: ${{ inputs.ultimos }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
@@ -39,7 +44,9 @@ jobs:
             [[ "$r" =~ ^[A-Za-z0-9_./-]+\.(mp4|mov)$ && "$r" != *..* ]] || { echo "ruta inválida"; exit 1; }
             rclone copyto "drive:$r" v.mp4
             d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 v.mp4)
-            ffmpeg -v error -y -i v.mp4 -vf "fps=$CUADROS/$d,scale=270:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x$((CUADROS/6))" -frames:v 1 -q:v 4 h.jpg
+            ini=()
+            if [ -n "$ULTIMOS" ]; then [[ "$ULTIMOS" =~ ^[0-9]+$ ]] || exit 1; ini=(-sseof "-$ULTIMOS"); d=$ULTIMOS; fi
+            ffmpeg -v error -y "${ini[@]}" -i v.mp4 -vf "fps=$CUADROS/$d,scale=270:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x$((CUADROS/6))" -frames:v 1 -q:v 4 h.jpg
             rclone copyto h.jpg "drive:${r%.*}.hoja.jpg"
             echo "Hoja: ${d%.*} s"
           done
