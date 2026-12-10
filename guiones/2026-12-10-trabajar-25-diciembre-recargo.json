@@ -1,0 +1,210 @@
+{
+  "id": "2026-12-10-trabajar-25-diciembre-recargo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Abrir el 25: [[casi el doble]]",
+    "dato": "Recargo festivo del 90 %",
+    "foto": "1.1",
+    "serie": "Cierre de 2026 · 2/4"
+  },
+  "tema": "Cuánto le cuesta a un negocio abrir el 25 de diciembre o el 1 de enero de 2026-2027 con el recargo festivo del 90 % de la reforma laboral y el recargo nocturno desde las 7 p. m.",
+  "pregunta_principal": "¿Vas a abrir el 25 de diciembre?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Abrir el 25 de diciembre te sale casi al doble.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "El 25: [[casi el doble]]",
+      "destacar": [
+        "casi al doble"
+      ],
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Desde julio, el festivo tiene un recargo del 90 %. Es la reforma laboral.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "90 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "90 %",
+          "etiqueta": "recargo por festivo desde julio de 2026",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Con un empleado de mínimo, la hora normal vale unos 8.338 pesos. El 25, unos 15.842.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15.842"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$8.338",
+            "texto": "hora normal con salario mínimo",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$15.842",
+            "texto": "la misma hora el 25 de diciembre",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En un turno de 8 horas, son unos 60.000 pesos extra por cada persona.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "60.000 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+$60 mil",
+          "etiqueta": "recargo de un turno de 8 horas",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y si cierras después de las 7 de la noche, cada hora suma otro 35 %.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7 de la noche"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7 p. m.",
+          "etiqueta": "desde esa hora cuenta como nocturna",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ojo: el 24 y el 31 no son festivos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Avenida carrera Séptima en el Parque del Chicó",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no son festivos"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de abrir el 25 o el 1 de enero, calcula si lo que vendes ese día cubre el recargo.",
+      "imagenes": [
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cubre el recargo"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Horas de cada turno"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Recargo del 90 %"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Ventas esperadas del día"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "En julio de 2027 sube al 100 %. Mándaselo a quien abra en Navidad.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Con la reforma laboral (Ley 2466 de 2025), el recargo por trabajar domingos y festivos es del 90 % desde el 1 de julio de 2026 y llega al 100 % el 1 de julio de 2027 (Bloomberg Línea). Con el salario mínimo de 2026, la hora ordinaria vale cerca de $8.338 y la hora del 25 de diciembre unos $15.842, con un recargo de unos $7.504 por hora (Publimetro). Las horas nocturnas van de 7:00 p. m. a 6:00 a. m. y tienen un recargo de 35 %, que se suma al festivo. El 24 y el 31 de diciembre no son festivos nacionales.\n\nEjemplo hipotético: un turno de 8 horas el 25 de diciembre genera unos $60.000 de recargo por empleado de salario mínimo (8 × $7.504). No describe a ningún negocio real. Información general, no asesoría laboral.\n\nFuentes: Publimetro (8 dic. 2026), Bloomberg Línea (1 jul. 2026).\n\n¿Vas a abrir el 25 de diciembre?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#ReformaLaboral",
+    "#Pymes",
+    "#Navidad",
+    "#NegociosColombia",
+    "#Emprendimiento"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Recargo festivo 90 % en diciembre de 2026, 100 % desde el 1 de julio de 2027; hora mínima $8.338, hora festiva $15.842, recargo $7.504; nocturna de 7 p. m. a 6 a. m. con 35 %; 24 y 31 no son festivos",
+      "url": "https://www.publimetro.co/noticias/2026/12/08/le-toca-trabajar-en-navidad-o-ano-nuevo-esto-es-lo-que-deben-pagarle-por-laborar-en-festivo/"
+    },
+    {
+      "afirmacion": "El recargo dominical y festivo pasó a 90 % el 1 de julio de 2026 (Ley 2466 de 2025)",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/pago-de-domingos-y-festivos-sube-al-90-desde-hoy-1-de-julio-de-2026-en-colombia/"
+    }
+  ]
+}

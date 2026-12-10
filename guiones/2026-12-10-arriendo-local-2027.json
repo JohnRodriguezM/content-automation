@@ -1,0 +1,206 @@
+{
+  "id": "2026-12-10-arriendo-local-2027",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tu local no tiene [[tope]]",
+    "dato": "Arriendo comercial en 2027",
+    "foto": "1.1",
+    "serie": "Cierre de 2026 · 4/4"
+  },
+  "tema": "Cuánto puede subir el arriendo de un local comercial en 2027: el tope del IPC solo aplica a vivienda (Ley 820 de 2003), en un local manda el contrato, y la inflación de 2026 va en 6,62 %",
+  "pregunta_principal": "¿Qué dice tu contrato sobre el aumento?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El arriendo de tu local no tiene tope legal.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Tu local, [[sin tope]]",
+      "destacar": [
+        "tope legal"
+      ],
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El tope del IPC es para la vivienda. Lo fija la Ley 820 de 2003.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza del 12 de octubre entrada principal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "para la vivienda"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "Ley 820",
+          "etiqueta": "el tope del IPC aplica solo a vivienda",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En un local comercial, el aumento es el que diga tu contrato.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tu contrato"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Si dice IPC, el aumento sale de la inflación de 2026, que a noviembre iba en 6,62 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá barrio La Concordia plaza de Mercado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,62 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6,62 %",
+          "etiqueta": "inflación anual a noviembre de 2026",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En un local de 3 millones, serían unos 199.000 pesos más al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "199.000 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$3 M",
+            "texto": "arriendo de hoy (ejemplo)",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "$3,2 M",
+            "texto": "con un aumento de 6,62 %",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y si el contrato no dice nada, no te lo pueden subir sin negociar contigo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin negociar"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Busca hoy en tu contrato la cláusula de reajuste: ahí dice cuánto y cuándo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Avenida carrera Séptima en el Parque del Chicó",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cláusula de reajuste"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Cláusula de reajuste"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Qué índice usa"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Desde qué fecha aplica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a alguien que pague arriendo de local.",
+      "imagenes": [
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "La Ley 820 de 2003 limita el reajuste anual del arriendo de vivienda urbana a la variación del IPC del año anterior, pero esa regla no aplica a los locales comerciales: allí el incremento es el que pacten las partes en el contrato (Gerencie; Bloomberg Línea). Si el contrato no pactó incremento, el arrendador no puede imponerlo unilateralmente y debe negociarlo (Gerencie). La inflación anual a noviembre de 2026 fue 6,62 % (DANE); el dato de todo 2026 se conoce en enero.\n\nEjemplo hipotético: un local de $3.000.000 con un reajuste de 6,62 % pasaría a unos $3.198.600 al mes. No describe a ningún negocio real. Información general, no asesoría legal: para un caso concreto, consulte a un abogado.\n\nFuentes: Gerencie, Bloomberg Línea (16 sep. 2026), DANE (IPC noviembre 2026).\n\n¿Qué dice tu contrato sobre el aumento?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#Arriendo",
+    "#LocalComercial",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Emprendimiento"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "En locales comerciales no hay tope legal; manda el contrato; sin pacto no hay aumento exigible unilateralmente",
+      "url": "https://www.gerencie.com/incremento-del-arrendamiento-en-locales-comerciales.html"
+    },
+    {
+      "afirmacion": "Ley 820 de 2003: reajuste de vivienda limitado al IPC del año anterior; locales dependen de lo pactado",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/cuanto-subira-el-arriendo-en-2027-la-inflacion-de-2026-fija-el-tope-y-un-experto-ya-proyecta-hasta-71/"
+    },
+    {
+      "afirmacion": "Inflación anual de 6,62 % en noviembre de 2026",
+      "url": "https://www.dane.gov.co/files/operaciones/IPC/nov2026/press-IPC-nov2026.pdf"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-10-inflacion-costos-negocio",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Vendes igual, [[ganas menos]]",
+    "dato": "Inflación de noviembre: 6,62 %",
+    "foto": "1.1",
+    "serie": "Cierre de 2026 · 1/4"
+  },
+  "tema": "La inflación anual llegó a 6,62 % en noviembre de 2026: qué subió más (restaurantes, alimentos, electricidad) y por qué un negocio que vende lo mismo hoy gana menos",
+  "pregunta_principal": "¿Cuánto te subieron tus insumos este año?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Si vendes lo mismo que hace un año, hoy estás ganando menos.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Vendes igual, [[ganas menos]]",
+      "destacar": [
+        "ganando menos"
+      ],
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El DANE confirmó que la inflación anual llegó a 6,62 % en noviembre.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,62 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6,62 %",
+          "etiqueta": "inflación anual a noviembre de 2026",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hace un año iba en 5,30 %. Y ya van diez meses al alza.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá barrio La Concordia plaza de Mercado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "diez meses"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "5,30 %",
+            "texto": "noviembre de 2025",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "6,62 %",
+            "texto": "noviembre de 2026",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Lo que más subió: restaurantes y hoteles, 9,65 %. Alimentos, 8,27 %.",
+      "imagenes": [
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "9,65 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Cuánto subió en un año",
+          "items": [
+            {
+              "texto": "Restaurantes",
+              "valor": 9.65,
+              "etiqueta": "9,65 %"
+            },
+            {
+              "texto": "Alimentos",
+              "valor": 8.27,
+              "etiqueta": "8,27 %"
+            },
+            {
+              "texto": "Promedio",
+              "valor": 6.62,
+              "etiqueta": "6,62 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y la electricidad, 11,15 %.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "11,15 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+11,15 %",
+          "etiqueta": "electricidad en un año",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Si tu negocio vive de comida o de energía, tu costo subió más que el promedio.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza del 12 de octubre entrada principal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más que el promedio"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de poner precios para enero, calcula cuánto te cuesta hoy cada producto. No lo que te costaba hace un año.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "hoy"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Costo de hoy por producto"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Precio para enero"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Margen real"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mañana: cuánto te cuesta abrir el 25 de diciembre.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Según el DANE, la inflación anual en Colombia llegó a 6,62 % en noviembre de 2026, frente a 5,30 % en noviembre de 2025. En el último año, restaurantes y hoteles subieron 9,65 %, alimentos y bebidas no alcohólicas 8,27 % y la electricidad 11,15 % (La República, con datos del DANE). La Silla Vacía reporta diez meses de inflación al alza.\n\nUn negocio cuyo insumo principal es comida o energía enfrentó alzas de costos por encima del promedio. Revisar el costo actual de cada producto antes de fijar precios para 2027 ayuda a saber el margen real.\n\nFuentes: DANE (boletín IPC noviembre 2026), La República (7 dic. 2026), La Silla Vacía (dic. 2026).\n\n¿Cuánto te subieron tus insumos este año?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#Inflacion",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Emprendimiento",
+    "#Precios"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Inflación anual 6,62 % en noviembre de 2026; 5,30 % en noviembre de 2025; restaurantes y hoteles 9,65 %, alimentos 8,27 %",
+      "url": "https://www.dane.gov.co/files/operaciones/IPC/nov2026/press-IPC-nov2026.pdf"
+    },
+    {
+      "afirmacion": "Electricidad subió 11,15 % en el último año; detalle por divisiones",
+      "url": "https://www.larepublica.co/economia/la-inflacion-anual-llego-a-6-62-en-noviembre-jalonada-por-restaurantes-y-alimentos-4542663"
+    },
+    {
+      "afirmacion": "Diez meses de inflación al alza",
+      "url": "https://www.lasillavacia.com/en-vivo/inflacion-llego-a-662-en-noviembre-van-diez-meses-al-alza/"
+    }
+  ]
+}

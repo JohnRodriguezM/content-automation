@@ -1,0 +1,206 @@
+{
+  "id": "2026-12-10-banco-republica-18-diciembre",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tu crédito se decide [[el 18]]",
+    "dato": "Tasa del Banco de la República",
+    "foto": "1.1",
+    "serie": "Cierre de 2026 · 3/4"
+  },
+  "tema": "La última reunión del año del Banco de la República (18 de diciembre de 2026): tasa en 12,25 %, la votación dividida de octubre y la inflación al alza, y qué revisar si un negocio tiene o va a pedir crédito",
+  "pregunta_principal": "¿Tu crédito es de tasa fija o variable?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] El 18 de diciembre se decide cuánto te cuesta endeudarte.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República en Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Tu crédito, [[el 18]]",
+      "destacar": [
+        "18 de diciembre"
+      ],
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ese día se reúne por última vez en el año la junta del Banco de la República.",
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Edificio Banco de la República",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "última vez"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "18 dic.",
+          "etiqueta": "última reunión del año de la junta",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy su tasa de interés está en 12,25 %.",
+      "imagenes": [
+        {
+          "busqueda": "Av 7 Edificio Banco de la República Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12,25 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12,25 %",
+          "etiqueta": "tasa del Banco de la República",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En octubre la dejaron igual, pero por poco: cuatro votos contra tres que querían subirla.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por poco"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "4",
+            "texto": "votos por dejarla igual",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "3",
+            "texto": "votos por subirla",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y la inflación de noviembre volvió a subir, a 6,62 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,62 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Cuando esa tasa sube, los bancos suelen cobrar más por los créditos nuevos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Avenida carrera Séptima en el Parque del Chicó",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "créditos nuevos"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si vas a endeudarte en enero, cotiza ya. Y mira si tu crédito es de tasa fija o variable.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "fija o variable"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "¿Tasa fija o variable?"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Cotiza antes del 18"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Decisión: 18 de diciembre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mañana: cuánto te pueden subir el arriendo del local en 2027.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "La Junta Directiva del Banco de la República tiene su última reunión de 2026 el viernes 18 de diciembre. La tasa de interés de intervención está en 12,25 %. En octubre, la Junta la mantuvo con cuatro votos a favor y tres que pedían subirla 25 puntos básicos, y los analistas elevaron a 6,9 % su expectativa de inflación para diciembre (Portafolio). La inflación anual de noviembre fue 6,62 % (DANE).\n\nCuando la tasa de intervención sube, los bancos tienden a encarecer los créditos nuevos; los créditos a tasa variable pueden cambiar de cuota. Este video no anticipa la decisión de la Junta. Información general, no asesoría financiera.\n\nFuentes: Portafolio (7 dic. 2026), Banco de la República (calendario de la Junta), DANE (IPC noviembre 2026).\n\n¿Tu crédito es de tasa fija o variable?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#BancoDeLaRepublica",
+    "#TasasDeInteres",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Credito"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Última reunión el 18 de diciembre; tasa en 12,25 %; votación 4-3 en octubre; expectativa de inflación de 6,9 % para diciembre",
+      "url": "https://www.portafolio.co/economia/finanzas/inflacion-se-mantiene-al-alza-y-presiona-al-banco-de-la-republica-antes-de-su-ultima-reunion-del-ano-507904"
+    },
+    {
+      "afirmacion": "Reunión de la Junta Directiva de diciembre de 2026",
+      "url": "https://www.banrep.gov.co/es/noticias/calendario-actividades-junta-directiva/reunion-diciembre-2026"
+    },
+    {
+      "afirmacion": "Inflación anual de 6,62 % en noviembre de 2026",
+      "url": "https://www.dane.gov.co/files/operaciones/IPC/nov2026/press-IPC-nov2026.pdf"
+    }
+  ]
+}
