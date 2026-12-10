@@ -282,7 +282,8 @@ const Barras: React.FC<{ v: PiezaContraste }> = ({ v }) => {
     );
   };
   return (
-    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 330 }}>
+    // paddingBottom 480: los rótulos de las barras terminan hacia y=1170, encima de los subtítulos (que arrancan en ~1190).
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 480 }}>
       <div style={{ display: "flex", gap: 60, alignItems: "flex-end", borderBottom: "4px solid rgba(255,255,255,0.5)", paddingBottom: 0 }}>
         {barra(v.antes, a, "#7b8191", 2)}
         {barra(v.despues, b, ROJO, 12)}

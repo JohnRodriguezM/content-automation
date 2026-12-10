@@ -255,7 +255,9 @@ const EscenaBarras: React.FC<{ items: ItemBarra[]; dur: number }> = ({ items, du
     [items],
   );
   const angulo = interpolate(f, [0, dur], [-0.3, 0.24], clamp);
-  const r = 3.2 + items.length * 0.9; // más columnas, cámara más lejos para que quepan las etiquetas
+  // Más columnas, cámara más lejos para que quepan las etiquetas. Mínimo 6: con 2 columnas (r=5) la cifra de la más alta
+  // quedaba cortada por el borde de arriba del lienzo.
+  const r = Math.max(6, 3.2 + items.length * 0.9);
   const cam = new THREE.Vector3(Math.sin(angulo) * r, 2.1, Math.cos(angulo) * r);
   return (
     <>
