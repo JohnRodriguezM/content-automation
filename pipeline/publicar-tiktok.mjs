@@ -264,7 +264,8 @@ async function carruselesTikTok(e, ahora) {
   for (const c of CARRUSELES) {
     if (hoy < c.desde) continue;
     const horas = (horaFranja(hoy, c.hora) - ahora) / 3600e3;
-    if (horas > VENTANA || horas < -TARDE) continue;
+    // Ventana de 4 h, como el archivo de YouTube: la corrida de las 17:47 ya deja programado el de las 20:45.
+    if (horas > VENTANA_ARCHIVO || horas < -TARDE) continue;
     const corto = h.find((x) => x.narrador === "john" && x.id.startsWith(hoy) && x.franja === c.corto && x.publicado !== true);
     if (!corto) continue;
     const clave = `carrusel:${corto.id}`;

@@ -73,10 +73,11 @@ const FRANJAS = [
 ];
 
 // Carruseles (11-dic, pedido de John: 7 videos + 2 carruseles al día): el del corto de esa franja de TikTok, unas horas
-// después de su reel para no tapar su arranque. Mismas horas en TikTok (publicar-tiktok.mjs, CARRUSELES).
+// después de su reel. Las horas coinciden con corridas que ya existen (la tarea programada dispara este publicador a
+// las :31): el carrusel sale en la misma corrida, después del video de esa franja. En TikTok van a las 12:00 y 20:45.
 const FRANJAS_CARRUSEL = [
-  { hora: "12:00", corto: "07:30", desde: "2026-12-11" },
-  { hora: "20:45", corto: "19:30", desde: "2026-12-11" }, // Guerra de marcas: la que más comentarios saca
+  { hora: "13:30", corto: "07:30", desde: "2026-12-11" },
+  { hora: "21:30", corto: "19:30", desde: "2026-12-11" }, // Guerra de marcas: la que más comentarios saca
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -644,6 +645,8 @@ async function publicar() {
   log(`  ${v.nombre}, ${v.duracion.toFixed(1)} s`);
   await publicarEn(reg, v, false);
   await guardarEstado(e);
+  // Y en la misma corrida, el carrusel vencido (si hay): las corridas son una por franja y siempre traen un video.
+  await publicarCarruselProgramado(e);
 }
 
 const paso = process.argv[2];
