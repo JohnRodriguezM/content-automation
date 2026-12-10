@@ -1,0 +1,104 @@
+name: Render 3D (Blender)
+
+# Escenas 3D para videos de clientes (blender/<escena>.py, Blender 4.2 como módulo de Python, Cycles en CPU).
+# Los cuadros se reparten en tramos que corren en paralelo; cada tramo se codifica y se sube a Drive, y el último
+# paso los une en clientes/<cliente>/material/3d/<nombre>.mp4 (de ahí lo toman los guiones con plantilla "pro").
+# Los insumos (logo en polígonos, fotos) salen de clientes/<cliente>/material/; nada del cliente queda en el repo.
+on:
+  workflow_dispatch:
+    inputs:
+      escena:
+        description: "Script de blender/ sin .py (logo, vitrina)"
+        required: true
+      cliente:
+        description: "Carpeta del cliente en Drive"
+        required: true
+      nombre:
+        description: "Nombre del video que sale (sin .mp4)"
+        required: true
+      cuadros:
+        description: "Total de cuadros (30 por segundo)"
+        required: false
+        default: "150"
+      tramos:
+        description: "Cuántos trabajos en paralelo"
+        required: false
+        default: "10"
+      args:
+        description: "Argumentos extra para el script (ej.: --metal plata --muestras 32)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+env:
+  RCLONE_CONFIG_DRIVE_TYPE: drive
+  RCLONE_CONFIG_DRIVE_SCOPE: drive
+  RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+  RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+  ESCENA: ${{ inputs.escena }}
+  CLIENTE: ${{ inputs.cliente }}
+  NOMBRE: ${{ inputs.nombre }}
+  CUADROS: ${{ inputs.cuadros }}
+  TRAMOS: ${{ inputs.tramos }}
+  ARGS: ${{ inputs.args }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.p.outputs.matriz }}
+    steps:
+      - id: p
+        run: |
+          [[ "$ESCENA" =~ ^[a-z0-9-]+$ && "$CLIENTE" =~ ^[a-z0-9-]+$ && "$NOMBRE" =~ ^[a-z0-9-]+$ && "$CUADROS" =~ ^[0-9]+$ && "$TRAMOS" =~ ^[0-9]+$ ]] || { echo "entrada inválida"; exit 1; }
+          [[ "$ARGS" =~ ^[-a-zA-Z0-9_.,=/\ ]*$ ]] || { echo "args inválidos"; exit 1; }
+          python3 -c "
+          import json; n=$CUADROS; t=min($TRAMOS,n); paso=-(-n//t)
+          print('matriz='+json.dumps([{'i':i,'ini':1+i*paso,'fin':min(n,(i+1)*paso)} for i in range(t) if 1+i*paso<=n]))" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        t: ${{ fromJson(needs.plan.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip, cache-dependency-path: blender/requisitos.txt }
+      - name: Blender 4.2 (bpy), rclone y ffmpeg
+        run: |
+          pip install -q -r blender/requisitos.txt
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 >/dev/null
+      - name: Insumos del cliente
+        run: |
+          mkdir -p insumos
+          rclone copy "drive:clientes/$CLIENTE/material/3d/" insumos/ --exclude "*.mp4" --exclude "tramos/**"
+          rclone copy "drive:clientes/$CLIENTE/material/" insumos/fotos/ --include "instagram/*.jpg" --include "*.png"
+          echo "Insumos: $(find insumos -type f | wc -l) archivos"
+      - name: Render del tramo ${{ matrix.t.i }}
+        run: |
+          python blender/$ESCENA.py -- --insumos insumos --salida cuadros --ini ${{ matrix.t.ini }} --fin ${{ matrix.t.fin }} $ARGS 2>&1 | grep -E "listo|Error|rror|Traceback" | tail -40
+          ls cuadros/*.png >/dev/null
+          ffmpeg -v error -y -framerate 30 -start_number ${{ matrix.t.ini }} -i cuadros/%04d.png -c:v libx264 -preset slow -crf 12 -pix_fmt yuv420p tramo.mp4
+          rclone copyto tramo.mp4 "drive:clientes/$CLIENTE/material/3d/tramos/$NOMBRE-$(printf %03d ${{ matrix.t.i }}).mp4"
+
+  unir:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - name: Unir tramos
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          rclone copy "drive:clientes/$CLIENTE/material/3d/tramos/" t/ --include "$NOMBRE-*.mp4"
+          ls t/ | sort | sed "s/^/file 't\//; s/$/'/" > lista.txt
+          ffmpeg -v error -y -f concat -safe 0 -i lista.txt -c copy -movflags +faststart "$NOMBRE.mp4"
+          rclone copyto "$NOMBRE.mp4" "drive:clientes/$CLIENTE/material/3d/$NOMBRE.mp4"
+          echo "Listo: $(ffprobe -v error -show_entries format=duration -of csv=p=0 $NOMBRE.mp4) s"
