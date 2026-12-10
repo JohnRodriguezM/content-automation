@@ -1,0 +1,35 @@
+name: Copiar archivos dentro de Drive
+
+# Arma carpetas de entrega (ej. las propuestas para un cliente) copiando archivos ya hechos con otro nombre.
+# Cada par es origen>destino, rutas dentro de "Content Automation · Videos". No borra nada.
+on:
+  workflow_dispatch:
+    inputs:
+      pares:
+        description: "Pares origen>destino separados por espacio"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PARES: ${{ inputs.pares }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Copiar
+        run: |
+          n=0
+          for par in $PARES; do
+            o="${par%%>*}"; d="${par#*>}"
+            for r in "$o" "$d"; do [[ "$r" =~ ^[A-Za-z0-9_./-]+$ && "$r" != *..* ]] || { echo "ruta inválida"; exit 1; }; done
+            rclone copyto "drive:$o" "drive:$d" && n=$((n+1))
+          done
+          echo "Copiados: $n"
