@@ -90,3 +90,15 @@ export const estimarTiming = (gOriginal: Guion, wps = 2.7): Timing => {
   escenas[escenas.length - 1].fin = t + 0.6;
   return { duracion: t, escenas, palabras };
 };
+
+/** Tiempos de un guion sin voz (plantilla pro): cada escena dura su `pro.duracion` (por defecto 2,5 s). */
+export const timingSinVoz = (g: Guion): Timing => {
+  let t = 0;
+  const escenas = g.escenas.map((e) => {
+    const d = e.pro?.duracion ?? 2.5;
+    const r = { inicio: t, fin: t + d };
+    t += d;
+    return r;
+  });
+  return { duracion: t, escenas, palabras: [] };
+};

@@ -27,8 +27,7 @@ import { renderMedia, renderStill, selectComposition } from "@remotion/renderer"
 import { COLA_TARJETA, guionSchema, type Guion, type Timing, type VideoProps } from "../src/schema";
 import { resolverImagenes } from "./imagenes";
 import { captionInstagram, captionTikTok } from "./captions";
-import { estimarTiming, sinEtiquetas, textoNarracion, timingDesdeAlineacion, type Alineacion } from "../src/timing";
-import { timingSinVoz } from "../src/Pro";
+import { estimarTiming, sinEtiquetas, textoNarracion, timingDesdeAlineacion, timingSinVoz, type Alineacion } from "../src/timing";
 
 const RAIZ = path.resolve(__dirname, "..");
 try { process.loadEnvFile(path.join(RAIZ, ".env")); } catch { /* sin .env: se usan las variables del entorno */ }

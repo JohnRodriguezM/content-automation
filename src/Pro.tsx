@@ -9,7 +9,7 @@ import React from "react";
 import {
   AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig,
 } from "remotion";
-import type { Escena, Guion, Palabra, VideoProps } from "./schema";
+import type { Escena, Palabra, VideoProps } from "./schema";
 
 /**
  * Plantilla "pro" para clientes (9-dic, JJ Autos): video real (sus reels, tomas propias o escenas 3D de Blender) a
@@ -455,16 +455,3 @@ const Escenario: React.FC<{ e: Escena; dur: number; tema: Tema }> = ({ e, dur, t
     </AbsoluteFill>
   );
 };
-
-/** Tiempos de un guion sin voz: cada escena dura su `pro.duracion` (por defecto 2,5 s). */
-export const timingSinVoz = (g: Guion) => {
-  let t = 0;
-  const escenas = g.escenas.map((e) => {
-    const d = e.pro?.duracion ?? 2.5;
-    const r = { inicio: t, fin: t + d };
-    t += d;
-    return r;
-  });
-  return { duracion: t, escenas, palabras: [] as Palabra[] };
-};
-
