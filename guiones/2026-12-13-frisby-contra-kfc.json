@@ -22,7 +22,7 @@
           "filtro": "ninguno"
         },
         {
-          "busqueda": "KFC restaurant",
+          "busqueda": "Looking down into KFC bucket of fried chicken (34956588243)",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -77,7 +77,7 @@
           "filtro": "ninguno"
         },
         {
-          "busqueda": "fried chicken meal",
+          "busqueda": "fried chicken",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -100,12 +100,6 @@
       "bloque": "decision",
       "narracion": "Y cerca de un millón de pollos al mes.",
       "imagenes": [
-        {
-          "busqueda": "fried chicken bucket",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
         {
           "busqueda": "fried chicken",
           "fuente": "commons",
@@ -130,13 +124,7 @@
       "narracion": "[pause] Pero KFC, con 110 locales menos, vende cerca de un millón.",
       "imagenes": [
         {
-          "busqueda": "KFC restaurant",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "fried chicken bucket",
+          "busqueda": "Looking down into KFC bucket of fried chicken (34956588243)",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -170,12 +158,6 @@
       "narracion": "La marca es gringa, pero aquí la opera un grupo ecuatoriano.",
       "imagenes": [
         {
-          "busqueda": "Almacenes Tía Ecuador",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
           "busqueda": "Guayaquil",
           "fuente": "commons",
           "modo": "relleno",
@@ -198,7 +180,13 @@
       "narracion": "[serious] Su meta: liderar en ventas en cuatro o cinco años.",
       "imagenes": [
         {
-          "busqueda": "KFC restaurant",
+          "busqueda": "Guayaquil",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Looking down into KFC bucket of fried chicken (34956588243)",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
