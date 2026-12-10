@@ -1,8 +1,10 @@
 """
 Vitrina 3D: un salón oscuro con piso negro que refleja, una fila de paneles iluminados con las fotos reales de los
 carros (como cajas de luz) y la cámara que pasa frente a cada uno hasta llegar al logo de la marca en metal.
-Los textos (nombre, precio) los pone después la plantilla "pro" de Remotion: el panel i queda centrado en el
-cuadro 30 + 60·i (a 30 cuadros por segundo) y el logo al final.
+Los textos (nombre, precio) los pone después la plantilla "pro" de Remotion. La cámara se detiene frente a cada panel
+(--pausa cuadros, con una deriva lenta) y viaja rápido al siguiente (--viaje cuadros, con desenfoque de movimiento):
+el panel i está de frente desde el cuadro 25 + (pausa+viaje)·i durante `pausa` cuadros (a 30 por segundo), y el
+logo al final. El script imprime los tiempos en segundos para armar el guion.
 
   python blender/vitrina.py -- --insumos insumos/ --fotos a.jpg,b.jpg,... --salida cuadros/ --ini 1 --fin 360 \
       [--ancho 1080 --alto 1920 --muestras 32]
@@ -19,6 +21,8 @@ a.add_argument("--fin", type=int, default=360)
 a.add_argument("--ancho", type=int, default=1080)
 a.add_argument("--alto", type=int, default=1920)
 a.add_argument("--muestras", type=int, default=32)
+a.add_argument("--pausa", type=int, default=54)
+a.add_argument("--viaje", type=int, default=22)
 args = a.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else [])
 
 fotos = []
@@ -41,6 +45,8 @@ esc.cycles.diffuse_bounces = 2
 esc.cycles.glossy_bounces = 3
 esc.render.resolution_x, esc.render.resolution_y = args.ancho, args.alto
 esc.render.fps = 30
+esc.render.use_motion_blur = True  # los viajes entre paneles son rápidos: el desenfoque los hace ver de cámara real
+esc.render.motion_blur_shutter = 0.5
 esc.render.image_settings.file_format = "PNG"
 esc.render.image_settings.color_mode = "RGB"
 try:
@@ -206,7 +212,7 @@ if os.path.exists(ruta_logo):
     caja.visible_camera = False
     caja.visible_diffuse = False
 
-# --- Cámara: recorre la fila (panel i centrado en el cuadro 30 + 60·i) y termina de frente al logo ---
+# --- Cámara: se detiene frente a cada panel (deriva lenta) y viaja rápido al siguiente; termina de frente al logo ---
 cd = bpy.data.cameras.new("cam")
 cd.lens = 28
 cd.dof.use_dof = True
@@ -217,12 +223,17 @@ esc.camera = cam
 foco = bpy.data.objects.new("foco", None)
 esc.collection.objects.link(foco)
 cd.dof.focus_object = foco
-claves = []
+P, V = args.pausa, args.viaje
+claves = [(1, (xs[0] - 3.0, -4.2, 1.0), (xs[0] - 0.5, 0, 1.3))]
+tiempos = []
 for i, x in enumerate(xs):
-    claves.append((30 + 60 * i, (x - 1.25, -3.35, 1.1), (x + 0.3, 0, 1.32)))
-fin = 30 + 60 * len(xs) + 60
-claves.insert(0, (1, (xs[0] - 3.0, -4.2, 1.0), (xs[0] - 0.5, 0, 1.3)))
-claves.append((fin - 25, (x_logo - 0.4, -3.7, 0.95), (x_logo, 0.6, 0.95)))
+    llega = 25 + (P + V) * i
+    claves.append((llega, (x - 1.4, -3.3, 1.12), (x + 0.25, 0, 1.32)))
+    claves.append((llega + P, (x - 1.1, -3.4, 1.08), (x + 0.35, 0, 1.32)))
+    tiempos.append((round(llega / 30, 2), round((llega + P) / 30, 2)))
+llega_logo = claves[-1][0] + V + 8
+fin = llega_logo + 55
+claves.append((llega_logo, (x_logo - 0.4, -3.7, 0.95), (x_logo, 0.6, 0.95)))
 claves.append((fin, (x_logo, -3.5, 0.95), (x_logo, 0.6, 0.95)))
 for f, p, m in claves:
     cam.location = p
@@ -231,11 +242,13 @@ for f, p, m in claves:
     cam.keyframe_insert("location", frame=f)
     cam.keyframe_insert("rotation_euler", frame=f)
     foco.keyframe_insert("location", frame=f)
+print("paneles de frente (s):", json.dumps(tiempos), "logo desde", round(llega_logo / 30, 2), flush=True)
 esc.frame_start, esc.frame_end = 1, fin
 for o in (cam, foco):
     for fc in o.animation_data.action.fcurves:
         for k in fc.keyframe_points:
             k.interpolation = "BEZIER"
+            k.handle_left_type = k.handle_right_type = "AUTO_CLAMPED"  # sin pasarse de largo en las pausas
 print(f"cuadros totales: {fin}", flush=True)
 
 for f in range(args.ini, min(args.fin, fin) + 1):
