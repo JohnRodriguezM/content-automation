@@ -1,0 +1,319 @@
+{
+  "id": "2026-12-10-falabella-compra-corona-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "logo": {
+    "busqueda": "Falabella.svg",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "portada": {
+    "texto": "¿Qué otra marca maneja [[Falabella]] en Colombia?",
+    "dato": "Calculó US$600M para traerla",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Falabella también opera IKEA en Colombia: en 2018 firmó con Inter IKEA para traerla a Chile, Colombia y Perú (inversión estimada de US$600 millones y al menos 9 tiendas en 10 años); la primera tienda colombiana abrió el 28 de septiembre de 2023 en Mallplaza NQS (Bogotá), con 26.000 m² y filas desde la noche anterior; hoy está en Bogotá, Medellín y Cali",
+  "pregunta_principal": "¿Qué otra marca maneja Falabella en Colombia?",
+  "respuesta": [
+    "IKEA"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Falabella ya manda sola en sus tiendas en Colombia. Pero maneja otra marca que conoces. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Sede Banco Falabella Bogotá agst 2018",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Falabella Mallplaza Vespucio, La Florida, Santiago 20240604",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otra marca"
+      ],
+      "titulo": "Tiene [[otra marca]]",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Falabella",
+            "texto": "tiendas, banco y seguros",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "?",
+            "texto": "la otra marca",
+            "icono": "pregunta"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Una cadena de muebles famosa en el mundo.",
+      "imagenes": [
+        {
+          "busqueda": "Allen key hex key set",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "shopping mall interior escalator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "muebles"
+      ],
+      "orden": "fp",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Cadena de [[muebles]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2018, Falabella firmó un acuerdo para traerla a Colombia, Chile y Perú.",
+      "imagenes": [
+        {
+          "busqueda": "Falabella Mallplaza Vespucio, La Florida, Santiago 20240604",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Sede Banco Falabella Bogotá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2018"
+      ],
+      "fecha": "2018",
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Colombia"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Chile"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Perú"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Calculó 600 millones de dólares y mínimo nueve tiendas.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "600 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$600M",
+          "etiqueta": "inversión estimada",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2023 abrió la primera en Bogotá: hubo filas desde la noche anterior.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "filas"
+      ],
+      "fecha": "SEP. 2023",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "26.000 m²",
+          "etiqueta": "primera tienda, Bogotá",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Hoy también está en Medellín y Cali.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Medellín",
+        "Cali"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Bogotá"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Medellín"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Cali"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es IKEA. La marca es sueca, pero aquí la opera Falabella.",
+      "imagenes": [
+        {
+          "busqueda": "IKEA store",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "IKEA flat pack furniture",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "IKEA warehouse self-serve",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "IKEA"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Suecia",
+            "texto": "la marca",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "Falabella",
+            "texto": "la opera en Colombia",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "busqueda": "IKEA store",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Qué otra marca maneja Falabella en Colombia? IKEA. En mayo de 2018, Falabella firmó con Inter IKEA Systems, dueña de la franquicia mundial, un acuerdo para desarrollar y operar las primeras tiendas IKEA de Suramérica, en Chile, Colombia y Perú: al menos nueve tiendas en diez años y una inversión estimada de US$600 millones (La República).\n\nLa primera tienda en Colombia abrió el 28 de septiembre de 2023 en Mallplaza NQS, Bogotá: 26.000 metros cuadrados en tres pisos y más de 6.000 productos (IKEA). Hubo filas desde la noche anterior (La República). Hoy IKEA funciona en Bogotá, Medellín y Cali, y la operación local la gestiona el Grupo Falabella (La República, mayo de 2026).\n\nEsta es la parte 2: en la parte 1 contamos cómo Falabella le compró a Organización Corona su parte de las tiendas, el banco y los seguros en Colombia.\n\nFuentes: La República (17 may. 2018; 28 sep. 2023; 26 may. 2026), IKEA (28 sep. 2023).\n\nMándaselo a quien vio la parte 1.\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#IKEA",
+    "#Falabella",
+    "#DeQuienEs",
+    "#IKEAColombia",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "En 2018 SACI Falabella firmó un memorándum con Inter IKEA Systems para desarrollar y operar IKEA en Chile, Colombia y Perú: al menos nueve tiendas en 10 años, inversión estimada de US$600 millones",
+      "url": "https://www.larepublica.co/empresas/falabella-suscribio-acuerdo-con-ikea-para-operar-la-cadena-en-chile-peru-y-colombia-2727693"
+    },
+    {
+      "afirmacion": "La primera tienda IKEA de Colombia abrió el 28 de septiembre de 2023 en Mallplaza NQS, Bogotá, con 26.000 m² y más de 6.000 productos, junto con Falabella",
+      "url": "https://www.ikea.com/global/en/newsroom/retail/opening-store-colombia-230928"
+    },
+    {
+      "afirmacion": "Filas desde la noche anterior para entrar a la tienda de IKEA en Bogotá el día de la apertura",
+      "url": "https://www.larepublica.co/empresas/largas-filas-para-ingresar-a-la-tienda-de-ikea-en-bogota-3715815"
+    },
+    {
+      "afirmacion": "La operación local de IKEA la gestiona el Grupo Falabella; funciona en Bogotá, Medellín y Cali",
+      "url": "https://www.larepublica.co/empresas/ikea-colombia-sigue-su-expansion-en-el-pais-pese-a-los-ajustes-globales-del-grupo-4401335"
+    }
+  ]
+}
