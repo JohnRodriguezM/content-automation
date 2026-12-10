@@ -67,11 +67,29 @@ export const motionSchema = z.discriminatedUnion("tipo", [
   }),
 ]);
 
+// Plantilla "editorial" (clientes, 9-dic): qué muestra cada escena sobre el fondo blanco (ver src/Editorial.tsx).
+// [[palabra]] sale en el color de acento y \n parte la línea.
+export const editorialSchema = z.object({
+  vista: z.enum(["titulo", "foto", "auto", "cifra", "versus", "sino", "cierre"]),
+  sobre: z.string().max(40).optional(), // línea corta en mayúsculas espaciadas ("ESTA NAVIDAD", "TOYOTA")
+  etiqueta: z.string().max(40).optional(), // píldora negra rellena
+  pildora: z.string().max(40).optional(), // píldora con borde ("TODAVÍA NO ES LEY", "RESPONDE")
+  serif: z.string().max(60).optional(), // línea elegante en cursiva (en "auto" y "foto", el nombre en serif normal)
+  grande: z.string().max(40).optional(), // mayúsculas negras gruesas
+  texto: z.string().max(90).optional(), // serif normal más pequeña (en "cierre": la web)
+  sello: z.string().max(40).optional(), // sello sobre la foto ("AHORA", "PRIMER DEBATE · APROBADO")
+  antes: z.string().max(10).optional(), // "cifra": 5% → 19%
+  despues: z.string().max(10).optional(),
+  insignia: z.string().max(16).optional(),
+  opciones: z.array(z.string().max(24)).max(2).optional(), // "versus": píldoras debajo; "sino": textos de los botones
+  nota: z.string().max(160).optional(), // letra pequeña abajo (condiciones, "proyecto en trámite")
+});
+
 export const escenaSchema = z.object({
   bloque: z.enum(["gancho", "contexto", "decision", "consecuencia", "aprendizaje", "cierre"]),
   narracion: z.string().min(1),
   // 1-6 imágenes; en el tablero caen una tras otra (más imágenes = escenas más dinámicas)
-  imagenes: z.array(imagenSchema).min(1).max(6),
+  imagenes: z.array(imagenSchema).max(6), // al menos 1, salvo en las escenas de la plantilla editorial (ver guionSchema)
   // Palabras de la narración que salen en serif dorada en los subtítulos
   destacar: z.array(z.string()).default([]),
   // Título grande sobre la imagen (solo en el gancho, normalmente)
@@ -90,6 +108,8 @@ export const escenaSchema = z.object({
   // Estilo documental: orden de los planos, "f" = siguiente foto, "p" = siguiente pieza (ej. "pfpf").
   // Si falta, se intercalan foto, pieza, foto… Lo que sobre se agrega al final.
   orden: z.string().regex(/^[fp]+$/).optional(),
+  // Plantilla editorial: qué mostrar en esta escena
+  editorial: editorialSchema.optional(),
 });
 
 export const guionSchema = z.object({
@@ -111,7 +131,10 @@ export const guionSchema = z.object({
     fondoLogo: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(), // por defecto, el primario (logos blancos)
     cierre: z.string().max(40).optional(),
     contacto: z.string().max(40).optional(),
+    detalle: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(), // plantilla editorial: la línea bajo el logo del cierre
   }).optional(),
+  // Plantilla del video. "editorial": fondo blanco y diseño de revista (clientes como JJ Autos). Sin plantilla: la del estilo.
+  plantilla: z.enum(["editorial"]).optional(),
   // Portada (JPG para la cuadrícula del perfil). Por defecto: título del gancho sobre la primera foto.
   // texto admite [[palabra]] resaltada; foto = "escena.imagen" (ej. "1.1"); dato = franja roja debajo.
   portada: z.object({
@@ -136,6 +159,11 @@ export const guionSchema = z.object({
   caption: z.string().max(1800), // + crédito + hashtags debe quedar bajo 2.200 (Instagram)
   hashtags: z.array(z.string().regex(/^#\S+$/)).min(3).max(10),
   fuentes: z.array(z.object({ afirmacion: z.string(), url: z.string().url() })),
+}).superRefine((g, ctx) => {
+  g.escenas.forEach((e, i) => {
+    if (!e.imagenes.length && !(g.plantilla === "editorial" && e.editorial))
+      ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["escenas", i, "imagenes"], message: "cada escena necesita al menos 1 imagen" });
+  });
 });
 
 export type Imagen = z.infer<typeof imagenSchema>;

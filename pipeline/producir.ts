@@ -176,7 +176,7 @@ function acelerar(audio: string | null, timing: Timing): { audio: string | null;
   };
 }
 
-async function render(props: VideoProps, salida: string, id: "Video" | "Motion" | "Mixto" | "Tablero" | "Documental") {
+async function render(props: VideoProps, salida: string, id: "Video" | "Motion" | "Mixto" | "Tablero" | "Documental" | "Editorial") {
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: PUBLIC });
   const browserExecutable = process.env.REMOTION_BROWSER || null;
   // WebGL por software (SwiftShader vía ANGLE) para las piezas 3D de src/Tres.tsx: funciona sin GPU en el runner
@@ -214,9 +214,13 @@ function normalizarVolumen(video: string) {
 async function portada(guion: Guion, salida: string) {
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: PUBLIC });
   const browserExecutable = process.env.REMOTION_BROWSER || null;
-  const inputProps: VideoProps = { guion, timing: { duracion: 1, escenas: guion.escenas.map(() => ({ inicio: 0, fin: 1 })), palabras: [] }, audio: null, musica: null };
-  const composition = await selectComposition({ serveUrl, id: "Portada", inputProps, browserExecutable });
-  await renderStill({ composition, serveUrl, frame: 0, output: salida, inputProps, browserExecutable, imageFormat: "jpeg", jpegQuality: 90 });
+  // Plantilla editorial: la portada es un cuadro del propio video (la primera escena ya armada), no la del canal
+  const editorial = guion.plantilla === "editorial";
+  const inputProps: VideoProps = editorial
+    ? { guion, timing: { ...estimarTiming(guion), palabras: [] }, audio: null, musica: null, usuario: guion.marca?.contacto ?? "marca" }
+    : { guion, timing: { duracion: 1, escenas: guion.escenas.map(() => ({ inicio: 0, fin: 1 })), palabras: [] }, audio: null, musica: null };
+  const composition = await selectComposition({ serveUrl, id: editorial ? "Editorial" : "Portada", inputProps, browserExecutable });
+  await renderStill({ composition, serveUrl, frame: editorial ? 40 : 0, output: salida, inputProps, browserExecutable, imageFormat: "jpeg", jpegQuality: 90 });
   console.log(`✓ portada: ${salida}`);
 }
 
@@ -290,12 +294,13 @@ async function main() {
       e.imagenes.filter((im) => !im.archivo).forEach((im) => sinImagen.push(`${i + 1}: "${im.busqueda}"`));
       e.imagenes = buenas;
     });
+    const editorialSinFoto = (e: Guion["escenas"][number]) => guion.plantilla === "editorial" && Boolean(e.editorial);
     guion.escenas.forEach((e, i) => {
-      if (e.imagenes.length) return;
+      if (e.imagenes.length || editorialSinFoto(e)) return;
       const vecina = [...guion.escenas.slice(0, i)].reverse().find((x) => x.imagenes.length) ?? guion.escenas.slice(i + 1).find((x) => x.imagenes.length);
       if (vecina) e.imagenes = [{ ...vecina.imagenes[vecina.imagenes.length - 1] }];
     });
-    if (guion.escenas.some((e) => !e.imagenes.length)) throw new Error("Ninguna imagen se pudo resolver. Revisa las búsquedas del guion.");
+    if (guion.escenas.some((e) => !e.imagenes.length && !editorialSinFoto(e))) throw new Error("Ninguna imagen se pudo resolver. Revisa las búsquedas del guion.");
     if (sinImagen.length) console.warn(`  ⚠ sin imagen (se reemplazaron): ${sinImagen.join(", ")}`);
   }
 
@@ -333,7 +338,7 @@ async function main() {
   const tandaLarga = guion.narrador === "john" && guion.id >= "2026-11-30" && guion.escenas.length >= 12;
   if (tandaLarga && total < 61) console.log(`  ⚠ dura ${total.toFixed(1)} s: la tanda larga de John pasa de 1:00 (alarga el guion)`);
   if (!tandaLarga && guion.narrador === "john" && guion.id >= "2026-12-02" && total > 55) console.log(`  ⚠ dura ${total.toFixed(1)} s: desde el 2-dic John publica de 35 a 50 s (recorta el guion)`);
-  const comp = ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
+  const comp = guion.plantilla === "editorial" ? "Editorial" as const : ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
   // E3: clip real de John al inicio, si el guion lo pide y pipeline/caras.mjs (paso anterior del workflow) dejó uno listo
   let apertura: VideoProps["apertura"] = null;
   if (guion.cara && doc) {
@@ -347,7 +352,11 @@ async function main() {
     } catch {}
     if (!apertura) console.log("  ⚠ el guion pide cara pero no hay clip listo: sale sin apertura");
   }
-  await render({ guion, timing, audio, musica, efectos, perfil, usuario, apertura }, video, comp);
+  if (comp === "Editorial") {
+    // Sin la música de tensión del documental ni efectos; la cola del cierre (COLA_TARJETA) la da `usuario`
+    console.log("  plantilla: editorial (fondo blanco, diseño de la marca)");
+    await render({ guion, timing, audio, musica: null, efectos: false, perfil: null, usuario: guion.marca?.contacto ?? "marca", apertura: null }, video, comp);
+  } else await render({ guion, timing, audio, musica, efectos, perfil, usuario, apertura }, video, comp);
   await normalizarVolumen(video);
 
   const modo = (flag("publicar") ?? "no") as "borrador" | "programar" | "no";
