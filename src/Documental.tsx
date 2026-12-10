@@ -540,8 +540,8 @@ const TarjetaSello: React.FC<{ sello: string; usuario: string }> = ({ sello, usu
       {/* tapa el reflejo del piso donde va el @ */}
       <AbsoluteFill style={{ background: "linear-gradient(to bottom, rgba(0,0,0,0) 63%, rgba(0,0,0,0.82) 70%, rgba(0,0,0,0.9) 100%)" }} />
       <div style={{ position: "absolute", left: 0, right: 0, top: 1300, display: "flex", flexDirection: "column", alignItems: "center" }}>
-        <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: 70, color: "#fff", opacity: at, transform: `translateY(${interpolate(at, [0, 1], [24, 0])}px)`, textShadow: "0 4px 24px rgba(0,0,0,0.8)" }}>{usuario}</div>
-        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 32, color: AMARILLO, marginTop: 14, letterSpacing: 1, opacity: frase, transform: `translateY(${interpolate(frase, [0, 1], [16, 0])}px)` }}>Una marca nueva cada día</div>
+        <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: 76, color: "#fff", opacity: at, transform: `translateY(${interpolate(at, [0, 1], [24, 0])}px)`, textShadow: "0 4px 24px rgba(0,0,0,0.8)" }}>{usuario}</div>
+        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 40, color: AMARILLO, marginTop: 14, letterSpacing: 1, opacity: frase, transform: `translateY(${interpolate(frase, [0, 1], [16, 0])}px)` }}>Una marca nueva cada día</div>
       </div>
     </AbsoluteFill>
   );
