@@ -26,6 +26,10 @@ const acortarAutor = (a: string) => {
   return x || "Autor desconocido";
 };
 
+/** Archivos de Commons que nunca deben salir en un video aunque coincidan con la búsqueda. "EFTA0000…" son las fotos
+ *  publicadas del caso Epstein: una búsqueda tan inocente como "Calculator and coins" trajo una de ellas. */
+const VETADOS = /EFTA\d{5,}|Epstein|mugshot/i;
+
 type Candidato = Required<Pick<Imagen, "url" | "credito" | "licencia" | "pagina">>;
 
 async function buscarCommons(q: string, usadas: Set<string>, esLogo = false): Promise<Candidato | null> {
@@ -43,6 +47,7 @@ async function buscarCommons(q: string, usadas: Set<string>, esLogo = false): Pr
   pages.sort((a, b) => a.index - b.index);
   for (const p of pages) {
     const ii = p.imageinfo?.[0];
+    if (VETADOS.test(p.title ?? "")) continue;
     if (!ii || !(esLogo ? /svg|png/ : /jpeg|png/).test(ii.mime) || (!esLogo && ii.width < 900)) continue;
     const m = ii.extmetadata ?? {};
     const lic = limpiarHtml(m.LicenseShortName?.value);
