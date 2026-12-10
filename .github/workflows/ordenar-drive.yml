@@ -1,0 +1,64 @@
+name: Ordenar Drive
+
+# Ordena la carpeta raíz de Drive por dueño (JOHN/, SEBASTIAN/, Sin dueño/) y fecha, sin pasar nombres por el log público:
+#   paso=inventario → lista todo (menos las carpetas de insumos y de clientes) en _organizar/inventario.tsv
+#   paso=aplicar    → lee el plan (líneas "origen<TAB>destino") de Drive y mueve del lado del servidor;
+#                     el detalle queda en _organizar/resultado.tsv y el log solo muestra cuántos.
+# Mover no borra nada: las carpetas que queden vacías se dejan para que John decida.
+on:
+  workflow_dispatch:
+    inputs:
+      paso:
+        description: "inventario o aplicar"
+        required: true
+        default: inventario
+      plan:
+        description: "Ruta del plan en Drive (solo para aplicar)"
+        required: false
+        default: "_organizar/plan.tsv"
+
+permissions:
+  contents: read
+
+jobs:
+  ordenar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+      PASO: ${{ inputs.paso }}
+      PLAN: ${{ inputs.plan }}
+    steps:
+      - name: rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+
+      - name: Inventario
+        if: inputs.paso == 'inventario'
+        run: |
+          rclone lsf -R "drive:" --format "pst" --separator "	" \
+            --exclude "/clientes/**" --exclude "/nicho/**" --exclude "/caras/**" --exclude "/demos/**" \
+            --exclude "/compartir/**" --exclude "/ig-john/**" --exclude "/_organizar/**" --exclude "/_pruebas/**" \
+            > inventario.tsv 2> err.txt || { grep -viE "token|bearer" err.txt | tail -3; exit 1; }
+          rclone copyto inventario.tsv "drive:_organizar/inventario.tsv"
+          echo "Entradas: $(wc -l < inventario.tsv) (carpetas: $(grep -c '/	' inventario.tsv))"
+
+      - name: Aplicar plan
+        if: inputs.paso == 'aplicar'
+        run: |
+          [[ "$PLAN" =~ ^_organizar/[a-z0-9._-]+$ ]] || { echo "::error::plan inválido"; exit 1; }
+          rclone copyto "drive:$PLAN" plan.tsv
+          : > resultado.tsv
+          while IFS=$'\t' read -r src dst; do
+            [ -z "$src" ] || [ -z "$dst" ] && continue
+            case "$src$dst" in *..*) echo "ERROR	$src	$dst	ruta con .." >> resultado.tsv; continue ;; esac
+            if rclone moveto "drive:$src" "drive:$dst" 2> err.txt; then
+              echo "OK	$src	$dst" >> resultado.tsv
+            else
+              echo "ERROR	$src	$dst	$(grep -viE 'token|bearer' err.txt | tr '\n' ' ' | tail -c 300)" >> resultado.tsv
+            fi
+          done < plan.tsv
+          rclone copyto resultado.tsv "drive:_organizar/resultado.tsv"
+          echo "Movidos: $(grep -c '^OK' resultado.tsv) · errores: $(grep -c '^ERROR' resultado.tsv)"
