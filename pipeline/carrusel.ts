@@ -20,11 +20,17 @@ async function main() {
   const rutas = process.argv.slice(2);
   if (!rutas.length) throw new Error("uso: npx tsx pipeline/carrusel.ts guiones/<id>.json ...");
   await mkdir(OUT, { recursive: true });
-  const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: path.join(RAIZ, "public") });
-  const browserExecutable = process.env.REMOTION_BROWSER || null;
+  // Primero las imágenes (se descargan a public/), DESPUÉS el bundle: el bundle copia public/ en ese momento y
+  // lo que llegue luego no existe para el render (salían láminas sin foto).
+  const guiones = [];
   for (const r of rutas) {
     const guion = guionSchema.parse(JSON.parse(await readFile(r, "utf8")));
     await resolverImagenes(guion);
+    guiones.push(guion);
+  }
+  const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: path.join(RAIZ, "public") });
+  const browserExecutable = process.env.REMOTION_BROWSER || null;
+  for (const guion of guiones) {
     const narrador = (guion.narrador ?? "sebas").toLowerCase();
     const usuario = USUARIOS[narrador] ?? null;
     const total = laminasDe(guion);

@@ -19,7 +19,9 @@ const GRUESA = "Oswald, sans-serif";
 const MONO = "'IBM Plex Mono', monospace";
 const FONDO = "#0a111c";
 const src = (s: string) => (s.startsWith("http") ? s : staticFile(s));
-const limpiar = (t: string) => t.replace(/\[[a-z ]+\]\s*/gi, "").trim();
+/** Espacio no separable antes de % y de unidades cortas, para que no queden solos en una línea. */
+const nb = (t: string) => t.replace(/ (%|M\b|millones\b|pesos\b)/g, " $1");
+const limpiar = (t: string) => nb(t.replace(/\[[a-z ]+\]\s*/gi, "").trim());
 const fotoDe = (im?: Imagen) => im?.archivo ?? im?.url;
 
 /** Texto con [[resaltado]] o con las frases de `destacar` en amarillo. */
@@ -27,7 +29,7 @@ const Resaltado: React.FC<{ texto: string; destacar?: string[] }> = ({ texto, de
   const partes = texto.includes("[[")
     ? texto.split(/(\[\[[^\]]+\]\])/).map((t) => (t.startsWith("[[") ? { t: t.slice(2, -2), on: true } : { t, on: false }))
     : (() => {
-        const frases = destacar.filter((d) => d && texto.toLowerCase().includes(d.toLowerCase()));
+        const frases = destacar.map(nb).filter((d) => d && texto.toLowerCase().includes(d.toLowerCase()));
         if (!frases.length) return [{ t: texto, on: false }];
         const re = new RegExp(`(${frases.map((f) => f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "gi");
         return texto.split(re).map((t) => ({ t, on: frases.some((f) => f.toLowerCase() === t.toLowerCase()) }));
@@ -90,7 +92,7 @@ const Dato: React.FC<{ m: Extract<Motion, { tipo: "dato" }> }> = ({ m }) => {
     <div style={{ textAlign: "center" }}>
       <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: tam, lineHeight: 1, color: AMARILLO, letterSpacing: -3 }}>{m.valor}</div>
       <div style={{ width: 520, height: 8, background: ROJO, margin: "26px auto 22px" }} />
-      <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 32, color: "#EDE7DA", textTransform: "uppercase", letterSpacing: 2, lineHeight: 1.3 }}>{m.etiqueta}</div>
+      <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 32, color: "#EDE7DA", textTransform: "uppercase", letterSpacing: 2, lineHeight: 1.3 }}>{nb(m.etiqueta)}</div>
     </div>
   );
 };
@@ -99,8 +101,8 @@ const Contraste: React.FC<{ m: Extract<Motion, { tipo: "contraste" }> }> = ({ m 
   <div style={{ display: "flex", gap: 28, alignItems: "stretch" }}>
     {[{ d: m.antes, c: "#2a3445" }, { d: m.despues, c: ROJO }].map(({ d, c }, k) => (
       <div key={k} style={{ flex: 1, background: c, borderRadius: 28, padding: "44px 30px", display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", textAlign: "center" }}>
-        <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: d.valor.length <= 5 ? 124 : 96, color: "#fff", lineHeight: 1 }}>{d.valor}</div>
-        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 26, color: "rgba(255,255,255,0.88)", textTransform: "uppercase", letterSpacing: 1.5, marginTop: 20, lineHeight: 1.3 }}>{d.texto}</div>
+        <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: d.valor.length <= 5 ? 124 : 96, color: "#fff", lineHeight: 1 }}>{nb(d.valor)}</div>
+        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 26, color: "rgba(255,255,255,0.88)", textTransform: "uppercase", letterSpacing: 1.5, marginTop: 20, lineHeight: 1.3 }}>{nb(d.texto)}</div>
       </div>
     ))}
   </div>
