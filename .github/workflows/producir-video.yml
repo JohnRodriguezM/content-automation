@@ -107,6 +107,16 @@ jobs:
           CANAL_WHATSAPP: ${{ vars.CANAL_WHATSAPP }}
         run: npx tsx pipeline/producir.ts "${{ matrix.guion }}"
 
+      # Carrusel de Instagram (1080×1350) del mismo guion: John lo publica en sus franjas de carrusel (publicar-meta.mjs),
+      # Sebastián lo tiene en su carpeta. Si falla, el video sigue igual.
+      - name: Carrusel
+        if: inputs.solo_portada != '1'
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: npx tsx pipeline/carrusel.ts "${{ matrix.guion }}"
+
       - name: ¿Hay voz para guardar?
         id: hayvoz
         if: always() && steps.voz.outputs.cache-hit != 'true'
@@ -131,7 +141,7 @@ jobs:
           rclone lsd drive: -vv 2>&1 | grep -viE "token|bearer" || { echo "::error::rclone no pudo leer la carpeta de Drive (token o DRIVE_FOLDER_ID)"; exit 1; }
           if ls out/"$id"-john* >/dev/null 2>&1; then dueno=JOHN; elif ls out/"$id"-sebas* >/dev/null 2>&1; then dueno=SEBASTIAN; else dueno="Sin dueño"; fi
           echo "Carpeta: $dueno/$fecha"
-          rclone copy out/ "drive:$dueno/$fecha/" --include "$id-*.mp4" --include "$id-*.descripcion.txt" --include "$id-*.apertura.json" --include "$id-*portada.jpg" -v
+          rclone copy out/ "drive:$dueno/$fecha/" --include "$id-*.mp4" --include "$id-*.descripcion.txt" --include "$id-*.apertura.json" --include "$id-*portada.jpg" --include "$id-*-carrusel-*.jpg" -v
 
       # Respaldo opcional: si se llena la cuota de artefactos de GitHub no debe tumbar el job (el video ya está en Drive)
       - uses: actions/upload-artifact@v5

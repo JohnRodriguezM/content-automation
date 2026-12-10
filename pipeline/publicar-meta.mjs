@@ -19,7 +19,10 @@
  *   programado  publica la franja vencida más antigua que falte (una por corrida) y guarda el estado
  *   ensayo      sube el video a IG y FB SIN publicar (IG queda sin publicar, FB como borrador que se borra) para probar
  *   ahora       publica ya el ITEM indicado y lo anota en el estado
+ *   carrusel    publica ya el carrusel (láminas <id>-john-carrusel-NN.jpg de pipeline/carrusel.ts) de los guiones en ITEM
+ *               ("<id>,<id>"), en IG como carrusel y en FB como publicación de varias fotos; queda en estado.carruseles
  * ITEM: "corto:<id>" | "archivo:<NNN>" | vacío = siguiente del archivo.   REDES: "ig,fb" (por defecto) | "ig" | "fb"
+ * Carruseles programados (desde el 11-dic): FRANJAS_CARRUSEL, con el carrusel del corto de John de esa franja.
  *
  * Uso: node pipeline/publicar-meta.mjs decidir   → escribe hay=1 en GITHUB_OUTPUT si hay algo vencido
  *      node pipeline/publicar-meta.mjs publicar
@@ -69,6 +72,14 @@ const FRANJAS = [
   { hora: "21:00", corto: "21:00", soloCorto: true, desde: "2026-12-14" },
 ];
 
+// Carruseles (11-dic): el del corto de esa franja de TikTok, unas horas después de su reel para no tapar su arranque.
+// Tres al día: más carruseles que eso llenan el perfil de lo mismo que ya salió en video.
+const FRANJAS_CARRUSEL = [
+  { hora: "12:00", corto: "07:30", desde: "2026-12-11" },
+  { hora: "18:00", corto: "12:30", desde: "2026-12-11" },
+  { hora: "21:00", corto: "19:30", desde: "2026-12-11" }, // Guerra de marcas: la que más comentarios saca
+];
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = (...a) => console.log(...a);
 const resumen = async (t) => process.env.GITHUB_STEP_SUMMARY && appendFile(process.env.GITHUB_STEP_SUMMARY, t + "\n");
@@ -104,6 +115,21 @@ function vencidas(e, ahora = new Date()) {
     if (!franjaLista(e.franjas[clave])) out.push({ clave, fecha, t, ...f });
   }
   return out.sort((a, b) => a.t - b.t); // FRANJAS no está en orden de hora desde que hay extra (14-dic)
+}
+
+/** Franjas de carrusel vencidas (últimas 24 h) sin terminar. */
+function carruselesVencidos(e, ahora = new Date()) {
+  const out = [];
+  for (const dias of [1, 0]) {
+    const fecha = fechaBogota(new Date(ahora.getTime() - dias * 24 * 3600e3));
+    for (const f of FRANJAS_CARRUSEL) {
+      const t = horaFranja(fecha, f.hora);
+      if (t > ahora || ahora - t > 24 * 3600e3 || (f.desde && fecha < f.desde)) continue;
+      const clave = `carrusel ${fecha} ${f.hora}`;
+      if (!franjaLista(e.franjas[clave])) out.push({ clave, fecha, t, ...f });
+    }
+  }
+  return out.sort((a, b) => a.t - b.t);
 }
 
 // ---------- Drive (rclone con la configuración del entorno) ----------
@@ -382,10 +408,132 @@ async function publicarEn(reg, v, ensayo) {
   }
 }
 
+// ---------- Carruseles ----------
+/** Baja las láminas y el texto de Instagram del carrusel de un guion (de JOHN/<fecha>/ o de donde esté en Drive). */
+async function prepararCarrusel(id) {
+  let rutas = [];
+  for (const carpeta of [`JOHN/${id.slice(0, 10)}`, id.slice(0, 10)]) {
+    try { rutas = lsf(`${carpeta}/`, `${id}-john-carrusel-*.jpg`, `${id}-john*.descripcion.txt`).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
+    if (rutas.some((x) => /-carrusel-\d+\.jpg$/.test(x))) break;
+  }
+  if (!rutas.some((x) => /-carrusel-\d+\.jpg$/.test(x))) {
+    rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-john-carrusel-*.jpg`, "--filter", `+ ${id}-john*.descripcion.txt`, "--filter", "- **")
+      .split("\n").filter(Boolean);
+  }
+  const laminas = rutas.filter((x) => /-carrusel-\d+\.jpg$/.test(x)).sort();
+  const d = rutas.find((x) => x.endsWith(".descripcion.txt") && !x.includes("sin-voz")) ?? rutas.find((x) => x.endsWith(".descripcion.txt"));
+  if (laminas.length < 2 || !d) throw new Error(`no está el carrusel en Drive (${id}-john-carrusel-*.jpg: ${laminas.length}, texto: ${d ? "sí" : "no"})`);
+  if (laminas.length > 10) laminas.length = 10; // tope de Instagram
+  const archivos = [];
+  for (const l of laminas) archivos.push(await bajar(path.dirname(l), path.basename(l)));
+  const txt = await readFile(await bajar(path.dirname(d), path.basename(d)), "utf8");
+  const m = txt.match(/===== INSTAGRAM[^\n]*=====\n([\s\S]*?)\n=====/);
+  if (!m) throw new Error(`${d} no tiene la sección INSTAGRAM`);
+  const caption = m[1].replace(/\n\(\d[\d.]* caracteres de [^\n]*\)\s*$/, "").trim()
+    .replace(/créditos en el video/gi, "créditos en cada lámina");
+  return { item: `carrusel:${id}`, laminas: archivos, caption };
+}
+
+async function carruselIG(v) {
+  const tmps = [];
+  try {
+    const hijos = [];
+    for (const l of v.laminas) {
+      const t = await subirTemporal(l, "jpg");
+      tmps.push(t);
+      hijos.push((await api("POST", `${IG_ID}/media`, { image_url: t.url, is_carousel_item: "true" })).id);
+    }
+    const c = await api("POST", `${IG_ID}/media`, { media_type: "CAROUSEL", children: hijos.join(","), caption: v.caption });
+    for (let i = 0; ; i++) {
+      const s = await api("GET", c.id, { fields: "status_code,status" });
+      if (s.status_code === "FINISHED") break;
+      if (s.status_code === "ERROR" || s.status_code === "EXPIRED") throw new Error(`IG no procesó el carrusel: ${s.status}`);
+      if (i >= 30) throw new Error("IG tardó más de 5 minutos procesando el carrusel");
+      await sleep(10000);
+    }
+    const m = await api("POST", `${IG_ID}/media_publish`, { creation_id: c.id });
+    const info = await api("GET", m.id, { fields: "permalink" }).catch(() => ({}));
+    return { id: m.id, permalink: info.permalink || "" };
+  } finally {
+    for (const t of tmps) borrarTemporal(t);
+  }
+}
+
+async function carruselFB(v) {
+  const pt = await tokenPagina();
+  const fotos = [];
+  for (const l of v.laminas) fotos.push((await multipart(`${G}/${PAGE_ID}/photos`, { published: "false", access_token: pt }, l, "source", "image/jpeg")).id);
+  const params = { message: v.caption };
+  fotos.forEach((id, i) => { params[`attached_media[${i}]`] = JSON.stringify({ media_fbid: id }); });
+  const p = await api("POST", `${PAGE_ID}/feed`, params, pt);
+  const info = await api("GET", p.id, { fields: "permalink_url" }, pt).catch(() => ({}));
+  return { id: p.id, permalink: info.permalink_url || `https://www.facebook.com/${p.id}` };
+}
+
+const PUBLICAR_CARRUSEL = { ig: (v) => carruselIG({ ...v, caption: conCanal(v.caption, "ig") }), fb: (v) => carruselFB({ ...v, caption: conCanal(v.caption, "fb") }) };
+
+/** Publica un carrusel en las redes pendientes de `reg`. */
+async function publicarCarruselEn(reg, v) {
+  for (const red of REDES) {
+    if (terminada(reg[red])) continue;
+    try {
+      const r = await PUBLICAR_CARRUSEL[red](v);
+      reg[red] = { ok: true, ...r, en: new Date().toISOString() };
+      log(`  ${red.toUpperCase()} ✔ carrusel ${r.permalink}`);
+      await resumen(`- ${red.toUpperCase()} ✔ ${v.item} [ver](${r.permalink})`);
+    } catch (e) {
+      const intentos = (reg[red]?.intentos || 0) + 1;
+      reg[red] = { intentos, error: e.message, en: new Date().toISOString() };
+      log(`  ${red.toUpperCase()} ✘ intento ${intentos}: ${e.message}`);
+      await resumen(`- ${red.toUpperCase()} ✘ ${v.item}: ${e.message} (intento ${intentos} de ${MAX_INTENTOS})`);
+    }
+  }
+}
+
+/** Carruseles ya publicados (o en curso) por id de guion, para no repetir. */
+function carruselesUsados(e) {
+  const s = new Set();
+  for (const f of Object.values(e.franjas)) if (f.item?.startsWith("carrusel:")) s.add(f.item);
+  return s;
+}
+
+/** La franja de carrusel vencida más antigua: el carrusel del corto de John de esa franja, si ya está en Drive. */
+async function publicarCarruselProgramado(e) {
+  const [f] = carruselesVencidos(e);
+  if (!f) return false;
+  const reg = (e.franjas[f.clave] ||= {});
+  if (!reg.item) {
+    const corto = await cortoDe(f.fecha, f.corto).catch(() => null);
+    const id = corto?.split(":")[1];
+    if (!id || carruselesUsados(e).has(`carrusel:${id}`)) {
+      reg.item = "ninguno";
+      for (const red of REDES) reg[red] = { omitido: "ese día no hay corto de John para esta franja" };
+      log(`${f.clave}: sin corto de John en la franja ${f.corto}; se salta`);
+      await guardarEstado(e);
+      return true;
+    }
+    reg.item = `carrusel:${id}`;
+  }
+  log(`${f.clave} → ${reg.item}`);
+  let v;
+  try { v = await prepararCarrusel(reg.item.split(":")[1]); }
+  catch (err) {
+    for (const red of REDES) if (!terminada(reg[red])) reg[red] = { intentos: (reg[red]?.intentos || 0) + 1, error: err.message };
+    log(`  ✘ ${err.message}`);
+    await resumen(`- ✘ ${f.clave} ${reg.item}: ${err.message}`);
+    await guardarEstado(e);
+    return true;
+  }
+  log(`  ${v.laminas.length} láminas`);
+  await publicarCarruselEn(reg, v);
+  await guardarEstado(e);
+  return true;
+}
+
 // ---------- main ----------
 async function decidir() {
   const e = await leerEstado();
-  const pend = MODO === "programado" ? vencidas(e) : [{ clave: "manual" }];
+  const pend = MODO === "programado" ? [...vencidas(e), ...carruselesVencidos(e)] : [{ clave: "manual" }];
   log(pend.length ? `Pendientes: ${pend.map((p) => p.clave).join(", ")}` : "Nada vencido por ahora.");
   await salida("hay", pend.length ? "1" : "0");
 }
@@ -412,6 +560,21 @@ async function publicar() {
     return guardarEstado(e);
   }
 
+  if (MODO === "carrusel") {
+    const ids = ITEM.split(",").map((x) => x.trim().replace(/^carrusel:/, "")).filter(Boolean);
+    if (!ids.length) throw new Error("ITEM: ids de guion separados por coma");
+    for (const id of ids) {
+      if (carruselesUsados(e).has(`carrusel:${id}`)) { log(`carrusel:${id} ya está en el estado; no lo publico dos veces`); continue; }
+      const v = await prepararCarrusel(id);
+      log(`CARRUSEL ${id}: ${v.laminas.length} láminas, texto de ${v.caption.length} caracteres`);
+      const reg = { item: v.item };
+      e.franjas[`carrusel manual ${new Date().toISOString().slice(0, 16)} ${id}`] = reg;
+      await publicarCarruselEn(reg, v);
+      await guardarEstado(e);
+    }
+    return;
+  }
+
   if (MODO !== "programado") {
     const item = ITEM ? (ITEM.includes(":") ? ITEM : `archivo:${ITEM}`) : siguienteArchivo(e);
     if (!item) return log("No quedan videos en el archivo.");
@@ -427,7 +590,10 @@ async function publicar() {
   let f, reg;
   for (;;) {
     [f] = vencidas(e);
-    if (!f) return log("Nada vencido por ahora.");
+    if (!f) {
+      if (await publicarCarruselProgramado(e)) return;
+      return log("Nada vencido por ahora.");
+    }
     reg = (e.franjas[f.clave] ||= {});
     if (!reg.item) {
       const u = usados(e);

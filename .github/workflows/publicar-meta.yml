@@ -4,17 +4,18 @@ name: Publicar en Instagram y Facebook
 # (07:30, 10:30, 13:30, 15:30, 17:30, 19:30 y 21:30 de Bogotá, más 14:30 y 22:30 cuando hay parte 2). Corre cada 30 minutos
 # entre las 7 a. m. y las 10:30 p. m. de Bogotá;
 # si no hay nada vencido termina en segundos. El estado queda en publicar/estado-john.json.
+# Desde el 11-dic también los carruseles: 12:00, 18:00 y 21:00 (el del corto de 07:30, 12:30 y 19:30).
 on:
   schedule:
     - cron: "3,33 0-3,12-23 * * *"
   workflow_dispatch:
     inputs:
       modo:
-        description: "programado | ensayo (sube sin publicar) | ahora (publica ya el item) | portada (pone la portada en Facebook a un item ya publicado)"
+        description: "programado | ensayo (sube sin publicar) | ahora (publica ya el item) | portada (pone la portada en Facebook a un item ya publicado) | carrusel (publica ya los carruseles de los ids en item, separados por coma)"
         required: false
         default: programado
       item:
-        description: "corto:<id> o archivo:<NNN>; vacío = siguiente del archivo"
+        description: "corto:<id> o archivo:<NNN>; vacío = siguiente del archivo. Con modo carrusel: <id>,<id>"
         required: false
         default: ""
       redes:
