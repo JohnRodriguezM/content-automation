@@ -46,9 +46,9 @@ jobs:
             tam=$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 clip.in)
             echo "Clip: ${dur%.*} s, $tam"
             f=$(python3 -c "print(min(1, 63/$dur))")
-            ffmpeg -v error -i clip.in -vf "fps=$f,scale=180:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=6:y=6:fontsize=18:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=8x8" -frames:v 1 -q:v 5 hoja.jpg
+            ffmpeg -v error -y -i clip.in -vf "fps=$f,scale=180:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=6:y=6:fontsize=18:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=8x8" -frames:v 1 -q:v 5 hoja.jpg
             cortes=$(ffmpeg -i clip.in -vf "scale=160:-1,select='gt(scene,0.18)',showinfo" -an -f null - 2>&1 | grep -o "pts_time:[0-9.]*" | cut -d: -f2 | jq -Rsc 'split("\n") | map(select(length>0) | tonumber)')
-            ffmpeg -v error -i clip.in -vn -ac 1 -ar 16000 -b:a 64k audio.mp3
+            ffmpeg -v error -y -i clip.in -vn -ac 1 -ar 16000 -b:a 64k audio.mp3
             curl -s -X POST https://api.elevenlabs.io/v1/speech-to-text -H "xi-api-key: $ELEVENLABS_API_KEY" \
               -F model_id=scribe_v1 -F language_code=spa -F timestamps_granularity=word -F file=@audio.mp3 > stt.json || echo '{}' > stt.json
             jq -n --argjson dur "$dur" --arg tam "$tam" --argjson cortes "$cortes" --slurpfile stt stt.json \
