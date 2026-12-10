@@ -13,7 +13,8 @@ const G = "https://graph.facebook.com/v24.0";
 const IG_ID = "17841400545777008";
 const TOKEN = process.env.META_TOKEN || "";
 const CLIENTE = process.env.CLIENTE || "";
-const MAX = Number(process.env.MAX || 40);
+const MAX = Number(process.env.MAX || 60);
+const POR_POST = Number(process.env.POR_POST || 3); // máximo de fotos por publicación, para cubrir más carros
 const OUT = ".cliente-ig";
 if (!TOKEN) throw new Error("Falta META_TOKEN");
 if (!/^[a-z0-9-]+$/.test(CLIENTE)) throw new Error("CLIENTE inválido");
@@ -23,7 +24,7 @@ const usuario = execFileSync("rclone", ["cat", `drive:clientes/${CLIENTE}/instag
 if (!usuario) throw new Error("instagram.txt está vacío");
 
 const campos = "name,biography,website,followers_count,media_count,profile_picture_url," +
-  `media.limit(${Math.min(MAX, 50)}){caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count,children{media_type,media_url,thumbnail_url}}`;
+  `media.limit(50){caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count,children{media_type,media_url,thumbnail_url}}`;
 const url = new URL(`${G}/${IG_ID}`);
 url.searchParams.set("fields", `business_discovery.username(${usuario}){${campos}}`);
 url.searchParams.set("access_token", TOKEN);
@@ -52,9 +53,10 @@ for (const m of posts) {
     ? (m.children?.data || []).map((c) => (c.media_type === "VIDEO" ? c.thumbnail_url : c.media_url))
     : [m.media_type === "VIDEO" ? m.thumbnail_url : m.media_url];
   const archivos = [];
-  for (const src of imgs) {
+  const codigo = (m.permalink || "").split("/").filter(Boolean).pop() || String(publicaciones.length);
+  for (const src of imgs.slice(0, POR_POST)) {
     if (n >= MAX) break;
-    const nombre = `${String(n + 1).padStart(2, "0")}.jpg`;
+    const nombre = `${(m.timestamp || "").slice(0, 10)}-${codigo}-${archivos.length + 1}.jpg`;
     if (await bajar(src, nombre)) { archivos.push(nombre); n++; }
   }
   publicaciones.push({ fecha: (m.timestamp || "").slice(0, 10), tipo: m.media_product_type || m.media_type, likes: m.like_count ?? null,
