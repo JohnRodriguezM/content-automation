@@ -74,9 +74,12 @@ def texto(cuerpo, tam, z, material, extruir=0.09, bisel=0.012):
     o.data.materials.append(material)
     return o
 
-sim = texto(args.simbolo, 1.55, 2.32, ORO, extruir=0.16, bisel=0.02)
-l1 = texto(args.linea1, 1.0, 1.18, PLATA)
-l2 = texto(args.linea2, 0.52, 0.42, PLATA, extruir=0.06, bisel=0.008)
+# Alturas finales (z de la línea base). Compacto: el tercio de abajo queda libre para el @ que pone Remotion
+# y para la interfaz de TikTok/Reels, que tapa el borde inferior.
+Z_SIM, Z_L1, Z_L2 = 1.86, 0.98, 0.30
+sim = texto(args.simbolo, 1.3, Z_SIM, ORO, extruir=0.15, bisel=0.02)
+l1 = texto(args.linea1, 1.0, Z_L1, PLATA)
+l2 = texto(args.linea2, 0.5, Z_L2, PLATA, extruir=0.06, bisel=0.008)
 
 def suave(o):
     if o.animation_data and o.animation_data.action:
@@ -86,13 +89,13 @@ def suave(o):
                 k.easing = "EASE_OUT"
 
 # "?" entra girando sobre su eje y cae un poco; las dos líneas suben a través del piso
-for f, giro, z, s in ((1, -300, 2.85, 0.55), (26, 0, 2.32, 1.0), (90, 6, 2.32, 1.0)):
+for f, giro, z, s in ((1, -300, Z_SIM + 0.5, 0.55), (26, 0, Z_SIM, 1.0), (90, 6, Z_SIM, 1.0)):
     sim.rotation_euler = (math.radians(90), 0, math.radians(giro))
     sim.location.z = z
     sim.scale = (s, s, s)
     for p in ("rotation_euler", "location", "scale"):
         sim.keyframe_insert(p, frame=f)
-for o, z0, z1, f0, f1 in ((l1, -1.1, 1.18, 10, 34), (l2, -0.7, 0.42, 16, 40)):
+for o, z0, z1, f0, f1 in ((l1, -1.1, Z_L1, 10, 34), (l2, -0.7, Z_L2, 16, 40)):
     o.location.z = z0; o.keyframe_insert("location", frame=f0)
     o.location.z = z1; o.keyframe_insert("location", frame=f1)
 for o in (sim, l1, l2):
@@ -105,8 +108,8 @@ mp = bpy.data.materials.new("piso")
 mp.use_nodes = True
 bp = mp.node_tree.nodes["Principled BSDF"]
 bp.inputs["Base Color"].default_value = (0.006, 0.006, 0.007, 1)
-bp.inputs["Roughness"].default_value = 0.12
-bp.inputs["Specular IOR Level"].default_value = 0.6
+bp.inputs["Roughness"].default_value = 0.2  # reflejo más tenue y corto: no compite con el @
+bp.inputs["Specular IOR Level"].default_value = 0.45
 piso.data.materials.append(mp)
 mundo = bpy.data.worlds.new("mundo")
 esc.world = mundo
@@ -151,22 +154,31 @@ for o in (barrido, calida, fria):
         print("sin light linking:", e)
 
 # Caja de luz detrás de la cámara: solo se refleja en el metal
-bpy.ops.mesh.primitive_plane_add(size=1, location=(0, -12, 4.5), rotation=(math.radians(70), 0, 0))
+# (antes estaba alta y las caras de MARCAS reflejaban negro: quedaban oscuras al final)
+bpy.ops.mesh.primitive_plane_add(size=1, location=(0, -12, 1.9), rotation=(math.radians(88), 0, 0))
 caja = bpy.context.active_object
-caja.scale = (12, 4, 1)
+caja.scale = (16, 6, 1)
 me = bpy.data.materials.new("caja")
 me.use_nodes = True
 nt = me.node_tree
 nt.nodes.remove(nt.nodes["Principled BSDF"])
 em = nt.nodes.new("ShaderNodeEmission")
-em.inputs["Strength"].default_value = 7.0
-grad = nt.nodes.new("ShaderNodeTexGradient")
+em.inputs["Strength"].default_value = 3.3
+# Franjas horizontales suaves (como softboxes de estudio): cada letra refleja bandas claras y oscuras y se lee como metal
+onda = nt.nodes.new("ShaderNodeTexWave")
+onda.wave_type = "BANDS"
+onda.bands_direction = "Y"
+onda.inputs["Scale"].default_value = 2.2
+onda.inputs["Distortion"].default_value = 0.0
 coord = nt.nodes.new("ShaderNodeTexCoord")
 ramp = nt.nodes.new("ShaderNodeValToRGB")
-ramp.color_ramp.elements[0].color = (0.02, 0.02, 0.02, 1)
+ramp.color_ramp.elements[0].color = (0.02, 0.02, 0.025, 1)
+ramp.color_ramp.elements[1].position = 1.0
 ramp.color_ramp.elements[1].color = (1, 1, 1, 1)
-nt.links.new(coord.outputs["UV"], grad.inputs["Vector"])
-nt.links.new(grad.outputs["Fac"], ramp.inputs["Fac"])
+for pos, v in ((0.45, 0.04), (0.8, 1.0)):
+    el = ramp.color_ramp.elements.new(pos); el.color = (v, v, v * 1.02, 1)
+nt.links.new(coord.outputs["UV"], onda.inputs["Vector"])
+nt.links.new(onda.outputs["Fac"], ramp.inputs["Fac"])
 nt.links.new(ramp.outputs["Color"], em.inputs["Color"])
 nt.links.new(em.outputs["Emission"], nt.nodes["Material Output"].inputs["Surface"])
 caja.data.materials.append(me)
@@ -183,11 +195,11 @@ esc.collection.objects.link(cam)
 esc.camera = cam
 foco = bpy.data.objects.new("foco", None)
 esc.collection.objects.link(foco)
-foco.location = (0, 0, 1.4)
+foco.location = (0, 0, 1.2)
 cd.dof.focus_object = foco
-for f, p in ((1, (0, -7.0, 1.45)), (90, (0, -6.3, 1.55))):
+for f, p in ((1, (0, -7.0, 1.2)), (90, (0, -6.3, 1.3))):
     cam.location = p
-    mirar(cam, (0, 0, 1.6))
+    mirar(cam, (0, 0, 0.95))
     cam.keyframe_insert("location", frame=f)
     cam.keyframe_insert("rotation_euler", frame=f)
 for o in (cam, barrido):
