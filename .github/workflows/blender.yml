@@ -28,6 +28,10 @@ on:
         description: "Argumentos extra para el script (ej.: --metal plata --muestras 32)"
         required: false
         default: ""
+      destino:
+        description: "Opcional: carpeta de Drive donde queda el video (por defecto clientes/<cliente>/material/3d). Con cliente=ninguno no baja insumos"
+        required: false
+        default: ""
       solo:
         description: "Opcional: rehacer solo estos tramos (números separados por coma); el resto se toma de Drive"
         required: false
@@ -48,6 +52,7 @@ env:
   TRAMOS: ${{ inputs.tramos }}
   ARGS: ${{ inputs.args }}
   SOLO: ${{ inputs.solo }}
+  DESTINO: ${{ inputs.destino }}
 
 jobs:
   plan:
@@ -59,6 +64,7 @@ jobs:
         run: |
           [[ "$ESCENA" =~ ^[a-z0-9-]+$ && "$CLIENTE" =~ ^[a-z0-9-]+$ && "$NOMBRE" =~ ^[a-z0-9-]+$ && "$CUADROS" =~ ^[0-9]+$ && "$TRAMOS" =~ ^[0-9]+$ ]] || { echo "entrada inválida"; exit 1; }
           [[ "$ARGS" =~ ^[-a-zA-Z0-9_.,=/\ ]*$ && "$SOLO" =~ ^[0-9,]*$ ]] || { echo "args inválidos"; exit 1; }
+          [[ -z "$DESTINO" || ( "$DESTINO" =~ ^[A-Za-z0-9_/-]+$ && "$DESTINO" != *..* ) ]] || { echo "destino inválido"; exit 1; }
           python3 -c "
           import json; n=$CUADROS; t=min($TRAMOS,n); paso=-(-n//t); solo=[int(x) for x in '$SOLO'.split(',') if x]
           print('matriz='+json.dumps([{'i':i,'ini':1+i*paso,'fin':min(n,(i+1)*paso)} for i in range(t) if 1+i*paso<=n and (not solo or i in solo)]))" >> "$GITHUB_OUTPUT"
@@ -82,6 +88,7 @@ jobs:
           curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 >/dev/null
       - name: Insumos del cliente
+        if: inputs.cliente != 'ninguno'
         run: |
           mkdir -p insumos
           rclone copy "drive:clientes/$CLIENTE/material/3d/" insumos/ --exclude "*.mp4" --exclude "tramos/**"
@@ -89,10 +96,12 @@ jobs:
           echo "Insumos: $(find insumos -type f | wc -l) archivos"
       - name: Render del tramo ${{ matrix.t.i }}
         run: |
+          mkdir -p insumos
           python blender/$ESCENA.py -- --insumos insumos --salida cuadros --ini ${{ matrix.t.ini }} --fin ${{ matrix.t.fin }} $ARGS 2>&1 | grep -E "listo|Error|rror|Traceback" | tail -40
           ls cuadros/*.png >/dev/null
           ffmpeg -v error -y -framerate 30 -start_number ${{ matrix.t.ini }} -i cuadros/%04d.png -c:v libx264 -preset slow -crf 12 -pix_fmt yuv420p tramo.mp4
-          rclone copyto tramo.mp4 "drive:clientes/$CLIENTE/material/3d/tramos/$NOMBRE-$(printf %03d ${{ matrix.t.i }}).mp4"
+          D="${DESTINO:-clientes/$CLIENTE/material/3d}"
+          rclone copyto tramo.mp4 "drive:$D/tramos/$NOMBRE-$(printf %03d ${{ matrix.t.i }}).mp4"
 
   unir:
     needs: [plan, render]
@@ -103,8 +112,9 @@ jobs:
         run: |
           curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-          rclone copy "drive:clientes/$CLIENTE/material/3d/tramos/" t/ --include "$NOMBRE-*.mp4"
+          D="${DESTINO:-clientes/$CLIENTE/material/3d}"
+          rclone copy "drive:$D/tramos/" t/ --include "$NOMBRE-*.mp4"
           ls t/ | sort | sed "s/^/file 't\//; s/$/'/" > lista.txt
           ffmpeg -v error -y -f concat -safe 0 -i lista.txt -c copy -movflags +faststart "$NOMBRE.mp4"
-          rclone copyto "$NOMBRE.mp4" "drive:clientes/$CLIENTE/material/3d/$NOMBRE.mp4"
+          rclone copyto "$NOMBRE.mp4" "drive:$D/$NOMBRE.mp4"
           echo "Listo: $(ffprobe -v error -show_entries format=duration -of csv=p=0 $NOMBRE.mp4) s"
