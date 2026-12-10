@@ -35,7 +35,7 @@ jobs:
       - name: Instalar rclone e ImageMagick
         run: |
           curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
-          sudo apt-get install -y -qq imagemagick >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick >/dev/null
       - name: Armar la hoja
         run: |
           args=(); IFS=',' read -ra ps <<< "$PATRON"; for p in "${ps[@]}"; do args+=(--include "$p"); done

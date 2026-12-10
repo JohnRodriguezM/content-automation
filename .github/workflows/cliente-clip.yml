@@ -36,7 +36,7 @@ jobs:
       - name: Instalar rclone y ffmpeg
         run: |
           curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
-          sudo apt-get install -y -qq ffmpeg >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: Analizar
         run: |
           for CLIP in $CLIP; do
