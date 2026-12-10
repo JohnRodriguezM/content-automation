@@ -344,7 +344,7 @@ async function main() {
   // Video para un cliente (`marca`): su tarjeta final, no la del narrador
   const usuario = doc ? (guion.marca ? guion.marca.contacto ?? guion.marca.cierre ?? "marca" : PERFILES[guion.narrador ?? ""] ?? null) : null;
   const perfil = !guion.marca && usuario && (await existe(path.join(PUBLIC, fotoPerfil))) ? fotoPerfil : null;
-  if (doc) console.log(`  tarjeta final: ${process.env.VIDEO_CLIENTE === "1" ? "la de la marca" : usuario ? usuario + (perfil ? " con foto" : " sin foto (botón Seguir animado)") : "no"}`);
+  if (doc) console.log(`  tarjeta final: ${process.env.VIDEO_CLIENTE === "1" ? "la de la marca" : usuario ? usuario + (guion.narrador === "john" ? " con el sello 3D (public/marca/sello-john.mp4)" : perfil ? " con foto" : " sin foto (botón Seguir animado)") : "no"}`);
   const total = timing.duracion + (usuario ? COLA_TARJETA : 0.6); // mismo cálculo que src/Root.tsx
   if (total > 90) console.log(`  ⚠ dura ${total.toFixed(1)} s con la tarjeta final: pasa de 1:30`);
   const tandaLarga = guion.narrador === "john" && guion.id >= "2026-11-30" && guion.escenas.length >= 12;
