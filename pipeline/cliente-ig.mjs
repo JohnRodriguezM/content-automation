@@ -45,6 +45,17 @@ async function bajar(src, nombre) {
 }
 
 const logo = await bajar(bd.profile_picture_url, "perfil.jpg");
+// CLIPS=<código>,<código>: además baja el video original de esos reels a clips/<código>.mp4 (para el formato de recorrido)
+const CLIPS = (process.env.CLIPS || "").split(",").map((c) => c.trim()).filter((c) => /^[A-Za-z0-9_-]+$/.test(c));
+if (CLIPS.length) {
+  await mkdir(`${OUT}/clips`, { recursive: true });
+  for (const m of bd.media?.data || []) {
+    const codigo = (m.permalink || "").split("/").filter(Boolean).pop();
+    if (!CLIPS.includes(codigo)) continue;
+    const ok = m.media_type === "VIDEO" && (await bajar(m.media_url, `clips/${codigo}.mp4`));
+    console.log(`Clip ${CLIPS.indexOf(codigo) + 1}: ${ok ? "bajado" : m.media_url ? "no se pudo bajar" : "Instagram no da el archivo"}`);
+  }
+}
 const posts = bd.media?.data || [];
 let n = 0;
 const publicaciones = [];

@@ -9,6 +9,10 @@ on:
       cliente:
         description: "Carpeta del cliente en Drive (clientes/<cliente>), solo minúsculas, números y guiones"
         required: true
+      clips:
+        description: "Opcional: códigos de reels (el final de su enlace) separados por coma, para bajar su video a material/instagram/clips"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -20,6 +24,7 @@ jobs:
     env:
       META_TOKEN: ${{ secrets.META_TOKEN }}
       CLIENTE: ${{ inputs.cliente }}
+      CLIPS: ${{ inputs.clips }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
