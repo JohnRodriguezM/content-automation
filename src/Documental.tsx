@@ -4,7 +4,7 @@ import "@fontsource/ibm-plex-mono/500.css";
 import "@fontsource/playfair-display/800.css";
 import React from "react";
 import {
-  AbsoluteFill, Audio, Easing, Img, Sequence, interpolate, random, staticFile,
+  AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, interpolate, random, staticFile,
   useCurrentFrame, useVideoConfig,
 } from "remotion";
 import { geoCentroid, geoGraticule10, geoInterpolate, geoMercator, geoPath } from "d3-geo";
@@ -525,7 +525,28 @@ const TarjetaMarca: React.FC<{ logo?: string; cierre?: string; contacto?: string
   );
 };
 
-/** Tarjeta final: foto y @ del narrador para que lo sigan. */
+/** Sello 3D de cierre por narrador (blender/sello.py, 3 s = COLA_TARJETA). Sin sello: la tarjeta 2D de siempre. */
+const SELLOS: Record<string, string> = { john: "marca/sello-john.mp4" };
+
+/** Cierre con el sello 3D: el @ y la frase van en 2D encima (se cambian sin volver a renderizar en Blender). */
+const TarjetaSello: React.FC<{ sello: string; usuario: string }> = ({ sello, usuario }) => {
+  const f = useCurrentFrame();
+  const entra = Math.min(1, f / 5); // corte rápido desde la última escena
+  const at = salida((f - 36) / 12); // el @ aparece cuando las letras ya llegaron (cuadro ~40 del sello)
+  const frase = salida((f - 46) / 12);
+  return (
+    <AbsoluteFill style={{ background: "#000", opacity: entra }}>
+      <OffthreadVideo src={src(sello)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      {/* tapa el reflejo del piso donde va el @ */}
+      <AbsoluteFill style={{ background: "linear-gradient(to bottom, rgba(0,0,0,0) 63%, rgba(0,0,0,0.82) 70%, rgba(0,0,0,0.9) 100%)" }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1300, display: "flex", flexDirection: "column", alignItems: "center" }}>
+        <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: 70, color: "#fff", opacity: at, transform: `translateY(${interpolate(at, [0, 1], [24, 0])}px)`, textShadow: "0 4px 24px rgba(0,0,0,0.8)" }}>{usuario}</div>
+        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 32, color: AMARILLO, marginTop: 14, letterSpacing: 1, opacity: frase, transform: `translateY(${interpolate(frase, [0, 1], [16, 0])}px)` }}>Una marca nueva cada día</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 /** Tarjeta final de "sígueme". Con foto del narrador: foto + @. Sin foto: botón "Seguir" que se toca y pasa a "Siguiendo". */
 const TarjetaFinal: React.FC<{ foto: string | null; usuario: string; efectos?: boolean }> = ({ foto, usuario, efectos }) => {
   const f = useCurrentFrame();
@@ -792,7 +813,7 @@ export const DocumentalVideo: React.FC<VideoProps> = ({ guion, timing, audio, mu
       <Subs palabras={timing.palabras} destacar={destacar} desde={tituloHasta} />
       {cola > 0 && (
         <Sequence from={durationInFrames - cola}>
-          {guion.marca ? <TarjetaMarca logo={logo} cierre={guion.marca.cierre} contacto={guion.marca.contacto} /> : <TarjetaFinal foto={perfil ?? null} usuario={usuario!} efectos={efectos} />}
+          {guion.marca ? <TarjetaMarca logo={logo} cierre={guion.marca.cierre} contacto={guion.marca.contacto} /> : SELLOS[guion.narrador ?? ""] ? <TarjetaSello sello={SELLOS[guion.narrador!]} usuario={usuario!} /> : <TarjetaFinal foto={perfil ?? null} usuario={usuario!} efectos={efectos} />}
           <Sfx n="swish" v={0.3} on={efectos} />
         </Sequence>
       )}
