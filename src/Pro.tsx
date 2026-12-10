@@ -68,6 +68,22 @@ const Fondo: React.FC<{ e: Escena; dur: number; tema: Tema }> = ({ e, dur, tema 
   const clips = e.pro?.clips ?? [];
   const fotos = e.imagenes.filter((i) => i.archivo);
   const lento = tema === "cine" ? 0.06 : 0.1;
+  // Versus: pantalla partida en diagonal, el primer carro arriba y el segundo abajo
+  if (e.pro?.capa === "versus" && clips.length + fotos.length >= 2) {
+    const medios: React.ReactNode[] = [
+      ...clips.map((c, i) => <OffthreadVideo key={`c${i}`} src={src(c.archivo)} startFrom={Math.round(c.desde * fps)} playbackRate={c.vel ?? 1} muted style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: c.foco ?? "50% 50%", transform: `scale(${c.zoom ?? 1})` }} />),
+      ...fotos.map((im, i) => <Img key={`f${i}`} src={src(im.archivo!)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(f, [0, dur], [1.05, 1.12], clamp)})` }} />),
+    ];
+    const caja = (top: number, poligono: string, m: React.ReactNode, d: number) => (
+      <div style={{ position: "absolute", left: 0, right: 0, top, height: 1000, overflow: "hidden", clipPath: poligono, transform: `translateX(${interpolate(f, [d, d + 10], [d ? 1080 : -1080, 0], { ...clamp, easing: (t) => 1 - Math.pow(1 - t, 3) })}px)` }}>{m}</div>
+    );
+    return (
+      <AbsoluteFill style={{ background: "#000" }}>
+        {caja(0, "polygon(0 0, 100% 0, 100% 90%, 0 100%)", medios[0], 0)}
+        {caja(920, "polygon(0 8%, 100% 0, 100% 100%, 0 100%)", medios[1], 4)}
+      </AbsoluteFill>
+    );
+  }
   if (clips.length) {
     const tramo = Math.max(1, Math.ceil(dur / clips.length));
     return (
@@ -431,7 +447,7 @@ export const ProVideo: React.FC<VideoProps> = ({ guion, timing, audio, musica })
             {ajustes.subtitulos !== false && tema !== "cine" && audio && e.pro?.capa !== "cierre" && (
               <Subtitulos palabras={timing.palabras} desde={desde / fps} hasta={finVoz} tema={tema} acento={acento} />
             )}
-            {ajustes.marcaAgua && e.pro?.capa !== "cierre" && (
+            {ajustes.marcaAgua && e.pro?.capa !== "cierre" && !e.pro?.nota && (
               <div style={{ position: "absolute", left: 0, right: 0, bottom: tema === "cine" ? 250 : 70, display: "flex", justifyContent: "center", opacity: 0.85 }}>
                 <Img src={src(ajustes.marcaAgua)} style={{ height: 92, objectFit: "contain" }} />
               </div>
