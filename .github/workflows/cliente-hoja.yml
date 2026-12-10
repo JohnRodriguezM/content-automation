@@ -1,0 +1,45 @@
+name: Hoja de contacto del material de un cliente
+
+# Junta en una sola imagen pequeña (miniaturas con su nombre de archivo) las fotos de
+# drive:clientes/<cliente>/material que coincidan con el patrón, y la deja en drive:clientes/<cliente>/hoja.jpg.
+# Sirve para escoger qué foto va en cada escena sin bajar todas. Nada del cliente queda en el repo ni en el log.
+on:
+  workflow_dispatch:
+    inputs:
+      cliente:
+        description: "Carpeta del cliente en Drive (clientes/<cliente>)"
+        required: true
+      patron:
+        description: "Patrones de rclone separados por coma, relativos a material/ (ej.: instagram/0*.jpg,instagram/1*.jpg)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  hoja:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLIENTE: ${{ inputs.cliente }}
+      PATRON: ${{ inputs.patron }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - name: Validar
+        run: '[[ "$CLIENTE" =~ ^[a-z0-9-]+$ ]] && [[ "$PATRON" =~ ^[a-zA-Z0-9_.*/,?\[\]-]+$ ]] || { echo "entrada inválida"; exit 1; }'
+      - name: Instalar rclone e ImageMagick
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          sudo apt-get install -y -qq imagemagick >/dev/null
+      - name: Armar la hoja
+        run: |
+          args=(); IFS=',' read -ra ps <<< "$PATRON"; for p in "${ps[@]}"; do args+=(--include "$p"); done
+          rclone copy "drive:clientes/$CLIENTE/material" m "${args[@]}"
+          n=$(find m -type f | wc -l); echo "Fotos: $n"
+          [ "$n" -gt 0 ] || exit 1
+          cd m && montage $(find . -type f | sort) -label '%t' -font DejaVu-Sans -pointsize 14 -tile 6x -geometry 220x220+6+6 -background white ../hoja.jpg && cd ..
+          convert hoja.jpg -resize '1400x1400>' -quality 60 hoja.jpg && ls -la hoja.jpg | awk '{print "Hoja:", $5, "bytes"}'
+          rclone copyto hoja.jpg "drive:clientes/$CLIENTE/hoja.jpg"
