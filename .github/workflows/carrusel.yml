@@ -22,8 +22,10 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npx remotion browser ensure
-      - name: rclone
-        run: curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+      - name: rclone y ffmpeg
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
       - name: Láminas
         env:
           GUIONES: ${{ inputs.guiones }}
@@ -42,6 +44,9 @@ jobs:
           for g in $GUIONES; do
             id=$(basename "$g" .json); fecha=${id:0:10}
             if ls out/"$id"-john-carrusel* >/dev/null 2>&1; then dueno=JOHN; elif ls out/"$id"-sebas-carrusel* >/dev/null 2>&1; then dueno=SEBASTIAN; else dueno="Sin dueño"; fi
-            rclone copy out/ "drive:$dueno/$fecha/" --include "$id-*carrusel-*.jpg"
+            # Tira para revisar las láminas de un vistazo (4 × 2, en pequeño)
+            n=$(ls out/$id-*carrusel-*.jpg | wc -l); f=$(( (n + 1) / 2 ))
+            ffmpeg -v error -y -pattern_type glob -i "out/$id-*carrusel-*.jpg" -vf "scale=360:-1,tile=${f}x2:padding=8:color=gray" -frames:v 1 -q:v 3 "out/$id-carrusel.tira.jpg"
+            rclone copy out/ "drive:$dueno/$fecha/" --include "$id-*carrusel-*.jpg" --include "$id-carrusel.tira.jpg"
             echo "$id → $dueno/$fecha ($(ls out/$id-*carrusel-*.jpg | wc -l) láminas)"
           done
