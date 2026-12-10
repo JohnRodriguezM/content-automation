@@ -94,7 +94,7 @@ for i, ruta in enumerate(fotos):
     tex = nt.nodes.new("ShaderNodeTexImage")
     tex.image = img
     em = nt.nodes.new("ShaderNodeEmission")
-    em.inputs["Strength"].default_value = 2.0
+    em.inputs["Strength"].default_value = 2.6
     hsv = nt.nodes.new("ShaderNodeHueSaturation")
     hsv.inputs["Saturation"].default_value = 1.18
     nt.links.new(tex.outputs["Color"], hsv.inputs["Color"])
@@ -123,6 +123,27 @@ for i, ruta in enumerate(fotos):
     esc.collection.objects.link(o)
     mirar(o, (x, -0.6, 0))
 
+# --- Pared del fondo con franjas verticales de luz entre paneles (profundidad de salón) ---
+pared_mat = principled("pared", (0.012, 0.012, 0.014), 0.55)
+largo_pared = (len(fotos) + 2) * PASO + 8
+bpy.ops.mesh.primitive_plane_add(size=1, location=(largo_pared / 2 - 4, 2.6, 2.5), rotation=(math.radians(90), 0, 0))
+pared = bpy.context.active_object
+pared.scale = (largo_pared, 5, 1)
+pared.data.materials.append(pared_mat)
+barra = bpy.data.materials.new("barra")
+barra.use_nodes = True
+ntb = barra.node_tree
+ntb.nodes.remove(ntb.nodes["Principled BSDF"])
+emb = ntb.nodes.new("ShaderNodeEmission")
+emb.inputs["Strength"].default_value = 4.0
+emb.inputs["Color"].default_value = (1.0, 0.86, 0.66, 1)
+ntb.links.new(emb.outputs["Emission"], ntb.nodes["Material Output"].inputs["Surface"])
+for k in range(len(fotos) + 1):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(k * PASO - PASO / 2, 2.55, 2.0))
+    b = bpy.context.active_object
+    b.scale = (0.035, 0.02, 3.6)
+    b.data.materials.append(barra)
+
 # --- Franjas de luz en el techo a lo largo del salón (dan profundidad y se reflejan en el piso) ---
 franja = bpy.data.materials.new("franja")
 franja.use_nodes = True
@@ -140,7 +161,7 @@ for yy in (-1.2, -3.2):
     t.data.materials.append(franja)
 
 # --- Logo en metal al final ---
-x_logo = xs[-1] + PASO + 1.2
+x_logo = xs[-1] + PASO * 0.9
 ruta_logo = os.path.join(args.insumos, "logo-poligonos.json")
 if os.path.exists(ruta_logo):
     datos = json.load(open(ruta_logo))
@@ -198,9 +219,9 @@ esc.collection.objects.link(foco)
 cd.dof.focus_object = foco
 claves = []
 for i, x in enumerate(xs):
-    claves.append((30 + 60 * i, (x - 1.7, -4.3, 1.05), (x + 0.45, 0, 1.3)))
+    claves.append((30 + 60 * i, (x - 1.25, -3.35, 1.1), (x + 0.3, 0, 1.32)))
 fin = 30 + 60 * len(xs) + 60
-claves.insert(0, (1, (xs[0] - 3.6, -4.8, 1.0), (xs[0] - 0.6, 0, 1.3)))
+claves.insert(0, (1, (xs[0] - 3.0, -4.2, 1.0), (xs[0] - 0.5, 0, 1.3)))
 claves.append((fin - 25, (x_logo - 0.4, -3.7, 0.95), (x_logo, 0.6, 0.95)))
 claves.append((fin, (x_logo, -3.5, 0.95), (x_logo, 0.6, 0.95)))
 for f, p, m in claves:
