@@ -1,0 +1,203 @@
+{
+  "id": "2026-12-09-comercio-ventas-desiguales",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "40 % vs. [[1,5 %]]",
+    "dato": "El comercio en 2026",
+    "foto": "1.1",
+    "serie": "Diciembre · 1/2"
+  },
+  "tema": "Las ventas del comercio en 2026 según Fenalco: televisores y carros arriba, ropa y calzado casi quietos, antes de diciembre",
+  "pregunta_principal": "¿A tu negocio le fue mejor o peor que el año pasado?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Televisores: 40 % más ventas. Ropa: apenas 1,5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Televisions in electronics store",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Clothing store interior",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "40 % vs. [[1,5 %]]",
+      "destacar": [
+        "40 %",
+        "1,5 %"
+      ],
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Son cifras de Fenalco sobre lo que lleva vendido el comercio en 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Centro comercial Andino Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Fenalco"
+      ],
+      "segun": "Fenalco",
+      "fecha": "NOV. 2026"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Los vehículos van 38 % arriba. El calzado, apenas 1,1 %.",
+      "imagenes": [
+        {
+          "busqueda": "Shoe store display",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "38 %",
+        "1,1 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas acumuladas 2026",
+          "items": [
+            {
+              "texto": "Televisores",
+              "valor": 40,
+              "etiqueta": "40 %"
+            },
+            {
+              "texto": "Vehículos",
+              "valor": 38,
+              "etiqueta": "38 %"
+            },
+            {
+              "texto": "Ropa",
+              "valor": 1.5,
+              "etiqueta": "1,5 %"
+            },
+            {
+              "texto": "Calzado",
+              "valor": 1.1,
+              "etiqueta": "1,1 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En octubre, de cada 100 comerciantes, 34 vendieron más y 31 menos.",
+      "imagenes": [
+        {
+          "busqueda": "San Victorino Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "34",
+        "31"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "34",
+            "texto": "de cada 100 vendieron más",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "31",
+            "texto": "de cada 100 vendieron menos",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Aun así, 82 de cada 100 creen que el próximo semestre será igual o mejor.",
+      "imagenes": [
+        {
+          "busqueda": "Christmas lights Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "82 de cada 100"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Por eso llenaron inventario y renovaron vitrinas antes de fin de año.",
+      "imagenes": [
+        {
+          "busqueda": "Shop window display Christmas",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El promedio no existe: compara tu negocio con tu sector, no con todo el comercio.",
+      "imagenes": [
+        {
+          "busqueda": "Calle comercial Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el promedio no existe"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mañana: el pago de diciembre que puede dejar tu caja en cero.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "La Bitácora Económica de Fenalco de noviembre de 2026 muestra un año desigual: en lo corrido del año, las ventas de televisores crecen 40 %, las de vehículos 38 %, las de ropa 1,5 % y las de calzado 1,1 %. En octubre, frente al mismo mes de 2025, 34 % de los comerciantes vendió más, 35 % igual y 31 % menos. Para el próximo semestre, 40 % espera mejorar y 42 % mantenerse; para los Black Days adelantaron la renovación de vitrinas y el inventario (Portafolio, Fenalco).\n\nFuentes: Fenalco (Bitácora Económica, nov. 2026), Portafolio (18 nov. 2026).\n\n¿A tu negocio le fue mejor o peor que el año pasado?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#Comercio",
+    "#Fenalco",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Navidad"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ventas acumuladas 2026: televisores 40 %, vehículos 38 %, ropa 1,5 %, calzado 1,1 %; octubre 34/35/31; expectativas 40/42/18; vitrinas e inventario",
+      "url": "https://www.portafolio.co/negocios/comercio/comercio-espera-que-black-days-y-navidad-impulsen-las-ventas-tras-un-octubre-de-crecimiento-moderado-506561"
+    },
+    {
+      "afirmacion": "Bitácora Económica de noviembre de 2026",
+      "url": "https://www.fenalco.com.co/blog/economico-3/bitacora-economica-noviembre-2026-9263"
+    }
+  ]
+}

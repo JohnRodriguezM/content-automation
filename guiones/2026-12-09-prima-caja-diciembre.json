@@ -1,0 +1,198 @@
+{
+  "id": "2026-12-09-prima-caja-diciembre",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tu caja en [[cero]]",
+    "dato": "La prima de diciembre",
+    "foto": "1.1",
+    "serie": "Diciembre · 2/2"
+  },
+  "tema": "La prima de diciembre: cuánto es por empleado de mínimo, cuándo vence y por qué puede vaciar la caja de un negocio aunque venda más",
+  "pregunta_principal": "¿Ya tienes apartada la plata de la prima?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Vender más en diciembre no salva tu caja.",
+      "imagenes": [
+        {
+          "busqueda": "Cash register shop",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Tu caja en [[cero]]",
+      "destacar": [
+        "tu caja"
+      ],
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La ley te da hasta el 20 de diciembre para pagar la segunda prima del año.",
+      "imagenes": [
+        {
+          "busqueda": "Código Sustantivo del Trabajo Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "20 de diciembre"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "20 dic.",
+          "etiqueta": "plazo legal para pagar la prima",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y este año el 20 cae domingo: lo prudente es pagar el viernes 18.",
+      "imagenes": [
+        {
+          "busqueda": "Calendar December",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "viernes 18"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Por un empleado de mínimo son un millón de pesos, con el auxilio de transporte incluido.",
+      "imagenes": [
+        {
+          "busqueda": "Billete de 50000 pesos colombianos",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un millón"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1 M",
+          "etiqueta": "prima por empleado de mínimo",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Si tienes cuatro empleados, son 4 millones antes del 18.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda de barrio Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4 millones"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y si tus ventas fuertes llegan después, esa plata todavía no ha entrado.",
+      "imagenes": [
+        {
+          "busqueda": "Christmas shopping Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] En enero, intereses de cesantías; en febrero, cesantías. Separa esa plata desde ya.",
+      "imagenes": [
+        {
+          "busqueda": "Calculator and coins",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Separa esa plata"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Dic.: prima"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Ene.: intereses cesantías"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Feb.: cesantías"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a alguien que tenga negocio y empleados.",
+      "imagenes": [
+        {
+          "busqueda": "San Victorino Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "La segunda cuota de la prima de servicios debe pagarse a más tardar el 20 de diciembre (artículo 306 del Código Sustantivo del Trabajo). En 2026 ese día cae domingo, por lo que se recomienda pagar el viernes 18. Un trabajador de salario mínimo que trabajó todo el semestre recibe $1.000.000: ($1.750.905 de salario + $249.095 de auxilio de transporte) × 180 / 360 (Portafolio, La Nota Económica). Los intereses de las cesantías se pagan a más tardar el 31 de enero y las cesantías se consignan en febrero (Portafolio, El Universal).\n\nEjemplo hipotético: un negocio con cuatro empleados de mínimo paga $4.000.000 de prima antes del 20 de diciembre. No describe a ningún negocio real.\n\nFuentes: Portafolio (4 dic. 2026), La Nota Económica (4 dic. 2026), El Universal (13 feb. 2026).\n\n¿Ya tienes apartada la plata de la prima?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#Prima",
+    "#Pymes",
+    "#Emprendimiento",
+    "#NegociosColombia",
+    "#Diciembre"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Plazo 20 de diciembre (art. 306 CST), cae domingo, pagar el 18; $1.000.000 para un trabajador de mínimo con auxilio incluido",
+      "url": "https://www.portafolio.co/economia/gobierno/prima-de-diciembre-empresas-tienen-hasta-el-18-para-pagar-y-evitar-sanciones-por-mora-laboral-507754"
+    },
+    {
+      "afirmacion": "Cálculo de la prima: $2.000.000 × 180 / 360 = $1.000.000",
+      "url": "https://lanotaeconomica.com.co/movidas-empresarial/prima-de-diciembre-el-plazo-vence-el-domingo-20-y-quien-gana-el-minimo-debe-recibir-1-000-000/"
+    },
+    {
+      "afirmacion": "Intereses de cesantías a más tardar el 31 de enero",
+      "url": "https://www.portafolio.co/economia/empleo/hasta-el-31-de-enero-los-empleadores-tienen-plazo-de-pagar-los-intereses-de-las-cesantias-597322"
+    },
+    {
+      "afirmacion": "Plazo de consignación de cesantías en febrero",
+      "url": "https://www.eluniversal.com.co/economica/2026/02/13/empleadores-si-no-ha-consignado-las-cesantias-le-quedan-pocas-horas/"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "2026-12-09-salario-minimo-costo-real",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "No cuesta [[1,75 M]]",
+    "dato": "El costo real de un empleado",
+    "foto": "1.1",
+    "serie": "Salario mínimo · 2/2"
+  },
+  "tema": "Cuánto le cuesta de verdad a un negocio un empleado de salario mínimo y cuánto más le costaría si el mínimo sube 10 %",
+  "pregunta_principal": "¿Subes precios en enero o te aguantas el golpe?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un empleado de mínimo no te cuesta 1,75 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "No cuesta [[1,75 M]]",
+      "destacar": [
+        "1,75 millones"
+      ],
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Al salario súmale 249.095 pesos de auxilio de transporte. Ya vas en 2 millones.",
+      "imagenes": [
+        {
+          "busqueda": "TransMilenio Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$2 M",
+          "etiqueta": "salario + auxilio de transporte",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Luego vienen pensión, caja de compensación, riesgos laborales, prima, cesantías y vacaciones.",
+      "imagenes": [
+        {
+          "busqueda": "Documentos papeles oficina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Pensión y caja"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Prima y cesantías"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Vacaciones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Total: unos 2,7 millones al mes. Y eso en el caso más barato.",
+      "imagenes": [
+        {
+          "busqueda": "Calculator and coins",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,7 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$1,75 M",
+            "texto": "lo que dice el salario",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$2,7 M",
+            "texto": "lo que te cuesta al mes",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Ahora imagina que el mínimo sube 10 % en 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Billete de 50000 pesos colombianos",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ese empleado te costaría unos 270.000 pesos más cada mes.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda de barrio Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "270.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+270 mil",
+          "etiqueta": "costo extra al mes por empleado",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si cada venta te deja 10.000 pesos, necesitas 27 ventas más al mes solo para cubrirlo.",
+      "imagenes": [
+        {
+          "busqueda": "Cash register shop",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "27 ventas"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Subes precios en enero o te aguantas el golpe?",
+      "imagenes": [
+        {
+          "busqueda": "San Victorino Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Cuentas propias con los valores de 2026 (salario mínimo $1.750.905 y auxilio de transporte $249.095, según Portafolio): pensión 12 % ($210.109), caja de compensación 4 % ($70.036), riesgos laborales nivel I 0,522 % ($9.140), cesantías ($166.667), intereses de cesantías ($20.000), prima ($166.667) y vacaciones ($72.962). Total: unos $2,72 millones al mes en el caso más barato: riesgo I y una empresa exonerada de aportes de salud, SENA e ICBF (artículo 114-1 del Estatuto Tributario). Si pagas salud, sube a unos $2,86 millones; Portafolio calcula entre $2,85 y $3,06 millones según el riesgo.\n\nEjemplo hipotético: con un alza de 10 % en todo, el costo sube unos $271.558 al mes. Si cada venta deja $10.000 de ganancia, son 27 ventas más al mes por empleado. El 10 % no es un pronóstico.\n\nFuentes: Portafolio (30 dic. 2025).\n\n¿Subes precios en enero o te aguantas el golpe?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#SalarioMinimo",
+    "#Pymes",
+    "#Emprendimiento",
+    "#NegociosColombia",
+    "#Nomina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Salario mínimo 2026 $1.750.905, auxilio $249.095; costos del empleador por concepto; total entre $2,85 y $3,06 millones",
+      "url": "https://www.portafolio.co/economia/empleo/mucho-mas-de-2-millones-costos-reales-que-deberan-asumir-los-empleadores-por-cada-empleado-que-gana-el-minimo-485456"
+    },
+    {
+      "afirmacion": "Exoneración de aportes de salud, SENA e ICBF (art. 114-1 ET)",
+      "url": "https://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr004.html"
+    }
+  ]
+}
