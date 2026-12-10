@@ -15,6 +15,9 @@
  *   programado  lo de arriba
  *   ensayo      sube el video del ITEM y crea los posts como BORRADOR en Zernio (no llegan a las redes) y los borra
  *   ahora       publica ya el ITEM (id del guion) y lo anota en el estado
+ *   carrusel    publica ya en TikTok el carrusel de fotos de los ITEM ("<id>,<id>"; láminas <id>-john-carrusel-NN.jpg)
+ * Carruseles programados (desde el 11-dic): CARRUSELES, el del corto de esa franja, como carrusel de fotos de TikTok
+ * (YouTube no tiene publicaciones de imágenes por API: ahí no van). Estado: posts.tiktok["carrusel:<id>"].
  * REDES: "tiktok,youtube" (por defecto) | "tiktok" | "youtube".   Estado: publicar/estado-tiktok.json. Nunca imprime la clave.
  *
  * Uso: node pipeline/publicar-tiktok.mjs
@@ -199,6 +202,88 @@ async function avisarHuecos(e, ahora) {
   }
 }
 
+// ---------- carruseles de fotos (solo TikTok) ----------
+const CARRUSELES = [
+  { hora: "12:00", corto: "07:30", desde: "2026-12-11" },
+  { hora: "20:45", corto: "19:30", desde: "2026-12-11" },
+];
+
+/** Láminas y texto de TikTok del carrusel de un guion. */
+async function prepararCarrusel(id) {
+  const fecha = id.slice(0, 10);
+  let rutas = [];
+  for (const carpeta of [`JOHN/${fecha}`, fecha]) {
+    try { rutas = rclone("lsf", `drive:${carpeta}/`, "--files-only", "--include", `${id}-john*`).split("\n").filter(Boolean).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
+    if (rutas.some((x) => /-carrusel-\d+\.jpg$/.test(x))) break;
+  }
+  if (!rutas.some((x) => /-carrusel-\d+\.jpg$/.test(x)))
+    rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-john*`, "--filter", "- **").split("\n").filter(Boolean);
+  const laminas = rutas.filter((x) => /-carrusel-\d+\.jpg$/.test(x)).sort();
+  const txt = rutas.find((x) => x.endsWith(".descripcion.txt") && !x.includes("sin-voz")) ?? rutas.find((x) => x.endsWith(".descripcion.txt"));
+  if (laminas.length < 2 || !txt) throw new Error(`no está el carrusel en Drive (${id}-john-carrusel-*.jpg: ${laminas.length}, texto: ${txt ? "sí" : "no"})`);
+  const desc = await readFile(await bajar(txt), "utf8");
+  const m = desc.match(/===== TIKTOK[^\n]*=====\n([\s\S]*?)\n\(\d[\d.]* caracteres de [^\n]*\)/);
+  if (!m) throw new Error(`${txt} no tiene la sección TIKTOK`);
+  const texto = m[1].trim().replace(/créditos en el video/gi, "créditos en cada foto");
+  // Título de la foto (90 caracteres, sin hashtags): la pregunta de la portada, como en YouTube.
+  let titulo = "";
+  try { titulo = (JSON.parse(await readFile(`guiones/${id}.json`, "utf8")).portada?.texto || "").replace(/\[\[|\]\]/g, "").trim(); } catch {}
+  if (!titulo) titulo = texto.split("\n")[0];
+  const archivos = [];
+  for (const l of laminas.slice(0, 35)) archivos.push(await bajar(l));
+  return { id, clave: `carrusel:${id}`, laminas: archivos, texto, titulo: titulo.replace(/#\S+/g, "").slice(0, 90).trim() };
+}
+
+async function crearCarrusel(v, cuando) {
+  const mediaItems = [];
+  for (const l of v.laminas) {
+    const buf = await readFile(l);
+    const pre = await z("POST", "/media/presign", { filename: path.basename(l), contentType: "image/jpeg", size: buf.length });
+    const put = await fetch(pre.uploadUrl, { method: "PUT", headers: { "Content-Type": "image/jpeg" }, body: buf });
+    if (!put.ok) throw new Error(`subida de ${path.basename(l)}: ${put.status}`);
+    mediaItems.push({ type: "image", url: pre.publicUrl });
+  }
+  const body = {
+    content: v.titulo, mediaItems, platforms: [{ platform: "tiktok", accountId: CUENTAS.tiktok }],
+    tiktokSettings: {
+      privacy_level: "PUBLIC_TO_EVERYONE", allow_comment: true, media_type: "photo", photo_cover_index: 0,
+      description: v.texto, auto_add_music: true, content_preview_confirmed: true, express_consent_given: true,
+    },
+  };
+  if (cuando === "ahora") body.publishNow = true;
+  else { body.scheduledFor = `${cuando}:00`; body.timezone = "America/Bogota"; }
+  const r = await z("POST", "/posts", body, { "Idempotency-Key": `tiktok-carrusel-${v.id}-${cuando}` });
+  return r.post;
+}
+
+/** Programa en TikTok los carruseles de hoy cuya hora cae en la ventana (el del corto de John de esa franja). */
+async function carruselesTikTok(e, ahora) {
+  if (!REDES.includes("tiktok")) return;
+  const hoy = fechaBogota(ahora);
+  const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
+  for (const c of CARRUSELES) {
+    if (hoy < c.desde) continue;
+    const horas = (horaFranja(hoy, c.hora) - ahora) / 3600e3;
+    if (horas > VENTANA || horas < -TARDE) continue;
+    const corto = h.find((x) => x.narrador === "john" && x.id.startsWith(hoy) && x.franja === c.corto && x.publicado !== true);
+    if (!corto) continue;
+    const clave = `carrusel:${corto.id}`;
+    if (hecho(e, "tiktok", clave)) continue;
+    const cuando = horas < 0 ? "ahora" : `${hoy}T${c.hora}`;
+    log(`${c.hora} carrusel TT → ${corto.id}`);
+    try {
+      const v = await prepararCarrusel(corto.id);
+      const post = await crearCarrusel(v, cuando);
+      e.posts.tiktok[clave] = { postId: post?._id, franja: `carrusel ${c.hora}`, cuando, estado: post?.status, url: entrada(post, "tiktok").platformPostUrl || "", en: ahora.toISOString() };
+      log(`  TT ✔ carrusel ${cuando === "ahora" ? "publicado ya" : `programado para las ${c.hora}`}: ${corto.id} (${v.laminas.length} fotos, ${post?.status})`);
+      await resumen(`- TT ✔ carrusel ${c.hora} ${corto.id} (${post?.status})`);
+    } catch (err) {
+      log(`  TT ✘ carrusel ${corto.id}: ${err.message}`);
+      await resumen(`- TT ✘ carrusel ${corto.id}: ${err.message}`);
+    }
+  }
+}
+
 // ---------- archivo de YouTube ----------
 const ARCHIVO = "ig-john/1-marcas-colombia"; // los documentales que ya salieron en TikTok (los mismos del archivo de IG)
 const FRANJA_ARCHIVO = "21:30";
@@ -277,6 +362,19 @@ async function main() {
   if (!KEY) { log("Falta ZERNIO_API_KEY (secreto ZERNIO_API_KEY_JOHN): no se publica nada."); return; }
   const e = await leerEstado();
 
+  if (MODO === "carrusel") {
+    for (const id of ITEM.split(",").map((x) => x.trim().replace(/^carrusel:/, "")).filter(Boolean)) {
+      if (hecho(e, "tiktok", `carrusel:${id}`)) { log(`  TT: carrusel:${id} ya está en el estado; no lo publico dos veces`); continue; }
+      const v = await prepararCarrusel(id);
+      log(`CARRUSEL TT ${id}: ${v.laminas.length} fotos, título "${v.titulo}", texto de ${v.texto.length} caracteres`);
+      const post = await crearCarrusel(v, "ahora");
+      e.posts.tiktok[v.clave] = { postId: post?._id, franja: "carrusel manual", cuando: "ahora", estado: post?.status, url: entrada(post, "tiktok").platformPostUrl || "", en: new Date().toISOString() };
+      log(`  TT ${post?.status === "published" ? "✔" : "→"} carrusel ${id} ${post?.status} ${e.posts.tiktok[v.clave].url}`);
+      await guardarEstado(e);
+    }
+    return;
+  }
+
   if (MODO !== "programado") {
     if (!ITEM) throw new Error("Falta ITEM (id del guion)");
     // "archivo:<id>" toma el video y el texto de ig-john (como el archivo de YouTube de las 21:30).
@@ -304,6 +402,7 @@ async function main() {
   await revisar(e);
   await avisarHuecos(e, ahora);
   await archivoYouTube(e, ahora);
+  await carruselesTikTok(e, ahora);
   const pend = await cortosDeHoy(e, ahora);
   log(pend.length ? `Pendientes de hoy: ${pend.map((p) => `${p.franja} ${p.id} (${p.faltan.join("+")})`).join(", ")}` : "Nada pendiente hoy.");
   let atrasadas = 0;

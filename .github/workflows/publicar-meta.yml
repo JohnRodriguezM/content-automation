@@ -4,7 +4,7 @@ name: Publicar en Instagram y Facebook
 # (07:30, 10:30, 13:30, 15:30, 17:30, 19:30 y 21:30 de Bogotá, más 14:30 y 22:30 cuando hay parte 2). Corre cada 30 minutos
 # entre las 7 a. m. y las 10:30 p. m. de Bogotá;
 # si no hay nada vencido termina en segundos. El estado queda en publicar/estado-john.json.
-# Desde el 11-dic también los carruseles: 12:00, 18:00 y 21:00 (el del corto de 07:30, 12:30 y 19:30).
+# Desde el 11-dic también 2 carruseles: 12:00 y 20:45 (el del corto de 07:30 y el de 19:30).
 on:
   schedule:
     - cron: "3,33 0-3,12-23 * * *"

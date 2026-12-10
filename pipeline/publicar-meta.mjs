@@ -72,12 +72,11 @@ const FRANJAS = [
   { hora: "21:00", corto: "21:00", soloCorto: true, desde: "2026-12-14" },
 ];
 
-// Carruseles (11-dic): el del corto de esa franja de TikTok, unas horas después de su reel para no tapar su arranque.
-// Tres al día: más carruseles que eso llenan el perfil de lo mismo que ya salió en video.
+// Carruseles (11-dic, pedido de John: 7 videos + 2 carruseles al día): el del corto de esa franja de TikTok, unas horas
+// después de su reel para no tapar su arranque. Mismas horas en TikTok (publicar-tiktok.mjs, CARRUSELES).
 const FRANJAS_CARRUSEL = [
   { hora: "12:00", corto: "07:30", desde: "2026-12-11" },
-  { hora: "18:00", corto: "12:30", desde: "2026-12-11" },
-  { hora: "21:00", corto: "19:30", desde: "2026-12-11" }, // Guerra de marcas: la que más comentarios saca
+  { hora: "20:45", corto: "19:30", desde: "2026-12-11" }, // Guerra de marcas: la que más comentarios saca
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

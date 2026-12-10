@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "programado | ensayo (borrador en Zernio que se borra) | ahora (publica ya el item)"
+        description: "programado | ensayo (borrador en Zernio que se borra) | ahora (publica ya el item) | carrusel (carrusel de fotos en TikTok de los ids en item, separados por coma)"
         required: false
         default: programado
       item:
