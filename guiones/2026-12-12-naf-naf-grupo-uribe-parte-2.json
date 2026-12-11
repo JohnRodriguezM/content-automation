@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-12-naf-naf-grupo-uribe-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué hizo esa familia con [[Chevignon]]?",
+    "dato": "Nació en París",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Chevignon nació en París en 1979 y operó en Colombia unos 30 años con licencia francesa; en 2022 Grupo Comodín (del Grupo Uribe, Medellín) compró los derechos de la marca para toda América: hoy es su dueño desde Canadá hasta Chile; el 95 % de sus prendas se confecciona en Colombia; 130 tiendas propias en Colombia y dos en Houston; Comodín vendió $1,4 billones en 2025",
+  "pregunta_principal": "¿Sabías que Chevignon ya es de una familia de Medellín en toda América?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes qué familia maneja Naf Naf y Esprit. Pero con Chevignon hizo algo más. ¿Qué?",
+      "imagenes": [
+        {
+          "busqueda": "Centro Comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Chevignon"
+      ],
+      "titulo": "¿Qué hizo con [[Chevignon]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Chevignon nació en París en 1979.",
+      "imagenes": [
+        {
+          "busqueda": "Eiffel Tower",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "París",
+        "1979"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "paris",
+          "etiqueta": "Chevignon · París, 1979"
+        }
+      ],
+      "fecha": "1979"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Aquí llegó hace más de 30 años, con licencia francesa.",
+      "imagenes": [
+        {
+          "busqueda": "shopping mall Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "licencia francesa"
+      ],
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero el 95 % de sus prendas se cosen en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "sewing pattern fabric",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "95 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "95 %",
+          "etiqueta": "de Chevignon se confecciona en Colombia",
+          "icono": "edificio",
+          "progreso": 0.95
+        }
+      ],
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Tiene 130 tiendas aquí y dos en Houston.",
+      "imagenes": [
+        {
+          "busqueda": "Houston skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "130 tiendas",
+        "Houston"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "130",
+          "etiqueta": "tiendas propias en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] En 2022, su grupo compró los derechos de la marca para toda América.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "compró",
+        "toda América"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La República",
+          "fecha": "19 nov. 2026",
+          "titular": "Tenemos en el corto plazo el proyecto de entrar nuevamente a Venezuela",
+          "resaltar": "Venezuela"
+        }
+      ],
+      "fecha": "2022"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Hoy es dueño de Chevignon desde Canadá hasta Chile.",
+      "imagenes": [
+        {
+          "busqueda": "Valley of Medellín- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dueño",
+        "Canadá hasta Chile"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien cree que Chevignon se maneja desde Francia.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín panorámica",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Chevignon? La marca nació en París en 1979 (Portafolio, 8 jul. 2025) y en Colombia operó cerca de 30 años con licencia de su casa matriz francesa. En 2022, Grupo Comodín, del Grupo Uribe de Medellín (el mismo de Naf Naf, Esprit y Americanino), compró los derechos de Chevignon para toda América (La República, 19 nov. 2026). \"Hoy somos los propietarios de Chevignon desde Canadá hasta Chile\", dijo su gerente, Juan David Urquijo (Portafolio, 14 jul. 2025).\n\nEl 95 % de sus prendas se confecciona en Colombia y el diseño ya se hace aquí (Portafolio, 14 jul. 2025). Hoy tiene 130 tiendas propias en Colombia, seis en Ecuador y dos en Houston, Estados Unidos, y apunta a volver a Venezuela (La República, 19 nov. 2026).\n\nComodín vendió $1,4 billones en 2025, 16,2 % más que el año anterior: la segunda empresa que más ropa vendió en Colombia (La República, 14 jul. 2026).\n\nFuentes: La República (19 nov. 2026 y 14 jul. 2026), Portafolio (8 y 14 jul. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Chevignon",
+    "#NafNaf",
+    "#GrupoUribe",
+    "#ModaColombiana"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Chevignon fue fundada en París en 1979; primera tienda en EE. UU. en The Galleria, Houston",
+      "url": "https://www.portafolio.co/negocios/empresas/chevignon-aterriza-en-estados-unidos-con-su-primera-tienda-en-houston-634836"
+    },
+    {
+      "afirmacion": "Chevignon tiene más de 30 años en Colombia; operó unos 30 años con licencia de su casa matriz en Francia; 'Hoy somos los propietarios de Chevignon desde Canadá hasta Chile'; el 95 % de sus prendas se confeccionan en Colombia; el diseño se hace localmente",
+      "url": "https://www.portafolio.co/negocios/empresas/de-francia-a-colombia-la-marca-que-convirtio-la-confeccion-nacional-en-su-sello-635331"
+    },
+    {
+      "afirmacion": "En 2022 Grupo Comodín compró los derechos de Chevignon para toda América; hoy Chevignon pertenece al Grupo Comodín; 130 tiendas propias en Colombia, seis en Ecuador y dos en Houston; planea entrar de nuevo a Venezuela",
+      "url": "https://www.larepublica.co/empresas/tenemos-en-el-corto-plazo-el-proyecto-de-entrar-nuevamente-a-venezuela-4527185"
+    },
+    {
+      "afirmacion": "Comodín pertenece al Grupo Uribe (Chevignon, Naf Naf, Americanino, Esprit, American Eagle, Rifle); vendió $1,4 billones en 2025, creció 16,2 %, segunda del top 10 de venta de ropa",
+      "url": "https://www.larepublica.co/empresas/quien-es-quien-entre-las-grandes-empresas-dedicadas-a-la-venta-de-ropa-4434528"
+    }
+  ],
+  "respuesta": [
+    "compró",
+    "toda América"
+  ]
+}
