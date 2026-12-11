@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-11-coca-cola-femsa-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Dónde metió [[Coca-Cola FEMSA]] US$250 millones?",
+    "dato": "Un solo pueblo de Colombia",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Coca-Cola FEMSA, que llegó a Colombia en 2003 al comprar Panamco, invirtió más de US$250 millones en Tocancipá (Cundinamarca): su séptima planta en el país y el primer clúster de bebidas no alcohólicas de Colombia, un parque de unas 30 hectáreas con cinco empresas, que arrancó en 2015 con meta de 160 millones de cajas al año",
+  "pregunta_principal": "¿En qué pueblo metió Coca-Cola FEMSA 250 millones de dólares?",
+  "respuesta": [
+    "Tocancipá"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que una mexicana embotella tu Coca-Cola. Pero metió 250 millones de dólares en un solo pueblo. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Coca-Cola truck",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Ayco Motocarro Coca-Cola",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "6 Coca-Cola bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "250 millones"
+      ],
+      "titulo": "US$250M en [[un pueblo]]",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$250M",
+          "etiqueta": "en un solo pueblo",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó en 2003, comprando Panamco, el embotellador de antes.",
+      "imagenes": [
+        {
+          "busqueda": "Mexico City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "International 4300 camion repartidor de Coca Cola (16229541429)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2003",
+        "Panamco"
+      ],
+      "fecha": "2003",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "cdmx",
+          "etiqueta": "Coca-Cola FEMSA · México"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ya tenía seis plantas en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Coca Cola Bottles (7088682579)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Coca-Cola medio litro bottle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "seis plantas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Bogotá, Medellín, Cali"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Barranquilla, Bucaramanga, La Calera"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero quiso algo nuevo: el primer clúster de bebidas sin alcohol del país.",
+      "imagenes": [
+        {
+          "busqueda": "factory automation",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Coca-Cola truck",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primer clúster"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El primer [[clúster]] de bebidas",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Un parque de unas 30 hectáreas, con cinco empresas pegadas a la planta.",
+      "imagenes": [
+        {
+          "busqueda": "industrial plant interior",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "6 Coca-Cola bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 hectáreas",
+        "cinco empresas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 ha",
+          "etiqueta": "cinco empresas juntas",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Arrancó en 2015, con meta de 160 millones de cajas al año.",
+      "imagenes": [
+        {
+          "busqueda": "Coca Cola Bottles (7088682579)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Ayco Motocarro Coca-Cola",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "160 millones"
+      ],
+      "fecha": "2015",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "160M",
+          "etiqueta": "cajas al año, la meta",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Ese pueblo es Tocancipá, en Cundinamarca.",
+      "imagenes": [
+        {
+          "busqueda": "World of Coca-Cola, May 18, 2009",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Coca-Cola truck",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Tocancipá"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Tocancipá]], Cundinamarca",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "busqueda": "15-09-26-RalfR-WLC-0098 - Coca-Cola glass bottle (Germany)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Dónde metió Coca-Cola FEMSA 250 millones de dólares? En Tocancipá, Cundinamarca. La embotelladora mexicana llegó a Colombia en 2003, cuando compró Panamco, y ya tenía plantas en Bogotá, Medellín, Bucaramanga, Barranquilla, Cali y La Calera (La República, 2013).\n\nLa de Tocancipá fue la séptima: el primer clúster de bebidas no alcohólicas del país (La República, 2013), un parque industrial de unas 30 hectáreas con cinco empresas, con una inversión de más de US$250 millones (El Universal, 2015). Empezó a operar en enero de 2015 con la meta de producir 160 millones de cajas de bebidas al año (La República, 2015).\n\nEsta es la parte 2: en la parte 1 contamos que la marca Coca-Cola es de The Coca-Cola Company, pero en Colombia la embotella y distribuye Coca-Cola FEMSA.\n\nFuentes: La República (26 ago. 2013; 30 may. 2015), El Universal (8 jun. 2015).\n\nMándaselo a quien vio la parte 1.\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "hashtags": [
+    "#CocaCola",
+    "#FEMSA",
+    "#Tocancipa",
+    "#DeQuienEs",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Coca-Cola FEMSA llegó a Colombia en 2003 con la compra de Panamco; tenía plantas en Bogotá, Medellín, Bucaramanga, Barranquilla, Cali y La Calera; la de Tocancipá, el primer clúster de bebidas no alcohólicas del país",
+      "url": "https://www.larepublica.co/empresas/construccion-de-septima-embotelladora-de-coca-cola-en-colombia-es-un-hecho-2053291"
+    },
+    {
+      "afirmacion": "Clúster de Tocancipá: séptima planta, operación desde enero de 2015, meta de 160 millones de cajas al año, inversión de US$250 millones",
+      "url": "https://www.larepublica.co/empresas/con-cluster-en-tocancipa-femsa-inaugura-la-era-de-coca-cola-en-un-solo-lugar-2261206"
+    },
+    {
+      "afirmacion": "Inversión de más de US$250 millones en Tocancipá; parque de unas 30 hectáreas con un clúster de cinco empresas",
+      "url": "https://www.eluniversal.com.mx/articulo/english/2015/06/8/coca-cola-femsa-opens-new-plant-colombia/"
+    }
+  ]
+}
