@@ -1,0 +1,63 @@
+name: Fotos verticales de un cliente
+
+# Convierte fotos cuadradas u horizontales de drive:clientes/<cliente>/material/instagram en versiones
+# 1080x1920 (la foto completa al centro sobre una copia desenfocada y oscura) y las guarda al lado como v-<nombre>.jpg.
+# Opcional: recortar un porcentaje arriba y abajo antes (para quitar franjas o textos de la foto original).
+# Nada del cliente queda en el repo ni en el log.
+on:
+  workflow_dispatch:
+    inputs:
+      cliente:
+        description: "Carpeta del cliente en Drive (clientes/<cliente>)"
+        required: true
+      fotos:
+        description: "Nombres de archivo en material/instagram separados por coma"
+        required: true
+      recorte:
+        description: "Porcentaje a recortar arriba,abajo (ej.: 0,28)"
+        required: false
+        default: "0,0"
+
+permissions:
+  contents: read
+
+jobs:
+  vertical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLIENTE: ${{ inputs.cliente }}
+      FOTOS: ${{ inputs.fotos }}
+      RECORTE: ${{ inputs.recorte }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - name: Validar
+        run: |
+          [[ "$CLIENTE" =~ ^[a-z0-9-]+$ ]] && [[ "$FOTOS" =~ ^[a-zA-Z0-9_.,-]+$ ]] && [[ "$RECORTE" =~ ^[0-9]{1,2},[0-9]{1,2}$ ]] || { echo "entrada inválida"; exit 1; }
+      - name: Instalar rclone e ImageMagick
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick >/dev/null
+      - name: Armar las verticales
+        run: |
+          IFS=',' read -r arriba abajo <<< "$RECORTE"
+          IFS=',' read -ra fs <<< "$FOTOS"
+          mkdir -p m v
+          for f in "${fs[@]}"; do rclone copyto "drive:clientes/$CLIENTE/material/instagram/$f" "m/$f"; done
+          n=0
+          for f in "${fs[@]}"; do
+            [ -f "m/$f" ] || { echo "falta una foto"; continue; }
+            h=$(identify -format '%h' "m/$f"); w=$(identify -format '%w' "m/$f")
+            y0=$(( h * arriba / 100 )); hh=$(( h - y0 - h * abajo / 100 ))
+            convert "m/$f" -crop "${w}x${hh}+0+${y0}" +repage c.png
+            convert c.png -resize 1080x1920^ -gravity center -extent 1080x1920 -blur 0x28 -fill black -colorize 45% fondo.png
+            convert c.png -resize '1080x1920' frente.png
+            convert fondo.png frente.png -gravity center -composite -quality 90 "v/v-$f"
+            n=$((n+1))
+          done
+          echo "Verticales: $n"
+          [ "$n" -gt 0 ] || exit 1
+          rclone copy v "drive:clientes/$CLIENTE/material/instagram"
