@@ -1,0 +1,191 @@
+{
+  "id": "2026-12-14-jornada-42-horas-turnos",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Ya no son 44: son [[42 horas]]",
+    "dato": "Desde el 15 de julio de 2026",
+    "foto": "1.1",
+    "serie": "Tu caja en dic. · 4/4"
+  },
+  "tema": "La jornada máxima de 42 horas semanales (desde el 15 de julio de 2026) y los límites y recargos de las horas extra en los turnos de temporada",
+  "pregunta_principal": "¿Cuántas horas extra se van en tu negocio en diciembre?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Tu equipo ya no trabaja 44 horas. Trabaja 42.",
+      "imagenes": [
+        {
+          "busqueda": "TransMilenio Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Jornada de [[42 horas]]",
+      "orden": "ff",
+      "destacar": [
+        "42"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Desde el 15 de julio de 2026, la jornada máxima es de 42 horas a la semana.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 de julio"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "44 h",
+            "texto": "antes",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "42 h",
+            "texto": "desde el 15 de julio",
+            "icono": "reloj"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sin bajar el salario.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Sin bajar"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Por eso, con el mínimo, la hora ordinaria pasó de 7.959 a 8.338 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "8.338"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$7.959",
+            "texto": "con 44 horas",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$8.338",
+            "texto": "con 42 horas",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y en diciembre las horas extra tienen tope: dos al día y doce a la semana.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos al día",
+        "doce a la semana"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12 h",
+          "etiqueta": "máximo de horas extra por semana",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La extra diurna lleva 25 % de recargo. La nocturna, 75 %.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "75 %"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de llenar la semana de extras, mira si te sale mejor un turno corto con otra persona.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un turno corto"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien arma los turnos de tu negocio.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Desde el 15 de julio de 2026, la jornada máxima en el sector privado es de 42 horas semanales, sin reducir el salario (Ley 2101 de 2021). Con el salario mínimo, el valor de la hora ordinaria pasó de $7.959 a $8.338 (Portafolio).\n\nLas horas extra no pueden pasar de 2 al día ni de 12 a la semana. La hora extra diurna lleva un recargo de 25 % y la nocturna de 75 %; las horas entre 7:00 p. m. y 6:00 a. m. llevan 35 % aunque no sean extra (Infobae).\n\nFuentes: Portafolio (28 jul. 2026), Infobae (15 mar. 2026).\n\n¿Cuántas horas extra se van en tu negocio en diciembre?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#JornadaLaboral",
+    "#HorasExtra",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Comercio"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Jornada de 42 horas desde el 15 de julio de 2026 sin reducir salario; hora ordinaria con mínimo de $7.959 a $8.338",
+      "url": "https://www.portafolio.co/economia/empleo/la-nueva-jornada-laboral-en-colombia-y-sus-implicaciones-499195"
+    },
+    {
+      "afirmacion": "Horas extra: máximo 2 al día y 12 a la semana; recargo 25 % diurna y 75 % nocturna; 35 % nocturno; 42 horas desde el 15 de julio",
+      "url": "https://www.infobae.com/colombia/2026/03/16/trabajar-horas-extra-en-colombia-tiene-un-limite-y-esto-es-lo-que-esta-permitido-en-2026-para-los-empleados-y-empresas/"
+    }
+  ]
+}

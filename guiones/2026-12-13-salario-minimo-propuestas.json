@@ -1,0 +1,196 @@
+{
+  "id": "2026-12-13-salario-minimo-propuestas",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "16 % o [[6,77 %]]",
+    "dato": "Mínimo hoy: $1.750.905",
+    "foto": "1.1",
+    "serie": "Cambia en 2027 · 1/4"
+  },
+  "tema": "Propuestas para el salario mínimo de 2027 en la mesa de concertación: 16 % de las centrales obreras y 6,77 % de los empresarios, y qué significa para la nómina de un negocio",
+  "pregunta_principal": "¿Cuánto crees que va a subir el mínimo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] 16 % o 6,77 %. Tu nómina de 2027 está en esa pelea.",
+      "imagenes": [
+        {
+          "busqueda": "Casa-narino-1-fachada",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "16 % vs. [[6,77 %]]",
+      "orden": "ff",
+      "destacar": [
+        "16 %",
+        "6,77 %"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy el mínimo es de 1.750.905 pesos, sin auxilio de transporte.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.750.905"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1.750.905",
+          "etiqueta": "salario mínimo de 2026",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El 10 de diciembre, las centrales obreras pidieron 16 %: quedaría en 2.031.049.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "16 %"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Los empresarios propusieron 6,77 %: unos 1,87 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,77 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Mínimo de 2027 según cada propuesta",
+          "items": [
+            {
+              "texto": "Hoy",
+              "valor": 1.750905,
+              "etiqueta": "$1,75 M"
+            },
+            {
+              "texto": "Empresarios",
+              "valor": 1.869,
+              "etiqueta": "$1,87 M"
+            },
+            {
+              "texto": "Centrales",
+              "valor": 2.031049,
+              "etiqueta": "$2,03 M"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] La diferencia: unos 161.000 pesos al mes por cada empleado de mínimo.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "161.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$161.000",
+          "etiqueta": "al mes por empleado entre propuestas",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si no hay acuerdo, el Gobierno lo fija por decreto, a más tardar el 30 de diciembre.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 de diciembre"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de poner precios para enero, haz la cuenta con los dos escenarios.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "los dos escenarios"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "En el próximo: el domingo que te va a costar el doble.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "El salario mínimo de 2026 es $1.750.905 sin auxilio de transporte. El 10 de diciembre, en la mesa de concertación, las centrales obreras propusieron un alza de 16 % para 2027, que lo llevaría a $2.031.049, y los empresarios propusieron 6,77 %, cerca de $1,87 millones. Entre las dos propuestas hay unos $161.000 al mes (El Colombiano, Infobae).\n\nSi no hay acuerdo, el Gobierno fija el aumento por decreto a más tardar el 30 de diciembre, y rige desde el 1 de enero (Portafolio).\n\nFuentes: El Colombiano (10 dic. 2026), Infobae (10 dic. 2026), Portafolio (7 dic. 2026).\n\n¿Cuánto crees que va a subir el mínimo?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#SalarioMinimo",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Colombia2027",
+    "#Emprendimiento"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Propuestas: 16 % de las centrales ($2.031.049) y 6,77 % de los empresarios; diferencia de unos $161.000; mesa instalada el 27 de noviembre",
+      "url": "https://www.elcolombiano.com/negocios/salario-minimo-2027-propuestas-cut-empresarios-aumento-CO44684305"
+    },
+    {
+      "afirmacion": "Centrales obreras ratificaron el 16 % el 10 de diciembre; mínimo actual $1.750.905",
+      "url": "https://www.infobae.com/colombia/2026/12/10/salario-minimo-2027-esta-es-la-propuesta-de-las-centrales-en-la-mesa-de-concertacion-serian-280000/"
+    },
+    {
+      "afirmacion": "Si no hay consenso, decreto a más tardar el 30 de diciembre; rige desde el 1 de enero de 2027",
+      "url": "https://www.portafolio.co/economia/gobierno/aumento-del-salario-minimo-2027-entra-en-cuenta-regresiva-quedan-dias-para-el-primer-acuerdo-507899"
+    }
+  ]
+}

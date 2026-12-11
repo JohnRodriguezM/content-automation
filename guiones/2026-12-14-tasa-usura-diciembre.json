@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-14-tasa-usura-diciembre",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Usura de diciembre: [[29,27 %]]",
+    "dato": "Noviembre: 28,34 %",
+    "foto": "1.1",
+    "serie": "Tu caja en dic. · 2/4"
+  },
+  "tema": "La tasa de usura subió a 29,27 % en diciembre de 2026 tras tres meses de bajas, y los topes para crédito productivo que usan los negocios",
+  "pregunta_principal": "¿Financias el inventario de temporada?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La usura subió en el mes que más se compra.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Usura: [[29,27 %]]",
+      "orden": "ff",
+      "destacar": [
+        "subió"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En diciembre quedó en 29,27 % efectivo anual.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República en Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "29,27 %"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En noviembre era 28,34 %. Venía de tres meses bajando.",
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Edificio Banco de la República",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres meses bajando"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "28,34 %",
+            "texto": "noviembre",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "29,27 %",
+            "texto": "diciembre",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Es el máximo que te pueden cobrar en créditos de consumo, como las tarjetas.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el máximo"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Para negocios el techo es otro: crédito productivo urbano, hasta 64,67 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "64,67 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en el productivo popular urbano, hasta 91,91 %.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "91,91 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Tasa máxima en diciembre (E. A.)",
+          "items": [
+            {
+              "texto": "Consumo",
+              "valor": 29.27,
+              "etiqueta": "29,27 %"
+            },
+            {
+              "texto": "Productivo",
+              "valor": 64.67,
+              "etiqueta": "64,67 %"
+            },
+            {
+              "texto": "Popular urbano",
+              "valor": 91.91,
+              "etiqueta": "91,91 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si te van a prestar para inventario de temporada, pregunta la tasa efectiva anual. No solo la cuota.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tasa efectiva anual"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "En el próximo: cuántos comerciantes vendieron más este año.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "La Superintendencia Financiera fijó la tasa de usura de diciembre de 2026 en 29,27 % efectivo anual para crédito de consumo y ordinario, frente a 28,34 % en noviembre: sube 0,93 puntos después de tres meses de caídas (La República, Noticias RCN).\n\nPara crédito productivo los topes son más altos: 43,73 % el de mayor monto, 64,67 % el productivo urbano y 91,91 % el popular productivo urbano. Antes de financiar inventario, comparar la tasa efectiva anual, no solo la cuota, permite saber cuánto cuesta de verdad el préstamo.\n\nFuentes: La República (1 dic. 2026), Noticias RCN (1 dic. 2026).\n\n¿Financias el inventario de temporada?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#TasaDeUsura",
+    "#Credito",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Comercio"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Usura de diciembre de 2026: 29,27 % E. A.; noviembre 28,34 %; tres meses de caídas; topes por modalidad",
+      "url": "https://www.larepublica.co/finanzas/las-compras-con-tarjetas-de-credito-tendran-tasa-de-usura-de-29-27-durante-diciembre-4536849"
+    },
+    {
+      "afirmacion": "Topes por modalidad en diciembre: productivo urbano 64,67 %, popular productivo urbano 91,91 %",
+      "url": "https://www.noticiasrcn.com/economia/tasa-de-usura-mes-de-diciembre-colombia-2026-1087441"
+    }
+  ]
+}

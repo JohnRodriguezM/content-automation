@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-14-fenalco-ventas-octubre",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "34 % vendió más. [[31 %]], menos",
+    "dato": "Bitácora de Fenalco",
+    "foto": "1.1",
+    "serie": "Tu caja en dic. · 3/4"
+  },
+  "tema": "Bitácora Económica de Fenalco: en octubre de 2026, 34 % de los comerciantes vendió más, 35 % igual y 31 % menos; 82 % espera mejorar o mantenerse",
+  "pregunta_principal": "¿Este año vendiste más o menos que el pasado?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Uno de cada tres comerciantes vendió más. Casi otro tercio, menos.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "34 % vs. [[31 %]]",
+      "orden": "ff",
+      "destacar": [
+        "vendió más"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo dice la Bitácora de Fenalco, con datos de octubre.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Fenalco"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "34 % vendió más. 35 %, lo mismo. Y 31 %, menos.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "31 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas de octubre frente a 2025",
+          "items": [
+            {
+              "texto": "Más",
+              "valor": 34,
+              "etiqueta": "34 %"
+            },
+            {
+              "texto": "Igual",
+              "valor": 35,
+              "etiqueta": "35 %"
+            },
+            {
+              "texto": "Menos",
+              "valor": 31,
+              "etiqueta": "31 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Aun así, 82 % espera mejorar o mantenerse en los próximos seis meses.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "82 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "82 %",
+          "etiqueta": "espera mejorar o mantenerse",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "40 % cree que le irá mejor. Solo 18 %, peor.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y el Banco de la República subió su pronóstico de inflación de 2026 a 7,1 %.",
+      "imagenes": [
+        {
+          "busqueda": "Av 7 Edificio Banco de la República Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7,1 %"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si estás en el 31 %, no esperes a enero: mira hoy qué producto dejó de rotar.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dejó de rotar"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "En el próximo: los turnos de diciembre con la jornada de 42 horas.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Según la Bitácora Económica de Fenalco publicada en noviembre, en octubre de 2026 el 34 % de los comerciantes vendió más que un año antes, el 35 % vendió lo mismo y el 31 % vendió menos. Para los próximos seis meses, 82 % espera que la situación mejore o se mantenga: 40 % prevé un panorama mejor, 42 % similar y 18 % más difícil (Fenalco, Portafolio).\n\nEl Banco de la República subió su pronóstico de inflación para 2026 a 7,1 % y bajó el de crecimiento del PIB a 2 %.\n\nFuentes: Fenalco, Bitácora Económica noviembre 2026; Portafolio (18 nov. 2026).\n\n¿Este año vendiste más o menos que el pasado?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#Fenalco",
+    "#Ventas",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Comercio"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ventas de octubre: 34 % más, 35 % igual, 31 % menos; expectativas a seis meses 40/42/18; pronóstico de inflación 7,1 %",
+      "url": "https://www.fenalco.com.co/blog/economico-3/bitacora-economica-noviembre-2026-9263"
+    },
+    {
+      "afirmacion": "82 % espera mejorar o mantenerse; pronóstico del Banco de la República de 7,1 % de inflación y 2 % de PIB",
+      "url": "https://www.portafolio.co/negocios/comercio/comercio-espera-que-black-days-y-navidad-impulsen-las-ventas-tras-un-octubre-de-crecimiento-moderado-506561"
+    }
+  ]
+}

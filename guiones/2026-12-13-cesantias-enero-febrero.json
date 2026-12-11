@@ -1,0 +1,198 @@
+{
+  "id": "2026-12-13-cesantias-enero-febrero",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "31 de enero y [[14 de febrero]]",
+    "dato": "Sanción: 1 día de salario/día",
+    "foto": "1.1",
+    "serie": "Cambia en 2027 · 4/4"
+  },
+  "tema": "Los plazos de los intereses de cesantías (31 de enero, 12 %) y de la consignación de cesantías (14 de febrero), y las sanciones por pagarlos tarde",
+  "pregunta_principal": "¿Ya tienes separada la plata de las cesantías?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Atrasar estos dos pagos te puede costar millones.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "31 ene y [[14 feb]]",
+      "orden": "ff",
+      "destacar": [
+        "millones"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Primero, los intereses de cesantías: 12 % al año.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12 %",
+          "etiqueta": "intereses anuales de cesantías",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Se le pagan directo al trabajador, a más tardar el 31 de enero.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "31 de enero"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si te atrasas, ese interés se duplica: 24 %.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "24 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "12 %",
+            "texto": "a tiempo",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "24 %",
+            "texto": "atrasado",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Segundo, las cesantías se consignan en su fondo antes del 14 de febrero.",
+      "imagenes": [
+        {
+          "busqueda": "Av 7 Edificio Banco de la República Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "14 de febrero"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Por cada día de atraso, le debes un día de salario.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un día de salario"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Con un salario de dos millones, sesenta días tarde son casi cuatro millones.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "casi cuatro millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$3,9 M",
+          "etiqueta": "por 60 días de atraso",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Aparta esa plata en diciembre, cuando entra la caja. En febrero ya no está.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "en diciembre"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien lleva las cuentas de tu negocio.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Los intereses de cesantías (12 % anual sobre las cesantías) se pagan directamente al trabajador a más tardar el 31 de enero, y las cesantías se consignan en el fondo del trabajador antes del 14 de febrero (La República, Asuntos Legales).\n\nSi los intereses se pagan tarde, la sanción es pagarlos dobles (24 %). Por consignar tarde las cesantías se debe un día de salario por cada día de retraso: con un salario de $2 millones y 60 días de atraso, cerca de $3,9 millones (Asuntos Legales).\n\nFuentes: La República, Asuntos Legales.\n\n¿Ya tienes separada la plata de las cesantías?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#Cesantias",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores",
+    "#DerechoLaboral"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Intereses de cesantías al 31 de enero, 12 % anual; consignación al 14 de febrero; un día de salario por día de retraso",
+      "url": "https://www.larepublica.co/finanzas/estas-son-las-fechas-y-los-procesos-clave-en-el-pago-de-las-cesantias-y-sus-intereses-3287669"
+    },
+    {
+      "afirmacion": "Sanciones: intereses dobles (24 %) y un día de salario por día de retraso; ejemplo de $2 millones y 60 días ≈ $3,9 millones",
+      "url": "https://www.asuntoslegales.com.co/consumidor/conozca-las-sanciones-por-no-pagar-las-cesantias-y-sus-intereses-en-los-dias-correspondientes-3284682"
+    }
+  ]
+}

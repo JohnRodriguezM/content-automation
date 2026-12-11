@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-13-recargo-dominical-100",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "El domingo, al [[100 %]]",
+    "dato": "Desde el 1 de julio de 2027",
+    "foto": "1.1",
+    "serie": "Cambia en 2027 · 2/4"
+  },
+  "tema": "El recargo por trabajar domingos y festivos sube por etapas con la Ley 2466 de 2025: 80 % en 2025, 90 % desde julio de 2026 y 100 % desde julio de 2027",
+  "pregunta_principal": "¿Abrir el domingo te deja más de lo que te cuesta?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Desde julio de 2027, cada domingo te cuesta el doble.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Domingo al [[100 %]]",
+      "orden": "ff",
+      "destacar": [
+        "el doble"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La reforma laboral, la Ley 2466, sube el recargo dominical por etapas.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por etapas"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Era de 75 %. En julio de 2025 pasó a 80 %.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "80 %"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hoy es 90 %. Y desde el 1 de julio de 2027, 100 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Avenida carrera Séptima en el Parque del Chicó",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Recargo por domingo o festivo",
+          "items": [
+            {
+              "texto": "Antes",
+              "valor": 75,
+              "etiqueta": "75 %"
+            },
+            {
+              "texto": "Jul. 2025",
+              "valor": 80,
+              "etiqueta": "80 %"
+            },
+            {
+              "texto": "Hoy",
+              "valor": 90,
+              "etiqueta": "90 %"
+            },
+            {
+              "texto": "Jul. 2027",
+              "valor": 100,
+              "etiqueta": "100 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Si la hora vale diez mil pesos, el domingo pasa de 19.000 a 20.000.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "20.000"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$19.000",
+            "texto": "hora dominical hoy",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$20.000",
+            "texto": "desde julio de 2027",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y quien trabaja tres domingos o más al mes, gana un día de descanso pagado.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza del 12 de octubre entrada principal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "día de descanso"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de julio, compara lo que vendes cada domingo con lo que te cuesta abrir.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "lo que vendes cada domingo"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "En el próximo: la UVT de 2027 y por qué te toca.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Con la Ley 2466 de 2025 (reforma laboral), el recargo por trabajar domingos y festivos sube por etapas: era 75 %, pasó a 80 % el 1 de julio de 2025, está en 90 % desde el 1 de julio de 2026 y llega a 100 % desde el 1 de julio de 2027 (Bloomberg Línea, Infobae).\n\nCon una hora de $10.000, el domingo pasa de $19.000 a $20.000. Quien trabaja tres o más domingos al mes tiene derecho a un día de descanso compensatorio remunerado en la semana siguiente (Infobae).\n\nFuentes: Bloomberg Línea (1 jul. 2026), Infobae (18 abr. 2026).\n\n¿Abrir el domingo te deja más de lo que te cuesta?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#RecargoDominical",
+    "#ReformaLaboral",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Colombia2027"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Calendario del recargo dominical: 75 %, 80 % (jul. 2025), 90 % (jul. 2026), 100 % (jul. 2027), Ley 2466 de 2025",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/pago-de-domingos-y-festivos-sube-al-90-desde-hoy-1-de-julio-de-2026-en-colombia/"
+    },
+    {
+      "afirmacion": "Ejemplo con hora de $10.000; descanso compensatorio si se trabajan tres o más domingos al mes",
+      "url": "https://www.infobae.com/colombia/2026/04/18/el-recargo-por-trabajo-en-festivos-subira-al-90-desde-julio-asi-impactara-la-reforma-laboral-en-2026/"
+    }
+  ]
+}

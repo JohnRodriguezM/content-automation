@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-14-recargo-nocturno-7pm",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "La noche empieza a las [[7]]",
+    "dato": "Recargo nocturno: 35 %",
+    "foto": "1.1",
+    "serie": "Tu caja en dic. · 1/4"
+  },
+  "tema": "Desde el 25 de diciembre de 2025 la jornada nocturna empieza a las 7 p. m. (Ley 2466): qué le cuesta a un negocio que abre hasta tarde en temporada",
+  "pregunta_principal": "¿Hasta qué hora abres en diciembre?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Si abres hasta tarde en diciembre, la noche empieza a las 7.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Noche desde las [[7 p. m.]]",
+      "orden": "ff",
+      "destacar": [
+        "a las 7"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Desde el 25 de diciembre de 2025, la jornada nocturna va de 7 de la noche a 6 de la mañana.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Avenida carrera Séptima en el Parque del Chicó",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7 de la noche"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Antes empezaba a las 9.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "a las 9"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "9 p. m.",
+            "texto": "antes",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "7 p. m.",
+            "texto": "desde dic. de 2025",
+            "icono": "reloj"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Cada hora en ese horario lleva 35 % de recargo.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "35 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+35 %",
+          "etiqueta": "por cada hora nocturna",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Aunque esté dentro del turno normal.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "turno normal"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Con el mínimo, la hora ordinaria vale unos 8.338 pesos. La nocturna, unos 11.250.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "11.250"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$8.338",
+            "texto": "hora ordinaria",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$11.250",
+            "texto": "hora nocturna",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Mira a qué hora vendes de verdad. Si después de las 7 entra poco, ese recargo se come tu margen.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "a qué hora vendes"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "En el próximo: la tasa que subió justo en el mes que más se compra.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Con la Ley 2466 de 2025, desde el 25 de diciembre de 2025 la jornada nocturna va de 7:00 p. m. a 6:00 a. m.; antes empezaba a las 9:00 p. m. Cada hora en ese horario lleva un recargo de 35 % sobre la hora ordinaria, aunque esté dentro del turno normal (Portafolio, Noticias RCN).\n\nCon el salario mínimo de 2026 y la jornada de 42 horas, la hora ordinaria vale $8.338 (Portafolio). Con el recargo de 35 %, la hora nocturna queda en unos $11.250 (cálculo propio).\n\nFuentes: Portafolio, Noticias RCN (24 dic. 2025), Portafolio (28 jul. 2026).\n\n¿Hasta qué hora abres en diciembre?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#RecargoNocturno",
+    "#ReformaLaboral",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Comercio"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Jornada nocturna de 7 p. m. a 6 a. m. desde el 25 de diciembre de 2025, antes desde las 9 p. m.; recargo de 35 %; Ley 2466 de 2025",
+      "url": "https://www.portafolio.co/economia/finanzas/empieza-a-regir-el-recargo-nocturno-desde-las-7-p-m-esto-es-lo-que-pagaran-por-hora-y-aprenda-a-calcularla-485292"
+    },
+    {
+      "afirmacion": "El recargo de 35 % aplica aunque las horas estén dentro de la jornada ordinaria",
+      "url": "https://www.noticiasrcn.com/economia/recargo-nocturno-comenzara-desde-las-7-00-de-la-noche-como-quedara-el-pago-974779"
+    },
+    {
+      "afirmacion": "Hora ordinaria con salario mínimo: de $7.959 a $8.338 con la jornada de 42 horas",
+      "url": "https://www.portafolio.co/economia/empleo/la-nueva-jornada-laboral-en-colombia-y-sus-implicaciones-499195"
+    }
+  ]
+}

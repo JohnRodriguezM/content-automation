@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-12-bono-navidad-salario",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tu bono puede volverse [[salario]]",
+    "dato": "Tope no salarial: 40 %",
+    "foto": "1.1",
+    "serie": "Tu equipo · 4/4"
+  },
+  "tema": "Cuándo un bono o regalo de Navidad para empleados cuenta como salario: artículo 128 del CST, pacto escrito y tope del 40 % de la Ley 1393",
+  "pregunta_principal": "¿Tú le das bono o regalo a tu equipo en Navidad?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tu bono de Navidad puede volverse salario sin que lo sepas.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Bono ≠ [[salario]]",
+      "orden": "ff",
+      "destacar": [
+        "salario"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "Art. 128",
+          "etiqueta": "Código Sustantivo del Trabajo",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y si es salario, sube la base de lo que pagas en aportes.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "aportes"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El artículo 128 del Código del Trabajo lo deja por fuera si es ocasional y por mera liberalidad.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ocasional"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "También si pactan por escrito que no es salario.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero si lo pagas siempre en fechas previsibles, un juez puede verlo como salario.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "fechas previsibles"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y hay tope: lo no salarial no puede pasar del 40 % de lo que pagas.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40 %",
+          "etiqueta": "máximo de pagos no salariales",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Con un millón de salario, son 400.000 pesos. Lo que pase de ahí, cotiza.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "400.000"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$1.000.000",
+            "texto": "salario",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$400.000",
+            "texto": "tope no salarial",
+            "icono": "documentos"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Bono en plata o regalo para tu equipo?",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Un bono o regalo de Navidad no es salario si se da de forma ocasional y por mera liberalidad, o si las partes pactan expresamente, mejor por escrito, que no lo es (artículo 128 del Código Sustantivo del Trabajo, según Actualícese y Gerencie). Si se paga en fechas previsibles o se vuelve habitual, puede considerarse salario.\n\nAdemás, según el artículo 30 de la Ley 1393 de 2010, los pagos no salariales que superen el 40 % de la remuneración total se suman a la base de cotización. Con un salario de $1.000.000, el tope es $400.000 (Actualícese).\n\nFuentes: Actualícese, Gerencie.\n\n¿Tú le das bono o regalo a tu equipo en Navidad?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#BonoNavideño",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores",
+    "#DerechoLaboral"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Bonificaciones y regalos de Navidad: art. 128 CST, pacto expreso, tope del 40 % (art. 30 Ley 1393 de 2010), ejemplo con salario de $1.000.000",
+      "url": "https://actualicese.com/bonificaciones-y-regalos-en-navidad-constituyen-salario-se-tienen-en-cuenta-para-los-aportes/"
+    },
+    {
+      "afirmacion": "Bonificaciones habituales o en fechas previsibles tienden a ser salario; requisitos de ocasionalidad y mera liberalidad",
+      "url": "https://www.gerencie.com/bonificaciones-pagadas-al-trabajador.html"
+    }
+  ]
+}

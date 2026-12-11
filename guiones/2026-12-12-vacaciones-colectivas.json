@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-12-vacaciones-colectivas",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "¿Cerrar en enero y dar [[vacaciones]]?",
+    "dato": "Aviso: 15 días antes",
+    "foto": "1.1",
+    "serie": "Tu equipo · 3/4"
+  },
+  "tema": "Vacaciones colectivas en temporada baja: quién decide la fecha, el aviso de 15 días y qué pasa con quien aún no cumple el año",
+  "pregunta_principal": "¿Tú cerrarías unos días en enero?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Puedes cerrar en enero y mandar a todos de vacaciones?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza del 12 de octubre entrada principal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Vacaciones [[colectivas]]",
+      "orden": "ff",
+      "destacar": [
+        "mandar a todos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "15 días",
+          "etiqueta": "hábiles de vacaciones por año",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sí. La ley deja que el empleador decida cuándo se toman.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el empleador decida"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero tiene que avisar con quince días de anticipación.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "quince días"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "15 días",
+          "etiqueta": "de aviso antes de salir",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Son quince días hábiles, pagados con el salario que tenga al salir.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "quince días hábiles"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Lo curioso: a quien no ha cumplido el año, se las das adelantadas.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "adelantadas"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y si renuncia antes de cumplirlo, no te tiene que devolver esa plata.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no te tiene que devolver"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si tu enero es flojo, cerrar unos días puede salirte mejor que pagar turnos vacíos. Pero avisa ya.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "avisa ya"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "En el próximo: el bono de Navidad que no te sube la nómina.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "En Colombia el empleador puede decidir cuándo se toman las vacaciones, de forma individual o colectiva, y debe avisar con 15 días de anticipación (Actualícese, Portafolio). Son 15 días hábiles y se pagan con el salario vigente al iniciar el descanso.\n\nEn las vacaciones colectivas, a quien no ha cumplido el año se le conceden anticipadas. Si luego renuncia antes de completar el año, no está obligado a devolver ese dinero, y no puede pedirlas de nuevo al cumplirlo (Actualícese).\n\nFuentes: Actualícese, Portafolio.\n\n¿Tú cerrarías unos días en enero?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#Vacaciones",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores",
+    "#DerechoLaboral"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "El empleador decide cuándo y cómo otorgar vacaciones; colectivas anticipadas; no hay que devolver el dinero si el trabajador se va antes del año; 15 días hábiles (art. 186 CST)",
+      "url": "https://actualicese.com/reglas-para-decretar-vacaciones-colectivas/"
+    },
+    {
+      "afirmacion": "El empleador señala la fecha y debe avisar con 15 días de anticipación",
+      "url": "https://www.portafolio.co/economia/empleo/su-empresa-lo-puede-obligar-a-tomar-vacaciones-593169"
+    }
+  ]
+}

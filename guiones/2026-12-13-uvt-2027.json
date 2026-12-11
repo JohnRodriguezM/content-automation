@@ -1,0 +1,209 @@
+{
+  "id": "2026-12-13-uvt-2027",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "La UVT de 2027: [[$55.673]]",
+    "dato": "Hoy vale $52.374",
+    "foto": "1.1",
+    "serie": "Cambia en 2027 · 3/4"
+  },
+  "tema": "La DIAN propone una UVT de $55.673 para 2027 (6,30 % más que los $52.374 de 2026) y por qué esa unidad mueve renta, retención, IVA y sanciones",
+  "pregunta_principal": "¿Tu contador ya te habló de la UVT de 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tus impuestos se miden en una unidad que sube en enero.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República en Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "UVT 2027: [[$55.673]]",
+      "orden": "ff",
+      "destacar": [
+        "sube en enero"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llama UVT: Unidad de Valor Tributario.",
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Edificio Banco de la República",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "UVT"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Este año vale 52.374 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "52.374"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$52.374",
+          "etiqueta": "valor de la UVT en 2026",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La DIAN propone 55.673 para 2027. Un 6,30 % más.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "55.673"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$52.374",
+            "texto": "UVT 2026",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$55.673",
+            "texto": "propuesta para 2027",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Sube con la inflación de ingresos medios que certificó el DANE.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "inflación"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Con ella se calculan la renta, la retención en la fuente, el IVA y hasta las sanciones.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sanciones"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Renta y retención"
+            },
+            {
+              "icono": "dinero",
+              "texto": "IVA"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Sanciones e intereses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Mil UVT pasan de 52,4 a 55,7 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mil UVT"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Cuando hables de topes con tu contador, pregunta en UVT. Ahí está la cuenta real.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "en UVT"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "En el próximo: dos pagos de enero y febrero que salen caros.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "La DIAN publicó el 25 de noviembre un proyecto de resolución que fija la Unidad de Valor Tributario (UVT) de 2027 en $55.673, frente a $52.374 en 2026: un alza de 6,30 %, igual a la variación del IPC de ingresos medios certificada por el DANE entre octubre de 2025 y octubre de 2026 (La República, INCP).\n\nCon la UVT se actualizan cuantías del impuesto de renta, la retención en la fuente, el IVA, las sanciones y los intereses. Mil UVT pasan de $52,4 millones a $55,7 millones. La cifra queda en firme cuando la DIAN publique la resolución definitiva.\n\nFuentes: La República (nov. 2026), INCP (26 nov. 2026).\n\n¿Tu contador ya te habló de la UVT de 2027?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#UVT",
+    "#DIAN",
+    "#Impuestos",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "UVT 2027 propuesta: $55.673; UVT 2026: $52.374; alza de 6,30 %; usos en renta, retención, IVA, sanciones; ejemplo de 1.000 UVT",
+      "url": "https://www.larepublica.co/economia/la-dian-plantea-subir-la-uvt-a-55-673-en-2027-un-aumento-de-6-3-frente-a-este-ano-4535269"
+    },
+    {
+      "afirmacion": "Proyecto de resolución de la DIAN, IPC de ingresos medios certificado por el DANE, comentarios hasta el 4 de diciembre",
+      "url": "https://incp.org.co/?p=137745"
+    }
+  ]
+}

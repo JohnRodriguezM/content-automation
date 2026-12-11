@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-12-dotacion-20-diciembre",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "La [[dotación]] también vence",
+    "dato": "Hasta 2 salarios mínimos",
+    "foto": "1.1",
+    "serie": "Tu equipo · 2/4"
+  },
+  "tema": "La tercera entrega de dotación del año vence el 20 de diciembre: quién tiene derecho, qué incluye y por qué no se puede pagar en dinero",
+  "pregunta_principal": "¿En tu negocio se entrega la dotación a tiempo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El 20 de diciembre vence otra obligación que muchos olvidan.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "La [[tercera]] dotación",
+      "orden": "ff",
+      "destacar": [
+        "otra obligación"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "20 dic",
+          "etiqueta": "tercera entrega de dotación",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La dotación: calzado y vestido de labor, tres veces al año.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "calzado y vestido"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "30 de abril"
+            },
+            {
+              "icono": "documentos",
+              "texto": "31 de agosto"
+            },
+            {
+              "icono": "reloj",
+              "texto": "20 de diciembre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tiene derecho quien gana hasta dos salarios mínimos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos salarios mínimos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2 SMMLV",
+          "etiqueta": "tope de salario para tener derecho",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y lleva al menos tres meses trabajando contigo.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres meses"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] Ojo: mientras el contrato siga vigente, no la puedes pagar en plata.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no la puedes pagar en plata"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si no la entregas, te arriesgas a multas. Y al salir, puede reclamar su valor.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "multas"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Haz hoy la lista de quién cumple los dos requisitos. Y compra ya, no el 19.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "hoy"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "En el próximo: cuándo puedes mandar a todo tu equipo a vacaciones.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "La dotación (calzado y vestido de labor) se entrega tres veces al año: 30 de abril, 31 de agosto y 20 de diciembre. Tienen derecho los trabajadores con contrato vigente que ganen hasta dos salarios mínimos y lleven al menos tres meses de servicio (Portafolio).\n\nMientras el contrato esté vigente, la dotación no se puede compensar en dinero. Si el empleador no la entrega, el trabajador puede reclamar su valor al terminar el contrato y la empresa se expone a multas (Portafolio, Asuntos Legales).\n\nFuentes: Portafolio, Asuntos Legales.\n\n¿En tu negocio se entrega la dotación a tiempo?\n\nSíguenos: cada día explicamos por dentro un negocio de Colombia.",
+  "hashtags": [
+    "#Dotacion",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores",
+    "#DerechoLaboral"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Quién tiene derecho (hasta dos SMMLV, tres meses de servicio), fechas, prohibición de pagarla en dinero, reclamo al terminar el contrato, multas",
+      "url": "https://www.portafolio.co/economia/dotacion-obligatoria-en-colombia-quienes-la-reciben-y-que-pasa-si-no-se-entrega-492450"
+    },
+    {
+      "afirmacion": "Tres entregas al año (30 de abril, 31 de agosto, 20 de diciembre), calzado y vestido de labor, multas",
+      "url": "https://www.asuntoslegales.com.co/actualidad/en-15-dias-termina-el-plazo-para-dar-dotaciones-de-ley-a-los-trabajadores-2712699"
+    }
+  ]
+}
