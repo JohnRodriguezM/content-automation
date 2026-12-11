@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-12-tigo-sic-noticia-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién manda en [[Tigo]]?",
+    "dato": "Ni EPM ni Movistar",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Quién controla Tigo: Millicom (fundada en Luxemburgo en 1990; Colombia es su operación principal) compró en 2026 la mitad de EPM en UNE y Movistar Colombia; desde 2022 el francés Xavier Niel (fundador de Free/Iliad, fortuna de unos US$11.300 millones según Bloomberg) compró vía Atlas cerca del 40 % de Millicom y es su accionista controlante",
+  "pregunta_principal": "¿Quién manda en Tigo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que la SIC revisa las alzas de Tigo. ¿Pero sabes quién manda en Tigo?",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Tigo - 50556722143",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "quién manda"
+      ],
+      "titulo": "¿Quién manda en [[Tigo]]?",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tigo es de Millicom, una empresa fundada en Luxemburgo.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio TIGO en Rivana Business Park de Medellín, Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Millicom"
+      ],
+      "fecha": "1990",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Tigo es de [[Millicom]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y Colombia es su operación más grande.",
+      "imagenes": [
+        {
+          "busqueda": "cell tower antenna",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Sede tigo Soacha",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Colombia"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2026 compró la parte de EPM y también Movistar.",
+      "imagenes": [
+        {
+          "busqueda": "Sede Movistar Btá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Antena Movistar tv en Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Movistar"
+      ],
+      "fecha": "2026",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "50 % de EPM (enero)"
+            },
+            {
+              "icono": "celular",
+              "texto": "Movistar (feb. y abril)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero Millicom también tiene dueño. Desde 2022, alguien compró cerca del 40 %.",
+      "imagenes": [
+        {
+          "busqueda": "Optical fiber cable",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 %"
+      ],
+      "fecha": "2022",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~40 %",
+          "etiqueta": "de Millicom",
+          "progreso": 0.4
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Es Xavier Niel, un multimillonario francés.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Tigo - 50556722143",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Xavier Niel"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Tigo",
+            "texto": "la marca de tu plan",
+            "icono": "celular"
+          },
+          "despues": {
+            "valor": "Niel",
+            "texto": "controla Millicom",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Fundó Free en Francia y tiene una fortuna de unos 11.300 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Optical fiber connectors",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "11.300 millones"
+      ],
+      "segun": "según Bloomberg",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$11.300M",
+          "etiqueta": "fortuna de Xavier Niel",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien todavía cree que Tigo es de EPM.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Tigo? Tigo es de Millicom, empresa fundada en Luxemburgo en 1990 (Diario Financiero), y Colombia es su operación principal (Impacto TIC). En 2026 se quedó con todo: el 27 de enero se le adjudicó el 50 % de UNE que tenía EPM (Valora Analitik), por unos $2,1 billones (El Espectador), y compró Movistar Colombia: el 67,5 % de Telefónica en febrero y el 32,5 % del Estado en abril (Forbes Colombia).\n\nPero Millicom también tiene quien la controle. En mayo de 2022, Atlas Investissement, el holding del empresario francés Xavier Niel, compró cerca del 20 % de Millicom; luego llegó a cerca del 40 % y se volvió su accionista controlante (Impacto TIC). En agosto de 2024 Atlas tenía el 40,42 % (Señal News).\n\nNiel tomó el control de Iliad en 1999 y en 2002 lanzó Free en Francia (Impacto TIC). Según el ranking de Bloomberg citado por Diario Financiero (junio de 2025), su fortuna es de unos US$11.300 millones.\n\nFuentes: Diario Financiero (20 jun. 2025), Impacto TIC (5 mar. 2026), Señal News (29 ago. 2024), Valora Analitik (ene. 2026), El Espectador (ene. 2026), Forbes Colombia (27 abr. 2026).",
+  "hashtags": [
+    "#Tigo",
+    "#Millicom",
+    "#XavierNiel",
+    "#Movistar",
+    "#Telefonia",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Millicom fue fundada en Luxemburgo en 1990; Xavier Niel es fundador y dueño de Iliad; fortuna de US$11.300 millones según el ranking de Bloomberg; en 2022 adquirió una participación en Millicom",
+      "url": "https://www.df.cl/senal-df/el-deal/el-magnate-frances-tras-la-expansion-de-millicom-en-america-latina"
+    },
+    {
+      "afirmacion": "Empresario francés; tomó el control de Iliad en 1999 y lanzó Free en 2002; en mayo de 2022 Atlas compró cerca del 20 % de Millicom y luego consolidó cerca del 40 % y se convirtió en el accionista controlante; la principal operación de Millicom es Colombia",
+      "url": "https://impactotic.co/opinion/xavier-niel-el-nuevo-mandamas-de-las-telecomunicaciones-en-colombia-y-la-region/"
+    },
+    {
+      "afirmacion": "Atlas Investissement, de Xavier Niel, pasó a tener el 40,42 % de Millicom (agosto de 2024)",
+      "url": "https://senalnews.com/es/contenidos/xavier-niel-pasa-a-controlar-la-mayoria-de-las-acciones-de-millicom"
+    },
+    {
+      "afirmacion": "Xavier Niel, multimillonario francés propietario de Atlas Luxco; Millicom es la casa matriz de Tigo Colombia",
+      "url": "https://www.larepublica.co/empresas/asi-incide-en-tigo-la-opa-de-atlas-por-millicom-que-tiene-49-9-de-la-empresa-3900252"
+    },
+    {
+      "afirmacion": "El 50,00001 % de UNE que tenía EPM se adjudicó a Millicom el 27 de enero de 2026",
+      "url": "https://www.valoraanalitik.com/?p=547541"
+    },
+    {
+      "afirmacion": "Millicom compró la participación de EPM en UNE (Tigo) por unos $2,1 billones",
+      "url": "https://www.elespectador.com/economia/empresas/millicom-compra-la-participacion-de-epm-en-tigo-y-avanza-en-plan-de-fusion-con-movistar-noticias-colombai/"
+    },
+    {
+      "afirmacion": "Febrero de 2026: Millicom cerró la compra del 67,5 % de Telefónica en Coltel; 27 de abril de 2026: compra del 32,5 % del Estado",
+      "url": "https://forbes.co/2026/04/27/negocios/tigo-completa-compra-de-participacion-estatal-en-movistar-colombia-por-856-000-millones/"
+    }
+  ],
+  "respuesta": [
+    "Xavier Niel",
+    "francés"
+  ]
+}
