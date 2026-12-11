@@ -1,0 +1,314 @@
+{
+  "id": "2026-12-14-bancolombia-contra-davivienda",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "Bancolombia contra [[Davivienda]]",
+    "dato": "Uno gana más, otro crece más",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Bancolombia contra Davivienda: a julio de 2026 Bancolombia llevaba $4,73 billones de utilidad (+24,2 %) y Davivienda $1,44 billones (+70,4 %); Nequi 29,3 millones de usuarios y DaviPlata más de 19 millones; Davivienda absorbió Scotiabank Colpatria y sus activos crecieron 22 %; Grupo Sura controla Grupo Cibest con 46,3 % de las acciones ordinarias; Scotiabank es el mayor accionista individual de Davivienda Group con 20,32 %",
+  "pregunta_principal": "¿Bancolombia o Davivienda?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Bancolombia y Davivienda pelean tu plata. Y el mayor socio individual de uno es extranjero. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "extranjero"
+      ],
+      "titulo": "Un dueño [[extranjero]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "A julio, Bancolombia llevaba 4,7 billones de utilidad. Davivienda, 1,4.",
+      "imagenes": [
+        {
+          "busqueda": "Bancolombia headquarters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Davivienda Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4,7 billones"
+      ],
+      "segun": "según la Superfinanciera",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Utilidad a julio 2026",
+          "items": [
+            {
+              "texto": "Bancolombia",
+              "valor": 4.73,
+              "etiqueta": "4,7 bill."
+            },
+            {
+              "texto": "Davivienda",
+              "valor": 1.44,
+              "etiqueta": "1,4 bill."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pero Davivienda crece más: 70 %, contra 24 %.",
+      "imagenes": [
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "70 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "+24 %",
+            "texto": "utilidad Bancolombia",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "+70 %",
+            "texto": "utilidad Davivienda",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Nequi tiene 29 millones de usuarios; DaviPlata, más de 19.",
+      "imagenes": [
+        {
+          "busqueda": "smartphone payment",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "29 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "celular",
+              "texto": "Nequi: 29,3 millones"
+            },
+            {
+              "icono": "celular",
+              "texto": "DaviPlata: 19 millones+"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Davivienda absorbió a Colpatria y sus activos crecieron 22 %.",
+      "imagenes": [
+        {
+          "busqueda": "Cajero Davivienda Comuneros",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "22 %"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+22 %",
+          "etiqueta": "activos de Davivienda tras la fusión",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "A Bancolombia la controla Grupo Sura, con casi la mitad del voto.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Grupo Sura"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "46,3 %",
+          "etiqueta": "de las acciones ordinarias, Grupo Sura",
+          "progreso": 0.463
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] ¿Y Davivienda? Su mayor socio individual: Scotiabank, de Canadá, con el 20 %.",
+      "imagenes": [
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Davivienda Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Scotiabank"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "toronto",
+          "etiqueta": "Scotiabank · 20,32 %"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres Bancolombia o Davivienda?",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia - luces",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Bancolombia contra Davivienda. Con datos de la Superfinanciera a julio de 2026, Bancolombia llevaba $4,73 billones de utilidad (+24,2 %) y Davivienda $1,44 billones (+70,4 %) (Valora Analitik, 17 sep. 2026; La República, 18 sep. 2026).\n\nNequi, de Grupo Cibest, tenía 29,3 millones de usuarios a septiembre (Forbes, 9 nov. 2026) y DaviPlata más de 19 millones (La República, mar. 2026; Bloomberg Línea). Tras fusionar a Davibank (antes Scotiabank Colpatria), los activos de Davivienda en Colombia pasaron de $160 a $195 billones, un 22 % más (La República, 6 nov. 2026; Portafolio, 1 nov. 2026).\n\nGrupo Sura tiene cerca del 46,3 % de las acciones ordinarias de Grupo Cibest, matriz de Bancolombia (presentación de Grupo Sura, 1T 2026). Scotiabank quedó como mayor accionista individual de Davivienda Group, con 20,32 %; las sociedades de Grupo Bolívar, de la familia Cortés, suman varias participaciones (La República, 2 y 3 dic. 2025; Portafolio, ago. 2026).\n\nFuentes: Valora Analitik (17 sep. 2026), La República (18 sep. 2026, 6 nov. 2026, 7 mar. 2026, 2-3 dic. 2025), Forbes Colombia (9 nov. 2026), Portafolio (1 nov. 2026), Bloomberg Línea (dic. 2025), Grupo Sura (2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Bancolombia",
+    "#Davivienda",
+    "#Nequi",
+    "#DaviPlata"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Utilidad a julio 2026: Bancolombia $4,73 billones (+24,2 %), Davivienda $1,44 billones (+70,4 %)",
+      "url": "https://www.valoraanalitik.com/?p=612543"
+    },
+    {
+      "afirmacion": "Bancolombia y Davivienda, los bancos con mayores utilidades a julio",
+      "url": "https://www.larepublica.co/finanzas/bancolombia-davivienda-y-gnb-sudameris-los-bancos-de-mayores-utilidades-hasta-julio-4484872"
+    },
+    {
+      "afirmacion": "Nequi: 29,3 millones de usuarios a septiembre de 2026",
+      "url": "https://forbes.co/economia-y-finanzas/utilidades-de-grupo-cibest-crecen-105-en-el-tercer-semestre-impulsadas-por-la-cartera-comercial"
+    },
+    {
+      "afirmacion": "Nequi 29,3 millones de usuarios",
+      "url": "https://www.revistaeyn.com/finanzas/grupo-cibest-cerro-el-saldo-de-cartera-con-crecimiento-de-97-al-tercer-trimestre-EA32764415"
+    },
+    {
+      "afirmacion": "DaviPlata: más de 19 millones de clientes",
+      "url": "https://www.larepublica.co/finanzas/entrevista-con-angela-marcela-ramirez-ceo-de-daviplata-4342971"
+    },
+    {
+      "afirmacion": "DaviPlata suma 19 millones de clientes",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/daviplata-suma-19-millones-de-clientes-en-colombia-y-alista-nuevas-funciones-para-el-comercio/"
+    },
+    {
+      "afirmacion": "Activos de Davivienda crecieron 22 % (de $160 a $195 billones) tras fusionar a Davibank",
+      "url": "https://www.larepublica.co/finanzas/los-activos-de-davivienda-crecieron-22-luego-de-fusionar-a-davibank-a-su-operacion-4518634"
+    },
+    {
+      "afirmacion": "Davibank, antes Scotiabank Colpatria, completó su integración con Davivienda; activos +21 %",
+      "url": "https://www.portafolio.co/negocios/empresas/tras-completar-su-integracion-con-davivienda-davibank-cambia-su-razon-social-a-lambda-bank-que-implica-505540"
+    },
+    {
+      "afirmacion": "Grupo Sura: 46,3 % de las acciones ordinarias de Grupo Cibest",
+      "url": "https://www.gruposura.com/wp-content/uploads/2026/07/sura-grupo-presentacion-corporativa-1t-2026.pdf"
+    },
+    {
+      "afirmacion": "Sura tenía 46,2 % de las acciones ordinarias de Bancolombia (2023)",
+      "url": "https://www.larepublica.co/finanzas/con-mas-de-24-de-dividendos-sura-es-el-accionista-que-mas-gana-en-bancolombia-3634638"
+    },
+    {
+      "afirmacion": "Scotiabank es el mayor accionista individual de Davivienda Group con 20,32 %",
+      "url": "https://www.larepublica.co/finanzas/composicion-accionaria-de-davivienda-group-4282832"
+    },
+    {
+      "afirmacion": "Accionistas de Davivienda Group tras la integración: Scotia 20,32 % y sociedades Bolívar",
+      "url": "https://www.larepublica.co/finanzas/los-accionistas-de-davivienda-group-tras-la-reciente-integracion-4283287"
+    },
+    {
+      "afirmacion": "Scotiabank adquirió una participación del 20 % en Davivienda Group",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/asi-queda-davivienda-group-nueva-holding-financiera-de-cop261-billones-y-29-millones-de-clientes/"
+    }
+  ],
+  "respuesta": [
+    "Scotiabank"
+  ]
+}

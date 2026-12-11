@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-14-texaco-chevron",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Texaco]]?",
+    "dato": "100 años en Colombia",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Texaco cumple 100 años en Colombia con unas 560 estaciones (8,8 % de las estaciones del país); muchas son de inversionistas que usan la marca; Chevron, dueña de la marca desde que compró Texaco en 2001, invertirá más de US$100 millones para llegar a 760 estaciones",
+  "pregunta_principal": "¿Quién es el dueño de Texaco?",
+  "logo": {
+    "busqueda": "Texaco logo",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Me preguntaron por Texaco. Lleva cien años aquí, pero esa empresa ya no existe. ¿De quién es?",
+      "imagenes": [
+        {
+          "busqueda": "2018 Bogotá - Gasolinera Texaco Autopista Norte con calle 76",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ya no existe"
+      ],
+      "titulo": "100 años y [[sin empresa]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tiene unas 560 estaciones.",
+      "imagenes": [
+        {
+          "busqueda": "2018 Bogotá - Gasolinera Texaco Autopista Norte con calle 76",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "fuel pump nozzle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "560"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "560",
+          "etiqueta": "estaciones Texaco en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Son casi el 9 % de las estaciones del país.",
+      "imagenes": [
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "9 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "8,8 %",
+          "etiqueta": "de las estaciones de Colombia",
+          "progreso": 0.088
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y no todas son suyas: algunas son de inversionistas que usan la marca.",
+      "imagenes": [
+        {
+          "busqueda": "fuel pump nozzle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "inversionistas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "No todas son [[suyas]]"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y alista más de cien millones de dólares para llegar a 760.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "760"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "560",
+            "texto": "estaciones hoy",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "760",
+            "texto": "la meta en 5-7 años",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Quién pone la plata? [serious] Chevron, la petrolera estadounidense.",
+      "imagenes": [
+        {
+          "busqueda": "Texaco logo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "2018 Bogotá - Gasolinera Texaco Autopista Norte con calle 76",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Chevron"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$100M+",
+          "etiqueta": "inversión de Chevron en Colombia",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Compró Texaco en 2001 y se quedó con la marca.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2001"
+      ],
+      "fecha": "2001",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Texaco es de [[Chevron]]"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el dueño de Uva Postobón.",
+      "imagenes": [
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Texaco? Chevron, la petrolera estadounidense, que compró Texaco Inc. en 2001 (Britannica). En Colombia, Texaco forma parte de la operación de Chevron en el mercado de combustibles (Portafolio, 27 oct. 2026).\n\nLa marca cumple 100 años en el país y tiene unas 560 estaciones. No todas son de la compañía: según La República (3 nov. 2026), también son de inversionistas que deciden usar la marca. Según La República (9 dic. 2026), Texaco tiene el 8,8 % de las estaciones del país, frente a Terpel y UNO Corp.\n\nChevron invertirá más de US$100 millones para pasar de 560 a 760 estaciones en 5 a 7 años y modernizar terminales (La República, Portafolio, Forbes Colombia).\n\nFuentes: Portafolio (27 oct. 2026), Forbes Colombia (28 oct. 2026), La República (3 nov. 2026 y 9 dic. 2026), Valora Analitik (3 dic. 2026), Britannica.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Texaco",
+    "#Chevron",
+    "#Gasolineras",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Texaco tiene unas 560 estaciones, cumple 100 años en Colombia, no todas son de la compañía (son de terceros, inversionistas que usan la marca), plan de más de US$100 millones para pasar de 560 a 760",
+      "url": "https://www.larepublica.co/empresas/texaco-busca-pasar-de-560-a-760-estaciones-de-servicio-4515203"
+    },
+    {
+      "afirmacion": "Texaco forma parte de la operación de Chevron en Colombia; Chevron invertirá más de US$100 millones para ampliar la red Texaco",
+      "url": "https://www.portafolio.co/energia/chevron-invertira-mas-de-us-100-millones-en-colombia-ampliara-red-texaco-y-modernizara-terminales-de-combustibles-505243"
+    },
+    {
+      "afirmacion": "La multinacional estadounidense Chevron invertirá más de US$100 millones para ampliar su red de estaciones",
+      "url": "https://forbes.co/2026/10/28/empresas/chevron-invertira-mas-de-us100-millones-en-colombia-para-ampliar-su-red-de-estaciones/"
+    },
+    {
+      "afirmacion": "100 años de Texaco en Colombia; más de 560 estaciones",
+      "url": "https://www.valoraanalitik.com/?p=626490"
+    },
+    {
+      "afirmacion": "Chevron adquirió Texaco en 2001",
+      "url": "https://www.britannica.com/money/Texaco-Inc."
+    },
+    {
+      "afirmacion": "Texaco tiene unas 560 estaciones, 8,8 % del mercado",
+      "url": "https://www.larepublica.co/empresas/terpel-y-uno-corp-los-gigantes-que-se-disputan-el-negocio-de-los-combustibles-4542688"
+    }
+  ],
+  "respuesta": [
+    "Chevron"
+  ],
+  "promesa": "Uva Postobón"
+}

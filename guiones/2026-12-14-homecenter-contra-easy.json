@@ -1,0 +1,307 @@
+{
+  "id": "2026-12-14-homecenter-contra-easy",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "Homecenter contra [[Easy]]",
+    "dato": "42 tiendas contra 16",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Homecenter (Sodimac Colombia, desde 1993, 42 tiendas, $6,94 billones de ingresos en 2025) contra Easy (Cencosud, Chile, desde 2008, 16 tiendas); en 2024 Homecenter vendió más de 14 veces lo de Easy; Sodimac Colombia es 51 % Corona y 49 % Falabella, y la venta de Corona a Falabella de enero de 2026 no la incluyó",
+  "pregunta_principal": "¿Homecenter o Easy?",
+  "logo": {
+    "busqueda": "Easy-Logo",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Homecenter y Easy se pelean tu casa. Pero solo a una la controlan colombianos. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Homecenter in Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Logo Easy Cencosud",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "colombianos"
+      ],
+      "titulo": "Solo una es [[colombiana]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Homecenter llegó en 1993: hoy, 42 tiendas.",
+      "imagenes": [
+        {
+          "busqueda": "Homecenter in Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "42 tiendas"
+      ],
+      "fecha": "1993",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "42",
+          "etiqueta": "tiendas Homecenter",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Easy llegó en 2008. Va en 16.",
+      "imagenes": [
+        {
+          "busqueda": "Logo Easy Cencosud",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Easy-Logo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "16"
+      ],
+      "fecha": "2008",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Tiendas en Colombia",
+          "items": [
+            {
+              "texto": "Homecenter",
+              "valor": 42,
+              "etiqueta": "42"
+            },
+            {
+              "texto": "Easy",
+              "valor": 16,
+              "etiqueta": "16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y en 2024, Homecenter vendió más de catorce veces lo de Easy.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Homecenter in Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "catorce veces"
+      ],
+      "segun": "según Mall y Retail",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$0,4 bill.",
+            "texto": "Easy, ventas 2024",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$5,9 bill.",
+            "texto": "Homecenter, ventas 2024",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Easy es de Cencosud, el grupo chileno de Jumbo y Metro.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Logo Easy Cencosud",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Cencosud"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "etiqueta": "Easy · Cencosud, Chile"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Y Homecenter? Muchos la creen de Falabella, pero Falabella tiene el 49 %.",
+      "imagenes": [
+        {
+          "busqueda": "Sede Banco Falabella Bogotá agst 2018",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Homecenter in Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "49 %"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "49 %",
+          "etiqueta": "de Falabella en Homecenter",
+          "progreso": 0.49
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El 51 % es de Corona, la de los baños: colombiana.",
+      "imagenes": [
+        {
+          "busqueda": "Corona (Colombia) logo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Homecenter in Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Corona"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "51 %",
+          "etiqueta": "de Corona: el control",
+          "progreso": 0.51
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras en Homecenter o en Easy?",
+      "imagenes": [
+        {
+          "busqueda": "Homecenter in Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Homecenter contra Easy. Homecenter (Sodimac Colombia) abrió su primera tienda en Bogotá en 1993 y hoy tiene 42 (Valora Analitik; Mall y Retail). Easy, de la chilena Cencosud, llegó en 2008 y tiene 16 tiendas en Colombia (Valora Analitik, abr. 2025; reporte 4T25 de Cencosud).\n\nSegún el Mapa Nacional del Retail de Mall y Retail, en 2024 Homecenter facturó más de $5,9 billones y Easy $408.684 millones. Sodimac Colombia tuvo ingresos de $6,94 billones en 2025 (Valora Analitik, 1 jul. 2026). La familia Paulmann controla Cencosud, dueña también de Jumbo y Metro (La Tercera; Portafolio).\n\nSodimac Colombia es 51 % de la Organización Corona y 49 % de Falabella. Cuando Falabella le compró a Corona su parte en otros cuatro negocios por cerca de US$159 millones (enero de 2026), Sodimac no cambió (Portafolio, Bloomberg Línea, Valora Analitik).\n\nFuentes: Portafolio (15 ene. 2026, 31 jul. 2025), Valora Analitik (15 ene. 2026, 1 jul. 2026, abr. 2025), Bloomberg Línea (16 ene. 2026), Mall y Retail (2025), La Tercera (may. 2025), Cencosud (feb. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Homecenter",
+    "#Easy",
+    "#Cencosud",
+    "#Corona"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Sodimac Colombia: 51 % Corona y 49 % Falabella; no cambia tras la compra de Falabella por US$159 millones",
+      "url": "https://www.portafolio.co/negocios/empresas/falabella-compro-participacion-de-corona-en-colombia-por-159-millones-de-dolares-486365"
+    },
+    {
+      "afirmacion": "Sodimac Colombia sigue 51 % Corona y 49 % Falabella",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/que-pasara-con-falabella-en-colombia-gigante-chileno-compra-la-parte-de-corona-por-us159-millones/"
+    },
+    {
+      "afirmacion": "Homecenter: 1993, primera tienda en Bogotá; Corona 51 % y Falabella 49 %",
+      "url": "https://www.homecenter.com.co/homecenter-co/mashomecenter/nuestra-empresa/de-donde-venimos"
+    },
+    {
+      "afirmacion": "Homecenter abrió su tienda 42 en Cali en 2024",
+      "url": "https://www.valoraanalitik.com/homecenter-abrira-nueva-tienda-en-cali/"
+    },
+    {
+      "afirmacion": "Homecenter 42 tiendas y Easy 16 tiendas en 2026",
+      "url": "https://www.pulzo.com/economia/asi-les-fue-ara-homecenter-otras-grandes-marcas-retail-PP5355348A"
+    },
+    {
+      "afirmacion": "Easy llegó a Colombia en 2008; 16 tiendas; es de Cencosud",
+      "url": "https://es-us.finanzas.yahoo.com/noticias/easy-renueva-15-a%C3%B1os-colombia-150000947.html"
+    },
+    {
+      "afirmacion": "Easy: 16 tiendas en Colombia al 4T25",
+      "url": "https://www.cencosud.com/cencosud/site/docs/20260203/20260203165740/press_release_cencosud_4t25__esp_.pdf"
+    },
+    {
+      "afirmacion": "Ingresos 2024: Homecenter más de $5,9 billones, Easy $408.684 millones (Mall y Retail)",
+      "url": "https://www.pulzo.com/economia/dato-homecenter-easy-mas-empresas-hogar-cifras-millones-PP4782504A"
+    },
+    {
+      "afirmacion": "Sodimac Colombia: ingresos de $6,94 billones en 2025",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "Cencosud opera Jumbo, Metro y Easy en Colombia",
+      "url": "https://www.portafolio.co/negocios/empresas/estas-tiendas-cerro-cencosud-duenos-de-jumbo-en-colombia-636666"
+    },
+    {
+      "afirmacion": "La familia Paulmann controla Cencosud",
+      "url": "https://www.latercera.com/pulso/noticia/de-tres-cuartos-a-dos-tercios-el-cambio-en-la-sociedad-controladora-de-cencosud-tras-la-muerte-de-horst-paulmann/"
+    }
+  ],
+  "respuesta": [
+    "Corona"
+  ]
+}

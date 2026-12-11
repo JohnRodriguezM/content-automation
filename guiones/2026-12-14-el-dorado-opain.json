@@ -1,0 +1,286 @@
+{
+  "id": "2026-12-14-el-dorado-opain",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[El Dorado]]?",
+    "dato": "No lo maneja el Estado",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "El Dorado lo opera desde 2007 la concesión privada Opain, que paga a la Aerocivil el 46,16 % de su ingreso bruto; en 2025 movió unos 45,5 millones de pasajeros (2.º en Latinoamérica); el 65 % de Opain está en una plataforma 50/50 de Odinsa (Grupo Argos) y Macquarie (Australia); temporada de fin de año con 8 millones de pasajeros esperados en el país",
+  "pregunta_principal": "¿Quién es el dueño de El Dorado?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Este diciembre, millones pasarán por El Dorado. Pero no lo maneja el Estado. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Avianca Bogotá El Dorado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no lo maneja"
+      ],
+      "titulo": "No es del [[Estado]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025 movió 45 millones de pasajeros.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "airport departures board",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "45 millones"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "45,5M",
+          "etiqueta": "pasajeros en El Dorado en 2025",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Segundo en Latinoamérica, tras São Paulo.",
+      "imagenes": [
+        {
+          "busqueda": "Aeropuerto El Dorado Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá El Dorado airport cargo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "segundo"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "saopaulo",
+              "etiqueta": "1.º Guarulhos"
+            },
+            {
+              "lugar": "bogota",
+              "etiqueta": "2.º El Dorado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Lo opera Opain, privada, desde 2007. Al Estado le gira el 46 % de sus ingresos.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "46 %"
+      ],
+      "fecha": "2007",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "46,16 %",
+          "etiqueta": "del ingreso bruto va a la Aerocivil",
+          "progreso": 0.46
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Esta temporada, el país espera ocho millones de viajeros aéreos.",
+      "imagenes": [
+        {
+          "busqueda": "Avianca Bogotá El Dorado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "airport departures board",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ocho millones"
+      ],
+      "fecha": "DIC. 2026",
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "8M",
+          "etiqueta": "pasajeros esperados en la temporada",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Quién manda en Opain? Una alianza a mitades tiene el 65 %.",
+      "imagenes": [
+        {
+          "busqueda": "Aeropuerto El Dorado Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá El Dorado airport cargo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "65 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "65 %",
+          "etiqueta": "de Opain, en una alianza 50/50",
+          "progreso": 0.65
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Odinsa, de Grupo Argos. Y Macquarie, un gigante de inversión australiano.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Grupo Argos",
+        "Macquarie"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Odinsa · Grupo Argos"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Macquarie · Australia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Bancolombia contra Davivienda.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de El Dorado? El aeropuerto lo opera Opain desde 2007, en una concesión adjudicada en agosto de 2006 por 20 años, a cambio del 46,16 % de su ingreso bruto para la Aerocivil (Portafolio, 25 ago. 2006). Desde junio de 2023, el 65 % de Opain está en una plataforma que comparten 50/50 Odinsa, filial de Grupo Argos, y Macquarie Asset Management, de Australia (Valora Analitik, Portafolio y La República, 29 jun. 2023).\n\nEn 2025 El Dorado movió 45,48 millones de pasajeros y quedó segundo en Latinoamérica, detrás de São Paulo-Guarulhos (Valora Analitik, 23 feb. 2026). Para la temporada de fin de año, el sector espera unos 8 millones de pasajeros en el país (La República, 10 dic. 2026).\n\nFuentes: Portafolio (25 ago. 2006, 29 jun. 2023), Valora Analitik (29 jun. 2023, 23 feb. 2026), La República (29 jun. 2023, 10 dic. 2026), Grupo Argos (29 sep. 2022).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#ElDorado",
+    "#Opain",
+    "#GrupoArgos",
+    "#Aeropuertos"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Odinsa y Macquarie: la plataforma tiene el 65 % de Opain, 50 % cada uno",
+      "url": "https://www.valoraanalitik.com/odinsa-puso-en-marcha-plataforma-inversion-con-macquarie/"
+    },
+    {
+      "afirmacion": "La plataforma tiene 65 % de Opain; 50 % para cada socio",
+      "url": "https://www.portafolio.co/negocios/con-odinsa-aeropuertos-grupo-argos-consolida-alianza-con-macquarie-585184"
+    },
+    {
+      "afirmacion": "Odinsa y Macquarie arrancan plataforma aeroportuaria; Opain 65 %",
+      "url": "https://www.larepublica.co/empresas/odinsa-y-macquarie-se-unen-y-arrancan-operacion-de-nueva-plataforma-aeroportuaria-3648278"
+    },
+    {
+      "afirmacion": "Odinsa es la compañía de concesiones de Grupo Argos; Macquarie administra el mayor fondo de infraestructura del mundo",
+      "url": "https://www.grupoargos.com/en/news/odinsa-a-grupo-argos-concessions-company-and-macquarie-asset-management-the-administrator-of-the-largest-infrastructure-fund-in-the-world-will-create-an-airport-platform-for-cop-1-4-billion"
+    },
+    {
+      "afirmacion": "Opain ganó la concesión de El Dorado (2006) y pagará el 46,16 % del ingreso bruto a la Aerocivil",
+      "url": "https://www.portafolio.co/economia/finanzas/consorcio-opain-gano-eldorado-167090"
+    },
+    {
+      "afirmacion": "El Dorado: 45,482 millones de pasajeros en 2025, segundo de Latinoamérica detrás de Guarulhos",
+      "url": "https://www.valoraanalitik.com/aeropuerto-el-dorado-perdio-terreno-en-importante-ranking-aunque-su-operacion-sigue-siendo-de-las-mejores/"
+    },
+    {
+      "afirmacion": "El sector aéreo espera ocho millones de pasajeros en la temporada de fin de año",
+      "url": "https://www.larepublica.co/empresas/el-sector-aereo-se-alista-para-recibir-ocho-millones-de-pasajeros-durante-la-temporada-de-fin-de-ano-4543475"
+    }
+  ],
+  "respuesta": [
+    "Argos",
+    "Macquarie"
+  ],
+  "promesa": "Bancolombia contra Davivienda"
+}

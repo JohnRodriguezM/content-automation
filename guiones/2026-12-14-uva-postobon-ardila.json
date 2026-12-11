@@ -1,0 +1,303 @@
+{
+  "id": "2026-12-14-uva-postobon-ardila",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Uva Postobón]]?",
+    "dato": "Esconde dos apellidos",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Uva Postobón (pedida en comentarios): Postobón nació en Medellín en 1904, su nombre une los apellidos de Gabriel Posada y Valerio Tobón; en 1968 se integró con Gaseosas Lux de Carlos Ardila Lülle; la Uva se vende en EE. UU.; en 2025 se informó una venta a CBC de Guatemala que la Organización Ardila Lülle negó; el dueño es la familia Ardila Lülle (RCN, Atlético Nacional)",
+  "pregunta_principal": "¿Uva Postobón o Manzana Postobón?",
+  "logo": {
+    "busqueda": "Postobón S. A. logo",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Me pidieron la Uva Postobón. Su nombre esconde dos apellidos. Pero el dueño tiene otro. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos apellidos"
+      ],
+      "titulo": "Dos [[apellidos]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Postobón nació en Medellín en 1904.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Postobón Cúcuta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1904"
+      ],
+      "fecha": "1904",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1904",
+          "etiqueta": "nace Postobón en Medellín",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Gabriel Posada puso la plata. Valerio Tobón, un boticario, hacía las bebidas.",
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Posada",
+        "Tobón"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Posada: el capital"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Tobón: las bebidas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 1968 se fusionó con Lux, y el jefe de Lux tomó el mando.",
+      "imagenes": [
+        {
+          "busqueda": "Postobón Cúcuta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Lux"
+      ],
+      "fecha": "1968",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Posada Tobón + [[Lux]]"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy la Uva se vende hasta en Estados Unidos.",
+      "imagenes": [
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Estados Unidos"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$10M",
+          "etiqueta": "ventas de Postobón en EE. UU.",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2025 se habló de venderla a un grupo guatemalteco. Lo negaron.",
+      "imagenes": [
+        {
+          "busqueda": "Postobón Cúcuta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "lo negó"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Vendida? [[No]]"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es la familia Ardila Lülle: la de RCN y Atlético Nacional.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ardila Lülle"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "tv",
+              "texto": "RCN"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Atlético Nacional"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Postobón"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Uva Postobón o Manzana Postobón?",
+      "imagenes": [
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Uva Postobón? La Organización Ardila Lülle. Postobón nació en Medellín el 11 de octubre de 1904: Gabriel Posada puso el capital y Valerio Tobón, boticario de Guarne, creaba las bebidas (El Colombiano). El nombre une sus dos apellidos (La República, 2024; Portafolio, 2025). En 1968 la empresa se integró con Gaseosas Lux y Carlos Ardila Lülle quedó como presidente (El Colombiano; Portafolio).\n\nEn EE. UU. se venden Colombiana, Manzana, Uva y Postobón, por cerca de US$10 millones, según su presidente Miguel Escobar (La República, ene. 2026). En julio de 2025 se publicó que CBC, de Guatemala, la compraba; la Organización Ardila Lülle lo negó y dijo que solo exploraba alianzas (El Colombiano, Forbes, 15 jul. 2025). Carlos Ardila Lülle murió en 2021 y sus hijos heredaron el grupo, que también tiene RCN y Atlético Nacional (Bloomberg Línea; Portafolio).\n\nFuentes: El Colombiano (27 nov. 2022, 26 oct. 2024, 15 jul. 2025), La República (15 oct. 2024, 20 ene. 2026), Portafolio (13 ago. 2021, 15 jul. 2025), Forbes Colombia (15 jul. 2025), Bloomberg Línea (13 ago. 2021).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Postobon",
+    "#UvaPostobon",
+    "#ArdilaLulle",
+    "#Gaseosas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Postobón nació el 11 de octubre de 1904 en Medellín; Gabriel Posada puso el capital y Valerio Tobón, boticario, creaba las bebidas",
+      "url": "https://www.elcolombiano.com/forjadores/de-experimentar-con-jarabes-nacio-postobon-BJ19670067"
+    },
+    {
+      "afirmacion": "Postobón es un híbrido de los apellidos de Gabriel Posada y Valerio Tobón",
+      "url": "https://www.larepublica.co/empresas/postobon-celebra-120-anos-de-existencia-y-una-presencia-en-90-de-los-departamentos-3975955"
+    },
+    {
+      "afirmacion": "Origen del nombre; en 1968 se integraron Lux y Posada Tobón con Ardila Lülle de presidente; la OAL niega la venta y explora alianzas",
+      "url": "https://www.portafolio.co/negocios/empresas/esta-es-la-historia-de-postobon-icono-del-sector-de-bebidas-que-busca-alianzas-635415"
+    },
+    {
+      "afirmacion": "Integración con Gaseosas Lux en 1968",
+      "url": "https://www.elcolombiano.com/negocios/postobon-cumple-120-anos-en-colombia-historia-de-la-empresa-gaseosas-FJ25689158"
+    },
+    {
+      "afirmacion": "En EE. UU. se venden Colombiana, Manzana, Uva y Postobón, por cerca de US$10 millones",
+      "url": "https://www.larepublica.co/especiales/protagonistas-de-la-economia-en-la-fm/entrevista-a-miguel-escobar-presidente-de-postobon-4395333"
+    },
+    {
+      "afirmacion": "Se informó la venta de Postobón a CBC de Guatemala",
+      "url": "https://www.valoraanalitik.com/?p=484932"
+    },
+    {
+      "afirmacion": "La Organización Ardila Lülle negó la venta",
+      "url": "https://www.elcolombiano.com/negocios/postobon-niega-venta-pero-admite-alianzas-cbc-LP28140931"
+    },
+    {
+      "afirmacion": "Desmentido de la OAL: no ha vendido Postobón",
+      "url": "https://forbes.co/2025/07/15/negocios/organizacion-ardila-lulle-aclara-que-no-ha-vendido-postobon-a-empresa-de-guatemala/"
+    },
+    {
+      "afirmacion": "Empresas del conglomerado Ardila Lülle: Postobón, RCN, Atlético Nacional",
+      "url": "https://www.portafolio.co/negocios/empresas/estas-son-las-empresas-del-conglomerado-ardila-luelle-555119"
+    },
+    {
+      "afirmacion": "Herederos de Carlos Ardila Lülle (murió en 2021)",
+      "url": "https://www.bloomberglinea.com/2021/08/13/los-herederos-de-la-fortuna-de-us2200-millones-del-empresario-carlos-ardila-lulle/"
+    }
+  ],
+  "respuesta": [
+    "Ardila"
+  ]
+}
