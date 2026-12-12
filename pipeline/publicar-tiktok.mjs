@@ -93,7 +93,8 @@ async function preparar(id) {
   let titulo = "";
   try {
     const g = JSON.parse(await readFile(`guiones/${id}.json`, "utf8"));
-    titulo = (g.portada?.texto || "").replace(/\[\[|\]\]/g, "").trim();
+    // Estrategia por red (11-dic): el guion puede traer su propio título de YouTube (allá el público es sobre todo de fuera de Colombia).
+    titulo = (g.youtube?.titulo || g.portada?.texto || "").replace(/\[\[|\]\]/g, "").trim();
   } catch {}
   if (!titulo) titulo = texto.split("\n")[0].split(/(?<=[?.!])\s/)[0];
   // Con apertura de cara (E3) el video arranca con John: la portada de TikTok se corre esos milisegundos.
@@ -321,7 +322,7 @@ async function prepararIg(it) {
   if (!txt) throw new Error(`falta el texto ${nnn}-*.instagram.txt en ${ARCHIVO}`);
   const texto = (await readFile(await bajar(`${ARCHIVO}/${txt}`), "utf8")).trim();
   let titulo = "";
-  try { titulo = (JSON.parse(await readFile(`guiones/${it.id}.json`, "utf8")).portada?.texto || "").replace(/\[\[|\]\]/g, "").trim(); } catch {}
+  try { const g = JSON.parse(await readFile(`guiones/${it.id}.json`, "utf8")); titulo = (g.youtube?.titulo || g.portada?.texto || "").replace(/\[\[|\]\]/g, "").trim(); } catch {}
   // Las portadas viejas a veces son una etiqueta sin la marca ("Cero créditos"): entonces va la primera frase del texto.
   if (!/[¿?]| contra /.test(titulo)) titulo = texto.split("\n")[0].split(/(?<=[?.!])\s/)[0];
   return { id: it.id, video: await bajar(`${ARCHIVO}/${it.ig}`), nombre: it.ig, texto, titulo: titulo.slice(0, 100) };

@@ -49,7 +49,10 @@ const TMP = "tmp-publicar";
 const INICIO = new Date("2026-12-02T13:00:00-05:00"); // las franjas anteriores no se publican
 const MAX_INTENTOS = 3;
 const FRANJAS = [
-  { hora: "07:30", corto: "07:30" },
+  { hora: "07:30", corto: "07:30", hasta: "2026-12-12" },
+  // Experimento IG1 (estrategia por red, 11-dic): desde el 13-dic la franja de 07:30 de Instagram y Facebook sale del
+  // archivo (tercera franja de archivo); el corto de 07:30 sigue en TikTok y YouTube. Se decide el 19-dic.
+  { hora: "07:30", desde: "2026-12-13" }, // archivo
   { hora: "11:30", hasta: "2026-12-05" }, // archivo (hasta el 5-dic)
   { hora: "10:30", corto: "10:30", desde: "2026-12-06" },
   { hora: "13:30", corto: "12:30" },
@@ -63,13 +66,9 @@ const FRANJAS = [
   { hora: "21:30", corto: "21:45", desde: "2026-12-06", hasta: "2026-12-07" }, // hasta el 7-dic: archivo salvo parte 2
   { hora: "21:30", desde: "2026-12-08" }, // archivo
   { hora: "22:30", corto: "21:45", soloCorto: true, desde: "2026-12-08" }, // parte 2 de las 21:45 de TikTok
-  // Desde el 14-dic: los extra de calendario (hasta 10 por día, si la prueba E5 de estrategia.md sale bien) también salen
-  // aquí. Solo si ese día existen: si el Radar no escribió el extra, la franja se salta (no se rellena con archivo).
-  { hora: "11:30", corto: "11:30", soloCorto: true, desde: "2026-12-14" },
-  { hora: "12:30", corto: "13:30", soloCorto: true, desde: "2026-12-14" },
-  { hora: "16:15", corto: "15:30", soloCorto: true, desde: "2026-12-14" },
-  { hora: "20:15", corto: "20:15", soloCorto: true, desde: "2026-12-14" },
-  { hora: "21:00", corto: "21:00", soloCorto: true, desde: "2026-12-14" },
+  // Estrategia por red (11-dic): Instagram y Facebook se quedan en 7 reels al día (4 cortos nuevos + 3 de archivo) más
+  // partes 2 y carruseles. Los extra de calendario (13:30, 21:00 y, si se sube a 10, 11:30, 15:30 y 20:15) salen solo en
+  // TikTok y YouTube: así cada franja de aquí tiene su corrida y el publicador no se atrasa.
 ];
 
 // Carruseles (11-dic, pedido de John: 7 videos + 2 carruseles al día): el del corto de esa franja de TikTok, unas horas

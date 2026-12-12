@@ -86,6 +86,11 @@ async function main() {
         if (!n(cierre).includes(n(g.promesa)) || !/pr[oó]xim/i.test(cierre))
           errores.push(`cierre de promesa: debe decir el próximo video con la marca (${g.promesa}), ej. "Sígueme: en el próximo, el dueño de ${g.promesa}."`);
       }
+      if (g.youtube?.titulo !== undefined) {
+        const t = String(g.youtube.titulo);
+        if (!t.trim() || t.length > 100) errores.push(`youtube.titulo: entre 1 y 100 caracteres (tiene ${t.length})`);
+        if (/#/.test(t)) errores.push("youtube.titulo: sin hashtags");
+      }
       if (/coment[aá]\s+(s[ií]|no|\S+)\s+si\b/i.test(cierre)) errores.push('nada de "comenta X si…": las plataformas lo castigan como cebo de interacción');
       if (g.escenas.some((e) => /lecci[oó]n es esta/i.test(e.narracion))) errores.push('frase fija prohibida: "La lección es esta"');
       const orden = ["gancho", "contexto", "decision", "consecuencia", "aprendizaje", "cierre"];
