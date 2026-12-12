@@ -1,0 +1,221 @@
+{
+  "id": "2026-12-13-primax-uno-corp-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué compraron antes los dueños de [[Primax]]?",
+    "dato": "Llegaron en 2013",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "El Grupo Terra (Honduras, empezó en finca raíz) llegó a Colombia en 2013 con una OPA por Biomax a $1.775 por acción y se quedó con la mayoría; en 2016 analizó venderla (precio desde unos US$200 millones) pero no la vendió; hoy tiene 859 estaciones Biomax y Shell en Colombia, y en 2025 compró Primax",
+  "pregunta_principal": "¿Sabías que Biomax es de los mismos dueños hondureños que compraron Primax?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Primax pasó a manos hondureñas. Pero no fue su primera bomba aquí. ¿Cuál fue?",
+      "imagenes": [
+        {
+          "busqueda": "Primax Petrol Station, Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primera bomba"
+      ],
+      "titulo": "¿Su [[primera]] bomba?",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el Grupo Terra, de Honduras. Empezó en finca raíz.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Grupo Terra"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "tegucigalpa",
+          "etiqueta": "Grupo Terra · Honduras"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2013 lanzó una oferta en bolsa por una cadena colombiana.",
+      "imagenes": [
+        {
+          "busqueda": "Bolsa de Valores de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "oferta en bolsa"
+      ],
+      "fecha": "JUN. 2013"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "A 1.775 pesos por acción, se quedó con la mayoría.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la mayoría"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1.775",
+          "etiqueta": "por acción",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2016 analizó venderla: desde 200 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "venderla"
+      ],
+      "fecha": "2016",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$200 M",
+          "etiqueta": "precio de salida en 2016",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] No la vendió. Esa cadena es Biomax.",
+      "imagenes": [
+        {
+          "busqueda": "Bomba de gasolina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Biomax"
+      ],
+      "titulo": "Es [[Biomax]]"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Hoy suma 859 estaciones Biomax y Shell en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Filling station refueling a car",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "859 estaciones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "859",
+          "etiqueta": "estaciones Biomax y Shell",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien tanquea en Biomax sin saber de quién es.",
+      "imagenes": [
+        {
+          "busqueda": "fuel pump nozzle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De quién es Biomax? Del mismo grupo hondureño que compró Primax. En junio de 2013, Uno Colombia, filial centroamericana, lanzó una oferta pública (OPA) para quedarse con entre el 50 % más una acción y el 62,5 % de Biomax, a $1.775 por acción (La República, 5 jun. 2013). Tras la OPA, Fredy Nasser Selman, presidente del Grupo Terra, entró a la junta directiva de Biomax (Semana, 2 jul. 2013). Uno forma parte del Grupo Terra, conglomerado hondureño que empezó en finca raíz y hoy también genera energía (Bloomberg Línea, 2021 y 13 ago. 2025).\n\nEn julio de 2016, con el 80,3 % de Biomax, el grupo anunció que analizaba opciones estratégicas; el precio de venta arrancaría en unos US$200 millones (El Tiempo, 31 jul. 2016). No la vendió: hoy UNO Corp controla Biomax y tiene 859 estaciones en Colombia con las marcas Biomax y Shell (Forbes Colombia, 18 jun. 2026).\n\nEn 2025 compró Primax Colombia, y en junio de 2026 la SIC autorizó la integración con condiciones. Terpel vende más del 43 % del combustible; Primax y Biomax juntas, poco más del 30 % (El Colombiano).\n\nFuentes: La República (5 jun. 2013), Semana (2 jul. 2013), El Tiempo (31 jul. 2016), Bloomberg Línea (13 ago. 2021 y 13 ago. 2025), Forbes Colombia (18 jun. 2026), El Colombiano.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Biomax",
+    "#Primax",
+    "#GrupoTerra",
+    "#Gasolina",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Junio de 2013: Uno Colombia (filial de Petroholdings, centroamericana) lanzó una OPA por entre 50 % más una acción y 62,5 % de Biomax, distribuidora colombiana de combustibles, a $1.775 por acción",
+      "url": "https://www.larepublica.co/finanzas/filial-de-petroholdings-lanza-oferta-por-biomax-2040104"
+    },
+    {
+      "afirmacion": "Tras la OPA, Uno Colombia quedó como accionista mayoritario de Biomax y Fredy Nasser Selman entró a la junta directiva",
+      "url": "https://www.semana.com/empresas/articulo/uno-colombia-llego-pisando-fuerte/178937/"
+    },
+    {
+      "afirmacion": "UNO forma parte de Grupo Terra, conglomerado hondureño; adquirió la mayoría de Biomax en 2013 (63,78 %), más del 90 % en 2018; 859 estaciones en Colombia; en agosto de 2025 compró Primax",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/grupo-centroamericano-comprara-las-estaciones-de-gasolina-de-primax-en-colombia/"
+    },
+    {
+      "afirmacion": "Grupo Terra (Honduras): Fredy Nasser lo construyó desde inversiones en finca raíz; hoy construcción, generación de energía y venta de combustibles",
+      "url": "https://www.bloomberglinea.com/2021/08/13/fredy-nasser/"
+    },
+    {
+      "afirmacion": "Julio de 2016: Uno Colombia controlaba 80,3 % de Biomax; el grupo anunció el 21 de julio que analizaba opciones estratégicas; el precio de venta arrancaría en US$200 millones; detrás está el grupo hondureño Terra",
+      "url": "https://www.eltiempo.com/archivo/documento/CMS-16660707"
+    },
+    {
+      "afirmacion": "UNO Corp, controlante de Biomax, tiene 859 estaciones en Colombia con las marcas Biomax y Shell; la SIC autorizó con condiciones la integración con Primax (Resolución 44041, 12 jun. 2026)",
+      "url": "https://forbes.co/negocios/sic-autoriza-integracion-entre-primax-colombia-y-uno-corp-controlante-de-biomax"
+    },
+    {
+      "afirmacion": "Terpel vende más del 43 % del combustible; Primax y Biomax juntas, poco más del 30 %",
+      "url": "https://www.elcolombiano.com/negocios/biomax-primax-fusion-combustibles-gasolina-OD38199061"
+    }
+  ],
+  "respuesta": [
+    "Biomax"
+  ]
+}
