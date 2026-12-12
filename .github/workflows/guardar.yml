@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       tipo:
-        description: "guion | revision | pedidos | estrategia"
+        description: "guion | revision | pedidos | estrategia | lista"
         required: false
         default: guion
       datos:
@@ -40,7 +40,7 @@ jobs:
       - uses: actions/setup-node@v5
         with: { node-version: 22, cache: npm }
       - name: Instalar dependencias (para el validador)
-        if: env.TIPO == 'guion'
+        if: env.TIPO == 'guion' || env.TIPO == 'lista'
         run: npm ci --no-audit --no-fund
       - name: Escribir
         id: g
@@ -54,6 +54,11 @@ jobs:
         run: |
           read -ra A <<< "$ARCHIVOS"
           npx tsx pipeline/validar.ts "${A[@]}"
+      - name: Validar listas
+        if: env.TIPO == 'lista' && steps.g.outputs.archivos != ''
+        env:
+          ARCHIVOS: ${{ steps.g.outputs.archivos }}
+        run: for f in $ARCHIVOS; do npx tsx pipeline/lista.ts "$f"; done
       - name: Commit y push
         id: c
         if: env.ENSAYO != '1'
@@ -63,7 +68,7 @@ jobs:
           git config user.name "Claude"
           git config user.email "noreply@anthropic.com"
           git add guiones temas/historial.json temas/pedidos.json
-          for d in revisiones aprendizajes estrategia.md; do if [ -e "$d" ]; then git add "$d"; fi; done
+          for d in revisiones aprendizajes estrategia.md listas; do if [ -e "$d" ]; then git add "$d"; fi; done
           if git diff --cached --quiet; then echo "Sin cambios: nada que guardar"; echo "cambios=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "cambios=1" >> "$GITHUB_OUTPUT"
           git commit -q -m "$MENSAJE"
@@ -81,3 +86,12 @@ jobs:
           gh workflow run producir-video.yml --ref main -f guiones="$ARCHIVOS"
           sleep 8
           echo "RENDER $(gh run list --workflow producir-video.yml -L 1 --json databaseId,url -q '.[0] | "\(.databaseId) \(.url)"')"
+      - name: Lanzar las listas
+        if: env.TIPO == 'lista' && env.ENSAYO != '1' && steps.g.outputs.archivos != '' && steps.c.outputs.cambios == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARCHIVOS: ${{ steps.g.outputs.archivos }}
+        run: |
+          gh workflow run producir-lista.yml --ref main -f listas="$ARCHIVOS"
+          sleep 8
+          echo "LISTAS $(gh run list --workflow producir-lista.yml -L 1 --json databaseId,url -q '.[0] | "\(.databaseId) \(.url)"')"

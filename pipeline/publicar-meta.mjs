@@ -28,7 +28,7 @@
  *      node pipeline/publicar-meta.mjs publicar
  * Nunca imprime tokens.
  */
-import { readFile, writeFile, mkdir, appendFile, rm } from "node:fs/promises";
+import { readFile, writeFile, mkdir, appendFile, rm, readdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
@@ -76,7 +76,9 @@ const FRANJAS = [
 // después de su reel. Las horas coinciden con corridas que ya existen (la tarea programada dispara este publicador a
 // las :31): el carrusel sale en la misma corrida, después del video de esa franja. En TikTok van a las 12:00 y 20:45.
 const FRANJAS_CARRUSEL = [
-  { hora: "13:30", corto: "07:30", desde: "2026-12-11" },
+  // IG2 (estrategia.md, desde el 20-dic): si ese día hay una lista en listas/<fecha>-lista-*.json, el carrusel de las
+  // 13:30 es la lista (carrusel guardable); si no hay, el del corto de las 07:30 como siempre.
+  { hora: "13:30", corto: "07:30", desde: "2026-12-11", listaDesde: "2026-12-20" },
   { hora: "21:30", corto: "19:30", desde: "2026-12-11" }, // Guerra de marcas: la que más comentarios saca
 ];
 
@@ -502,6 +504,10 @@ async function publicarCarruselProgramado(e) {
   const [f] = carruselesVencidos(e);
   if (!f) return false;
   const reg = (e.franjas[f.clave] ||= {});
+  if (!reg.item && f.listaDesde && f.fecha >= f.listaDesde) {
+    const lista = (await readdir("listas").catch(() => [])).filter((n) => n.startsWith(`${f.fecha}-lista-`) && n.endsWith(".json")).sort()[0];
+    if (lista && !carruselesUsados(e).has(`carrusel:${lista.slice(0, -5)}`)) reg.item = `carrusel:${lista.slice(0, -5)}`;
+  }
   if (!reg.item) {
     const corto = await cortoDe(f.fecha, f.corto).catch(() => null);
     const id = corto?.split(":")[1];

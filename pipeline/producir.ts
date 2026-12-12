@@ -407,4 +407,5 @@ async function main() {
   console.log(`✓ ${video}`);
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+// Solo corre al llamarlo directo (pipeline/lista.ts importa descripcion() sin renderizar nada).
+if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

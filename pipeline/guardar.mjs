@@ -16,6 +16,10 @@
  * TIPO=pedidos    DATOS: { "pedidos": [ { "marca": "Frisby", "fecha": "AAAA-MM-DD", "comentario": "<texto>", "video": "<id del guion o url>", "red": "tiktok" } ] }
  *                 → se agregan a temas/pedidos.json (sin nombres de usuario; un mismo comentario no se repite).
  *
+ * TIPO=lista     DATOS: { "listas": [ { "id": "AAAA-MM-DD-lista-slug", "lista": {…} } ], "mensaje": "…" }
+ *                 → listas/<id>.json (carrusel guardable, experimento IG2; formato en pipeline/lista.ts). Un id que ya
+ *                   existe es un error. Después el workflow valida con pipeline/lista.ts y lanza producir-lista.yml.
+ *
  * Escribe en GITHUB_OUTPUT: archivos=<guiones escritos, separados por espacio> y mensaje=<mensaje del commit>.
  */
 import { readFile, writeFile, mkdir, appendFile } from "node:fs/promises";
@@ -57,6 +61,22 @@ if (TIPO === "revision") {
   }
   await salida("archivos", "");
   await salida("mensaje", `Aprendizaje diario ${fecha} [skip ci]`);
+} else if (TIPO === "lista") {
+  const listas = datos?.listas || [];
+  if (!listas.length || listas.length > 7) throw new Error("lista: entre 1 y 7 listas por llamada");
+  await mkdir("listas", { recursive: true });
+  const escritos = [];
+  for (const { id, lista } of listas) {
+    if (!/^\d{4}-\d{2}-\d{2}-lista-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id || "")) throw new Error(`lista: id inválido (${id}); usa AAAA-MM-DD-lista-slug`);
+    if (!lista || typeof lista !== "object" || lista.id !== id) throw new Error(`lista ${id}: falta la lista o su id no coincide`);
+    const ruta = `listas/${id}.json`;
+    if (existsSync(ruta)) throw new Error(`lista ${id}: ya existe`);
+    await writeFile(ruta, JSON.stringify(lista, null, 2) + "\n");
+    console.log(`GUARDADO ${ruta}`);
+    escritos.push(ruta);
+  }
+  await salida("archivos", escritos.join(" "));
+  await salida("mensaje", datos?.mensaje || `Listas ${escritos.map((r) => r.slice(7, 17)).join(", ")}`);
 } else if (TIPO === "pedidos") {
   const nuevos = Array.isArray(datos) ? datos : datos?.pedidos || [];
   if (!nuevos.length || nuevos.length > 50) throw new Error("pedidos: entre 1 y 50 por llamada");

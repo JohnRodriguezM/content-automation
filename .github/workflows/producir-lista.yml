@@ -1,0 +1,49 @@
+name: Producir listas (carrusel guardable)
+
+# Experimento IG2 (estrategia.md): cada lista nueva en listas/ se valida, se renderiza como carrusel 1080×1350 y se sube
+# a JOHN/<fecha>/ en Drive. El publicador de Instagram y Facebook la usa en la franja de carrusel de las 13:30.
+on:
+  push:
+    branches: [main]
+    paths: ["listas/*.json"]
+  workflow_dispatch:
+    inputs:
+      listas:
+        description: "Listas separadas por espacio (ej. listas/2026-12-20-lista-marcas-no-colombianas.json). Vacío = las del último commit"
+        required: false
+
+jobs:
+  producir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - name: Listas a producir
+        id: lista
+        run: |
+          if [ -n "${{ inputs.listas }}" ]; then l="${{ inputs.listas }}"; else l=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'listas/*.json' | tr '\n' ' '); fi
+          echo "listas=$l" >> "$GITHUB_OUTPUT"
+          echo "Listas: $l"
+      - name: Instalar rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Validar, renderizar y subir
+        if: steps.lista.outputs.listas != ''
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          RCLONE_CONFIG_DRIVE_TYPE: drive
+          RCLONE_CONFIG_DRIVE_SCOPE: drive
+          RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+          RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+        run: |
+          for f in ${{ steps.lista.outputs.listas }}; do
+            id=$(basename "$f" .json)
+            npx tsx pipeline/lista.ts "$f"
+            npx tsx pipeline/carrusel.ts "$f"
+            rclone copy out/ "drive:JOHN/${id:0:10}/" --include "$id-john-carrusel-*.jpg" --include "$id-john.descripcion.txt" -v 2>&1 | grep -E "Copied|ERROR" || true
+            echo "LISTA $id"
+          done
