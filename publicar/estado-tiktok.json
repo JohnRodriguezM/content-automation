@@ -360,6 +360,22 @@
         "estado": "published",
         "url": "https://www.tiktok.com/@johnjrodriguez_/video/7718394001661119765",
         "en": "2026-12-12T11:50:38.643Z"
+      },
+      "carrusel:2026-12-12-speed-max-postobon": {
+        "postId": "6b1d51489a43c90959b8621d",
+        "franja": "carrusel 12:00",
+        "cuando": "2026-12-12T12:00",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-12T13:50:38.213Z"
+      },
+      "2026-12-12-qbano-cali": {
+        "postId": "6b1d51729a43c90959b86321",
+        "franja": "10:30",
+        "cuando": "2026-12-12T10:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-12T13:50:38.213Z"
       }
     },
     "youtube": {
@@ -747,6 +763,14 @@
         "url": "",
         "en": "2026-12-12T11:50:38.643Z",
         "error": "YouTube upload session initialization failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+      },
+      "2026-12-12-qbano-cali": {
+        "postId": "6b1d51739a43c90959b86327",
+        "franja": "10:30",
+        "cuando": "2026-12-12T10:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-12T13:50:38.213Z"
       }
     }
   },
