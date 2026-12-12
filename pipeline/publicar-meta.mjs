@@ -48,6 +48,7 @@ const ARCHIVO = "ig-john/1-marcas-colombia";
 const TMP = "tmp-publicar";
 const INICIO = new Date("2026-12-02T13:00:00-05:00"); // las franjas anteriores no se publican
 const MAX_INTENTOS = 3;
+const ATRASO_MAX = 40; // minutos: una franja con más atraso que esto se publica en la misma corrida (ponerse al día)
 const FRANJAS = [
   { hora: "07:30", corto: "07:30", hasta: "2026-12-12" },
   // Experimento IG1 (estrategia por red, 11-dic): desde el 13-dic la franja de 07:30 de Instagram y Facebook sale del
@@ -586,13 +587,31 @@ async function publicar() {
     return;
   }
 
+  // Una franja por corrida, más ponerse al día: si después de publicar todavía queda otra franja con más de
+  // ATRASO_MAX minutos de atraso (corrida que no llegó, carrusel que tardó), se publica en la misma corrida
+  // (hasta 2 más). El 11-dic el atraso se arrastró todo el día (reels de las 21:30 a las 00:14 y de las 22:30 a las 7:33).
+  if (!(await publicarSiguienteVideo(e))) {
+    if (await publicarCarruselProgramado(e)) return;
+    return log("Nada vencido por ahora.");
+  }
+  for (let extra = 0; extra < 2; extra++) {
+    const [g] = vencidas(e);
+    if (!g || Date.now() - g.t < ATRASO_MAX * 60e3) break;
+    log(`  ponerse al día: ${g.clave} lleva ${Math.round((Date.now() - g.t) / 60e3)} min de atraso`);
+    await publicarSiguienteVideo(e);
+  }
+  // Y en la misma corrida, el carrusel vencido (si hay).
+  await publicarCarruselProgramado(e);
+}
+
+/**
+ * Publica el video de la franja vencida más antigua. Devuelve false si no hay ninguna vencida.
+ */
+async function publicarSiguienteVideo(e) {
   let f, reg;
   for (;;) {
     [f] = vencidas(e);
-    if (!f) {
-      if (await publicarCarruselProgramado(e)) return;
-      return log("Nada vencido por ahora.");
-    }
+    if (!f) return false;
     reg = (e.franjas[f.clave] ||= {});
     if (!reg.item) {
       const u = usados(e);
@@ -613,7 +632,7 @@ async function publicar() {
   if (reg.item === "vacio") {
     for (const red of REDES) reg[red] = { omitido: "no quedan videos en el archivo" };
     log(`${f.clave}: sin video (se acabó el archivo; desde ahora 3 al día)`);
-    return guardarEstado(e);
+    { await guardarEstado(e); return true; }
   }
   log(`${f.clave} → ${reg.item}`);
   let v;
@@ -624,28 +643,27 @@ async function publicar() {
     if (reg.item.startsWith("corto:") && f.soloCorto) {
       for (const red of REDES) if (!terminada(reg[red])) reg[red] = { intentos: (reg[red]?.intentos || 0) + 1, error: err.message };
       log(`  ${err.message}; se reintenta en la próxima corrida`);
-      return guardarEstado(e);
+      { await guardarEstado(e); return true; }
     }
     if (reg.item.startsWith("corto:")) {
       const alt = siguienteArchivo(e);
       log(`  ${err.message}; uso ${alt || "nada"} del archivo`);
       reg.nota = `${reg.item} no estaba en Drive`;
       reg.item = alt || "vacio";
-      if (!alt) { for (const red of REDES) reg[red] = { omitido: "sin video" }; return guardarEstado(e); }
+      if (!alt) { for (const red of REDES) reg[red] = { omitido: "sin video" }; { await guardarEstado(e); return true; } }
     }
     try { v ||= await preparar(reg.item); }
     catch (err2) {
       for (const red of REDES) if (!terminada(reg[red])) reg[red] = { intentos: (reg[red]?.intentos || 0) + 1, error: err2.message };
       log(`  ✘ ${err2.message}`);
       await resumen(`- ✘ ${f.clave} ${reg.item}: ${err2.message}`);
-      return guardarEstado(e);
+      { await guardarEstado(e); return true; }
     }
   }
   log(`  ${v.nombre}, ${v.duracion.toFixed(1)} s`);
   await publicarEn(reg, v, false);
   await guardarEstado(e);
-  // Y en la misma corrida, el carrusel vencido (si hay): las corridas son una por franja y siempre traen un video.
-  await publicarCarruselProgramado(e);
+  return true;
 }
 
 const paso = process.argv[2];
