@@ -1,0 +1,258 @@
+{
+  "id": "2026-12-15-exito-uruguay",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Dónde gana más el [[Éxito]]?",
+    "dato": "No es en Colombia",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Grupo Éxito facturó cerca de $22 billones en 2025; Colombia aporta el 77 % y Uruguay y Argentina el 23 %; Uruguay vendió $4,2 billones con margen Ebitda de 12,5 %, 'la operación más estable y rentable' del grupo (Portafolio); allí maneja Disco, Devoto y Géant; en Argentina, Libertad (Córdoba)",
+  "pregunta_principal": "¿El Éxito debería abrir en más países?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La operación más rentable del Éxito no está en Colombia. ¿Adivinas dónde?",
+      "imagenes": [
+        {
+          "busqueda": "Éxito Tunal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Supermercado Éxito",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más rentable"
+      ],
+      "titulo": "Su joya está [[afuera]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, Grupo Éxito facturó cerca de 22 billones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Éxito Tunal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tienda Éxito Country Bogotá sep 2018 - 1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "22 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$22 bill.",
+          "etiqueta": "ingresos de Grupo Éxito en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Colombia aporta el 77 %. El resto viene de afuera.",
+      "imagenes": [
+        {
+          "busqueda": "Supermercado Éxito",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Almacenes Éxito",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "77 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "77 %",
+          "etiqueta": "de los ingresos sale de Colombia",
+          "progreso": 0.77
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En Argentina tiene Libertad, fuerte en Córdoba.",
+      "imagenes": [
+        {
+          "busqueda": "Almacenes Éxito",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Libertad"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Argentina · Libertad"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "¿Y la joya?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero la joya es otro país: 4,2 billones en ventas.",
+      "imagenes": [
+        {
+          "busqueda": "Supermercado Éxito",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4,2 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$4,2 bill.",
+          "etiqueta": "ventas en ese país (2025)",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y un margen Ebitda de 12,5 %, el más rentable del grupo.",
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12,5 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12,5 %",
+          "etiqueta": "margen Ebitda, el mejor del grupo",
+          "progreso": 0.125
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es Uruguay, donde el Éxito maneja los supermercados Disco, Devoto y Géant.",
+      "imagenes": [
+        {
+          "busqueda": "Rambla de Montevideo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Avenida 18 de Julio Montevideo, Uruguay 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Uruguay",
+        "Disco, Devoto y Géant"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "medellin",
+          "hasta": "montevideo",
+          "etiqueta": "Disco, Devoto, Géant"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿El Éxito debería abrir en más países?",
+      "imagenes": [
+        {
+          "busqueda": "Montevideo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Dónde gana más el Éxito? En 2025, Grupo Éxito tuvo ingresos de cerca de $22 billones: Colombia aportó el 77 % y Uruguay y Argentina, el 23 %, según Portafolio (25 feb. 2026). En Uruguay, el grupo tuvo ingresos netos de $4,2 billones y un margen Ebitda de 12,5 %, y Portafolio la describe como su operación más estable y rentable. En el tercer trimestre de 2025, Uruguay ya representaba el 18,6 % de los ingresos consolidados (Valora Analitik, 13 nov. 2025).\n\nEn Uruguay, Grupo Éxito opera los supermercados Devoto, Disco y Géant; en Argentina, Libertad, uno de los principales de la región de Córdoba (Grupo Éxito, negocios y marcas).\n\nFuentes: Portafolio (25 feb. 2026), Valora Analitik (13 nov. 2025), Grupo Éxito.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#GrupoExito",
+    "#Uruguay",
+    "#Supermercados",
+    "#Latinoamerica"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Grupo Éxito: ingresos de cerca de $22 billones en 2025; Colombia 77 %, Uruguay y Argentina 23 %; Uruguay $4,2 billones, margen Ebitda 12,5 %, la operación más estable y rentable",
+      "url": "https://www.portafolio.co/negocios/comercio/grupo-exito-alcanzo-ingresos-por-22-billones-en-2025-y-multiplico-por-10-su-utilidad-neta-488992"
+    },
+    {
+      "afirmacion": "Uruguay representó el 18,6 % de los ingresos consolidados del Grupo Éxito (3T-2025)",
+      "url": "https://www.valoraanalitik.com/grupo-exito-cuanto-representa-colombia/"
+    },
+    {
+      "afirmacion": "Marcas del Grupo Éxito en Uruguay: Devoto, Disco y Géant; en Argentina: Libertad (región de Córdoba)",
+      "url": "https://www.grupoexito.com.co/en/business-brands"
+    }
+  ],
+  "respuesta": [
+    "Uruguay"
+  ]
+}

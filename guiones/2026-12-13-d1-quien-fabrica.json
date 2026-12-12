@@ -1,0 +1,270 @@
+{
+  "id": "2026-12-13-d1-quien-fabrica",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién fabrica la marca [[D1]]?",
+    "dato": "8 de cada 10 ventas",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Cerca del 80 % de las ventas de D1 son de sus cerca de 90 marcas propias (La República, oct. 2025; Food Retail, oct. 2026); 2.871 tiendas; nueve de cada diez compras de D1 son a proveedores colombianos (Food Retail); King lo hacen Mundial SAS (Guarne), BNS (Cajicá), BBCC (Palmira) y Química Orión (Guarne); Horneaditos, Perman; la soda, Embotelladora Capri (El Colombiano, 2024)",
+  "pregunta_principal": "¿Tú compras marca D1 o la de siempre?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ocho de cada diez ventas del D1 son marca propia. ¿Sabes quién la fabrica?",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Interior de una Tienda D1 en Ábrego",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ocho de cada diez"
+      ],
+      "titulo": "80 % [[marca propia]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según La República, D1 tiene cerca de noventa marcas propias.",
+      "imagenes": [
+        {
+          "busqueda": "Interior de una Tienda D1 en Ábrego",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "noventa marcas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~90",
+          "etiqueta": "marcas propias de D1",
+          "icono": "documentos"
+        }
+      ],
+      "segun": "según La República"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y ya pasa de 2.800 tiendas en el país.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas d1 Cll 80 Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas D1 Bog may 2018 - 2",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.800 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2.871",
+          "etiqueta": "tiendas D1 (oct. 2026)",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero detrás de cada marca hay otra empresa.",
+      "imagenes": [
+        {
+          "busqueda": "food factory",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "factory machinery",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otra empresa"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La marca es D1. La [[fábrica]], no.",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El limpiador King sale de fábricas en Guarne, Cajicá y Palmira.",
+      "imagenes": [
+        {
+          "busqueda": "factory automation",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "King"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Guarne · Mundial y Química Orión"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Cajicá · BNS"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Palmira · B.B.C.C."
+            }
+          ]
+        }
+      ],
+      "segun": "según El Colombiano"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Los Horneaditos los hace Perman. Y la soda, Embotelladora Capri.",
+      "imagenes": [
+        {
+          "busqueda": "food factory",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Interior de una Tienda D1 en Ábrego",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Perman",
+        "Capri"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Horneaditos → Perman"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Soda → Embotelladora Capri"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Según su CEO, nueve de cada diez compras de D1 son a proveedores colombianos.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "nueve de cada diez",
+        "colombianos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "9 de 10",
+          "etiqueta": "compras a proveedores colombianos",
+          "progreso": 0.9
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras marca D1 o la de siempre?",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas d1 Cll 80 Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién fabrica los productos marca D1? Cerca del 80 % de las ventas de D1 sale de sus marcas propias, unas 90, según su vicepresidenta comercial, Eliana Posada, en La República (6 oct. 2025). Food Retail (21 oct. 2026) reportó que la cadena tiene 2.871 tiendas y unas 1.100 referencias, y que nueve de cada diez compras de la empresa se hacen a proveedores colombianos.\n\nEl Colombiano (29 mar. 2024) rastreó quién está detrás de varias marcas de D1: el aseo King lo fabrican Mundial SAS y Química Orión (Guarne, Antioquia), BNS SA (Cajicá, Cundinamarca) y B.B.C.C. SAS (Palmira, Valle); los Horneaditos, Industrias Alimenticias Perman; la soda, Embotelladora Capri.\n\nFuentes: La República (6 oct. 2025), Food Retail (21 oct. 2026), El Colombiano (29 mar. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#D1",
+    "#MarcaPropia",
+    "#Supermercados",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Más de 80 % de las ventas de D1 vienen de marcas propias; cerca de 90 marcas",
+      "url": "https://www.larepublica.co/empresas/el-hard-discount-reina-en-marcas-propias-4241004"
+    },
+    {
+      "afirmacion": "D1: 2.871 tiendas, ~1.100 referencias, cerca del 80 % de ventas en marca propia, nueve de cada diez compras a proveedores colombianos (CEO Christian Bäbler)",
+      "url": "https://www.foodretail.es/retailers/christian-babler-ceo-de-d1-el-hard-discount-nos-ensena-a-hacer-menos-y-mejor.html"
+    },
+    {
+      "afirmacion": "King: Mundial SAS (Guarne), BNS SA (Cajicá), B.B.C.C SAS (Palmira), Química Orión (Guarne); Horneaditos: Perman; soda: Embotelladora Capri",
+      "url": "https://www.elcolombiano.com/negocios/conozca-las-empresas-detras-de-los-productos-de-d1-AF24125588"
+    }
+  ],
+  "respuesta": [
+    "colombianos"
+  ]
+}

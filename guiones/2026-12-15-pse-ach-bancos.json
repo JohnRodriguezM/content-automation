@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-15-pse-ach-bancos",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[PSE]]?",
+    "dato": "90 millones de pagos en un mes",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "PSE, el botón de pagos en línea, procesó más de 90 millones de transacciones en julio de 2026, su mejor mes en 20 años; más de 35.000 empresas integradas; lo opera ACH Colombia, cuyos accionistas principales son Grupo Aval, Bancolombia y Davivienda",
+  "pregunta_principal": "¿Tú pagas por PSE o por Bre-B?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En julio, PSE procesó más de 90 millones de pagos. ¿Sabes de quién es?",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "smartphone payment",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "90 millones"
+      ],
+      "titulo": "[[90 millones]] en un mes"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fue su mejor mes en veinte años de historia.",
+      "imagenes": [
+        {
+          "busqueda": "smartphone payment",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mejor mes"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+90 M",
+          "etiqueta": "pagos por PSE en julio de 2026",
+          "icono": "celular"
+        }
+      ],
+      "segun": "según Valora Analitik"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según La República, ya lo usan más de 35.000 empresas.",
+      "imagenes": [
+        {
+          "busqueda": "smartphone banking app",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "card payment terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "35.000 empresas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "35.000",
+          "etiqueta": "empresas conectadas a PSE",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El botón lo maneja una empresa llamada ACH Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ACH Colombia"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "PSE es de [[ACH Colombia]]",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero ACH tampoco tiene un solo dueño.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un solo dueño"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Y de quién es [[ACH]]?",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Sus socios principales compiten entre sí todos los días.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "smartphone banking app",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "compiten"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Socio 1"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Socio 2"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Socio 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Según Forbes, son Grupo Aval, Bancolombia y Davivienda: tres gigantes de la banca.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Aval",
+        "Bancolombia",
+        "Davivienda"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Grupo Aval"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Bancolombia"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Davivienda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú pagas por PSE o ya por Bre-B?",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de PSE? En julio de 2026, PSE tuvo el mejor mes de sus 20 años de operación, con más de 90 millones de transacciones, según Valora Analitik (14 sep. 2026) y El Colombiano (16 sep. 2026). La República (4 ago. 2026) reportó más de 35.000 empresas integradas a su ecosistema de pagos.\n\nEl botón es de ACH Colombia, la empresa que opera las transferencias electrónicas interbancarias y plataformas como PSE y Transfiya. Según Forbes (8 abr. 2025), sus accionistas principales son Grupo Aval, Bancolombia y Davivienda.\n\nFuentes: Valora Analitik (14 sep. 2026), El Colombiano (16 sep. 2026), La República (4 ago. 2026), Forbes Colombia (8 abr. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#PSE",
+    "#PagosDigitales",
+    "#Bancos",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "PSE registró en julio su mejor mes en sus 20 años, con más de 90 millones de operaciones",
+      "url": "https://www.valoraanalitik.com/pse-record-transacciones-renovacion/"
+    },
+    {
+      "afirmacion": "Julio de 2026, mejor mes de la historia de PSE con más de 90 millones de transacciones; ACH Colombia es la dueña del botón",
+      "url": "https://www.elcolombiano.com/negocios/boton-pse-ach-colombia-pagos-digitales-bre-b-transacciones-FA41140775"
+    },
+    {
+      "afirmacion": "PSE: 35.000 empresas integradas",
+      "url": "https://www.larepublica.co/finanzas/pse-registro-487-millones-de-transacciones-en-el-primer-semestre-un-repunte-de-12-4450268"
+    },
+    {
+      "afirmacion": "ACH Colombia opera PSE y Transfiya; sus accionistas principales son Grupo Aval, Bancolombia y Davivienda",
+      "url": "https://forbes.co/2025/04/08/negocios/bancos-colombianos-abandonan-la-fusion-de-ach-redeban-y-credibanco"
+    }
+  ],
+  "respuesta": [
+    "Aval",
+    "Bancolombia",
+    "Davivienda"
+  ]
+}

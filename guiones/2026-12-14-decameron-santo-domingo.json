@@ -1,0 +1,269 @@
+{
+  "id": "2026-12-14-decameron-santo-domingo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Decameron]]?",
+    "dato": "Lo fundó un argentino",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Decameron, cadena de hoteles todo incluido nacida en 1987 (Santa Marta), fundada por el argentino Lucio García; en mayo de 2014 la compraron el Grupo Terranum (división hotelera del Grupo Santo Domingo) y Equity International por cerca de US$500 millones; hoy 28 hoteles en 7 países y cerca de 4,2 millones de pasajeros noche al año; los Santo Domingo, dueños mayoritarios de D1",
+  "pregunta_principal": "¿Tú eres de todo incluido o de hotel normal?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Decameron nació en Santa Marta y la fundó un argentino. Pero hoy tiene otros dueños. ¿Sabes quiénes?",
+      "imagenes": [
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Hotel Hallway",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un argentino"
+      ],
+      "titulo": "Fundada en [[1987]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lucio García la creó en 1987.",
+      "imagenes": [
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Hotel Hallway",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1987"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1987",
+          "etiqueta": "nace Decameron, en Santa Marta",
+          "icono": "reloj"
+        }
+      ],
+      "segun": "según El Universal"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy tiene 28 hoteles en siete países.",
+      "imagenes": [
+        {
+          "busqueda": "Hotel Hallway",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "hotel room television",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "28 hoteles"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "28",
+          "etiqueta": "hoteles en 7 países",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y vende cerca de 4,2 millones de noches de hotel al año.",
+      "imagenes": [
+        {
+          "busqueda": "hotel room television",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4,2 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "4,2 M",
+          "etiqueta": "noches de huésped al año",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 2014 la vendieron por unos 500 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "money dollar bills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Hotel Hallway",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "500 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$500 M",
+          "etiqueta": "la venta de Decameron (2014)",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según Portafolio",
+      "fecha": "MAYO 2014"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La compraron Terranum y el fondo gringo Equity International.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Terranum"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Grupo Terranum"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Equity International (EE. UU.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Terranum era la división hotelera del Grupo Santo Domingo, que hoy controla D1.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Santo Domingo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Del todo incluido al [[D1]]: la misma familia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de todo incluido o de hotel normal?",
+      "imagenes": [
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Decameron? La cadena de hoteles todo incluido fue creada en 1987 por el argentino Lucio García, según El Universal (10 may. 2014), y nació en Santa Marta, según Hosteltur (abr. 2014).\n\nEn mayo de 2014, el Grupo Terranum y el fondo estadounidense Equity International cerraron la compra conjunta de Decameron, con 27 hoteles en 7 países (El Universal). Hosteltur, con datos de Portafolio, informó que la operación fue de cerca de US$500 millones y que Terranum es la división hotelera del Grupo Santo Domingo. Las2orillas (14 ago. 2026) señala que los Santo Domingo son dueños de la cadena. Según su informe de sostenibilidad 2024, Decameron tiene 28 hoteles en siete países y atiende cerca de 4,2 millones de pasajeros noche al año. Valorem, la empresa de los Santo Domingo, tiene el 60,25 % de D1 (Portafolio).\n\nFuentes: El Universal (10 may. 2014), Hosteltur (abr. 2014), Decameron, Informe de Sostenibilidad 2024, Las2orillas (14 ago. 2026), Portafolio.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Decameron",
+    "#Hoteles",
+    "#Vacaciones",
+    "#SantoDomingo"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Terranum y Equity International cerraron la compra de Decameron (mayo 2014); Decameron creada en 1987 por el argentino Lucio García; 27 hoteles en 7 países",
+      "url": "https://www.eluniversal.com.co/economica/2014/05/10/hoteles-decameron-cambia-de-dueno/"
+    },
+    {
+      "afirmacion": "Grupo Santo Domingo paga cerca de US$500 millones por Decameron; Terranum es la división hotelera del Grupo Santo Domingo; Decameron nació en Santa Marta",
+      "url": "https://www.hosteltur.com/lat/128820_grupo-santo-domingo-paga-us-500-millones-hoteles-decameron.html"
+    },
+    {
+      "afirmacion": "Decameron: 28 hoteles en 7 países; cerca de 4,2 millones de pasajeros noche por año",
+      "url": "https://www.decameron.com/uploads/files/cms_apps/pdf/inform2024/Informe_Sostenibilidad_2024.pdf"
+    },
+    {
+      "afirmacion": "Los Santo Domingo son dueños de la cadena vacacional Decameron (ago. 2026)",
+      "url": "https://www.las2orillas.co/?p=1011626"
+    },
+    {
+      "afirmacion": "Valorem (Santo Domingo) tiene el 60,25 % de D1",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-el-dueno-de-tiendas-d1-y-como-obtuvo-la-empresa-en-colombia-633834"
+    }
+  ],
+  "respuesta": [
+    "Santo Domingo"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de los hoteles Decameron? Lo fundó un argentino"
+  }
+}

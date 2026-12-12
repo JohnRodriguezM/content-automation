@@ -1,0 +1,261 @@
+{
+  "id": "2026-12-15-jabon-rey-dersa",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño del [[Jabón Rey]]?",
+    "dato": "El apellido de un trabajador",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "El Jabón Rey lleva el apellido de Otoniel Rey, cundinamarqués que trabajó en la fábrica Jabonerías Unidas en Bogotá (años 40); la SIC lo reconoció como marca notoria y negó registrar un detergente parecido; lo fabrica y es titular de la marca Dersa (Detergentes Ltda.), fundada por Moris Gutt, dueño de aquella fábrica",
+  "pregunta_principal": "¿Tú usas Jabón Rey o Azul K?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El Jabón Rey lleva el apellido de un trabajador de fábrica. Pero la marca es de otros. ¿Sabes de quién?",
+      "imagenes": [
+        {
+          "busqueda": "laundry clothesline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Rey"
+      ],
+      "titulo": "Un apellido [[azul]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Otoniel Rey llegó joven a Bogotá.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Otoniel Rey"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá · años 40"
+            }
+          ]
+        }
+      ],
+      "segun": "según El Tiempo"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Consiguió trabajo en una fábrica: Jabonerías Unidas.",
+      "imagenes": [
+        {
+          "busqueda": "factory machinery",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "abandoned factory interior",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Jabonerías Unidas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un empleado de [[Jabonerías Unidas]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ahí nació el jabón azul con su apellido.",
+      "imagenes": [
+        {
+          "busqueda": "laundry clothesline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "factory machinery",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "su apellido"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "bombilla",
+              "texto": "Jabón en barra azul"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Marca: Rey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Hoy es tan famoso que la SIC lo declaró marca notoria.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "laundry clothesline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "marca notoria"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "Notoria",
+          "etiqueta": "así lo reconoció la SIC",
+          "icono": "documentos"
+        }
+      ],
+      "segun": "según Asuntos Legales"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y negó registrar un detergente parecido.",
+      "imagenes": [
+        {
+          "busqueda": "factory automation",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "laundry clothesline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "negó"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Copiarlo [[no se puede]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Lo fabrica Dersa, la empresa que fundó Moris Gutt, el dueño de aquella fábrica.",
+      "imagenes": [
+        {
+          "busqueda": "factory machinery",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Dersa",
+        "Moris Gutt"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "Dersa",
+          "etiqueta": "titular de la marca Rey",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el banco de Bancolombia en otro país.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño del Jabón Rey? La marca lleva el apellido de Otoniel Rey, un cundinamarqués que llegó joven a Bogotá y trabajó en la fábrica Jabonerías Unidas, propiedad del empresario Moris Gutt, dueño y fundador de Dersa, según El Tiempo (26 may. 2023). Las2orillas (21 feb. 2026) cuenta que la marca nació en Bogotá en los años 40.\n\nEl titular de la marca es Dersa (Detergentes Ltda.), que produce detergentes en polvo desde 1966. La Superintendencia de Industria y Comercio reconoció a Rey como marca notoria para jabones en barra y en 2017 negó el registro de un detergente con un nombre parecido por riesgo de confusión (Asuntos Legales, 17 ene. 2018). Dersa sigue fabricando el Jabón Rey (El Tiempo).\n\nFuentes: El Tiempo (26 may. 2023), Asuntos Legales (17 ene. 2018), Las2orillas (21 feb. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#JabonRey",
+    "#Aseo",
+    "#MarcasColombianas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Otoniel Rey, nacido en Cundinamarca, trabajó en Jabonerías Unidas en Bogotá, propiedad de Moris Gutt, dueño y fundador de Dersa; Dersa continúa fabricando el jabón Rey",
+      "url": "https://www.eltiempo.com/cultura/gente/jabon-rey-la-historia-del-creador-del-iconico-producto-de-aseo-y-sus-multiples-usos-772121"
+    },
+    {
+      "afirmacion": "Dersa (Detergentes Ltda.) es titular de la marca; la SIC reconoció el signo Rey como notorio y negó el registro de Solary JR Ultra Rey (resolución de dic. 2017)",
+      "url": "https://www.asuntoslegales.com.co/pleitos/la-superindustria-reconocio-la-notoriedad-del-jabon-rey-2589325"
+    },
+    {
+      "afirmacion": "Jabón Rey nació en Bogotá en los años 40, fundado por Otoniel Rey, de Fusagasugá, que trabajaba en la Fábrica de Jabones Unidas",
+      "url": "https://www.las2orillas.co/?p=992283"
+    }
+  ],
+  "respuesta": [
+    "Dersa"
+  ],
+  "promesa": "el banco de Bancolombia en otro país"
+}

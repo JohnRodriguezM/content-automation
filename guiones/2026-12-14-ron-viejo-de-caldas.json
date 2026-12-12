@@ -1,0 +1,264 @@
+{
+  "id": "2026-12-14-ron-viejo-de-caldas",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño del [[Ron Viejo de Caldas]]?",
+    "dato": "85 de cada 100 botellas de ron",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Ron Viejo de Caldas: de cada 100 botellas de ron vendidas en Colombia, 85 son Viejo de Caldas (La Patria, feb. 2026); la fórmula es de 1928 (Ramón Badía, cubano); lo hace la Industria Licorera de Caldas (Manizales), que vendió unos 51,5 millones de botellas en 2025 y ganó $85.132 millones (+30 %); es una empresa industrial y comercial del departamento de Caldas, 100 % pública; el 60 % de los excedentes se queda en el departamento",
+  "pregunta_principal": "¿Tú eres de ron o de aguardiente?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] De cada 100 rones vendidos en Colombia, 85 son Viejo de Caldas. ¿De quién es?",
+      "imagenes": [
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "85"
+      ],
+      "titulo": "85 de [[100]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su fórmula es de 1928, de un cubano: Ramón Badía.",
+      "imagenes": [
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Manizales de noche",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1928"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1928",
+          "etiqueta": "nace la fórmula del Ron Viejo",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo hace la Industria Licorera de Caldas, en Manizales.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Manizales de noche",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Manizales"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "manizales",
+              "etiqueta": "Manizales · Licorera de Caldas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2025 vendió unos 51,5 millones de botellas de licor.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales de noche",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "51,5 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "51,5 M",
+          "etiqueta": "botellas vendidas en 2025",
+          "icono": "grafica_baja"
+        }
+      ],
+      "segun": "según La Patria"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y ganó 85.132 millones, un 30 % más.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "85.132 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$85.132 M",
+          "etiqueta": "utilidad neta 2025 (+30 %)",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero esa plata no se la lleva ningún empresario privado.",
+      "imagenes": [
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ningún empresario"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sin dueño [[privado]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es 100 % pública: es del departamento de Caldas.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales de noche",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 %",
+        "departamento de Caldas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100 %",
+          "etiqueta": "pública, del departamento de Caldas",
+          "progreso": 1
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres más de ron o de aguardiente?",
+      "imagenes": [
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño del Ron Viejo de Caldas? Según La Patria (18 feb. 2026), de cada 100 botellas de ron vendidas en el mercado nacional, 85 son Viejo de Caldas. Su fórmula es de 1928 y la creó Ramón Badía, cubano de origen catalán (Wikipedia, Industria Licorera de Caldas).\n\nLo produce la Industria Licorera de Caldas (ILC), en Manizales, que en 2025 vendió unos 51,5 millones de botellas de todos sus licores y tuvo utilidades netas de $85.132 millones, 30 % más que en 2024 (La Patria). Portafolio (22 dic. 2025) reportó que la empresa pasó los 50 millones de unidades, su récord en más de 120 años.\n\nLa ILC es una empresa industrial y comercial del departamento de Caldas. Su exgerente le dijo a Semana (21 oct. 2022) que es \"ciento por ciento pública\" y que el 60 % de los excedentes se queda en el departamento, con buena parte para salud y educación.\n\nFuentes: La Patria (18 feb. 2026), Portafolio (22 dic. 2025), Semana (21 oct. 2022), Wikipedia, Valora Analitik (18 jul. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#RonViejoDeCaldas",
+    "#Ron",
+    "#Caldas",
+    "#Licores"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "De 100 botellas de ron vendidas en el mercado nacional, 85 son Viejo de Caldas; ILC vendió unos 51,5 millones de botellas en 2025; utilidad neta $85.132 millones, 30 % más que 2024",
+      "url": "https://www.lapatria.com/economia/ilc-batio-record-en-produccion-ventas-y-ganancias-de-100-botellas-vendidas-de-ron-85-son"
+    },
+    {
+      "afirmacion": "La ILC pasó de 50 millones de unidades en 2025, récord en más de 120 años",
+      "url": "https://www.portafolio.co/negocios/industrias/mas-de-50-millones-de-unidades-vendidas-este-ano-record-de-la-industria-licorera-de-caldas-en-mas-de-un-siglo-485112"
+    },
+    {
+      "afirmacion": "La ILC es empresa industrial y comercial del departamento de Caldas, con sede en Manizales; la fórmula del Ron Viejo (1928) fue creación del cubano Ramón Badía",
+      "url": "https://es.wikipedia.org/wiki/Industria_Licorera_de_Caldas"
+    },
+    {
+      "afirmacion": "La ILC es 'ciento por ciento pública'; el 60 % de los excedentes se queda en el departamento",
+      "url": "https://www.semana.com/mejor-colombia/articulo/somos-un-modelo-de-gestion-publica-eficiente-industria-licorera-de-caldas/202200/"
+    },
+    {
+      "afirmacion": "Ron Viejo de Caldas, participación de 73 % en Colombia; ventas del primer semestre de 2026 +56 %",
+      "url": "https://www.valoraanalitik.com/?p=597587"
+    }
+  ],
+  "respuesta": [
+    "departamento"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño del Ron Viejo de Caldas? Vende 85 de cada 100 rones en Colombia"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-13-mimos-nutresa",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Mimo's]]?",
+    "dato": "Nació en Medellín en 1971",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Mimo's (pedido en comentarios) nació en Medellín en 1971, idea de los hermanos Iván y Jairo Saldarriaga, con helado suave cubierto de chocolate; más de 200 puntos de venta, planta en Medellín; ingresos 2024 de $75.543 millones; en agosto de 2025 Nutresa acordó comprar el 100 % por $50.000 millones y en mayo de 2026 confirmó el control; Nutresa reúne el 51,9 % del mercado de helados (Euromonitor)",
+  "pregunta_principal": "¿Tú eres de Mimo's o de Crem Helado?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Me pidieron el dueño de Mimo's. Nació en Medellín en 1971. ¿Sabes de quién es hoy?",
+      "imagenes": [
+        {
+          "busqueda": "ice cream cones",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Mimo's",
+        "1971"
+      ],
+      "titulo": "Desde [[1971]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La idea fue de dos hermanos, Iván y Jairo Saldarriaga.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Valley of Medellín- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Saldarriaga"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "medellin",
+              "etiqueta": "Medellín · Mimo's, 1971"
+            }
+          ]
+        }
+      ],
+      "segun": "según El Colombiano"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su apuesta: helado suave con cobertura de chocolate.",
+      "imagenes": [
+        {
+          "busqueda": "ice cream cones",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "ice cream sundae",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "helado suave"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Helado suave + [[chocolate]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hoy tiene más de 200 heladerías y una planta en Medellín.",
+      "imagenes": [
+        {
+          "busqueda": "ice cream sundae",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "200 heladerías"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+200",
+          "etiqueta": "puntos de venta de Mimo's",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 2024 facturó más de 75.000 millones.",
+      "imagenes": [
+        {
+          "busqueda": "ice cream cones",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "75.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$75.543 M",
+          "etiqueta": "ingresos de Mimo's en 2024",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según La República"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En agosto de 2025 alguien acordó pagar 50.000 millones por ella.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "50.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$50.000 M",
+          "etiqueta": "precio acordado (ago. 2025)",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Fue Nutresa, de los Gilinski, que ya suma el 51,9 % de los helados.",
+      "imagenes": [
+        {
+          "busqueda": "Grupo Nutresa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Crem Helado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Nutresa",
+        "51,9 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "51,9 %",
+          "etiqueta": "del mercado de helados: Nutresa",
+          "progreso": 0.519
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Mimo's o de Crem Helado?",
+      "imagenes": [
+        {
+          "busqueda": "ice cream cones",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Mimo's? Nos lo preguntaron en los comentarios. Mimo's nació en Medellín en 1971 como negocio de la familia Saldarriaga, idea de los hermanos Iván y Jairo, con helado suave cubierto de chocolate, y se presenta como el primer helado suave de Colombia (El Colombiano, 9 dic. 2022).\n\nEn agosto de 2025, Grupo Nutresa anunció la compra del 100 % de P.C.A. Productora y Comercializadora de Alimentos, la empresa de Mimo's, por $50.000 millones. Mimo's tenía más de 200 puntos de venta, una planta en Medellín e ingresos de $75.543 millones en 2024 (La República, 9 ago. 2025). En mayo de 2026 Nutresa confirmó que ya tiene el 100 % (Valora Analitik, 15 may. 2026).\n\nCon Crem Helado (44,7 %) y Mimo's (5,5 %), Nutresa, controlada por el grupo Gilinski, reúne el 51,9 % del mercado de helados, según Euromonitor (La República, 5 dic. 2026).\n\nFuentes: El Colombiano (9 dic. 2022), La República (9 ago. 2025), Valora Analitik (15 may. 2026), La República (5 dic. 2026), El Colombiano (ago. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Mimos",
+    "#Helados",
+    "#Nutresa",
+    "#Medellin"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Mimo's nació en 1971 en Medellín; fundadores Iván y Jairo Saldarriaga; helado suave cubierto de chocolate; primer helado suave de Colombia",
+      "url": "https://www.elcolombiano.com/colombia/helados-mimos-historia-de-la-heledaria-del-helado-blando-que-nacio-en-medellin-EP19617355"
+    },
+    {
+      "afirmacion": "Nutresa compra el 100 % de P.C.A. (Mimo's) por $50.000 millones (ago. 2025); más de 200 puntos de venta; planta en Medellín; ingresos 2024 de $75.543 millones",
+      "url": "https://www.larepublica.co/empresas/nutresa-compra-mimos-por-50-000-millones-4199380"
+    },
+    {
+      "afirmacion": "Nutresa confirmó el control del 100 % de Mimo's (15 may. 2026)",
+      "url": "https://www.valoraanalitik.com/nutresa-confirma-control-del-100-de-la-marca-mimos/?amp"
+    },
+    {
+      "afirmacion": "Euromonitor: Crem Helado 44,7 %, Mimo's 5,5 %; Grupo Nutresa reúne 51,9 % del sector de helados",
+      "url": "https://www.larepublica.co/empresas/quien-es-quien-entre-las-marcas-que-lideran-el-negocio-de-helados-en-colombia-4541465"
+    },
+    {
+      "afirmacion": "Nutresa está controlada por el grupo Gilinski",
+      "url": "https://www.larepublica.co/finanzas/luego-de-800-dias-desde-su-primera-opa-grupo-gilinski-tendra-el-control-de-nutresa-3795055"
+    },
+    {
+      "afirmacion": "Grupo Nutresa, controlado por Jaime Gilinski, compra Mimo's; Crem Helado es de Meals de Colombia (Nutresa)",
+      "url": "https://www.elcolombiano.com/negocios/gilinski-compra-a-mimos-en-colombia-HL28540645"
+    }
+  ],
+  "respuesta": [
+    "Nutresa",
+    "Gilinski"
+  ]
+}

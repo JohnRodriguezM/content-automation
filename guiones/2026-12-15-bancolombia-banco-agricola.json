@@ -1,0 +1,262 @@
+{
+  "id": "2026-12-15-bancolombia-banco-agricola",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué banco tiene [[Bancolombia]] afuera?",
+    "dato": "El más grande de otro país",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Bancolombia (Grupo Cibest) es dueño de Banco Agrícola, el banco más grande de El Salvador: la compra se cerró en 2007 por unos US$900 millones; Banco Agrícola nació en 1955 y su cartera era el 29 % del crédito; es primero en activos, préstamos y depósitos; en junio de 2026 Cibest vendió Banistmo (Panamá) por US$1.428 millones a un grupo salvadoreño y conserva Banco Agrícola y BAM (Guatemala)",
+  "pregunta_principal": "¿Bancolombia debió quedarse con su banco de Panamá?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Bancolombia es dueño del banco más grande de otro país. ¿Sabes de cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Edificio Bancolombia - luces",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otro país"
+      ],
+      "titulo": "El banco [[#1]] de otro país"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La compra se cerró en 2007, por unos 900 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "money dollar bills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "900 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$900 M",
+          "etiqueta": "precio de la compra (2007)",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según Las2orillas"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tenía casi el 30 % del crédito de su país.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia - luces",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "money dollar bills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "29 %",
+          "etiqueta": "del crédito de su país al comprarlo",
+          "progreso": 0.29
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Bancolombia le dejó su nombre de siempre.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "su nombre"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Lo compró y [[no le cambió el nombre]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 2026 vendió su banco de Panamá por 1.428 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Panama City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "money dollar bills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Panamá",
+        "1.428 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$1.428 M",
+          "etiqueta": "venta de Banistmo (jun. 2026)",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según Bloomberg Línea"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero este no lo soltó. Y conserva BAM, en Guatemala.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia - entorno",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no lo soltó"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Panamá: vendido"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Guatemala: BAM"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "¿Y el más grande?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es Banco Agrícola, el primero de El Salvador en activos, préstamos y depósitos.",
+      "imagenes": [
+        {
+          "busqueda": "San Salvador historic center",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Centro Histórico de San Salvador",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "El Salvador",
+        "Banco Agrícola"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "medellin",
+          "hasta": "sansalvador",
+          "etiqueta": "Banco Agrícola · El Salvador"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Bancolombia debió quedarse con su banco de Panamá?",
+      "imagenes": [
+        {
+          "busqueda": "Panama City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Qué banco tiene Bancolombia fuera de Colombia? Banco Agrícola, el banco más grande de El Salvador. Según Las2orillas (21 oct. 2024), Bancolombia completó la compra en 2007 por cerca de US$900 millones; el banco, fundado en 1955, tenía el 29 % del crédito del mercado salvadoreño, conservó su nombre y hoy es primero en activos, préstamos, depósitos, ingresos y utilidades. La revista E&N (7 mar. 2018) lo ubicaba como el banco líder del país, con cerca del 30 % de los activos.\n\nEn junio de 2026, Grupo Cibest, el holding de Bancolombia, cerró la venta de Banistmo, su banco en Panamá, por US$1.428 millones a Inversiones Cuscatlán, un conglomerado salvadoreño. Cibest conserva Banco Agrícola en El Salvador, Banco Agromercantil (BAM) en Guatemala y Bancolombia en Puerto Rico y Panamá (Bloomberg Línea, 30 jun. 2026).\n\nFuentes: Las2orillas (21 oct. 2024), E&N (7 mar. 2018), Bloomberg Línea (30 jun. 2026), Diario El Mundo (24 mar. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Bancolombia",
+    "#BancoAgricola",
+    "#ElSalvador",
+    "#Bancos"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Bancolombia compró Banco Agrícola (fundado en 1955) en 2007 por cerca de US$900 millones; tenía el 29 % del crédito; conservó el nombre; primero en activos, préstamos, depósitos, ingresos y utilidades",
+      "url": "https://www.las2orillas.co/?p=904247"
+    },
+    {
+      "afirmacion": "Banco Agrícola es el banco líder de El Salvador, con cerca de 30 % de los activos; parte de Grupo Bancolombia desde 2006",
+      "url": "https://www.revistaeyn.com/finanzas/banco-agricola-afianzado-en-la-cima-LXEN1158416"
+    },
+    {
+      "afirmacion": "Grupo Cibest cerró la venta de Banistmo por US$1.428 millones a Inversiones Cuscatlán (salvadoreño); conserva Banco Agrícola y BAM de Guatemala",
+      "url": "https://www.bloomberglinea.com/latinoamerica/panama/grupo-cibest-cierra-venta-de-banistmo-que-cambiara-para-sus-clientes-con-el-nuevo-dueno/"
+    },
+    {
+      "afirmacion": "Grupo Cibest es casa matriz de Bancoagrícola",
+      "url": "https://diario.elmundo.sv/economia/grupo-cibest-cierra-2025-con-resultados-solidos-y-mas-de-101000-millones-en-activos"
+    }
+  ],
+  "respuesta": [
+    "El Salvador",
+    "Banco Agrícola"
+  ]
+}
