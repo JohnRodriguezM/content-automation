@@ -184,9 +184,9 @@ async function cortosDeHoy(e, ahora) {
     .sort((a, b) => a.t - b.t);
 }
 
-// Las 5 franjas fijas del día. Si a una le faltan menos de VENTANA horas y no tiene corto en el historial, se avisa una vez
-// ("⚠ sin video"), para que John sepa que ese día no salen 5. (12:30 puede ser la noticia, y su corto pasa a 14:30.)
-const FRANJAS = ["07:30", "10:30", "12:30", "16:30", "19:30"];
+// Las 7 franjas mínimas del día (John, 11-dic: mínimo 7 piezas por red). Si a una le faltan menos de VENTANA horas y no
+// tiene corto en el historial, se avisa una vez ("⚠ sin video"). (12:30 puede ser la noticia, y su corto pasa a 14:30.)
+const FRANJAS = ["07:30", "10:30", "12:30", "13:30", "16:30", "19:30", "21:00"];
 async function avisarHuecos(e, ahora) {
   const hoy = fechaBogota(ahora);
   if (hoy < INICIO) return;
