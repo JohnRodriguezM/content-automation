@@ -357,8 +357,8 @@
         "postId": "6b1d3514e0bfff5dfbef45aa",
         "franja": "07:30",
         "cuando": "2026-12-12T07:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7718394001661119765",
         "en": "2026-12-12T11:50:38.643Z"
       }
     },
@@ -743,9 +743,10 @@
         "postId": "6b1d3516897a51454acff6b5",
         "franja": "07:30",
         "cuando": "2026-12-12T07:30",
-        "estado": "scheduled",
+        "estado": "failed",
         "url": "",
-        "en": "2026-12-12T11:50:38.643Z"
+        "en": "2026-12-12T11:50:38.643Z",
+        "error": "YouTube upload session initialization failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
       }
     }
   },
