@@ -86,20 +86,10 @@
       ],
       "motion": [
         {
-          "tipo": "barras3d",
-          "titulo": "Ingresos 2025 (billones)",
-          "items": [
-            {
-              "texto": "D1",
-              "valor": 21.6,
-              "etiqueta": "21,6"
-            },
-            {
-              "texto": "Ara",
-              "valor": 16.4,
-              "etiqueta": "16,4"
-            }
-          ]
+          "tipo": "dato",
+          "valor": "16,4 bill.",
+          "etiqueta": "ingresos de Ara en 2025",
+          "icono": "dinero"
         }
       ]
     },
@@ -108,13 +98,13 @@
       "narracion": "Y Ara creció 18,4 % en un año.",
       "imagenes": [
         {
-          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "busqueda": "View of Lisbon and Tejo - 01",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "supermarket shelves",
+          "busqueda": "View of Lisbon and Tejo - 01",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -171,7 +161,7 @@
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Colombian peso banknotes",
+          "busqueda": "Moneda 200 pesos colombianos 2016",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -200,7 +190,7 @@
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Colombian peso banknotes",
+          "busqueda": "Moneda 200 pesos colombianos 2016",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
