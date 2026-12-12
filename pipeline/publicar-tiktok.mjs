@@ -82,7 +82,9 @@ async function preparar(id) {
   }
   if (!rutas.some((x) => x.endsWith(".mp4")))
     rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-john*`, "--filter", "- **").split("\n").filter(Boolean);
-  const mp4 = rutas.find((x) => x.endsWith(".mp4"));
+  // La versión de YouTube (-yt.mp4, estrategia por red) solo la sube YouTube; las demás redes, la normal.
+  const mp4 = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4"));
+  const mp4Yt = rutas.find((x) => x.endsWith("-yt.mp4"));
   const txt = rutas.find((x) => x.endsWith(".descripcion.txt"));
   if (!mp4 || !txt) throw new Error(`no está en Drive (${id}-john*.mp4 y .descripcion.txt)`);
   const desc = await readFile(await bajar(txt), "utf8");
@@ -101,7 +103,8 @@ async function preparar(id) {
   let portadaMs = PORTADA_MS;
   const ap = rutas.find((x) => x.endsWith(".apertura.json"));
   if (ap) try { portadaMs += Number(JSON.parse(await readFile(await bajar(ap), "utf8")).ms) || 0; } catch {}
-  return { id, video: await bajar(mp4), nombre: path.basename(mp4), texto, titulo: titulo.slice(0, 100), portadaMs };
+  const yt = mp4Yt ? { video: await bajar(mp4Yt), nombre: path.basename(mp4Yt) } : null;
+  return { id, video: await bajar(mp4), nombre: path.basename(mp4), texto, titulo: titulo.slice(0, 100), portadaMs, yt };
 }
 
 // ---------- Zernio ----------
@@ -129,7 +132,8 @@ async function subir(v) {
 
 /** Crea el post en una red. cuando = "AAAA-MM-DDTHH:MM" (Bogotá) | "ahora" | "borrador". */
 async function crear(v, cuando, red) {
-  const url = await subir(v);
+  const url = await subir(red === "youtube" && v.yt ? v.yt : v);
+  if (red === "youtube" && v.yt) log(`  YT usa la versión de YouTube: ${v.yt.nombre}`);
   const body = { content: v.texto, mediaItems: [{ type: "video", url }], platforms: [{ platform: red, accountId: CUENTAS[red] }] };
   if (red === "tiktok") body.tiktokSettings = {
     privacy_level: "PUBLIC_TO_EVERYONE",

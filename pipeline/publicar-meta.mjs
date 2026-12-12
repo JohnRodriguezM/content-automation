@@ -193,7 +193,7 @@ async function preparar(item) {
       rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${ref}-john*`, "--filter", `+ ${ref}-portada.jpg`, "--filter", "- **")
         .split("\n").filter(Boolean);
     }
-    const n = rutas.find((x) => x.endsWith(".mp4"));
+    const n = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4"));
     const d = rutas.find((x) => x.endsWith(".descripcion.txt") && path.dirname(x) === path.dirname(n || ""));
     if (!n || !d) throw new Error(`no está en Drive (${ref}-john*)`);
     dir = path.dirname(n);

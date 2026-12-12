@@ -375,6 +375,30 @@ async function main() {
   } else await render({ guion, timing, audio, musica, efectos, perfil, usuario, apertura }, video, comp);
   await normalizarVolumen(video);
 
+  // Estrategia por red (11-dic): versión de YouTube con otro gancho (voz y título en pantalla) para su público, que es
+  // sobre todo de fuera de Colombia. Mismo video desde la segunda escena; YouTube sube esta, las demás redes la normal.
+  if (comp === "Documental" && guion.youtube?.gancho && !guion.marca && !flag("sin-voz") && !flag("sin-youtube")) {
+    console.log("→ versión de YouTube (otro gancho)");
+    const gy: Guion = JSON.parse(JSON.stringify(guion));
+    gy.id = `${guion.id}-yt`; // caché de voz aparte
+    const iG = gy.escenas.findIndex((e) => e.bloque === "gancho");
+    const iy = iG >= 0 ? iG : 0;
+    const etiqueta = guion.escenas[iy].narracion.match(/^\s*(\[[a-z ]+\]\s*)/i)?.[1] ?? "";
+    gy.escenas[iy].narracion = /^\s*\[/.test(guion.youtube.gancho) ? guion.youtube.gancho : etiqueta + guion.youtube.gancho;
+    if (guion.youtube.pantalla) gy.escenas[iy].titulo = guion.youtube.pantalla;
+    try {
+      const oy = await voz(gy);
+      const vy = acelerar(oy.audio, oy.timing);
+      console.log(`  ${vy.timing.duracion.toFixed(1)} s (la normal: ${timing.duracion.toFixed(1)} s)`);
+      const videoYt = path.join(OUT, `${guion.id}-${sufijo}-${estilo}-yt.mp4`);
+      await render({ guion: { ...gy, id: guion.id }, timing: vy.timing, audio: vy.audio, musica, efectos, perfil, usuario, apertura }, videoYt, comp);
+      await normalizarVolumen(videoYt);
+      console.log(`✓ ${videoYt}`);
+    } catch (err) {
+      console.warn(`  ⚠ no salió la versión de YouTube (${(err as Error).message}): YouTube sube la normal`);
+    }
+  }
+
   const modo = (flag("publicar") ?? "no") as "borrador" | "programar" | "no";
   if (modo !== "no") {
     console.log(`→ Zernio (${modo})`);

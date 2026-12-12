@@ -200,6 +200,14 @@ export const guionSchema = z.object({
   // E3 (estrategia.md): en los días "con cara" el Radar pone true y el render abre el video con un clip real de John
   // (caras/indice.json, lo elige pipeline/caras.mjs). Sin clips disponibles, el video sale igual que siempre.
   cara: z.boolean().optional(),
+  // Estrategia por red (11-dic): versión para YouTube, cuyo público es 82 % de fuera de Colombia. `titulo` = título del Short;
+  // `gancho` = otra narración para la escena del gancho (el render hace una segunda versión, <id>-john-documental-yt.mp4,
+  // que es la que sube YouTube); `pantalla` = el título en pantalla de esa escena en la versión de YouTube.
+  youtube: z.object({
+    titulo: z.string().min(1).max(100).optional(),
+    gancho: z.string().min(10).max(260).optional(),
+    pantalla: z.string().min(2).max(40).optional(),
+  }).optional(),
   escenas: z.array(escenaSchema).min(5).max(16), // John (videos de más de 1 min): 12-16 escenas
   caption: z.string().max(1800), // + crédito + hashtags debe quedar bajo 2.200 (Instagram)
   hashtags: z.array(z.string().regex(/^#\S+$/)).min(3).max(10),

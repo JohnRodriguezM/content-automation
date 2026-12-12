@@ -91,6 +91,20 @@ async function main() {
         if (!t.trim() || t.length > 100) errores.push(`youtube.titulo: entre 1 y 100 caracteres (tiene ${t.length})`);
         if (/#/.test(t)) errores.push("youtube.titulo: sin hashtags");
       }
+      if (g.youtube?.gancho !== undefined) {
+        const yg = sinEtiquetas(String(g.youtube.gancho));
+        const nYg = yg.split(/\s+/).filter(Boolean).length;
+        const p1 = yg.split(/(?<=[.!?…])\s/)[0] ?? "";
+        if (!yg.includes("?")) errores.push("youtube.gancho: tiene que dejar la pregunta abierta (\"¿Sabes quién?\", \"¿Adivinas de dónde?\")");
+        if (nYg > 28) errores.push(`youtube.gancho: ${nYg} palabras (máx. 28: es solo la escena del gancho)`);
+        if (p1.split(/\s+/).filter(Boolean).length > 12) avisos.push(`youtube.gancho: la primera frase pasa de 12 palabras: "${p1}"`);
+        if (g.respuesta) {
+          const n = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+          const dice = (t: string) => g.respuesta!.some((r) => n(t).includes(n(r)));
+          if (dice(yg) || dice(g.youtube.pantalla ?? "") || dice(g.youtube.titulo ?? "")) errores.push(`youtube: el gancho, la pantalla o el título ya dicen la respuesta (${g.respuesta.join(", ")})`);
+        }
+        if (!g.escenas.some((e) => e.bloque === "gancho")) errores.push("youtube.gancho: el guion no tiene escena de gancho para reemplazar");
+      }
       if (/coment[aá]\s+(s[ií]|no|\S+)\s+si\b/i.test(cierre)) errores.push('nada de "comenta X si…": las plataformas lo castigan como cebo de interacción');
       if (g.escenas.some((e) => /lecci[oó]n es esta/i.test(e.narracion))) errores.push('frase fija prohibida: "La lección es esta"');
       const orden = ["gancho", "contexto", "decision", "consecuencia", "aprendizaje", "cierre"];
