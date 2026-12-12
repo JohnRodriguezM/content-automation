@@ -44,8 +44,8 @@ if (TIPO === "revision") {
   if (!estrategia && !bitacora) throw new Error("estrategia: manda estrategia, bitacora o las dos");
   const sinUsuarios = (t) => t.replace(/@(?!johnjrodriguez)[\w.]{2,}/gi, "@…").trim() + "\n";
   if (estrategia !== undefined) {
-    if (typeof estrategia !== "string" || !/^# Estrategia/.test(estrategia.trim()) || estrategia.length > 25000)
-      throw new Error('estrategia: tiene que empezar con "# Estrategia" y tener menos de 25.000 caracteres');
+    if (typeof estrategia !== "string" || !/^# Estrategia/.test(estrategia.trim()) || estrategia.length > 35000)
+      throw new Error('estrategia: tiene que empezar con "# Estrategia" y tener menos de 35.000 caracteres');
     await writeFile("estrategia.md", sinUsuarios(estrategia));
     console.log("GUARDADO estrategia.md");
   }
