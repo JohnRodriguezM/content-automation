@@ -1,0 +1,257 @@
+{
+  "id": "2026-12-15-sello-rojo-nutresa",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Sello Rojo]]?",
+    "dato": "58 de cada 100 hogares",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Café Sello Rojo nació en Cali en 1931; marca número uno de café molido con cerca del 35 %, presente en 58 de cada 100 hogares, unas 173 tazas por segundo (Valora, oct. 2026); en septiembre bajó precios hasta 17 %; la produce Colcafé, líder del café al por menor (43 %, Euromonitor 2023), que hace parte de Grupo Nutresa, controlado por los Gilinski",
+  "pregunta_principal": "¿Tú eres de café molido o instantáneo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Sello Rojo está en 58 de cada 100 hogares colombianos. ¿Sabes de quién es?",
+      "imagenes": [
+        {
+          "busqueda": "A small cup of coffee",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Roasted coffee beans",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "58 de cada 100"
+      ],
+      "titulo": "[[58]] de cada 100 hogares"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en Cali, en 1931.",
+      "imagenes": [
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorámica nocturna de Cali 2023",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Cali",
+        "1931"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "cali",
+              "etiqueta": "Cali · Sello Rojo, 1931"
+            }
+          ]
+        }
+      ],
+      "segun": "según Valora Analitik"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy es el café molido número uno, con cerca del 35 % del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "Roasted coffee beans",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "coffee beans",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "35 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~35 %",
+          "etiqueta": "del café molido en Colombia",
+          "progreso": 0.35
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Según la marca, se toman unas 173 tazas por segundo.",
+      "imagenes": [
+        {
+          "busqueda": "A small cup of coffee",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "cup of coffee latte",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "173 tazas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "173",
+          "etiqueta": "tazas de Sello Rojo por segundo",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En septiembre bajó precios hasta 17 % en algunas referencias.",
+      "imagenes": [
+        {
+          "busqueda": "Roasted coffee beans",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "17 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-17 %",
+          "etiqueta": "rebaja en referencias (sep. 2026)",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La hace Colcafé, la empresa que más café vende en las tiendas del país.",
+      "imagenes": [
+        {
+          "busqueda": "coffee beans",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "A small cup of coffee",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Colcafé"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "43 %",
+          "etiqueta": "del café al por menor: Colcafé (2023)",
+          "progreso": 0.43
+        }
+      ],
+      "segun": "según La República"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Y Colcafé es de Nutresa, el grupo que controlan los Gilinski.",
+      "imagenes": [
+        {
+          "busqueda": "Grupo Nutresa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Nutresa",
+        "Gilinski"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sello Rojo → Colcafé → [[Nutresa]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, D1 contra Ara.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Sello Rojo? Según Valora Analitik (8 oct. 2026), con cifras de Grupo Nutresa, el café nació en Cali en 1931, es la marca número uno de café molido en Colombia con una participación cercana al 35 %, está en 58 de cada 100 hogares y se toman cerca de 173 tazas por segundo. En septiembre bajó precios hasta 17 % en referencias seleccionadas.\n\nLa produce Colcafé, que tuvo el 43 % de las ventas al por menor de café en 2023 según Euromonitor y hace parte del portafolio de Grupo Nutresa, junto a La Bastilla y Cameron's (La República, 23 nov. 2024). Nutresa está controlada por el grupo Gilinski desde el intercambio de acciones de 2023 (La República).\n\nFuentes: Valora Analitik (8 oct. 2026), La República (23 nov. 2024), La República (2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#SelloRojo",
+    "#Cafe",
+    "#Nutresa",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Sello Rojo nació en Cali en 1931; marca #1 de café molido (~35 %); 58 de cada 100 hogares; ~173 tazas por segundo; bajó precios hasta 17 % en septiembre (cifras de Grupo Nutresa)",
+      "url": "https://www.valoraanalitik.com/?p=616370"
+    },
+    {
+      "afirmacion": "Colcafé: 43 % de las ventas al por menor de café (2023); hace parte de Grupo Nutresa; marcas Sello Rojo, La Bastilla, Cameron's",
+      "url": "https://www.larepublica.co/empresas/lideres-del-mercado-retail-de-cafe-4005383"
+    },
+    {
+      "afirmacion": "El grupo Gilinski tomó el control de Nutresa (2023)",
+      "url": "https://www.larepublica.co/finanzas/luego-de-800-dias-desde-su-primera-opa-grupo-gilinski-tendra-el-control-de-nutresa-3795055"
+    }
+  ],
+  "respuesta": [
+    "Nutresa",
+    "Gilinski"
+  ],
+  "promesa": "D1 contra Ara"
+}

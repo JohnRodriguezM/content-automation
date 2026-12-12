@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-15-d1-contra-ara",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién gana: [[D1]] o Ara?",
+    "dato": "2.745 tiendas contra 1.653",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "D1 contra Ara: en 2025 D1 facturó $21,6 billones y Ara $16,4 billones (+18,4 %), datos de Supersociedades; a febrero de 2026, D1 tenía 2.745 tiendas y Ara 1.653; en promedio (cálculo propio), cada D1 facturó unos $7.900 millones y cada Ara unos $9.900 millones, cerca de 25 % más; Ara es de la portuguesa Jerónimo Martins",
+  "pregunta_principal": "¿Tú eres de D1 o de Ara?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] D1 tiene casi 2.750 tiendas. Ara, 1.653. Pero una vende más por tienda. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.750",
+        "1.653"
+      ],
+      "titulo": "2.745 contra [[1.653]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, D1 facturó 21,6 billones de pesos. Es el más grande del país.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas d1 Cll 80 Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Interior de una Tienda D1 en Ábrego",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "21,6 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "21,6 bill.",
+          "etiqueta": "ingresos de D1 en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según El Colombiano"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara, de los portugueses de Jerónimo Martins, 16,4 billones.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "View of Lisbon and Tejo - 01",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "16,4 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ingresos 2025 (billones)",
+          "items": [
+            {
+              "texto": "D1",
+              "valor": 21.6,
+              "etiqueta": "21,6"
+            },
+            {
+              "texto": "Ara",
+              "valor": 16.4,
+              "etiqueta": "16,4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y Ara creció 18,4 % en un año.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18,4 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+18,4 %",
+          "etiqueta": "crecimiento de Ara en 2025",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Ahora divide esas ventas entre sus tiendas.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "divide"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ventas ÷ [[tiendas]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Cada D1 vendió en promedio unos 7.900 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1 Bog may 2018 - 2",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7.900 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$7.900 M",
+          "etiqueta": "por tienda D1 (promedio 2025)",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Cada Ara, cerca de 9.900 millones: casi un 25 % más.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "9.900 millones",
+        "25 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas por tienda (millones)",
+          "items": [
+            {
+              "texto": "D1",
+              "valor": 7900,
+              "etiqueta": "7.900"
+            },
+            {
+              "texto": "Ara",
+              "valor": 9900,
+              "etiqueta": "9.900"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de D1 o de Ara?",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas D1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién gana entre D1 y Ara? En 2025, D1 tuvo ingresos de $21,6 billones y Ara, de la portuguesa Jerónimo Martins, $16,4 billones, con un crecimiento de 18,4 %, según datos de Supersociedades recogidos por El Colombiano (Mapa Nacional de Retail 2026) y la revista Clevel. A febrero de 2026, D1 tenía 2.745 tiendas y Ara 1.653, según La República.\n\nSi se dividen los ingresos entre las tiendas (cálculo propio, aproximado porque el conteo de tiendas es de febrero de 2026), cada D1 facturó en promedio unos $7.900 millones en 2025 y cada Ara, unos $9.900 millones: cerca de 25 % más por tienda. D1 sigue siendo la cadena que más factura en el país.\n\nFuentes: El Colombiano (2026), Revista Clevel (2026), La República (feb. 2026), Portafolio.",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#D1",
+    "#TiendasAra",
+    "#Supermercados",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Mapa Nacional de Retail 2026: D1 $21,6 billones, Almacenes Éxito $16,9 billones, Ara $16,4 billones (2025)",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    },
+    {
+      "afirmacion": "Ingresos 2025 (Supersociedades): D1 $21,61 billones; Ara $16,37 billones (+18,4 %)",
+      "url": "https://revistaclevel.com/d1-exito-y-ara-los-supermercados-mas-grandes-de-colombia-por-ingresos-en-2025"
+    },
+    {
+      "afirmacion": "D1 2.745 tiendas y Ara 1.653 (febrero de 2026)",
+      "url": "https://www.larepublica.co/empresas/las-grandes-cadenas-del-formato-hard-discount-superaran-4-700-tiendas-este-ano-4326966"
+    },
+    {
+      "afirmacion": "Jerónimo Martins, con sede en Lisboa, es la dueña de Tiendas Ara",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-jeronimo-martins-la-empresa-duena-de-tiendas-ara-que-donara-12-millones-de-euros-a-colombia-500848"
+    }
+  ],
+  "respuesta": [
+    "9.900 millones"
+  ]
+}

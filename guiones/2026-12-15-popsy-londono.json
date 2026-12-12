@@ -1,0 +1,269 @@
+{
+  "id": "2026-12-15-popsy-londono",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Popsy]]?",
+    "dato": "La segunda marca de helados",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Popsy es la segunda marca de helados de Colombia con 11,9 % (Euromonitor, dic. 2026), detrás de Crem Helado (44,7 %, Nutresa; Nutresa reúne 51,9 %); nació el 15 de febrero de 1981 en un punto de la Avenida 68 de Bogotá, emprendimiento de los esposos Álvaro Londoño y Elena de Londoño; más de 300 tiendas en Colombia, Perú y Panamá (2021)",
+  "pregunta_principal": "¿Tú eres de Popsy o de Crem Helado?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Popsy es la segunda marca de helados del país. Y no es de una multinacional. ¿De quién es?",
+      "imagenes": [
+        {
+          "busqueda": "ice cream sundae",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "ice cream cones",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "segunda marca"
+      ],
+      "titulo": "La [[número 2]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Euromonitor, tiene el 11,9 % del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "ice cream cones",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "ice cream sundae",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "11,9 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "11,9 %",
+          "etiqueta": "del mercado de helados: Popsy",
+          "progreso": 0.119
+        }
+      ],
+      "segun": "según La República"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La primera es Crem Helado, con 44,7 %.",
+      "imagenes": [
+        {
+          "busqueda": "Crem Helado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "ice cream cones",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "44,7 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Helados en Colombia",
+          "items": [
+            {
+              "texto": "Crem Helado",
+              "valor": 44.7,
+              "etiqueta": "44,7 %"
+            },
+            {
+              "texto": "Popsy",
+              "valor": 11.9,
+              "etiqueta": "11,9 %"
+            },
+            {
+              "texto": "Mimo's",
+              "valor": 5.5,
+              "etiqueta": "5,5 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y Crem Helado es de Nutresa, que reúne más de la mitad.",
+      "imagenes": [
+        {
+          "busqueda": "Grupo Nutresa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Crem Helado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más de la mitad"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "51,9 %",
+          "etiqueta": "del sector: Grupo Nutresa",
+          "progreso": 0.519
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Popsy, en cambio, abrió en 1981 en la avenida 68 de Bogotá.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1981",
+        "avenida 68"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá · Av. 68, 1981"
+            }
+          ]
+        }
+      ],
+      "fecha": "FEB. 1981"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Llegó a más de 300 tiendas, también en Perú y Panamá.",
+      "imagenes": [
+        {
+          "busqueda": "ice cream sundae",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panama City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "300 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+300",
+          "etiqueta": "tiendas en Colombia, Perú y Panamá",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es de una familia bogotana: los Londoño, sus fundadores.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "ice cream cones",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Londoño"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una pareja contra un [[gigante]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Popsy o Crem Helado?",
+      "imagenes": [
+        {
+          "busqueda": "ice cream cones",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Popsy? Según Euromonitor, citado por La República (5 dic. 2026), Popsy es la segunda marca de helados de Colombia, con 11,9 % del mercado, detrás de Crem Helado (44,7 %), de Meals de Colombia; Grupo Nutresa, dueño también de Mimo's, reúne el 51,9 % del sector.\n\nPopsy nació como el emprendimiento de una pareja de esposos, Álvaro Londoño y Elena de Londoño, que comenzaron en un punto de venta de la Avenida 68 de Bogotá; su socio fundador Carlos Londoño recuerda la apertura el 15 de febrero de 1981. En 2021 la red superaba las 300 tiendas en Colombia, Perú y Panamá (La República, 3 may. 2021). Pulzo (4 abr. 2023) también identifica a la familia Londoño, de Bogotá, como dueña.\n\nFuentes: La República (5 dic. 2026), La República (3 may. 2021), Pulzo (4 abr. 2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Popsy",
+    "#Helados",
+    "#MarcasColombianas",
+    "#Bogota"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Euromonitor: Crem Helado 44,7 %, Popsy 11,9 %, Mimo's 5,5 %; Grupo Nutresa 51,9 % del sector",
+      "url": "https://www.larepublica.co/empresas/quien-es-quien-entre-las-marcas-que-lideran-el-negocio-de-helados-en-colombia-4541465"
+    },
+    {
+      "afirmacion": "Popsy surgió como emprendimiento de los esposos Álvaro Londoño y Elena de Londoño, en el punto de la Avenida 68; apertura el 15 de febrero de 1981; más de 300 tiendas en Colombia, Perú y Panamá",
+      "url": "https://www.larepublica.co/empresas/estamos-evaluando-exportar-el-mejor-helado-colombiano-a-chile-mexico-y-brasil-3162514"
+    },
+    {
+      "afirmacion": "Los dueños de Popsy son la familia Londoño, de Bogotá",
+      "url": "https://www.pulzo.com/economia/popsy-heladeria-colombiana-quienes-duenos-importante-negocio-PP2733394"
+    }
+  ],
+  "respuesta": [
+    "Londoño"
+  ]
+}
