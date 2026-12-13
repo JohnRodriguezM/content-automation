@@ -16,6 +16,10 @@ on:
         description: "Solo los últimos N segundos (ej.: 4 para revisar la tarjeta final). Vacío = todo el video"
         required: false
         default: ""
+      liviana:
+        description: "si = además deja <nombre>.liviana.mp4 (720p, <10 MB) para verlo por el conector de Drive"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -28,6 +32,7 @@ jobs:
       RUTAS: ${{ inputs.rutas }}
       CUADROS: ${{ inputs.cuadros }}
       ULTIMOS: ${{ inputs.ultimos }}
+      LIVIANA: ${{ inputs.liviana }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
@@ -49,4 +54,9 @@ jobs:
             ffmpeg -v error -y "${ini[@]}" -i v.mp4 -vf "fps=$CUADROS/$d,scale=270:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x$((CUADROS/6))" -frames:v 1 -q:v 4 h.jpg
             rclone copyto h.jpg "drive:${r%.*}.hoja.jpg"
             echo "Hoja: ${d%.*} s"
+            if [ "$LIVIANA" = "si" ]; then
+              ffmpeg -v error -y -i v.mp4 -vf "scale=-2:720" -c:v libx264 -preset veryfast -crf 30 -maxrate 1800k -bufsize 3600k -c:a aac -b:a 96k -movflags +faststart l.mp4
+              rclone copyto l.mp4 "drive:${r%.*}.liviana.mp4"
+              echo "Liviana: $(stat -c%s l.mp4) bytes"
+            fi
           done
