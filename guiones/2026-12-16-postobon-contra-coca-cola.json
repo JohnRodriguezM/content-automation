@@ -1,0 +1,270 @@
+{
+  "id": "2026-12-16-postobon-contra-coca-cola",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "[[Postobón]] contra Coca-Cola: ¿cuál creció?",
+    "dato": "Una vendió 16 % más",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Postobón (1904, de la Organización Ardila Lülle, embotella también Pepsi) contra Coca-Cola FEMSA (embotelladora mexicana): en el tercer trimestre de 2026, Coca-Cola FEMSA vendió en Colombia 104,3 millones de cajas, 15,9 % más; Colombia aportó el 26 % de su crecimiento mundial; en 2025 se habló de venta de Postobón a CBC de Guatemala y la empresa lo negó",
+  "pregunta_principal": "¿Cuál creció más: Postobón o Coca-Cola?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Postobón y Coca-Cola pelean cada tienda. Y en un trimestre de este año, una vendió 16 % más. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "16 %"
+      ],
+      "titulo": "Una vendió [[16 %]] más"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Postobón nació en 1904 y hoy embotella hasta Pepsi.",
+      "imagenes": [
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Postobón Cúcuta may 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1904",
+        "Pepsi"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "35+",
+          "etiqueta": "marcas de Postobón",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "1904"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es de los Ardila Lülle, los de RCN.",
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ardila Lülle"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2025 sonó su venta a Guatemala. Lo negó.",
+      "imagenes": [
+        {
+          "busqueda": "Postobón Cúcuta may 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Guatemala"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "El Tiempo",
+          "fecha": "16 jul. 2025",
+          "titular": "Organización Ardila Lülle y Postobón niegan la venta de la compañía colombiana y de sus activos a empresa de Guatemala",
+          "resaltar": "niegan la venta"
+        }
+      ],
+      "fecha": "JUL. 2025"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Enfrente, la Coca-Cola de aquí la embotella una empresa mexicana.",
+      "imagenes": [
+        {
+          "busqueda": "Coca-Cola medio litro bottle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Ayco Motocarro Coca-Cola",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mexicana"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "monterrey",
+          "etiqueta": "Embotelladora · México"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] ¿La que creció? Coca-Cola FEMSA: 15,9 % más cajas en el tercer trimestre.",
+      "imagenes": [
+        {
+          "busqueda": "Coca Cola Bottles (7088682579)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Coca-Cola truck",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15,9 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "90M",
+            "texto": "cajas, 3T 2025",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "104,3M",
+            "texto": "cajas, 3T 2026",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "fecha": "3T 2026",
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Según Forbes, Colombia aportó el 26 % de su crecimiento.",
+      "imagenes": [
+        {
+          "busqueda": "Ayco Motocarro Coca-Cola",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "26 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "26 %",
+          "etiqueta": "del crecimiento mundial de Coca-Cola FEMSA",
+          "progreso": 0.26
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Postobón o de Coca-Cola?",
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Postobón contra Coca-Cola: ¿cuál creció? En el tercer trimestre de 2026, Coca-Cola FEMSA, la embotelladora mexicana de Coca-Cola, vendió en Colombia 104,3 millones de cajas unidad, 15,9 % más que un año antes, y sus ingresos en el país subieron 40,5 % (Portafolio, 29 oct. 2026). Colombia aportó cerca del 26 % del crecimiento de volumen de toda la compañía (Forbes Colombia, 3 nov. 2026).\n\nPostobón nació en 1904 y es de la Organización Ardila Lülle, dueña también de RCN; comercializa más de 35 marcas, entre ellas Colombiana y Pepsi (El Nuevo Siglo y El País, 2021). En julio de 2025 se publicó que sería vendida a CBC, de Guatemala; la Organización Ardila Lülle y Postobón lo negaron y dijeron que solo hubo conversaciones preliminares (El Tiempo, 16 jul. 2025; Valora Analitik, 11 jul. 2025).\n\nFuentes: Portafolio (29 oct. 2026), Forbes Colombia (3 nov. 2026), El Tiempo (16 jul. 2025), Valora Analitik (11 jul. 2025), El Nuevo Siglo (13 ago. 2021), El País (13 ago. 2021).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Postobon",
+    "#CocaCola",
+    "#Gaseosas",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Coca-Cola FEMSA en Colombia, 3T 2026: 104,3 millones de cajas unidad, 15,9 % más que 90 millones; ingresos +40,5 %",
+      "url": "https://www.portafolio.co/negocios/industrias/coca-cola-femsa-aumento-40-5-sus-ingresos-en-colombia-en-el-tercer-trimestre-y-24-7-a-septiembre-505372"
+    },
+    {
+      "afirmacion": "Colombia aportó cerca del 26 % del crecimiento de volumen de Coca-Cola FEMSA en el 3T 2026; volumen +15,9 %",
+      "url": "https://forbes.co/2026/11/03/negocios/colombia-impulsa-el-crecimiento-mundial-de-coca-cola-femsa-aporta-el-26/"
+    },
+    {
+      "afirmacion": "Ardila Lülle y Postobón niegan la venta a empresa de Guatemala (16 jul. 2025); solo conversaciones preliminares",
+      "url": "https://www.eltiempo.com/economia/empresas/sigue-siendo-nuestra-organizacion-ardila-luelle-y-postobon-niegan-la-venta-de-la-compania-colombiana-y-de-sus-activos-3472194"
+    },
+    {
+      "afirmacion": "Se publicó en julio de 2025 la venta de Postobón a CBC, de Guatemala",
+      "url": "https://www.valoraanalitik.com/la-organizacion-ardila-lulle-vendio-postobon-uno-de-sus-principales-negocios-este-es-el-comprador/"
+    },
+    {
+      "afirmacion": "Postobón creada en 1904, de la Organización Ardila Lülle; más de 35 marcas, entre ellas Colombiana y Pepsi; RCN de la organización",
+      "url": "https://www.elnuevosiglo.com.co/economia/la-herencia-de-ardila-lulle-80-empresas-y-40-mil-empleos"
+    },
+    {
+      "afirmacion": "Postobón creada en 1904, pasó a Ardila Lülle hacia 1968; RCN de la organización",
+      "url": "https://www.elpais.com.co/colombia/carlos-ardila-luelle-las-mas-de-20-empresas-que-constituyen-su-poderosa-organizacion.html"
+    }
+  ],
+  "respuesta": [
+    "FEMSA"
+  ],
+  "youtube": {
+    "titulo": "Postobón contra Coca-Cola en Colombia: una vendió 16 % más este año",
+    "gancho": "[serious] En Colombia, Postobón y Coca-Cola pelean cada tienda. Y este año una vendió 16 % más en un trimestre. ¿Cuál?",
+    "pantalla": "Una vendió [[16 %]] más"
+  }
+}

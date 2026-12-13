@@ -1,0 +1,276 @@
+{
+  "id": "2026-12-16-arturo-calle-afuera",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Dónde más vende [[Arturo Calle]]?",
+    "dato": "Seis países fuera de Colombia",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Arturo Calle compró su almacén en San Victorino en 1966 y le puso su nombre en 1968; hoy tiene más de 100 tiendas, unos 6.000 empleados e ingresos de $638.380 millones en 2024; vende en Panamá, El Salvador, Guatemala, Costa Rica, Venezuela y Perú; desde agosto de 2025 el gerente es Esteban González y las acciones son de los hijos del fundador",
+  "pregunta_principal": "¿En qué países vende Arturo Calle?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Arturo Calle arrancó en un local de San Victorino. Hoy también viste a otros países. ¿Adivinas cuáles?",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Arturo Calle tienda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otros países"
+      ],
+      "titulo": "De San Victorino [[al mundo]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 1966 compró su propio almacén en Bogotá.",
+      "imagenes": [
+        {
+          "busqueda": "San Victorino Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "men's shirts shop",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1966"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1966",
+          "etiqueta": "su propio almacén en San Victorino",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "1966"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Dos años después le puso su nombre.",
+      "imagenes": [
+        {
+          "busqueda": "Arturo Calle tienda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "men's shirts shop",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "su nombre"
+      ],
+      "fecha": "1968"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hoy tiene más de cien tiendas y unos 6.000 empleados.",
+      "imagenes": [
+        {
+          "busqueda": "AC Suba, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Arturo Calle tienda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cien tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6.000",
+          "etiqueta": "empleados",
+          "icono": "documentos"
+        }
+      ],
+      "segun": "según Forbes"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 2024 vendió 638.000 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "shop window mannequins",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Centro Comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "638.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$638.380M",
+          "etiqueta": "ingresos de 2024",
+          "icono": "dinero"
+        }
+      ],
+      "fecha": "2024"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] ¿Y afuera? Guatemala, Panamá, Costa Rica, El Salvador, Perú y Venezuela.",
+      "imagenes": [
+        {
+          "busqueda": "Ciudad de Panamá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "San Salvador historic center",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Guatemala",
+        "Perú"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "panama",
+              "etiqueta": "Panamá"
+            },
+            {
+              "lugar": "sansalvador",
+              "etiqueta": "El Salvador"
+            },
+            {
+              "lugar": "lima",
+              "etiqueta": "Perú"
+            },
+            {
+              "lugar": "caracas",
+              "etiqueta": "Venezuela"
+            }
+          ],
+          "ruta": true
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y desde 2025 lo gerencia Esteban González; las acciones siguen en los hijos.",
+      "imagenes": [
+        {
+          "busqueda": "Arturo Calle tienda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "AC Suba, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "los hijos"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Acciones: hijos del fundador"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Gerente: Esteban González"
+            }
+          ]
+        }
+      ],
+      "fecha": "AGO. 2025"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Arturo Calle o de Vélez?",
+      "imagenes": [
+        {
+          "busqueda": "Arturo Calle tienda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿En qué países vende Arturo Calle? Además de Colombia, en Panamá, El Salvador, Guatemala, Costa Rica, Venezuela y Perú, según Forbes Perú (23 feb. 2026). Modaes contaba en 2025 ocho tiendas fuera del país: tres en Guatemala, dos en Costa Rica, una en Panamá, una en El Salvador y una en Lima, abierta en 2023 (Modaes, 21 abr. 2025).\n\nArturo Calle compró su propio almacén en San Victorino, Bogotá, en 1966 y en 1968 le puso su nombre (Modaes). Hoy tiene más de 100 tiendas y unos 6.000 empleados; en 2024 tuvo ingresos por $638.380 millones y utilidades por $22.782 millones. El fundador les pasó todas sus acciones a sus hijos y desde agosto de 2025 el gerente general es Esteban González (Forbes Perú).\n\nFuentes: Forbes Perú (23 feb. 2026), Modaes (21 abr. 2025), Kienyke (22 sep. 2022).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#ArturoCalle",
+    "#MarcasColombianas",
+    "#Moda",
+    "#Centroamerica"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Más de 100 tiendas; países: Panamá, El Salvador, Guatemala, Costa Rica, Venezuela y Perú; ingresos 2024 $638.380 millones, utilidades $22.782 millones; ~6.000 empleados; Esteban González gerente desde agosto de 2025; acciones pasadas a sus hijos",
+      "url": "https://forbes.pe/negocios/2026-02-23/asi-el-empresario-colombiano-de-la-moda-arturo-calle-organizo-su-relevo-generacional"
+    },
+    {
+      "afirmacion": "Compró su almacén en San Victorino en 1966 y lo renombró Arturo Calle en 1968; 8 tiendas fuera: 3 Guatemala, 2 Costa Rica, 1 Panamá, 1 El Salvador, 1 Lima (2023)",
+      "url": "https://www.modaes.com/empresas/arturo-calle-seis-decadas-entre-camisas-moda-masculina-y-diversificacion"
+    },
+    {
+      "afirmacion": "Arturo Calle presente en Guatemala, El Salvador, Panamá y Costa Rica",
+      "url": "https://www.kienyke.com/marketing/arturo-calle-afianza-presencia-extranjeros-expansion"
+    }
+  ],
+  "respuesta": [
+    "Guatemala",
+    "Perú"
+  ],
+  "youtube": {
+    "titulo": "Arturo Calle: la marca colombiana de ropa que ya vende en seis países más",
+    "gancho": "[curious] Arturo Calle es ropa colombiana que arrancó en un solo local. Hoy vende en seis países más. ¿Adivinas cuáles?",
+    "pantalla": "De Bogotá [[al mundo]]"
+  }
+}

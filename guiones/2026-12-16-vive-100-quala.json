@@ -1,0 +1,299 @@
+{
+  "id": "2026-12-16-vive-100-quala",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Vive 100]]?",
+    "dato": "Le ganó a Red Bull",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Vive 100 salió en 2012; en 2014 costaba $1.500 contra $5.000 de Red Bull y tenía 48,6 % del mercado de energizantes (Euromonitor) contra 14,8 % de Red Bull; es de Quala (Bogotá, 1980), la de Frutiño, Ricostilla y Doña Gallina, con presencia en México, Perú y Ecuador",
+  "pregunta_principal": "¿Quién es el dueño de Vive 100?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Vive 100 le ganó a Red Bull en Colombia. Y su dueño no hace gaseosas. ¿Sabes quién es?",
+      "imagenes": [
+        {
+          "busqueda": "Street Vendor (Bogotá)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Red Bull can",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Red Bull"
+      ],
+      "titulo": "Le ganó a [[Red Bull]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Salió en 2012. En 2014 costaba 1.500 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.500 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1.500",
+          "etiqueta": "Vive 100 en 2014",
+          "icono": "dinero"
+        }
+      ],
+      "fecha": "2012",
+      "segun": "según El Tiempo"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Un Red Bull valía 5.000. Más del triple.",
+      "imagenes": [
+        {
+          "busqueda": "Red Bull can",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "triple"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$1.500",
+            "texto": "Vive 100 (240 ml)",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$5.000",
+            "texto": "Red Bull (250 ml)",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Según Euromonitor, ya tenía casi la mitad del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "Energy Drink Display",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la mitad"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "48,6 %",
+          "etiqueta": "de los energizantes vendidos",
+          "progreso": 0.486
+        }
+      ],
+      "fecha": "2014"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Red Bull se quedó con menos del 15 %.",
+      "imagenes": [
+        {
+          "busqueda": "Red Bull can",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Street Vendor (Bogotá)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Energizantes · 2013",
+          "items": [
+            {
+              "texto": "Vive 100",
+              "valor": 48.6,
+              "etiqueta": "48,6 %"
+            },
+            {
+              "texto": "Red Bull",
+              "valor": 14.8,
+              "etiqueta": "14,8 %"
+            },
+            {
+              "texto": "Monster",
+              "valor": 6.7,
+              "etiqueta": "6,7 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Y el dueño? [serious] Quala, la misma de Frutiño, Ricostilla y Doña Gallina.",
+      "imagenes": [
+        {
+          "busqueda": "Bouillon cube",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Quala"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Quala · Bogotá"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Frutiño, Ricostilla, Doña Gallina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Nació en Bogotá en 1980 y vende en México, Perú y Ecuador.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bouillon cube",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1980"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Quala · 1980"
+            },
+            {
+              "lugar": "cdmx",
+              "etiqueta": "México"
+            },
+            {
+              "lugar": "lima",
+              "etiqueta": "Perú"
+            },
+            {
+              "lugar": "quito",
+              "etiqueta": "Ecuador"
+            }
+          ]
+        }
+      ],
+      "fecha": "1980"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el dueño de Servibanca.",
+      "imagenes": [
+        {
+          "busqueda": "Street Vendor (Bogotá)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Vive 100? Es de Quala, la compañía colombiana nacida en Bogotá en 1980 que también hace Frutiño, Ricostilla y Doña Gallina, y que tiene presencia en México, Perú y Ecuador (Pulzo, 28 mar. 2023).\n\nVive 100 salió en 2012. En 2014, una botella de 240 ml costaba $1.500 y un Red Bull de 250 ml, $5.000. Según Euromonitor, citado por El Tiempo, Vive 100 tenía el 48,6 % de las ventas de energizantes en Colombia, contra 14,8 % de Red Bull y 6,7 % de Monster (El Tiempo, 5 jul. 2014). En 2023 seguía como una de las más vendidas de su categoría, por encima de Red Bull (Pulzo).\n\nFuentes: El Tiempo (5 jul. 2014), Pulzo (28 mar. 2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Vive100",
+    "#Quala",
+    "#RedBull",
+    "#Energizantes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Vive 100 salió en 2012; en 2014 costaba $1.500 (240 ml) y Red Bull $5.000 (250 ml); Euromonitor: Vive 100 48,6 %, Red Bull 14,8 %, Monster 6,7 %; es de Quala",
+      "url": "https://www.eltiempo.com/archivo/documento/CMS-14210291"
+    },
+    {
+      "afirmacion": "Vive 100 es de Quala, colombiana nacida en 1980 en Bogotá; lanzada en 2012; marcas Frutiño, Ricostilla, Doña Gallina; presencia en México, Perú y Ecuador; segunda más vendida de su categoría, por encima de Red Bull",
+      "url": "https://www.pulzo.com/economia/quien-es-dueno-vive-100-que-tienen-que-ver-con-frutino-marcas-PP2718996"
+    }
+  ],
+  "respuesta": [
+    "Quala"
+  ],
+  "promesa": "Servibanca",
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Vive 100? El energizante colombiano que le ganó a Red Bull",
+    "gancho": "[curious] En Colombia, un energizante local le ganó a Red Bull. Y su dueño no hace gaseosas. ¿Sabes quién es?",
+    "pantalla": "Le ganó a [[Red Bull]]"
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": "2026-12-16-servibanca-gilinski",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Servibanca]]?",
+    "dato": "2.750 cajeros",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Retirar en cajero de otra entidad cuesta en diciembre de $2.500 a $9.600 (tarifas certificadas por la Superfinanciera); Servibanca, red de unos 2.750 cajeros que atiende a más de 30 entidades, es filial de Banco GNB Sudameris y propiedad de la familia Gilinski desde 2004 (compra por poco más de $5.000 millones)",
+  "pregunta_principal": "¿Quién es el dueño de Servibanca?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] En diciembre, un retiro en cajero ajeno puede costarte 9.600 pesos. ¿Sabes de quién son los cajeros Servibanca?",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "9.600 pesos"
+      ],
+      "titulo": "Hasta [[$9.600]] por retiro"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Esa comisión la cobra tu banco, según la Superfinanciera.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "credit cards wallet",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tu banco"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$2.500",
+            "texto": "la más baja",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$9.600",
+            "texto": "la más alta",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "segun": "según Infobae"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Servibanca tiene unos 2.750 cajeros y presta servicio a más de 30 entidades.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "credit cards wallet",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.750"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2.750",
+          "etiqueta": "cajeros Servibanca en el país",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2004 la compró una familia por unos 5.000 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "bank vault door",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2004"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$5.000M",
+          "etiqueta": "pagó la familia en 2004",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "2004"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy es filial del Banco GNB Sudameris.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "bank vault door",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "GNB Sudameris"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] ¿Y su dueño? Jaime Gilinski, el mismo de Nutresa.",
+      "imagenes": [
+        {
+          "busqueda": "Grupo Nutresa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gilinski"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Banco GNB Sudameris"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Grupo Nutresa"
+            }
+          ]
+        }
+      ],
+      "fecha": "2026"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La República la llamó su joya de la corona.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "piggy bank coins",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "joya"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La República",
+          "fecha": "9 mar. 2013",
+          "titular": "Servibanca, la joya de la corona de Gilinski",
+          "resaltar": "joya de la corona"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Buscas tu cajero o sacas en el primero?",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Servibanca? La red es filial del Banco GNB Sudameris (El Heraldo, 23 abr. 2025) y es propiedad del Grupo Gilinski desde 2004 (Las2orillas, jun. 2026). Según La República, la familia de Jaime Gilinski la compró en 2004 por poco más de $5.000 millones (9 mar. 2013). El grupo controla también Nutresa desde el intercambio de acciones de 2023 (La República).\n\nServibanca tiene unos 2.750 cajeros en el país y más de 30 entidades aliadas (El Heraldo). En diciembre, retirar en un cajero de otra entidad cuesta entre $2.500 y $9.600 según el banco del usuario, con tarifas certificadas por la Superfinanciera hasta el 31 de diciembre (Infobae y El Colombiano, 3 dic. 2026).\n\nFuentes: Infobae (3 dic. 2026), El Colombiano (3 dic. 2026), El Heraldo (23 abr. 2025), La República (9 mar. 2013), Las2orillas (8 jun. 2026), Wikipedia (Gilinski Group).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Servibanca",
+    "#Gilinski",
+    "#Cajeros",
+    "#Bancos"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "En diciembre, comisiones por retirar en cajeros de otras entidades de $2.500 a $9.600; las cobra el banco del usuario; tarifas certificadas por la Superfinanciera",
+      "url": "https://www.infobae.com/colombia/2026/12/04/estas-son-las-comisiones-que-cobraran-los-bancos-en-diciembre-si-un-usuario-retira-dinero-en-efectivo-desde-un-cajero-automatico-de-otra-entidad/"
+    },
+    {
+      "afirmacion": "Comisiones de $2.500 a $9.600 en cajeros de otros bancos en temporada navideña",
+      "url": "https://www.elcolombiano.com/negocios/cuanto-cobran-bancos-retiros-cajeros-otras-entidades-colombia-KF44418741"
+    },
+    {
+      "afirmacion": "Servibanca: 2.750 cajeros, más de 30 entidades aliadas; Banco GNB Sudameris es su matriz",
+      "url": "https://www.elheraldo.co/economia/2025/04/23/servibanca-anuncia-alianza-con-la-que-tendra-cambios-en-los-2750-cajeros-de-todo-el-pais/"
+    },
+    {
+      "afirmacion": "La familia Gilinski compró Servibanca en 2004 por poco más de $5.000 millones; titular 'Servibanca, la joya de la corona de Gilinski'",
+      "url": "https://www.larepublica.co/finanzas/servibanca-la-joya-de-la-corona-de-gilinski-2033803"
+    },
+    {
+      "afirmacion": "Servibanca es propiedad del Grupo Gilinski desde 2004",
+      "url": "https://www.las2orillas.co/la-evolucion-del-cajero-automatico-desde-conavi-ahora-bancolombia-a-la-red-servibanca-del-grupo-gilinski/"
+    },
+    {
+      "afirmacion": "Banco GNB Sudameris es filial del Gilinski Group; Jaime Gilinski Bacal es su CEO",
+      "url": "https://en.wikipedia.org/wiki/Gilinski_Group"
+    },
+    {
+      "afirmacion": "El intercambio de acciones de 2023 dio el control de Nutresa al grupo Gilinski",
+      "url": "https://www.larepublica.co/finanzas/luego-de-800-dias-desde-su-primera-opa-grupo-gilinski-tendra-el-control-de-nutresa-3795055"
+    }
+  ],
+  "respuesta": [
+    "Gilinski"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Servibanca? Los 2.750 cajeros que ves en Colombia",
+    "gancho": "[serious] En Colombia, sacar plata en un cajero ajeno cuesta hasta 9.600 pesos. ¿Sabes de quién son los cajeros Servibanca?",
+    "pantalla": "Hasta [[$9.600]] por retiro"
+  }
+}

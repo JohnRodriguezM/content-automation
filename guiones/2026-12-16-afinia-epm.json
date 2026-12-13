@@ -1,0 +1,302 @@
+{
+  "id": "2026-12-16-afinia-epm",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Afinia]]?",
+    "dato": "$1.033 el kilovatio",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Afinia cobró $1.033 por kilovatio en septiembre de 2026 en Bolívar, Córdoba y Sucre; atiende Bolívar, Cesar, Córdoba y Sucre desde el 1-oct-2020 en lugar de Electricaribe; EPM le giró $2,88 billones hasta abril de 2025; EPM es de Medellín y sus transferencias al Distrito para 2027 caerían ~$1,3 billones, sobre todo por Afinia",
+  "pregunta_principal": "¿Quién es el dueño de Afinia?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] En septiembre, en Cartagena y Montería, el kilovatio llegó a 1.033 pesos. ¿Sabes de quién es la empresa que te lo cobra?",
+      "imagenes": [
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Electricity pylon (by Pudelek) 01",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.033 pesos"
+      ],
+      "titulo": "[[$1.033]] el kilovatio"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es Afinia, que atiende Bolívar, Córdoba, Sucre y Cesar.",
+      "imagenes": [
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Anchor tower of overhead powerline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Afinia"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1.033",
+          "etiqueta": "por kWh en septiembre de 2026",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según El Tiempo"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Arrancó en 2020, en lugar de Electricaribe.",
+      "imagenes": [
+        {
+          "busqueda": "Electricity pylon (by Pudelek) 01",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2020"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Hasta 2020: Electricaribe"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Desde octubre de 2020: Afinia"
+            }
+          ]
+        }
+      ],
+      "fecha": "OCT. 2020"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Su dueño ya le ha girado 2,88 billones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Anchor tower of overhead powerline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,88 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La República",
+          "fecha": "2 may. 2025",
+          "titular": "EPM ha girado $2,88 billones a Afinia desde que entró a operar en el Caribe en 2020",
+          "resaltar": "$2,88 billones"
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ese mes alertó presión financiera.",
+      "imagenes": [
+        {
+          "busqueda": "Electricity pylon (by Pudelek) 01",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "presión financiera"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "grafica_baja",
+              "texto": "Costos de la bolsa de energía"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Presión financiera"
+            }
+          ]
+        }
+      ],
+      "fecha": "SEP. 2026"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] ¿El dueño? EPM, la empresa pública de Medellín.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "EPM"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "medellin",
+              "etiqueta": "EPM · Medellín"
+            },
+            {
+              "lugar": "cartagena",
+              "etiqueta": "Afinia · Caribe"
+            }
+          ],
+          "ruta": true
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Por Afinia, EPM le giraría a Medellín 1,3 billones menos en 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Valley of Medellín- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,3 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$2,8 bill.",
+            "texto": "transferencia esperada",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$1,5 bill.",
+            "texto": "transferencia 2027",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "segun": "según Publimetro"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu recibo de luz subió este año, sí o no?",
+      "imagenes": [
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Afinia? Es filial del Grupo EPM, la empresa de servicios públicos de propiedad del Municipio de Medellín (Alcaldía de Medellín). Afinia empezó a operar el 1 de octubre de 2020 en el mercado de Electricaribe, en Bolívar, Cesar, Córdoba, Sucre y 11 municipios de Magdalena (La República, 1 oct. 2020).\n\nEn septiembre de 2026, Afinia anunció una tarifa de $1.033 por kilovatio en Córdoba, Sucre y Bolívar, por los costos de la bolsa y la presión financiera (El Tiempo e Infobae, 9 sep. 2026). EPM le había girado $2,88 billones entre octubre de 2020 y abril de 2025 (La República, 2 may. 2025). Según la Alcaldía y EPM, por los recursos que necesita Afinia las transferencias de EPM a Medellín para 2027 pasarían de unos $2,8 billones a unos $1,5 billones (Publimetro, 29 oct. 2026).\n\nFuentes: El Tiempo (9 sep. 2026), Infobae (9 sep. 2026), La República (1 oct. 2020 y 2 may. 2025), Publimetro (29 oct. 2026), Alcaldía de Medellín.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Afinia",
+    "#EPM",
+    "#Energia",
+    "#Caribe"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Afinia cobrará $1.033 por kilovatio en septiembre de 2026 en Córdoba, Sucre y Bolívar; alerta por costos de bolsa y presión financiera",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/afinia-sube-tarifa-de-energia-en-cordoba-sucre-y-bolivar-a-1-033-por-kilovatio-y-alerta-por-costos-de-bolsa-y-presion-financiera-creciente-regional-3584794"
+    },
+    {
+      "afirmacion": "Afinia: $1.033 por kilovatio en septiembre en la costa Caribe",
+      "url": "https://www.infobae.com/colombia/2026/09/09/sube-la-energia-en-la-costa-caribe-afinia-cobrara-1033-por-kilovatio-en-septiembre/"
+    },
+    {
+      "afirmacion": "Afinia comenzó la operación de Electricaribe el 1 de octubre de 2020 en Bolívar, Cesar, Córdoba, Sucre y 11 municipios de Magdalena",
+      "url": "https://www.larepublica.co/economia/afinia-comenzo-operacion-de-electricaribe-y-prestara-servicio-a-mas-de-seis-millones-de-personas-3068060"
+    },
+    {
+      "afirmacion": "EPM le ha girado $2,88 billones a Afinia desde octubre de 2020 (hasta abril de 2025)",
+      "url": "https://www.larepublica.co/empresas/epm-ha-girado-2-88-billones-afinia-desde-que-entro-a-operar-en-el-caribe-en-2020-4124338"
+    },
+    {
+      "afirmacion": "EPM es de propiedad del Municipio de Medellín, empresa industrial y comercial del Estado",
+      "url": "https://www.medellin.gov.co/es/secretaria-privada/conglomerado-publico/entidades-del-conglomerado/epm/"
+    },
+    {
+      "afirmacion": "Transferencias de EPM a Medellín para 2027: de unos $2,8 billones a unos $1,5 billones, caída de ~$1,3 billones, ligada principalmente a los recursos que necesita Afinia; EPM 100 % pública",
+      "url": "https://www.publimetro.co/medellin/2026/10/29/van-a-vender-epm-federico-gutierrez-tomo-una-decision-tajante-en-medio-de-la-crisis-financiera/"
+    }
+  ],
+  "respuesta": [
+    "EPM",
+    "Medellín"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Afinia? La luz de la costa Caribe de Colombia",
+    "gancho": "[serious] En el Caribe colombiano, el kilovatio llegó a 1.033 pesos. ¿Sabes de quién es la empresa que lo cobra?",
+    "pantalla": "[[$1.033]] el kilovatio"
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "id": "2026-12-16-davivienda-centroamerica",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Dónde está el 29 % de [[Davivienda]]?",
+    "dato": "Fuera de Colombia",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Davivienda (1972) compró en 2012 las operaciones de HSBC en Costa Rica, El Salvador y Honduras por US$801 millones; en 2025 se integró con Scotiabank (que quedó con cerca del 20 %); Davivienda Group opera en Colombia, Costa Rica, Panamá, Honduras y El Salvador, con 27,1 millones de clientes; Centroamérica es el 29 % del grupo, con activos por US$20.300 millones",
+  "pregunta_principal": "¿Dónde está el 29 % de Davivienda?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Davivienda es el banco de la casita roja. Pero el 29 % de su grupo está afuera. ¿Sabes dónde?",
+      "imagenes": [
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Davivienda Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "29 %"
+      ],
+      "titulo": "El [[29 %]] está afuera"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en 1972 para que la gente ahorrara y comprara vivienda.",
+      "imagenes": [
+        {
+          "busqueda": "Banco Davivienda Bmanga ene 2022",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1972"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1972",
+          "etiqueta": "nace Davivienda",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "1972"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy atiende a 27 millones de clientes.",
+      "imagenes": [
+        {
+          "busqueda": "Cajero Davivienda Comuneros",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Davivienda Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "27 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "27,1M",
+          "etiqueta": "clientes de Davivienda Group",
+          "icono": "celular"
+        }
+      ],
+      "segun": "según ABC Economía"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2012 le compró a HSBC tres bancos por 801 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Macro dollars bills money stars",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "801 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Semana",
+          "fecha": "24 ene. 2012",
+          "titular": "Davivienda compró operación en Centroamérica de Hsbc por US$801 millones",
+          "resaltar": "US$801 millones"
+        }
+      ],
+      "fecha": "2012"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2025 sumó los de Scotiabank, que quedó como socio.",
+      "imagenes": [
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Banco Davivienda Bmanga ene 2022",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Scotiabank"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~20 %",
+          "etiqueta": "del grupo quedó para Scotiabank",
+          "progreso": 0.2
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] ¿Dónde? En Centroamérica: El Salvador, Costa Rica, Honduras y Panamá.",
+      "imagenes": [
+        {
+          "busqueda": "San Salvador historic center",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panama City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Centroamérica"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "sansalvador",
+              "etiqueta": "El Salvador"
+            },
+            {
+              "lugar": "tegucigalpa",
+              "etiqueta": "Honduras"
+            },
+            {
+              "lugar": "sanjose",
+              "etiqueta": "Costa Rica"
+            },
+            {
+              "lugar": "panama",
+              "etiqueta": "Panamá"
+            }
+          ],
+          "ruta": true
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Allá tiene activos por 20.300 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Centro Histórico de San Salvador",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panama City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "20.300 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$20.300M",
+          "etiqueta": "activos en Centroamérica",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Davivienda o Bancolombia: cuál llega más lejos?",
+      "imagenes": [
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Dónde está el 29 % de Davivienda? En Centroamérica. Davivienda Group opera en Colombia, Costa Rica, Panamá, Honduras y El Salvador; Centroamérica ya es el 29 % del grupo, con activos por US$20.300 millones, y el grupo atiende a 27,1 millones de clientes (ABC Economía, 27 mar. 2026).\n\nEl salto fue en enero de 2012, cuando compró las operaciones de HSBC en Costa Rica, El Salvador y Honduras por US$801 millones (Semana, 24 ene. 2012). En enero de 2025 anunció su integración con Scotiabank, que le entregó sus bancos en Colombia, Costa Rica y Panamá a cambio de algo más del 20 % del grupo (El Colombiano). Davivienda nació en 1972 como corporación de ahorro y vivienda.\n\nFuentes: ABC Economía (27 mar. 2026), Semana (24 ene. 2012), El Colombiano (2025), Wikipedia (Davivienda).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Davivienda",
+    "#Bancos",
+    "#Centroamerica",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Davivienda Group opera en Colombia, Costa Rica, Panamá, Honduras y El Salvador; Centroamérica es el 29 % del grupo con activos por US$20,3 mil millones; 27,1 millones de clientes",
+      "url": "https://abceconomia.co/2026/03/27/davivienda-group-se-consolida-como-gigante-multilatino/"
+    },
+    {
+      "afirmacion": "En enero de 2012 Davivienda compró las operaciones de HSBC en Costa Rica, El Salvador y Honduras por US$801 millones",
+      "url": "https://www.semana.com/negocios/articulo/davivienda-compro-operacion-centroamerica-hsbc-us801-millones/143410"
+    },
+    {
+      "afirmacion": "HSBC vendió sus unidades de Centroamérica por US$801 millones",
+      "url": "https://www.americanbanker.com/news/hsbc-sells-units-in-central-america-for-801m"
+    },
+    {
+      "afirmacion": "Integración con Scotiabank anunciada en enero de 2025; Scotiabank queda con algo más del 20 %; bancos de Colombia, Costa Rica y Panamá",
+      "url": "https://www.elcolombiano.com/negocios/empresas/davivienda-y-scotiabank-se-integran-en-2025-ME26332907"
+    },
+    {
+      "afirmacion": "Davivienda fundada en 1972 como corporación de ahorro y vivienda; opera en Colombia, Panamá, Costa Rica, Honduras, El Salvador y EE. UU.",
+      "url": "https://en.wikipedia.org/wiki/Davivienda"
+    },
+    {
+      "afirmacion": "Tras la compra, HSBC pasó a ser la 'casita roja' de Davivienda",
+      "url": "https://www.semana.com/inversionistas/articulo/desde-lunes-hsbc-sera-casita-roja/165144/"
+    }
+  ],
+  "respuesta": [
+    "Centroamérica"
+  ],
+  "youtube": {
+    "titulo": "Davivienda: el banco colombiano que ya está en El Salvador, Costa Rica, Honduras y Panamá",
+    "gancho": "[curious] Davivienda es un banco de Colombia. Pero el 29 % de su grupo está en otra región. ¿Sabes cuál?",
+    "pantalla": "El [[29 %]] está afuera"
+  }
+}
