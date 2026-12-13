@@ -1,0 +1,249 @@
+{
+  "id": "2026-12-14-baloto-dueno-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Dónde pagas recibos que es socio de [[Baloto]]?",
+    "dato": "Más de 400 servicios",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Uno de los dos socios que operan Baloto desde 2022 es Grupo Empresarial en Línea (Gelsa), la empresa dueña de la marca Paga Todo: lleva más de 20 años en el chance de Bogotá y Cundinamarca, en 2022 tuvo ingresos de más de $752.000 millones, ofrece más de 400 servicios (juegos, recargas, giros, pagos, seguros) y en 2023 aportó más de $67.000 millones a la salud",
+  "pregunta_principal": "¿Sabías que Paga Todo es socio de Baloto?",
+  "youtube": {
+    "titulo": "Baloto, la lotería de Colombia: ¿quién la opera y dónde pagan recibos los colombianos?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Baloto es del Estado. Pero un socio suyo tiene locales donde seguro pagas recibos. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pagas recibos"
+      ],
+      "titulo": "¿Socio de [[Baloto]]?",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es Gelsa, una de las dos que operan Baloto.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gelsa"
+      ],
+      "fecha": "may. 2022",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Gelsa · 50 %"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Redcolsa · 50 %"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lleva más de 20 años en el chance de Bogotá y Cundinamarca.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "20 años"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+20 años",
+          "etiqueta": "en el chance de Bogotá y Cundinamarca",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2022 sus ingresos pasaron de 752.000 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "752.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$752.000M",
+          "etiqueta": "ingresos de Gelsa en 2022",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Vende más de 400 servicios: recargas, giros, pagos y seguros.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "400 servicios"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Recargas y giros"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Pagos y seguros"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Su marca es Paga Todo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá street",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Paga Todo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es [[Paga Todo]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "En 2023 aportó más de 67.000 millones a la salud.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "67.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$67.000M",
+          "etiqueta": "aporte de Gelsa a la salud en 2023",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien paga recibos en Paga Todo sin saberlo.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Dónde pagas recibos que es socio de Baloto? En Paga Todo. Desde el 25 de mayo de 2022, Baloto lo opera por concesión de Coljuegos el Operador Nacional de Juegos S.A.S., 50 % del Grupo Empresarial en Línea (Gelsa) y 50 % de Redcolsa, según El Tiempo y La República. Gelsa es la compañía titular de la marca Paga Todo (La República, 27 abr. 2021; Portafolio, 3 abr. 2023) y, según La República, el único concesionario autorizado para operar el chance en Bogotá y Cundinamarca; las dos socias llevan más de 20 años en los juegos de suerte y azar (La República, 3 may. 2022). Redcolsa opera en el Valle del Cauca con la marca Gane (El Tiempo).\n\nEn 2022 los ingresos de Gelsa superaron los $752.000 millones, 17,1 % más que en 2021, y su aporte a la salud fue de $63.500 millones (Portafolio, 3 abr. 2023). En 2023 aportó más de $67.000 millones a la salud (Portafolio, 31 jul. 2024). Paga Todo ofrece más de 400 soluciones en juegos, recargas, pagos, giros, corresponsalía bancaria y seguros (El Tiempo, 3 may. 2022).\n\nFuentes: El Tiempo (3 may. 2022), La República (27 abr. 2021 y 3 may. 2022), Portafolio (3 abr. 2023 y 31 jul. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Baloto",
+    "#PagaTodo",
+    "#Gelsa",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Operador Nacional de Juegos: Grupo Gelsa (Bogotá y Cundinamarca) y Redcolsa (Valle del Cauca), trayectoria de más de 20 años en juegos de suerte y azar; opera Baloto desde el 25 de mayo de 2022 por cinco años",
+      "url": "https://www.larepublica.co/empresas/baloto-cambio-de-operador-y-se-anticipo-distintos-cambios-para-su-funcionamiento-3355966"
+    },
+    {
+      "afirmacion": "Gelsa, presente desde hace dos décadas, es dueña de la marca Paga Todo y ofrece más de 400 soluciones en juegos, recargas, pagos, giros, corresponsalía bancaria y seguros; Redcolsa tiene la marca Gane",
+      "url": "https://www.eltiempo.com/economia/empresas/baloto-asi-funcionara-el-juego-de-azar-mas-exitoso-de-colombia-669549"
+    },
+    {
+      "afirmacion": "Grupo Empresarial en Línea S.A. es la compañía titular de la marca Paga Todo y el único concesionario autorizado para operar el chance en Bogotá y Cundinamarca",
+      "url": "https://www.larepublica.co/empresas/compania-titular-de-paga-todo-tuvo-ingresos-por-mas-de-515-000-millones-en-2020-3160534"
+    },
+    {
+      "afirmacion": "Grupo Gelsa, titular de Paga Todo: ingresos de más de $752.000 millones en 2022 (17,1 % más); aporte a la salud de $63.500 millones en 2022",
+      "url": "https://www.portafolio.co/negocios/empresas/compania-titular-de-paga-todo-reporto-crecimiento-de-17-1-en-ingresos-580890"
+    },
+    {
+      "afirmacion": "Gelsa: en 2023 más de $67.000 millones de aportes a la salud; opera Baloto y MiLoto",
+      "url": "https://www.portafolio.co/negocios/empresas/los-nuevos-productos-que-prepara-grupo-gelsa-como-parte-de-su-apuesta-por-la-innovacion-610055"
+    },
+    {
+      "afirmacion": "Coljuegos adjudicó por 5 años a Operador Nacional de Juegos S.A.S., 50 % Redcolsa y 50 % Grupo Empresarial En Línea",
+      "url": "https://www.eltiempo.com/economia/empresas/baloto-colombia-quien-es-el-nuevo-administrador-del-juego-669391"
+    }
+  ],
+  "respuesta": [
+    "Paga Todo"
+  ]
+}
