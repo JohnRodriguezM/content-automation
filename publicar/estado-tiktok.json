@@ -405,9 +405,41 @@
         "postId": "6b1da5983f2b9330bd8728cb",
         "franja": "16:30",
         "cuando": "2026-12-12T16:30",
-        "estado": "scheduled",
+        "estado": "published",
         "url": "",
         "en": "2026-12-12T19:50:39.831Z"
+      },
+      "carrusel:2026-12-12-mercado-libre-contra-temu": {
+        "postId": "6b1de6497728537793e803e8",
+        "franja": "carrusel 20:45",
+        "cuando": "2026-12-12T20:45",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-13T00:25:37.800Z"
+      },
+      "2026-12-12-mercado-libre-contra-temu": {
+        "postId": "6b1de6527728537793e80415",
+        "franja": "19:30",
+        "cuando": "2026-12-12T19:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-13T00:25:37.800Z"
+      },
+      "2026-12-12-pepe-ganga-dueno": {
+        "postId": "6b1de680948e87e16f336fd0",
+        "franja": "21:00",
+        "cuando": "2026-12-12T21:00",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-13T00:25:37.800Z"
+      },
+      "2026-12-12-tigo-sic-noticia-parte-2": {
+        "postId": "6b1de68925876930524e1fe4",
+        "franja": "21:45",
+        "cuando": "2026-12-12T21:45",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-13T00:25:37.800Z"
       }
     },
     "youtube": {
@@ -832,9 +864,41 @@
         "postId": "6b1da59aad85737016dd5cb0",
         "franja": "16:30",
         "cuando": "2026-12-12T16:30",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=wW-dkN7ib_s",
+        "en": "2026-12-12T19:50:39.831Z"
+      },
+      "2026-11-26-cencosud-makro": {
+        "postId": "6b1de60a7728537793e802f6",
+        "franja": "archivo 2026-12-12",
+        "cuando": "2026-12-12T21:30",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-12T19:50:39.831Z"
+        "en": "2026-12-13T00:25:37.800Z"
+      },
+      "2026-12-12-mercado-libre-contra-temu": {
+        "postId": "6b1de65325876930524e1f58",
+        "franja": "19:30",
+        "cuando": "2026-12-12T19:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-13T00:25:37.800Z"
+      },
+      "2026-12-12-pepe-ganga-dueno": {
+        "postId": "6b1de681948e87e16f336fe4",
+        "franja": "21:00",
+        "cuando": "2026-12-12T21:00",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-13T00:25:37.800Z"
+      },
+      "2026-12-12-tigo-sic-noticia-parte-2": {
+        "postId": "6b1de68bf580dc1c61be9765",
+        "franja": "21:45",
+        "cuando": "2026-12-12T21:45",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-13T00:25:37.800Z"
       }
     }
   },
