@@ -1,0 +1,287 @@
+{
+  "id": "2026-12-12-susfinanzas-credito-2-por-ciento",
+  "pilar": "negocios",
+  "narrador": "john",
+  "logo": {
+    "busqueda": "Logo Susfinanzas",
+    "url": "https://susfinanzas.info/img/Logo-Susfinanzas-Principal-Blanco%20(3).webp",
+    "credito": "Logo: Susfinanzas",
+    "licencia": "Uso solo para muestra al cliente",
+    "pagina": "https://susfinanzas.info/",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "marca": {
+    "primario": "#1F368A",
+    "acento": "#F0C202",
+    "tinta": "#13286B",
+    "cierre": "Estudio gratis de tu extracto",
+    "contacto": "susfinanzas.info"
+  },
+  "portada": {
+    "texto": "¿Crédito al [[2 %]]?",
+    "dato": "Lo que hay hoy",
+    "foto": "1.1",
+    "serie": "Existimos para ayudar"
+  },
+  "tema": "El plan País de Propietarios habla de créditos de vivienda al 2 % a 30 años, pero las reglas de Mi Casa Milagro salen en 2027 y las tasas hoy rondan el 14 %; quien ya tiene crédito puede abonar a capital sin multa (Ley 546 de 1999)",
+  "pregunta_principal": "¿Ya tienes crédito de vivienda?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Crédito de vivienda al 2 %? Esto es lo que hay hoy.",
+      "destacar": [
+        "2 %"
+      ],
+      "titulo": "¿Crédito al [[2 %]]?",
+      "orden": "ff",
+      "imagenes": [
+        {
+          "busqueda": "Torres del Parque Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El plan del Gobierno, País de Propietarios, habla de créditos al 2 % a 30 años.",
+      "destacar": [
+        "País de Propietarios"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "País de [[Propietarios]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pero las reglas salen en 2027, y aún no hay fecha ni montos.",
+      "destacar": [
+        "2027"
+      ],
+      "segun": "según Infobae",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2027",
+          "etiqueta": "primer semestre: reglas de Mi Casa Milagro",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Casa de Nariño Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[thoughtful] Hoy, un crédito de vivienda cobra cerca del 14 % al año.",
+      "destacar": [
+        "14 %"
+      ],
+      "segun": "según Asuntos Legales",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2 %",
+            "texto": "la meta del plan",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "14 %",
+            "texto": "lo que se cobra hoy",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y si ya tienes crédito, los anuncios no dicen nada.",
+      "destacar": [
+        "ya tienes crédito"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Y si ya [[debes]]?",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Torres del Parque Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo que sí existe: la Ley 546 te deja abonar a capital sin multa.",
+      "destacar": [
+        "sin multa"
+      ],
+      "segun": "según la Ley 546 de 1999",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Abono a capital"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Sin multa"
+            }
+          ]
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y tú eliges si baja la cuota o el plazo.",
+      "destacar": [
+        "cuota",
+        "plazo"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Baja la cuota"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Recorta el plazo"
+            }
+          ]
+        }
+      ],
+      "orden": "fp",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Pide gratis el estudio de tu extracto en Susfinanzas. Ellos van a tu banco.",
+      "destacar": [
+        "gratis"
+      ],
+      "orden": "f",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Estudio gratis"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Propuesta a tu banco"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "caption": "El plan de vivienda del Gobierno, País de Propietarios, plantea créditos de vivienda al 2 % anual a 30 años (El Tiempo, 24 de junio de 2026). El 26 de noviembre, el ministro de Vivienda, Jaime Andrés Beltrán, dijo que las reglas de Mi Casa Milagro, el programa que reemplaza a Mi Casa Ya, se publicarán en el primer semestre de 2027; todavía no hay fecha, montos ni requisitos (Infobae, 26 de noviembre de 2026).\n\nMientras tanto, las tasas de los créditos hipotecarios rondan el 14 % anual (Asuntos Legales). Los anuncios no incluyen medidas para quienes ya tienen un crédito de vivienda.\n\nLo que sí existe hoy: la Ley 546 de 1999 permite abonar a capital en cualquier momento sin penalidad, y el deudor elige si el abono reduce la cuota o el plazo. Susfinanzas estudia el extracto gratis y radica la propuesta ante el banco.\n\nFuentes: El Tiempo (24-jun-2026), Infobae (26-nov-2026), Asuntos Legales (2026), Ley 546 de 1999, susfinanzas.info.",
+  "hashtags": [
+    "#Susfinanzas",
+    "#CreditoDeVivienda",
+    "#Ley546",
+    "#MiCasaMilagro",
+    "#FinanzasPersonales"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "País de Propietarios: préstamos de vivienda a largo plazo con interés del 2 % anual a 30 años",
+      "url": "https://www.eltiempo.com/amp/economia/sectores/el-plan-de-abelardo-de-la-espriella-para-reactivar-la-construccion-pais-de-propietarios-creditos-al-2-subsidios-mi-casa-ya-2-0-y-menos-tramites-3566774"
+    },
+    {
+      "afirmacion": "El ministro de Vivienda, Jaime Andrés Beltrán, dijo el 26 de noviembre que las reglas de Mi Casa Milagro se publicarán en el primer semestre de 2027; montos, presupuesto y condiciones aún no definidos",
+      "url": "https://www.infobae.com/colombia/2026/11/26/gobierno-de-abelardo-de-la-espriella-confirmo-el-regreso-del-subsidio-de-vivienda-mi-casa-ya-ahora-se-llamara-mi-casa-milagro/"
+    },
+    {
+      "afirmacion": "Las tasas hipotecarias efectivas rondan hoy el 14 % anual",
+      "url": "https://www.asuntoslegales.com.co/consultorio/vivienda-en-colombia-subsidios-tasas-y-lo-que-viene-con-el-nuevo-gobierno-4465640"
+    },
+    {
+      "afirmacion": "Ley 546 de 1999: prepago total o parcial en cualquier momento sin penalidad; el deudor elige reducir cuota o plazo",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_0546_1999.htm"
+    },
+    {
+      "afirmacion": "Susfinanzas estudia el extracto gratis y radica la propuesta ante el banco",
+      "url": "https://susfinanzas.info/"
+    }
+  ],
+  "respuesta": [
+    "Ley 546"
+  ]
+}
