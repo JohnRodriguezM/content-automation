@@ -1,0 +1,235 @@
+{
+  "id": "2026-12-14-respuesta-arturo-calle-tiendas-solas-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿A quién quiere vestir ahora [[Arturo Calle]]?",
+    "dato": "Desde 2021",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "youtube": {
+    "titulo": "Arturo Calle, la marca de ropa de hombre de Colombia: ¿qué cliente nuevo está buscando?"
+  },
+  "tema": "Arturo Calle, marca enfocada por décadas en ropa de hombre, lanzó Arturo Calle Woman en 2021 con unos $4.000 millones y córners en 61 tiendas; en 2023 abrió en Barranquilla su primera tienda 100 % para mujeres; la línea creció 30 % en 2025 y ya es el 15 % de sus ventas (meta de 2021: 25 %)",
+  "pregunta_principal": "¿Sabías que Arturo Calle ya no viste solo hombres?",
+  "respuesta": [
+    "mujeres"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes cómo gana Arturo Calle con las tiendas solas. Pero ahora va por otro cliente. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Sede tienda de ropa Arturo Calle, Suba - Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otro cliente"
+      ],
+      "titulo": "¿A quién va a vestir [[ahora]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Por décadas se enfocó en los hombres.",
+      "imagenes": [
+        {
+          "busqueda": "men's suits store",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "hombres"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Por décadas: [[hombres]]"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2021 invirtió unos 4.000 millones de pesos para cambiar eso.",
+      "imagenes": [
+        {
+          "busqueda": "Centro Comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4.000 millones"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$4.000M",
+          "etiqueta": "inversión inicial en 2021"
+        }
+      ],
+      "fecha": "2021"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Arrancó en 61 de sus tiendas.",
+      "imagenes": [
+        {
+          "busqueda": "Arturo Calle tienda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "61"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "61",
+          "etiqueta": "tiendas con espacio nuevo",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2023 abrió en Barranquilla su primera tienda solo para ese cliente.",
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Barranquilla",
+        "exclusiva"
+      ],
+      "segun": "según Forbes",
+      "fecha": "2023",
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Forbes Colombia",
+          "fecha": "18 sep. 2023",
+          "titular": "Arturo Calle apuesta por el mercado femenino",
+          "resaltar": "primera tienda"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Son las mujeres. Arturo Calle Woman creció 30 % en 2025.",
+      "imagenes": [
+        {
+          "busqueda": "shop window mannequins",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mujeres",
+        "30 %"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Arturo Calle [[Woman]]"
+        }
+      ],
+      "segun": "según Valora Analitik"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Ya es el 15 % de sus ventas. Su meta: 25 %.",
+      "imagenes": [
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 %",
+        "25 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "15 %",
+          "etiqueta": "de las ventas ya es ropa de mujer",
+          "progreso": 0.15
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien cree que Arturo Calle solo viste hombres.",
+      "imagenes": [
+        {
+          "busqueda": "Sede tienda de ropa Arturo Calle, Suba - Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "No solo [[hombres]]"
+        }
+      ]
+    }
+  ],
+  "caption": "Arturo Calle se hizo famosa vistiendo hombres. Durante décadas el negocio se enfocó en ropa masculina, hasta que en 2021 decidió abrir una línea para mujeres (Valora Analitik, 26 abr. 2021).\n\nArturo Calle Woman salió en mayo de 2021, el mes de la madre, con una inversión inicial de unos $4.000 millones y córners en 61 puntos de venta del país. La meta que se puso la empresa: que la ropa de mujer llegue al 25 % de sus ventas (La República, 27 abr. 2021). En septiembre de 2023 abrió en Mallplaza Buenavista, Barranquilla, su primera tienda 100 % para mujeres (Forbes Colombia, 18 sep. 2023).\n\nEn 2025 la línea Woman creció 30 % y hoy es el 15 % de las ventas totales de la compañía (Valora Analitik, 4 may. 2026; Modaes, 5 may. 2026).\n\nFuentes: La República (27 abr. 2021), Valora Analitik (26 abr. 2021 y 4 may. 2026), Forbes Colombia (18 sep. 2023), Modaes (5 may. 2026).",
+  "hashtags": [
+    "#ArturoCalle",
+    "#ArturoCalleWoman",
+    "#MarcasColombianas",
+    "#ModaColombiana",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Arturo Calle Woman se lanza en mayo de 2021; inversión inicial de unos $4.000 millones; córners en 61 puntos de venta; meta de que la ropa femenina llegue al 25 % de las ventas",
+      "url": "https://www.larepublica.co/empresas/esperamos-que-las-marcas-de-ropa-femenina-representen-25-del-total-de-las-ventas-3159990"
+    },
+    {
+      "afirmacion": "La línea femenina marca un cambio frente a un negocio que se había enfocado en artículos para hombres (2021)",
+      "url": "https://www.valoraanalitik.com/exclusivo-arturo-calle-lanza-linea-femenina-y-revela-expansion-internacional/"
+    },
+    {
+      "afirmacion": "Primera tienda 100 % para mujeres en Mallplaza Buenavista, Barranquilla (septiembre de 2023)",
+      "url": "https://forbes.co/2023/09/18/negocios/arturo-calle-apuesta-por-el-mercado-femenino-abrio-su-primera-tienda-100-para-mujeres/"
+    },
+    {
+      "afirmacion": "La línea Woman creció 30 % entre 2024 y 2025 y representa el 15 % de las ventas totales",
+      "url": "https://www.valoraanalitik.com/?p=577371"
+    },
+    {
+      "afirmacion": "La categoría femenina creció 30 % en 2025 y aporta el 15 % de las ventas",
+      "url": "https://www.modaes.com/empresas/arturo-calle-acelera-en-mujer-que-ya-aporta-el-15-y-preve-crecer-un-20-en-2026"
+    }
+  ]
+}
