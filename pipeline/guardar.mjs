@@ -15,6 +15,12 @@
  *                   y aprendizajes/<fecha>.md (lo que se aprendió ese día). Sin nombres de usuario.
  * TIPO=pedidos    DATOS: { "pedidos": [ { "marca": "Frisby", "fecha": "AAAA-MM-DD", "comentario": "<texto>", "video": "<id del guion o url>", "red": "tiktok" } ] }
  *                 → se agregan a temas/pedidos.json (sin nombres de usuario; un mismo comentario no se repite).
+ * TIPO=senales    DATOS: { "senales": [ { "id": "<id del comentario>", "fecha": "AAAA-MM-DD", "red": "tiktok",
+ *                   "tipo": "negocio|problema|pregunta", "tema": "<2-4 palabras: ventas, crédito, comisiones…>",
+ *                   "resumen": "<el problema en palabras propias, máx. 200>", "video": "<id del guion>" } ] }
+ *                 → temas/senales.json: lo que la audiencia dice que le cuesta o necesita (de ahí sale el producto
+ *                   que se le puede vender). Sin nombres, @, teléfonos, correos ni enlaces: se borran. Un mismo
+ *                   comentario (id) no se repite.
  *
  * TIPO=lista     DATOS: { "listas": [ { "id": "AAAA-MM-DD-lista-slug", "lista": {…} } ], "mensaje": "…" }
  *                 → listas/<id>.json (carrusel guardable, experimento IG2; formato en pipeline/lista.ts). Un id que ya
@@ -48,7 +54,7 @@ if (TIPO === "revision") {
   if (!estrategia && !bitacora) throw new Error("estrategia: manda estrategia, bitacora o las dos");
   const sinUsuarios = (t) => t.replace(/@(?!johnjrodriguez)[\w.]{2,}/gi, "@…").trim() + "\n";
   if (estrategia !== undefined) {
-    if (typeof estrategia !== "string" || !/^# Estrategia/.test(estrategia.trim()) || estrategia.length > 35000)
+    if (typeof estrategia !== "string" || !/^# Estrategia/.test(estrategia.trim()) || estrategia.length > 40000)
       throw new Error('estrategia: tiene que empezar con "# Estrategia" y tener menos de 35.000 caracteres');
     await writeFile("estrategia.md", sinUsuarios(estrategia));
     console.log("GUARDADO estrategia.md");
@@ -77,6 +83,41 @@ if (TIPO === "revision") {
   }
   await salida("archivos", escritos.join(" "));
   await salida("mensaje", datos?.mensaje || `Listas ${escritos.map((r) => r.slice(7, 17)).join(", ")}`);
+} else if (TIPO === "senales") {
+  const nuevos = Array.isArray(datos) ? datos : datos?.senales || [];
+  if (!nuevos.length || nuevos.length > 60) throw new Error("senales: entre 1 y 60 por llamada");
+  const ruta = "temas/senales.json";
+  const lista = existsSync(ruta) ? JSON.parse(await readFile(ruta, "utf8")) : [];
+  const ya = new Set(lista.map((x) => `${x.red}|${x.id}`));
+  const limpio = (t, max) => String(t || "")
+    .replace(/https?:\/\/\S+|www\.\S+/gi, "[enlace]")
+    .replace(/\S+@\S+\.\S+/g, "[correo]")
+    .replace(/@\S+/g, "@…")
+    .replace(/\+?\d[\d\s().-]{6,}\d/g, "[número]")
+    .replace(/\s+/g, " ").trim().slice(0, max);
+  let n = 0;
+  for (const x of nuevos) {
+    const tipo = String(x?.tipo || "");
+    const e = {
+      id: String(x?.id || "").slice(0, 80),
+      fecha: /^\d{4}-\d{2}-\d{2}$/.test(x?.fecha || "") ? x.fecha : new Date().toISOString().slice(0, 10),
+      red: String(x?.red || "").slice(0, 10),
+      tipo,
+      tema: limpio(x?.tema, 40).toLowerCase(),
+      resumen: limpio(x?.resumen, 200),
+      video: String(x?.video || "").slice(0, 120),
+    };
+    if (!e.id || !["negocio", "problema", "pregunta"].includes(tipo) || !e.resumen || !e.tema) {
+      console.log(`✘ señal inválida: ${JSON.stringify(x).slice(0, 100)}`); continue;
+    }
+    if (ya.has(`${e.red}|${e.id}`)) continue;
+    ya.add(`${e.red}|${e.id}`); lista.push(e); n++;
+    console.log(`SENAL ${e.tipo} · ${e.tema} (${e.red})`);
+  }
+  await writeFile(ruta, JSON.stringify(lista, null, 2) + "\n");
+  console.log(`== señales nuevas: ${n} (total ${lista.length})`);
+  await salida("archivos", "");
+  await salida("mensaje", `Señales de producto: ${n} nueva(s) [skip ci]`);
 } else if (TIPO === "pedidos") {
   const nuevos = Array.isArray(datos) ? datos : datos?.pedidos || [];
   if (!nuevos.length || nuevos.length > 50) throw new Error("pedidos: entre 1 y 50 por llamada");

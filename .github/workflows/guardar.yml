@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       tipo:
-        description: "guion | revision | pedidos | estrategia | lista"
+        description: "guion | revision | pedidos | senales | estrategia | lista"
         required: false
         default: guion
       datos:
@@ -68,7 +68,7 @@ jobs:
           git config user.name "Claude"
           git config user.email "noreply@anthropic.com"
           git add guiones temas/historial.json temas/pedidos.json
-          for d in revisiones aprendizajes estrategia.md listas; do if [ -e "$d" ]; then git add "$d"; fi; done
+          for d in revisiones aprendizajes estrategia.md listas temas/senales.json; do if [ -e "$d" ]; then git add "$d"; fi; done
           if git diff --cached --quiet; then echo "Sin cambios: nada que guardar"; echo "cambios=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "cambios=1" >> "$GITHUB_OUTPUT"
           git commit -q -m "$MENSAJE"
