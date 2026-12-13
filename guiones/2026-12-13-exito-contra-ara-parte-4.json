@@ -1,0 +1,271 @@
+{
+  "id": "2026-12-13-exito-contra-ara-parte-4",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Dónde está la cadena gigante del dueño de [[Ara]]?",
+    "dato": "Casi 8 veces más grande",
+    "foto": "1.1",
+    "serie": "Parte 4"
+  },
+  "tema": "El dueño de Ara, Jerónimo Martins, tiene en Polonia a Biedronka: 3.882 tiendas y 25.343 millones de euros en ventas en 2025, casi ocho veces lo que vendió Ara (3.228 millones de euros, 1.653 tiendas); Biedronka es la mayor cadena de descuento de Polonia y pesa cerca del 70 % de las ventas del grupo (36.000 millones de euros)",
+  "pregunta_principal": "¿Dónde está la cadena más grande del dueño de Ara?",
+  "respuesta": [
+    "Polonia",
+    "Biedronka"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Ara casi alcanza al Éxito. Pero su dueño tiene otra cadena casi ocho veces más grande. ¿Dónde?",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ocho veces"
+      ],
+      "titulo": "El otro gigante del dueño de [[Ara]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara es del grupo portugués Jerónimo Martins.",
+      "imagenes": [
+        {
+          "busqueda": "View of Lisbon and Tejo - 01",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Jerónimo Martins"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lisboa",
+          "etiqueta": "Jerónimo Martins · Lisboa"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, Ara vendió unos 3.200 millones de euros, con 1.653 tiendas.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3.200 millones"
+      ],
+      "segun": "según Jerónimo Martins",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "€3.228 M",
+          "etiqueta": "ventas de Ara en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Esa otra cadena vendió 25.300 millones de euros.",
+      "imagenes": [
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25.300 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · millones de €",
+          "items": [
+            {
+              "texto": "Ara",
+              "valor": 3228,
+              "etiqueta": "3.228"
+            },
+            {
+              "texto": "La otra",
+              "valor": 25343,
+              "etiqueta": "25.343"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Tiene 3.882 tiendas, la mayor cadena de descuento de su país.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3.882"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1.653",
+            "texto": "tiendas Ara",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "3.882",
+            "texto": "tiendas de la otra",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Se llama Biedronka y está en Polonia.",
+      "imagenes": [
+        {
+          "busqueda": "2016 Sklep Biedronka",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Biedronka",
+        "Polonia"
+      ],
+      "titulo": "[[Biedronka]], Polonia",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "ruta": true,
+          "puntos": [
+            {
+              "lugar": "varsovia",
+              "etiqueta": "Polonia · Biedronka"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Siete de cada diez euros que vende el grupo salen de Biedronka.",
+      "imagenes": [
+        {
+          "busqueda": "2016 Sklep Biedronka",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "View of Lisbon and Tejo - 01",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Siete de cada diez"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "70 %",
+          "etiqueta": "de las ventas del grupo",
+          "progreso": 0.7
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Dónde está la cadena gigante del dueño de Ara? Tiendas Ara es del grupo portugués Jerónimo Martins. En 2025 Ara vendió 3.228 millones de euros (+13,3 %) y cerró el año con 1.653 tiendas en Colombia, según el informe anual del grupo.\n\nPero la joya del grupo está en Polonia: Biedronka, la mayor cadena de tiendas de descuento de ese país (Portafolio, 20 ago. 2026). En 2025 vendió 25.343 millones de euros, casi ocho veces lo de Ara, y terminó el año con 3.882 tiendas (informe anual de Jerónimo Martins).\n\nEl grupo vendió en total unos 36.000 millones de euros en 2025 (ESM Magazine, ene. 2026): siete de cada diez euros salieron de Biedronka.\n\nFuentes: Jerónimo Martins, Informe Anual 2025 (Biedronka y Ara); ESM Magazine (ene. 2026); Portafolio (20 ago. 2026).",
+  "hashtags": [
+    "#TiendasAra",
+    "#JeronimoMartins",
+    "#Biedronka",
+    "#Supermercados",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Biedronka 2025: ventas de 25.343 millones de euros (+7,5 %), 3.882 tiendas al cierre de 2025",
+      "url": "https://reports.jeronimomartins.com/annual-report/2025/management-report/performance-of-the-business-areas/food-distribution/biedronka.html"
+    },
+    {
+      "afirmacion": "Ara 2025: ventas de 3.228 millones de euros (+13,3 %), 1.653 tiendas",
+      "url": "https://reports.jeronimomartins.com/annual-report/2025/management-report/performance-of-the-business-areas/food-distribution/ara.html"
+    },
+    {
+      "afirmacion": "Ventas del grupo Jerónimo Martins en 2025: 36.000 millones de euros; Biedronka 25.300 millones; Ara 3.200 millones y 1.653 tiendas",
+      "url": "https://www.esmmagazine.com/retail/jeronimo-martins-2025-sales-up-7-6-to-e36bn-304016"
+    },
+    {
+      "afirmacion": "Jerónimo Martins, dueña de Tiendas Ara, controla Biedronka, considerada la mayor cadena de tiendas de descuento de Polonia",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-jeronimo-martins-la-empresa-duena-de-tiendas-ara-que-donara-12-millones-de-euros-a-colombia-500848"
+    }
+  ]
+}
