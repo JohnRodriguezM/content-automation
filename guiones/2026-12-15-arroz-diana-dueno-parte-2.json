@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-15-arroz-diana-dueno-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué gaseosa es de los dueños de [[Arroz Diana]]?",
+    "dato": "Nació en 1947",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Grupo Diana (familia Murra, dueña de Arroz Diana) se diversificó: aceite propio en 2010 y margarina y bebidas en 2012 (Portafolio, 2014); compró la Embotelladora de Bebidas del Tolima, dueña de las gaseosas Glacial (Valora Analitik, 2025); Glacial nació en 1947 en Mariquita, Tolima, todavía embotella allá y llega a la Costa, el Eje Cafetero, el Pacífico, Antioquia, el Huila y el Tolima (El Nuevo Día, 2022; Las2orillas, 2025)",
+  "pregunta_principal": "¿Sabías que Glacial es de los dueños de Arroz Diana?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Arroz Diana es de los Murra. Pero también tienen una gaseosa. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Cultivo de arroz (164326235)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "glass soda bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "gaseosa"
+      ],
+      "titulo": "Arroz… ¿y [[gaseosa]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Empezaron con un molino en El Espinal, Tolima, en 1964.",
+      "imagenes": [
+        {
+          "busqueda": "Cultivo de arroz (164326235)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "rice grains",
+          "fuente": "commons",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1964"
+      ],
+      "fecha": "1964",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1964",
+          "etiqueta": "primer molino, El Espinal (Tolima)",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2010 fueron más allá del arroz con su propio aceite.",
+      "imagenes": [
+        {
+          "busqueda": "cooking oil bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "rice grains",
+          "fuente": "commons",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "aceite"
+      ],
+      "fecha": "2010",
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Arroz Diana"
+            },
+            {
+              "icono": "documentos",
+              "texto": "2010 · aceite propio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Luego sumaron margarina. Y compraron una embotelladora tolimense.",
+      "imagenes": [
+        {
+          "busqueda": "margarine",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "bottling line",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "embotelladora"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Del molino a la [[embotelladora]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Una gaseosa nacida en 1947, en Mariquita.",
+      "imagenes": [
+        {
+          "busqueda": "Mariquita Tolima",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "glass soda bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1947"
+      ],
+      "fecha": "1947",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1947",
+          "etiqueta": "nace la gaseosa en Mariquita",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Es Glacial. Y todavía se embotella allá, en Mariquita.",
+      "imagenes": [
+        {
+          "busqueda": "bottling line",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Mariquita Tolima",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Glacial"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es [[Glacial]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Hoy llega a la Costa, el Eje Cafetero, el Pacífico, Antioquia y el Huila.",
+      "imagenes": [
+        {
+          "busqueda": "Paisaje desde una montaña en Villavicencio meta Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "glass soda bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Costa",
+        "Eje Cafetero"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Costa · Eje Cafetero · Pacífico"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Antioquia · Huila · Tolima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien toma Glacial sin saber que es de Diana.",
+      "imagenes": [
+        {
+          "busqueda": "Cultivo de arroz (164326235)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Qué gaseosa es de los dueños de Arroz Diana? Glacial. Grupo Diana, de la familia Murra, nació en 1964 con un molino en El Espinal (Tolima). Según Portafolio (25 abr. 2014), su primer paso fuera del arroz fue su propio aceite, en 2010, y en 2012 entró a margarinas y a bebidas con las gaseosas y aguas Glacial.\n\nValora Analitik (12 mar. 2025) cuenta que el grupo compró la Embotelladora de Bebidas del Tolima, conocida por las gaseosas Glacial. Según El Nuevo Día (2 ago. 2022), Glacial fue inaugurada en 1947 en Mariquita, su planta sigue allí y es una marca querida en la Costa, el Eje Cafetero, el Pacífico, Antioquia, el Huila y el Tolima. Las2orillas (23 jul. 2025) también ubica su operación en Mariquita y su llegada a esas regiones.\n\nFuentes: Portafolio (25 abr. 2014), Valora Analitik (12 mar. 2025), El Nuevo Día (2 ago. 2022), Las2orillas (23 jul. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#ArrozDiana",
+    "#Glacial",
+    "#Tolima",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Dicorp (Arroz Diana) nació en 1964 en El Espinal como Molino Murra; en 2010 creó el aceite Rica Palma, su primer paso de diversificación; en 2012 entró a margarinas (Gustosita) y bebidas (gaseosas y aguas Glacial)",
+      "url": "https://www.portafolio.co/negocios/empresas/arroz-diana-aceites-bebidas-62562"
+    },
+    {
+      "afirmacion": "Grupo Diana adquirió la Embotelladora de Bebidas del Tolima, reconocida por la marca de gaseosas Glacial; Molino Murra 1964",
+      "url": "https://www.valoraanalitik.com/?p=446213"
+    },
+    {
+      "afirmacion": "Glacial fue inaugurada en 1947 en Mariquita; planta en Mariquita; marca querida en la Costa Caribe, Eje Cafetero, Pacífico, Antioquia, Huila y Tolima; hace parte del Grupo Diana",
+      "url": "https://www.elnuevodia.com.co/economica/negocios/492417-glacial-cumple-75-anos-de-historia"
+    },
+    {
+      "afirmacion": "La familia Murra, conocida por Diana, compró Glacial; opera desde Mariquita y llega a la Costa Atlántica, el Eje Cafetero, el Pacífico, el Huila y el Tolima",
+      "url": "https://www.las2orillas.co/glacial-el-otro-negocio-de-los-murra-lejos-de-los-molinos-de-arroz-y-que-les-deja-millones-en-el-tolima/"
+    },
+    {
+      "afirmacion": "Primer molino en El Espinal (Tolima) en 1964; familia Murra",
+      "url": "https://www.noticiascaracol.com/economia/murio-jaime-abraham-murra-fundador-del-grupo-diana-esta-es-su-historia-rg10"
+    }
+  ],
+  "respuesta": [
+    "Glacial"
+  ]
+}
