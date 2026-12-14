@@ -1,0 +1,270 @@
+{
+  "id": "2026-12-14-arroz-roa-florhuila",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Arroz Roa]]?",
+    "dato": "El arroz de Mustafá",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Arroz Roa: Molinos Roa lo fundaron en 1968 en Neiva los hermanos Rafael Vicente, Aníbal y Ramón Hernando Roa Villamil; Mustafá desde 1985; en 2014 se fusionó y nació la Organización Roa Florhuila; 22-25 % del mercado nacional, 9 plantas, ingresos de $1,6 billones en el ranking con corte a 2024",
+  "pregunta_principal": "¿Quién es el dueño de Arroz Roa?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Mustafá vende arroz desde 1985. Pero Roa es un apellido. ¿Sabes de quién?",
+      "imagenes": [
+        {
+          "busqueda": "Cultivo de arroz",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Arroz 097",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Mustafá",
+        "1985"
+      ],
+      "titulo": "El arroz de [[Mustafá]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy vende hasta el 25 % del arroz del país, según La República.",
+      "imagenes": [
+        {
+          "busqueda": "Cultivo de arroz (164326235)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25 %"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "22-25 %",
+          "etiqueta": "del mercado nacional de arroz",
+          "progreso": 0.25
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y en 2024 reportó ingresos por 1,6 billones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Arroz 097",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,6 billones"
+      ],
+      "fecha": "2024",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1,6 B",
+          "etiqueta": "de ingresos, corte a 2024",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2014 se fusionó con otras arroceras. Así nació Roa Florhuila.",
+      "imagenes": [
+        {
+          "busqueda": "Cultivo de arroz",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2014"
+      ],
+      "fecha": "2014",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Nace [[Roa Florhuila]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy tiene nueve plantas en Huila, Tolima, Meta y Casanare.",
+      "imagenes": [
+        {
+          "busqueda": "Cultivo de arroz (164326235)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "nueve plantas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "9",
+          "etiqueta": "plantas en cuatro departamentos",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero el apellido viene de tres hermanos: los Roa Villamil.",
+      "imagenes": [
+        {
+          "busqueda": "Neiva, capital del departamento del Huila",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Centro de Neiva",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Roa Villamil"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Rafael Vicente Roa Villamil"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Aníbal Roa Villamil"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Ramón Hernando Roa Villamil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] En 1968 fundaron Molinos Roa, en Neiva, Huila.",
+      "imagenes": [
+        {
+          "busqueda": "Catedral de Neiva Huila",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Neiva, capital del departamento del Huila",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Neiva",
+        "1968"
+      ],
+      "fecha": "1968",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Del [[Huila]] a tu mesa",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En tu casa es Roa o es Diana?",
+      "imagenes": [
+        {
+          "busqueda": "Cultivo de arroz",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Arroz Roa? Molinos Roa lo fundaron en 1968 en Neiva, Huila, los hermanos Rafael Vicente, Aníbal y Ramón Hernando Roa Villamil, que desde 1961 estaban en el negocio del arroz. En 1985 lanzaron a Mustafá, “el señor arroz de las señoras”, y en 2014 la compañía se fusionó con otras empresas del sector y nació la Organización Roa Florhuila (El Colombiano, 19 abr. 2025).\n\nSu gerente dijo que tienen entre el 22 % y el 25 % del mercado nacional y nueve plantas en Huila, Tolima, Meta y Casanare (La República, 28 sep. 2024). En el ranking de arroceras con corte a 2024, Roa reportó ingresos por $1,6 billones (La República, 15 jul. 2025).\n\nFuentes: El Colombiano (19 abr. 2025), La República (28 sep. 2024 y 15 jul. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#ArrozRoa",
+    "#Huila",
+    "#Arroz",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Los hermanos Roa Villamil fundaron Molinos Roa en Neiva en 1968; Mustafá en 1985; fusión en 2014 y Organización Roa Florhuila; 22-25 % del mercado",
+      "url": "https://www.elcolombiano.com/negocios/fallece-anibal-roa-empresario-de-arroz-roa-molinos-IC27166680"
+    },
+    {
+      "afirmacion": "Participación de 22 % a 25 % del mercado nacional; nueve plantas en Huila, Tolima, Meta y Casanare",
+      "url": "https://www.larepublica.co/empresas/la-organizacion-roa-florhuila-tiene-alrededor-de-22-y-25-del-mercado-arrocero-3963366"
+    },
+    {
+      "afirmacion": "Roa reportó ingresos por $1,6 billones (ranking con corte a 2024)",
+      "url": "https://www.larepublica.co/empresas/las-tres-empresas-comercializadoras-de-arroz-mas-grandes-superan-4billones-al-ano-4178798"
+    }
+  ],
+  "respuesta": [
+    "Roa Villamil",
+    "Neiva"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Arroz Roa? El arroz de Mustafá en Colombia",
+    "gancho": "[curious] En Colombia, una marca vende hasta el 25 % del arroz. Se llama Roa. ¿Sabes quién está detrás?",
+    "pantalla": "Hasta el [[25 %]] del arroz"
+  }
+}

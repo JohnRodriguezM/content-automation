@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-14-winny-tecnoquimicas",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Winny]]?",
+    "dato": "Winny y MK, un solo dueño",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Winny y MK son de Tecnoquímicas: fundada en Bogotá en 1934 como Colombia Sales Company, sede en Cali desde 1954; Winny pasó el 50 % del mercado en 2013; marcas propias son el 96 % de los ingresos; la preside Francisco José Barberi, cuya familia es accionista",
+  "pregunta_principal": "¿Quién es el dueño de Winny?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Los pañales Winny y las pastillas MK son de la misma empresa. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Disposablediaper",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "A collection of generic medicine pills on a white background",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Winny",
+        "MK"
+      ],
+      "titulo": "Winny y MK, [[un dueño]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y también Bonfiest, Sal de Frutas Lua y Noraver.",
+      "imagenes": [
+        {
+          "busqueda": "A collection of generic medicine pills on a white background",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Droguería cruz verde Usaquén Btá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Bonfiest"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Bonfiest"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Sal de Frutas Lua"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Noraver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en Bogotá en 1934, como Colombia Sales Company.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1934"
+      ],
+      "fecha": "1934",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Colombia [[Sales]] Company",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 1954 se mudó a Cali. Y en 2013 Winny pasó la mitad del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Disposablediaper",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2013",
+        "mitad"
+      ],
+      "fecha": "2013",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+50 %",
+          "etiqueta": "del mercado de pañales en 2013",
+          "progreso": 0.5
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy el 96 % de lo que vende son marcas propias, según El Tiempo.",
+      "imagenes": [
+        {
+          "busqueda": "A collection of generic medicine pills on a white background",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "96 %"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "96 %",
+          "etiqueta": "de sus ingresos: marcas propias",
+          "progreso": 0.96
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La empresa se llama Tecnoquímicas.",
+      "imagenes": [
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorámica nocturna de Cali 2023",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Tecnoquímicas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Tecnoquímicas]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La preside Francisco José Barberi. Y su familia es accionista.",
+      "imagenes": [
+        {
+          "busqueda": "Cali Colombia skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorámica nocturna de Cali 2023",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Barberi"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Tecnoquímicas · Cali"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Familia Barberi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En tu casa fue Winny o fue Pequeñín?",
+      "imagenes": [
+        {
+          "busqueda": "Disposablediaper",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Winny? Los pañales Winny y las pastillas MK son de Tecnoquímicas, que según su propia historia nació en Bogotá el 17 de diciembre de 1934 como Colombia Sales Company y trasladó su sede a Cali en 1954. En 2013, Winny pasó el 50 % del mercado de pañales (Tecnoquímicas).\n\nLa empresa también tiene Sal de Frutas Lua, Bonfiest, Noraver, Crema No. 4 y CureBand, y sus marcas propias son el 96 % de los ingresos, según su presidente, Francisco Barberi (El Tiempo, 10 ene. 2025). La República contó que el principal accionista fue Barberi Ospina, que sus dos hijos son accionistas y que Francisco José Barberi preside la holding (La República, 31 may. 2014).\n\nFuentes: Tecnoquímicas (historia), El Tiempo (10 ene. 2025), La República (31 may. 2014).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Winny",
+    "#Tecnoquimicas",
+    "#MK",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Fundada en Bogotá el 17 de diciembre de 1934 como Colombia Sales Company; sede a Cali en 1954; Winny pasó el 50 % del mercado en 2013",
+      "url": "https://www.tqconfiable.com/asi-cambiamos-al-mundo/quienes-somos/historia/"
+    },
+    {
+      "afirmacion": "Marcas MK, Winny, Sal de Frutas Lua, Bonfiest, Noraver; marcas propias 96 % de los ingresos; presidente Francisco Barberi",
+      "url": "https://www.eltiempo.com/economia/empresas/con-inversion-de-40-millones-de-dolares-tecnoquimicas-apostara-al-ensanche-de-sus-plantas-3416600"
+    },
+    {
+      "afirmacion": "Barberi Ospina principal accionista; sus dos hijos son accionistas; Francisco José Barberi preside la holding",
+      "url": "https://www.larepublica.co/empresas/tecnoquimicas-el-gigante-farmaceutico-detras-de-mk-hidraplus-y-bonfiest-2128866"
+    }
+  ],
+  "respuesta": [
+    "Tecnoquímicas"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de los pañales Winny? La empresa detrás de MK en Colombia",
+    "gancho": "[curious] En Colombia, Winny y MK tienen el mismo dueño. Pañales y pastillas. ¿Sabes cuál es?",
+    "pantalla": "Winny y MK, [[un dueño]]"
+  }
+}

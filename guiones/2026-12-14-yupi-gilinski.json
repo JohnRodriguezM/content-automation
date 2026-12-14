@@ -1,0 +1,266 @@
+{
+  "id": "2026-12-14-yupi-gilinski",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Yupi]]?",
+    "dato": "Un apellido que conoces",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Yupi la fundaron en 1978 en Cali los hermanos Lazar e Isaac Gilinski; Inversionista Alcora tiene el 100 % de Productos Yupi; en marzo de 2025 Nutresa acordó llegar al 40 % de Alcora; Nutresa la preside Jaime Gilinski, su accionista principal; Yupi vende en 12 países",
+  "pregunta_principal": "¿Quién es el dueño de Yupi?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Yupi nació en Cali en 1978. Y su dueño tiene un apellido que conoces. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Traditionelle kartoffelchips",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1978"
+      ],
+      "titulo": "Los dueños de [[Yupi]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hace Yupis, Rizadas, Tozinetas, Chavitos y Tatos.",
+      "imagenes": [
+        {
+          "busqueda": "Traditionelle kartoffelchips",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Popcorn bag popped",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Rizadas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Rizadas · Tozinetas"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Chavitos · Tatos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y vende en 12 países, según Infobae.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Traditionelle kartoffelchips",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12 países"
+      ],
+      "segun": "según Infobae",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12",
+          "etiqueta": "países con Yupi",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En marzo de 2025 llegó un socio grande: Grupo Nutresa.",
+      "imagenes": [
+        {
+          "busqueda": "Grupo Nutresa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Nutresa"
+      ],
+      "fecha": "MAR. 2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Entra [[Nutresa]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Acordó quedarse con el 40 % de Alcora, la dueña del 100 % de Yupi.",
+      "imagenes": [
+        {
+          "busqueda": "Grupo Nutresa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 %"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40 %",
+          "etiqueta": "de Alcora, la dueña de Yupi",
+          "progreso": 0.4
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y aquí está el giro: a Nutresa la preside Jaime Gilinski, su mayor accionista.",
+      "imagenes": [
+        {
+          "busqueda": "Grupo Nutresa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Jaime Gilinski"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Nutresa"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Presidente: Jaime Gilinski"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Porque Yupi la fundaron dos hermanos: Lazar e Isaac Gilinski.",
+      "imagenes": [
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorámica nocturna de Cali 2023",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gilinski"
+      ],
+      "fecha": "1978",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Todo queda [[en casa]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Equipo Yupi o equipo Margarita?",
+      "imagenes": [
+        {
+          "busqueda": "Traditionelle kartoffelchips",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Yupi? Productos Yupi fue fundada en 1978 en Cali por los hermanos Lazar e Isaac Gilinski. Hace Rizadas, El Golpe, Tozinetas Fred, Chavitos, Tatos y Yupis, y está en 12 países (Infobae, 22 mar. 2025).\n\nEl 21 de marzo de 2025 Grupo Nutresa acordó capitalizar a Inversionista Alcora, dueña del 100 % de las acciones de Productos Yupi, para llegar al 40 % de esa sociedad. A Nutresa la preside desde enero de 2025 Jaime Gilinski Bacal, su accionista principal (Portafolio, 22 mar. 2025).\n\nFuentes: Infobae (22 mar. 2025), Portafolio (22 mar. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Yupi",
+    "#Gilinski",
+    "#Nutresa",
+    "#Pasabocas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Productos Yupi fundada en 1978 en Cali por Lazar e Isaac Gilinski; marcas; 12 países; Nutresa acordó el 40 % de Alcora, dueña del 100 % de Yupi",
+      "url": "https://www.infobae.com/colombia/2025/03/22/nutresa-adquiere-el-40-de-alcora-principal-inversionista-de-yupi-para-potenciar-el-mercado-de-los-snacks/"
+    },
+    {
+      "afirmacion": "Nutresa busca el 40 % de Alcora, dueña del 100 % de Yupi; Jaime Gilinski Bacal, accionista principal, preside Nutresa desde enero de 2025",
+      "url": "https://www.portafolio.co/negocios/empresas/nutresa-tendra-una-participacion-del-40-en-alcora-propietaria-de-yupi-626372"
+    }
+  ],
+  "respuesta": [
+    "Gilinski"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Yupi? Los pasabocas de Colombia y un apellido famoso",
+    "gancho": "[curious] En Colombia, Yupi vende pasabocas desde 1978. Hoy llega a 12 países. ¿Sabes quién la fundó?",
+    "pantalla": "Desde [[1978]]"
+  }
+}
