@@ -62,9 +62,13 @@ const FRANJAS = [
   // que es lo que más rinde en Instagram (6-dic: 63.000 de 112.000 vistas). Si ese día no hay, la franja se salta.
   { hora: "14:30", corto: "14:30", soloCorto: true, desde: "2026-12-08" },
   { hora: "15:30", desde: "2026-12-08" }, // archivo
+  // Meta de 20.000 al 5-ene (John, 14-dic): Instagram es el que convierte (~2,8 seguidores por 1.000 vistas) y no recibía
+  // los cortos de las 13:30 y las 21:00 de TikTok. Desde el 14-dic salen también aquí (sin corto, la franja usa el archivo).
+  { hora: "11:30", corto: "13:30", desde: "2026-12-14" },
   { hora: "17:30", corto: "16:30" },
   { hora: "19:30", corto: "19:30" },
   { hora: "21:30", corto: "21:45", desde: "2026-12-06", hasta: "2026-12-07" }, // hasta el 7-dic: archivo salvo parte 2
+  { hora: "20:30", corto: "21:00", desde: "2026-12-14" },
   { hora: "21:30", desde: "2026-12-08" }, // archivo
   { hora: "22:30", corto: "21:45", soloCorto: true, desde: "2026-12-08" }, // parte 2 de las 21:45 de TikTok
   // Estrategia por red (11-dic): Instagram y Facebook se quedan en 7 reels al día (4 cortos nuevos + 3 de archivo) más
