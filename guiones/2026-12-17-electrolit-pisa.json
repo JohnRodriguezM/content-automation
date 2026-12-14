@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-17-electrolit-pisa",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Electrolit]]?",
+    "dato": "Invierte hasta US$255 millones",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Grupo PiSA, dueño de Electrolit, proyecta invertir hasta US$255 millones en Colombia (US$150-200 millones para Electrolit) para volverla su plataforma de producción y distribución para Suramérica (nov. 2026); opera en el país hace 24 años; más de 30.000 empleados; fundado en 1945 en Guadalajara, México; lo preside Juan Carlos Álvarez",
+  "pregunta_principal": "¿Quién es el dueño de Electrolit?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Hasta 255 millones de dólares. Eso planea invertir en Colombia el dueño de Electrolit. ¿Sabes quién es?",
+      "imagenes": [
+        {
+          "busqueda": "Energy Drink Display",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Macro dollars bills money stars",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "255 millones"
+      ],
+      "titulo": "US$[[255]] millones"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Entre 150 y 200 millones serían para Electrolit, según Portafolio.",
+      "imagenes": [
+        {
+          "busqueda": "Energy Drink Battery Cans",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "200 millones"
+      ],
+      "fecha": "NOV. 2026",
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$200M",
+          "etiqueta": "hasta, solo para Electrolit",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] La idea: volver a Colombia su centro para producir y distribuir en Suramérica.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Suramérica"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Colombia, su [[hub]] para Suramérica",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La empresa ya opera aquí hace 24 años, según La República.",
+      "imagenes": [
+        {
+          "busqueda": "Droguería cruz verde Usaquén Btá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Energy Drink Display",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "24 años"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "24",
+          "etiqueta": "años operando en Colombia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en total tiene más de 30.000 empleados.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "A collection of generic medicine pills on a white background",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30.000+",
+          "etiqueta": "empleados del grupo",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Se llama Grupo PiSA. Y nació en 1945 en Guadalajara, México.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline Guadalajara",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Guadalajara skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Guadalajara",
+        "México"
+      ],
+      "fecha": "1945",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "cdmx",
+          "etiqueta": "Grupo PiSA · México"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Lo preside Juan Carlos Álvarez.",
+      "imagenes": [
+        {
+          "busqueda": "View over Guadalajara Jalisco (5332773047)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "A collection of generic medicine pills on a white background",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "PiSA"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Grupo PiSA · Guadalajara"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Presidente: Juan Carlos Álvarez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Para el guayabo: Electrolit o suero casero?",
+      "imagenes": [
+        {
+          "busqueda": "Energy Drink Display",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Electrolit? Es Grupo PiSA, que se fundó en 1945 en Guadalajara, México (Semana, nov. 2026). El grupo proyecta invertir entre US$205 y US$255 millones en Colombia: entre US$150 y US$200 millones para Electrolit y US$55 millones para su negocio farmacéutico, con la meta de volver al país su plataforma de producción y distribución para Suramérica (Portafolio, 26 nov. 2026).\n\nSu presidente, Juan Carlos Álvarez, dijo que quieren convertir a Colombia en su hub para Sudamérica. PiSA opera en el país hace 24 años, tiene más de 30.000 colaboradores y más de 16 plantas en México (La República, 26 nov. 2026).\n\nFuentes: Portafolio (26 nov. 2026), La República (26 nov. 2026), Semana (nov. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Electrolit",
+    "#GrupoPisa",
+    "#Mexico",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Inversión de US$205-255 millones; US$150-200 millones para Electrolit; plataforma de producción y distribución para Suramérica",
+      "url": "https://www.portafolio.co/negocios/empresas/grupo-farmaceutico-mexicano-pisa-proyecta-invertir-entre-us-205-millones-y-us-255-millones-en-territorio-colombiano-507143"
+    },
+    {
+      "afirmacion": "Hasta US$255 millones; 24 años en Colombia; presidente Juan Carlos Álvarez; más de 30.000 colaboradores; más de 16 plantas en México",
+      "url": "https://www.larepublica.co/empresas/grupo-pisa-compania-detras-de-electrolit-invertira-us-255-millones-en-planta-productiva-4534193"
+    },
+    {
+      "afirmacion": "Grupo PiSA se fundó en 1945 en Guadalajara; hasta US$255 millones; hub para Sudamérica",
+      "url": "https://www.semana.com/economia/empresas/articulo/empresa-que-no-quiso-invertir-en-colombia-durante-el-gobierno-petro-ahora-anuncia-millonaria-apuesta/202655/"
+    }
+  ],
+  "respuesta": [
+    "PiSA",
+    "Guadalajara"
+  ]
+}

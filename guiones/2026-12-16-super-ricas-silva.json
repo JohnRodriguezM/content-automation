@@ -1,0 +1,288 @@
+{
+  "id": "2026-12-16-super-ricas-silva",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Super Ricas]]?",
+    "dato": "Le compite a PepsiCo",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Super Ricas es de Comestibles Ricos (también Todo Rico), fundada en Bogotá en 1964 por Carlos Eduardo Silva con su socio Raúl Suescún; hoy la dirige su hija Amanda Silva; 150 millones de paquetes al año (2022); ventas de $350.000 millones en 2023; exporta a España, Inglaterra, Francia, Panamá y Chile; en 2024 pactó comprar activos de La Niña",
+  "pregunta_principal": "¿Quién es el dueño de Super Ricas?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Margarita es de PepsiCo. Super Ricas le compite. ¿Sabes quién es su dueño?",
+      "imagenes": [
+        {
+          "busqueda": "Traditionelle kartoffelchips",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Papa criolla colombiana",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "PepsiCo"
+      ],
+      "titulo": "Le compite a [[PepsiCo]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En un año vendió 150 millones de paquetes, según Forbes.",
+      "imagenes": [
+        {
+          "busqueda": "Traditionelle kartoffelchips",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "150 millones"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "150M",
+          "etiqueta": "paquetes vendidos en un año",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y en 2023 vendió 350.000 millones de pesos, según La República.",
+      "imagenes": [
+        {
+          "busqueda": "Papa criolla",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "350.000 millones"
+      ],
+      "fecha": "2023",
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$350.000M",
+          "etiqueta": "en ventas en 2023",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] También es dueña de Todo Rico. Y pactó comprar los activos de La Niña.",
+      "imagenes": [
+        {
+          "busqueda": "Traditionelle kartoffelchips",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Todo Rico",
+        "La Niña"
+      ],
+      "fecha": "ENE. 2024",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Super Ricas"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Todo Rico"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Activos de La Niña"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Exporta a España, Inglaterra, Francia, Panamá y Chile.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Traditionelle kartoffelchips",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "España"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "España · Inglaterra · Francia"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Panamá · Chile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Todo empezó en Bogotá, en 1964, en una casa.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1964"
+      ],
+      "fecha": "1964",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Bogotá, [[1964]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Se llamaba Carlos Eduardo Silva. Hoy la dirige su hija, Amanda Silva.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Papa criolla colombiana",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Silva"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Fundador: Carlos Eduardo Silva"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Hoy: Amanda Silva"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Papas Super Ricas o papas Margarita?",
+      "imagenes": [
+        {
+          "busqueda": "Traditionelle kartoffelchips",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Super Ricas? Las papas son de Comestibles Ricos, dueña también de Todo Rico (La República, 10 ene. 2024). La empresa la creó Carlos Eduardo Silva en su casa del barrio Rionegro, en Bogotá, con su socio fundador Raúl Suescún, en 1964 (Semana, 9 jul. 2014). Hoy la dirige Amanda Silva, hija del fundador (Forbes, 12 may. 2023).\n\nEn un año vendió 150 millones de paquetes (Forbes, 12 may. 2023). Su directora dijo que cerró 2023 con ventas de $350.000 millones, 7,5 % más, y que exporta a España, Inglaterra, Francia, Panamá y Chile (La República, 29 jun. 2024). En enero de 2024 pactó quedarse con los activos de La Niña, operación sujeta a la revisión de la SIC (La República, 10 ene. 2024).\n\nFuentes: Semana (9 jul. 2014), Forbes (12 may. 2023), La República (10 ene. 2024 y 29 jun. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#SuperRicas",
+    "#Pasabocas",
+    "#Bogota",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Fundada en 1964 en Bogotá; Carlos Eduardo Silva creador, Raúl Suescún socio fundador; empezó en su casa del barrio Rionegro",
+      "url": "https://www.semana.com/historia-empresa-papas-super-ricas/198346/"
+    },
+    {
+      "afirmacion": "150 millones de paquetes en el último año; Amanda Silva, directora, hija del fundador Eduardo Silva",
+      "url": "https://forbes.co/empresas/comestibles-ricos-vende-150-millones-de-paquetes-al-ano-planea-llevar-sus-todo-rico-a-todo-el-pais"
+    },
+    {
+      "afirmacion": "Ventas 2023 de $350.000 millones (+7,5 %); exporta a España, Inglaterra, Francia, Panamá y Chile",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-amanda-silva-bernal-directora-general-de-comestibles-ricos-sobre-sus-exportaciones-3897456"
+    },
+    {
+      "afirmacion": "Comestibles Ricos, dueña de Super Ricas y Todo Rico, pactó quedarse con activos de La Niña (sujeto a la SIC)",
+      "url": "https://www.larepublica.co/empresas/los-duenos-de-super-ricas-se-expandiran-mas-con-la-compra-de-la-empresa-la-nina-3777180"
+    }
+  ],
+  "respuesta": [
+    "Silva"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Super Ricas? Las papas de Colombia que le compiten a PepsiCo",
+    "gancho": "[curious] En Colombia, unas papas le compiten a PepsiCo: Super Ricas. ¿Sabes quién es su dueño?",
+    "pantalla": "Contra [[PepsiCo]]"
+  }
+}

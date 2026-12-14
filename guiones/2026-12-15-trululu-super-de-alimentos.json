@@ -1,0 +1,264 @@
+{
+  "id": "2026-12-15-trululu-super-de-alimentos",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Trululú]]?",
+    "dato": "Se come en más de 30 países",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Trululú es de Súper de Alimentos (Supercoco, Bianchi, Barrilete, Chao), nacida en Manizales y manejada por la familia Henao desde 1979; exporta a más de 30 países, US$59,7 millones entre enero y julio de 2026; 2.500 millones de gomitas en octubre; 28,5 % de las golosinas en 2022",
+  "pregunta_principal": "¿Quién es el dueño de Trululú?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Las gomitas Trululú se comen en más de 30 países. ¿Sabes de qué ciudad salen?",
+      "imagenes": [
+        {
+          "busqueda": "Gomitas forma fruta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gomitas de Ositos",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 países"
+      ],
+      "titulo": "En más de [[30 países]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En octubre calcularon vender 2.500 millones de gomitas, según La República.",
+      "imagenes": [
+        {
+          "busqueda": "1.Gomitas de colores.D.LZLNH",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gomitas forma fruta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.500 millones"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2.500M",
+          "etiqueta": "gomitas Trululú en octubre",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "De enero a julio de 2026 exportó 59,7 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Macro dollars bills money stars",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "59,7 millones"
+      ],
+      "fecha": "2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$59,7M",
+          "etiqueta": "exportados ene.-jul. 2026",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y también hace Supercoco, Bianchi, Barrilete y Chao.",
+      "imagenes": [
+        {
+          "busqueda": "Gomitas de Ositos",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Supercoco",
+        "Bianchi"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Supercoco · Bianchi"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Barrilete · Chao"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2022 tenía el 28,5 % del mercado de golosinas del país.",
+      "imagenes": [
+        {
+          "busqueda": "1.Gomitas de colores.D.LZLNH",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "28,5 %"
+      ],
+      "fecha": "2022",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "28,5 %",
+          "etiqueta": "del mercado de golosinas (2022)",
+          "progreso": 0.285
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La empresa es Súper de Alimentos. Y nació en un garaje de Manizales.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Manizales"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "manizales",
+              "etiqueta": "Manizales · Súper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Desde 1979 la maneja la familia Henao.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales de noche",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral de Manizales Completa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Henao",
+        "1979"
+      ],
+      "fecha": "1979",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Familia [[Henao]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Trululú o de Supercoco?",
+      "imagenes": [
+        {
+          "busqueda": "Gomitas forma fruta",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Trululú? Las gomitas son de Súper de Alimentos, que también hace Supercoco, Barrilete, Chao y Bianchi. Sus dulces nacieron en un garaje de Manizales, y desde 1979 la empresa la maneja la familia Henao, según El País (18 ene. 2024).\n\nSu presidente, Andrés Henao, dijo que sus productos llegan a más de 30 países; entre enero y julio de 2026 la empresa vendió US$59,7 millones en el exterior, y para octubre calculaba vender 2.500 millones de gomitas Trululú en Colombia (La República, 26 oct. 2026). En 2022, según Euromonitor, tenía el 28,5 % del mercado de golosinas del país (La República, 8 oct. 2022).\n\nFuentes: La República (26 oct. 2026 y 8 oct. 2022), El País (18 ene. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Trululu",
+    "#Supercoco",
+    "#Manizales",
+    "#Dulces"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Más de 30 países; US$59,7 millones exportados ene.-jul. 2026; 2.500 millones de gomitas Trululú en octubre; marcas Trululú, Bianchi, Chao, Barrilete",
+      "url": "https://www.larepublica.co/empresas/el-dueno-de-trululu-vive-temporada-de-halloween-con-ventas-en-mas-de-30-paises-4509196"
+    },
+    {
+      "afirmacion": "Supercoco nació en un garaje de Manizales; la familia Henao al frente desde 1979; Súper de Alimentos; marcas Barrilete, Chao, Bianchi y Trululú",
+      "url": "https://www.elpais.com.co/economia/quienes-son-los-duenos-de-supercoco-en-colombia-1821.html"
+    },
+    {
+      "afirmacion": "Súper de Alimentos tenía 28,5 % del mercado de golosinas en 2022 (Euromonitor)",
+      "url": "https://www.larepublica.co/empresas/super-de-alimentos-y-colombina-dominan-54-7-del-mercado-de-golosinas-en-2022-3464962"
+    }
+  ],
+  "respuesta": [
+    "Manizales"
+  ]
+}

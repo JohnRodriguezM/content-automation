@@ -1,0 +1,265 @@
+{
+  "id": "2026-12-16-cinepolis-ramirez",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde es [[Cinépolis]]?",
+    "dato": "Llegó a Colombia en 2008",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Cinépolis llegó a Colombia el 8 de mayo de 2008 con nueve salas en Hayuelos (Bogotá), su puerta de entrada a Suramérica; hoy 3 millones de asistentes al año en el país; casi 900 complejos, más de 6.800 salas en 18 países; es mexicana, de Morelia (Cine Morelos, 1947), de la familia Ramírez (Alejandro Ramírez, tercera generación)",
+  "pregunta_principal": "¿De dónde es Cinépolis?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Cinépolis llegó a Colombia en 2008, por Hayuelos. ¿Sabes de dónde viene?",
+      "imagenes": [
+        {
+          "busqueda": "Cinépolis",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Movie theater seats (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2008"
+      ],
+      "titulo": "¿De dónde es [[Cinépolis]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Abrió con nueve salas en Bogotá, según Portafolio.",
+      "imagenes": [
+        {
+          "busqueda": "Movie theater seats (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "nueve salas"
+      ],
+      "fecha": "MAY. 2008",
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "9",
+          "etiqueta": "salas en Hayuelos, 2008",
+          "icono": "tv"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy recibe unos tres millones de personas al año en el país, según Forbes.",
+      "imagenes": [
+        {
+          "busqueda": "Popcorn bag popped",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Empty Movie Theater (54280927025)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres millones"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "3M",
+          "etiqueta": "asistentes al año en Colombia",
+          "icono": "tv"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y la llamó su puerta de entrada a Suramérica.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cinépolis",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Suramérica"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Puerta de entrada a [[Suramérica]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En el mundo tiene casi 900 complejos y más de 6.800 salas en 18 países.",
+      "imagenes": [
+        {
+          "busqueda": "Rows of empty theatre seats (29592010815)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Popcorn bag popped",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6.800 salas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6.800+",
+          "etiqueta": "salas en 18 países",
+          "icono": "tv"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Es mexicana, de Morelia. Allá abrió su primer cine en 1947.",
+      "imagenes": [
+        {
+          "busqueda": "Catedral de Morelia Michoacán",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral Morelia Noche",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mexicana",
+        "Morelia"
+      ],
+      "fecha": "1947",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "cdmx",
+          "etiqueta": "Cinépolis · México"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La maneja la familia Ramírez: Alejandro Ramírez es la tercera generación.",
+      "imagenes": [
+        {
+          "busqueda": "Morelia Michoacan, Mexico",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral de Morelia Michoacán",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ramírez"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Organización Ramírez"
+            },
+            {
+              "icono": "documentos",
+              "texto": "3.ª generación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Prefieres Cinépolis o Cine Colombia?",
+      "imagenes": [
+        {
+          "busqueda": "Movie theater seats (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De dónde es Cinépolis? La cadena llegó a Colombia el 8 de mayo de 2008 con nueve salas en el centro comercial Hayuelos, en Bogotá, y su director, Alejandro Ramírez, dijo que Colombia sería su “puerta de entrada al mercado suramericano” (Portafolio, 8 may. 2008). Hoy atiende unos 3 millones de asistentes al año en el país, emplea a 400 personas y sigue siendo un negocio familiar (Forbes Colombia, 14 mar. 2025).\n\nEs mexicana: Enrique Ramírez Miguel abrió el Cine Morelos en Morelia en 1947 y fundó Organización Ramírez en 1971; su nieto Alejandro Ramírez Magaña es la tercera generación. Opera cerca de 900 conjuntos y más de 6.800 salas en 18 países (Infobae, 12 dic. 2026).\n\nFuentes: Portafolio (8 may. 2008), Forbes Colombia (14 mar. 2025), Infobae (12 dic. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Cinepolis",
+    "#Cine",
+    "#Mexico",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Nueve salas en Hayuelos, Bogotá (8 may. 2008); Colombia, puerta de entrada al mercado suramericano",
+      "url": "https://www.portafolio.co/economia/finanzas/colombia-puerta-entrada-cinepolis-209122"
+    },
+    {
+      "afirmacion": "3 millones de asistentes al año en Colombia; 400 empleados; negocio familiar",
+      "url": "https://forbes.co/2025/03/14/negocios/la-cadena-mexicana-cinepolis-ve-a-colombia-como-un-mercado-clave-para-crecer-este-2025"
+    },
+    {
+      "afirmacion": "Cine Morelos en Morelia (1947); Organización Ramírez (1971); Alejandro Ramírez, tercera generación; ~900 conjuntos y 6.800 salas en 18 países",
+      "url": "https://www.infobae.com/mexico/2026/12/12/de-la-onu-a-las-palomitas-el-heredero-que-convirtio-a-cinepolis-en-un-gigante-mundial/"
+    }
+  ],
+  "respuesta": [
+    "mexicana",
+    "Morelia"
+  ],
+  "youtube": {
+    "titulo": "¿De dónde es Cinépolis? Así llegó a Colombia y a Suramérica",
+    "gancho": "[curious] Cinépolis llegó a Colombia en 2008. Desde ahí entró a Suramérica. ¿Sabes de dónde es?",
+    "pantalla": "Llegó en [[2008]]"
+  }
+}

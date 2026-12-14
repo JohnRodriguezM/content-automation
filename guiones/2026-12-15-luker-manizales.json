@@ -1,0 +1,255 @@
+{
+  "id": "2026-12-15-luker-manizales",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde es [[Luker]]?",
+    "dato": "Y reparte el Ferrero Rocher",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "CasaLuker: nació en Manizales hace 120 años (fundador José Jesús Restrepo); ingresos de $1,90 billones en 2025 (+21,76 %); exporta a más de 40 países; el chocolate es 50 % del negocio; distribuidor máster de Ferrero Rocher en Colombia; planta de Tenjo inaugurada en octubre de 2024",
+  "pregunta_principal": "¿De dónde es Luker?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Luker suena a apellido extranjero. Y reparte el Ferrero Rocher en Colombia. ¿Adivinas de dónde es?",
+      "imagenes": [
+        {
+          "busqueda": "Chocolate santafereño en Café La Puerta Falsa 2",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cacao pods",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ferrero Rocher"
+      ],
+      "titulo": "¿De dónde es [[Luker]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025 facturó 1,9 billones de pesos, según La República.",
+      "imagenes": [
+        {
+          "busqueda": "Cocoa Pods and Seeds",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,9 billones"
+      ],
+      "fecha": "2025",
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1,9 B",
+          "etiqueta": "de ingresos en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y exporta a más de 40 países.",
+      "imagenes": [
+        {
+          "busqueda": "Cacao-pod-k4636-14",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 países"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+40",
+          "etiqueta": "países compran su chocolate",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] El chocolate es la mitad de su negocio. También vende café y productos de aseo.",
+      "imagenes": [
+        {
+          "busqueda": "Chocolate santafereño en Café La Puerta Falsa 1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Roasted coffee beans",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mitad"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "50 %",
+          "etiqueta": "del negocio es chocolate",
+          "progreso": 0.5
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en octubre de 2024 abrió una planta en Tenjo, Cundinamarca.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cacao pods",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Tenjo"
+      ],
+      "fecha": "OCT. 2024",
+      "segun": "según Semana",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "5.000 t",
+          "etiqueta": "al mes de capacidad en Tenjo",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero la empresa nació en Manizales, hace 120 años.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Manizales"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "manizales",
+              "etiqueta": "Manizales · CasaLuker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La fundó José Jesús Restrepo. Hoy se llama CasaLuker.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales Skyline At Night",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral de Manizales Completa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "CasaLuker"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "De Manizales: [[CasaLuker]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Chocolate Luker o chocolate Corona?",
+      "imagenes": [
+        {
+          "busqueda": "Chocolate santafereño en Café La Puerta Falsa 2",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De dónde es Luker? CasaLuker es una empresa manizaleña que nació hace 120 años, fundada por José Jesús Restrepo. El chocolate es el 50 % de su negocio y en 2025 las exportaciones fueron cerca del 25 % de la venta total (La República, 29 may. 2026). En 2025 reportó ingresos por $1,90 billones, 21,76 % más que en 2024, y a través de Luker Chocolate exporta a más de 40 países (La República, 10 jul. 2026).\n\nAdemás de los chocolates Luker y Sol, vende productos de aseo como La Joya y Fassi, es el distribuidor máster de Ferrero Rocher en Colombia e inauguró en octubre de 2024 una planta en Tenjo con capacidad de 5.000 toneladas al mes (Semana, 12 jul. 2025).\n\nFuentes: La República (29 may. 2026 y 10 jul. 2026), Semana (12 jul. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Luker",
+    "#CasaLuker",
+    "#Chocolate",
+    "#Manizales"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "CasaLuker nació hace 120 años (fundador José Jesús Restrepo), firma manizaleña; el chocolate es 50 % del negocio; exporta a más de 40 países",
+      "url": "https://www.larepublica.co/especiales/el-peso-del-eje-cafetero-en-la-economia/el-chocolate-representa-50-del-negocio-total-de-casaluker-4403194"
+    },
+    {
+      "afirmacion": "Ingresos de $1,90 billones en 2025, +21,76 %; exporta a más de 40 países",
+      "url": "https://www.larepublica.co/especiales/las-mil-empresas-mas-grandes-de-2025/las-empresas-mas-grandes-del-eje-cafetero-y-resto-del-pais-en-2025-4432251"
+    },
+    {
+      "afirmacion": "Distribuidor máster de Ferrero Rocher en Colombia; planta de Tenjo (oct. 2024, 5.000 t al mes); marcas de chocolate y aseo; nació en Manizales",
+      "url": "https://www.semana.com/economia/empresas/articulo/negocio-claro-y-chocolate-espeso-asi-va-casaluker-tras-120-anos-de-operaciones/202500/"
+    }
+  ],
+  "respuesta": [
+    "Manizales"
+  ]
+}

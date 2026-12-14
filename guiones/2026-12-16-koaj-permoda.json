@@ -1,0 +1,274 @@
+{
+  "id": "2026-12-16-koaj-permoda",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Koaj]]?",
+    "dato": "Más de 500 tiendas",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Koaj (más de 500 tiendas en Colombia, 11 megatiendas; $3.354 millones en la megatienda de Plaza de las Américas, dic. 2026) es de Permoda, grupo que fundó Hanoj León Pérez; arrancó en 1983 con Armi; Koaj completó el grupo en 2008; Permoda facturó $1,02 billones en 2025",
+  "pregunta_principal": "¿Quién es el dueño de Koaj?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Koaj tiene más de 500 tiendas en Colombia. Pero casi nadie sabe de quién es. ¿Tú sabes?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá centro comercial Salitre Plaza",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogota centro comercial El Retiro interior",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "500 tiendas"
+      ],
+      "titulo": "Más de [[500]] tiendas"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Acaba de invertir 3.354 millones en una megatienda en Bogotá.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá centro comercial Galerías",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá shopping mall",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3.354 millones"
+      ],
+      "fecha": "DIC. 2026",
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$3.354M",
+          "etiqueta": "en una megatienda en Bogotá",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ya tiene 11 tiendas así, según Portafolio.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial El Retiro interior",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "11"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "11",
+          "etiqueta": "megatiendas en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Detrás hay un grupo que en 2025 facturó 1,02 billones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,02 billones"
+      ],
+      "fecha": "2025",
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1,02 B",
+          "etiqueta": "de ingresos en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ese grupo empezó en 1983 con otra marca de ropa: Armi.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "sewing pattern fabric",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1983",
+        "Armi"
+      ],
+      "fecha": "1983",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Primero fue [[Armi]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en 2008 sumó una marca nueva: Koaj.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Unicentro",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Andino centro comercial Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2008"
+      ],
+      "fecha": "2008",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "2008: llega [[Koaj]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El grupo se llama Permoda, y lo fundó Hanoj Pérez.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Permoda"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Permoda"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Fundador: Hanoj Pérez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿La ropa de diciembre: Koaj o Arturo Calle?",
+      "imagenes": [
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Koaj? La cadena tiene más de 500 tiendas en Colombia, 11 de ellas megatiendas, y acaba de invertir un poco más de $3.354 millones en renovar su tienda de Plaza de las Américas, en Bogotá (Portafolio, 9 dic. 2026; El Tiempo, 11 dic. 2026).\n\nKoaj es de Permoda, el grupo textil que fundó Hanoj León Pérez: su primera marca, Armi, nació en 1983 y Koaj completó el grupo en 2008 (Pulzo). Permoda “maneja las tiendas multimarca Koaj en el país” (La República, 24 jul. 2019) y en 2025 tuvo ingresos por $1,02 billones, 4,6 % más que el año anterior (El Colombiano, 14 jul. 2026).\n\nFuentes: Portafolio (9 dic. 2026), El Tiempo (11 dic. 2026), El Colombiano (14 jul. 2026), La República (24 jul. 2019), Pulzo.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Koaj",
+    "#Permoda",
+    "#Ropa",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Más de 500 tiendas en Colombia, 11 megatiendas; un poco más de $3.354 millones en la tienda de Plaza de las Américas",
+      "url": "https://www.portafolio.co/negocios/empresas/koaj-invierte-mas-de-3-354-millones-en-una-megatienda-en-bogota-y-fortalece-su-apuesta-por-los-grandes-formatos-507996"
+    },
+    {
+      "afirmacion": "Más de 500 tiendas en Colombia, 11 megatiendas",
+      "url": "https://www.eltiempo.com/cultura/gente/koaj-transforma-su-tienda-de-plaza-de-las-americas-y-avanza-en-su-estrategia-3607857"
+    },
+    {
+      "afirmacion": "Permoda, encargada de Koaj, ingresos de $1,02 billones en 2025 (+4,6 %)",
+      "url": "https://www.elcolombiano.com/negocios/empresas-mas-ganaron-venta-ropa-2025-colombia-JA38837709"
+    },
+    {
+      "afirmacion": "Permoda maneja las tiendas multimarca Koaj en el país",
+      "url": "https://www.larepublica.co/empresas/permoda-subio-siete-lugares-hasta-el-segundo-puesto-en-el-negocio-textil-2888017"
+    },
+    {
+      "afirmacion": "Koaj pertenece a Permoda, fundada por Hanoj León Pérez; Armi en 1983; Koaj completó el grupo en 2008",
+      "url": "https://www.pulzo.com/economia/quienes-duenos-koaj-PP934865"
+    }
+  ],
+  "respuesta": [
+    "Permoda"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Koaj? La cadena de ropa con más de 500 tiendas en Colombia",
+    "gancho": "[curious] En Colombia, Koaj tiene más de 500 tiendas de ropa. Pero casi nadie sabe de quién es. ¿Tú sabes?",
+    "pantalla": "Más de [[500]] tiendas"
+  }
+}

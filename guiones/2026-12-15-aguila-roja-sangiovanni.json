@@ -1,0 +1,282 @@
+{
+  "id": "2026-12-15-aguila-roja-sangiovanni",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Águila Roja]]?",
+    "dato": "Fundada por un inmigrante",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Café Águila Roja (Torrecafé Águila Roja): la fundó en 1930 en Cali, frente a la Plaza de Cayzedo, el inmigrante italiano José Panebianco de Rosa; pasó a la familia Sangiovanni por el matrimonio de su hija con Giuseppe Sangiovanni Russo; 9 % del café en retail (3.º tras Colcafé 43 % y Nestlé 14 %); ingresos 2023 de $287.962 millones",
+  "pregunta_principal": "¿Quién es el dueño de Águila Roja?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Águila Roja es café de Cali. Pero el que la fundó no era colombiano. ¿Sabes de dónde?",
+      "imagenes": [
+        {
+          "busqueda": "Roasted coffee beans",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Plaza de Caycedo Cali",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no era colombiano"
+      ],
+      "titulo": "Café de [[Cali]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Arrancó en 1930, frente a la Plaza de Cayzedo.",
+      "imagenes": [
+        {
+          "busqueda": "Plaza de Caycedo Cali",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Plaza de Cayzedo, Cali (10814159486)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1930"
+      ],
+      "fecha": "1930",
+      "segun": "según El País",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Frente a la [[Plaza de Cayzedo]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2023 facturó 287.962 millones de pesos, según La República.",
+      "imagenes": [
+        {
+          "busqueda": "Roasted coffee beans in white bowl",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "287.962 millones"
+      ],
+      "fecha": "2023",
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$288.000M",
+          "etiqueta": "de ingresos en 2023",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Es el tercer café en los supermercados: 9 % de las ventas.",
+      "imagenes": [
+        {
+          "busqueda": "Carulla supermercado Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Roasted coffee beans",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tercer",
+        "9 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Café en supermercados",
+          "items": [
+            {
+              "texto": "Colcafé",
+              "valor": 43,
+              "etiqueta": "43 %"
+            },
+            {
+              "texto": "Nestlé",
+              "valor": 14,
+              "etiqueta": "14 %"
+            },
+            {
+              "texto": "Águila Roja",
+              "valor": 9,
+              "etiqueta": "9 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Arriba están Colcafé, de Nutresa, y Nestlé.",
+      "imagenes": [
+        {
+          "busqueda": "Grupo Nutresa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "A small cup of coffee",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Colcafé",
+        "Nestlé"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Colcafé · 43 %"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Nestlé · 14 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Su fundador fue José Panebianco, un inmigrante italiano.",
+      "imagenes": [
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Plaza Caycedo, Cali.",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "italiano"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un inmigrante [[italiano]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Su hija se casó con Giuseppe Sangiovanni. Y la empresa quedó en esa familia.",
+      "imagenes": [
+        {
+          "busqueda": "Panorámica nocturna de Cali 2023",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Roasted coffee beans",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Sangiovanni"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "José Panebianco · fundador"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Familia Sangiovanni"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu tinto es Águila Roja o Sello Rojo?",
+      "imagenes": [
+        {
+          "busqueda": "Espresso Coffee 01",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Águila Roja? Torrecafé Águila Roja nació en 1930 en Cali, cuando el inmigrante italiano José Panebianco de Rosa abrió un pequeño local en la carrera 4 con calle 11, frente a la Plaza de Cayzedo. La empresa pasó a la familia Sangiovanni tras el matrimonio de la hija de Panebianco con Giuseppe “Pepino” Sangiovanni Russo (El País, 17 nov. 2026). Tiene plantas en Candelaria (1974), Madrid, Cundinamarca (1994) y Santander de Quilichao (2000) (El País, 2019).\n\nEn ventas de café al por menor, según Euromonitor, Colcafé tiene el 43 %, Nestlé el 14 % y Águila Roja el 9 %. En 2023 sus ingresos fueron de $287.962 millones, 4 % más que el año anterior (La República, 23 nov. 2024).\n\nFuentes: El País (17 nov. 2026 y 2019), La República (23 nov. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#AguilaRoja",
+    "#Cafe",
+    "#Cali",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "José Panebianco de Rosa, inmigrante italiano, abrió el local en 1930 frente a la Plaza de Cayzedo; la empresa pasó a la familia Sangiovanni por el matrimonio de su hija con Giuseppe Sangiovanni Russo",
+      "url": "https://www.elpais.com.co/cali/concejo-de-cali-condecorara-a-giuseppe-sangiovanni-empresario-detras-de-cafe-aguila-roja-1721.html"
+    },
+    {
+      "afirmacion": "Fundada por José Panebianco de Rosa en los años 1930 en la Plaza de Cayzedo; plantas en Candelaria, Madrid y Santander de Quilichao; Giuseppe Sangiovanni presidente",
+      "url": "https://www.elpais.com.co/marcas-de-corazon/cafe-aguila-roja-88-anos-de-maestria-cafetera.html"
+    },
+    {
+      "afirmacion": "Café en retail (Euromonitor): Colcafé 43 %, Nestlé 14 %, Águila Roja 9 %; ingresos 2023 de $287.962 millones",
+      "url": "https://www.larepublica.co/empresas/lideres-del-mercado-retail-de-cafe-4005383"
+    }
+  ],
+  "respuesta": [
+    "italiano"
+  ]
+}
