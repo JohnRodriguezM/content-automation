@@ -1,0 +1,189 @@
+{
+  "id": "2026-12-16-domingo-festivo-2027",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Domingo de 2027: [[$17.442]]",
+    "dato": "Desde julio: $18.360",
+    "foto": "1.1",
+    "serie": "Mínimo 2027 · 5/7"
+  },
+  "tema": "Cuánto cuesta la hora de trabajo en domingo o festivo en 2027 con el nuevo mínimo: $17.442 con recargo del 90 % hasta el 30 de junio y $18.360 con el 100 % desde el 1 de julio (Ley 2466 de 2025)",
+  "pregunta_principal": "¿Cuánto te cuesta abrir un domingo en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Abrir un domingo de 2027 te costará 17.442 pesos la hora.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "17.442"
+      ],
+      "titulo": "Domingo: [[$17.442]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es la hora ordinaria de 2027, 9.180 pesos, con un recargo del 90 %.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "90 %"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ese recargo va hasta el 30 de junio.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 de junio"
+      ],
+      "fecha": "ENE. 2027"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Desde el 1 de julio sube al 100 %. La hora pasa a 18.360.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 %"
+      ],
+      "fecha": "JUL. 2027",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$17.442",
+            "texto": "hasta junio",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$18.360",
+            "texto": "desde julio",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo fija la reforma laboral, la Ley 2466 de 2025.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ley 2466"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y desde julio, una hora dominical de noche costará 21.573.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "21.573"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$21.573",
+          "etiqueta": "hora dominical nocturna desde julio",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Mira qué domingos te dejan ventas de verdad. Esos son los que justifican abrir.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ventas de verdad"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio abre los domingos?",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Con el salario mínimo de 2027, la hora ordinaria vale $9.180. Trabajar en domingo o festivo tiene un recargo de 90 % hasta el 30 de junio de 2027, así que la hora queda en $17.442; desde el 1 de julio de 2027 el recargo sube a 100 % y la hora pasa a $18.360, según el cronograma de la Ley 2466 de 2025 (Semana, Noticias RCN).\n\nDesde julio, la hora dominical o festiva nocturna costará $21.573 (Noticias RCN). Son valores para quien gana el mínimo; con otro salario la base cambia.\n\nFuentes: Semana (15 dic. 2026), Noticias RCN (15 dic. 2026), La FM (15 dic. 2026).",
+  "hashtags": [
+    "#RecargoDominical",
+    "#SalarioMinimo2027",
+    "#ReformaLaboral",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Recargo dominical/festivo 90 % en el primer semestre de 2027 ($17.441,51 la hora) y 100 % desde el 1 de julio ($18.359,49); Ley 2466 de 2025",
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/recargos-dominicales-y-festivos-esto-es-lo-que-cuestan-con-el-nuevo-salario-minimo-fijado-para-2027/202641/"
+    },
+    {
+      "afirmacion": "Hora ordinaria $9.180; dominical diurna $17.442 (ene-jun) y $18.360 (desde julio); dominical nocturna desde julio $21.573",
+      "url": "https://www.noticiasrcn.com/economia/valor-horas-extras-y-dominicales-con-aumento-de-salario-minimo-2027-1092027"
+    },
+    {
+      "afirmacion": "90 % hasta el 30 de junio de 2027 y 100 % desde el 1 de julio",
+      "url": "https://www.lafm.com.co/economia/salario-minimo-2027-horas-extras-recargos-nocturnos-dominicales-420306"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "2026-12-16-minimo-vs-inflacion",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "10,1 % vs. [[6,62 %]]",
+    "dato": "Nómina contra inflación",
+    "foto": "1.1",
+    "serie": "Mínimo 2027 · 7/7"
+  },
+  "tema": "El salario mínimo de 2027 sube 10,1 % y el auxilio 18,13 %, frente a una inflación anual de 6,62 % en noviembre de 2026: por qué subir precios solo con la inflación puede encoger el margen",
+  "pregunta_principal": "¿Tus precios suben al mismo ritmo que tu nómina?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Tu nómina sube 10,1 %. ¿Y tus precios?",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10,1 %"
+      ],
+      "titulo": "10,1 % vs. [[6,62 %]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según el DANE, la inflación anual iba en 6,62 % en noviembre.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República en Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,62 %"
+      ],
+      "segun": "según el DANE"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El mínimo sube casi 3,5 puntos más que eso.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3,5 puntos"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Alzas para 2027 frente a inflación",
+          "items": [
+            {
+              "texto": "Inflación",
+              "valor": 6.62,
+              "etiqueta": "6,62 %"
+            },
+            {
+              "texto": "Mínimo",
+              "valor": 10.1,
+              "etiqueta": "10,1 %"
+            },
+            {
+              "texto": "Auxilio",
+              "valor": 18.13,
+              "etiqueta": "18,13 %"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y el auxilio de transporte, 18,13 %. Más del doble de la inflación.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18,13 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Si subes precios solo con la inflación, el margen se encoge donde más mano de obra hay.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "margen"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Un restaurante lo siente más que una tienda que solo revende.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá barrio La Concordia plaza de Mercado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "restaurante"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "9,65 %",
+          "etiqueta": "inflación de restaurantes y hoteles",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Calcula cuánto pesa la nómina en cada producto. Sube más donde más pesa.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cada producto"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuánto vas a subir tus precios en enero?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El salario mínimo de 2027 sube 10,1 %, hasta $1.927.746, y el auxilio de transporte 18,13 %, hasta $294.254 (El Tiempo, Semana). La inflación anual en noviembre de 2026 fue de 6,62 %, según el DANE; en restaurantes y hoteles llegó a 9,65 %.\n\nLa nómina mínima sube casi 3,5 puntos por encima de la inflación. Un negocio que ajuste sus precios solo con el IPC puede ver cómo se reduce su margen, sobre todo en productos y servicios con más mano de obra. Calcular cuánto pesa la nómina en cada producto ayuda a decidir dónde ajustar.\n\nFuentes: DANE (dic. 2026), La República (dic. 2026), El Tiempo (15 dic. 2026), Semana (15 dic. 2026).",
+  "hashtags": [
+    "#Inflacion",
+    "#SalarioMinimo2027",
+    "#Precios",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Inflación anual 6,62 % en noviembre de 2026; restaurantes y hoteles 9,65 %",
+      "url": "https://www.dane.gov.co/files/operaciones/IPC/nov2026/press-IPC-nov2026.pdf"
+    },
+    {
+      "afirmacion": "Inflación anual de 6,62 % en noviembre de 2026",
+      "url": "https://www.larepublica.co/economia/la-inflacion-anual-llego-a-6-62-en-noviembre-jalonada-por-restaurantes-y-alimentos-4542663"
+    },
+    {
+      "afirmacion": "Mínimo 2027 +10,1 % ($1.927.746)",
+      "url": "https://www.eltiempo.com/economia/salario-minimo-2027-queda-en-1927746-por-ciento-ministerio-del-trabajo-anuncia-la-cifra-definitiva-despues-de-tres-anos-sin-consenso-en-la-negociacion-3609537"
+    },
+    {
+      "afirmacion": "Auxilio de transporte 2027 +18,13 % ($294.254)",
+      "url": "https://www.semana.com/economia/empresas/articulo/sin-firma-de-la-cut-alza-del-salario-minimo-2027-se-define-por-acuerdo-gremios-se-pronuncian/202615/"
+    }
+  ]
+}

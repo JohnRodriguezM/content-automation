@@ -1,0 +1,207 @@
+{
+  "id": "2026-12-16-costo-empleado-minimo-2027",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Te cuesta más de [[2,93 M]]",
+    "dato": "Empleado de mínimo, 2027",
+    "foto": "1.1",
+    "serie": "Mínimo 2027 · 3/7"
+  },
+  "tema": "Cuánto le cuesta a una empresa un empleado de salario mínimo en 2027: en 2026 eran $2.715.497 (exonerada); con 8,86 % ya eran $2.930.123 y el alza quedó en 10,1 %",
+  "pregunta_principal": "¿Cuánto te cuesta de verdad un empleado de mínimo en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Un empleado de mínimo no te costará 1,93 millones. Mucho más.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Mucho más"
+      ],
+      "titulo": "Más de [[2,93 M]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según El Tiempo, en 2026 le costaba a una empresa exonerada unos 2,72 millones al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,72 millones"
+      ],
+      "segun": "según El Tiempo"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el salario más auxilio, prestaciones y aportes.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "prestaciones"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Salario y auxilio"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Prima, cesantías, vacaciones"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Aportes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Con la oferta de los empresarios, 8,86 %, ese costo ya llegaba a 2,93 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,93 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$2,72 M",
+            "texto": "costo 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$2,93 M",
+            "texto": "con 8,86 %",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero el alza quedó en 10,1 %. El costo real pasa de esa cifra.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10,1 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y si no estás exonerado y das dotación, con 8,86 % ya eran 3,26 millones.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3,26 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$3,26 M",
+          "etiqueta": "sin exoneración y con dotación",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Para fijar precios de enero, usa el costo total del empleado. No solo el salario.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "costo total"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Con qué cifra haces tus cuentas?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Según cálculos publicados por El Tiempo, un empleado de salario mínimo le costaba en 2026 a una empresa exonerada de aportes unos $2.715.497 al mes, sumando salario, auxilio de transporte, prestaciones y aportes. Con la oferta de los empresarios para 2027 (8,86 %), ese costo subía a $2.930.123; sin exoneración y con dotación, a $3.258.142.\n\nEl aumento acordado fue mayor: 10,1 %, con un mínimo de $1.927.746 (El Tiempo), así que el costo real por empleado en 2027 supera esas cifras. Las empresas exoneradas no pagan salud, SENA ni ICBF por quienes ganan menos de diez mínimos; cada caso conviene revisarlo con el contador.\n\nFuentes: El Tiempo (15 dic. 2026).",
+  "hashtags": [
+    "#SalarioMinimo2027",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores",
+    "#CostoLaboral"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Costo mensual 2026 exonerada $2.715.497; con 8,86 % exonerada $2.930.123; sin exoneración y con dotación $3.258.142; componentes; exoneración de salud, SENA e ICBF bajo diez mínimos",
+      "url": "https://www.eltiempo.com/economia/un-empleado-de-salario-minimo-podria-costarle-hasta-3-4-millones-a-una-empresa-en-2027-asi-cambian-las-cuentas-con-las-nuevas-propuestas-3609474"
+    },
+    {
+      "afirmacion": "Aumento acordado 10,1 %, mínimo $1.927.746",
+      "url": "https://www.eltiempo.com/economia/salario-minimo-2027-queda-en-1927746-por-ciento-ministerio-del-trabajo-anuncia-la-cifra-definitiva-despues-de-tres-anos-sin-consenso-en-la-negociacion-3609537"
+    },
+    {
+      "afirmacion": "Aumento de 10,1 % confirmado por el Ministerio del Trabajo",
+      "url": "https://www.elheraldo.co/colombia/2026/12/15/ministerio-del-trabajo-celebra-aumento-del-salario-minimo-de-un-101-para-2027/"
+    }
+  ]
+}

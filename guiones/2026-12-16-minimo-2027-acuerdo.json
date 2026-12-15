@@ -1,0 +1,213 @@
+{
+  "id": "2026-12-16-minimo-2027-acuerdo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Mínimo 2027: [[10,1 %]]",
+    "dato": "$1.927.746 desde enero",
+    "foto": "1.1",
+    "serie": "Mínimo 2027 · 1/7"
+  },
+  "tema": "El salario mínimo de 2027 quedó en $1.927.746 (10,1 %) por acuerdo en la mesa de concertación el 15 de diciembre de 2026, el primero en tres años, entre la oferta de 8,86 % de los empresarios y el 14,4 % de las centrales",
+  "pregunta_principal": "¿Qué significa para tu nómina el mínimo de 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El mínimo de 2027 ya tiene cifra. Y llegó con acuerdo.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "acuerdo"
+      ],
+      "titulo": "Mínimo 2027: [[10,1 %]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El 15 de diciembre, gremios y centrales obreras cerraron el trato. La CUT no firmó.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 de diciembre"
+      ],
+      "fecha": "15 DIC. 2026"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Semana, no pasaba desde hace tres años.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres años"
+      ],
+      "segun": "según Semana"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Los empresarios ofrecían 8,86 %. Las centrales pedían 14,4 %. Quedó en 10,1 %.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10,1 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Mínimo 2027: propuestas y acuerdo",
+          "items": [
+            {
+              "texto": "Empresarios",
+              "valor": 8.86,
+              "etiqueta": "8,86 %"
+            },
+            {
+              "texto": "Acuerdo",
+              "valor": 10.1,
+              "etiqueta": "10,1 %"
+            },
+            {
+              "texto": "Centrales",
+              "valor": 14.4,
+              "etiqueta": "14,4 %"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El mínimo pasa de 1.750.905 a 1.927.746 pesos. Son 176.841 más por empleado.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "176.841"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$1,75 M",
+            "texto": "mínimo 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$1,93 M",
+            "texto": "mínimo 2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Rige desde el 1 de enero. Tu nómina de enero ya sale con esa cifra.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 de enero"
+      ],
+      "fecha": "1 ENE. 2027"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Una cifra pactada te da algo que tu presupuesto necesitaba: certeza. Haz hoy la cuenta de enero.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "certeza"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Haz hoy la [[cuenta]] de enero",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Te alcanza con lo que vendes hoy?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El salario mínimo de 2027 en Colombia quedará en $1.927.746 al mes, un aumento de 10,1 %, o $176.841 más que los $1.750.905 de 2026 (El Tiempo). Se definió el 15 de diciembre de 2026 por acuerdo en la mesa de concertación, el primero en tres años según Semana; la CUT no firmó.\n\nEn la última ronda, los empresarios ofrecían 8,86 % y las centrales obreras pedían 14,4 %. El nuevo valor rige desde el 1 de enero de 2027 (El Heraldo), así que la nómina de enero ya debe salir con esa cifra.\n\nFuentes: El Tiempo (15 dic. 2026), Semana (15 dic. 2026), El Heraldo (15 dic. 2026).",
+  "hashtags": [
+    "#SalarioMinimo2027",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores",
+    "#Nomina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Mínimo 2027 $1.927.746 (+10,10 %), desde $1.750.905; +$176.841; acuerdo el 15 de diciembre; empresarios 8,86 %, centrales 14,4 %",
+      "url": "https://www.eltiempo.com/economia/salario-minimo-2027-queda-en-1927746-por-ciento-ministerio-del-trabajo-anuncia-la-cifra-definitiva-despues-de-tres-anos-sin-consenso-en-la-negociacion-3609537"
+    },
+    {
+      "afirmacion": "Acuerdo sin firma de la CUT; primer acuerdo en tres años",
+      "url": "https://www.semana.com/economia/empresas/articulo/sin-firma-de-la-cut-alza-del-salario-minimo-2027-se-define-por-acuerdo-gremios-se-pronuncian/202615/"
+    },
+    {
+      "afirmacion": "Rige desde el 1 de enero de 2027; aumento de 10,1 %",
+      "url": "https://www.elheraldo.co/colombia/2026/12/15/ministerio-del-trabajo-celebra-aumento-del-salario-minimo-de-un-101-para-2027/"
+    }
+  ]
+}

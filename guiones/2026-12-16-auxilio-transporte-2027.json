@@ -1,0 +1,199 @@
+{
+  "id": "2026-12-16-auxilio-transporte-2027",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Auxilio 2027: [[+18,13 %]]",
+    "dato": "$294.254 desde enero",
+    "foto": "1.1",
+    "serie": "Mínimo 2027 · 2/7"
+  },
+  "tema": "El auxilio de transporte de 2027 sube 18,13 % hasta $294.254 (desde $249.095), casi el doble que el mínimo (10,1 %); con el mínimo suma $2.222.000 y lo recibe quien gana hasta dos mínimos",
+  "pregunta_principal": "¿Cuánto sube el auxilio de transporte en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El mínimo subió 10,1 %. Otro pago subió casi el doble.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "casi el doble"
+      ],
+      "titulo": "Auxilio: [[+18,13 %]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el auxilio de transporte. En 2027 queda en 294.254 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "294.254"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Este año es de 249.095. Sube 18,13 %.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18,13 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$249.095",
+            "texto": "auxilio 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$294.254",
+            "texto": "auxilio 2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Sumado al mínimo, quien lo recibe gana 2.222.000 pesos al mes desde enero.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.222.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$2.222.000",
+          "etiqueta": "mínimo + auxilio desde enero",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Lo recibe quien gana hasta dos mínimos. En 2027, hasta 3.855.492 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos mínimos"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si todo tu equipo gana cerca del mínimo, se lo pagas a todos.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "a todos"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Cuando calcules enero, no subas solo el salario. Suma este pago aparte.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "aparte"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Suma el [[auxilio]] aparte",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántos de tu equipo lo reciben?",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El auxilio de transporte de 2027 quedará en $294.254 al mes, un aumento de 18,13 % (Semana, El Heraldo), casi el doble del alza del salario mínimo (10,1 %). En 2026 es de $249.095 (La República).\n\nQuien gane el mínimo y tenga derecho al auxilio recibirá $2.222.000 mensuales desde el 1 de enero de 2027. El auxilio lo reciben los trabajadores que ganan hasta dos salarios mínimos (La República); con el mínimo de 2027, ese tope es de $3.855.492. Al proyectar la nómina de enero, este pago se suma aparte del salario.\n\nFuentes: Semana (15 dic. 2026), El Heraldo (15 dic. 2026), La República (dic. 2026).",
+  "hashtags": [
+    "#AuxilioDeTransporte",
+    "#SalarioMinimo2027",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Nomina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Auxilio 2027 $294.254 (+18,13 %); total $2.222.000 desde el 1 de enero de 2027",
+      "url": "https://www.semana.com/economia/empresas/articulo/sin-firma-de-la-cut-alza-del-salario-minimo-2027-se-define-por-acuerdo-gremios-se-pronuncian/202615/"
+    },
+    {
+      "afirmacion": "Auxilio 2027 $294.254, total $2.222.000, rige desde el 1 de enero",
+      "url": "https://www.elheraldo.co/colombia/2026/12/15/ministerio-del-trabajo-celebra-aumento-del-salario-minimo-de-un-101-para-2027/"
+    },
+    {
+      "afirmacion": "Auxilio 2026 $249.095; lo reciben trabajadores que ganan hasta dos mínimos",
+      "url": "https://www.larepublica.co/economia/aumentos-al-auxilio-de-transporte-superan-al-salario-minimo-en-los-ultimos-10-anos-4543890"
+    },
+    {
+      "afirmacion": "Mínimo 2027 $1.927.746 (dos mínimos = $3.855.492, cálculo)",
+      "url": "https://www.eltiempo.com/economia/salario-minimo-2027-queda-en-1927746-por-ciento-ministerio-del-trabajo-anuncia-la-cifra-definitiva-despues-de-tres-anos-sin-consenso-en-la-negociacion-3609537"
+    }
+  ]
+}

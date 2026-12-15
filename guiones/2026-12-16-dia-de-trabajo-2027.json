@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-16-dia-de-trabajo-2027",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Un día de trabajo: [[$64.258]]",
+    "dato": "En 2026: $58.364",
+    "foto": "1.1",
+    "serie": "Mínimo 2027 · 6/7"
+  },
+  "tema": "El valor de un día de salario mínimo en 2027 ($64.258, el mínimo entre 30) y las multas del Código de Policía, que se miden en días de salario mínimo",
+  "pregunta_principal": "¿Cuánto vale un día de salario mínimo en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En 2027, un día de salario mínimo vale 64.258 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "64.258"
+      ],
+      "titulo": "Un día: [[$64.258]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el mínimo mensual, 1.927.746, dividido entre 30.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "entre 30"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2026 era de 58.364.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "58.364"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$58.364",
+            "texto": "día 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$64.258",
+            "texto": "día 2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Es la base cuando alguien te ayuda unos días en temporada.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "temporada"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero no solo sube lo que pagas. Las multas del Código de Policía se miden en días de mínimo.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "multas"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La más baja queda en 128.516 pesos. La más alta, en 1.028.131.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.028.131"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Tipo 1: $128.516"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Tipo 3: $514.066"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Tipo 4: $1.028.131"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si contratas por días, parte de esa cifra. Prestaciones y aportes, revísalos con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "contador"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Vas a contratar por días en enero?",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Con el salario mínimo de 2027 en $1.927.746, el valor de un día de salario mínimo queda en unos $64.258 (el mensual dividido entre 30), según Valora Analitik; en 2026 era de unos $58.364 (cálculo sobre los $1.750.905 de este año, El Tiempo).\n\nLas multas del Código Nacional de Seguridad y Convivencia (Ley 1801 de 2016) se calculan en días de salario mínimo, así que también suben: tipo 1, $128.516; tipo 2, $257.033; tipo 3, $514.066; y tipo 4, $1.028.131 (Valora Analitik). Quien contrate apoyo por días en temporada debe revisar con su contador cómo liquidar prestaciones y aportes.\n\nFuentes: Valora Analitik (15 dic. 2026), El Tiempo (15 dic. 2026).",
+  "hashtags": [
+    "#SalarioMinimo2027",
+    "#Pymes",
+    "#NegociosColombia",
+    "#CodigoDePolicia",
+    "#Temporada"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Día de salario mínimo 2027 ≈ $64.258; multas tipo 1 $128.516, tipo 2 $257.033, tipo 3 $514.066, tipo 4 $1.028.131 (Ley 1801 de 2016)",
+      "url": "https://www.valoraanalitik.com/estas-multas-en-colombia-van-a-ser-mas-caras-en-2027-con-el-nuevo-salario-minimo/"
+    },
+    {
+      "afirmacion": "Mínimo 2026 $1.750.905 (día ≈ $58.364, cálculo) y 2027 $1.927.746",
+      "url": "https://www.eltiempo.com/economia/salario-minimo-2027-queda-en-1927746-por-ciento-ministerio-del-trabajo-anuncia-la-cifra-definitiva-despues-de-tres-anos-sin-consenso-en-la-negociacion-3609537"
+    }
+  ]
+}

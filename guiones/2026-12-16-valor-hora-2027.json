@@ -1,0 +1,198 @@
+{
+  "id": "2026-12-16-valor-hora-2027",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "La hora en 2027: [[$9.180]]",
+    "dato": "Antes: $8.338",
+    "foto": "1.1",
+    "serie": "Mínimo 2027 · 4/7"
+  },
+  "tema": "El valor de la hora ordinaria en 2027 ($9.180, mínimo dividido entre 210 horas por la jornada de 42 horas) y lo que cuestan la hora extra diurna, la nocturna y el recargo nocturno",
+  "pregunta_principal": "¿Cuánto vale una hora de trabajo en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Desde enero, cada hora de trabajo vale 9.180 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "9.180"
+      ],
+      "titulo": "La hora: [[$9.180]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sale de dividir el mínimo, 1.927.746, entre 210 horas al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "210 horas"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Son 210 porque la jornada máxima ya es de 42 horas a la semana.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "42 horas"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2026, esa misma hora valía 8.338 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "8.338"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$8.338",
+            "texto": "hora 2026",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$9.180",
+            "texto": "hora 2027",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Una hora extra de día te cuesta 11.475. Una extra de noche, 16.065.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "16.065"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Extra diurna: $11.475"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Extra nocturna: $16.065"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Nocturna normal: $12.393"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y la hora nocturna normal, desde las 7 p. m., sale en 12.393.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7 p. m."
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de alargar turnos en enero, haz la cuenta: a veces sale mejor reorganizar horarios.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "haz la cuenta"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántas horas extra pagas al mes?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Con el salario mínimo de 2027 ($1.927.746) y la jornada máxima de 42 horas semanales, el valor de la hora ordinaria queda en $9.180, frente a $8.338 en 2026 (Noticias RCN). El cálculo divide el mínimo entre 210 horas al mes (Semana).\n\nCon esa base, la hora extra diurna (125 %) vale $11.475, la hora extra nocturna (175 %) $16.065 y la hora con recargo nocturno (135 %, de 7 p. m. a 6 a. m.) $12.393. Son valores para quien gana el mínimo: con otro salario, la base cambia.\n\nFuentes: Noticias RCN (15 dic. 2026), Semana (15 dic. 2026), La FM (15 dic. 2026).",
+  "hashtags": [
+    "#HorasExtra",
+    "#SalarioMinimo2027",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Hora ordinaria 2027 $9.180 (2026: $8.338); divisor 210 horas por jornada de 42 horas; extra diurna $11.475; recargo nocturno $12.393; extra nocturna $16.065",
+      "url": "https://www.noticiasrcn.com/economia/valor-horas-extras-y-dominicales-con-aumento-de-salario-minimo-2027-1092027"
+    },
+    {
+      "afirmacion": "Divisor de 210 horas; hora ordinaria $9.179,74; recargo nocturno de 7 p. m. a 6 a. m.",
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/recargos-dominicales-y-festivos-esto-es-lo-que-cuestan-con-el-nuevo-salario-minimo-fijado-para-2027/202641/"
+    },
+    {
+      "afirmacion": "Hora ordinaria aprox. $9.180; recargo nocturno desde las 7 p. m.",
+      "url": "https://www.lafm.com.co/economia/salario-minimo-2027-horas-extras-recargos-nocturnos-dominicales-420306"
+    }
+  ]
+}
