@@ -2,21 +2,26 @@
   "nombre": "Sebas",
   "narrador": "sebas",
   "categoria": null,
-  "drive": { "carpeta": "SEBAS", "carpetasViejas": ["SEBASTIAN"] },
+  "drive": {
+    "carpeta": "SEBAS",
+    "carpetasViejas": [
+      "SEBASTIAN"
+    ]
+  },
   "franjas": ["07:30", "10:30", "12:30", "13:30", "16:30", "19:30", "21:00"],
   "meta": {
     "secreto": "META_TOKEN_SEBAS",
     "pagina": "",
     "instagram": "",
     "estado": "publicar/sebas/meta.json",
-    "inicio": "2026-12-17"
+    "inicio": "2026-12-15T13:00:00-05:00"
   },
   "zernio": {
     "secreto": "ZERNIO_API_KEY_SEBAS",
     "tiktok": "",
     "youtube": "",
     "estado": "publicar/sebas/zernio.json",
-    "inicio": "2026-12-17"
+    "inicio": "2026-12-15"
   },
   "notas": {
     "ids vacíos": "si pagina, instagram, tiktok o youtube están vacíos, el publicador los busca con el token y los imprime en el log; después se pueden copiar aquí",

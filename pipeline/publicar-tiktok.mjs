@@ -31,7 +31,7 @@ import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
 import path from "node:path";
-import { D, DUENO, esDelDueno, carpetasDe } from "./duenos.mjs";
+import { D, DUENO, esDelDueno, esDelDia, carpetasDe } from "./duenos.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -184,7 +184,7 @@ async function cortosDeHoy(e, ahora) {
   if (hoy < INICIO) return [];
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
   return h
-    .filter((x) => esDelDueno(x) && x.id.startsWith(hoy) && /^\d\d:\d\d$/.test(x.franja || "") && x.publicado !== true)
+    .filter((x) => esDelDueno(x) && esDelDia(x, hoy) && /^\d\d:\d\d$/.test(x.franja || "") && x.publicado !== true)
     .map((x) => ({ id: x.id, franja: x.franja, t: horaFranja(hoy, x.franja), cuando: `${hoy}T${x.franja}`, faltan: REDES.filter((r) => !hecho(e, r, x.id)) }))
     .filter((x) => x.faltan.length)
     .sort((a, b) => a.t - b.t);
@@ -197,7 +197,7 @@ async function avisarHuecos(e, ahora) {
   const hoy = fechaBogota(ahora);
   if (hoy < INICIO) return;
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
-  const deHoy = h.filter((x) => esDelDueno(x) && x.id.startsWith(hoy));
+  const deHoy = h.filter((x) => esDelDueno(x) && esDelDia(x, hoy));
   e.avisos ||= {};
   for (const f of FRANJAS) {
     const horas = (horaFranja(hoy, f) - ahora) / 3600e3;
@@ -273,7 +273,7 @@ async function carruselesTikTok(e, ahora) {
     const horas = (horaFranja(hoy, c.hora) - ahora) / 3600e3;
     // Ventana de 4 h, como el archivo de YouTube: la corrida de las 17:47 ya deja programado el de las 20:45.
     if (horas > VENTANA_ARCHIVO || horas < -TARDE) continue;
-    const corto = h.find((x) => x.narrador === D.narrador && x.id.startsWith(hoy) && x.franja === c.corto && x.publicado !== true);
+    const corto = h.find((x) => x.narrador === D.narrador && esDelDia(x, hoy) && x.franja === c.corto && x.publicado !== true);
     if (!corto) continue;
     const clave = `carrusel:${corto.id}`;
     if (hecho(e, "tiktok", clave)) continue;

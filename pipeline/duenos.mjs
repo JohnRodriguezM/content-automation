@@ -59,5 +59,9 @@ if (!D) {
 /** ¿Esta entrada del historial es de este dueño? */
 export const esDelDueno = (x) => x.narrador === D.narrador && (!D.categoria || x.categoria === D.categoria);
 
+/** ¿Esta entrada del historial sale ese día? Normalmente el día de su id; "publicarEl" (AAAA-MM-DD) la pasa a otro día
+ * (p. ej. un video ya renderizado que se reprograma). */
+export const esDelDia = (x, fecha) => (x.publicarEl || x.id.slice(0, 10)) === fecha;
+
 /** Carpetas de Drive donde buscar los archivos de una fecha, en orden. */
 export const carpetasDe = (fecha) => [`${D.carpeta}/${fecha}`, ...D.carpetasViejas.map((c) => `${c}/${fecha}`), fecha];

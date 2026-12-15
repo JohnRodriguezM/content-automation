@@ -35,7 +35,7 @@ import { readFile, writeFile, mkdir, appendFile, rm, readdir } from "node:fs/pro
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
-import { D, DUENO, carpetasDe } from "./duenos.mjs";
+import { D, DUENO, carpetasDe, esDelDia } from "./duenos.mjs";
 
 const V = "v24.0";
 const G = `https://graph.facebook.com/${V}`;
@@ -188,7 +188,7 @@ function siguienteArchivo(e) {
 /** El corto de John para esa fecha y franja (según temas/historial.json), si existe y no es de los largos ya publicados. */
 async function cortoDe(fecha, franja) {
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
-  const v = h.find((x) => x.narrador === D.narrador && x.id.startsWith(fecha) && x.franja === franja && x.publicado !== true);
+  const v = h.find((x) => x.narrador === D.narrador && esDelDia(x, fecha) && x.franja === franja && x.publicado !== true);
   return v ? `corto:${v.id}` : null;
 }
 
