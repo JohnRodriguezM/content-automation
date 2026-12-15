@@ -71,3 +71,16 @@ Para producir a mano uno o varios guiones ya subidos: pestaña Actions → "Prod
 | Secret | `RCLONE_DRIVE_TOKEN` | salida de `rclone authorize "drive"` (el JSON entre llaves) |
 | Secret | `PEXELS_API_KEY` | opcional |
 | Variable | `DRIVE_FOLDER_ID` | `1CMcoqrH_jSRsCHvyk3Gg-4L4ZuYvfL_P` (carpeta "Content Automation · Videos") |
+
+## Dos dueños: John y Sebas
+
+Los publicadores (`publicar-meta.yml` y `publicar-tiktok.yml`) corren un job por dueño en cada corrida programada. Cuentas, carpeta de Drive, archivo de estado y franjas de cada uno están en `pipeline/duenos.mjs`; cada dueño publica solo los guiones de `temas/historial.json` con su `narrador`.
+
+| | John | Sebas |
+|---|---|---|
+| Drive | `JOHN/<fecha>/` | `SEBAS/<fecha>/` |
+| Instagram y Facebook | secreto `META_TOKEN`, estado `publicar/estado-john.json` | secreto `META_TOKEN_SEBAS`, estado `publicar/estado-sebas-meta.json` |
+| TikTok y YouTube (Zernio) | secreto `ZERNIO_API_KEY_JOHN`, estado `publicar/estado-tiktok.json` | secreto `ZERNIO_API_KEY_SEBAS`, estado `publicar/estado-sebas-zernio.json` |
+| Franjas | las de `publicar-meta.mjs` y el calendario del Radar | 07:30, 10:30, 12:30, 13:30, 16:30, 19:30 y 21:00 |
+
+Variables opcionales para Sebas: `INICIO_SEBAS` (primer día que publica, AAAA-MM-DD; por defecto 2026-12-17), `SEBAS_REDES_META` (`ig` por defecto; `ig,fb` cuando la app de Meta esté en Live), y `SEBAS_META_PAGE_ID`, `SEBAS_META_IG_ID`, `SEBAS_ZERNIO_TIKTOK_ID`, `SEBAS_ZERNIO_YOUTUBE_ID` si no se quieren buscar con el token. Para probar su token: Actions → "Revisar conexión con Meta" con `dueno=sebas`. Políticas de su app: `legal/sebas/`.

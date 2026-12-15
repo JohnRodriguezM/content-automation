@@ -19,9 +19,20 @@ import { sinEtiquetas } from "../src/timing";
 
 // Canal de WhatsApp "¿De quién es? · Marcas de Colombia" (creado el 2-dic-2026). CANAL_WHATSAPP=0 apaga la invitación.
 export const CANAL_WHATSAPP = "https://whatsapp.com/channel/0029Vb9euuD7oQhZ81wa3J0y";
-const hayCanal = () => process.env.CANAL_WHATSAPP !== "0";
+const hayCanal = (g?: Guion) => process.env.CANAL_WHATSAPP !== "0" && (!g || marcaDe(g).canal);
 export const INVITACION_CANAL = "📲 Cada día un dueño nuevo en mi canal de WhatsApp (enlace en el perfil).";
 const LEMA = "Cada día, el dueño de una marca que usas en Colombia.";
+
+/**
+ * Lo que cambia en los textos según el dueño de la cuenta (narrador del guion). El lema, el canal de WhatsApp, el buscador
+ * de dueños y los hashtags fijos son de la cuenta de John; Sebas publica en sus propias cuentas sin nada de eso.
+ */
+type Marca = { lema: string; canal: boolean; buscador: boolean; tagsFijos: string[]; relleno: string; fotografo: string };
+const MARCAS: Record<string, Marca> = {
+  john: { lema: LEMA, canal: true, buscador: true, tagsFijos: ["#DeQuienEs"], relleno: "#MarcasColombianas", fotografo: "John Rodríguez" },
+  sebas: { lema: "", canal: false, buscador: false, tagsFijos: [], relleno: "", fotografo: "Sebastián Barrero" },
+};
+const marcaDe = (g: Guion) => MARCAS[(g.narrador ?? "john").toLowerCase()] ?? MARCAS.john;
 const GENERICOS = new Set(["#negocios", "#colombia", "#fyp", "#parati", "#viral", "#emprendimiento"]);
 
 const sinCorchetes = (t: string) => t.replace(/\[\[|\]\]/g, "");
@@ -49,11 +60,12 @@ function partes(g: Guion) {
     if (!parrafos[0]) parrafos.shift();
   }
   const tags: string[] = [];
-  for (const h of ["#DeQuienEs", ...g.hashtags]) {
+  const m = marcaDe(g);
+  for (const h of [...m.tagsFijos, ...g.hashtags]) {
     if (GENERICOS.has(h.toLowerCase()) || tags.some((t) => t.toLowerCase() === h.toLowerCase())) continue;
     tags.push(h);
   }
-  if (tags.length < 5 && !tags.some((t) => /marcascolombianas/i.test(t))) tags.push("#MarcasColombianas");
+  if (m.relleno && tags.length < 5 && !tags.some((t) => t.toLowerCase() === m.relleno.toLowerCase())) tags.push(m.relleno);
   return { pregunta, titulo, gancho, parrafos, fuentes, tags: tags.slice(0, 5) };
 }
 
@@ -75,24 +87,25 @@ export function captionTikTok(g: Guion) {
     cabeza,
     p.parrafos.join("\n\n"),
     `${p.pregunta} 👇`,
-    [p.fuentes, `${LEMA} Sígueme para la próxima.`, hayCanal() ? INVITACION_CANAL : ""].filter(Boolean).join("\n"),
+    [p.fuentes, [marcaDe(g).lema, "Sígueme para la próxima."].filter(Boolean).join(" "), hayCanal(g) ? INVITACION_CANAL : ""].filter(Boolean).join("\n"),
     p.tags.join(" "),
   ].filter(Boolean).join("\n\n");
 }
 
 export function captionInstagram(g: Guion) {
   const p = partes(g);
+  const m = marcaDe(g);
   const cuerpo = corto(p.parrafos[0] ?? "", 480);
   return [
     p.gancho || p.titulo,
     [p.titulo && p.gancho ? p.titulo : "", cuerpo].filter(Boolean).join(" "),
     `${p.pregunta} Te leo en los comentarios 👇`,
     [
-      "🔎 Busca el dueño de cualquier marca: enlace en el perfil.",
-      hayCanal() ? INVITACION_CANAL : "",
-      LEMA,
+      m.buscador ? "🔎 Busca el dueño de cualquier marca: enlace en el perfil." : "",
+      hayCanal(g) ? INVITACION_CANAL : "",
+      m.lema,
     ].filter(Boolean).join("\n"),
-    [p.fuentes, fotosPropias(g) ? "Fotos: John Rodríguez." : "Fotos: Wikimedia Commons (créditos en el video)."].filter(Boolean).join("\n"),
+    [p.fuentes, fotosPropias(g) ? `Fotos: ${m.fotografo}.` : "Fotos: Wikimedia Commons (créditos en el video)."].filter(Boolean).join("\n"),
     p.tags.join(" "),
   ].filter(Boolean).join("\n\n");
 }
