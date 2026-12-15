@@ -7,4 +7,4 @@ export const escenasCarrusel = (g: Guion) => g.escenas.filter((e, i) => i > 0 &&
 export const laminasDe = (g: Guion) => 1 + escenasCarrusel(g).length + 1;
 
 /** @ de cada narrador (el mismo de la tarjeta final del video). */
-export const USUARIOS: Record<string, string> = { john: "@johnjrodriguez_" };
+export const USUARIOS: Record<string, string> = { john: "@johnjrodriguez_", sebas: "@sebastianbarrero_" };

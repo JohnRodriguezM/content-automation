@@ -86,7 +86,7 @@ const FRANJAS = D.franjas ? D.franjas.map((h) => ({ hora: h, corto: h, soloCorto
 // Carruseles (11-dic, pedido de John: 7 videos + 2 carruseles al día): el del corto de esa franja de TikTok, unas horas
 // después de su reel. Las horas coinciden con corridas que ya existen (la tarea programada dispara este publicador a
 // las :31): el carrusel sale en la misma corrida, después del video de esa franja. En TikTok van a las 12:00 y 20:45.
-const FRANJAS_CARRUSEL = DUENO !== "john" ? [] : [
+const FRANJAS_CARRUSEL = DUENO !== "john" ? (D.carruseles?.meta || []) : [
   // IG2 (estrategia.md, desde el 20-dic): si ese día hay una lista en listas/<fecha>-lista-*.json, el carrusel de las
   // 13:30 es la lista (carrusel guardable); si no hay, el del corto de las 07:30 como siempre.
   { hora: "13:30", corto: "07:30", desde: "2026-12-11", listaDesde: "2026-12-20" },

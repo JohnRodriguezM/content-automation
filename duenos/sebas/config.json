@@ -25,6 +25,17 @@
   },
   "notas": {
     "ids vacíos": "si pagina, instagram, tiktok o youtube están vacíos, el publicador los busca con el token y los imprime en el log; después se pueden copiar aquí",
-    "variables de GitHub": "INICIO_SEBAS (AAAA-MM-DD) cambia la fecha de inicio sin tocar este archivo; REDES_META_SEBAS (ig,fb por defecto) cambia las redes de Meta"
+    "variables de GitHub": "INICIO_SEBAS (AAAA-MM-DD) cambia la fecha de inicio sin tocar este archivo; REDES_META_SEBAS (ig,fb por defecto) cambia las redes de Meta",
+    "carruseles": "15-dic, pedido de Sebas: mismas horas que John. meta = Instagram y Facebook; tiktok = TikTok. Cada uno usa las láminas del corto de la franja 'corto' de ese día"
+  },
+  "carruseles": {
+    "meta": [
+      { "hora": "13:30", "corto": "07:30", "desde": "2026-12-16" },
+      { "hora": "21:30", "corto": "19:30", "desde": "2026-12-15" }
+    ],
+    "tiktok": [
+      { "hora": "12:00", "corto": "07:30", "desde": "2026-12-16" },
+      { "hora": "20:45", "corto": "19:30", "desde": "2026-12-15" }
+    ]
   }
 }

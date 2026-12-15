@@ -210,7 +210,7 @@ async function avisarHuecos(e, ahora) {
 }
 
 // ---------- carruseles de fotos (solo TikTok) ----------
-const CARRUSELES = DUENO !== "john" ? [] : [
+const CARRUSELES = DUENO !== "john" ? (D.carruseles?.tiktok || []) : [
   { hora: "12:00", corto: "07:30", desde: "2026-12-11" },
   { hora: "20:45", corto: "19:30", desde: "2026-12-11" },
 ];
