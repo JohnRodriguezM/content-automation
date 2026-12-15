@@ -1,0 +1,227 @@
+{
+  "id": "2026-12-16-salario-integral-2027",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Salario integral 2027: [[$25,06 M]]",
+    "dato": "13 mínimos de $1.927.746",
+    "foto": "1.1",
+    "serie": "Mínimo 2027 · 1/7"
+  },
+  "tema": "Con el mínimo de 2027 en $1.927.746, el piso del salario integral sube a 13 mínimos: $25.060.698 al mes (en 2026, $22.761.765)",
+  "pregunta_principal": "¿Tienes a alguien con salario integral?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El mínimo subió. Y arrastró un sueldo de 25 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Integral: [[$25 M]]",
+      "orden": "ff",
+      "destacar": [
+        "25 millones"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el salario integral: no puede ser menor a 13 mínimos.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "13 mínimos"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Diez son salario. Tres cubren las prestaciones que ya no se pagan aparte.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Tres"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Salario integral 2027",
+          "items": [
+            {
+              "texto": "Salario (10)",
+              "valor": 19.28,
+              "etiqueta": "$19,28 M"
+            },
+            {
+              "texto": "Factor (3)",
+              "valor": 5.78,
+              "etiqueta": "$5,78 M"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2026 el piso era 22.761.765 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "22.761.765"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Con el mínimo de 1.927.746, sube a 25.060.698. Casi 2,3 millones más.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25.060.698"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$22,76 M",
+            "texto": "2026",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$25,06 M",
+            "texto": "2027",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si un gerente gana integral por debajo de eso en enero, hay que ajustarlo.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "hay que ajustarlo"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Revisa esos contratos antes de la nómina de enero, con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "antes de la nómina de enero"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tienes a alguien con salario integral?",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "El salario integral no puede ser inferior a 13 salarios mínimos: 10 de salario y 3 de factor prestacional, que reemplaza las prestaciones que no se pagan aparte (Noticias RCN). En 2026, con un mínimo de $1.750.905, el piso era $22.761.765.\n\nCon el acuerdo del 15 de diciembre, el mínimo de 2027 queda en $1.927.746 (Infobae), así que el salario integral mínimo sube a $25.060.698 al mes desde enero, $2.298.933 más. Quien tenga pactado un integral por debajo de esa cifra debe ajustarlo; cada caso conviene revisarlo con el contador.\n\nFuentes: Noticias RCN (9 dic. 2026), Infobae (15 dic. 2026).\n\n¿Tienes a alguien con salario integral?",
+  "hashtags": [
+    "#SalarioIntegral",
+    "#SalarioMinimo2027",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Nomina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Salario integral: piso de 13 SMMLV (10 de base y 3 de factor prestacional); 2026: $22.761.765 con mínimo de $1.750.905",
+      "url": "https://www.noticiasrcn.com/economia/salario-integral-2027-asi-cambia-con-el-nuevo-salario-minimo-1090117"
+    },
+    {
+      "afirmacion": "Mínimo 2027 de $1.927.746 por acuerdo del 15 de diciembre",
+      "url": "https://www.infobae.com/colombia/2026/12/15/hubo-acuerdo-para-el-salario-minimo-de-2027-el-monto-definitivo-sera-de-mas-de-2000000/"
+    }
+  ]
+}
