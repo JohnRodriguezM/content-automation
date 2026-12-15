@@ -12,7 +12,7 @@ Actualizada: 2026-12-15 (versión inicial). Misma estructura que [`estrategia.md
 - Lo lee la tarea de guiones de Sebas. Lo escribe solo el Aprendizaje diario de Sebas (o Sebas a mano).
 - Estructura fija: "Común a todas las redes" (reglas de producción: lo que va en el guion) y una sección por red ("TikTok", "Instagram", "YouTube", "Facebook") con su papel, su métrica, sus reglas, su experimento activo y sus observaciones. Una conclusión de una red no se aplica a otra sin datos de esa otra.
 - **Experimentos:** máximo 1 activo por red y 2 de producción, cada uno con una sola variable, métrica de su red, tamaño mínimo (4 o más por grupo) y fecha de decisión. Con menos de 3 videos por grupo no se concluye.
-- En Instagram y Facebook se mide con la hora real de publicación (`en` de `publicar/estado-sebas-meta.json`); en TikTok y YouTube, con `publicar/estado-sebas-zernio.json`.
+- En Instagram y Facebook se mide con la hora real de publicación (`en` de `publicar/sebas/meta.json`); en TikTok y YouTube, con `publicar/sebas/zernio.json`.
 - **Límites que esta estrategia no puede cambiar** (si un aprendizaje los toca, va a "Cambios que necesitan código o a Sebas"):
   1. Veracidad: cada dato con fuente leída; nada inventado ni exagerado; nada engañoso.
   2. Fotos: sin personas, sin marcas ajenas a la historia, sin calles de otros países sin relación.

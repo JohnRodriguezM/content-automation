@@ -6,7 +6,7 @@ name: Publicar en Instagram y Facebook
 # si no hay nada vencido termina en segundos. El estado queda en publicar/estado-john.json.
 # Desde el 11-dic también 2 carruseles: 13:30 y 21:30 (el del corto de 07:30 y el de 19:30), en la misma corrida que el video.
 # Desde el 15-dic publica también para Sebas (Página "Sebastián Barrero" y @sebastianbarrero_, secreto META_TOKEN_SEBAS):
-# sus 7 franjas en pipeline/duenos.mjs, estado en publicar/estado-sebas-meta.json. Cada corrida programada (o disparada
+# sus 7 franjas en duenos/sebas/config.json, estado en publicar/sebas/meta.json. Cada corrida programada (o disparada
 # sin modo) corre un job por dueño; los modos manuales son para un solo dueño (john, salvo que dueno diga sebas).
 # Redes de Sebas: Instagram y Facebook (variable REDES_META_SEBAS para cambiarlo, por ejemplo "ig"). Primer día de
 # Sebas: variable INICIO_SEBAS (AAAA-MM-DD, por defecto 2026-12-17).

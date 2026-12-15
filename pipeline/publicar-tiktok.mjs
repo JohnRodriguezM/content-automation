@@ -20,8 +20,8 @@
  * (YouTube no tiene publicaciones de imágenes por API: ahí no van). Estado: posts.tiktok["carrusel:<id>"].
  * REDES: "tiktok,youtube" (por defecto) | "tiktok" | "youtube".   Estado: publicar/estado-tiktok.json. Nunca imprime la clave.
  *
- * DUENO: "john" (por defecto) | "sebas". Cuentas, carpeta de Drive, estado y franjas de cada uno en pipeline/duenos.mjs.
- *   Sebas: solo sus cortos de las franjas (sin archivo de YouTube ni carruseles), estado en publicar/estado-sebas-zernio.json;
+ * DUENO: "john" (por defecto) | "sebas". Cuentas, carpeta de Drive, estado y franjas de cada uno en duenos/<dueño>/config.json.
+ *   Sebas: solo sus cortos de las franjas (sin archivo de YouTube ni carruseles), estado en publicar/sebas/zernio.json;
  *   si sus cuentas no están fijas, se buscan en su cuenta de Zernio (una de TikTok y una de YouTube).
  *
  * Uso: node pipeline/publicar-tiktok.mjs

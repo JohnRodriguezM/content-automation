@@ -1,67 +1,60 @@
 /**
- * Dueños de cuentas que publican desde este repo. Los publicadores (publicar-meta.mjs y publicar-tiktok.mjs) leen el
- * dueño de la variable DUENO ("john" por defecto) y toman de aquí sus cuentas, su carpeta de Drive, su archivo de estado
- * y sus franjas. Así el mismo código publica para John y para Sebas sin que uno toque lo del otro.
+ * Dueños de cuentas que publican desde este repo. Cada dueño tiene su configuración en duenos/<dueño>/config.json
+ * (cuentas, carpeta de Drive, archivos de estado, franjas, fecha de inicio). Los publicadores (publicar-meta.mjs y
+ * publicar-tiktok.mjs) leen el dueño de la variable DUENO ("john" por defecto) y toman de ahí todo lo suyo. Así el
+ * mismo código publica para John y para Sebas sin que uno toque lo del otro.
  *
  * Cada dueño publica solo los guiones de temas/historial.json con su `narrador` (y su `categoria`, si la tiene fija).
  * Los archivos en Drive llevan el narrador en el nombre (<id>-<narrador>-<estilo>.mp4) y van en <carpeta>/<fecha>/.
+ *
+ * Variables de entorno que mandan sobre el JSON (las pone el workflow desde las variables de GitHub):
+ *   META_PAGE_ID, META_IG_ID, ZERNIO_TIKTOK_ID, ZERNIO_YOUTUBE_ID: IDs de cuentas.
+ *   INICIO_<DUEÑO> (AAAA-MM-DD): primer día que publica ese dueño.
  */
+import { readFileSync, readdirSync, existsSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const env = (k) => (process.env[k] || "").trim();
 
-// Franjas de calendario de Sebas (15-dic-2026: 7 por día, las mismas horas que John).
-const FRANJAS_SEBAS = ["07:30", "10:30", "12:30", "13:30", "16:30", "19:30", "21:00"];
-
-export const DUENOS = {
-  john: {
-    nombre: "John",
-    narrador: "john",
-    categoria: "marcas-colombia",
-    carpeta: "JOHN",
-    carpetasViejas: [],
+function leer(dueno) {
+  const archivo = path.join(RAIZ, "duenos", dueno, "config.json");
+  if (!existsSync(archivo)) return null;
+  const c = JSON.parse(readFileSync(archivo, "utf8"));
+  for (const k of ["nombre", "narrador", "drive", "meta", "zernio"]) if (!c[k]) throw new Error(`${archivo}: falta "${k}"`);
+  const inicio = env(`INICIO_${dueno.toUpperCase()}`);
+  const fecha = (f) => (/^\d{4}-\d{2}-\d{2}$/.test(f) ? `${f}T00:00:00-05:00` : f);
+  return {
+    nombre: c.nombre,
+    narrador: c.narrador,
+    categoria: c.categoria ?? null,
+    carpeta: c.drive.carpeta,
+    carpetasViejas: c.drive.carpetasViejas || [],
+    franjas: c.franjas || null,
     meta: {
-      pagina: "1410419578829120", // Página "John - Marcas de Colombia"
-      ig: "17841400545777008", // @johnjrodriguez09
-      estado: "publicar/estado-john.json",
-      inicio: "2026-12-02T13:00:00-05:00",
-      secreto: "META_TOKEN",
+      secreto: c.meta.secreto,
+      pagina: env("META_PAGE_ID") || c.meta.pagina || "",
+      ig: env("META_IG_ID") || c.meta.instagram || "",
+      estado: c.meta.estado,
+      inicio: fecha(inicio || c.meta.inicio),
     },
     zernio: {
-      tiktok: env("ZERNIO_TIKTOK_ID") || "6b14a9272b679400eb148bc6", // @johnjrodriguez_
-      youtube: env("ZERNIO_YOUTUBE_ID") || "6b14a9667892f7a2b48259aa", // johnrodriguez1433
-      estado: "publicar/estado-tiktok.json",
-      inicio: "2026-12-06",
-      secreto: "ZERNIO_API_KEY_JOHN",
+      secreto: c.zernio.secreto,
+      tiktok: env("ZERNIO_TIKTOK_ID") || c.zernio.tiktok || "",
+      youtube: env("ZERNIO_YOUTUBE_ID") || c.zernio.youtube || "",
+      estado: c.zernio.estado,
+      inicio: (inicio || c.zernio.inicio).slice(0, 10),
     },
-  },
-  sebas: {
-    nombre: "Sebas",
-    narrador: "sebas",
-    categoria: null, // cualquier categoría con narrador "sebas"
-    carpeta: "SEBAS",
-    carpetasViejas: ["SEBASTIAN"], // antes del 15-dic el render subía ahí
-    meta: {
-      // Si están vacías, el publicador las busca con el token (Página "Sebastián Barrero" con @sebastianbarrero_).
-      pagina: env("META_PAGE_ID"),
-      ig: env("META_IG_ID"),
-      estado: "publicar/estado-sebas-meta.json",
-      inicio: env("INICIO_SEBAS") ? `${env("INICIO_SEBAS")}T00:00:00-05:00` : "2026-12-17T00:00:00-05:00",
-      secreto: "META_TOKEN_SEBAS",
-    },
-    zernio: {
-      // Si están vacías, el publicador las busca en la cuenta de Zernio de ZERNIO_API_KEY_SEBAS.
-      tiktok: env("ZERNIO_TIKTOK_ID"),
-      youtube: env("ZERNIO_YOUTUBE_ID"),
-      estado: "publicar/estado-sebas-zernio.json",
-      inicio: env("INICIO_SEBAS") || "2026-12-17",
-      secreto: "ZERNIO_API_KEY_SEBAS",
-    },
-    franjas: FRANJAS_SEBAS,
-  },
-};
+  };
+}
 
 export const DUENO = (env("DUENO") || "john").toLowerCase();
-export const D = DUENOS[DUENO];
-if (!D) throw new Error(`DUENO desconocido: ${DUENO} (opciones: ${Object.keys(DUENOS).join(", ")})`);
+export const D = leer(DUENO);
+if (!D) {
+  const hay = readdirSync(path.join(RAIZ, "duenos")).filter((d) => existsSync(path.join(RAIZ, "duenos", d, "config.json")));
+  throw new Error(`DUENO desconocido: ${DUENO} (opciones: ${hay.join(", ")})`);
+}
 
 /** ¿Esta entrada del historial es de este dueño? */
 export const esDelDueno = (x) => x.narrador === D.narrador && (!D.categoria || x.categoria === D.categoria);

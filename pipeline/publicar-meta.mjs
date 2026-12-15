@@ -24,8 +24,8 @@
  * ITEM: "corto:<id>" | "archivo:<NNN>" | vacío = siguiente del archivo.   REDES: "ig,fb" (por defecto) | "ig" | "fb"
  * Carruseles programados (desde el 11-dic): FRANJAS_CARRUSEL, con el carrusel del corto de John de esa franja.
  *
- * DUENO: "john" (por defecto) | "sebas". Cuentas, carpeta de Drive, estado y franjas de cada uno en pipeline/duenos.mjs.
- *   Sebas: sus 7 franjas (solo sus cortos: sin archivo ni carruseles) y su estado en publicar/estado-sebas-meta.json.
+ * DUENO: "john" (por defecto) | "sebas". Cuentas, carpeta de Drive, estado y franjas de cada uno en duenos/<dueño>/config.json.
+ *   Sebas: sus 7 franjas (solo sus cortos: sin archivo ni carruseles) y su estado en publicar/sebas/meta.json.
  *
  * Uso: node pipeline/publicar-meta.mjs decidir   → escribe hay=1 en GITHUB_OUTPUT si hay algo vencido
  *      node pipeline/publicar-meta.mjs publicar
@@ -295,7 +295,7 @@ async function multipart(url, campos, archivo, campoArchivo, tipo) {
 /**
  * Si el dueño no tiene fijos los IDs de su Página y su Instagram (Sebas), se buscan con el token: la Página que ve el
  * usuario del sistema y que tiene una cuenta de Instagram vinculada. Si hay más de una, hay que fijarlos (META_PAGE_ID y
- * META_IG_ID). Los IDs no son secretos: se imprimen para fijarlos después en pipeline/duenos.mjs.
+ * META_IG_ID). Los IDs no son secretos: se imprimen para fijarlos después en duenos/<dueño>/config.json.
  */
 async function resolverCuentas() {
   if (PAGE_ID && IG_ID) return;
