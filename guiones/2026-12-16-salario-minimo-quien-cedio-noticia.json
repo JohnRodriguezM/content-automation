@@ -1,0 +1,254 @@
+{
+  "id": "2026-12-16-salario-minimo-quien-cedio-noticia",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién [[cedió más]] en el salario mínimo?",
+    "dato": "Quedó en 10,1 %",
+    "foto": "1.1"
+  },
+  "tema": "Quién cedió más en la negociación del mínimo de 2027: los empresarios subieron de 6,77 % a 10,1 % (3,3 puntos) y las centrales bajaron de 16 % a 10,1 % (5,9 puntos); 16 % eran unos $280.000 más y quedó en $176.841",
+  "pregunta_principal": "¿Quién crees que ganó la negociación?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El mínimo quedó en 10,1 %. Pero en la negociación, uno cedió mucho más que el otro. ¿Quién?",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cedió"
+      ],
+      "titulo": "¿Quién [[cedió más]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Al comienzo, los empresarios ofrecían 6,77 %.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,77 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6,77 %",
+          "etiqueta": "primera oferta de los empresarios",
+          "icono": "edificio"
+        }
+      ],
+      "segun": "según Infobae"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y las centrales obreras pedían 16 %, unos 280.000 pesos más.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "16 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "16 %",
+          "etiqueta": "primera petición de las centrales",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El acuerdo de este martes quedó en 10,1 %: 176.841 pesos más.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10,1 %"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Quedó en [[10,1 %]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Los empresarios subieron 3,3 puntos desde su primera oferta.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3,3 puntos"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "6,77 %",
+            "texto": "ofrecían",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "10,1 %",
+            "texto": "firmaron",
+            "icono": "documentos"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Las centrales bajaron 5,9 puntos: cedieron casi el doble.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5,9 puntos"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "16 %",
+            "texto": "pedían",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "10,1 %",
+            "texto": "firmaron",
+            "icono": "documentos"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Aun así, es el primer acuerdo desde 2022: los tres anteriores fueron por decreto.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primer acuerdo"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Quién crees que ganó la negociación?",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La mesa de concertación acordó el 15 de diciembre que el salario mínimo de 2027 sube 10,1 %, a $1.927.746 (Infobae, Portafolio).\n\nAl empezar, los empresarios ofrecían 6,77 % y las centrales obreras pedían 16 % (Infobae), que eran unos $280.000 más al mes (Infobae, 10 dic.). Desde sus primeras propuestas, los empresarios subieron 3,33 puntos y las centrales bajaron 5,9 puntos. El 14 de diciembre estaban en 8,86 % y 14,4 %.\n\nEs el primer acuerdo desde 2022: los aumentos de 2024, 2025 y 2026 se fijaron por decreto (Infobae).\n\nFuentes: Infobae (10 y 15 dic. 2026), Portafolio (15 dic. 2026).",
+  "hashtags": [
+    "#SalarioMínimo",
+    "#SalarioMínimo2027",
+    "#Colombia",
+    "#Negociación",
+    "#Economía"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Salario mínimo 2027: $1.927.746 (+10,1 %); auxilio de transporte $294.254 (+18,13 %); total $2.222.000 desde el 1 de enero; empresarios empezaron en 6,77 % y centrales en 16 %; el 14-dic estaban en 8,86 % y 14,4 %",
+      "url": "https://www.infobae.com/colombia/2026/12/15/hubo-acuerdo-para-el-salario-minimo-de-2027-el-monto-definitivo-sera-de-mas-de-2000000/"
+    },
+    {
+      "afirmacion": "La propuesta de las centrales en la mesa de concertación (16 %) serían $280.000",
+      "url": "https://www.infobae.com/colombia/2026/12/10/salario-minimo-2027-esta-es-la-propuesta-de-las-centrales-en-la-mesa-de-concertacion-serian-280000/"
+    },
+    {
+      "afirmacion": "Salario mínimo 2027 sube 10,1 % a $1.927.746 (+$176.841); acuerdo tras tres años",
+      "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366"
+    }
+  ],
+  "respuesta": [
+    "casi el doble"
+  ]
+}
