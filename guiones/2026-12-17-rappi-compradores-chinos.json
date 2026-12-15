@@ -1,0 +1,286 @@
+{
+  "id": "2026-12-17-rappi-compradores-chinos",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién quería comprar [[Rappi]]?",
+    "dato": "Valía US$5.250 millones",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Pipeline (Valor Econômico, Brasil) publicó el 14-dic-2026 que Rappi contrató a Morgan Stanley para vender su negocio de domicilios, con 99Food (DiDi) y Keeta (Meituan), dos apps chinas, como interesadas; Simón Borrero lo negó en LinkedIn ('Rappi no está en venta') y dijo que el interés era por la tecnología de Turbo en Brasil; Rappi Colombia ganó $210.176 millones en 2025; valía US$5.250 millones en 2021",
+  "pregunta_principal": "¿Quién quería comprar Rappi?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Rappi llegó a valer 5.250 millones de dólares. Y en Brasil dijeron que buscaba comprador. ¿Sabes quiénes estarían interesados?",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Macro dollars bills money stars",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "food delivery bag",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5.250 millones"
+      ],
+      "titulo": "¿Rappi [[en venta]]?",
+      "contador": {
+        "valor": "US$5.250M",
+        "etiqueta": "valía en 2021"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo publicó Pipeline: habría contratado a Morgan Stanley.",
+      "imagenes": [
+        {
+          "busqueda": "São Paulo skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama of Sao Paulo from Avenida Santa Catarina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Morgan Stanley"
+      ],
+      "fecha": "14 DIC. 2026",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "saopaulo",
+              "etiqueta": "Pipeline · Brasil"
+            },
+            {
+              "lugar": "bogota",
+              "etiqueta": "Rappi · Bogotá"
+            }
+          ],
+          "ruta": true
+        },
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Banco: Morgan Stanley"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero Simón Borrero lo negó: «Rappi no está en venta».",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no está en venta"
+      ],
+      "motion": [
+        {
+          "tipo": "cita",
+          "texto": "Rappi no está en venta.",
+          "autor": "Simón Borrero, cofundador y CEO, en LinkedIn"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Dijo que el interés era por Turbo, en Brasil.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama of Sao Paulo from Avenida Santa Catarina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "food delivery bag",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Turbo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El interés: la tecnología de [[Turbo]]",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en Colombia ganó 210.176 millones en 2025.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "210.176 millones"
+      ],
+      "segun": "según La República",
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$210.176M",
+          "etiqueta": "ganó Rappi Colombia en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] ¿Los interesados que sonaron? Dos apps chinas: 99Food, de DiDi, y Keeta, de Meituan.",
+      "imagenes": [
+        {
+          "busqueda": "Beijing CBD skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "DiDi Logo.svg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Hong Kong Stock Exchange",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "chinas",
+        "Keeta"
+      ],
+      "segun": "según Bloomberg Línea",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "pekin",
+          "etiqueta": "99Food y Keeta · China"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Borrero no nombró a ningún comprador.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "food delivery bag",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ningún comprador"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La República",
+          "fecha": "15 dic. 2026",
+          "titular": "Rappi pone fin a los rumores sobre una posible venta tras noticias difundidas en Brasil",
+          "resaltar": "pone fin a los rumores"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tienes negocio? ¿Cuánto te come la comisión de las apps?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién quería comprar Rappi? Pipeline, del diario brasileño Valor Econômico, publicó que Rappi contrató a Morgan Stanley para buscar comprador para su negocio de domicilios, incluido Brasil. Los interesados que se mencionaron son 99Food, de DiDi, y Keeta, de Meituan, que empezaron a operar en Brasil en 2025 (Bloomberg Línea, 14 dic. 2026).\n\nSimón Borrero, cofundador y CEO, lo negó en LinkedIn: \"Rappi no está en venta\". Dijo que el rumor salió de un interés no solicitado por la tecnología de Turbo en Brasil, y no nombró compradores (La República, 15 dic. 2026; Bloomberg Línea, 14 dic. 2026).\n\nRappi Colombia ganó $210.176 millones en 2025, frente a $97.250 millones en 2024, según la Superintendencia de Sociedades (El Colombiano, 14 dic. 2026). En 2021 la compañía se valoró en US$5.250 millones, en una ronda liderada por T. Rowe Price (La República, 15 dic. 2026).\n\nFuentes: La República (15 dic. 2026), Bloomberg Línea (14 dic. 2026), El Colombiano (14 dic. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Rappi",
+    "#Domicilios",
+    "#Keeta",
+    "#99Food"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Desde Brasil se dijo que Rappi contrató a Morgan Stanley para buscar comprador; interesados 99Food (DiDi) y Keeta (Meituan); Borrero: 'Rappi no está en venta' en LinkedIn, por interés no solicitado en Turbo en Brasil; Rappi Colombia ganó $210.176 millones en 2025; valoración de US$5.250 millones en 2021 (titular copiado)",
+      "url": "https://www.larepublica.co/empresas/rappi-pone-fin-a-los-rumores-de-su-venta-4546927"
+    },
+    {
+      "afirmacion": "Pipeline (Valor Econômico) publicó la contratación de Morgan Stanley; compradores mencionados 99Food (DiDi) y Keeta (Meituan), que empezaron a operar en Brasil en 2025; Borrero no mencionó a Morgan Stanley ni nombró compradores; valoración de US$5.250 millones en 2021",
+      "url": "https://www.bloomberglinea.com.br/startups/rappi-nao-esta-a-venda-ceo-nega-acordo-com-o-morgan-stanley-para-buscar-comprador/"
+    },
+    {
+      "afirmacion": "Pipeline, de Valor Económico, reportó la venta; Borrero lo negó en LinkedIn; utilidad de Rappi Colombia $210.176 millones en 2025 frente a $97.250 millones en 2024 (Supersociedades); ronda de 2021 liderada por T. Rowe Price",
+      "url": "https://www.elcolombiano.com/negocios/rappi-no-esta-en-venta-simon-borrero-DI44802742"
+    }
+  ],
+  "respuesta": [
+    "chinas",
+    "Keeta"
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "id": "2026-12-17-fab-alicorp",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Fab]]?",
+    "dato": "Ya no es de Unilever",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Fab, Aromatel, 3D, Coco Varela, Vel Rosita y Lavomatic dejaron de ser de Unilever: desde el 1-ago-2026 son de Alicorp (Perú, Grupo Romero), que pagó unos US$158 millones; planta de Palmira de 134.000 toneladas (Fab ~40 %); ~200 trabajadores pasaron de Unilever",
+  "pregunta_principal": "¿Quién es el dueño de Fab?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Fab, Aromatel y 3D cambiaron de dueño este año. ¿Sabes quién los compró?",
+      "imagenes": [
+        {
+          "busqueda": "laundry clothesline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Industrial Washing Factory Machinery -setup 1999",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cambiaron de dueño"
+      ],
+      "titulo": "Nuevo [[dueño]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Eran de Unilever. El nuevo dueño pagó unos 158 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Unilever House, London",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Macro dollars bills money stars",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "money dollar bills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "158 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Unilever",
+            "texto": "dueño hasta julio",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "US$158M",
+            "texto": "precio de la compra",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Según La República, tomó el control el 1 de agosto.",
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "laundry clothesline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 de agosto"
+      ],
+      "segun": "según La República",
+      "fecha": "AGO. 2026",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Cambio de mando: [[1 de agosto]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Se quedó con la planta de Palmira. Fab ocupa cerca del 40 %.",
+      "imagenes": [
+        {
+          "busqueda": "sugar cane Valle del Cauca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Industrial Washing Factory Machinery -setup 1999",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cali downtown- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Palmira",
+        "40 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40 %",
+          "etiqueta": "de la planta de Palmira es Fab",
+          "progreso": 0.4,
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y llegaron unos 200 trabajadores de Unilever.",
+      "imagenes": [
+        {
+          "busqueda": "shampoo bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "200"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Coco Varela · Vel Rosita"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Lavomatic · Aromatel · 3D"
+            },
+            {
+              "icono": "edificio",
+              "texto": "~200 trabajadores"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo curioso: el comprador lleva más de dos décadas vendiendo en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Olímpica Chía sep 2018",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos décadas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "20+",
+          "etiqueta": "años vendiendo en Colombia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es Alicorp, del Grupo Romero, de Perú.",
+      "imagenes": [
+        {
+          "busqueda": "Lima skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Fuente, Plaza de Armas, Lima, Perú, 2015-07-28, DD 28",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Lima, Urban Skyline--Ciudad de Lima, Skyline urbano",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Alicorp",
+        "Perú"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lima",
+          "etiqueta": "Alicorp · Perú"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En tu casa se lava con Fab o con Ariel?",
+      "imagenes": [
+        {
+          "busqueda": "laundry clothesline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Fab? Desde el 1 de agosto de 2026, Fab, Aromatel, 3D, Coco Varela, Vel Rosita y Lavomatic son de Alicorp, que tomó el control del negocio de cuidado del hogar de Unilever en Colombia por más de US$158 millones, según La República. La compra se firmó el 28 de enero de 2026 y se cerró el 1 de agosto, según RPP.\n\nAlicorp se quedó con la planta de Palmira (Valle del Cauca), con capacidad de 134.000 toneladas; Fab ocupa cerca del 40 %. Unos 200 trabajadores de Unilever pasaron a Alicorp, que ya tenía unos 30 en Colombia, según La República. Valora Analitik estima en US$1.662 millones al año las ventas de esa categoría en el país y cuenta que Alicorp lleva más de dos décadas aquí.\n\nAlicorp es la empresa del Grupo Romero, de Perú, con más de 150 marcas (Gestión).\n\nFuentes: La República (3 ago. 2026), Valora Analitik (3 ago. 2026), RPP (3 ago. 2026), Gestión (10 ago. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Fab",
+    "#Alicorp",
+    "#Detergentes",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Alicorp tomó el control el 1-ago-2026 del negocio de cuidado del hogar de Unilever por más de US$158 millones; marcas FAB, 3D, Aromatel, Coco Varela, Lavomatic, Vel Rosita; planta de Palmira de 134.000 toneladas, Fab ~40 %; ~200 trabajadores de Unilever",
+      "url": "https://www.larepublica.co/empresas/alicorp-tomo-el-control-del-negocio-de-cuidado-del-hogar-de-unilever-4447254"
+    },
+    {
+      "afirmacion": "Grupo peruano Alicorp; ~US$158 millones; ocho marcas; planta de Palmira (Valle del Cauca); ~200 empleados; más de dos décadas de presencia en Colombia; categoría de US$1.662 millones al año",
+      "url": "https://www.valoraanalitik.com/?p=601922"
+    },
+    {
+      "afirmacion": "Compra por ~US$158 millones firmada el 28-ene-2026 y cerrada el 1-ago-2026; marcas Fab, 3D, Aromatel y Coco Varela",
+      "url": "https://rpp.pe/economia/economia/alicorp-cierra-millonaria-compra-de-unilever-en-colombia-que-marcas-manejara-noticia-1699901"
+    },
+    {
+      "afirmacion": "Alicorp, la empresa del Grupo Romero; más de 150 marcas",
+      "url": "https://gestion.pe/economia/empresas/alicorp-del-grupo-romero-se-posiciona-en-colombia-tras-la-compra-de-negocio-de-cuidado-del-hogar-de-unilever-noticia/"
+    },
+    {
+      "afirmacion": "Unilever vende su negocio de Home Care en Colombia y Ecuador a Alicorp (Fab, 3D, Aromatel), anuncio del 28-ene-2026",
+      "url": "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-sells-its-home-care-business-in-colombia-and-ecuador/"
+    }
+  ],
+  "respuesta": [
+    "Alicorp",
+    "Perú"
+  ]
+}

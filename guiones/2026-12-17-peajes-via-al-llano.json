@@ -1,0 +1,305 @@
+{
+  "id": "2026-12-17-peajes-via-al-llano",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de los peajes de la vía al [[Llano]]?",
+    "dato": "$67.700 por trayecto",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Peajes de la vía al Llano 2026: Pipiral $29.100 (uno de los más caros del país), $67.700 por trayecto Bogotá-Villavicencio en carro; subieron hasta ~10 % en enero (IPC 5,1 % + 4,8 % extra); los cobra Coviandina (100 % de sus ingresos son peajes; ~11 millones de vehículos en 2025), cuyos accionistas Concecol y Prodeandino son filiales de Corficolombiana, filial de Grupo Aval; concesión hasta 2054",
+  "pregunta_principal": "¿Quién es el dueño de los peajes de la vía al Llano?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Pagas 29.100 pesos en un solo peaje de la vía al Llano. ¿Sabes a quién?",
+      "imagenes": [
+        {
+          "busqueda": "Paisaje desde una montaña en Villavicencio meta Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "29.100 pesos"
+      ],
+      "titulo": "[[$29.100]] en Pipiral"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Bogotá–Villavicencio en carro: 67.700 pesos en peajes, según Noticias RCN.",
+      "imagenes": [
+        {
+          "busqueda": "CENTRO DE VILLAVICENCIO",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá traffic",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "67.700"
+      ],
+      "segun": "según Noticias RCN",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$67.700",
+          "etiqueta": "en peajes por trayecto, en carro",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En enero subieron hasta 10 %: casi el doble del IPC.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 %"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Noticias RCN",
+          "fecha": "16 ene. 2026",
+          "titular": "¿Por qué los peajes de la vía al Llano no subieron con el IPC y se dispararon hasta un 10%?",
+          "resaltar": "hasta un 10%"
+        },
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "5,1 %",
+            "texto": "IPC de 2025",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "~10 %",
+            "texto": "alza en la vía al Llano",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Los cobra Coviandina. Sus ingresos son 100 % peajes, según La República.",
+      "imagenes": [
+        {
+          "busqueda": "Paisaje desde una montaña en Villavicencio meta Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Coviandina",
+        "100 %"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100 %",
+          "etiqueta": "de sus ingresos son peajes",
+          "icono": "dinero",
+          "progreso": 1
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2025 pasaron unos 11 millones de vehículos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá traffic",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "CENTRO DE VILLAVICENCIO",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "11 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "11 M",
+          "etiqueta": "vehículos por la vía en 2025",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] ¿Y Coviandina de quién es? De filiales de Corficolombiana.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Corficolombiana"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Concecol · 97,73 %"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Prodeandino · 2,27 %"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Las dos, filiales de Corficolombiana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "O sea, de Grupo Aval. Y la opera hasta 2054.",
+      "imagenes": [
+        {
+          "busqueda": "Costados sur y occidental del ed. Banco de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Grupo Aval",
+        "2054"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Filial de [[Grupo Aval]]",
+          "icono": "edificio"
+        },
+        {
+          "tipo": "dato",
+          "valor": "2054",
+          "etiqueta": "concesión de la vía al Llano hasta",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Al Llano te vas por carretera o en avión?",
+      "imagenes": [
+        {
+          "busqueda": "Paisaje desde una montaña en Villavicencio meta Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de los peajes de la vía al Llano? Desde el 16 de enero de 2026, un carro paga $20.800 en Boquerón, $17.800 en Naranjal y $29.100 en Pipiral: $67.700 por trayecto entre Bogotá y Villavicencio (Noticias RCN, 15 ene. 2026). Pipiral, cerca de $30.000, quedó entre los peajes más caros del país (Noticias Caracol, 16 ene. 2026). En este corredor la tarifa subió hasta 10 %: el IPC de 5,1 % más un 4,8 % adicional (Noticias RCN, 16 ene. 2026). Los residentes tienen tarifas diferenciales (Semana, 17 nov. 2026).\n\nLos peajes los cobra Coviandina, y el 100 % de sus ingresos viene de ahí (La República, 13 ene. 2025). Según su informe de gestión 2025, por la vía circularon cerca de 11 millones de vehículos y sus accionistas son Concecol (97,73 %) y Prodeandino (2,27 %), filiales de Corficolombiana. Corficolombiana es filial de Grupo Aval (Valora Analitik, 31 jul. 2024). Coviandina quedó a cargo de la vía al Llano hasta 2054 (El Colombiano, 3 nov. 2019).\n\nFuentes: Noticias RCN (15 y 16 ene. 2026), Noticias Caracol (16 ene. 2026), Semana (17 nov. 2026), La República (13 ene. 2025), Coviandina, informe de gestión y sostenibilidad 2025, Valora Analitik (31 jul. 2024), El Colombiano (3 nov. 2019).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Peajes",
+    "#ViaAlLlano",
+    "#Coviandina",
+    "#GrupoAval"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Tarifas 2026 categoría I: Boquerón $20.800, Naranjal $17.800, Pipiral $29.100; trayecto completo $67.700; ajuste IPC 5,10 % más 4,8 % adicional; rigen desde el 16-ene-2026",
+      "url": "https://www.noticiasrcn.com/colombia/precio-de-los-peajes-en-la-via-al-llano-2026-980635"
+    },
+    {
+      "afirmacion": "Los peajes de la vía al Llano subieron hasta 10 % (5,1 % general más 4,8 % adicional autorizado por MinTransporte); Pipiral $29.100, uno de los más caros del país (titular copiado)",
+      "url": "https://www.noticiasrcn.com/economia/por-que-los-peajes-de-la-via-al-llano-subieron-mas-que-el-resto-980937"
+    },
+    {
+      "afirmacion": "Pipiral (Chirajara–Fundadores) cerca de $30.000, entre los peajes más costosos de 2026",
+      "url": "https://www.noticiascaracol.com/economia/peajes-en-colombia-quedaron-por-encima-de-20-000-tras-aumento-en-2026-los-mas-costosos-so35"
+    },
+    {
+      "afirmacion": "Tarifas diferenciales para residentes en Boquerón, Naranjal y Pipiral, publicadas por Coviandina con la ANI",
+      "url": "https://www.semana.com/vehiculos/articulo/va-a-viajar-por-la-via-al-llano-ojo-a-las-nuevas-tarifas-de-los-peajes/202637/"
+    },
+    {
+      "afirmacion": "Los peajes son el 100 % de los ingresos de Coviandina (Boquerón, Naranjal y Pipiral)",
+      "url": "https://www.larepublica.co/empresas/ricardo-postarini-gerente-general-de-coviandina-aseguro-que-las-tarifas-de-peajes-actuales-no-son-las-acordadas-4034393"
+    },
+    {
+      "afirmacion": "Accionistas de Coviandina: Concecol S.A.S. 97,73 % y Prodeandino S.A.S. 2,27 %, filiales de Corficolombiana; cerca de 11 millones de vehículos en 2025",
+      "url": "https://coviandina.com/sites/default/files/pdf/sostenibilidad/informe-de-gestion-y-sostenibilidad-2025.pdf"
+    },
+    {
+      "afirmacion": "Corficolombiana es empresa filial de Grupo Aval; Coviandina (Concesionaria Vial Andina) opera el corredor Bogotá-Villavicencio",
+      "url": "https://www.valoraanalitik.com/que-viene-para-las-megaobras-pacifico-1-via-llano/"
+    },
+    {
+      "afirmacion": "Coviandina quedó a cargo de la vía al Llano hasta 2054",
+      "url": "https://www.elcolombiano.com/colombia/coviandina-a-cargo-de-la-via-al-llano-hasta-2054-LB11899398"
+    }
+  ],
+  "respuesta": [
+    "Corficolombiana",
+    "Grupo Aval"
+  ]
+}
