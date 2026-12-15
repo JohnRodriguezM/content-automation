@@ -1,0 +1,233 @@
+{
+  "id": "2026-12-15-exoneracion-aportes-2-minimos",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Exoneración: de 10 a [[2 mínimos]]",
+    "dato": "Propuesta para enero de 2027",
+    "foto": "1.1",
+    "serie": "Cambia en 2027 · 3/4"
+  },
+  "tema": "La Ley de Rescate Económico propone que desde enero de 2027 la exoneración de aportes a salud, SENA e ICBF cubra solo salarios de hasta 2 mínimos (hoy, menos de 10)",
+  "pregunta_principal": "¿Cuántos de tus empleados ganan más de dos mínimos?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un alivio que hoy tiene tu nómina podría encogerse en enero.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "De 10 a [[2 mínimos]]",
+      "orden": "ff",
+      "destacar": [
+        "encogerse en enero"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy muchas empresas no pagan salud, SENA ni ICBF por quien gana menos de diez mínimos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "menos de diez mínimos"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La Ley de Rescate Económico propone bajar ese tope a dos mínimos.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos mínimos"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "10",
+            "texto": "mínimos hoy",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "2",
+            "texto": "mínimos propuesto",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Entre dos y tres mínimos pagarías 6 %. Desde tres, la tarifa completa: 13,5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6 %",
+        "13,5 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Aportes del empleador (propuesta)",
+          "items": [
+            {
+              "texto": "Hasta 2 mín.",
+              "valor": 0.3,
+              "etiqueta": "0 %"
+            },
+            {
+              "texto": "2 a 3 mín.",
+              "valor": 6,
+              "etiqueta": "6 %"
+            },
+            {
+              "texto": "Más de 3",
+              "valor": 13.5,
+              "etiqueta": "13,5 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Un salario de 4,5 millones costaría unos 270.000 pesos más al mes.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "270.000 pesos"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ojo: es un proyecto. Todavía puede cambiar en el Congreso.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "es un proyecto"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Revisa cuántos de tu equipo ganan más de dos mínimos y haz la cuenta con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más de dos mínimos"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿A cuántos de tu equipo les tocaría?",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "El proyecto de Ley de Rescate Económico, radicado por el Ministerio de Hacienda el 29 de octubre, propone que desde el 1 de enero de 2027 las empresas queden exoneradas de aportes a SENA, ICBF y salud solo por trabajadores que ganen hasta dos salarios mínimos. Entre más de dos y hasta tres mínimos pagarían 1 % SENA, 1 % ICBF y 4 % salud; desde tres, la tarifa completa (La República). Hoy la exoneración cubre a quienes ganan menos de diez mínimos; con el cambio, un salario de $4,5 millones costaría unos $270.000 más al mes, según el cálculo de Simple citado por Portafolio.\n\nEs un proyecto: puede cambiar en su trámite en el Congreso. Cada empresa debe revisar su caso con su contador.\n\nFuentes: La República (30 oct. 2026), Portafolio (11 dic. 2026).\n\n¿A cuántos de tu equipo les tocaría?",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores",
+    "#Nomina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Desde el 1 de enero de 2027, exoneración solo hasta 2 SMLMV; de 2 a 3: 1 % SENA, 1 % ICBF, 4 % salud; más de 3 sin exoneración; radicado por MinHacienda el 29 de octubre; sujeto a trámite",
+      "url": "https://www.larepublica.co/economia/empresas-quedarian-exoneradas-de-aportes-al-sena-icbf-y-salud-por-salarios-de-hasta-dos-minimos-4514782"
+    },
+    {
+      "afirmacion": "Artículo 20: umbral de exoneración baja de 10 a 2 mínimos desde enero de 2027; 6 % entre 2 y 3; 13,5 % desde 3; ejemplo de $4,5 millones: $270.000 más al mes",
+      "url": "https://www.portafolio.co/economia/subir-100-000-el-salario-minimo-elevaria-hasta-130-022-el-costo-mensual-por-trabajador-para-las-empresas-508117"
+    }
+  ]
+}
