@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-15-financiar-prima",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "¿Sin caja para la prima? [[5 salidas]]",
+    "dato": "Vence el 20 de diciembre",
+    "foto": "1.1",
+    "serie": "Tu caja en dic. · 1/1"
+  },
+  "tema": "Cinco formas de financiar la prima de diciembre si la caja no alcanza antes del 20 de diciembre: crédito, factoring, confirming, acuerdos con proveedores y cupos rotativos",
+  "pregunta_principal": "¿Cómo vas a pagar la prima este año?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tienes la plata para la prima. Pero está amarrada en facturas.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Prima: [[5 salidas]]",
+      "orden": "ff",
+      "destacar": [
+        "amarrada en facturas"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La segunda cuota vence el 20 de diciembre.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "20 de diciembre"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Primera salida: un crédito. Compara tasa, plazo y comisiones.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "crédito"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Segunda: factoring. Vendes facturas por cobrar y recibes plata ya.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "factoring"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Tercera: confirming. Tu proveedor cobra antes y tú conservas tu plazo.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "confirming"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Cuarta: negociar más plazo con proveedores. Quinta: un cupo rotativo o sobregiro, que suele salir más caro.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más caro"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La más barata casi siempre es cobrar lo que ya te deben.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cobrar lo que ya te deben"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuál usarías tú?",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "La segunda cuota de la prima de servicios vence el 20 de diciembre (artículo 306 del Código Sustantivo del Trabajo, Portafolio). Si la caja no alcanza, Semana recoge cinco alternativas que propone Mario Márquez, de Plataform: crédito bancario (revisando tasa, plazo, comisiones y garantías), factoring (ceder facturas por cobrar para recibir el dinero por adelantado), confirming (el proveedor adelanta su cobro y la empresa mantiene su plazo), acuerdos de pronto pago o más plazo con proveedores, y cupos rotativos o sobregiros, que pueden implicar mayores costos financieros.\n\nFuentes: Semana (2 dic. 2026), Portafolio (dic. 2026).\n\n¿Cuál usarías tú para pagar la prima?",
+  "hashtags": [
+    "#Prima",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores",
+    "#Factoring"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cinco alternativas: crédito bancario, factoring, confirming, acuerdos con proveedores, cupos rotativos o sobregiros (más costosos); \"Muchas empresas tienen la plata, pero amarrada en facturas por cobrar\"",
+      "url": "https://www.semana.com/economia/capsulas/articulo/cinco-alternativas-de-financiacion-para-que-las-empresas-paguen-la-prima-de-diciembre-en-colombia/202647/"
+    },
+    {
+      "afirmacion": "La segunda cuota de la prima vence el 20 de diciembre (art. 306 CST)",
+      "url": "https://www.portafolio.co/economia/cuando-pagan-la-prima-de-diciembre-de-2026-esta-es-la-fecha-limite-que-deben-cumplir-las-empresas-507500"
+    }
+  ]
+}

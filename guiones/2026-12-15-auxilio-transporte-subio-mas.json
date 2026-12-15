@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-15-auxilio-transporte-subio-mas",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Auxilio de transporte: [[+220 %]]",
+    "dato": "Mínimo: +154 % en 10 años",
+    "foto": "1.1",
+    "serie": "Cambia en 2027 · 2/4"
+  },
+  "tema": "El auxilio de transporte subió 220,5 % entre 2016 y 2026, más que el salario mínimo (154 %), y por qué pesa en el costo de 2027",
+  "pregunta_principal": "¿Ya sumas el auxilio en tu presupuesto de 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Hay un pago que subió más que el salario mínimo.",
+      "imagenes": [
+        {
+          "busqueda": "TransMilenio Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Subió [[más]] que el mínimo",
+      "orden": "ff",
+      "destacar": [
+        "más que el salario mínimo"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2016, el auxilio de transporte era de 77.700 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "TransMilenio Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "77.700"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy es de 249.095. Subió 220 %.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "249.095",
+        "220 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$77.700",
+            "texto": "2016",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$249.095",
+            "texto": "2026",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero el mínimo, en el mismo tiempo, subió 154 %.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "154 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Alza 2016-2026",
+          "items": [
+            {
+              "texto": "Salario mínimo",
+              "valor": 154,
+              "etiqueta": "154 %"
+            },
+            {
+              "texto": "Auxilio",
+              "valor": 220.5,
+              "etiqueta": "220,5 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Solo en 2026 el auxilio subió 24,55 %. El mínimo, 23 %.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "24,55 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y lo recibe quien gana hasta dos mínimos: casi toda la nómina de una tienda.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "hasta dos mínimos"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Cuando calcules 2027, no subas solo el salario. Sube también el auxilio.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "también el auxilio"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Lo tenías en tus cuentas?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Entre 2016 y 2026 el auxilio de transporte pasó de $77.700 a $249.095: subió 220,5 %, mientras el salario mínimo pasó de $689.455 a $1.750.905, un alza de 154 % (La República). Solo en 2026 el auxilio subió 24,55 % y el mínimo 23 %.\n\nLo reciben los trabajadores que ganan hasta dos salarios mínimos. Para el presupuesto de 2027 conviene calcular el aumento del salario y también el del auxilio, que el Gobierno fija junto con el mínimo (La República, Portafolio).\n\nFuentes: La República (10 dic. 2026), Portafolio (11 dic. 2026).\n\n¿Ya tienes el auxilio en tus cuentas de 2027?",
+  "hashtags": [
+    "#AuxilioDeTransporte",
+    "#SalarioMinimo",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Nomina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Auxilio 2016 $77.700 y 2026 $249.095 (+220,5 %); mínimo 2016 $689.455 y 2026 $1.750.905 (+154 %); 2026: auxilio +24,55 %, mínimo +23 %; trabajadores hasta dos mínimos",
+      "url": "https://www.larepublica.co/economia/aumentos-al-auxilio-de-transporte-superan-al-salario-minimo-en-los-ultimos-10-anos-4543890"
+    },
+    {
+      "afirmacion": "Salario mínimo 2026 de $1.750.905 y auxilio de transporte de $249.095",
+      "url": "https://www.portafolio.co/economia/subir-100-000-el-salario-minimo-elevaria-hasta-130-022-el-costo-mensual-por-trabajador-para-las-empresas-508117"
+    }
+  ]
+}

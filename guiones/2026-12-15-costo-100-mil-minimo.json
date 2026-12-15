@@ -1,0 +1,209 @@
+{
+  "id": "2026-12-15-costo-100-mil-minimo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "$100.000 más te cuestan [[$130.022]]",
+    "dato": "Por trabajador, al mes",
+    "foto": "1.1",
+    "serie": "Cambia en 2027 · 3/4"
+  },
+  "tema": "Cada $100.000 de aumento del salario mínimo le cuesta a la empresa entre $116.522 y $130.022 al mes por trabajador en aportes, según cálculo de Simple citado por Portafolio",
+  "pregunta_principal": "¿Cuántos empleados de mínimo tienes?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Si el mínimo sube 100.000 pesos, no te cuesta 100.000.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "$100.000 ≠ [[$100.000]]",
+      "orden": "ff",
+      "destacar": [
+        "no te cuesta 100.000"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Con el salario sube la base de los aportes a seguridad social.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "aportes"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Si tu empresa está exonerada de salud, SENA e ICBF, son 116.522 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "116.522"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Sin exoneración, llega a 130.022 por trabajador, cada mes.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "130.022"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$116.522",
+            "texto": "con exoneración",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$130.022",
+            "texto": "sin exoneración",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Con diez empleados de mínimo, son más de 1,16 millones al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,16 millones"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y eso sin contar auxilio de transporte, prestaciones ni vacaciones.",
+      "imagenes": [
+        {
+          "busqueda": "TransMilenio Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin contar"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Multiplica el aumento por 1,3 y tendrás una primera cuenta. Afínala con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por 1,3"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántos empleados de mínimo tienes?",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Un aumento de $100.000 en el salario mínimo sube también la base de cotización. Según el cálculo de la empresa Simple citado por Portafolio, con la exoneración de salud patronal, SENA e ICBF el costo adicional por trabajador es de $116.522 al mes; sin exoneración llega a $130.022. Para diez trabajadores de mínimo con exoneración, $1.165.220 más al mes.\n\nEl cálculo no incluye auxilio de transporte, prestaciones sociales, vacaciones ni recargos, que se suman aparte. Cada empresa debe revisar su caso con su contador (Portafolio). El mínimo vigente es de $1.750.905 más $249.095 de auxilio (La República).\n\nFuentes: Portafolio (11 dic. 2026), La República (10 dic. 2026).\n\n¿Cuántos empleados de mínimo tienes?",
+  "hashtags": [
+    "#SalarioMinimo",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores",
+    "#Nomina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "$100.000 de aumento: costo adicional $116.522 con exoneración y $130.022 sin ella; 10 trabajadores con exoneración: $1.165.220; no incluye auxilio, prestaciones, vacaciones ni recargos",
+      "url": "https://www.portafolio.co/economia/subir-100-000-el-salario-minimo-elevaria-hasta-130-022-el-costo-mensual-por-trabajador-para-las-empresas-508117"
+    },
+    {
+      "afirmacion": "Mínimo 2026 $1.750.905 y auxilio $249.095",
+      "url": "https://www.larepublica.co/economia/aumentos-al-auxilio-de-transporte-superan-al-salario-minimo-en-los-ultimos-10-anos-4543890"
+    }
+  ]
+}
