@@ -1,8 +1,8 @@
-# Política de privacidad · sebas-redes-app
+# Política de privacidad · Publicador Sebas
 
 Última actualización: 15 de diciembre de 2026
 
-**sebas-redes-app** es una herramienta interna de Sebastián Barrero. La usa una sola persona para publicar sus propios videos en sus propias cuentas: la Página de Facebook "Sebastián Barrero" y la cuenta de Instagram @sebastianbarrero_. No es una app pública: nadie más inicia sesión en ella ni la instala.
+**Publicador Sebas** es una herramienta interna de Sebastián Barrero. La usa una sola persona para publicar sus propios videos en sus propias cuentas: la Página de Facebook "Sebastián Barrero" y la cuenta de Instagram @sebastianbarrero_. No es una app pública: nadie más inicia sesión en ella ni la instala.
 
 ## Qué datos usa
 

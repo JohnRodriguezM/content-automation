@@ -8,8 +8,8 @@ name: Publicar en Instagram y Facebook
 # Desde el 15-dic publica también para Sebas (Página "Sebastián Barrero" y @sebastianbarrero_, secreto META_TOKEN_SEBAS):
 # sus 7 franjas en pipeline/duenos.mjs, estado en publicar/estado-sebas-meta.json. Cada corrida programada (o disparada
 # sin modo) corre un job por dueño; los modos manuales son para un solo dueño (john, salvo que dueno diga sebas).
-# Redes de Sebas: variable SEBAS_REDES_META ("ig" por defecto, mientras la app de Meta siga en modo desarrollo; "ig,fb"
-# cuando pase a Live). Primer día de Sebas: variable INICIO_SEBAS (AAAA-MM-DD, por defecto 2026-12-17).
+# Redes de Sebas: Instagram y Facebook (variable REDES_META_SEBAS para cambiarlo, por ejemplo "ig"). Primer día de
+# Sebas: variable INICIO_SEBAS (AAAA-MM-DD, por defecto 2026-12-17).
 on:
   schedule:
     - cron: "3,33 0-3,12-23 * * *"
@@ -50,13 +50,13 @@ jobs:
     env:
       DUENO: ${{ matrix.dueno }}
       META_TOKEN: ${{ matrix.dueno == 'sebas' && secrets.META_TOKEN_SEBAS || secrets.META_TOKEN }}
-      META_PAGE_ID: ${{ matrix.dueno == 'sebas' && vars.SEBAS_META_PAGE_ID || '' }}
-      META_IG_ID: ${{ matrix.dueno == 'sebas' && vars.SEBAS_META_IG_ID || '' }}
+      META_PAGE_ID: ${{ matrix.dueno == 'sebas' && vars.META_PAGE_ID_SEBAS || '' }}
+      META_IG_ID: ${{ matrix.dueno == 'sebas' && vars.META_IG_ID_SEBAS || '' }}
       INICIO_SEBAS: ${{ vars.INICIO_SEBAS }}
       GH_TOKEN: ${{ github.token }}
       MODO: ${{ inputs.modo || 'programado' }}
       ITEM: ${{ inputs.item }}
-      REDES: ${{ inputs.redes || (matrix.dueno == 'sebas' && (vars.SEBAS_REDES_META || 'ig')) || 'ig,fb' }}
+      REDES: ${{ inputs.redes || (matrix.dueno == 'sebas' && vars.REDES_META_SEBAS) || 'ig,fb' }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}

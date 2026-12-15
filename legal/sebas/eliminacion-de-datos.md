@@ -1,8 +1,8 @@
-# Eliminación de datos · sebas-redes-app
+# Eliminación de datos · Publicador Sebas
 
 Última actualización: 15 de diciembre de 2026
 
-**sebas-redes-app** es una herramienta interna con la que Sebastián Barrero publica sus propios videos en su Página de Facebook y su cuenta de Instagram. No guarda datos personales de otras personas: los comentarios y las estadísticas que lee se procesan en el momento y no se almacenan.
+**Publicador Sebas** es una herramienta interna con la que Sebastián Barrero publica sus propios videos en su Página de Facebook y su cuenta de Instagram. No guarda datos personales de otras personas: los comentarios y las estadísticas que lee se procesan en el momento y no se almacenan.
 
 ## Cómo pedir que se borren tus datos
 

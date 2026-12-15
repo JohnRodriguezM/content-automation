@@ -5,7 +5,7 @@ name: Publicar en TikTok y YouTube
 # TikTok y YouTube · John" (6:47, 8:47, 10:47, 12:47, 14:47 y 17:47 de Bogotá); el cron de GitHub es solo respaldo (GitHub
 # se salta la mayoría de corridas programadas). El estado queda en publicar/estado-tiktok.json. Sin ZERNIO_API_KEY_JOHN no hace nada.
 # Desde el 15-dic publica también para Sebas (secreto ZERNIO_API_KEY_SEBAS; cuentas que encuentre en su Zernio, o las de
-# las variables SEBAS_ZERNIO_TIKTOK_ID y SEBAS_ZERNIO_YOUTUBE_ID): sus 7 franjas en pipeline/duenos.mjs, estado en
+# las variables ZERNIO_TIKTOK_ID_SEBAS y ZERNIO_YOUTUBE_ID_SEBAS): sus 7 franjas en pipeline/duenos.mjs, estado en
 # publicar/estado-sebas-zernio.json. Cada corrida programada (o disparada sin modo) corre un job por dueño; los modos
 # manuales son para un solo dueño (john, salvo que dueno diga sebas).
 on:
@@ -47,8 +47,8 @@ jobs:
     env:
       DUENO: ${{ matrix.dueno }}
       ZERNIO_API_KEY: ${{ matrix.dueno == 'sebas' && secrets.ZERNIO_API_KEY_SEBAS || secrets.ZERNIO_API_KEY_JOHN }}
-      ZERNIO_TIKTOK_ID: ${{ matrix.dueno == 'sebas' && vars.SEBAS_ZERNIO_TIKTOK_ID || '' }}
-      ZERNIO_YOUTUBE_ID: ${{ matrix.dueno == 'sebas' && vars.SEBAS_ZERNIO_YOUTUBE_ID || '' }}
+      ZERNIO_TIKTOK_ID: ${{ matrix.dueno == 'sebas' && vars.ZERNIO_TIKTOK_ID_SEBAS || '' }}
+      ZERNIO_YOUTUBE_ID: ${{ matrix.dueno == 'sebas' && vars.ZERNIO_YOUTUBE_ID_SEBAS || '' }}
       INICIO_SEBAS: ${{ vars.INICIO_SEBAS }}
       MODO: ${{ inputs.modo || 'programado' }}
       ITEM: ${{ inputs.item }}
