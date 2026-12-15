@@ -6,7 +6,7 @@
 
 ## Cómo pedir que se borren tus datos
 
-1. Envía un mensaje directo a [@sebastianbarrero_ en Instagram](https://www.instagram.com/sebastianbarrero_/) o a la Página de Facebook "Sebastián Barrero" con el asunto **"Eliminar mis datos"** y tu nombre de usuario.
+1. Envía un mensaje directo a [@sebastianbarrero_ en Instagram](https://www.instagram.com/sebastianbarrero_/) o a la [Página de Facebook "Sebastián Barrero"](https://www.facebook.com/sebastian.barrero11) con el asunto **"Eliminar mis datos"** y tu nombre de usuario.
 2. Sebastián revisa la solicitud y elimina cualquier dato relacionado contigo en un plazo máximo de 30 días.
 3. Recibes una confirmación por el mismo medio.
 

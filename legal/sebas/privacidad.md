@@ -26,4 +26,4 @@ Si comentaste en una publicación de Sebastián y quieres que se borre cualquier
 
 ## Contacto
 
-Escríbele a Sebastián por mensaje directo en Instagram ([@sebastianbarrero_](https://www.instagram.com/sebastianbarrero_/)) o en su Página de Facebook "Sebastián Barrero".
+Escríbele a Sebastián por mensaje directo en Instagram ([@sebastianbarrero_](https://www.instagram.com/sebastianbarrero_/)) o en la [Página de Facebook](https://www.facebook.com/sebastian.barrero11).
