@@ -1,0 +1,277 @@
+{
+  "id": "2026-12-15-exito-contra-ara-parte-5",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién le presta la plata a [[Ara]]?",
+    "dato": "Perdió $579.000 millones",
+    "foto": "1.1",
+    "serie": "Parte 5"
+  },
+  "tema": "Ara perdió $579.417 millones en 2025 y sigue creciendo (578 tiendas en 2019, 1.653 al cierre de 2025) con préstamos de IFC, del Grupo Banco Mundial: US$93 millones en 2019 y hasta US$120 millones en noviembre de 2024 para centros de distribución y tiendas en ciudades medianas y pequeñas",
+  "pregunta_principal": "¿Quién le presta la plata a Ara para crecer?",
+  "respuesta": [
+    "IFC",
+    "Banco Mundial"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Ara casi alcanza al Éxito. Pero en 2025 perdió plata. ¿Quién le presta para crecer?",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "perdió plata"
+      ],
+      "titulo": "¿Quién le presta a [[Ara]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fueron 579.000 millones de pesos. Y siguió abriendo tiendas.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "579.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$579.417 M",
+          "etiqueta": "pérdida de Ara en 2025",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2019 tenía 578. Al cierre de 2025, 1.653.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "578",
+        "1.653"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "578",
+            "texto": "tiendas en 2019",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "1.653",
+            "texto": "tiendas en 2025",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2019 consiguió un préstamo de 93 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "money dollar bills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Macro dollars bills money stars",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "93 millones"
+      ],
+      "fecha": "2019",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$93 M",
+          "etiqueta": "préstamo de 2019",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2024, otro de hasta 120 millones, para bodegas y tiendas en ciudades pequeñas.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "120 millones"
+      ],
+      "fecha": "NOV. 2024",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Préstamos a Ara · US$ millones",
+          "items": [
+            {
+              "texto": "2019",
+              "valor": 93,
+              "etiqueta": "93"
+            },
+            {
+              "texto": "2024",
+              "valor": 120,
+              "etiqueta": "120"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Se los prestó la IFC, del Grupo Banco Mundial.",
+      "imagenes": [
+        {
+          "busqueda": "money dollar bills",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "IFC",
+        "Banco Mundial"
+      ],
+      "titulo": "La [[IFC]], del Grupo Banco Mundial",
+      "segun": "según la IFC"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Según la IFC: comida barata en más municipios.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "comida barata"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "374",
+          "etiqueta": "municipios con Ara (nov. 2024)",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién le presta la plata a Ara? En 2025 Tiendas Ara vendió $16,4 billones (+18,4 %), pero perdió $579.417 millones, según los datos de Supersociedades recogidos por Revista Clevel. Aun así sigue creciendo: pasó de 578 tiendas en 2019 (Valora Analitik, 30 oct. 2019) a 1.653 al cierre de 2025 (informe anual de Jerónimo Martins).\n\nParte de esa expansión la financió la IFC, la entidad del Grupo Banco Mundial que presta al sector privado. En octubre de 2019 le aprobó a Ara un préstamo de US$93 millones, pagado en pesos, para nuevas tiendas y bodegas (Valora Analitik). En noviembre de 2024 le dio otro de hasta US$120 millones, ligado a metas de sostenibilidad, para dos centros de distribución y para abrir tiendas en ciudades medianas y pequeñas; entonces Ara tenía 1.349 tiendas en 374 municipios (IFC; Forbes Colombia, 12 nov. 2024).\n\nAra es del grupo portugués Jerónimo Martins y abrió su primera tienda en Colombia en 2013.\n\nFuentes: IFC (12 nov. 2024 y oct. 2019), Forbes Colombia (12 nov. 2024), Valora Analitik (30 oct. 2019), Revista Clevel (2026), Jerónimo Martins, Informe Anual 2025.",
+  "hashtags": [
+    "#TiendasAra",
+    "#JeronimoMartins",
+    "#BancoMundial",
+    "#Supermercados",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ara 2025: ingresos $16,37 billones (+18,4 %) y pérdida de $579.417 millones",
+      "url": "https://revistaclevel.com/d1-exito-y-ara-los-supermercados-mas-grandes-de-colombia-por-ingresos-en-2025"
+    },
+    {
+      "afirmacion": "Ara cerró 2025 con 1.653 tiendas; siguió abriendo tiendas en 2025",
+      "url": "https://reports.jeronimomartins.com/annual-report/2025/management-report/performance-of-the-business-areas/food-distribution/ara.html"
+    },
+    {
+      "afirmacion": "30 oct. 2019: IFC (miembro del Grupo Banco Mundial) aprobó a Ara un préstamo de US$93 millones, pagado en pesos, para nuevas tiendas y bodegas; Ara tenía 578 tiendas",
+      "url": "https://www.valoraanalitik.com/?p=56473"
+    },
+    {
+      "afirmacion": "IFC: préstamo de US$93 millones (unos $330.000 millones) a Ara para nuevas tiendas y almacenes y comida asequible; 578 tiendas; IFC es miembro del Grupo Banco Mundial",
+      "url": "https://www.ifc.org/en/pressroom/2019/ifc-supports-discount-food-retailer-ara-tiendas-to-expand-across-colombia-creating-jobs-and-boosting-local-suppliers"
+    },
+    {
+      "afirmacion": "12 nov. 2024: IFC otorga a Tiendas Ara un préstamo de hasta US$120 millones vinculado a la sostenibilidad para dos centros de distribución y expansión a ciudades medianas y pequeñas; 1.349 tiendas en 374 municipios; acceso a servicios minoristas asequibles",
+      "url": "https://www.ifc.org/es/pressroom/2024/ifc-otorga-pr-stamo-de-us-120-millones-de-d-lares-a-tiendas-ara-para-apoyar-la-expansi-n-en-el-mercado-minorista-de-descuento-en-colombia"
+    },
+    {
+      "afirmacion": "Forbes Colombia (12 nov. 2024): Tiendas Ara recibe préstamo de hasta US$120 millones de IFC, del Grupo Banco Mundial, para expansión logística",
+      "url": "https://forbes.co/2024/11/12/negocios/tiendas-ara-recibe-prestamo-de-us120-millones-de-ifc-para-expansion-logistica"
+    }
+  ]
+}
