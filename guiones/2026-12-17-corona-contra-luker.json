@@ -1,0 +1,266 @@
+{
+  "id": "2026-12-17-corona-contra-luker",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Corona]] o [[Luker]]?",
+    "dato": "Una manda en tu taza",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Chocolate Corona contra Luker en el chocolate de mesa: Corona está en ~70 % de las alacenas y en más de 240.000 tiendas de barrio; su fabricante, la Compañía Nacional de Chocolates (Grupo Nutresa, controlada por Jaime Gilinski), dice tener 43,5 % del chocolate de mesa (La República había reportado 48,6 % para Corona); CasaLuker, de Manizales, facturó $1,9 billones en 2025 y el chocolate de mesa es poco más de un tercio de sus ingresos en Colombia",
+  "pregunta_principal": "¿Corona o Luker: quién manda en el chocolate de mesa y de quién es?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Corona contra Luker: la pelea por tu chocolate decembrino. ¿Sabes quién manda?",
+      "imagenes": [
+        {
+          "busqueda": "Chocolate santafereño en Café La Puerta Falsa 2",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cacao-pod-k4636-14",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Corona",
+        "Luker"
+      ],
+      "titulo": "¿[[Corona]] o [[Luker]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Luker es de Manizales y facturó 1,9 billones en 2025.",
+      "imagenes": [
+        {
+          "busqueda": "Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral de Manizales",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,9 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1,9 B",
+          "etiqueta": "ingresos de CasaLuker en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y el chocolate de mesa es poco más de un tercio de sus ventas aquí.",
+      "imagenes": [
+        {
+          "busqueda": "Chocolate santafereño en Café La Puerta Falsa 1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cocoa Pods and Seeds",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un tercio"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+1/3",
+          "etiqueta": "de sus ingresos en Colombia: chocolate de mesa",
+          "progreso": 0.35
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Corona está en siete de cada diez alacenas.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Chocolate santafereño en Café La Puerta Falsa 1",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "siete de cada diez"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7 de 10",
+          "etiqueta": "alacenas colombianas tienen Corona",
+          "progreso": 0.7
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y llega a más de 240.000 tiendas de barrio.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "240.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+240.000",
+          "etiqueta": "tiendas de barrio venden Corona",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Portafolio, su fabricante tiene el 43,5 % del chocolate de mesa.",
+      "imagenes": [
+        {
+          "busqueda": "Cacao-pod-k4636-14",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cocoa Pods and Seeds",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "43,5 %"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "43,5 %",
+          "etiqueta": "del chocolate de mesa: el dueño de Corona",
+          "progreso": 0.435
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es la Nacional de Chocolates, de Nutresa, la de Jaime Gilinski.",
+      "imagenes": [
+        {
+          "busqueda": "Grupo Nutresa",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gilinski"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Corona → Nutresa → [[Gilinski]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Corona o de Luker?",
+      "imagenes": [
+        {
+          "busqueda": "Chocolate santafereño en Café La Puerta Falsa 2",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Corona contra Luker: ¿quién manda en el chocolate de mesa? Chocolate Corona es de la Compañía Nacional de Chocolates, de Grupo Nutresa; está en cerca del 70 % de las alacenas colombianas, se vende en más de 240.000 tiendas de barrio y compra más de 8.000 toneladas de cacao al año (La República, 23 jul. 2026). Según la Compañía Nacional de Chocolates, tiene el 43,5 % del mercado de chocolate de mesa (Portafolio, 7 may. 2025); La República había reportado que los chocolates de mesa de Nutresa (Corona) acaparaban el 48,6 % de la categoría (14 mar. 2024).\n\nCasaLuker nació en Manizales hace 120 años y en 2025 tuvo ingresos por $1,90 billones, 21,76 % más que en 2024 (La República, 10 jul. 2026). En Colombia, el chocolate de mesa representa un poco más de un tercio de sus ingresos; vende las marcas Luker y Sol (Semana, 12 jul. 2025).\n\nNutresa está controlada por el grupo de Jaime Gilinski desde el intercambio de acciones de 2023 (La República), y en octubre de 2026 dos sociedades cuyo beneficiario final es Gilinski reunían el 76,71 % de las acciones (Portafolio, 14 oct. 2026).\n\nFuentes: La República (23 jul. 2026, 14 mar. 2024, 10 jul. 2026, 2023), Portafolio (7 may. 2025, 14 oct. 2026), Semana (12 jul. 2025).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#DeQuienEs",
+    "#ChocolateCorona",
+    "#Luker",
+    "#ChocolateDeMesa"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Chocolate Corona es de la Compañía Nacional de Chocolates (Grupo Nutresa); líder de chocolates de mesa; presente en ~70 % de las alacenas; más de 240.000 tiendas de barrio; más de 8.000 toneladas de cacao al año",
+      "url": "https://www.larepublica.co/empresas/chocolate-corona-lidera-la-categoria-con-chocolate-100-real-y-colombiano-4441528"
+    },
+    {
+      "afirmacion": "Compañía Nacional de Chocolates (Mauricio Madrid): 'somos el 43.5% de participación de mercado en el mundo del chocolate de mesa' (7 may. 2025)",
+      "url": "https://www.portafolio.co/negocios/empresas/chocolate-de-bajo-precio-nueva-linea-de-nutresa-629574"
+    },
+    {
+      "afirmacion": "Los chocolates de mesa de Nutresa (Corona) acaparan 48,6 % del rubro (14 mar. 2024)",
+      "url": "https://www.larepublica.co/empresas/el-mercado-de-chocolates-de-nutresa-movio-2-8-billones-en-2023-y-crecio-12-1-3821262"
+    },
+    {
+      "afirmacion": "CasaLuker: ingresos de $1,90 billones en 2025 (+21,76 %); firma de Manizales",
+      "url": "https://www.larepublica.co/especiales/las-mil-empresas-mas-grandes-de-2025/las-empresas-mas-grandes-del-eje-cafetero-y-resto-del-pais-en-2025-4432251"
+    },
+    {
+      "afirmacion": "A nivel nacional, el chocolate de mesa representa un poco más de un tercio de los ingresos de CasaLuker; marcas Luker y Sol; nació en Manizales",
+      "url": "https://www.semana.com/economia/empresas/articulo/negocio-claro-y-chocolate-espeso-asi-va-casaluker-tras-120-anos-de-operaciones/202500/"
+    },
+    {
+      "afirmacion": "El grupo Gilinski tomó el control de Nutresa (2023)",
+      "url": "https://www.larepublica.co/finanzas/luego-de-800-dias-desde-su-primera-opa-grupo-gilinski-tendra-el-control-de-nutresa-3795055"
+    },
+    {
+      "afirmacion": "Nugil Overseas (32,10 %) y JGDB Holding (44,61 %), con Jaime Gilinski como beneficiario final, reúnen el 76,71 % de Nutresa (oct. 2026)",
+      "url": "https://www.portafolio.co/negocios/empresas/gilinski-consolida-el-control-de-nutresa-con-acuerdo-entre-sociedades-que-reunen-el-76-71-de-las-acciones-504492"
+    }
+  ],
+  "respuesta": [
+    "Gilinski"
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "id": "2026-12-17-sura-pensiones-mexico",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De quién es tu [[fondo de pensiones]]?",
+    "dato": "Más de 9 millones en México",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Sura Asset Management (filial de Grupo Sura, Medellín) tiene más de 24 millones de clientes en 7 países: más de 9 millones en México (unos US$92.000 millones, camino al 2.º lugar entre las afores) y 8,5 millones en Colombia; controla AFP Integra en Perú (4,8 millones de afiliados, ~48 %) y AFP Capital en Chile (99,71 %); en Colombia, Protección (58,95 %)",
+  "pregunta_principal": "¿Quién maneja la pensión de millones en México, Perú y Chile?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Más de 9 millones de clientes en México. Y la empresa es colombiana. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Mexico City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Paseo de la Reforma",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "piggy bank coins",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "9 millones"
+      ],
+      "titulo": "[[9 millones]] en México"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Allá maneja unos 92.000 millones de dólares, según Portafolio.",
+      "imagenes": [
+        {
+          "busqueda": "Mexico City",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Macro dollars bills money stars",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Monterrey Mexico",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "92.000 millones"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$92.000M",
+          "etiqueta": "administrados en México",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En Perú controla AFP Integra, con cerca del 48 % de los afiliados.",
+      "imagenes": [
+        {
+          "busqueda": "Lima skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Fuente, Plaza de Armas, Lima, Perú, 2015-07-28, DD 28",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "piggy bank coins",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "48 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "48 %",
+          "etiqueta": "de los afiliados en Perú · AFP Integra",
+          "progreso": 0.48,
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En Chile es dueña de AFP Capital.",
+      "imagenes": [
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Santiago Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "bank vault door",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "AFP Capital"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "ruta": true,
+          "puntos": [
+            {
+              "lugar": "cdmx",
+              "etiqueta": "México"
+            },
+            {
+              "lugar": "lima",
+              "etiqueta": "Perú · AFP Integra"
+            },
+            {
+              "lugar": "santiago",
+              "etiqueta": "Chile · AFP Capital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Lo curioso: en Colombia tiene menos clientes que en México.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "piggy bank coins",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "menos clientes"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "8,5 M",
+            "texto": "clientes en Colombia",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "9 M+",
+            "texto": "clientes en México",
+            "icono": "documentos"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En total, más de 24 millones en siete países.",
+      "imagenes": [
+        {
+          "busqueda": "Mexico City skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Lima skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "24 millones"
+      ],
+      "fecha": "DIC. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "24 M+",
+          "etiqueta": "clientes en 7 países",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es Sura Asset Management, del Grupo Sura de Medellín. Aquí controla Protección.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Suramericana de Seguros",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Valley of Medellín- skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Sura",
+        "Protección"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "medellin",
+          "hasta": "cdmx",
+          "etiqueta": "Sura · de Medellín"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu pensión: fondo privado o Colpensiones?",
+      "imagenes": [
+        {
+          "busqueda": "piggy bank coins",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De quién es tu fondo de pensiones? Sura Asset Management, filial de Grupo Sura, tiene más de 24 millones de clientes y proyecta cerrar el año con cerca de US$250.000 millones administrados. Más de 9 millones de clientes están en México, donde maneja unos US$92.000 millones y pasaría del cuarto al segundo lugar entre las afores; en Colombia son unos 8,5 millones, según su CEO, Ignacio Calle, a Portafolio.\n\nEn Perú controla AFP Integra, con 4.838.463 afiliados en enero de 2025, cerca del 48 % del sistema privado, según Diario Financiero. En Chile, Sura Asset Management Chile tiene el 99,71 % de AFP Capital, según la Superintendencia de Pensiones. En Colombia, tras la OPA de 2025, Sura AM quedó con el 58,95 % de Protección, que maneja el ahorro de más de 8 millones de afiliados, según Forbes. Grupo Sura opera en 10 países y Sura AM en 7, según El Colombiano.\n\nFuentes: Portafolio (2 dic. 2026), Diario Financiero (3 mar. 2025), Superintendencia de Pensiones de Chile (sept. 2026), Forbes Colombia (25 nov. 2025), El Colombiano (29 nov. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Sura",
+    "#Pensiones",
+    "#Proteccion",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Sura Asset Management: más de 24 millones de clientes; más de 9 millones en México y ~8,5 millones en Colombia; ~US$92.000 millones en México y pasaría del 4.º al 2.º lugar entre las afores; ~US$250.000 millones; presencia en México, Colombia, Chile, Perú, Uruguay, EE. UU. y Luxemburgo",
+      "url": "https://www.portafolio.co/economia/finanzas/es-positiva-la-reactivacion-de-la-inversion-y-ahi-estaremos-dice-el-ceo-de-sura-asset-management-507602"
+    },
+    {
+      "afirmacion": "AFP Integra, de grupo Sura: 4.838.463 afiliados a enero de 2025, ~48 % del sistema privado de pensiones de Perú",
+      "url": "https://www.df.cl/df/afp-peruana-integra-de-grupo-sura-suma-casi-3-millones-de-afiliados"
+    },
+    {
+      "afirmacion": "AFP Capital: controlador Sura Asset Management Chile S.A. con 99,71 % de las acciones (información al 30-sep-2026)",
+      "url": "https://www.spensiones.cl/portal/institucional/594/w3-propertyvalue-9976.html"
+    },
+    {
+      "afirmacion": "Sura AM, filial de Grupo Sura, subió su participación directa en Protección a 58,95 % tras la OPA; Protección maneja el ahorro de más de 8 millones de afiliados",
+      "url": "https://forbes.co/negocios/grupo-sura-aumenta-su-participacion-en-la-afp-proteccion-tras-opa-de-su-filial-sura-am"
+    },
+    {
+      "afirmacion": "Sura Asset Management opera en 7 países, más de 24 millones de clientes; Grupo Sura en 10 países; AFP Integra (Perú) y AFP Capital (Chile) de Sura",
+      "url": "https://www.elcolombiano.com/negocios/cerraremos-con-ingresos-por-30-billones-y-76-millones-de-clientes-este-ano-grupo-sura-AE31355544"
+    }
+  ],
+  "respuesta": [
+    "Sura"
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "2026-12-17-nectar-gobernacion",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Néctar]]?",
+    "dato": "Más de 7 millones de botellas",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "El IVA al licor pasaría del 5 al 19 % en 2027 (Ley de Rescate Fiscal, aprobada en primer debate): una botella de aguardiente de $55.000 subiría al menos $5.000; Néctar vendió 7,04 millones de botellas en 2024; lo hace la Empresa de Licores de Cundinamarca, controlada por la Gobernación; por la Ley 1816 Bogotá recibe el 10,5 % de sus utilidades (88 % salud, 12 % deporte)",
+  "pregunta_principal": "¿Quién se queda con la plata del aguardiente Néctar?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Tu aguardiente podría subir 5.000 pesos por botella. ¿Sabes quién se queda la plata del Néctar?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5.000 pesos"
+      ],
+      "titulo": "[[+$5.000]] por botella"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El IVA al licor pasaría del 5 al 19 %, según Infobae.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "19 %"
+      ],
+      "segun": "según Infobae",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "5 %",
+            "texto": "IVA al licor hoy",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "19 %",
+            "texto": "desde 2027, si pasa la ley",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] El proyecto ya pasó primer debate en el Congreso.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primer debate"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ya pasó [[primer debate]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Néctar vendió más de 7 millones de botellas en 2024.",
+      "imagenes": [
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7 millones"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7 M+",
+          "etiqueta": "botellas de Néctar en 2024",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[curious] Pero no lo hace una empresa privada.",
+      "imagenes": [
+        {
+          "busqueda": "Sopó Cundinamarca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cajica Cundinamarca (243578783)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "privada"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "No es de un [[empresario]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "La hace la Empresa de Licores de Cundinamarca, de la Gobernación.",
+      "imagenes": [
+        {
+          "busqueda": "Mosquera Cundinamarca",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Facatativá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gobernación"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Empresa de Licores de Cundinamarca"
+            },
+            {
+              "icono": "documentos",
+              "texto": "La controla la Gobernación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Lo curioso: Bogotá recibe apenas el 10,5 % de sus utilidades.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10,5 %"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10,5 %",
+          "etiqueta": "de las utilidades va a Bogotá",
+          "icono": "dinero",
+          "progreso": 0.105
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Esta Navidad brindas con Néctar o con Antioqueño?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Néctar? El proyecto de Ley de Rescate Fiscal, aprobado en primer debate en las comisiones económicas, sube el IVA de los licores destilados del 5 % al 19 % desde el 1 de enero de 2027; una botella de aguardiente de $55.000 subiría al menos $5.000 solo por ese cambio. Aún le faltan los debates en las plenarias (Infobae, 7 dic. 2026).\n\nNéctar vendió 7,04 millones de botellas en 2024 (La República, 6 dic. 2025). Lo produce la Empresa de Licores de Cundinamarca, controlada por la Gobernación de Cundinamarca, que tiene el monopolio de los licores destilados en el departamento. Por la Ley 1816 de 2016, Bogotá recibe el 10,5 % de las utilidades de la licorera: 88 % para salud y 12 % para deporte. En 2019, el último año con datos publicados, la utilidad neta fue de $62.781 millones y a Bogotá le tocaron $6.592 millones (El Tiempo, 20 jun. 2024).\n\nFuentes: Infobae (7 dic. 2026), La República (6 dic. 2025), El Tiempo (20 jun. 2024), La República (15 mar. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Nectar",
+    "#Aguardiente",
+    "#Cundinamarca",
+    "#Impuestos"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "La Ley de Rescate Fiscal, aprobada en primer debate en comisiones económicas conjuntas, sube el IVA de licores destilados del 5 % al 19 % desde el 1-ene-2027; una botella de aguardiente de $55.000 subiría al menos $5.000 solo por el IVA; faltan las plenarias",
+      "url": "https://www.infobae.com/colombia/2026/12/07/gremio-licorero-advierte-que-la-industria-no-aguanta-una-carga-tributaria-mas-tras-avance-de-la-ley-de-rescate-fiscal-es-inviable/"
+    },
+    {
+      "afirmacion": "Néctar (Licorera de Cundinamarca) vendió 7,04 millones de botellas en 2024",
+      "url": "https://www.larepublica.co/empresas/llega-la-primera-navidad-sin-ninguna-frontera-para-la-venta-de-los-aguardientes-4284619"
+    },
+    {
+      "afirmacion": "Néctar vendió más de siete millones de unidades en 2024",
+      "url": "https://www.larepublica.co/empresas/las-licoreras-inician-competencia-por-un-mercado-del-guaro-que-ya-no-tiene-fronteras-4086507"
+    },
+    {
+      "afirmacion": "La Empresa de Licores de Cundinamarca la controla la Gobernación de Cundinamarca; por la Ley 1816 de 2016 Bogotá recibe el 10,5 % de sus utilidades (88 % salud, 12 % deporte); en 2019 utilidad neta de $62.781 millones y $6.592 millones para Bogotá",
+      "url": "https://www.eltiempo.com/bogota/el-aguardiente-amarillo-podria-volver-a-venderse-en-bogota-proponen-que-la-ciudad-sea-un-puerto-libre-de-licores-en-colombia-3354718"
+    }
+  ],
+  "respuesta": [
+    "Gobernación"
+  ]
+}
