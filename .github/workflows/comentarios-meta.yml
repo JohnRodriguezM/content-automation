@@ -6,11 +6,15 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "leer | responder | megusta (likes a los comentarios que no lo tienen)"
+        description: "leer | responder | megusta (likes a los comentarios que no lo tienen) | ocultar (solo spam, estafas, enlaces, odio)"
         required: false
         default: leer
       respuestas:
-        description: 'Solo para responder: JSON [{"red":"ig|fb","id":"<id del comentario>","texto":"…"}]'
+        description: 'Solo para responder: JSON [{"red":"ig|fb","id":"<id del comentario>","texto":"…","seguimiento":true?}]'
+        required: false
+        default: "[]"
+      ocultar:
+        description: 'Solo para ocultar: JSON [{"red":"ig|fb","id":"<id del comentario>","motivo":"spam|estafa|enlace|odio"}]'
         required: false
         default: "[]"
 
@@ -29,6 +33,7 @@ jobs:
       META_TOKEN: ${{ secrets.META_TOKEN }}
       MODO: ${{ inputs.modo || 'leer' }}
       RESPUESTAS: ${{ inputs.respuestas }}
+      OCULTAR: ${{ inputs.ocultar }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}

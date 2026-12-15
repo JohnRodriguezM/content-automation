@@ -4,7 +4,11 @@
  * La gente que sigue llegando a la parte 1 (el hit) pasa al perfil, que es donde se sigue.
  * Lo lanza la tarea "Responder comentarios · John" cada 30 minutos (workflow anunciar.yml).
  *
- * Idempotente: antes de comentar mira si la cuenta ya dejó en ese video un comentario con "parte 2" (o "parte 3").
+ * Además (John, 15-dic), en cada video de TikTok publicado en las últimas HORAS_PREGUNTA (48) horas deja un comentario de la
+ * cuenta con la pregunta del video (pregunta_principal del guion) y lo fija, para que la conversación arranque ahí. Si el
+ * video ya tiene un comentario fijado (por ejemplo, el anuncio de una parte 2 o uno que fijó John), no lo toca.
+ *
+ * Idempotente: antes de comentar mira si la cuenta ya dejó en ese video un comentario con "parte 2" (o "parte 3"), o la pregunta.
  * Solo partes 2 publicadas en los últimos DIAS (3) días. ENSAYO=1 imprime lo que haría sin publicar.
  * Sin dependencias: Node 20 + rclone (para saber qué video del archivo salió en Instagram y Facebook).
  */
@@ -20,6 +24,7 @@ const PAGE_ID = "1410419578829120";
 const IG_USUARIO = "johnjrodriguez09";
 const META = process.env.META_TOKEN || "";
 const DIAS = Number(process.env.DIAS || 3);
+const HORAS_PREGUNTA = Number(process.env.HORAS_PREGUNTA || 48);
 const ENSAYO = process.env.ENSAYO === "1";
 const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
@@ -27,8 +32,8 @@ async function z(method, ruta, body, intento = 0) {
   if (method === "GET") await espera(700);
   const res = await fetch(`${API}${ruta}`, {
     method,
-    headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json", ...(body?.message ? { "Idempotency-Key": `anuncio-${ruta.split("?")[0].split("/")[3]}-${body.message.length}` } : {}) },
-    body: body ? JSON.stringify(body) : undefined,
+    headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json", ...(body?.__clave || body?.message ? { "Idempotency-Key": body.__clave || `anuncio-${ruta.split("?")[0].split("/")[3]}-${body.message.length}` } : {}) },
+    body: body ? JSON.stringify(Object.fromEntries(Object.entries(body).filter(([k]) => k !== "__clave"))) : undefined,
   });
   const t = await res.text();
   let j = {};
@@ -168,8 +173,39 @@ async function comentar({ red, post }, texto) {
   return (await meta("POST", `${post}/comments`, { message: texto }, await tokenPagina())).id;
 }
 
+/** Pregunta del video fijada en TikTok (John, 15-dic). */
+async function preguntasTikTok() {
+  const desde = new Date(Date.now() - HORAS_PREGUNTA * 3600e3).toISOString();
+  let n = 0;
+  for (const [id, p] of Object.entries(estTT.posts?.tiktok || {})) {
+    if (id.startsWith("carrusel:") || p?.estado !== "published" || !p.url || String(p.en || "") < desde) continue;
+    const g = guiones.get(id);
+    const pregunta = limpio(g?.pregunta_principal);
+    if (!pregunta) continue;
+    const texto = `${pregunta} 👇`.slice(0, 150);
+    const post = videoId(p.url);
+    if (!post) continue;
+    try {
+      const j = await z("GET", `/inbox/comments/${post}?accountId=${CUENTAS.tiktok}&limit=100&view=summary`);
+      const cs = j.comments || [];
+      if (cs.some((c) => c.isPinned)) continue; // ya hay uno fijado (anuncio de parte 2 o de John): no se toca
+      const mia = cs.find((c) => c.from?.isOwner && norm(c.message) === norm(texto));
+      if (ENSAYO) { console.log(`(ensayo) tiktok ${post} ← ${mia ? "fijar la pregunta que ya está" : `"${texto}" y fijarla`} (${id})`); continue; }
+      let cid = mia?.id;
+      if (!cid) cid = (await z("POST", `/inbox/comments/${post}`, { accountId: CUENTAS.tiktok, message: texto, __clave: `pregunta-${post}` })).data?.commentId;
+      if (!cid) { console.log(`✘ tiktok ${post}: no devolvió el id del comentario (${id})`); continue; }
+      await z("POST", `/inbox/comments/${post}/${cid}/pin`, { accountId: CUENTAS.tiktok });
+      console.log(`📌 tiktok ${post} ← pregunta de ${id}`);
+      n++;
+      await espera(8000);
+    } catch (e) { console.log(`✘ pregunta tiktok ${post} (${id}): ${e.message}`); }
+  }
+  console.log(`== preguntas fijadas en TikTok: ${n}`);
+}
+
 async function main() {
   if (!KEY) throw new Error("Falta ZERNIO_API_KEY");
+  await preguntasTikTok();
   const limite = new Date(Date.now() - DIAS * 864e5).toISOString();
   const partes = h.filter((x) => x.parte_de && guiones.has(x.id));
   let n = 0;

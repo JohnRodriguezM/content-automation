@@ -192,6 +192,22 @@ async function cortoDe(fecha, franja) {
   return v ? `corto:${v.id}` : null;
 }
 
+/**
+ * Collab de Instagram (John, 15-dic): "collab": ["usuario", …] (hasta 3, sin @) en la entrada del historial de ese guion, o
+ * la variable COLLAB (usuarios separados por coma) en una publicación manual. Cada usuario recibe la invitación y, si la
+ * acepta, el reel o carrusel sale también en su perfil. Solo Instagram (Facebook no tiene coautores por API).
+ */
+async function collabDe(id) {
+  const manual = (process.env.COLLAB || "").split(",").map((u) => u.trim().replace(/^@/, "")).filter(Boolean);
+  let lista = manual;
+  if (!lista.length && id) {
+    const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
+    const x = h.find((e) => e.id === id);
+    lista = Array.isArray(x?.collab) ? x.collab.map((u) => String(u).trim().replace(/^@/, "")) : [];
+  }
+  return [...new Set(lista.filter((u) => /^[A-Za-z0-9._]{1,30}$/.test(u)))].slice(0, 3);
+}
+
 /** Baja video, portada y texto de Instagram de un item. */
 async function preparar(item) {
   const [tipo, ref] = item.split(":");
@@ -243,7 +259,8 @@ async function preparar(item) {
     await resumen(`- ⚠ sin portada: ${item}`);
   }
   const duracion = duracionMp4(await readFile(mp4));
-  return { item, mp4, portada, caption, duracion, nombre: path.basename(mp4) };
+  const collab = tipo === "corto" ? await collabDe(ref) : [];
+  return { item, mp4, portada, caption, duracion, nombre: path.basename(mp4), collab };
 }
 
 /** Duración en segundos leyendo la caja mvhd del MP4. */
@@ -343,6 +360,7 @@ function borrarTemporal(t) {
 
 async function publicarIG(v, ensayo) {
   const params = { media_type: "REELS", caption: v.caption, share_to_feed: "true" };
+  if (v.collab?.length) { params.collaborators = JSON.stringify(v.collab); log(`  Collab con ${v.collab.length} cuenta(s)`); }
   const tmp = await subirTemporal(v.mp4, "mp4");
   let tmpPortada = null;
   if (v.portada) {
@@ -351,7 +369,14 @@ async function publicarIG(v, ensayo) {
   }
   try {
     params.video_url = tmp.url;
-    const c = await api("POST", `${IG_ID}/media`, params);
+    let c;
+    try { c = await api("POST", `${IG_ID}/media`, params); }
+    catch (e) {
+      if (!params.collaborators) throw e;
+      log(`  ⚠ IG no aceptó el Collab (${e.message.split("\n")[0]}): sale sin coautores`);
+      delete params.collaborators;
+      c = await api("POST", `${IG_ID}/media`, params);
+    }
     for (let i = 0; ; i++) {
       await sleep(10000);
       const s = await api("GET", c.id, { fields: "status_code,status" });
@@ -461,7 +486,7 @@ async function prepararCarrusel(id) {
   if (!m) throw new Error(`${d} no tiene la sección INSTAGRAM`);
   const caption = m[1].replace(/\n\(\d[\d.]* caracteres de [^\n]*\)\s*$/, "").trim()
     .replace(/créditos en el video/gi, "créditos en cada lámina");
-  return { item: `carrusel:${id}`, laminas: archivos, caption };
+  return { item: `carrusel:${id}`, laminas: archivos, caption, collab: await collabDe(id) };
 }
 
 async function carruselIG(v) {
@@ -473,7 +498,16 @@ async function carruselIG(v) {
       tmps.push(t);
       hijos.push((await api("POST", `${IG_ID}/media`, { image_url: t.url, is_carousel_item: "true" })).id);
     }
-    const c = await api("POST", `${IG_ID}/media`, { media_type: "CAROUSEL", children: hijos.join(","), caption: v.caption });
+    const pc = { media_type: "CAROUSEL", children: hijos.join(","), caption: v.caption };
+    if (v.collab?.length) pc.collaborators = JSON.stringify(v.collab);
+    let c;
+    try { c = await api("POST", `${IG_ID}/media`, pc); }
+    catch (e) {
+      if (!pc.collaborators) throw e;
+      log(`  ⚠ IG no aceptó el Collab del carrusel (${e.message.split("\n")[0]}): sale sin coautores`);
+      delete pc.collaborators;
+      c = await api("POST", `${IG_ID}/media`, pc);
+    }
     for (let i = 0; ; i++) {
       const s = await api("GET", c.id, { fields: "status_code,status" });
       if (s.status_code === "FINISHED") break;

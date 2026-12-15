@@ -27,6 +27,10 @@ on:
         description: "ig,fb | ig | fb (vacío = las del dueño)"
         required: false
         default: ""
+      collab:
+        description: "Solo en publicaciones manuales: usuarios de Instagram coautores (Collab), separados por coma, máximo 3"
+        required: false
+        default: ""
       dueno:
         description: "todos (solo en programado) | john | sebas"
         required: false
@@ -56,6 +60,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       MODO: ${{ inputs.modo || 'programado' }}
       ITEM: ${{ inputs.item }}
+      COLLAB: ${{ inputs.collab }}
       REDES: ${{ inputs.redes || (matrix.dueno == 'sebas' && vars.REDES_META_SEBAS) || 'ig,fb' }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive

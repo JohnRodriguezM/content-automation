@@ -5,10 +5,18 @@
  * Modos (variable MODO):
  *   leer       imprime los comentarios que todavía no tienen respuesta de la cuenta, uno por línea:
  *              COMENTARIO {"red":"ig"|"fb","id":…,"guion":<id del guion o "">,"video":<primera línea del texto>,"texto":…,"fecha":…}
+ *              y los SEGUIMIENTOS (John, 15-dic): hilos donde ya respondimos una vez y la misma persona volvió a contestar
+ *              después de nuestra respuesta (máximo MAX_NUESTRAS respuestas de la cuenta por hilo):
+ *              COMENTARIO {…,"seguimiento":true,"id":<id del comentario de primer nivel>,"texto":<lo que contestó ahora>,
+ *                          "original":<su primer comentario>,"nuestra":<nuestra última respuesta>}
  *              (sin nombres de usuario: el log de un repo público lo ve cualquiera)
  *   responder  publica las respuestas de RESPUESTAS (JSON: [{"red":"ig"|"fb","id":"<id del comentario>","texto":"…"}]).
  *              Antes de cada una vuelve a mirar que no tenga ya respuesta de la cuenta, para no contestar dos veces.
- *              En Facebook, además, la Página le da like al comentario.
+ *              En Facebook, además, la Página le da like al comentario. Con "seguimiento": true responde en el mismo hilo solo si
+ *              la persona sigue teniendo la última palabra y la cuenta lleva menos de MAX_NUESTRAS respuestas ahí.
+ *   ocultar    oculta los comentarios de OCULTAR (JSON: [{"red":"ig"|"fb","id":"…","motivo":"spam|estafa|enlace|odio"}]): solo spam,
+ *              estafas, enlaces y odio o amenazas; nunca críticas, quejas ni groserías (esas se responden con respeto).
+ *              El comentario oculto lo sigue viendo su autor; nadie más.
  *   megusta    la Página le da like a los comentarios de Facebook que todavía no lo tienen, menos enlaces, spam o insultos.
  *              (Instagram no deja dar like a comentarios por la API: eso solo se puede en la app.)
  * Ritmo (6-dic): máximo 20 respuestas por corrida, una cada 20-30 s; likes cada 8-12 s, máximo 60.
@@ -27,6 +35,8 @@ const MODO = process.env.MODO || "leer";
 const MEDIOS = Number(process.env.MEDIOS || 60); // cuántas publicaciones recientes revisar en cada red
 const MAX_RESPUESTAS = 20; // por corrida: más seguidas parecen un bot
 const MAX_LIKES = 60;
+const MAX_NUESTRAS = 2; // respuestas de la cuenta por hilo (John, 15-dic: contestar una vez más si la persona responde)
+const MAX_OCULTAR = 20;
 const pausa = (min, max) => new Promise((ok) => setTimeout(ok, (min + Math.random() * (max - min)) * 1000));
 const NO_LIKE = /https?:\/\/|www\.|\.com\b|direct|dirесt|te ayudamos|cancelar tu servicio|ladr[oó]n|ladrones|ratas?\b|porquer[ií]a|\bkk\b|cafres?|hp\b|hijueputa|malparid|gonorrea|estafa|mierda/i;
 
@@ -78,17 +88,37 @@ async function mapaGuiones() {
   return m;
 }
 const primera = (t = "") => t.split("\n")[0].slice(0, 120);
+const porFecha = (a, b) => String(a.fecha).localeCompare(String(b.fecha));
+
+/**
+ * Hilo normalizado: { autor, texto, respuestas: [{nuestra, autor, texto, fecha}] } → la última respuesta de la persona si
+ * volvió a contestar después de nuestra última respuesta y llevamos menos de MAX_NUESTRAS en el hilo; si no, null.
+ */
+function seguimientoDe(hilo) {
+  const nuestras = hilo.respuestas.filter((r) => r.nuestra).sort(porFecha);
+  if (!nuestras.length || nuestras.length >= MAX_NUESTRAS) return null;
+  const ultima = String(nuestras.at(-1).fecha);
+  const suyas = hilo.respuestas.filter((r) => !r.nuestra && String(r.fecha) > ultima && (!hilo.autor || !r.autor || r.autor === hilo.autor)).sort(porFecha);
+  return suyas.length ? { suya: suyas.at(-1), nuestra: nuestras.at(-1) } : null;
+}
+const hiloIG = (c) => ({ autor: c.username, texto: c.text || "",
+  respuestas: (c.replies?.data || []).map((r) => ({ nuestra: r.username === IG_USUARIO, autor: r.username, texto: r.text || "", fecha: r.timestamp })) });
+const hiloFB = (c) => ({ autor: c.from?.id, texto: c.message || "",
+  respuestas: (c.comments?.data || []).map((r) => ({ nuestra: r.from?.id === PAGE_ID, autor: r.from?.id, texto: r.message || "", fecha: r.created_time })) });
 
 async function sinResponderIG(guiones) {
   const out = [];
   const medios = await todas(`${IG_ID}/media`, { fields: "id,caption,comments_count", limit: "50" }, TOKEN, MEDIOS);
   for (const md of medios) {
     if (!md.comments_count) continue;
-    const cs = await todas(`${md.id}/comments`, { fields: "id,text,timestamp,username,replies{username}", limit: "50" });
+    const cs = await todas(`${md.id}/comments`, { fields: "id,text,timestamp,username,replies.limit(50){text,timestamp,username}", limit: "50" });
     for (const c of cs) {
       if (c.username === IG_USUARIO) continue;
-      if ((c.replies?.data || []).some((r) => r.username === IG_USUARIO)) continue;
-      out.push({ red: "ig", id: c.id, guion: guiones.get(String(md.id)) || "", video: primera(md.caption), texto: c.text || "", fecha: c.timestamp });
+      const hilo = hiloIG(c);
+      const base = { red: "ig", id: c.id, guion: guiones.get(String(md.id)) || "", video: primera(md.caption) };
+      if (!hilo.respuestas.some((r) => r.nuestra)) { out.push({ ...base, texto: c.text || "", fecha: c.timestamp }); continue; }
+      const s = seguimientoDe(hilo);
+      if (s) out.push({ ...base, seguimiento: true, texto: s.suya.texto, original: hilo.texto, nuestra: s.nuestra.texto, fecha: s.suya.fecha });
     }
   }
   return out;
@@ -99,23 +129,23 @@ async function sinResponderFB(guiones) {
   const pt = await tokenPagina();
   const videos = await todas(`${PAGE_ID}/videos`, { fields: "id,description", limit: "50" }, pt, MEDIOS);
   for (const v of videos) {
-    const cs = await todas(`${v.id}/comments`, { fields: "id,message,created_time,from{id},comments{from{id}}", limit: "50", filter: "toplevel" }, pt);
+    const cs = await todas(`${v.id}/comments`, { fields: "id,message,created_time,from{id},comments.limit(50){message,created_time,from{id}}", limit: "50", filter: "toplevel" }, pt);
     for (const c of cs) {
       if (c.from?.id === PAGE_ID) continue;
-      if ((c.comments?.data || []).some((r) => r.from?.id === PAGE_ID)) continue;
-      out.push({ red: "fb", id: c.id, guion: guiones.get(String(v.id)) || "", video: primera(v.description), texto: c.message || "", fecha: c.created_time });
+      const hilo = hiloFB(c);
+      const base = { red: "fb", id: c.id, guion: guiones.get(String(v.id)) || "", video: primera(v.description) };
+      if (!hilo.respuestas.some((r) => r.nuestra)) { out.push({ ...base, texto: c.message || "", fecha: c.created_time }); continue; }
+      const s = seguimientoDe(hilo);
+      if (s) out.push({ ...base, seguimiento: true, texto: s.suya.texto, original: hilo.texto, nuestra: s.nuestra.texto, fecha: s.suya.fecha });
     }
   }
   return out;
 }
 
-async function yaRespondido(red, id) {
-  if (red === "ig") {
-    const j = await api("GET", `${id}/replies`, { fields: "username", limit: "50" });
-    return (j.data || []).some((r) => r.username === IG_USUARIO);
-  }
-  const j = await api("GET", `${id}/comments`, { fields: "from{id}", limit: "50" }, await tokenPagina());
-  return (j.data || []).some((r) => r.from?.id === PAGE_ID);
+/** Hilo actual de un comentario de primer nivel (para no contestar dos veces lo mismo). */
+async function hiloActual(red, id) {
+  if (red === "ig") return hiloIG(await api("GET", id, { fields: "text,username,replies.limit(50){text,timestamp,username}" }));
+  return hiloFB(await api("GET", id, { fields: "message,from{id},comments.limit(50){message,created_time,from{id}}" }, await tokenPagina()));
 }
 
 async function main() {
@@ -140,15 +170,36 @@ async function main() {
       if (!["ig", "fb"].includes(r.red) || !r.id || !texto) { console.log(`✘ respuesta inválida: ${JSON.stringify(r).slice(0, 120)}`); continue; }
       if (texto.length > 500 || /https?:\/\//i.test(texto)) { console.log(`✘ ${r.red} ${r.id}: texto muy largo o con enlace; no se publica`); continue; }
       try {
-        if (await yaRespondido(r.red, r.id)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
+        const seg = r.seguimiento === true;
+        const hilo = await hiloActual(r.red, r.id);
+        if (seg && !seguimientoDe(hilo)) { console.log(`= ${r.red} ${r.id}: el seguimiento ya no aplica (ya le contestamos o no hay respuesta nueva)`); continue; }
+        if (!seg && hilo.respuestas.some((x) => x.nuestra)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
         const j = r.red === "ig"
           ? await api("POST", `${r.id}/replies`, { message: texto })
           : await api("POST", `${r.id}/comments`, { message: texto }, await tokenPagina());
-        console.log(`✔ ${r.red} ${r.id} → ${j.id}`);
-        if (r.red === "fb") await api("POST", `${r.id}/likes`, {}, await tokenPagina()).then(() => console.log(`♥ fb ${r.id}`)).catch((e) => console.log(`  (sin like: ${e.message})`));
+        console.log(`✔ ${r.red} ${r.id}${seg ? " (seguimiento)" : ""} → ${j.id}`);
+        if (r.red === "fb" && !seg) await api("POST", `${r.id}/likes`, {}, await tokenPagina()).then(() => console.log(`♥ fb ${r.id}`)).catch((e) => console.log(`  (sin like: ${e.message})`));
       } catch (e) { console.log(`✘ ${r.red} ${r.id}: ${e.message}`); }
       await pausa(20, 30);
     }
+    return;
+  }
+  if (MODO === "ocultar") {
+    let lista = [];
+    try { lista = JSON.parse(process.env.OCULTAR || "[]"); } catch { throw new Error("OCULTAR no es JSON válido"); }
+    if (lista.length > MAX_OCULTAR) { console.log(`== llegaron ${lista.length}; se ocultan ${MAX_OCULTAR}`); lista = lista.slice(0, MAX_OCULTAR); }
+    let n = 0;
+    for (const o of lista) {
+      const motivo = String(o.motivo || "");
+      if (!["ig", "fb"].includes(o.red) || !o.id || !["spam", "estafa", "enlace", "odio"].includes(motivo)) { console.log(`✘ inválido: ${JSON.stringify({ red: o.red, id: o.id, motivo })}`); continue; }
+      try {
+        if (o.red === "ig") await api("POST", o.id, { hide: "true" });
+        else await api("POST", o.id, { is_hidden: "true" }, await tokenPagina());
+        n++; console.log(`⊘ ${o.red} ${o.id} (${motivo})`);
+      } catch (e) { console.log(`✘ ocultar ${o.red} ${o.id}: ${e.message}`); }
+      await pausa(3, 6);
+    }
+    console.log(`== ocultados: ${n}`);
     return;
   }
   if (MODO === "megusta") {

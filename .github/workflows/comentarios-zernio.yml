@@ -6,11 +6,15 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "leer | responder | megusta (likes a los comentarios que no lo tienen)"
+        description: "leer | responder | megusta (likes a los comentarios que no lo tienen) | ocultar (solo spam, estafas, enlaces, odio)"
         required: false
         default: leer
       respuestas:
-        description: 'Solo para responder: JSON [{"red":"tiktok|youtube","post":"<id del video>","id":"<id del comentario>","texto":"…"}]'
+        description: 'Solo para responder: JSON [{"red":"tiktok|youtube","post":"<id del video>","id":"<id del comentario>","texto":"…","seguimiento":true?}]'
+        required: false
+        default: "[]"
+      ocultar:
+        description: 'Solo para ocultar: JSON [{"red":"tiktok","post":"<id del video>","id":"<id del comentario>","motivo":"spam|estafa|enlace|odio"}]'
         required: false
         default: "[]"
 
@@ -29,6 +33,7 @@ jobs:
       ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY_JOHN }}
       MODO: ${{ inputs.modo || 'leer' }}
       RESPUESTAS: ${{ inputs.respuestas }}
+      OCULTAR: ${{ inputs.ocultar }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

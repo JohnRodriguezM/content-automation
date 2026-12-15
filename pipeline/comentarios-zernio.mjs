@@ -6,9 +6,20 @@
  *   leer       imprime los comentarios de primer nivel que todavía no tienen respuesta de la cuenta, del más nuevo al más viejo:
  *              COMENTARIO {"red":"tiktok"|"youtube","post":<id del video>,"id":<id del comentario>,"guion":<id del guion o "">,
  *                          "video":<inicio del texto del video>,"texto":…,"fecha":…,"likes":…}
+ *              y los SEGUIMIENTOS (John, 15-dic): hilos donde ya respondimos una vez y la misma persona volvió a contestar
+ *              después de nuestra respuesta. Se les responde una vez más (máximo MAX_NUESTRAS respuestas por hilo):
+ *              COMENTARIO {…,"seguimiento":true,"id":<id del comentario de primer nivel>,"texto":<lo que contestó ahora>,
+ *                          "original":<su primer comentario>,"nuestra":<nuestra última respuesta>}
+ *              y las respuestas que la gente deja debajo de un comentario de la cuenta (la pregunta que se fija en TikTok):
+ *              COMENTARIO {…,"en_pregunta":true,"hilo":<id de nuestro comentario>,"id":<id de su respuesta>,"original":<nuestra pregunta>}
  *              (sin nombres de usuario: el log de un repo público lo ve cualquiera)
  *   responder  publica RESPUESTAS (JSON: [{"red":"tiktok"|"youtube","post":"…","id":"<id del comentario>","texto":"…"}]).
  *              Antes de cada una vuelve a mirar que el comentario no tenga ya respuesta de la cuenta. En TikTok, además, le da like.
+ *              Con "seguimiento": true, responde en el mismo hilo solo si la persona sigue teniendo la última palabra y la cuenta
+ *              lleva menos de MAX_NUESTRAS respuestas ahí.
+ *   ocultar    oculta los comentarios de OCULTAR (JSON: [{"red":"tiktok","post":"…","id":"…","motivo":"spam|estafa|enlace|odio"}]):
+ *              solo spam, estafas, enlaces y odio o amenazas; nunca críticas, quejas ni groserías (esas se responden con respeto).
+ *              Ocultar en TikTok: lo sigue viendo su autor, nadie más. YouTube no deja ocultar por la API: se salta.
  *   megusta    le da like a los comentarios de TikTok que todavía no lo tienen (YouTube no deja dar like a comentarios por
  *              la API), menos los que tienen enlaces, spam o insultos. Máximo MAX_LIKES (20) por corrida, uno cada 15-30 s.
  * Sin dependencias: Node 20.
@@ -22,6 +33,8 @@ const MODO = process.env.MODO || "leer";
 const MAX_RESPUESTAS = 20; // por corrida: más seguidas parecen un bot (6-dic, TikTok ocultó una respuesta)
 const MAX_TEXTO = 150; // TikTok no deja respuestas más largas
 const MAX_LIKES = Number(process.env.MAX_LIKES || 20); // 7-dic: 60 por corrida daba ráfagas de 90 likes en una hora
+const MAX_NUESTRAS = 2; // respuestas de la cuenta por hilo (John, 15-dic: contestar una vez más si la persona responde)
+const MAX_OCULTAR = 20;
 
 // Comentarios que ya respondimos aunque TikTok ya no muestre la respuesta (la oculta su filtro de spam).
 // Sin esto, la tarea los vuelve a ver "sin respuesta" cada 30 minutos (7-dic: 10 comentarios, 96 intentos con 422).
@@ -42,8 +55,8 @@ async function z(method, ruta, body, intento = 0) {
   if (method === "GET") await espera(700); // Zernio limita las lecturas seguidas
   const res = await fetch(`${API}${ruta}`, {
     method,
-    headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json", ...(body?.commentId ? { "Idempotency-Key": `resp-${body.commentId}` } : {}) },
-    body: body ? JSON.stringify(body) : undefined,
+    headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json", ...(body?.__clave || body?.commentId ? { "Idempotency-Key": body.__clave || `resp-${body.commentId}` } : {}) },
+    body: body ? JSON.stringify(Object.fromEntries(Object.entries(body).filter(([k]) => k !== "__clave"))) : undefined,
   });
   const t = await res.text();
   let j = {};
@@ -106,6 +119,28 @@ async function comentarios(post, cuenta) {
 }
 const respondido = (c) => (c.replies || []).some((r) => r.from?.isOwner);
 
+/** Todas las respuestas de un comentario (la lista trae hasta 3; si hay más, se piden). */
+async function respuestas(post, cuenta, c) {
+  const r = c.replies || [];
+  if ((c.replyCount || 0) <= r.length) return r;
+  try {
+    const j = await z("GET", `/inbox/comments/${post}?accountId=${cuenta}&commentId=${c.id}&limit=50&view=full`);
+    return j.comments?.length ? j.comments : r;
+  } catch { return r; }
+}
+/**
+ * ¿La persona volvió a contestar después de nuestra respuesta? Devuelve su última respuesta (del mismo autor del comentario,
+ * posterior a nuestra última) si la cuenta lleva menos de MAX_NUESTRAS respuestas en el hilo; si no, null.
+ */
+function seguimientoDe(c, reps) {
+  const nuestras = reps.filter((r) => r.from?.isOwner);
+  if (!nuestras.length || nuestras.length >= MAX_NUESTRAS) return null;
+  const ultima = nuestras.map((r) => String(r.createdTime || "")).sort().pop();
+  const suyas = reps.filter((r) => !r.from?.isOwner && !r.isHidden && String(r.createdTime || "") > ultima
+    && (!c.from?.id || !r.from?.id || r.from.id === c.from.id));
+  return suyas.sort((a, b) => String(a.createdTime).localeCompare(String(b.createdTime))).pop() || null;
+}
+
 async function main() {
   if (!KEY) throw new Error("Falta ZERNIO_API_KEY");
   if (MODO === "leer") {
@@ -116,11 +151,35 @@ async function main() {
         for (const p of await postsConComentarios(cuenta)) {
           const guion = guionDe(p.content);
           for (const c of await comentarios(p.id, cuenta)) {
-            if (c.from?.isOwner || respondido(c) || c.isHidden || respondidos.has(c.id)) continue;
-            lista.push({ red, post: p.id, id: c.id, guion, video: String(p.content || "").slice(0, 120), texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0 });
+            if (c.isHidden) continue;
+            if (c.from?.isOwner) {
+              // Respuestas a nuestro propio comentario (la pregunta fijada): cada una se contesta una vez.
+              if (!c.replyCount) continue;
+              for (const r of await respuestas(p.id, cuenta, c)) {
+                if (r.from?.isOwner || r.isHidden || respondidos.has(r.id)) continue;
+                if (Date.now() - Date.parse(r.createdTime || 0) > 14 * 864e5) continue;
+                lista.push({ red, post: p.id, id: r.id, en_pregunta: true, hilo: c.id, guion, video: String(p.content || "").slice(0, 120),
+                  texto: r.message || "", original: c.message || "", fecha: r.createdTime, likes: r.likeCount || 0 });
+              }
+              continue;
+            }
+            if (!respondido(c)) {
+              if (respondidos.has(c.id)) continue;
+              lista.push({ red, post: p.id, id: c.id, guion, video: String(p.content || "").slice(0, 120), texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0 });
+              continue;
+            }
+            if (respondidos.has(`${c.id}#2`)) continue;
+            const reps = await respuestas(p.id, cuenta, c);
+            const s = seguimientoDe(c, reps);
+            if (!s) continue;
+            const nuestra = reps.filter((r) => r.from?.isOwner).sort((a, b) => String(a.createdTime).localeCompare(String(b.createdTime))).pop();
+            lista.push({ red, post: p.id, id: c.id, seguimiento: true, guion, video: String(p.content || "").slice(0, 120), texto: s.message || "",
+              original: c.message || "", nuestra: nuestra?.message || "", fecha: s.createdTime, likes: s.likeCount || 0 });
           }
         }
-        console.log(`== ${red}: ${lista.length} comentario(s) sin respuesta`);
+        const nSeg = lista.filter((x) => x.seguimiento).length;
+        const nPre = lista.filter((x) => x.en_pregunta).length;
+        console.log(`== ${red}: ${lista.length - nSeg - nPre} comentario(s) sin respuesta, ${nSeg} seguimiento(s) y ${nPre} respuesta(s) a nuestra pregunta`);
         for (const c of lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)))) console.log(`COMENTARIO ${JSON.stringify(c)}`);
       } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
     }
@@ -138,21 +197,46 @@ async function main() {
       if (texto.length > MAX_TEXTO || /https?:\/\//i.test(texto)) { console.log(`✘ ${r.red} ${r.id}: más de ${MAX_TEXTO} caracteres o con enlace; no se publica`); continue; }
       try {
         if (!cache.has(r.post)) cache.set(r.post, await comentarios(r.post, cuenta));
+        if (r.en_pregunta === true) {
+          const hilo = cache.get(r.post).find((c) => c.id === r.hilo && c.from?.isOwner);
+          const suya = hilo && (await respuestas(r.post, cuenta, hilo)).find((x) => x.id === r.id && !x.from?.isOwner);
+          if (!suya) { console.log(`= ${r.red} ${r.id}: la respuesta a nuestra pregunta ya no está`); continue; }
+          if (respondidos.has(r.id)) { console.log(`= ${r.red} ${r.id}: ya le contestamos`); continue; }
+          let j;
+          try { j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto }); }
+          catch (e) {
+            if (/Idempotency-Key was already used/i.test(e.message)) { respondidos.add(r.id); console.log(`= ${r.red} ${r.id}: ya le habíamos respondido`); continue; }
+            // Si la red no deja responder a una respuesta, se contesta en el hilo de nuestro comentario.
+            j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.hilo, message: texto, __clave: `resp-${r.id}-hilo` });
+          }
+          respondidos.add(r.id);
+          console.log(`✔ ${r.red} ${r.id} (respuesta a nuestra pregunta) → ${j.data?.commentId || "ok"}`);
+          if (r.red === "tiktok" && !suya.isLiked && !NO_LIKE.test(suya.message || "")) {
+            try { await z("POST", `/inbox/comments/${r.post}/${r.id}/like`, { accountId: cuenta }); console.log(`♥ ${r.red} ${r.id}`); }
+            catch (e) { console.log(`  (sin like: ${e.message})`); }
+          }
+          await pausa(20, 30);
+          continue;
+        }
         const actual = cache.get(r.post).find((c) => c.id === r.id);
         if (!actual) { console.log(`= ${r.red} ${r.id}: el comentario ya no está`); continue; }
-        if (respondido(actual) || respondidos.has(r.id)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
+        const seg = r.seguimiento === true;
+        const clave = seg ? `${r.id}#2` : r.id;
+        if (seg) {
+          if (respondidos.has(clave) || !seguimientoDe(actual, await respuestas(r.post, cuenta, actual))) { console.log(`= ${r.red} ${r.id}: el seguimiento ya no aplica (ya le contestamos o no hay respuesta nueva)`); continue; }
+        } else if (respondido(actual) || respondidos.has(r.id)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
         let j;
-        try { j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto }); }
+        try { j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto, ...(seg ? { __clave: `resp-${r.id}-2` } : {}) }); }
         catch (e) {
           if (!/Idempotency-Key was already used/i.test(e.message)) throw e;
-          respondidos.add(r.id);
+          respondidos.add(clave);
           console.log(`= ${r.red} ${r.id}: ya le habíamos respondido (la respuesta no se ve: oculta)`);
           continue;
         }
-        respondidos.add(r.id);
-        (actual.replies ||= []).push({ from: { isOwner: true } });
-        console.log(`✔ ${r.red} ${r.id} → ${j.data?.commentId || "ok"}`);
-        if (r.red === "tiktok" && !actual.isLiked && !NO_LIKE.test(actual.message || "")) {
+        respondidos.add(clave);
+        (actual.replies ||= []).push({ from: { isOwner: true }, createdTime: new Date().toISOString() });
+        console.log(`✔ ${r.red} ${r.id}${seg ? " (seguimiento)" : ""} → ${j.data?.commentId || "ok"}`);
+        if (!seg && r.red === "tiktok" && !actual.isLiked && !NO_LIKE.test(actual.message || "")) {
           try { await z("POST", `/inbox/comments/${r.post}/${r.id}/like`, { accountId: cuenta }); actual.isLiked = true; console.log(`♥ ${r.red} ${r.id}`); }
           catch (e) { console.log(`  (sin like: ${e.message})`); }
         }
@@ -160,6 +244,22 @@ async function main() {
       await pausa(20, 30); // despacio: muchas respuestas seguidas parecen spam
     }
     await guardarRespondidos();
+    return;
+  }
+  if (MODO === "ocultar") {
+    let lista = [];
+    try { lista = JSON.parse(process.env.OCULTAR || "[]"); } catch { throw new Error("OCULTAR no es JSON válido"); }
+    if (lista.length > MAX_OCULTAR) { console.log(`== llegaron ${lista.length}; se ocultan ${MAX_OCULTAR}`); lista = lista.slice(0, MAX_OCULTAR); }
+    let n = 0;
+    for (const o of lista) {
+      const motivo = String(o.motivo || "");
+      if (o.red !== "tiktok") { console.log(`· ${o.red} ${o.id}: esta red no deja ocultar por la API; se deja`); continue; }
+      if (!o.post || !o.id || !["spam", "estafa", "enlace", "odio"].includes(motivo)) { console.log(`✘ inválido: ${JSON.stringify({ red: o.red, id: o.id, motivo })}`); continue; }
+      try { await z("POST", `/inbox/comments/${o.post}/${o.id}/hide`, { accountId: CUENTAS.tiktok }); n++; console.log(`⊘ tiktok ${o.id} (${motivo})`); }
+      catch (e) { console.log(`✘ ocultar tiktok ${o.id}: ${e.message}`); }
+      await pausa(5, 10);
+    }
+    console.log(`== ocultados: ${n}`);
     return;
   }
   if (MODO === "megusta") {
