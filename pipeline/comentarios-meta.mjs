@@ -37,6 +37,10 @@ const MAX_RESPUESTAS = 20; // por corrida: más seguidas parecen un bot
 const MAX_LIKES = 60;
 const MAX_NUESTRAS = 2; // respuestas de la cuenta por hilo (John, 15-dic: contestar una vez más si la persona responde)
 const MAX_OCULTAR = 20;
+const DIAS_SEGUIMIENTO = 7; // seguimientos: solo de la última semana
+// Sin nombres de usuario en el log público: la cuenta queda como "@cuenta" y cualquier otra como "@otra_persona".
+const sinUsuarios = (t = "") => String(t).replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, "[correo]").replace(/\+?\d[\d\s().-]{7,}\d/g, "[número]").replace(/@johnjrodriguez[_0-9a-z.]*/gi, "@cuenta").replace(/(^|[^\w.])@(?!cuenta\b)[A-Za-z0-9_.]{2,}/g, "$1@otra_persona");
+const reciente = (f) => Date.now() - Date.parse(f || 0) <= DIAS_SEGUIMIENTO * 864e5;
 const pausa = (min, max) => new Promise((ok) => setTimeout(ok, (min + Math.random() * (max - min)) * 1000));
 const NO_LIKE = /https?:\/\/|www\.|\.com\b|direct|dirесt|te ayudamos|cancelar tu servicio|ladr[oó]n|ladrones|ratas?\b|porquer[ií]a|\bkk\b|cafres?|hp\b|hijueputa|malparid|gonorrea|estafa|mierda/i;
 
@@ -118,7 +122,7 @@ async function sinResponderIG(guiones) {
       const base = { red: "ig", id: c.id, guion: guiones.get(String(md.id)) || "", video: primera(md.caption) };
       if (!hilo.respuestas.some((r) => r.nuestra)) { out.push({ ...base, texto: c.text || "", fecha: c.timestamp }); continue; }
       const s = seguimientoDe(hilo);
-      if (s) out.push({ ...base, seguimiento: true, texto: s.suya.texto, original: hilo.texto, nuestra: s.nuestra.texto, fecha: s.suya.fecha });
+      if (s && reciente(s.suya.fecha)) out.push({ ...base, seguimiento: true, texto: s.suya.texto, original: hilo.texto, nuestra: s.nuestra.texto, fecha: s.suya.fecha });
     }
   }
   return out;
@@ -136,7 +140,7 @@ async function sinResponderFB(guiones) {
       const base = { red: "fb", id: c.id, guion: guiones.get(String(v.id)) || "", video: primera(v.description) };
       if (!hilo.respuestas.some((r) => r.nuestra)) { out.push({ ...base, texto: c.message || "", fecha: c.created_time }); continue; }
       const s = seguimientoDe(hilo);
-      if (s) out.push({ ...base, seguimiento: true, texto: s.suya.texto, original: hilo.texto, nuestra: s.nuestra.texto, fecha: s.suya.fecha });
+      if (s && reciente(s.suya.fecha)) out.push({ ...base, seguimiento: true, texto: s.suya.texto, original: hilo.texto, nuestra: s.nuestra.texto, fecha: s.suya.fecha });
     }
   }
   return out;
@@ -155,8 +159,12 @@ async function main() {
     for (const [red, f] of [["ig", sinResponderIG], ["fb", sinResponderFB]]) {
       try {
         const lista = await f(guiones);
-        console.log(`== ${red}: ${lista.length} comentario(s) sin respuesta`);
-        for (const c of lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)))) console.log(`COMENTARIO ${JSON.stringify(c)}`);
+        const nSeg = lista.filter((x) => x.seguimiento).length;
+        console.log(`== ${red}: ${lista.length - nSeg} comentario(s) sin respuesta y ${nSeg} seguimiento(s)`);
+        for (const c of lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)))) {
+          for (const k of ["texto", "original", "nuestra", "video"]) if (c[k]) c[k] = sinUsuarios(c[k]);
+          console.log(`COMENTARIO ${JSON.stringify(c)}`);
+        }
       } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
     }
     return;

@@ -25,6 +25,7 @@ const IG_USUARIO = "johnjrodriguez09";
 const META = process.env.META_TOKEN || "";
 const DIAS = Number(process.env.DIAS || 3);
 const HORAS_PREGUNTA = Number(process.env.HORAS_PREGUNTA || 48);
+const MAX_PREGUNTAS = Number(process.env.MAX_PREGUNTAS || 4); // por corrida (cada 30 min): muchos comentarios seguidos parecen spam
 const ENSAYO = process.env.ENSAYO === "1";
 const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
@@ -177,8 +178,11 @@ async function comentar({ red, post }, texto) {
 async function preguntasTikTok() {
   const desde = new Date(Date.now() - HORAS_PREGUNTA * 3600e3).toISOString();
   let n = 0;
-  for (const [id, p] of Object.entries(estTT.posts?.tiktok || {})) {
-    if (id.startsWith("carrusel:") || p?.estado !== "published" || !p.url || String(p.en || "") < desde) continue;
+  const recientes = Object.entries(estTT.posts?.tiktok || {})
+    .filter(([id, p]) => !id.startsWith("carrusel:") && p?.estado === "published" && p.url && String(p.en || "") >= desde)
+    .sort((a, b) => String(b[1].en).localeCompare(String(a[1].en))); // del más nuevo al más viejo
+  for (const [id, p] of recientes) {
+    if (n >= MAX_PREGUNTAS) { console.log(`· tope de ${MAX_PREGUNTAS} preguntas por corrida: el resto en la próxima`); break; }
     const g = guiones.get(id);
     const pregunta = limpio(g?.pregunta_principal);
     if (!pregunta) continue;

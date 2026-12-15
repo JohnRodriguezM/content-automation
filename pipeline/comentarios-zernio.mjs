@@ -35,6 +35,10 @@ const MAX_TEXTO = 150; // TikTok no deja respuestas más largas
 const MAX_LIKES = Number(process.env.MAX_LIKES || 20); // 7-dic: 60 por corrida daba ráfagas de 90 likes en una hora
 const MAX_NUESTRAS = 2; // respuestas de la cuenta por hilo (John, 15-dic: contestar una vez más si la persona responde)
 const MAX_OCULTAR = 20;
+const DIAS_SEGUIMIENTO = 7; // seguimientos y respuestas a nuestra pregunta: solo de la última semana
+// Sin nombres de usuario en el log público: la cuenta queda como "@cuenta" y cualquier otra como "@otra_persona".
+const sinUsuarios = (t = "") => String(t).replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, "[correo]").replace(/\+?\d[\d\s().-]{7,}\d/g, "[número]").replace(/@johnjrodriguez[_0-9a-z.]*/gi, "@cuenta").replace(/(^|[^\w.])@(?!cuenta\b)[A-Za-z0-9_.]{2,}/g, "$1@otra_persona");
+const reciente = (f) => Date.now() - Date.parse(f || 0) <= DIAS_SEGUIMIENTO * 864e5;
 
 // Comentarios que ya respondimos aunque TikTok ya no muestre la respuesta (la oculta su filtro de spam).
 // Sin esto, la tarea los vuelve a ver "sin respuesta" cada 30 minutos (7-dic: 10 comentarios, 96 intentos con 422).
@@ -157,7 +161,7 @@ async function main() {
               if (!c.replyCount) continue;
               for (const r of await respuestas(p.id, cuenta, c)) {
                 if (r.from?.isOwner || r.isHidden || respondidos.has(r.id)) continue;
-                if (Date.now() - Date.parse(r.createdTime || 0) > 14 * 864e5) continue;
+                if (!reciente(r.createdTime)) continue;
                 lista.push({ red, post: p.id, id: r.id, en_pregunta: true, hilo: c.id, guion, video: String(p.content || "").slice(0, 120),
                   texto: r.message || "", original: c.message || "", fecha: r.createdTime, likes: r.likeCount || 0 });
               }
@@ -171,7 +175,7 @@ async function main() {
             if (respondidos.has(`${c.id}#2`)) continue;
             const reps = await respuestas(p.id, cuenta, c);
             const s = seguimientoDe(c, reps);
-            if (!s) continue;
+            if (!s || !reciente(s.createdTime)) continue;
             const nuestra = reps.filter((r) => r.from?.isOwner).sort((a, b) => String(a.createdTime).localeCompare(String(b.createdTime))).pop();
             lista.push({ red, post: p.id, id: c.id, seguimiento: true, guion, video: String(p.content || "").slice(0, 120), texto: s.message || "",
               original: c.message || "", nuestra: nuestra?.message || "", fecha: s.createdTime, likes: s.likeCount || 0 });
@@ -180,7 +184,10 @@ async function main() {
         const nSeg = lista.filter((x) => x.seguimiento).length;
         const nPre = lista.filter((x) => x.en_pregunta).length;
         console.log(`== ${red}: ${lista.length - nSeg - nPre} comentario(s) sin respuesta, ${nSeg} seguimiento(s) y ${nPre} respuesta(s) a nuestra pregunta`);
-        for (const c of lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)))) console.log(`COMENTARIO ${JSON.stringify(c)}`);
+        for (const c of lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)))) {
+          for (const k of ["texto", "original", "nuestra", "video"]) if (c[k]) c[k] = sinUsuarios(c[k]);
+          console.log(`COMENTARIO ${JSON.stringify(c)}`);
+        }
       } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
     }
     return;
