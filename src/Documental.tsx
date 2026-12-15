@@ -66,7 +66,7 @@ const Sfx: React.FC<{ n: string; v?: number; on?: boolean; desde?: number }> = (
 /* ───────────────────────────── Fotos ───────────────────────────── */
 
 const filtroCss = (f: Imagen["filtro"]) =>
-  f === "bn" ? "grayscale(1) contrast(1.12)" : f === "sepia" ? "sepia(0.55) contrast(1.05)" : "saturate(0.88) contrast(1.06)";
+  f === "bn" ? "grayscale(1) contrast(1.12)" : f === "sepia" ? "sepia(0.55) contrast(1.05)" : "saturate(1.02) contrast(1.08)"; // 15-dic: antes saturate(0.88), lavaba las fotos nuevas
 
 /** Foto con zoom lento. `fondo`: desenfocada y oscura, detrás de una pieza gráfica. */
 const Foto: React.FC<{ img?: Imagen; dur: number; seed: string; fondo?: boolean }> = ({ img, dur, seed, fondo }) => {
@@ -87,10 +87,51 @@ const Foto: React.FC<{ img?: Imagen; dur: number; seed: string; fondo?: boolean 
       </AbsoluteFill>
     );
   }
-  if (img.modo === "completa") {
+  // Clip de Pexels (15-dic): a pantalla completa y en movimiento; arranca medio segundo adentro (muchos abren en negro).
+  if (img.clip) {
+    return (
+      <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
+        <OffthreadVideo
+          src={src(img.clip)}
+          muted
+          startFrom={15}
+          style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(p, [0, 1], [1.02, 1.08])})`, filter: filtro }}
+        />
+      </AbsoluteFill>
+    );
+  }
+  const proporcion = img.ancho && img.alto ? img.ancho / img.alto : 0;
+  // Vertical (Pexels, celulares): a pantalla completa aunque el guion diga relleno.
+  if (img.modo === "completa" || (proporcion > 0 && proporcion <= 0.75)) {
     return (
       <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
         <Img src={s} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `translateX(${dx}px) scale(${esc})`, filter: filtro }} />
+      </AbsoluteFill>
+    );
+  }
+  // Horizontal (15-dic, John: "que generen más impacto"): antes salía entera en una franja de ~600 px de alto con el
+  // resto borroso; ahora llena la franja de 1240 px y la cámara la recorre de un lado al otro, así se ve completa.
+  if (proporcion >= 1.2) {
+    const anchoVisto = 1240 * proporcion; // ancho de la foto a 1240 de alto
+    const sobra = Math.max(0, anchoVisto - W);
+    const haciaDerecha = random(seed + "p") > 0.5;
+    const desde = haciaDerecha ? 0.25 : 0.75;
+    const hasta = haciaDerecha ? 0.75 : 0.25;
+    const x = -sobra * interpolate(p, [0, 1], [desde, hasta]);
+    const zoom = interpolate(p, [0, 1], [1, 1.05]);
+    return (
+      <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
+        <div style={{ position: "absolute", left: -162, top: -288, width: 108, height: 192, transform: "scale(13)", transformOrigin: "0 0", filter: `${filtro} blur(3px) brightness(0.42)` }}>
+          <Img src={s} style={{ width: 108, height: 192, objectFit: "cover", display: "block" }} />
+        </div>
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
+          <div style={{ width: "100%", height: 1240, overflow: "hidden", position: "relative", boxShadow: "0 30px 80px rgba(0,0,0,0.6)" }}>
+            <Img
+              src={s}
+              style={{ position: "absolute", top: 0, left: 0, height: 1240, width: anchoVisto, maxWidth: "none", transform: `translateX(${x}px) scale(${zoom})`, transformOrigin: "50% 50%", filter: filtro }}
+            />
+          </div>
+        </AbsoluteFill>
       </AbsoluteFill>
     );
   }

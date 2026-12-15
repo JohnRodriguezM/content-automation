@@ -7,7 +7,9 @@ import { NOMBRES_ICONOS } from "./iconos";
  */
 export const imagenSchema = z.object({
   busqueda: z.string().describe("Qué buscar, en inglés si es un tema internacional"),
-  fuente: z.enum(["commons", "pexels"]).default("commons"),
+  // commons: lo específico (la tienda, el edificio, el producto, el fundador) · pexels: foto vertical moderna para lo
+  // genérico (plata, góndolas, una calculadora) · pexels-video: clip vertical en movimiento (15-dic, pedido de John)
+  fuente: z.enum(["commons", "pexels", "pexels-video"]).default("commons"),
   // relleno: foto centrada sobre su propia versión desenfocada (fotos horizontales o de archivo)
   // completa: la foto cubre toda la pantalla (fotos verticales o b-roll)
   modo: z.enum(["relleno", "completa"]).default("relleno"),
@@ -16,7 +18,10 @@ export const imagenSchema = z.object({
   persona: z.object({ nombre: z.string().max(40), cargo: z.string().max(40) }).optional(),
   // Se completan solos al resolver:
   url: z.string().url().optional(),
-  archivo: z.string().optional(),
+  archivo: z.string().optional(), // siempre una imagen (en los clips, su póster: lo usan la portada y el carrusel)
+  clip: z.string().optional(), // pexels-video: el mp4 descargado, que el render pone en lugar de la foto
+  ancho: z.number().optional(), // tamaño de la imagen descargada: el render decide con esto el encuadre
+  alto: z.number().optional(),
   credito: z.string().optional(),
   licencia: z.string().optional(),
   pagina: z.string().url().optional(),

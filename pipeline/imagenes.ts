@@ -1,5 +1,5 @@
 /**
- * Resuelve las imágenes de un guion: busca en Wikimedia Commons (o Pexels),
+ * Resuelve las imágenes de un guion: busca en Wikimedia Commons, Pexels (fotos) o Pexels (clips),
  * filtra por licencia libre, descarga a public/img/<id>/ y escribe en el guion
  * archivo + crédito + licencia + página de origen, para que puedas revisarlas.
  *
@@ -30,7 +30,28 @@ const acortarAutor = (a: string) => {
  *  publicadas del caso Epstein: una búsqueda tan inocente como "Calculator and coins" trajo una de ellas. */
 const VETADOS = /EFTA\d{5,}|Epstein|mugshot/i;
 
-type Candidato = Required<Pick<Imagen, "url" | "credito" | "licencia" | "pagina">>;
+/** `url` es siempre una imagen (en un clip, su póster); `video` es el mp4 del clip. */
+type Candidato = Required<Pick<Imagen, "url" | "credito" | "licencia" | "pagina">> & { ancho?: number; alto?: number; video?: string };
+
+/**
+ * Pexels trae mucha gente posando. John no quiere fotos de personas (pueden pasar por alguien de la historia): se
+ * descartan las que la describen. Manos solas sí ("hands counting money"), porque no identifican a nadie.
+ */
+const CON_PERSONAS = /\b(man|men|woman|women|girl|girls|boy|boys|guy|guys|lady|ladies|child|children|kid|kids|baby|toddler|couple|family|friends|crowd|portrait|face|faces|selfie|businessman|businesswoman|businessmen|model|smiling|smile|teen|teenager|elderly|grandma|grandpa|mother|father|mom|dad|daughter|son|bride|groom|student|students|worker|workers|customer|customers|cashier|vendor|chef|doctor|nurse)\b/i;
+const conPersonas = (texto = "") => {
+  const t = texto.replace(/[-_/]+/g, " ");
+  if (CON_PERSONAS.test(t)) return true;
+  return /\b(person|people|someone|somebody)\b/i.test(t) && !/\bhands?\b/i.test(t);
+};
+
+/** Hash corto y estable: el mismo guion siempre escoge el mismo resultado, y otro guion con la misma búsqueda, otro. */
+const hash = (s: string) => {
+  let h = 2166136261;
+  for (const ch of s) h = Math.imul(h ^ ch.codePointAt(0)!, 16777619);
+  return h >>> 0;
+};
+/** Entre los primeros 4 resultados buenos, uno según la semilla: así una búsqueda repetida en otro video no trae la misma toma. */
+const elegir = <T,>(xs: T[], semilla: string): T | null => (xs.length ? xs[hash(semilla) % Math.min(xs.length, 4)] : null);
 
 async function buscarCommons(q: string, usadas: Set<string>, esLogo = false): Promise<Candidato | null> {
   const u = new URL("https://commons.wikimedia.org/w/api.php");
@@ -60,23 +81,85 @@ async function buscarCommons(q: string, usadas: Set<string>, esLogo = false): Pr
       credito: `Foto: ${acortarAutor(autor)} · ${lic} · Wikimedia Commons`,
       licencia: lic,
       pagina: ii.descriptionurl,
+      ancho: ii.thumbwidth ?? ii.width,
+      alto: ii.thumbheight ?? ii.height,
     };
   }
   return null;
 }
 
-async function buscarPexels(q: string, usadas: Set<string>): Promise<Candidato | null> {
+/** Pexels: gratis con clave (200 pedidos por hora, 20.000 al mes). Sin la clave PEXELS_API_KEY, no busca. */
+async function pedirPexels(ruta: string, q: string): Promise<any | null> {
   const key = process.env.PEXELS_API_KEY;
   if (!key) return null;
-  const u = `https://api.pexels.com/v1/search?query=${encodeURIComponent(q)}&orientation=portrait&per_page=10`;
-  const r = await fetch(u, { headers: { Authorization: key } });
+  const u = new URL(`https://api.pexels.com/${ruta}`);
+  Object.entries({ query: q, orientation: "portrait", per_page: "20", locale: "es-ES" }).forEach(([k, v]) => u.searchParams.set(k, v));
+  const r = await pedir(u, { headers: { Authorization: key } }, 3);
   if (!r.ok) throw new Error(`Pexels ${r.status}`);
-  for (const ph of (await r.json()).photos ?? []) {
-    const url = ph.src.large2x;
-    if (usadas.has(url)) continue;
-    return { url, credito: `Foto: ${ph.photographer} / Pexels`, licencia: "Pexels License", pagina: ph.url };
+  return r.json();
+}
+
+/**
+ * Una búsqueda pensada para Pexels ("empty supermarket aisle") en Commons trae cualquier cosa, a veces con gente. Sin la
+ * clave de Pexels no se intenta: la escena usa otra foto del guion (repetida pero no equivocada) y el log lo dice.
+ */
+let avisoSinClave = false;
+async function deCommonsConClave(q: string, usadas: Set<string>): Promise<Candidato | null> {
+  if (!process.env.PEXELS_API_KEY) {
+    if (!avisoSinClave) console.warn("  ⚠ Pexels sin clave (secreto PEXELS_API_KEY): las búsquedas de Pexels quedan sin foto");
+    avisoSinClave = true;
+    return null;
   }
-  return null;
+  return buscarCommons(q, usadas);
+}
+
+/** Foto vertical de Pexels, recortada por su CDN a 1080×1920 exactos (pantalla completa sin estirar). */
+async function buscarPexels(q: string, usadas: Set<string>, semilla: string): Promise<Candidato | null> {
+  const datos = await pedirPexels("v1/search", q);
+  const vertical = (ph: any) => `${ph.src.original}?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920`;
+  const buenas = (datos?.photos ?? []).filter(
+    (ph: any) => ph.height >= 1600 && ph.height > ph.width && !conPersonas(ph.alt) && !conPersonas(ph.url) && !usadas.has(vertical(ph)),
+  );
+  const ph = elegir(buenas, semilla + q) as any;
+  if (!ph) return null;
+  return {
+    url: vertical(ph),
+    credito: `Foto: ${ph.photographer} / Pexels`,
+    licencia: "Pexels License",
+    pagina: ph.url,
+    ancho: 1080,
+    alto: 1920,
+  };
+}
+
+/**
+ * Clip vertical de Pexels (5-60 s) en el archivo más cercano a 1080×1920 sin pasarse de 1920 de alto: los 4K pesan
+ * 100+ MB y el render no los necesita. `url` es su póster (para portada y carrusel) y `video`, el mp4.
+ */
+async function buscarPexelsVideo(q: string, usadas: Set<string>, semilla: string): Promise<Candidato | null> {
+  const datos = await pedirPexels("videos/search", q);
+  const poster = (v: any) => `${String(v.image).split("?")[0]}?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920`;
+  const buenos = (datos?.videos ?? [])
+    .filter((v: any) => v.image && v.duration >= 5 && v.duration <= 60 && !conPersonas(v.url) && !usadas.has(poster(v)))
+    .map((v: any) => {
+      const archivos = (v.video_files ?? []).filter(
+        (f: any) => /mp4/.test(f.file_type ?? "") && f.height > f.width && f.height >= 1280 && f.height <= 1920 && f.link,
+      );
+      archivos.sort((a: any, b: any) => b.height - a.height);
+      return { v, f: archivos[0] };
+    })
+    .filter((x: any) => x.f);
+  const x = elegir(buenos, semilla + q) as any;
+  if (!x) return null;
+  return {
+    url: poster(x.v),
+    video: x.f.link,
+    credito: `Video: ${x.v.user?.name ?? "Pexels"} / Pexels`,
+    licencia: "Pexels License",
+    pagina: x.v.url,
+    ancho: x.f.width,
+    alto: x.f.height,
+  };
 }
 
 /** ¿La búsqueda es el nombre del archivo de Commons (sin "File:" ni extensión)? */
@@ -137,6 +220,7 @@ export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () =
     for (const [j, img] of e.imagenes.entries()) {
       const rel = `img/${g.id}/${i + 1}-${j + 1}.jpg`;
       if (!rehacer && img.archivo && (await existe(path.join(RAIZ, "public", img.archivo)))) continue;
+      let videoPendiente: string | undefined; // el mp4 de un clip de Pexels, que se baja después de su póster
       try {
       if (rehacer || !img.url) {
         // Si la búsqueda es el título exacto de un archivo que ya salió en otra escena, se reusa ese archivo:
@@ -144,21 +228,30 @@ export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () =
         // (vale también si ese archivo salió antes con otra búsqueda: "Banco Caja Social" → "Banco CS cc Rosetta Btá")
         const exacta = [...yaResueltas.values()].find((r) => r.archivo && esTituloExacto(img.busqueda, r.pagina));
         if (exacta) {
-          Object.assign(img, { url: exacta.url, credito: exacta.credito, licencia: exacta.licencia, pagina: exacta.pagina, archivo: exacta.archivo });
+          Object.assign(img, { url: exacta.url, credito: exacta.credito, licencia: exacta.licencia, pagina: exacta.pagina, archivo: exacta.archivo, clip: exacta.clip, ancho: exacta.ancho, alto: exacta.alto });
           console.log(`  ${i + 1}.${j + 1} ${img.busqueda} → misma foto (título exacto)`);
           continue;
         }
-        const c = img.fuente === "pexels"
-          ? (await buscarPexels(img.busqueda, usadas)) ?? (await buscarCommons(img.busqueda, usadas))
-          : (await buscarCommons(img.busqueda, usadas)) ?? (await buscarPexels(img.busqueda, usadas));
+        // Semilla por guion y posición: la misma búsqueda en otro video (u otra escena) escoge otra toma de Pexels.
+        const semilla = `${g.id}#${i}.${j}`;
+        const q = img.busqueda;
+        const c =
+          img.fuente === "pexels-video"
+            ? (await buscarPexelsVideo(q, usadas, semilla)) ?? (await buscarPexels(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
+            : img.fuente === "pexels"
+              ? (await buscarPexels(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
+              : (await buscarCommons(q, usadas)) ?? (await buscarPexels(q, usadas, semilla));
         const previa = yaResueltas.get(img.busqueda);
         if (!c && previa?.archivo) {
-          Object.assign(img, { url: previa.url, credito: previa.credito, licencia: previa.licencia, pagina: previa.pagina, archivo: previa.archivo });
+          Object.assign(img, { url: previa.url, credito: previa.credito, licencia: previa.licencia, pagina: previa.pagina, archivo: previa.archivo, clip: previa.clip, ancho: previa.ancho, alto: previa.alto });
           console.log(`  ${i + 1}.${j + 1} ${img.busqueda} → misma foto que antes`);
           continue;
         }
         if (!c) { console.warn(`  ⚠ escena ${i + 1}.${j + 1}: sin resultados para "${img.busqueda}"`); continue; }
-        Object.assign(img, c);
+        const { video, ...foto } = c;
+        Object.assign(img, foto);
+        img.clip = undefined;
+        videoPendiente = video;
         usadas.add(c.url);
       }
       const r = await descargar(img.url!);
@@ -169,9 +262,23 @@ export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () =
       }
       await writeFile(path.join(RAIZ, "public", rel), Buffer.from(await r.arrayBuffer()));
       img.archivo = rel;
+      // El clip de Pexels: si no baja, la escena queda con su póster (foto fija), nunca sin imagen.
+      if (videoPendiente) {
+        const relClip = rel.replace(/\.jpg$/, ".mp4");
+        try {
+          const rv = await pedir(videoPendiente, {}, 3);
+          const peso = Number(rv.headers.get("content-length") ?? 0);
+          if (rv.ok && peso <= 80e6) {
+            await writeFile(path.join(RAIZ, "public", relClip), Buffer.from(await rv.arrayBuffer()));
+            img.clip = relClip;
+          } else console.warn(`  ⚠ escena ${i + 1}.${j + 1}: el clip no bajó (${rv.status}${peso ? `, ${Math.round(peso / 1e6)} MB` : ""}); queda el póster`);
+        } catch (err) {
+          console.warn(`  ⚠ escena ${i + 1}.${j + 1}: el clip no bajó (${(err as Error).message}); queda el póster`);
+        }
+      }
       yaResueltas.set(img.busqueda, img);
       if (img.pagina) yaResueltas.set(`pagina:${img.pagina}`, img); // para encontrarla por título exacto aunque otra búsqueda pise la clave
-      console.log(`  ${i + 1}.${j + 1} ${img.busqueda} → ${img.pagina}`);
+      console.log(`  ${i + 1}.${j + 1} ${img.busqueda} → ${img.pagina}${img.clip ? " (clip)" : ""}`);
       await guardar?.();
       await esperar(900);
       } catch (err) {
@@ -192,7 +299,7 @@ export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () =
         if (!r.ok) {
           const previa = yaResueltas.get(img.busqueda);
           if (previa?.archivo) {
-            Object.assign(img, { url: previa.url, credito: previa.credito, licencia: previa.licencia, pagina: previa.pagina, archivo: previa.archivo });
+            Object.assign(img, { url: previa.url, credito: previa.credito, licencia: previa.licencia, pagina: previa.pagina, archivo: previa.archivo, clip: previa.clip, ancho: previa.ancho, alto: previa.alto });
             console.log(`  ${i + 1}.${j + 1} ${img.busqueda} → misma foto que antes (no bajó la suya)`);
             continue;
           }

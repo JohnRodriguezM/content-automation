@@ -3,12 +3,63 @@
  *   npx tsx pipeline/validar.ts guiones/<id>.json [...]
  * Sale con código 1 si algún guion tiene errores.
  */
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
-import { guionSchema } from "../src/schema";
+import { guionSchema, type Guion } from "../src/schema";
 import { sinEtiquetas } from "../src/timing";
 
 const RAIZ = path.resolve(__dirname, "..");
+
+/**
+ * Imágenes (15-dic, John: "que sean muchísimo mejores y que no sean tan repetidas"). En los 100 videos del 8 al 15-dic,
+ * "Skyline downtown Bogota" salió en 67 escenas, las 20 búsquedas más usadas fueron el 36 % de las fotos y el 39 % de
+ * las fotos repetía una búsqueda del mismo video. Desde los guiones del 16-dic:
+ *  - cada búsqueda una sola vez por video (se tolera una repetida: el cierre que vuelve a la foto del gancho);
+ *  - una búsqueda de Commons (misma foto exacta) que ya salió en 2 o más videos de John de los 7 días anteriores, no;
+ *  - en Pexels (fotos o clips), nada que pida personas (John: sin fotos de personas);
+ *  - aviso si no hay ningún clip (fuente "pexels-video").
+ */
+const DESDE_IMAGENES = "2026-12-16";
+const PIDE_PERSONAS = /\b(man|men|woman|women|girl|boy|people|person|couple|family|crowd|portrait|face|businessman|businesswoman|worker|customer|cashier|student|child|kid|hombre|mujer|gente|persona|personas|niño|niña|familia|cliente|trabajador)\b/i;
+const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, " ");
+
+async function revisarImagenes(g: Guion, errores: string[], avisos: string[]) {
+  const imgs = g.escenas.flatMap((e) => e.imagenes);
+  const cuenta = new Map<string, number>();
+  for (const im of imgs) cuenta.set(norm(im.busqueda), (cuenta.get(norm(im.busqueda)) ?? 0) + 1);
+  const repetidas = [...cuenta].filter(([, n]) => n > 1);
+  if (repetidas.reduce((s, [, n]) => s + n - 1, 0) > 1)
+    errores.push(`fotos repetidas en el mismo video: ${repetidas.map(([b, n]) => `"${b}" ×${n}`).join(", ")}. Cada búsqueda una sola vez (se tolera una: el cierre que vuelve al gancho); usa otra toma, un clip de Pexels o un gráfico`);
+
+  // Commons: la misma búsqueda trae la misma foto exacta. Pexels rota entre resultados, así que ahí no cuenta.
+  const fecha = new Date(`${g.id.slice(0, 10)}T12:00:00Z`);
+  const desde = new Date(fecha.getTime() - 7 * 86400e3).toISOString().slice(0, 10);
+  const hasta = g.id.slice(0, 10);
+  const usos = new Map<string, Set<string>>();
+  for (const f of await readdir(path.join(RAIZ, "guiones"))) {
+    const dia = f.slice(0, 10);
+    if (!f.endsWith(".json") || dia < desde || dia > hasta || f === `${g.id}.json`) continue;
+    let otro: any;
+    try { otro = JSON.parse(await readFile(path.join(RAIZ, "guiones", f), "utf8")); } catch { continue; }
+    if (otro.narrador !== "john" || !Array.isArray(otro.escenas)) continue;
+    for (const e of otro.escenas)
+      for (const im of e.imagenes ?? [])
+        if (im?.busqueda && (im.fuente ?? "commons") === "commons") {
+          const k = norm(im.busqueda);
+          if (!usos.has(k)) usos.set(k, new Set());
+          usos.get(k)!.add(otro.id ?? f);
+        }
+  }
+  const gastadas = [...new Set(imgs.filter((im) => im.fuente === "commons").map((im) => norm(im.busqueda)))]
+    .map((b) => [b, usos.get(b)?.size ?? 0] as const)
+    .filter(([, n]) => n >= 2);
+  if (gastadas.length)
+    errores.push(`fotos de Commons ya usadas en 2+ videos de los últimos 7 días: ${gastadas.map(([b, n]) => `"${b}" (${n})`).join(", ")}. Busca otra foto de esa marca o lugar, o usa Pexels para lo genérico`);
+
+  const conGente = imgs.filter((im) => im.fuente !== "commons" && PIDE_PERSONAS.test(im.busqueda));
+  if (conGente.length) errores.push(`búsquedas de Pexels que piden personas: ${conGente.map((im) => `"${im.busqueda}"`).join(", ")} (sin fotos de personas; manos sí: "hands …")`);
+  if (!imgs.some((im) => im.fuente === "pexels-video")) avisos.push('ningún clip en movimiento: pon 1-2 imágenes con "fuente": "pexels-video" (gancho o giro)');
+}
 
 async function main() {
   const archivos = process.argv.slice(2);
@@ -121,6 +172,7 @@ async function main() {
       for (const [i, e] of g.escenas.entries())
         if (e.rotulo && !e.imagenes.some((im) => im.busqueda.toLowerCase().includes(e.rotulo!.toLowerCase().split(" ")[0])))
           avisos.push(`escena ${i + 1}: rótulo "${e.rotulo}" sin una imagen que lo busque por nombre`);
+      if (g.narrador === "john" && g.id.slice(0, 10) >= DESDE_IMAGENES) await revisarImagenes(g, errores, avisos);
     }
     if (errores.length) fallos++;
     console.log(`${errores.length ? "✗" : "✓"} ${a}`);

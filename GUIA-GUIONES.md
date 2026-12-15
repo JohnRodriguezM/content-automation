@@ -85,11 +85,23 @@ La voz usa Eleven v4 (con alta similitud a la voz clonada), que interpreta etiqu
 - 3 a 6 por guion. Donde cambia la emoción: curiosidad en el gancho, un suspiro antes del giro, emoción en el resultado, tono serio en la lección.
 - Nunca en el cierre fijo. Nunca dos seguidas. La risa solo cuando el hecho es de verdad irónico o gracioso.
 
-## Imágenes (`imagenes`, 3-5 por escena)
+## Imágenes (`imagenes`, 2 por escena, todas distintas)
 
-Más imágenes = escenas más dinámicas: en el estilo tablero caen una tras otra cada ~1,5-2 s. Apunta a 3-5 por escena (máx. 6), todas específicas (objetos, lugares, productos, la persona por su nombre).
+**Cambio del 15-dic (John: "muchísimo mejores, que no se repitan y generen más impacto").** En los 100 videos del 8 al 15-dic, "Skyline downtown Bogota" salió en 67 escenas, las 20 búsquedas más usadas fueron el 36 % de las fotos y el 39 % de las fotos repetía otra del mismo video. Desde los guiones del 16-dic el validador lo frena (solo John):
+- **Cada búsqueda una sola vez por video.** Se tolera una repetida (el cierre que vuelve a la foto del gancho).
+- **Una foto de Commons que ya salió en 2 o más videos de los 7 días anteriores, no.** Busca otra foto de esa marca o lugar (Commons tiene decenas de cada sede, tienda y producto grande) o pasa lo genérico a Pexels.
+- **Mejor 2 fotos buenas y un gráfico que 4 fotos de relleno.** 2 por escena (máx. 3), unas 16 por video, más los `motion`.
 
-Se buscan solas en Wikimedia Commons. La búsqueda decide si la foto sale bien:
+Tres fuentes, cada una para lo suyo (campo `fuente`):
+- **`commons` (por defecto): lo específico de la historia.** La tienda, la sede, el producto, el logo, el fundador, la ciudad: título exacto del archivo o búsqueda inequívoca. Reglas de siempre (abajo).
+- **`pexels`: lo genérico, en foto vertical moderna a pantalla completa.** Plata, góndolas, una caja registradora, un celular, una bodega, comida. Búsqueda en inglés, visual y concreta: "colombian peso bills close up", "empty supermarket aisle", "hands holding smartphone banking app", "coffee beans roasting". Nunca personas (el validador rechaza "man", "woman", "people"…; manos sí: "hands …"), nunca marcas que no son de la historia. La misma búsqueda en otro video trae otra toma.
+- **`pexels-video`: un clip vertical en movimiento.** 1-2 por video, en el gancho (la primera imagen) o en el giro: es lo que más impacto da. Mismas reglas que `pexels` ("money counting machine", "cargo ship at port aerial", "rain on city street at night", "supermarket checkout conveyor"). Si no hay clip, sale una foto de Pexels.
+
+Pexels necesita la clave `PEXELS_API_KEY` en los secretos del repo: sin ella, esas búsquedas caen a Commons (y en inglés genérico Commons trae cualquier cosa).
+
+Encuadre (lo hace el render solo, desde el 15-dic): las fotos verticales y los clips van a pantalla completa; las horizontales llenan la franja central y la cámara las recorre de un lado al otro. `modo: "completa"` sigue sirviendo para forzar pantalla completa.
+
+Reglas de Commons:
 - **Específica y en inglés:** nombre de la persona, edificio, producto o lugar real ("Steve Jobs 2007", "Blockbuster store", "Avianca Boeing 787"). Commons tiene muy buen material de empresas, sedes, productos y fundadores.
 - **Cuidado con nombres que son palabras comunes:** "Mercado Pago" trajo un mercado de abastos en Cádiz. Para marcas así, busca algo inequívoco ("MercadoLibre logo", "Mercadolibre edificio") o fija la imagen con `url` (formato `https://commons.wikimedia.org/wiki/Special:FilePath/<Archivo>?width=1600`) más `credito`, `licencia` y `pagina`.
 - **Errores reales de búsqueda:** "Coke" trajo una planta de coque y la foto de un actor; "Nubank card" trajo guacamayas; "Atari Lynx" trajo un lince; "Avenida Paulista" trajo una protesta política. Para marcas, productos y lugares con gente, fija la imagen.
@@ -97,9 +109,9 @@ Se buscan solas en Wikimedia Commons. La búsqueda decide si la foto sale bien:
 - **Nunca búsquedas de una persona + otra palabra** ("Sara Blakely Spanx" trajo la foto de otra mujer): busca solo el nombre.
 - **Nunca b-roll genérico de apps** ("messaging app" trajo el logo de Threema, competidor de WhatsApp): usa la app real o un objeto.
 - **Nunca búsquedas genéricas de personas** ("businessmen meeting", "office 1970s"): devuelven gente real identificable que no tiene nada que ver (pasó con Gerald Ford).
+- **Nada de b-roll genérico en Commons** ("Colombian peso banknotes" trajo billetes de 1900; "Skyline downtown Bogota" ya está gastado): eso va a Pexels.
 - Si la escena lleva `rotulo` con un nombre, una de sus imágenes debe buscar a esa persona por nombre.
-- Para b-roll genérico usa objetos o lugares sin personas ("film camera", "empty factory interior", "stock market screen").
-- `modo`: `relleno` (fotos horizontales, de archivo, retratos) o `completa` (verticales, texturas, b-roll). `filtro`: `bn` o `sepia` para material antiguo.
+- `modo`: `relleno` (por defecto) o `completa`. `filtro`: `bn` o `sepia` para material antiguo.
 
 ## Logo (`logo`, en casi todos)
 
@@ -166,5 +178,5 @@ Campos nuevos (todos opcionales, el validador y el esquema los conocen):
 
 Antes de elegir tema: revisar el perfil de Didier Sotto (TikTok/Instagram) para no repetir sus historias recientes, o contarlas desde otro ángulo.
 
-Fotos: antes de subir, conviene probar las búsquedas contra Commons (misma API que `pipeline/imagenes.ts`) y cambiar las que devuelvan algo raro. Nunca capturas ni arte de videojuegos, películas o series.
+Fotos: antes de subir, conviene probar las búsquedas contra Commons (misma API que `pipeline/imagenes.ts`) y cambiar las que devuelvan algo raro; lo genérico va a Pexels (ver "Imágenes"). Nunca capturas ni arte de videojuegos, películas o series.
 
