@@ -1,0 +1,334 @@
+{
+  "id": "2026-12-18-copetran-cooperativa",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Copetran]]?",
+    "dato": "La flota que más factura",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Los pasajes de bus suben en temporada (Bogotá-Cartagena en Expreso Brasilia, $368.000 en enero de 2026); en diciembre de 2024 viajaron 12,9 millones por carretera; Copetran es la empresa de transporte en flota que más factura ($229.383 millones en 2025, por encima de Brasilia con $182.752 millones) y no tiene un dueño: es la Cooperativa Santandereana de Transportadores, creada en 1942 con 22 socios",
+  "pregunta_principal": "¿Quién es el dueño de Copetran?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Bus Bogotá–Cartagena: 368.000 pesos. Y en temporada, sube. ¿Sabes de quién es la flota que más factura?",
+      "imagenes": [
+        {
+          "busqueda": "Marcopolo Paradiso G6 Expreso Brasilia.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Terminal Bogotá.JPG",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "368.000"
+      ],
+      "titulo": "Bus a Cartagena: [[$368.000]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En diciembre de 2024, 12,9 millones viajaron por carretera.",
+      "imagenes": [
+        {
+          "busqueda": "Terminal Bogotá.JPG",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Terminal de Bucaramanga Sder, Col.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Marcopolo Paradiso G6 Expreso Brasilia.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12,9 millones"
+      ],
+      "fecha": "DIC. 2024",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12,9M",
+          "etiqueta": "viajeros por carretera en diciembre",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En enero avisaron alzas que podían pasar del 25 %.",
+      "imagenes": [
+        {
+          "busqueda": "Venta de pasajes Copetran en Los Patios NS.jpeg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25 %"
+      ],
+      "fecha": "ENE. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+25 %",
+          "etiqueta": "alzas de pasaje en algunos casos",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] ¿Quién se lleva más? Según La República, Copetran: 229.000 millones en 2025.",
+      "imagenes": [
+        {
+          "busqueda": "Bus Copetran en Cúcuta.jpeg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Copetran Los Patios NS may 2021.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Terminal de Bucaramanga Sder, Col.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Copetran",
+        "229.000 millones"
+      ],
+      "segun": "según La República",
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$229.383M",
+          "etiqueta": "ingresos de Copetran en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Más que Brasilia. En 2024 movió 3,4 millones de pasajeros.",
+      "imagenes": [
+        {
+          "busqueda": "Terminal de Bucaramanga Sder, Col.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Marcopolo Paradiso G6 Expreso Brasilia.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Terminal Bogotá.JPG",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3,4 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$182.752M",
+            "texto": "Expreso Brasilia",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$229.383M",
+            "texto": "Copetran",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Pero Copetran no tiene dueño único.",
+      "imagenes": [
+        {
+          "busqueda": "Copetran Los Patios NS may 2021.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bucaramanga",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bus Copetran en Cúcuta.jpeg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dueño único"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "¿Un dueño? No"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Sede en Bucaramanga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Es una cooperativa santandereana, nacida en 1942 con 22 socios. Es de sus asociados.",
+      "imagenes": [
+        {
+          "busqueda": "Bucaramanga",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Copetran Los Patios NS may 2021.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Venta de pasajes Copetran en Los Patios NS.jpeg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cooperativa",
+        "22 socios"
+      ],
+      "fecha": "1942",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bucaramanga",
+              "etiqueta": "Copetran · cooperativa"
+            }
+          ]
+        },
+        {
+          "tipo": "titulo",
+          "texto": "La dueña es una [[cooperativa]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú viajas en Copetran o en Brasilia?",
+      "imagenes": [
+        {
+          "busqueda": "Bus Copetran en Cúcuta.jpeg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Copetran? Si se miden los ingresos de 2025, la empresa de transporte en flota que más factura en Colombia es Copetran, con unos $229.383 millones, por encima de Expreso Brasilia ($182.752 millones), según La República (5 oct. 2026). En 2024 movió 3,4 millones de pasajeros, según Vanguardia.\n\nCopetran no es de una familia ni de un grupo: es la Cooperativa Santandereana de Transportadores, con sede en Bucaramanga. Se formó en septiembre de 1942 con 22 socios, a partir de tres empresas de Santander (Portafolio, 2 nov. 2015; Vanguardia, 4 jul. 2025).\n\nEl bolsillo: en enero de 2026, Expreso Brasilia cobraba $368.000 de Bogotá a Cartagena y los transportadores advirtieron alzas que en algunos casos podían superar el 25 %, según El Tiempo. En diciembre de 2024 viajaron 12,9 millones de pasajeros por carretera, y comprar con tiempo ayuda a evitar los incrementos de temporada, según Portafolio.\n\nFuentes: La República (5 oct. 2026), Vanguardia (4 jul. 2025), Portafolio (2 nov. 2015; 20 nov. 2025), El Tiempo (6 ene. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Copetran",
+    "#Buses",
+    "#Pasajes",
+    "#TemporadaDeViajes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Por ingresos de 2025, el top de las empresas de transporte en flota lo encabeza Copetran ($229.383 millones); Expreso Brasilia $182.752 millones",
+      "url": "https://www.larepublica.co/empresas/quien-es-quien-entre-las-empresas-que-prestan-servicio-de-transporte-en-flota-4496013"
+    },
+    {
+      "afirmacion": "Copetran (Cooperativa Santandereana de Transportadores Limitada): 3,4 millones de pasajeros en 2024; se creó el 22 de septiembre de 1942 con 22 socios",
+      "url": "https://www.vanguardia.com/economia/local/2025/07/04/empresas-de-transporte-terrestre-ganan-terreno-en-el-pais-asi-crece-demanda-de-pasajeros/"
+    },
+    {
+      "afirmacion": "Copetran es una cooperativa, la Cooperativa Santandereana de Transportadores, formada en septiembre de 1942 con 22 asociados, con sede en Bucaramanga",
+      "url": "https://www.portafolio.co/negocios/empresas/copetran-siete-decadas-ruedas-27718"
+    },
+    {
+      "afirmacion": "Expreso Brasilia: Bogotá-Cartagena $368.000 (2026); alzas que podrían superar el 25 % en algunos casos",
+      "url": "https://www.eltiempo.com/economia/sectores/suben-los-pasajes-de-buses-intermunicipales-en-2026-estos-son-los-nuevos-precios-tras-aumento-en-diesel-y-salario-minimo-3522310"
+    },
+    {
+      "afirmacion": "12,9 millones de pasajeros por carretera en diciembre de 2024; comprar antes de los incrementos propios de la temporada",
+      "url": "https://www.portafolio.co/negocios/industrias/asi-puede-comprar-pasajes-de-flotas-por-carretera-mas-baratos-para-viajar-durante-la-temporada-de-fin-de-ano-483430"
+    }
+  ],
+  "respuesta": [
+    "cooperativa",
+    "asociados"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Copetran, la empresa de buses que más factura en Colombia?",
+    "gancho": "[curious] En Colombia, un bus de Bogotá a Cartagena cuesta 368.000 pesos. ¿Sabes de quién es la empresa de buses que más factura?",
+    "pantalla": "$368.000 en [[bus]]"
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "id": "2026-12-18-jumbo-cencosud",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Jumbo]]?",
+    "dato": "Vendió sus 40 bombas",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Jumbo heredó de Carrefour unas 40 estaciones de gasolina al llegar a Colombia (compra de noviembre de 2012; eran cerca del 10 % de las ventas en 2013) y en 2025 vendió el negocio de 40 estaciones a Distracom; en el tercer trimestre de 2026 sus ingresos en Colombia cayeron 3,6 % en pesos, sobre todo por ese traspaso, pero su margen Ebitda ajustado pasó de 2,7 % a 5,5 %; Jumbo y Metro son de la chilena Cencosud, de la familia Paulmann",
+  "pregunta_principal": "¿Quién es el dueño de Jumbo?",
+  "logo": {
+    "busqueda": "Logo Jumbo Cencosud",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Jumbo tenía 40 bombas de gasolina en Colombia. Ya las vendió. ¿Sabes de quién es Jumbo?",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "fuel pump nozzle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 bombas"
+      ],
+      "titulo": "40 bombas, [[vendidas]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Le llegaron en 2012 con las tiendas de Carrefour.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bomba de gasolina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2012",
+        "Carrefour"
+      ],
+      "fecha": "2012",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Tiendas de Carrefour"
+            },
+            {
+              "icono": "dinero",
+              "texto": "40 estaciones de gasolina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Eran cerca del 10 % de sus ventas aquí.",
+      "imagenes": [
+        {
+          "busqueda": "Filling station refueling a car",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10 %",
+          "etiqueta": "de las ventas en 2013",
+          "progreso": 0.1
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2025 se las vendió a Distracom, distribuidora de combustibles.",
+      "imagenes": [
+        {
+          "busqueda": "Bomba de gasolina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "fuel pump nozzle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Filling station refueling a car",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Distracom"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40",
+          "etiqueta": "estaciones vendidas a Distracom",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Forbes, este tercer trimestre sus ingresos cayeron 3,6 %.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3,6 %"
+      ],
+      "segun": "según Forbes",
+      "fecha": "3T 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-3,6 %",
+          "etiqueta": "ingresos en Colombia, 3T 2026",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Pero su margen se duplicó: de 2,7 a 5,5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Jumbo Btá N",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se duplicó"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2,7 %",
+            "texto": "margen 3T 2025",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "5,5 %",
+            "texto": "margen 3T 2026",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Es de Cencosud, la chilena de la familia Paulmann, dueña también de Metro.",
+      "imagenes": [
+        {
+          "busqueda": "Santiago de Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Costanera Center",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Santiago Chile skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Cencosud",
+        "Paulmann"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "etiqueta": "Cencosud · Chile"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el dueño de Copetran.",
+      "imagenes": [
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Jumbo? Jumbo y Metro son de Cencosud, la multinacional chilena fundada por Horst Paulmann, que abrió el primer Jumbo en Santiago en 1976 (Bloomberg Línea, 11 mar. 2025). Llegó a Colombia al comprar la operación de Carrefour en noviembre de 2012 y con ella heredó 40 estaciones de gasolina, cerca del 10 % de sus ventas en el país en 2013, según Diario Financiero.\n\nEn julio de 2025 vendió su negocio de 40 estaciones en Colombia a Distracom, distribuidora de combustibles y lubricantes, según La República. En el tercer trimestre de 2026, sus ingresos en Colombia cayeron 3,6 % en pesos, sobre todo por ese traspaso, pero su margen Ebitda ajustado pasó de 2,7 % a 5,5 % y las ventas en tiendas comparables de Jumbo y Metro subieron 2,5 %, según Forbes Colombia.\n\nFuentes: Forbes Colombia (6 nov. 2026), La República (28 jul. 2025), Portafolio (8 ago. 2025), Diario Financiero (26 oct. 2013), Bloomberg Línea (11 mar. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Jumbo",
+    "#Cencosud",
+    "#Supermercados",
+    "#Gasolina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cencosud vendió su negocio de 40 estaciones de gasolina en Colombia a Distracom (julio de 2025); Distracom es distribuidora de combustibles y lubricantes",
+      "url": "https://www.larepublica.co/empresas/cencosud-vendio-su-negocio-de-estaciones-de-gasolina-en-colombia-a-distracom-4190545"
+    },
+    {
+      "afirmacion": "3T 2026 en Colombia: ingresos -3,6 % en pesos (supermercados -6,8 % sobre todo por el traspaso de estaciones), margen Ebitda ajustado de 2,7 % a 5,5 %, ventas comparables de Jumbo y Metro +2,5 %",
+      "url": "https://forbes.co/2026/11/06/negocios/cencosud-duplica-su-margen-en-colombia-pese-a-la-caida-de-ingresos/"
+    },
+    {
+      "afirmacion": "Cencosud vende su negocio de estaciones de servicio en Colombia (37 puntos), pendiente de aprobación de la SIC",
+      "url": "https://www.portafolio.co/negocios/empresas/en-colombia-cencosud-crecio-6-3-en-el-segundo-trimestre-637221"
+    },
+    {
+      "afirmacion": "Cencosud compró Carrefour Colombia en noviembre de 2012 y heredó 40 estaciones de gasolina, cerca del 10 % de sus ventas en Colombia",
+      "url": "https://www.df.cl/empresas/retail/ventas-de-jumbo-en-colombia-llegaran-a-us-2-000-millones-este-ano-y"
+    },
+    {
+      "afirmacion": "Horst Paulmann fundó Cencosud, abrió el primer Jumbo en 1976 en Santiago; sus hijos Heike y Manfred han estado en la dirección",
+      "url": "https://www.bloomberglinea.com/latinoamerica/chile/fallece-a-los-89-anos-horst-paulmann-fundador-de-cencosud-asi-edifico-su-emporio/"
+    }
+  ],
+  "respuesta": [
+    "Cencosud",
+    "Paulmann"
+  ],
+  "promesa": "Copetran",
+  "youtube": {
+    "titulo": "¿De quién es Jumbo? El supermercado vendió sus 40 bombas de gasolina en Colombia",
+    "gancho": "[curious] En Colombia, los supermercados Jumbo tenían 40 bombas de gasolina. Ya las vendieron. ¿Sabes de quién es Jumbo?",
+    "pantalla": "40 bombas, [[vendidas]]"
+  }
+}

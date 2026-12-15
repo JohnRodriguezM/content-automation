@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-17-coordinadora-obando",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Coordinadora]]?",
+    "dato": "Más de 1.300 vehículos propios",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Coordinadora Mercantil (paquetería): fundada el 10 de febrero de 1967 por Aníbal Obando, se presenta como la primera compañía de paqueteo del país; empresa familiar; flota propia de más de 1.300 vehículos, 155 nuevos y casi 12 sucursales para la Navidad de 2025, temporada que puede pesar 15 % del volumen (presidente Nicolás Obando); el papá de Sebastián Yatra, Aníbal Obando Agudelo, sigue vinculado a la empresa (Infobae)",
+  "pregunta_principal": "¿Quién es el dueño de Coordinadora?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Más de 1.300 vehículos propios, y diciembre es su mes fuerte. ¿De quién es Coordinadora?",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "parcel delivery boxes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.300"
+      ],
+      "titulo": "¿De quién es [[Coordinadora]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Para la Navidad pasada compró 155 vehículos nuevos.",
+      "imagenes": [
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "warehouse parcels",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "155"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "155",
+          "etiqueta": "vehículos nuevos para la Navidad de 2025",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y abrió casi 12 sucursales nuevas.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12 sucursales"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá · varias"
+            },
+            {
+              "lugar": "medellin",
+              "etiqueta": "Medellín"
+            },
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla"
+            },
+            {
+              "lugar": "bucaramanga",
+              "etiqueta": "Bucaramanga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Esa temporada puede pesar 15 % de su volumen.",
+      "imagenes": [
+        {
+          "busqueda": "Christmas shopping mall Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "parcel delivery boxes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "15 %",
+          "etiqueta": "del volumen puede ser la temporada",
+          "progreso": 0.15
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Nació en 1967: dice ser la primera de paqueteo del país.",
+      "imagenes": [
+        {
+          "busqueda": "Hohenems-Grass-automatically high bay warehouse-01ASD",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "warehouse parcels",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1967"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1967",
+          "etiqueta": "la primera de paqueteo, según ella",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La fundó Aníbal Obando. Y hoy la preside otro Obando: Nicolás.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Obando"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Empresa de los [[Obando]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y según Infobae, el papá de Sebastián Yatra sigue vinculado.",
+      "imagenes": [
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Sebastián Yatra"
+      ],
+      "segun": "según Infobae",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un Obando [[famoso]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tienes negocio? ¿Qué te duele más al enviar: el precio o las demoras?",
+      "imagenes": [
+        {
+          "busqueda": "Hohenems-Grass-automatically high bay warehouse-01ASD",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Coordinadora? Coordinadora Mercantil se creó el 10 de febrero de 1967 y la fundó Aníbal Obando; la empresa se presenta como la primera compañía de paqueteo en Colombia (sitio oficial de Coordinadora). En 2016 su presidenta, María Elena Obando, la describía como 'una empresa familiar' (La República, 23 jul. 2016).\n\nPara la Navidad de 2025, la empresa compró 155 vehículos nuevos, abrió casi 12 sucursales (varias en Bogotá y nuevas en Medellín, Barranquilla y Bucaramanga) y tiene una flota propia de más de 1.300 vehículos. Su presidente, Nicolás Obando, dijo que esa época del año 'puede pesar 15 %' del volumen (La República, 19 sep. 2025).\n\nSebastián Yatra (Sebastián Obando Giraldo) es hijo de Aníbal Obando Agudelo, quien, según Infobae, 'continúa vinculado a Coordinadora Mercantil' (Infobae, 12 may. 2025).\n\nFuentes: Coordinadora (sitio oficial), La República (23 jul. 2016 y 19 sep. 2025), Infobae (12 may. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Coordinadora",
+    "#Envios",
+    "#Navidad",
+    "#Emprendimiento"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Coordinadora Mercantil S.A. fue creada el 10 de febrero de 1967 por su fundador Aníbal Obando; 'la primera compañía de paqueteo en Colombia'",
+      "url": "https://coordinadora.com/nuestra-empresa/"
+    },
+    {
+      "afirmacion": "Nicolás Obando, presidente de Coordinadora: flota propia de más de 1.300 vehículos; compra de 155 vehículos nuevos para la Navidad; casi 12 sucursales nuevas; 'esa época del año puede pesar 15%' (19 sep. 2025)",
+      "url": "https://www.larepublica.co/empresas/nicolas-obando-presidente-de-coordinadora-hablo-sobre-las-sucursales-que-han-abierto-recientemente-4227236"
+    },
+    {
+      "afirmacion": "María Elena Obando, presidenta: 'Coordinadora es una empresa familiar' (23 jul. 2016)",
+      "url": "https://www.larepublica.co/empresas/tres-mujeres-estan-a-la-cabeza-del-mercado-de-los-envios-de-paquetes-2402861"
+    },
+    {
+      "afirmacion": "Sebastián Yatra es hijo de Aníbal Obando Agudelo; 'Aníbal continúa vinculado a Coordinadora Mercantil' (12 may. 2025)",
+      "url": "https://www.infobae.com/espana/2025/05/12/la-vida-personal-de-sebastian-yatra-migracion-familia-y-exito/"
+    }
+  ],
+  "respuesta": [
+    "Obando"
+  ]
+}

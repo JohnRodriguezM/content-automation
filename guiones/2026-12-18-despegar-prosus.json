@@ -1,0 +1,325 @@
+{
+  "id": "2026-12-18-despegar-prosus",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Despegar]]?",
+    "dato": "Ya no es argentina",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Despegar, la agencia de viajes en línea nacida en Argentina en 1999 y presente en 20 países de Latinoamérica, creció entre 30 y 40 % en Colombia en el primer semestre de 2026 (más de 450 empleados en el país); en diciembre de 2024 aceptó la oferta de Prosus (Países Bajos) de US$19,50 por acción, unos US$1.700 millones; la compra se cerró el 15 de mayo de 2025",
+  "pregunta_principal": "¿Quién es el dueño de Despegar?",
+  "logo": {
+    "busqueda": "Despegar.com logo.svg",
+    "fuente": "commons",
+    "modo": "relleno",
+    "filtro": "ninguno"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Despegar, la app de viajes, cambió de dueño. Y ya no es argentina. ¿Sabes de quién es?",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "airplane window",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cambió de dueño"
+      ],
+      "titulo": "Ya no es [[argentina]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en 1999 y hoy opera en 20 países de Latinoamérica.",
+      "imagenes": [
+        {
+          "busqueda": "Buenos Aires skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "193 - Buenos Aires - Puerto Madero - Janvier 2010",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "airplane window",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1999",
+        "20 países"
+      ],
+      "fecha": "1999",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "buenosaires",
+          "etiqueta": "Despegar · nació en 1999"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En Colombia, según Valora Analitik, creció hasta 40 % en el primer semestre.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Avianca Airbus A320",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 %"
+      ],
+      "segun": "según Valora Analitik",
+      "fecha": "1S 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30-40 %",
+          "etiqueta": "crecimiento en Colombia, 1S 2026",
+          "progreso": 0.4
+        },
+        {
+          "tipo": "dato",
+          "valor": "+450",
+          "etiqueta": "empleados en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En diciembre de 2024 aceptó venderse por 19,50 dólares por acción.",
+      "imagenes": [
+        {
+          "busqueda": "193 - Buenos Aires - Puerto Madero - Janvier 2010",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Buenos Aires skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "19,50 dólares"
+      ],
+      "fecha": "DIC. 2024",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$19,50",
+          "etiqueta": "por acción, en efectivo",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En total, unos 1.700 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Avianca Airbus A320",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.700 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$1.700M",
+          "etiqueta": "lo que valió Despegar",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La venta se cerró en mayo de 2025.",
+      "imagenes": [
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Avianca Airbus A320",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mayo de 2025"
+      ],
+      "fecha": "MAY. 2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Venta [[cerrada]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La compró Prosus, un gigante tecnológico de Países Bajos.",
+      "imagenes": [
+        {
+          "busqueda": "Amsterdam - Keizersgracht 244.JPG",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Prosus N.V. logo.jpeg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Amsterdam - Keizersgracht 177.JPG",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Prosus",
+        "Países Bajos"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "amsterdam",
+          "etiqueta": "Prosus · Países Bajos"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú reservas en Despegar o directo con la aerolínea?",
+      "imagenes": [
+        {
+          "busqueda": "airplane window",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Despegar? La agencia de viajes en línea nació en Argentina en 1999 (iProfesional, 23 dic. 2024) y opera en 20 países de Latinoamérica. El 23 de diciembre de 2024 aceptó la oferta de Prosus, grupo tecnológico de Países Bajos, de US$19,50 por acción en efectivo, unos US$1.700 millones y un 33 % más que el precio de cierre previo (Bloomberg; Forbes Argentina). La compra se cerró el 15 de mayo de 2025, con todas las aprobaciones, según Prosus.\n\nEn Colombia, Despegar creció entre 30 y 40 % en el primer semestre de 2026 frente al mismo periodo de 2025 y tiene más de 450 empleados en el país, según Valora Analitik (27 sep. 2026).\n\nFuentes: Bloomberg (23 dic. 2024), Forbes Argentina (dic. 2024), iProfesional (23 dic. 2024), Prosus y Business Wire (15 may. 2025), Valora Analitik (27 sep. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Despegar",
+    "#Prosus",
+    "#Viajes",
+    "#Turismo"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Prosus, inversionista tecnológico de Países Bajos, compra Despegar por unos US$1.700 millones; US$19,50 por acción, 33 % de prima",
+      "url": "https://www.bloomberg.com/news/articles/2024-12-23/prosus-to-buy-online-travel-agency-despegar-for-1-7-billion"
+    },
+    {
+      "afirmacion": "Prosus pagó US$1.700 millones por Despegar: US$19,50 por acción en efectivo; Despegar se fundó en Argentina hace 25 años",
+      "url": "https://www.forbesargentina.com/negocios/se-vendio-despegar-gigante-inversiones-prosus-pago-us-1700-millones-quedarse-unicornio-argentino-n64815/amp"
+    },
+    {
+      "afirmacion": "Despegar se fundó en Argentina en 1999; Prosus compra el 100 % a US$19,50 por acción (más de US$1.700 millones)",
+      "url": "https://www.iprofesional.com/management/419520-despegar-adquirida-por-el-fondo-inversor-de-tencent-platzi-y-payu"
+    },
+    {
+      "afirmacion": "Prosus completó la compra de Despegar el 15 de mayo de 2025 (Ámsterdam); Prosus está constituida en Países Bajos",
+      "url": "https://www.prosus.com/news-insights/2025/prosus-and-despegar-complete-acquisition"
+    },
+    {
+      "afirmacion": "Compra completada; Despegar opera en 20 países de Latinoamérica",
+      "url": "https://www.businesswire.com/news/home/20250515026178/en/Prosus-and-Despegar-Complete-Acquisition"
+    },
+    {
+      "afirmacion": "Despegar creció entre 30 y 40 % en Colombia en el primer semestre de 2026; más de 450 empleados en el país",
+      "url": "https://www.valoraanalitik.com/?p=614267"
+    }
+  ],
+  "respuesta": [
+    "Prosus",
+    "Países Bajos"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Despegar? La app de viajes ya no es argentina",
+    "gancho": "[curious] Despegar opera en 20 países de Latinoamérica. Pero ya no es argentina. ¿Sabes de quién es?",
+    "pantalla": "Ya no es [[argentina]]"
+  }
+}
