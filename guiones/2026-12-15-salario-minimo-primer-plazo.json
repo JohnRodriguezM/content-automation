@@ -1,0 +1,216 @@
+{
+  "id": "2026-12-15-salario-minimo-primer-plazo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Salario mínimo 2027: plazo [[hoy]]",
+    "dato": "8,86 % vs. 14,4 %",
+    "foto": "1.1",
+    "serie": "Cambia en 2027 · 1/4"
+  },
+  "tema": "Hoy 15 de diciembre de 2026 vence el primer plazo para concertar el salario mínimo de 2027: propuestas de 8,86 % (empresarios) y 14,4 % (centrales), y lo que sigue si no hay acuerdo",
+  "pregunta_principal": "¿Con qué cifra haces tus cuentas de 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Hoy vence el primer plazo del salario mínimo 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Mínimo 2027: [[hoy]]",
+      "orden": "ff",
+      "destacar": [
+        "primer plazo"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Los empresarios ofrecen 8,86 %. Las centrales obreras piden 14,4 %.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "8,86 %",
+        "14,4 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "8,86 %",
+            "texto": "empresarios",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "14,4 %",
+            "texto": "centrales",
+            "icono": "reloj"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sobre el básico de hoy, $1.750.905, quedaría entre 1,91 y 2 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,91",
+        "2 millones"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La diferencia: unos 97.000 pesos por trabajador al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "97.000 pesos"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero si hoy no hay acuerdo, el Gobierno todavía no puede decretar.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "todavía no"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Siguen las salvedades, una sesión el 18 y nuevas reuniones. El decreto puede llegar hasta el 30.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el 18",
+        "hasta el 30"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si ya armas el presupuesto de 2027, haz las cuentas con las dos cifras.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "las dos cifras"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Con cuál estás haciendo tus cuentas?",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Este 15 de diciembre de 2026 vence el primer plazo para que Gobierno, gremios y centrales obreras concierten el salario mínimo de 2027. El lunes 14 cerró sin acuerdo: los empresarios subieron su propuesta de 6,77 % a 8,86 % y las centrales bajaron de 16 % a 14,4 %, una diferencia de 5,54 puntos, cerca de $97.000 mensuales (El Tiempo, Infobae).\n\nSobre el básico vigente de $1.750.905, el mínimo de 2027 quedaría entre $1.906.035 y $2.003.035. Si hoy no hay acuerdo, el Gobierno no decreta de inmediato: vienen las salvedades por escrito, una sesión el 18 de diciembre y nuevas reuniones; el decreto tiene como fecha límite el 30 de diciembre (Infobae).\n\nFuentes: El Tiempo (15 dic. 2026), Infobae (14 y 15 dic. 2026).\n\n¿Con qué cifra estás haciendo tus cuentas de 2027?",
+  "hashtags": [
+    "#SalarioMinimo",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores",
+    "#Nomina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Propuestas al cierre del 14 de diciembre: empresarios 8,86 % (desde 6,77 %), centrales 14,4 % (desde 16 %); diferencia 5,54 puntos, unos $97.000 mensuales; hoy vence el primer plazo",
+      "url": "https://www.eltiempo.com/economia/sectores/discusion-del-salario-minimo-2027-en-colombia-ultimas-noticias-pronunciamientos-y-decisiones-en-el-ultimo-dia-del-primer-plazo-para-concertar-3609390"
+    },
+    {
+      "afirmacion": "Cronograma si no hay acuerdo: salvedades en 48 horas, sesión del 18 de diciembre, reanudación el 21 y decreto con fecha límite del 30 de diciembre; básico 2026 de $1.750.905",
+      "url": "https://www.infobae.com/colombia/2026/12/15/salario-minimo-de-2027-que-pasa-con-el-aumento-para-los-trabajadores-si-no-hay-acuerdo-con-los-empresarios-el-15-de-diciembre-fecha-del-primer-vencimiento/"
+    },
+    {
+      "afirmacion": "Empresarios pasaron de 6,77 % a 8,86 %; centrales de 16 % a 14,4 %",
+      "url": "https://www.infobae.com/colombia/2026/12/14/salario-minimo-de-2027-empresarios-subieron-su-propuesta-para-el-aumento-pero-los-trabajadores-no-aceptaron-y-no-hay-acuerdo-cuanto-ofrecieron/"
+    }
+  ]
+}
