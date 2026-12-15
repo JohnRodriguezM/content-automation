@@ -165,6 +165,7 @@ async function comentar({ red, post }, texto) {
     const j = await z("POST", `/inbox/comments/${post}`, { accountId: CUENTAS[red], message: texto });
     const cid = j.data?.commentId;
     if (red === "tiktok" && cid) {
+      await espera(15000); // recién publicado, TikTok a veces no deja fijarlo enseguida
       try { await z("POST", `/inbox/comments/${post}/${cid}/pin`, { accountId: CUENTAS.tiktok }); return `${cid} (fijado)`; }
       catch (e) { return `${cid} (sin fijar: ${e.message})`; }
     }
@@ -198,7 +199,9 @@ async function preguntasTikTok() {
       let cid = mia?.id;
       if (!cid) cid = (await z("POST", `/inbox/comments/${post}`, { accountId: CUENTAS.tiktok, message: texto, __clave: `pregunta-${post}` })).data?.commentId;
       if (!cid) { console.log(`✘ tiktok ${post}: no devolvió el id del comentario (${id})`); continue; }
-      await z("POST", `/inbox/comments/${post}/${cid}/pin`, { accountId: CUENTAS.tiktok });
+      if (!mia) await espera(15000); // recién publicado, TikTok a veces no deja fijarlo enseguida (15-dic: 400 Failed to pin)
+      try { await z("POST", `/inbox/comments/${post}/${cid}/pin`, { accountId: CUENTAS.tiktok }); }
+      catch (e) { console.log(`· tiktok ${post}: la pregunta quedó comentada pero sin fijar (${e.message.split(": ").pop()}); se reintenta en la próxima corrida`); continue; }
       console.log(`📌 tiktok ${post} ← pregunta de ${id}`);
       n++;
       await espera(8000);
