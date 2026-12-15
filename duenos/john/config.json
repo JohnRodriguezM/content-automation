@@ -1,0 +1,26 @@
+{
+  "nombre": "John",
+  "narrador": "john",
+  "categoria": "marcas-colombia",
+  "drive": { "carpeta": "JOHN", "carpetasViejas": [] },
+  "franjas": null,
+  "meta": {
+    "secreto": "META_TOKEN",
+    "pagina": "1410419578829120",
+    "instagram": "17841400545777008",
+    "estado": "publicar/estado-john.json",
+    "inicio": "2026-12-02T13:00:00-05:00"
+  },
+  "zernio": {
+    "secreto": "ZERNIO_API_KEY_JOHN",
+    "tiktok": "6b14a9272b679400eb148bc6",
+    "youtube": "6b14a9667892f7a2b48259aa",
+    "estado": "publicar/estado-tiktok.json",
+    "inicio": "2026-12-06"
+  },
+  "notas": {
+    "franjas": "null = las franjas de John siguen en publicar-meta.mjs (FRANJAS_JOHN, con fechas desde/hasta) y en el calendario del Radar",
+    "cuentas": "Página John - Marcas de Colombia, IG @johnjrodriguez09, TikTok @johnjrodriguez_, YouTube johnrodriguez1433",
+    "estado": "sus archivos de estado siguen en la raíz de publicar/ hasta la migración de John"
+  }
+}

@@ -20,6 +20,10 @@
  * (YouTube no tiene publicaciones de imágenes por API: ahí no van). Estado: posts.tiktok["carrusel:<id>"].
  * REDES: "tiktok,youtube" (por defecto) | "tiktok" | "youtube".   Estado: publicar/estado-tiktok.json. Nunca imprime la clave.
  *
+ * DUENO: "john" (por defecto) | "sebas". Cuentas, carpeta de Drive, estado y franjas de cada uno en duenos/<dueño>/config.json.
+ *   Sebas: solo sus cortos de las franjas (sin archivo de YouTube ni carruseles), estado en publicar/sebas/zernio.json;
+ *   si sus cuentas no están fijas, se buscan en su cuenta de Zernio (una de TikTok y una de YouTube).
+ *
  * Uso: node pipeline/publicar-tiktok.mjs
  */
 import { readFile, writeFile, mkdir, appendFile, rm } from "node:fs/promises";
@@ -27,21 +31,19 @@ import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
 import path from "node:path";
+import { D, DUENO, esDelDueno, carpetasDe } from "./duenos.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
-const CUENTAS = {
-  tiktok: process.env.ZERNIO_TIKTOK_ID || "6b14a9272b679400eb148bc6", // @johnjrodriguez_ (conectada el 5-dic-2026)
-  youtube: process.env.ZERNIO_YOUTUBE_ID || "6b14a9667892f7a2b48259aa", // canal johnrodriguez1433 (conectado el 5-dic-2026)
-};
+const CUENTAS = { tiktok: D.zernio.tiktok, youtube: D.zernio.youtube }; // las de John: conectadas el 5-dic-2026
 const SIGLA = { tiktok: "TT", youtube: "YT" };
 const MODO = process.env.MODO || "programado";
 const ITEM = (process.env.ITEM || "").trim().replace(/^corto:/, "");
-const REDES = (process.env.REDES || "tiktok,youtube").split(",").map((s) => s.trim()).filter((r) => CUENTAS[r]);
-const ESTADO = "publicar/estado-tiktok.json";
+let REDES = (process.env.REDES || "tiktok,youtube").split(",").map((s) => s.trim()).filter((r) => r in CUENTAS);
+const ESTADO = D.zernio.estado;
 const HISTORIAL = "temas/historial.json";
 const TMP = "tmp-zernio";
-const INICIO = "2026-12-06"; // antes de esta fecha John subía TikTok a mano y no había YouTube
+const INICIO = D.zernio.inicio; // John: antes del 6-dic subía TikTok a mano y no había YouTube
 const VENTANA = 2.5; // horas hacia adelante que se programan en cada corrida
 const TARDE = 3; // horas de atraso después de las cuales una franja ya no se publica sola
 const PORTADA_MS = 1200; // cuadro del video que TikTok usa de portada (el título ya está sobre la foto)
@@ -76,17 +78,17 @@ async function bajar(ruta) {
 async function preparar(id) {
   const fecha = id.slice(0, 10);
   let rutas = [];
-  for (const carpeta of [`JOHN/${fecha}`, fecha]) {
-    try { rutas = rclone("lsf", `drive:${carpeta}/`, "--files-only", "--include", `${id}-john*`).split("\n").filter(Boolean).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
+  for (const carpeta of carpetasDe(fecha)) {
+    try { rutas = rclone("lsf", `drive:${carpeta}/`, "--files-only", "--include", `${id}-${D.narrador}*`).split("\n").filter(Boolean).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
     if (rutas.some((x) => x.endsWith(".mp4"))) break;
   }
   if (!rutas.some((x) => x.endsWith(".mp4")))
-    rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-john*`, "--filter", "- **").split("\n").filter(Boolean);
+    rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-${D.narrador}*`, "--filter", "- **").split("\n").filter(Boolean);
   // La versión de YouTube (-yt.mp4, estrategia por red) solo la sube YouTube; las demás redes, la normal.
   const mp4 = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4"));
   const mp4Yt = rutas.find((x) => x.endsWith("-yt.mp4"));
   const txt = rutas.find((x) => x.endsWith(".descripcion.txt"));
-  if (!mp4 || !txt) throw new Error(`no está en Drive (${id}-john*.mp4 y .descripcion.txt)`);
+  if (!mp4 || !txt) throw new Error(`no está en Drive (${id}-${D.narrador}*.mp4 y .descripcion.txt)`);
   const desc = await readFile(await bajar(txt), "utf8");
   const m = desc.match(/===== TIKTOK[^\n]*=====\n([\s\S]*?)\n\(\d[\d.]* caracteres de [^\n]*\)/);
   if (!m) throw new Error(`${txt} no tiene la sección TIKTOK`);
@@ -182,7 +184,7 @@ async function cortosDeHoy(e, ahora) {
   if (hoy < INICIO) return [];
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
   return h
-    .filter((x) => x.narrador === "john" && x.categoria === "marcas-colombia" && x.id.startsWith(hoy) && /^\d\d:\d\d$/.test(x.franja || "") && x.publicado !== true)
+    .filter((x) => esDelDueno(x) && x.id.startsWith(hoy) && /^\d\d:\d\d$/.test(x.franja || "") && x.publicado !== true)
     .map((x) => ({ id: x.id, franja: x.franja, t: horaFranja(hoy, x.franja), cuando: `${hoy}T${x.franja}`, faltan: REDES.filter((r) => !hecho(e, r, x.id)) }))
     .filter((x) => x.faltan.length)
     .sort((a, b) => a.t - b.t);
@@ -190,12 +192,12 @@ async function cortosDeHoy(e, ahora) {
 
 // Las 7 franjas mínimas del día (John, 11-dic: mínimo 7 piezas por red). Si a una le faltan menos de VENTANA horas y no
 // tiene corto en el historial, se avisa una vez ("⚠ sin video"). (12:30 puede ser la noticia, y su corto pasa a 14:30.)
-const FRANJAS = ["07:30", "10:30", "12:30", "13:30", "16:30", "19:30", "21:00"];
+const FRANJAS = D.franjas || ["07:30", "10:30", "12:30", "13:30", "16:30", "19:30", "21:00"];
 async function avisarHuecos(e, ahora) {
   const hoy = fechaBogota(ahora);
   if (hoy < INICIO) return;
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
-  const deHoy = h.filter((x) => x.narrador === "john" && x.categoria === "marcas-colombia" && x.id.startsWith(hoy));
+  const deHoy = h.filter((x) => esDelDueno(x) && x.id.startsWith(hoy));
   e.avisos ||= {};
   for (const f of FRANJAS) {
     const horas = (horaFranja(hoy, f) - ahora) / 3600e3;
@@ -208,7 +210,7 @@ async function avisarHuecos(e, ahora) {
 }
 
 // ---------- carruseles de fotos (solo TikTok) ----------
-const CARRUSELES = [
+const CARRUSELES = DUENO !== "john" ? [] : [
   { hora: "12:00", corto: "07:30", desde: "2026-12-11" },
   { hora: "20:45", corto: "19:30", desde: "2026-12-11" },
 ];
@@ -217,15 +219,15 @@ const CARRUSELES = [
 async function prepararCarrusel(id) {
   const fecha = id.slice(0, 10);
   let rutas = [];
-  for (const carpeta of [`JOHN/${fecha}`, fecha]) {
-    try { rutas = rclone("lsf", `drive:${carpeta}/`, "--files-only", "--include", `${id}-john*`).split("\n").filter(Boolean).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
+  for (const carpeta of carpetasDe(fecha)) {
+    try { rutas = rclone("lsf", `drive:${carpeta}/`, "--files-only", "--include", `${id}-${D.narrador}*`).split("\n").filter(Boolean).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
     if (rutas.some((x) => /-carrusel-\d+\.jpg$/.test(x))) break;
   }
   if (!rutas.some((x) => /-carrusel-\d+\.jpg$/.test(x)))
-    rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-john*`, "--filter", "- **").split("\n").filter(Boolean);
+    rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-${D.narrador}*`, "--filter", "- **").split("\n").filter(Boolean);
   const laminas = rutas.filter((x) => /-carrusel-\d+\.jpg$/.test(x)).sort();
   const txt = rutas.find((x) => x.endsWith(".descripcion.txt") && !x.includes("sin-voz")) ?? rutas.find((x) => x.endsWith(".descripcion.txt"));
-  if (laminas.length < 2 || !txt) throw new Error(`no está el carrusel en Drive (${id}-john-carrusel-*.jpg: ${laminas.length}, texto: ${txt ? "sí" : "no"})`);
+  if (laminas.length < 2 || !txt) throw new Error(`no está el carrusel en Drive (${id}-${D.narrador}-carrusel-*.jpg: ${laminas.length}, texto: ${txt ? "sí" : "no"})`);
   const desc = await readFile(await bajar(txt), "utf8");
   const m = desc.match(/===== TIKTOK[^\n]*=====\n([\s\S]*?)\n\(\d[\d.]* caracteres de [^\n]*\)/);
   if (!m) throw new Error(`${txt} no tiene la sección TIKTOK`);
@@ -271,7 +273,7 @@ async function carruselesTikTok(e, ahora) {
     const horas = (horaFranja(hoy, c.hora) - ahora) / 3600e3;
     // Ventana de 4 h, como el archivo de YouTube: la corrida de las 17:47 ya deja programado el de las 20:45.
     if (horas > VENTANA_ARCHIVO || horas < -TARDE) continue;
-    const corto = h.find((x) => x.narrador === "john" && x.id.startsWith(hoy) && x.franja === c.corto && x.publicado !== true);
+    const corto = h.find((x) => x.narrador === D.narrador && x.id.startsWith(hoy) && x.franja === c.corto && x.publicado !== true);
     if (!corto) continue;
     const clave = `carrusel:${corto.id}`;
     if (hecho(e, "tiktok", clave)) continue;
@@ -334,7 +336,7 @@ async function prepararIg(it) {
 
 /** Programa en YouTube el siguiente del archivo para las 21:30 de hoy (uno por día). */
 async function archivoYouTube(e, ahora) {
-  if (!REDES.includes("youtube")) return;
+  if (!REDES.includes("youtube") || DUENO !== "john") return; // el archivo de YouTube es de John
   const hoy = fechaBogota(ahora);
   if (hoy < INICIO) return;
   const cuando = `${hoy}T${FRANJA_ARCHIVO}`;
@@ -364,8 +366,32 @@ async function archivoYouTube(e, ahora) {
   }
 }
 
+/**
+ * Si el dueño no tiene fijas sus cuentas (Sebas), se buscan en su cuenta de Zernio: tiene que haber una sola de cada red.
+ * Una red sin cuenta conectada se quita de REDES (se avisa). Los IDs no son secretos: se imprimen para fijarlos después.
+ */
+async function resolverCuentas() {
+  const faltan = REDES.filter((r) => !CUENTAS[r]);
+  if (!faltan.length) return;
+  const j = await z("GET", "/accounts");
+  const lista = j.accounts || j.data || Object.values(j).filter((x) => x && x.platform);
+  for (const red of faltan) {
+    const c = lista.filter((a) => a.platform === red && a.isActive !== false);
+    if (c.length === 1) {
+      CUENTAS[red] = c[0]._id || c[0].id;
+      log(`Cuenta de ${red} de ${D.nombre} en Zernio: ${c[0].username || c[0].displayName || ""} (${CUENTAS[red]})`);
+    } else {
+      log(`  ⚠ ${D.nombre} tiene ${c.length} cuentas de ${red} en Zernio (${c.map((a) => a.username).join(", ") || "ninguna"}): ${red} no se publica (fija ZERNIO_${red.toUpperCase()}_ID)`);
+      await resumen(`- ⚠ sin cuenta de ${red} en Zernio (${c.length} encontradas)`);
+    }
+  }
+  REDES = REDES.filter((r) => CUENTAS[r]);
+}
+
 async function main() {
-  if (!KEY) { log("Falta ZERNIO_API_KEY (secreto ZERNIO_API_KEY_JOHN): no se publica nada."); return; }
+  if (!KEY) { log(`Falta ZERNIO_API_KEY (secreto ${D.zernio.secreto}): no se publica nada.`); return; }
+  await resolverCuentas();
+  if (!REDES.length) { log("Ninguna red con cuenta: no se publica nada."); return; }
   const e = await leerEstado();
 
   if (MODO === "carrusel") {

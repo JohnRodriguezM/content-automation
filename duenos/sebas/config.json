@@ -1,0 +1,25 @@
+{
+  "nombre": "Sebas",
+  "narrador": "sebas",
+  "categoria": null,
+  "drive": { "carpeta": "SEBAS", "carpetasViejas": ["SEBASTIAN"] },
+  "franjas": ["07:30", "10:30", "12:30", "13:30", "16:30", "19:30", "21:00"],
+  "meta": {
+    "secreto": "META_TOKEN_SEBAS",
+    "pagina": "",
+    "instagram": "",
+    "estado": "publicar/sebas/meta.json",
+    "inicio": "2026-12-17"
+  },
+  "zernio": {
+    "secreto": "ZERNIO_API_KEY_SEBAS",
+    "tiktok": "",
+    "youtube": "",
+    "estado": "publicar/sebas/zernio.json",
+    "inicio": "2026-12-17"
+  },
+  "notas": {
+    "ids vacíos": "si pagina, instagram, tiktok o youtube están vacíos, el publicador los busca con el token y los imprime en el log; después se pueden copiar aquí",
+    "variables de GitHub": "INICIO_SEBAS (AAAA-MM-DD) cambia la fecha de inicio sin tocar este archivo; REDES_META_SEBAS (ig,fb por defecto) cambia las redes de Meta"
+  }
+}

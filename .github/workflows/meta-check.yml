@@ -2,20 +2,26 @@ name: Revisar conexión con Meta
 
 # Comprueba que el secreto META_TOKEN (token de usuario del sistema "publicador-john") ve la Página y la cuenta
 # de Instagram y tiene permiso de publicar. Nunca imprime tokens: solo nombres, IDs y permisos.
+# Con dueno=sebas revisa META_TOKEN_SEBAS (usuario del sistema "publicador-sebas", Página "Sebastián Barrero").
 on:
   workflow_dispatch:
+    inputs:
+      dueno:
+        description: "john | sebas"
+        required: false
+        default: "john"
 
 jobs:
   revisar:
     runs-on: ubuntu-latest
     env:
-      TOKEN: ${{ secrets.META_TOKEN }}
+      TOKEN: ${{ inputs.dueno == 'sebas' && secrets.META_TOKEN_SEBAS || secrets.META_TOKEN }}
       G: https://graph.facebook.com/v24.0
     steps:
       - name: Token y permisos
         run: |
           set -e
-          [ -n "$TOKEN" ] || { echo "Falta el secreto META_TOKEN"; exit 1; }
+          [ -n "$TOKEN" ] || { echo "Falta el secreto del token de Meta (${{ inputs.dueno || 'john' }})"; exit 1; }
           get() { curl -sS -G "$G/$1" --data-urlencode "access_token=$TOKEN" "${@:2}"; }
           echo "== Usuario del sistema"; get me --data-urlencode "fields=id,name" | jq -c '{id,name,error:.error.message}'
           echo "== Permisos concedidos"; get me/permissions | jq -r '(.data[]? | "\(.status) \(.permission)"), (.error.message // empty)'

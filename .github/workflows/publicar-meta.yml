@@ -5,6 +5,11 @@ name: Publicar en Instagram y Facebook
 # entre las 7 a. m. y las 10:30 p. m. de Bogotá;
 # si no hay nada vencido termina en segundos. El estado queda en publicar/estado-john.json.
 # Desde el 11-dic también 2 carruseles: 13:30 y 21:30 (el del corto de 07:30 y el de 19:30), en la misma corrida que el video.
+# Desde el 15-dic publica también para Sebas (Página "Sebastián Barrero" y @sebastianbarrero_, secreto META_TOKEN_SEBAS):
+# sus 7 franjas en duenos/sebas/config.json, estado en publicar/sebas/meta.json. Cada corrida programada (o disparada
+# sin modo) corre un job por dueño; los modos manuales son para un solo dueño (john, salvo que dueno diga sebas).
+# Redes de Sebas: Instagram y Facebook (variable REDES_META_SEBAS para cambiarlo, por ejemplo "ig"). Primer día de
+# Sebas: variable INICIO_SEBAS (AAAA-MM-DD, por defecto 2026-12-17).
 on:
   schedule:
     - cron: "3,33 0-3,12-23 * * *"
@@ -19,27 +24,39 @@ on:
         required: false
         default: ""
       redes:
-        description: "ig,fb | ig | fb"
+        description: "ig,fb | ig | fb (vacío = las del dueño)"
         required: false
-        default: "ig,fb"
-
-concurrency:
-  group: publicar-meta
-  cancel-in-progress: false
+        default: ""
+      dueno:
+        description: "todos (solo en programado) | john | sebas"
+        required: false
+        default: "todos"
 
 permissions:
   contents: write
 
 jobs:
   publicar:
+    strategy:
+      fail-fast: false
+      matrix:
+        dueno: ${{ fromJSON((inputs.dueno == 'sebas' && '["sebas"]') || ((inputs.dueno == 'john' || (inputs.modo != '' && inputs.modo != 'programado')) && '["john"]') || '["john","sebas"]') }}
+    # Un publicador a la vez por dueño (antes: grupo publicar-meta para todo el workflow, que era solo de John).
+    concurrency:
+      group: publicar-meta-${{ matrix.dueno }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
-      META_TOKEN: ${{ secrets.META_TOKEN }}
+      DUENO: ${{ matrix.dueno }}
+      META_TOKEN: ${{ matrix.dueno == 'sebas' && secrets.META_TOKEN_SEBAS || secrets.META_TOKEN }}
+      META_PAGE_ID: ${{ matrix.dueno == 'sebas' && vars.META_PAGE_ID_SEBAS || '' }}
+      META_IG_ID: ${{ matrix.dueno == 'sebas' && vars.META_IG_ID_SEBAS || '' }}
+      INICIO_SEBAS: ${{ vars.INICIO_SEBAS }}
       GH_TOKEN: ${{ github.token }}
       MODO: ${{ inputs.modo || 'programado' }}
       ITEM: ${{ inputs.item }}
-      REDES: ${{ inputs.redes || 'ig,fb' }}
+      REDES: ${{ inputs.redes || (matrix.dueno == 'sebas' && vars.REDES_META_SEBAS) || 'ig,fb' }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
@@ -65,8 +82,8 @@ jobs:
         if: always() && steps.decidir.outputs.hay == '1'
         run: |
           git diff --quiet -- publicar/ 2>/dev/null && [ -z "$(git status --porcelain publicar/)" ] && exit 0
-          git config user.name "publicador-john"
+          git config user.name "publicador-${{ matrix.dueno }}"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add publicar/
-          git commit -m "Estado de publicación en IG y FB"
+          git commit -m "Estado de publicación en IG y FB${{ matrix.dueno == 'sebas' && ' (Sebas)' || '' }}"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

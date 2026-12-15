@@ -139,7 +139,7 @@ jobs:
           fecha=${id:0:10}
           echo "Probando acceso a la carpeta de Drive..."
           rclone lsd drive: -vv 2>&1 | grep -viE "token|bearer" || { echo "::error::rclone no pudo leer la carpeta de Drive (token o DRIVE_FOLDER_ID)"; exit 1; }
-          if ls out/"$id"-john* >/dev/null 2>&1; then dueno=JOHN; elif ls out/"$id"-sebas* >/dev/null 2>&1; then dueno=SEBASTIAN; else dueno="Sin dueño"; fi
+          if ls out/"$id"-john* >/dev/null 2>&1; then dueno=JOHN; elif ls out/"$id"-sebas* >/dev/null 2>&1; then dueno=SEBAS; else dueno="Sin dueño"; fi
           echo "Carpeta: $dueno/$fecha"
           rclone copy out/ "drive:$dueno/$fecha/" --include "$id-*.mp4" --include "$id-*.descripcion.txt" --include "$id-*.apertura.json" --include "$id-*portada.jpg" --include "$id-*-carrusel-*.jpg" -v
 

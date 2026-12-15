@@ -1,6 +1,6 @@
 name: Ordenar Drive
 
-# Ordena la carpeta raíz de Drive por dueño (JOHN/, SEBASTIAN/, Sin dueño/) y fecha, sin pasar nombres por el log público:
+# Ordena la carpeta raíz de Drive por dueño (JOHN/, SEBAS/, Sin dueño/) y fecha, sin pasar nombres por el log público:
 #   paso=inventario → lista todo (menos las carpetas de insumos y de clientes) en _organizar/inventario.tsv
 #   paso=limpiar    → manda a la papelera las carpetas vacías listadas en _organizar/vacias.txt (rmdir falla si no está vacía)
 #   paso=aplicar    → lee el plan (líneas "origen<TAB>destino") de Drive y mueve del lado del servidor;

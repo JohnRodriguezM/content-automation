@@ -24,6 +24,9 @@
  * ITEM: "corto:<id>" | "archivo:<NNN>" | vacío = siguiente del archivo.   REDES: "ig,fb" (por defecto) | "ig" | "fb"
  * Carruseles programados (desde el 11-dic): FRANJAS_CARRUSEL, con el carrusel del corto de John de esa franja.
  *
+ * DUENO: "john" (por defecto) | "sebas". Cuentas, carpeta de Drive, estado y franjas de cada uno en duenos/<dueño>/config.json.
+ *   Sebas: sus 7 franjas (solo sus cortos: sin archivo ni carruseles) y su estado en publicar/sebas/meta.json.
+ *
  * Uso: node pipeline/publicar-meta.mjs decidir   → escribe hay=1 en GITHUB_OUTPUT si hay algo vencido
  *      node pipeline/publicar-meta.mjs publicar
  * Nunca imprime tokens.
@@ -32,24 +35,25 @@ import { readFile, writeFile, mkdir, appendFile, rm, readdir } from "node:fs/pro
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
+import { D, DUENO, carpetasDe } from "./duenos.mjs";
 
 const V = "v24.0";
 const G = `https://graph.facebook.com/${V}`;
 const GV = `https://graph-video.facebook.com/${V}`;
-const PAGE_ID = "1410419578829120";
-const IG_ID = "17841400545777008";
+let PAGE_ID = D.meta.pagina;
+let IG_ID = D.meta.ig;
 const TOKEN = process.env.META_TOKEN || "";
 const MODO = process.env.MODO || "programado";
 const ITEM = (process.env.ITEM || "").trim();
 const REDES = (process.env.REDES || "ig,fb").split(",").map((s) => s.trim()).filter(Boolean);
-const ESTADO = "publicar/estado-john.json";
+const ESTADO = D.meta.estado;
 const HISTORIAL = "temas/historial.json";
-const ARCHIVO = "ig-john/1-marcas-colombia";
+const ARCHIVO = DUENO === "john" ? "ig-john/1-marcas-colombia" : null; // solo John tiene archivo
 const TMP = "tmp-publicar";
-const INICIO = new Date("2026-12-02T13:00:00-05:00"); // las franjas anteriores no se publican
+const INICIO = new Date(D.meta.inicio); // las franjas anteriores no se publican
 const MAX_INTENTOS = 3;
 const ATRASO_MAX = 40; // minutos: una franja con más atraso que esto se publica en la misma corrida (ponerse al día)
-const FRANJAS = [
+const FRANJAS_JOHN = [
   { hora: "07:30", corto: "07:30", hasta: "2026-12-12" },
   // Experimento IG1 (estrategia por red, 11-dic): desde el 13-dic la franja de 07:30 de Instagram y Facebook sale del
   // archivo (tercera franja de archivo); el corto de 07:30 sigue en TikTok y YouTube. Se decide el 19-dic.
@@ -76,10 +80,13 @@ const FRANJAS = [
   // TikTok y YouTube: así cada franja de aquí tiene su corrida y el publicador no se atrasa.
 ];
 
+// Sebas: cada franja publica su corto de esa misma hora; si ese día no hay, la franja se salta (no tiene archivo).
+const FRANJAS = D.franjas ? D.franjas.map((h) => ({ hora: h, corto: h, soloCorto: true })) : FRANJAS_JOHN;
+
 // Carruseles (11-dic, pedido de John: 7 videos + 2 carruseles al día): el del corto de esa franja de TikTok, unas horas
 // después de su reel. Las horas coinciden con corridas que ya existen (la tarea programada dispara este publicador a
 // las :31): el carrusel sale en la misma corrida, después del video de esa franja. En TikTok van a las 12:00 y 20:45.
-const FRANJAS_CARRUSEL = [
+const FRANJAS_CARRUSEL = DUENO !== "john" ? [] : [
   // IG2 (estrategia.md, desde el 20-dic): si ese día hay una lista en listas/<fecha>-lista-*.json, el carrusel de las
   // 13:30 es la lista (carrusel guardable); si no hay, el del corto de las 07:30 como siempre.
   { hora: "13:30", corto: "07:30", desde: "2026-12-11", listaDesde: "2026-12-20" },
@@ -159,6 +166,7 @@ const EXTRA = ["2026-12-06-pony-malta-espana", "2026-12-06-presto-nutresa", "202
 let _archivo = null;
 /** Claves del archivo en orden ("archivo:NNN" de ig-john y "corto:<id>" de EXTRA). */
 function listaArchivo() {
+  if (!ARCHIVO) return [];
   if (!_archivo) {
     // 5-dic: primero los documentales (en Instagram sacan ~5 veces más vistas que los cortos); los de formatos viejos
     // (mixto, tablero: 008-017) quedan al final del archivo.
@@ -180,7 +188,7 @@ function siguienteArchivo(e) {
 /** El corto de John para esa fecha y franja (según temas/historial.json), si existe y no es de los largos ya publicados. */
 async function cortoDe(fecha, franja) {
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
-  const v = h.find((x) => x.narrador === "john" && x.id.startsWith(fecha) && x.franja === franja && x.publicado !== true);
+  const v = h.find((x) => x.narrador === D.narrador && x.id.startsWith(fecha) && x.franja === franja && x.publicado !== true);
   return v ? `corto:${v.id}` : null;
 }
 
@@ -191,20 +199,20 @@ async function preparar(item) {
   if (tipo === "corto") {
     // Normalmente está en JOHN/<fecha>/ (antes, en <fecha>/); si se movió, se busca en todo Drive menos ig-john.
     let rutas = [];
-    for (const carpeta of [`JOHN/${ref.slice(0, 10)}`, ref.slice(0, 10)]) {
-      try { rutas = lsf(`${carpeta}/`, `${ref}-john*`, `${ref}-portada.jpg`).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
+    for (const carpeta of carpetasDe(ref.slice(0, 10))) {
+      try { rutas = lsf(`${carpeta}/`, `${ref}-${D.narrador}*`, `${ref}-portada.jpg`).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
       if (rutas.some((x) => x.endsWith(".mp4"))) break;
     }
     if (!rutas.some((x) => x.endsWith(".mp4"))) {
-      rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${ref}-john*`, "--filter", `+ ${ref}-portada.jpg`, "--filter", "- **")
+      rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${ref}-${D.narrador}*`, "--filter", `+ ${ref}-portada.jpg`, "--filter", "- **")
         .split("\n").filter(Boolean);
     }
     const n = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4"));
     const d = rutas.find((x) => x.endsWith(".descripcion.txt") && path.dirname(x) === path.dirname(n || ""));
-    if (!n || !d) throw new Error(`no está en Drive (${ref}-john*)`);
+    if (!n || !d) throw new Error(`no está en Drive (${ref}-${D.narrador}*)`);
     dir = path.dirname(n);
     mp4 = await bajar(dir, path.basename(n));
-    const p = rutas.find((x) => x.endsWith(`${ref}-john-portada.jpg`)) ?? rutas.find((x) => x.endsWith(`${ref}-portada.jpg`));
+    const p = rutas.find((x) => x.endsWith(`${ref}-${D.narrador}-portada.jpg`)) ?? rutas.find((x) => x.endsWith(`${ref}-portada.jpg`));
     if (p) portada = await bajar(path.dirname(p), path.basename(p));
     const txt = await readFile(await bajar(dir, path.basename(d)), "utf8");
     const m = txt.match(/===== INSTAGRAM[^\n]*=====\n([\s\S]*?)\n=====/);
@@ -212,6 +220,7 @@ async function preparar(item) {
     // Quita la línea de control "(685 caracteres de 2.200 · …)" que va debajo del texto.
     caption = m[1].replace(/\n\(\d[\d.]* caracteres de [^\n]*\)\s*$/, "").trim();
   } else {
+    if (!ARCHIVO) throw new Error(`${DUENO} no tiene archivo`);
     dir = ARCHIVO;
     const nombres = lsf(`${dir}/`, `${ref}-*`);
     const n = nombres.find((x) => x.endsWith(".mp4"));
@@ -281,6 +290,21 @@ async function multipart(url, campos, archivo, campoArchivo, tipo) {
   const j = await res.json().catch(() => ({}));
   if (!res.ok || j.error) throw new Error(`${url.replace(/\?.*/, "").split("/").slice(-2).join("/")}: ${j.error?.message || res.status}`);
   return j;
+}
+
+/**
+ * Si el dueño no tiene fijos los IDs de su Página y su Instagram (Sebas), se buscan con el token: la Página que ve el
+ * usuario del sistema y que tiene una cuenta de Instagram vinculada. Si hay más de una, hay que fijarlos (META_PAGE_ID y
+ * META_IG_ID). Los IDs no son secretos: se imprimen para fijarlos después en duenos/<dueño>/config.json.
+ */
+async function resolverCuentas() {
+  if (PAGE_ID && IG_ID) return;
+  const r = await api("GET", "me/accounts", { fields: "id,name,instagram_business_account{id,username}" });
+  const con = (r.data || []).filter((p) => p.instagram_business_account?.id && (!PAGE_ID || p.id === PAGE_ID));
+  if (con.length !== 1) throw new Error(`no pude elegir la Página: el token ve ${con.length} con Instagram (${con.map((p) => p.name).join(", ") || "ninguna"}); fija META_PAGE_ID y META_IG_ID`);
+  PAGE_ID = con[0].id;
+  IG_ID = con[0].instagram_business_account.id;
+  log(`Cuentas de ${D.nombre}: Página "${con[0].name}" (${PAGE_ID}) · IG @${con[0].instagram_business_account.username} (${IG_ID})`);
 }
 
 let _pageToken = null;
@@ -376,7 +400,7 @@ async function reelFB(v, pt, ensayo) {
  */
 const CANAL_WHATSAPP = "https://whatsapp.com/channel/0029Vb9euuD7oQhZ81wa3J0y";
 function conCanal(caption, red) {
-  if (process.env.CANAL_WHATSAPP === "0") return caption;
+  if (process.env.CANAL_WHATSAPP === "0" || DUENO !== "john") return caption; // el canal es de John
   const linea = red === "fb" ? `📲 Cada día un dueño nuevo en mi canal de WhatsApp: ${CANAL_WHATSAPP}` : "📲 Cada día un dueño nuevo en mi canal de WhatsApp (enlace en el perfil).";
   let t = caption;
   if (red === "fb") t = t.replace(/📲[^\n]*WhatsApp[^\n]*/g, "").replace(/\n{3,}/g, "\n\n");
@@ -418,17 +442,17 @@ async function publicarEn(reg, v, ensayo) {
 /** Baja las láminas y el texto de Instagram del carrusel de un guion (de JOHN/<fecha>/ o de donde esté en Drive). */
 async function prepararCarrusel(id) {
   let rutas = [];
-  for (const carpeta of [`JOHN/${id.slice(0, 10)}`, id.slice(0, 10)]) {
-    try { rutas = lsf(`${carpeta}/`, `${id}-john-carrusel-*.jpg`, `${id}-john*.descripcion.txt`).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
+  for (const carpeta of carpetasDe(id.slice(0, 10))) {
+    try { rutas = lsf(`${carpeta}/`, `${id}-${D.narrador}-carrusel-*.jpg`, `${id}-${D.narrador}*.descripcion.txt`).map((n) => `${carpeta}/${n}`); } catch { rutas = []; }
     if (rutas.some((x) => /-carrusel-\d+\.jpg$/.test(x))) break;
   }
   if (!rutas.some((x) => /-carrusel-\d+\.jpg$/.test(x))) {
-    rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-john-carrusel-*.jpg`, "--filter", `+ ${id}-john*.descripcion.txt`, "--filter", "- **")
+    rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-${D.narrador}-carrusel-*.jpg`, "--filter", `+ ${id}-${D.narrador}*.descripcion.txt`, "--filter", "- **")
       .split("\n").filter(Boolean);
   }
   const laminas = rutas.filter((x) => /-carrusel-\d+\.jpg$/.test(x)).sort();
   const d = rutas.find((x) => x.endsWith(".descripcion.txt") && !x.includes("sin-voz")) ?? rutas.find((x) => x.endsWith(".descripcion.txt"));
-  if (laminas.length < 2 || !d) throw new Error(`no está el carrusel en Drive (${id}-john-carrusel-*.jpg: ${laminas.length}, texto: ${d ? "sí" : "no"})`);
+  if (laminas.length < 2 || !d) throw new Error(`no está el carrusel en Drive (${id}-${D.narrador}-carrusel-*.jpg: ${laminas.length}, texto: ${d ? "sí" : "no"})`);
   if (laminas.length > 10) laminas.length = 10; // tope de Instagram
   const archivos = [];
   for (const l of laminas) archivos.push(await bajar(path.dirname(l), path.basename(l)));
@@ -549,7 +573,8 @@ async function decidir() {
 }
 
 async function publicar() {
-  if (!TOKEN) throw new Error("Falta META_TOKEN");
+  if (!TOKEN) throw new Error(`Falta el token de Meta (secreto ${D.meta.secreto})`);
+  await resolverCuentas();
   const e = await leerEstado();
 
   if (MODO === "portada") {
