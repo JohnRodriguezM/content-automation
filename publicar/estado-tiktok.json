@@ -605,8 +605,8 @@
         "postId": "6b2073132f6089ce85e12140",
         "franja": "carrusel 20:45",
         "cuando": "2026-12-14T20:45",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7719340991924145426",
         "en": "2026-12-14T22:50:47.497Z"
       },
       "2026-12-14-bancolombia-contra-davivienda": {
@@ -621,24 +621,24 @@
         "postId": "6b20734a2f6089ce85e1220d",
         "franja": "20:15",
         "cuando": "2026-12-14T20:15",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7719333288506150164",
         "en": "2026-12-14T22:50:47.497Z"
       },
       "2026-12-14-ron-viejo-de-caldas": {
         "postId": "6b208d16122a975ba0c01beb",
         "franja": "21:00",
         "cuando": "2026-12-14T21:00",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7719345226963291393",
         "en": "2026-12-15T00:42:29.432Z"
       },
       "2026-12-14-respuesta-arturo-calle-tiendas-solas-parte-2": {
         "postId": "6b208d43e8997628c821baa2",
         "franja": "21:45",
         "cuando": "2026-12-14T21:45",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7719356402430496052",
         "en": "2026-12-15T00:42:29.432Z"
       }
     },
@@ -1248,16 +1248,17 @@
         "postId": "6b2072d2f0adbd52a615e359",
         "franja": "archivo 2026-12-14",
         "cuando": "2026-12-14T21:30",
-        "estado": "scheduled",
+        "estado": "failed",
         "url": "",
-        "en": "2026-12-14T22:50:47.497Z"
+        "en": "2026-12-14T22:50:47.497Z",
+        "error": "YouTube upload session initialization failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
       },
       "2026-12-14-yupi-gilinski": {
         "postId": "6b20734dc101cffbdea7fc45",
         "franja": "20:15",
         "cuando": "2026-12-14T20:15",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=QUwsSdZPlpA",
         "en": "2026-12-14T22:50:47.497Z"
       },
       "2026-12-14-bancolombia-contra-davivienda": {
@@ -1272,17 +1273,18 @@
         "postId": "6b208d19c40143cd5d2af4f0",
         "franja": "21:00",
         "cuando": "2026-12-14T21:00",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=gskOgm54k68",
         "en": "2026-12-15T00:42:29.432Z"
       },
       "2026-12-14-respuesta-arturo-calle-tiendas-solas-parte-2": {
         "postId": "6b208d455db957fd8ab77170",
         "franja": "21:45",
         "cuando": "2026-12-14T21:45",
-        "estado": "scheduled",
+        "estado": "failed",
         "url": "",
-        "en": "2026-12-15T00:42:29.432Z"
+        "en": "2026-12-15T00:42:29.432Z",
+        "error": "YouTube upload session initialization failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
       }
     }
   },
