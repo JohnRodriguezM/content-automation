@@ -1,0 +1,232 @@
+{
+  "id": "2026-12-16-bancolombia-contra-davivienda-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué otro negocio tiene el dueño de [[Davivienda]]?",
+    "dato": "Entregó 18.000 en un año",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "El Grupo Bolívar (familia Cortés), dueño de Davivienda, también es dueño de Constructora Bolívar: en 2025 entregó cerca de 18.000 viviendas por unos $3,5 billones y vendió unas 23.000; su presidente dice que tal vez es la mayor entrega de una constructora en la historia de Colombia; 65 % de su portafolio es VIS; en el primer semestre de 2026 vendió cerca de 6.000",
+  "pregunta_principal": "¿Qué otro negocio tiene el dueño de Davivienda?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya viste a Bancolombia contra Davivienda. Pero el dueño de Davivienda tiene otro negocio gigante. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá Cund - Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otro negocio"
+      ],
+      "titulo": "Otro negocio [[gigante]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Davivienda es del Grupo Bolívar, de la familia Cortés.",
+      "imagenes": [
+        {
+          "busqueda": "Davivienda Cúcuta my 2021",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Grupo Bolívar"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Grupo [[Bolívar]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en 1972 para ahorrar y comprar vivienda.",
+      "imagenes": [
+        {
+          "busqueda": "Cajero Davivienda Comuneros",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1972"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1972",
+          "etiqueta": "nace Davivienda, para ahorrar y comprar vivienda",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero el grupo no solo presta para vivienda. También la construye.",
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Casa de ladrillo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "cement mixer truck",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "construye"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Presta para vivienda"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Y la construye"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2025 entregó cerca de 18.000 viviendas, por unos 3,5 billones.",
+      "imagenes": [
+        {
+          "busqueda": "Torres del Parque Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18.000"
+      ],
+      "segun": "según Bloomberg Línea",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "18.000",
+          "etiqueta": "viviendas entregadas en 2025 (~$3,5 billones)",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Es Constructora Bolívar. Su presidente dice que quizá es récord en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Constructora Bolívar"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es [[Constructora Bolívar]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y el 65 % es vivienda de interés social.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "65 %"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "65 %",
+          "etiqueta": "de su portafolio es vivienda de interés social",
+          "progreso": 0.65
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien está ahorrando para su casa.",
+      "imagenes": [
+        {
+          "busqueda": "Torre Central Davivienda, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Davivienda y qué más tiene? Davivienda es del Grupo Bolívar, de la familia Cortés, que fundó Seguros Bolívar en 1939; el banco nació en 1972 para ahorrar y comprar vivienda (Portafolio, 2026).\n\nEl mismo grupo es dueño de Constructora Bolívar. En 2025 entregó cerca de 18.000 viviendas, por unos $3,5 billones, y vendió cerca de 23.000 unidades por unos $3 billones; su presidente, Perdomo, dijo que es \"tal vez el número de viviendas más alto que una compañía constructora en Colombia ha entregado en toda la historia\" (Bloomberg Línea, 14 oct. 2026).\n\nEl 65 % de su portafolio es vivienda de interés social. En el primer semestre de 2026 vendió cerca de 6.000 viviendas y espera ingresos sostenidos de unos $3 billones (Portafolio, 26 oct. 2026).\n\nFuentes: Bloomberg Línea (14 oct. 2026), Portafolio (26 oct. 2026 y 2026).",
+  "hashtags": [
+    "#Davivienda",
+    "#ConstructoraBolivar",
+    "#GrupoBolivar",
+    "#ViviendaColombia",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Davivienda y Grupo Bolívar son de la familia Cortés; Seguros Bolívar 1939; Davivienda nació en 1972 para ahorrar y comprar vivienda",
+      "url": "https://www.portafolio.co/economia/gobierno/quienes-son-los-cortes-duenos-de-grupo-bolivar-y-davivienda-que-donaron-110-000-millones-tras-el-terremoto-500860"
+    },
+    {
+      "afirmacion": "Constructora Bolívar (Grupo Bolívar) entregó cerca de 18.000 viviendas en 2025 por unos COP 3,5 billones; vendió cerca de 23.000 por unos 3 billones; su presidente: 'tal vez el número de viviendas más alto que una compañía constructora en Colombia ha entregado en toda la historia'; 65 % VIS",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/tasas-de-interes-altas-disparan-los-desistimientos-en-la-compra-de-vivienda-presidente-de-constructora-bolivar/"
+    },
+    {
+      "afirmacion": "Constructora Bolívar: cerca de 6.000 viviendas vendidas en el primer semestre de 2026, 18.000 entregadas en 2025, cerca de 65 % VIS, ingresos de unos $3 billones",
+      "url": "https://www.portafolio.co/negocios/empresas/constructora-bolivar-vendio-6-000-viviendas-en-el-primer-semestre-y-sostiene-su-meta-de-3-billones-para-este-ano-505125"
+    }
+  ],
+  "respuesta": [
+    "Constructora Bolívar"
+  ],
+  "youtube": {
+    "titulo": "El dueño de un gran banco de Colombia tiene otro negocio gigante, y no es un banco",
+    "gancho": "[curious] En Colombia, la familia dueña del banco Davivienda tiene otro negocio gigante. Y no es un banco. ¿Cuál?",
+    "pantalla": "Otro negocio [[gigante]]"
+  }
+}
