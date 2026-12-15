@@ -1,0 +1,188 @@
+{
+  "id": "2026-12-17-nomina-electronica-enero",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Nómina de dic.: [[10 días]]",
+    "dato": "Se transmite en enero",
+    "foto": "1.1",
+    "serie": "DIAN en enero · 2/7"
+  },
+  "tema": "La nómina electrónica de diciembre de 2026 se transmite a la DIAN dentro de los diez primeros días de enero (Resolución 13 de 2021); si no, los costos pueden no aceptarse en renta",
+  "pregunta_principal": "¿Ya transmitiste tu nómina electrónica?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Pagaste la nómina de diciembre. Falta contárselo a la DIAN.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "DIAN"
+      ],
+      "titulo": "Nómina: [[10 días]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llama documento soporte de nómina electrónica.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "nómina electrónica"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo exige la Resolución 13 de 2021 a quien paga salarios y los deduce en renta.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Resolución 13"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Resolución 13 de 2021"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Pagos a empleados"
+            },
+            {
+              "icono": "reloj",
+              "texto": "10 primeros días"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Se transmite dentro de los diez primeros días del mes siguiente al pago.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "diez primeros días"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] O sea: la de diciembre, en los primeros diez días de enero.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "enero"
+      ],
+      "fecha": "ENE. 2027",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10",
+          "etiqueta": "días de enero para transmitir",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Ámbito Jurídico, si no la transmites a tiempo, te pueden rechazar esos costos en renta.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "rechazar"
+      ],
+      "segun": "según Ámbito Jurídico"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Anótalo hoy. Y pide a quien lleva tu nómina la constancia de envío.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "constancia"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Quién transmite la nómina en tu negocio?",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El documento soporte de nómina electrónica debe transmitirse a la DIAN dentro de los diez primeros días del mes siguiente al pago, según el artículo 8 de la Resolución 000013 de 2021. La obligación aplica a contribuyentes de renta que hacen pagos laborales y necesitan soportar esos costos y deducciones. La nómina de diciembre de 2026, entonces, se transmite en los primeros diez días de enero de 2027.\n\nSegún Ámbito Jurídico, no hay una sanción específica por transmitir tarde, pero la DIAN puede rechazar esos costos y deducciones en la declaración de renta; si se corrige antes de declarar y se prueban los pagos, podrían aceptarse. Revísalo con tu contador.\n\nFuentes: DIAN (Resolución 000013 de 2021), Ámbito Jurídico (21 abr. 2026).",
+  "hashtags": [
+    "#NominaElectronica",
+    "#DIAN",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Empleadores"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 8: transmisión dentro de los diez primeros días del mes siguiente al pago; obligados: contribuyentes de renta con pagos laborales que soportan costos y deducciones",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0013_2021.htm"
+    },
+    {
+      "afirmacion": "Transmisión tardía: sin sanción específica, pero puede llevar al rechazo de costos y deducciones; corrección antes de declarar",
+      "url": "https://www.ambitojuridico.com/noticias/tributario/costos-y-gastos-requieren-transmision-oportuna-de-nomina-electronica-para-ser"
+    }
+  ]
+}

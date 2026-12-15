@@ -1,0 +1,200 @@
+{
+  "id": "2026-12-17-dian-reclasifica-iva",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "La DIAN te puede [[pasar a IVA]]",
+    "dato": "Art. 508-1, sin recurso",
+    "foto": "1.1",
+    "serie": "DIAN en enero · 4/7"
+  },
+  "tema": "La DIAN puede reclasificar de oficio a un no responsable de IVA como responsable (art. 508-1 ET) cuando tiene información objetiva de ventas de 3.500 UVT o más: cambio formal de local, facturación fraccionada o reportes de factura electrónica",
+  "pregunta_principal": "¿Sabías que la DIAN puede pasarte a responsable de IVA?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La DIAN puede volverte responsable de IVA sin que lo pidas.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin que lo pidas"
+      ],
+      "titulo": "IVA [[de oficio]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo permite el artículo 508-1 del Estatuto Tributario.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "508-1"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Aplica cuando la DIAN tiene información objetiva de ventas de 3.500 UVT o más.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3.500 UVT"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Un caso: cambias el local en el papel, pero sigue el mismo negocio.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el mismo negocio"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Mismo negocio, otro papel"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Facturación partida"
+            },
+            {
+              "icono": "celular",
+              "texto": "Factura electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Otro: varias personas facturan desde el mismo local y entre todas pasan el tope.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mismo local"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y otro: tus clientes reportan, con factura electrónica, compras por encima del tope.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "factura electrónica"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Te notifican, cobras IVA desde el bimestre siguiente y no hay recurso.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no hay recurso"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Contra la decisión: [[sin recurso]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Partir la facturación no esconde las ventas. La factura electrónica las suma.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "las suma"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conocías esta regla?",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 508-1 del Estatuto Tributario permite a la DIAN reclasificar de oficio a un no responsable de IVA como responsable cuando tiene información objetiva. La norma da tres ejemplos con ventas o facturación de 3.500 UVT o más: cambiar formalmente de establecimiento de comercio mientras sigue el mismo negocio; fraccionar la facturación entre personas que ocupan el mismo local; o que los compradores reporten, mediante factura electrónica, operaciones por encima de ese tope.\n\nLa decisión se notifica con la información en que se basa, el contribuyente entra al nuevo régimen desde el bimestre siguiente y contra ella no procede recurso (DIAN, Concepto 017279 de 2025; Actualícese). Cada caso conviene revisarlo con el contador.\n\nFuentes: DIAN (Concepto 017279, dic. 2025), Actualícese (Estatuto Tributario comentado).",
+  "hashtags": [
+    "#IVA",
+    "#DIAN",
+    "#FacturaElectronica",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 508-1 ET: reclasificación de oficio con información objetiva; tres ejemplos con 3.500 UVT; desde el bimestre siguiente; no procede recurso",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_17279_2025.htm"
+    },
+    {
+      "afirmacion": "Texto del art. 508-1 y sus tres causales, incluida la factura electrónica",
+      "url": "https://actualicese.com/estatutotributario/508-1/"
+    }
+  ]
+}

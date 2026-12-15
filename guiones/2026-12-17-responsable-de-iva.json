@@ -1,0 +1,191 @@
+{
+  "id": "2026-12-17-responsable-de-iva",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tope del IVA: [[$183 M]]",
+    "dato": "3.500 UVT en 2026",
+    "foto": "1.1",
+    "serie": "DIAN en enero · 3/7"
+  },
+  "tema": "Cuándo una persona natural con negocio deja de ser no responsable de IVA: tope de 3.500 UVT ($183.309.000 en 2026) y demás condiciones del artículo 437 del Estatuto Tributario; la obligación empieza el bimestre siguiente",
+  "pregunta_principal": "¿Tu negocio ya debería cobrar IVA?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Si tus ventas gravadas pasaron 183 millones, cambia tu IVA.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "183 millones"
+      ],
+      "titulo": "Tope: [[3.500 UVT]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Una persona natural puede no cobrar IVA si cumple varias condiciones.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "varias condiciones"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La principal: ingresos gravados por debajo de 3.500 UVT. En 2026, 183.309.000 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3.500 UVT"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$183,3 M",
+          "etiqueta": "3.500 UVT en 2026",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Otras: un solo local, sin franquicias, y consignaciones por debajo del mismo tope.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un solo local"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Un solo establecimiento"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Sin franquicias"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Consignaciones bajo el tope"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Si dejas de cumplir una, pasas a ser responsable desde el bimestre siguiente.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "bimestre siguiente"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Semana, la obligación nace sola. Nadie te avisa.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "nace sola"
+      ],
+      "segun": "según Semana"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Suma tus ingresos del año antes del 31. Si estás cerca, habla ya con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "contador"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuánto te falta para el tope?",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Según el parágrafo 3 del artículo 437 del Estatuto Tributario, una persona natural es no responsable de IVA solo si cumple todas estas condiciones: ingresos brutos por actividades gravadas por debajo de 3.500 UVT en el año anterior o en el actual; máximo un establecimiento; sin franquicias ni concesiones; no ser usuario aduanero; sin contratos gravados de 3.500 UVT o más; y consignaciones por debajo de ese tope. Con la UVT de 2026 ($52.374), 3.500 UVT son $183.309.000 (Semana).\n\nQuien deja de cumplir una condición pasa a ser responsable desde el bimestre siguiente (art. 508-2). Semana explica que la obligación surge sin aviso de la DIAN. La DIAN lo reiteró en su Concepto 013562 de 2026. Cada caso conviene revisarlo con el contador.\n\nFuentes: DIAN (Estatuto Tributario; Concepto 013562, jul. 2026), Semana (5 jun. 2026).",
+  "hashtags": [
+    "#IVA",
+    "#DIAN",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Impuestos"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 437 par. 3: condiciones del no responsable (3.500 UVT, un establecimiento, sin franquicias, contratos y consignaciones); art. 508-2: responsable desde el bimestre siguiente",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/estatuto_tributario.htm"
+    },
+    {
+      "afirmacion": "UVT 2026 $52.374; 3.500 UVT = $183.309.000; la obligación surge sin aviso de la DIAN",
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/evite-sanciones-en-2026-estos-son-los-ingresos-que-lo-obligan-a-declarar-iva/202644/"
+    },
+    {
+      "afirmacion": "Concepto DIAN 013562 de 2026 confirma las condiciones del parágrafo 3 del art. 437",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_13562_2026.htm"
+    }
+  ]
+}

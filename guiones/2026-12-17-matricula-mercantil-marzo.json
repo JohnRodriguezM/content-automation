@@ -1,0 +1,184 @@
+{
+  "id": "2026-12-17-matricula-mercantil-marzo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Vence el [[31 de marzo]]",
+    "dato": "Matrícula mercantil 2027",
+    "foto": "1.1",
+    "serie": "DIAN en enero · 7/7"
+  },
+  "tema": "La renovación de la matrícula mercantil vence el 31 de marzo (art. 33 del Código de Comercio): multas de la SIC de hasta 17 salarios mínimos y depuración del RUES tras cinco años sin renovar (Ley 1727 de 2014)",
+  "pregunta_principal": "¿Ya tienes en la agenda la renovación de tu matrícula mercantil?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un trámite vence el 31 de marzo. Olvidarlo sale caro.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sale caro"
+      ],
+      "titulo": "Vence el [[31 de marzo]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es la renovación de la matrícula mercantil en la Cámara de Comercio.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "matrícula mercantil"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El Código de Comercio pide renovarla en los primeros tres meses de cada año.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres meses"
+      ],
+      "fecha": "MAR. 2027"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Si no lo haces, la Superintendencia de Industria y Comercio puede multarte hasta con 17 mínimos.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "17 mínimos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "17",
+          "etiqueta": "salarios mínimos de multa máxima",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Con el mínimo de 2027, eso pasa de 32 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "32 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$32,7 M",
+          "etiqueta": "17 mínimos de 2027",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y tras cinco años sin renovar, la matrícula se cancela. Una sociedad queda disuelta.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cinco años"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Renueva temprano. En 2026, la Cámara de Bogotá dio beneficios antes del 16 de marzo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "temprano"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu matrícula está al día?",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La matrícula mercantil se renueva cada año en los tres primeros meses, antes del 31 de marzo (artículo 33 del Código de Comercio, Ventanilla Única Empresarial). No hacerlo puede traer multas de la Superintendencia de Industria y Comercio de hasta 17 salarios mínimos (VUE, Asuntos Legales); con el mínimo de 2027 ($1.927.746), eso son unos $32,7 millones.\n\nAdemás, por la Ley 1727 de 2014, las matrículas que no se renuevan en cinco años se depuran del RUES: las sociedades quedan disueltas y en liquidación, y se cancelan las matrículas de personas naturales y establecimientos (VUE). En 2026, la Cámara de Comercio de Bogotá dio beneficios a quienes renovaron antes del 16 de marzo.\n\nFuentes: Ventanilla Única Empresarial, Asuntos Legales (17 mar. 2026), Cámara de Comercio de Bogotá (5 mar. 2026), El Tiempo (15 dic. 2026).",
+  "hashtags": [
+    "#MatriculaMercantil",
+    "#CamaraDeComercio",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Emprendimiento"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Renovación antes del 31 de marzo (art. 33 C. Co.); multas de la SIC de hasta 17 SMMLV; Ley 1727 de 2014: depuración tras cinco años, disolución de sociedades y cancelación de matrículas",
+      "url": "https://www.vue.gov.co/tramites-y-consultas/renovacion-de-matricula-mercantil"
+    },
+    {
+      "afirmacion": "Multas de hasta 17 SMMLV por no renovar a tiempo; depuración del RUES",
+      "url": "https://www.asuntoslegales.com.co/consumidor/los-riesgos-de-no-renovar-a-tiempo-la-matricula-mercantil-4350903"
+    },
+    {
+      "afirmacion": "En 2026, beneficios por renovar antes del 16 de marzo (CCB)",
+      "url": "https://www.ccb.org.co/es/de-interes/comunicados/anticipese-renueve-su-matricula-mercantil-antes-el-16-de-marzo-y-reciba-beneficios"
+    },
+    {
+      "afirmacion": "Mínimo 2027 $1.927.746 (17 mínimos ≈ $32,7 millones, cálculo)",
+      "url": "https://www.eltiempo.com/economia/salario-minimo-2027-queda-en-1927746-por-ciento-ministerio-del-trabajo-anuncia-la-cifra-definitiva-despues-de-tres-anos-sin-consenso-en-la-negociacion-3609537"
+    }
+  ]
+}

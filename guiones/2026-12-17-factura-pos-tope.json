@@ -1,0 +1,191 @@
+{
+  "id": "2026-12-17-factura-pos-tope",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "¿Factura por un tinto? [[Sí]]",
+    "dato": "Siempre te la pueden pedir",
+    "foto": "1.1",
+    "serie": "DIAN en enero · 5/7"
+  },
+  "tema": "El comprador siempre puede exigir factura (art. 616-1 ET); el viejo tiquete de máquina registradora tenía un tope de 5 UVT ($261.870 en 2026) y la DIAN dijo que no se puede aplicar; el documento POS electrónico no tiene tope de valor",
+  "pregunta_principal": "¿Tienes que dar factura aunque la compra sea pequeña?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tu cliente pide factura por un tinto. ¿Se la tienes que dar?",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "factura"
+      ],
+      "titulo": "¿Factura? [[Siempre]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sí. El Estatuto Tributario dice que el comprador siempre puede exigirla.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "siempre"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Aunque la compra sea pequeña.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pequeña"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El viejo tiquete de máquina registradora tenía tope: 5 UVT. En 2026, 261.870 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5 UVT"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$261.870",
+          "etiqueta": "5 UVT en 2026",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero la DIAN dijo que ese tiquete viejo no se puede aplicar.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no se puede aplicar"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy está el documento POS electrónico. Ese no tiene tope de valor.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin tope"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "5 UVT",
+            "texto": "tiquete de máquina",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "Sin tope",
+            "texto": "POS electrónico",
+            "icono": "celular"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Ten tu sistema listo para facturar en segundos. En temporada, la fila no espera.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "listo"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tus clientes te piden factura?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El parágrafo 2 del artículo 616-1 del Estatuto Tributario dice que el comprador siempre puede exigir factura, aunque la compra sea pequeña. El tiquete de máquina registradora POS solo podía usarse en ventas de hasta 5 UVT por documento ($261.870 en 2026) y no daba derecho a costos, deducciones ni descuentos de IVA (Valora Analitik).\n\nEn su Concepto 020900 de 2024, la DIAN dijo que ese tiquete no es aplicable porque sus requisitos nunca se reglamentaron, y que el documento equivalente electrónico POS de la Resolución 165 de 2023 puede expedirse sin importar el valor; si el comprador se identifica, sí soporta IVA y deducciones. Cada caso conviene revisarlo con el contador.\n\nFuentes: DIAN (Estatuto Tributario; Concepto 020900, nov. 2024), Valora Analitik (17 mar. 2023).",
+  "hashtags": [
+    "#FacturaElectronica",
+    "#DIAN",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Comercio"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 616-1 par. 2: tiquete POS hasta 5 UVT; el comprador siempre puede exigir factura",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/estatuto_tributario.htm"
+    },
+    {
+      "afirmacion": "El tiquete POS de máquina registradora no es aplicable; el documento POS electrónico se expide sin importar el valor",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_20900_2024.htm"
+    },
+    {
+      "afirmacion": "Compras de más de 5 UVT con factura y no con POS; el comprador puede pedir factura por menos",
+      "url": "https://www.valoraanalitik.com/factura-p-o-s-y-factura-electronica-en-que-se-diferencian/"
+    },
+    {
+      "afirmacion": "UVT 2026 $52.374 (5 UVT = $261.870, cálculo)",
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/evite-sanciones-en-2026-estos-son-los-ingresos-que-lo-obligan-a-declarar-iva/202644/"
+    }
+  ]
+}

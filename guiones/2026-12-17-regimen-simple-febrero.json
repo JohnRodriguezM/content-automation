@@ -1,0 +1,191 @@
+{
+  "id": "2026-12-17-regimen-simple-febrero",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "SIMPLE: hasta el [[26 de febrero]]",
+    "dato": "Inscripción para 2027",
+    "foto": "1.1",
+    "serie": "DIAN en enero · 6/7"
+  },
+  "tema": "El plazo para inscribirse en el Régimen Simple de Tributación para 2027 (último día hábil de febrero, art. 909 ET: viernes 26 de febrero de 2027), quién puede entrar (menos de 100.000 UVT) y cómo funcionan la declaración anual y los anticipos bimestrales",
+  "pregunta_principal": "¿Te conviene pasarte al régimen Simple en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tienes hasta el 26 de febrero para cambiar cómo pagas impuestos.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "26 de febrero"
+      ],
+      "titulo": "SIMPLE: [[26 de febrero]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el Régimen Simple. Junta varios impuestos en una declaración anual.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "declaración anual"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Puede entrar quien tuvo ingresos brutos por debajo de 100.000 UVT el año anterior.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100.000 UVT"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Si ya tienes RUT, lo actualizas hasta el último día hábil de febrero: el viernes 26.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "viernes 26"
+      ],
+      "fecha": "FEB. 2027",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "26 feb.",
+          "etiqueta": "último día hábil para inscribirte",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Se declara una vez al año, pero se pagan anticipos cada dos meses.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "anticipos"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Una declaración al año"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Anticipos bimestrales"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Inscripción hasta febrero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Excepción: personas naturales con ingresos de hasta 3.500 UVT no pagan anticipos.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no pagan anticipos"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] No le conviene a todos. Pide a tu contador las dos cuentas: con Simple y sin él.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "las dos cuentas"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya estás en el Simple?",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Quien ya tiene RUT y quiere tributar en el Régimen Simple en 2027 debe actualizarlo hasta el último día hábil de febrero (artículo 909 del Estatuto Tributario); en 2027 ese día es el viernes 26 de febrero. La DIAN abre la inscripción desde el 1 de enero. Pueden optar quienes tuvieron ingresos brutos por debajo de 100.000 UVT el año anterior (art. 905).\n\nEl Simple se declara una vez al año y se pagan anticipos bimestrales con el recibo electrónico; las personas naturales con ingresos de hasta 3.500 UVT solo presentan la declaración anual (art. 910). El anticipo de noviembre-diciembre de 2026 vence entre el 13 y el 26 de enero de 2027 (El Tiempo). Conviene comparar las dos opciones con el contador.\n\nFuentes: DIAN (Estatuto Tributario; micrositio Régimen Simple), El Tiempo (26 dic. 2025).",
+  "hashtags": [
+    "#RegimenSimple",
+    "#DIAN",
+    "#Impuestos",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 905: ingresos brutos por debajo de 100.000 UVT; art. 909: inscripción hasta el último día hábil de febrero; art. 910: declaración anual, anticipos bimestrales, personas naturales hasta 3.500 UVT sin anticipos",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/estatuto_tributario.htm"
+    },
+    {
+      "afirmacion": "Inscripción del 1 de enero al último día hábil de febrero; responsabilidad 47 en el RUT",
+      "url": "https://micrositios.dian.gov.co/regimen-simple-tributacion/inscripcion-al-rst-si-tienes-rut/"
+    },
+    {
+      "afirmacion": "Anticipo Simple de noviembre-diciembre de 2026: del 13 al 26 de enero de 2027",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-nacional-define-el-calendario-tributario-de-2026-con-fechas-y-plazos-para-renta-iva-y-otros-impuestos-3519864"
+    }
+  ]
+}

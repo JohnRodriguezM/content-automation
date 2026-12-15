@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-17-retencion-iva-enero",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Retención de dic.: del [[13 al 26]]",
+    "dato": "Enero 2027, según tu NIT",
+    "foto": "1.1",
+    "serie": "DIAN en enero · 1/7"
+  },
+  "tema": "Los plazos de enero de 2027 para declarar y pagar la retención en la fuente de diciembre y el IVA bimestral de noviembre-diciembre: Decreto 2229 de 2023, entre el 13 y el 26 de enero según el último dígito del NIT",
+  "pregunta_principal": "¿Qué día de enero te toca pagar la retención de diciembre?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Lo que retuviste en diciembre se paga en enero. ¿Sabes qué día?",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "enero"
+      ],
+      "titulo": "Del [[13 al 26]] de enero",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El calendario de la DIAN no se reinventa cada año.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "calendario"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo fija el Decreto 2229 de 2023, para 2024 y los años siguientes.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Decreto 2229"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Decreto 2229: [[2024 y siguientes]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ahí vencen la retención de diciembre y el IVA de quien declara cada dos meses.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "retención"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] El día depende del último dígito de tu NIT. En enero de 2027, va del 13 al 26.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "13 al 26"
+      ],
+      "fecha": "ENE. 2027",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "13 ene.",
+            "texto": "NIT termina en 1",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "26 ene.",
+            "texto": "NIT termina en 0",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si declaras IVA cada cuatro meses, revisa tus fechas con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuatro meses"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Aparta esa plata desde ya. La retención no es tuya: la guardas para la DIAN.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no es tuya"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En qué número termina tu NIT?",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El Decreto 2229 de 2023 fijó los plazos tributarios para 2024 y los años siguientes, y sigue rigiendo (DIAN). Según ese calendario, en enero vencen la declaración y el pago de la retención en la fuente de diciembre y del IVA bimestral de noviembre-diciembre, en días hábiles que dependen del último dígito del NIT.\n\nEn enero de 2027 esos plazos van del 13 al 26 de enero (El Tiempo publicó ese rango para el anticipo del régimen Simple de noviembre-diciembre, que usa los mismos días). Quien declara IVA cuatrimestral o es gran contribuyente debe revisar sus fechas con su contador.\n\nFuentes: DIAN (Decreto 2229 de 2023; comunicado 128, dic. 2025), El Tiempo (26 dic. 2025).",
+  "hashtags": [
+    "#DIAN",
+    "#CalendarioTributario",
+    "#RetencionEnLaFuente",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Decreto 2229 de 2023: plazos para 2024 y siguientes; retención de diciembre e IVA bimestral nov-dic vencen en enero según último dígito del NIT",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/decreto_2229_2023.htm"
+    },
+    {
+      "afirmacion": "El calendario sigue el Decreto 2229 de 2023",
+      "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-128-2025.aspx"
+    },
+    {
+      "afirmacion": "Anticipo Simple nov-dic de 2026: del 13 al 26 de enero de 2027",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-nacional-define-el-calendario-tributario-de-2026-con-fechas-y-plazos-para-renta-iva-y-otros-impuestos-3519864"
+    }
+  ]
+}
