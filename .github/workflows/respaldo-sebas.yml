@@ -1,0 +1,29 @@
+# Respaldo de los publicadores de Sebas (15-dic, pedido de Sebas): si la corrida normal no arrancó, esta vuelve a lanzar
+# publicar-meta.yml y publicar-tiktok.yml SOLO con dueno=sebas, 9 minutos después de la normal (:31).
+# Es seguro repetirlos: cada publicador revisa su estado y no publica dos veces, y la concurrencia por dueño evita choques.
+# No toca nada de John. Horas (Bogotá): 6, 7, 9, 10, 12, 13, 15, 16, 18, 19 y 21, a las :40.
+# Cubre en Meta cada franja de Sebas (y los carruseles de 13:30 y 21:30), y en TikTok/YouTube deja programado cada video
+# dentro de la ventana de 2,5 h de Zernio.
+name: Respaldo de Sebas
+
+on:
+  schedule:
+    - cron: "40 11,12,14,15,17,18,20,21,23,0,2 * * *" # UTC = Bogotá + 5
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  lanzar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Lanzar los publicadores solo para Sebas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh workflow run publicar-meta.yml --ref main -f dueno=sebas
+          gh workflow run publicar-tiktok.yml --ref main -f dueno=sebas
+          echo "Lanzados publicar-meta y publicar-tiktok con dueno=sebas"
