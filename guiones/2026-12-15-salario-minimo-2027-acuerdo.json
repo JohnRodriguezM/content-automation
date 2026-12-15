@@ -1,0 +1,232 @@
+{
+  "id": "2026-12-15-salario-minimo-2027-acuerdo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Mínimo 2027: [[+10,1 %]]",
+    "dato": "$1.927.746 + auxilio $294.254",
+    "foto": "1.1",
+    "serie": "Cambia en 2027 · 2/4"
+  },
+  "tema": "Hubo acuerdo: el salario mínimo de 2027 sube 10,1 % a $1.927.746 y el auxilio de transporte 18,13 % a $294.254 (total $2.222.000), primer acuerdo desde 2022",
+  "pregunta_principal": "¿Ya sabes cuánto te sube la nómina de enero?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[excited] Hubo acuerdo: el mínimo de 2027 sube 10,1 %.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "titulo": "Mínimo 2027: [[10,1 %]]",
+      "orden": "ff",
+      "destacar": [
+        "10,1 %"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pasa de 1.750.905 a 1.927.746 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.927.746"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$1.750.905",
+            "texto": "2026",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$1.927.746",
+            "texto": "2027",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Los empresarios ofrecían 8,86 %. Las centrales pedían 14,4 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "8,86 %",
+        "14,4 %"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero el auxilio de transporte sube más: 18,13 %, hasta 294.254.",
+      "imagenes": [
+        {
+          "busqueda": "TransMilenio Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18,13 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Con auxilio, un trabajador de mínimo recibe 2.222.000 al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.222.000"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Alza para 2027",
+          "items": [
+            {
+              "texto": "Salario mínimo",
+              "valor": 10.1,
+              "etiqueta": "10,1 %"
+            },
+            {
+              "texto": "Auxilio",
+              "valor": 18.13,
+              "etiqueta": "18,13 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Es el primer acuerdo desde 2022. Los últimos tres aumentos salieron por decreto.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primer acuerdo"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Actualiza ya tu nómina de enero: salario, auxilio y aportes.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "nómina de enero"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya sabes cuánto te sube la nómina?",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "Gobierno, centrales obreras y gremios llegaron a un acuerdo este 15 de diciembre: el salario mínimo de 2027 sube 10,1 %, de $1.750.905 a $1.927.746 ($176.841 más), y el auxilio de transporte sube 18,13 %, de $249.095 a $294.254. Con auxilio, el ingreso mensual queda en $2.222.000 desde el 1 de enero de 2027 (Infobae, ABC Economía).\n\nLos empresarios habían llegado a ofrecer 8,86 % y las centrales a pedir 14,4 %. Es el primer acuerdo desde 2022: los aumentos de 2024, 2025 y 2026 se fijaron por decreto (Infobae, Portafolio). Para la nómina de enero hay que actualizar salario, auxilio y aportes.\n\nFuentes: Infobae (15 dic. 2026), Portafolio (15 dic. 2026), ABC Economía (15 dic. 2026).\n\n¿Ya sabes cuánto te sube la nómina de enero?",
+  "hashtags": [
+    "#SalarioMinimo",
+    "#SalarioMinimo2027",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Nomina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Acuerdo: mínimo 2027 +10,1 %, de $1.750.905 a $1.927.746; auxilio +18,13 % a $294.254; total $2.222.000 desde el 1 de enero; posiciones previas 8,86 % y 14,4 %; primer pacto desde 2022, 2024-2026 por decreto",
+      "url": "https://www.infobae.com/colombia/2026/12/15/hubo-acuerdo-para-el-salario-minimo-de-2027-el-monto-definitivo-sera-de-mas-de-2000000/"
+    },
+    {
+      "afirmacion": "Aumento de 10,1 %: de $1.750.905 a $1.927.746; acuerdo tras 3 años",
+      "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366"
+    },
+    {
+      "afirmacion": "Auxilio de transporte +18,13 % a $294.254; total $2.222.000",
+      "url": "https://abceconomia.co/2026/12/15/salario-minimo-2027-colombia-aumento-auxilio-transporte/"
+    }
+  ]
+}
