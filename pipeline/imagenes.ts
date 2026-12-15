@@ -1,5 +1,5 @@
 /**
- * Resuelve las imágenes de un guion: busca en Wikimedia Commons, Pexels (fotos) o Pexels (clips),
+ * Resuelve las imágenes de un guion: busca en Wikimedia Commons o en un banco de stock (Pexels o Pixabay: fotos y clips),
  * filtra por licencia libre, descarga a public/img/<id>/ y escribe en el guion
  * archivo + crédito + licencia + página de origen, para que puedas revisarlas.
  *
@@ -100,13 +100,14 @@ async function pedirPexels(ruta: string, q: string): Promise<any | null> {
 }
 
 /**
- * Una búsqueda pensada para Pexels ("empty supermarket aisle") en Commons trae cualquier cosa, a veces con gente. Sin la
- * clave de Pexels no se intenta: la escena usa otra foto del guion (repetida pero no equivocada) y el log lo dice.
+ * Una búsqueda pensada para Pexels ("empty supermarket aisle") en Commons trae cualquier cosa, a veces con gente. Sin
+ * ninguna clave de stock (Pexels o Pixabay) no se intenta: la escena usa otra foto del guion (repetida pero no equivocada) y el log lo dice.
  */
 let avisoSinClave = false;
+const hayStock = () => Boolean(process.env.PEXELS_API_KEY || process.env.PIXABAY_API_KEY);
 async function deCommonsConClave(q: string, usadas: Set<string>): Promise<Candidato | null> {
-  if (!process.env.PEXELS_API_KEY) {
-    if (!avisoSinClave) console.warn("  ⚠ Pexels sin clave (secreto PEXELS_API_KEY): las búsquedas de Pexels quedan sin foto");
+  if (!hayStock()) {
+    if (!avisoSinClave) console.warn("  ⚠ Pexels sin clave (ni PEXELS_API_KEY ni PIXABAY_API_KEY en los secretos): las búsquedas de stock quedan sin foto");
     avisoSinClave = true;
     return null;
   }
@@ -161,6 +162,79 @@ async function buscarPexelsVideo(q: string, usadas: Set<string>, semilla: string
     alto: x.f.height,
   };
 }
+
+/**
+ * Pixabay (15-dic): Pexels pausó las claves nuevas sin fecha de regreso, así que las búsquedas de stock (`pexels` y
+ * `pexels-video`) caen aquí cuando no hay PEXELS_API_KEY. Gratis, 100 pedidos por minuto. Sus fotos llegan a 1280 px
+ * por el lado largo (más grande exige cuenta aprobada); hay que descargarlas, no enlazarlas, y dar el crédito.
+ */
+async function pedirPixabay(ruta: "" | "videos/", q: string, extra: Record<string, string>): Promise<any | null> {
+  const key = process.env.PIXABAY_API_KEY;
+  if (!key) return null;
+  const u = new URL(`https://pixabay.com/api/${ruta}`);
+  Object.entries({ key, q: q.slice(0, 100), safesearch: "true", per_page: "30", ...extra }).forEach(([k, v]) => u.searchParams.set(k, v));
+  const r = await pedir(u, {}, 3);
+  if (!r.ok) throw new Error(`Pixabay ${r.status}`);
+  return r.json();
+}
+
+/** Foto de Pixabay: primero vertical (pantalla completa); si no hay, cualquiera (la horizontal se recorre con paneo). */
+async function buscarPixabay(q: string, usadas: Set<string>, semilla: string): Promise<Candidato | null> {
+  for (const orientation of ["vertical", "all"]) {
+    const datos = await pedirPixabay("", q, { image_type: "photo", orientation, min_width: "960" });
+    const buenas = (datos?.hits ?? []).filter(
+      (h: any) => h.largeImageURL && !conPersonas(h.tags) && !conPersonas(h.pageURL) && !usadas.has(h.largeImageURL) && Math.max(h.imageWidth, h.imageHeight) >= 1280,
+    );
+    const h = elegir(buenas, semilla + q) as any;
+    if (!h) continue;
+    const k = Math.min(1, 1280 / Math.max(h.imageWidth, h.imageHeight));
+    return {
+      url: h.largeImageURL,
+      credito: `Foto: ${h.user} / Pixabay`,
+      licencia: "Pixabay Content License",
+      pagina: h.pageURL,
+      ancho: Math.round(h.imageWidth * k),
+      alto: Math.round(h.imageHeight * k),
+    };
+  }
+  return null;
+}
+
+/**
+ * Clip de Pixabay (5-60 s). Los verticales primero, en la versión más grande que no pase de 1920 de alto; si no hay
+ * verticales, uno horizontal de 1920×1080 (el render lo recorta a pantalla completa). Nunca el 4K: pesa demasiado.
+ */
+async function buscarPixabayVideo(q: string, usadas: Set<string>, semilla: string): Promise<Candidato | null> {
+  const datos = await pedirPixabay("videos/", q, { video_type: "film" });
+  const versiones = (h: any) => ["large", "medium", "small"].map((t) => h.videos?.[t]).filter((v: any) => v?.url && v.size > 0 && v.size <= 80e6);
+  const candidatos = (datos?.hits ?? [])
+    .filter((h: any) => h.duration >= 5 && h.duration <= 60 && !conPersonas(h.tags) && !conPersonas(h.pageURL))
+    .map((h: any) => {
+      const vs = versiones(h);
+      const vertical = vs.filter((v: any) => v.height > v.width && v.height >= 1280 && v.height <= 1920).sort((a: any, b: any) => b.height - a.height)[0];
+      const horizontal = vs.filter((v: any) => v.width >= v.height && v.height === 1080).sort((a: any, b: any) => b.width - a.width)[0];
+      return { h, v: vertical ?? horizontal, vertical: Boolean(vertical) };
+    })
+    .filter((x: any) => x.v && x.v.thumbnail && !usadas.has(x.v.thumbnail));
+  const verticales = candidatos.filter((x: any) => x.vertical);
+  const x = (elegir(verticales, semilla + q) ?? elegir(candidatos, semilla + q)) as any;
+  if (!x) return null;
+  return {
+    url: x.v.thumbnail,
+    video: x.v.url,
+    credito: `Video: ${x.h.user} / Pixabay`,
+    licencia: "Pixabay Content License",
+    pagina: x.h.pageURL,
+    ancho: x.v.width,
+    alto: x.v.height,
+  };
+}
+
+/** Banco de stock: Pexels si hay clave (más resolución), si no Pixabay. */
+const stockFoto = async (q: string, usadas: Set<string>, semilla: string) =>
+  (await buscarPexels(q, usadas, semilla)) ?? (await buscarPixabay(q, usadas, semilla));
+const stockVideo = async (q: string, usadas: Set<string>, semilla: string) =>
+  (await buscarPexelsVideo(q, usadas, semilla)) ?? (await buscarPixabayVideo(q, usadas, semilla));
 
 /** ¿La búsqueda es el nombre del archivo de Commons (sin "File:" ni extensión)? */
 const esTituloExacto = (busqueda: string, pagina?: string) => {
@@ -237,10 +311,10 @@ export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () =
         const q = img.busqueda;
         const c =
           img.fuente === "pexels-video"
-            ? (await buscarPexelsVideo(q, usadas, semilla)) ?? (await buscarPexels(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
+            ? (await stockVideo(q, usadas, semilla)) ?? (await stockFoto(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
             : img.fuente === "pexels"
-              ? (await buscarPexels(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
-              : (await buscarCommons(q, usadas)) ?? (await buscarPexels(q, usadas, semilla));
+              ? (await stockFoto(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
+              : (await buscarCommons(q, usadas)) ?? (await stockFoto(q, usadas, semilla));
         const previa = yaResueltas.get(img.busqueda);
         if (!c && previa?.archivo) {
           Object.assign(img, { url: previa.url, credito: previa.credito, licencia: previa.licencia, pagina: previa.pagina, archivo: previa.archivo, clip: previa.clip, ancho: previa.ancho, alto: previa.alto });

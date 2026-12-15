@@ -30,6 +30,7 @@ jobs:
         env:
           GUIONES: ${{ inputs.guiones }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           for g in $GUIONES; do [[ "$g" =~ ^guiones/[a-z0-9-]+\.json$ && -f "$g" ]] || { echo "::error::guion inválido: $g"; exit 1; }; done
           npx tsx pipeline/carrusel.ts $GUIONES

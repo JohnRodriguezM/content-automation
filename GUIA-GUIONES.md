@@ -97,7 +97,7 @@ Tres fuentes, cada una para lo suyo (campo `fuente`):
 - **`pexels`: lo genérico, en foto vertical moderna a pantalla completa.** Plata, góndolas, una caja registradora, un celular, una bodega, comida. Búsqueda en inglés, visual y concreta: "colombian peso bills close up", "empty supermarket aisle", "hands holding smartphone banking app", "coffee beans roasting". Nunca personas (el validador rechaza "man", "woman", "people"…; manos sí: "hands …"), nunca marcas que no son de la historia. La misma búsqueda en otro video trae otra toma.
 - **`pexels-video`: un clip vertical en movimiento.** 1-2 por video, en el gancho (la primera imagen) o en el giro: es lo que más impacto da. Mismas reglas que `pexels` ("money counting machine", "cargo ship at port aerial", "rain on city street at night", "supermarket checkout conveyor"). Si no hay clip, sale una foto de Pexels.
 
-Pexels necesita la clave `PEXELS_API_KEY` en los secretos del repo: sin ella, esas búsquedas caen a Commons (y en inglés genérico Commons trae cualquier cosa).
+Las búsquedas `pexels` y `pexels-video` van al banco de stock: Pexels si hay `PEXELS_API_KEY` en los secretos del repo y, si no, Pixabay con `PIXABAY_API_KEY` (15-dic: Pexels pausó las claves nuevas). Sin ninguna de las dos, esas imágenes quedan sin foto (nunca caen a Commons, que en inglés genérico trae cualquier cosa). Pixabay da fotos de hasta 1280 px: para lo que tiene que verse nítido a pantalla completa, mejor un clip.
 
 Encuadre (lo hace el render solo, desde el 15-dic): las fotos verticales y los clips van a pantalla completa; las horizontales llenan la franja central y la cámara las recorre de un lado al otro. `modo: "completa"` sigue sirviendo para forzar pantalla completa.
 
