@@ -640,6 +640,14 @@
         "estado": "published",
         "url": "https://www.tiktok.com/@johnjrodriguez_/video/7719356402430496052",
         "en": "2026-12-15T00:42:29.432Z"
+      },
+      "2026-12-15-jabon-rey-dersa": {
+        "postId": "6b21299d90980da4f335245a",
+        "franja": "07:30",
+        "cuando": "2026-12-15T07:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-15T11:50:44.892Z"
       }
     },
     "youtube": {
@@ -1285,6 +1293,14 @@
         "url": "",
         "en": "2026-12-15T00:42:29.432Z",
         "error": "YouTube upload session initialization failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+      },
+      "2026-12-15-jabon-rey-dersa": {
+        "postId": "6b21299fb9a0f133eda086c3",
+        "franja": "07:30",
+        "cuando": "2026-12-15T07:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-15T11:50:44.892Z"
       }
     }
   },
