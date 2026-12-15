@@ -16,8 +16,8 @@ const RAIZ = path.resolve(__dirname, "..");
  * las fotos repetía una búsqueda del mismo video. Desde los guiones del 16-dic:
  *  - cada búsqueda una sola vez por video (se tolera una repetida: el cierre que vuelve a la foto del gancho);
  *  - una búsqueda de Commons (misma foto exacta) que ya salió en 2 o más videos de John de los 7 días anteriores, no;
- *  - en Pexels (fotos o clips), nada que pida personas (John: sin fotos de personas);
- *  - aviso si no hay ningún clip (fuente "pexels-video").
+ *  - en Pixabay (fotos o clips), nada que pida personas (John: sin fotos de personas);
+ *  - aviso si no hay ningún clip (fuente "pixabay-video").
  */
 const DESDE_IMAGENES = "2026-12-16";
 const PIDE_PERSONAS = /\b(man|men|woman|women|girl|boy|people|person|couple|family|crowd|portrait|face|businessman|businesswoman|worker|customer|cashier|student|child|kid|hombre|mujer|gente|persona|personas|niño|niña|familia|cliente|trabajador)\b/i;
@@ -29,9 +29,9 @@ async function revisarImagenes(g: Guion, errores: string[], avisos: string[]) {
   for (const im of imgs) cuenta.set(norm(im.busqueda), (cuenta.get(norm(im.busqueda)) ?? 0) + 1);
   const repetidas = [...cuenta].filter(([, n]) => n > 1);
   if (repetidas.reduce((s, [, n]) => s + n - 1, 0) > 1)
-    errores.push(`fotos repetidas en el mismo video: ${repetidas.map(([b, n]) => `"${b}" ×${n}`).join(", ")}. Cada búsqueda una sola vez (se tolera una: el cierre que vuelve al gancho); usa otra toma, un clip de Pexels o un gráfico`);
+    errores.push(`fotos repetidas en el mismo video: ${repetidas.map(([b, n]) => `"${b}" ×${n}`).join(", ")}. Cada búsqueda una sola vez (se tolera una: el cierre que vuelve al gancho); usa otra toma, un clip de Pixabay o un gráfico`);
 
-  // Commons: la misma búsqueda trae la misma foto exacta. Pexels rota entre resultados, así que ahí no cuenta.
+  // Commons: la misma búsqueda trae la misma foto exacta. Pixabay rota entre resultados, así que ahí no cuenta.
   const fecha = new Date(`${g.id.slice(0, 10)}T12:00:00Z`);
   const desde = new Date(fecha.getTime() - 7 * 86400e3).toISOString().slice(0, 10);
   const hasta = g.id.slice(0, 10);
@@ -54,11 +54,11 @@ async function revisarImagenes(g: Guion, errores: string[], avisos: string[]) {
     .map((b) => [b, usos.get(b)?.size ?? 0] as const)
     .filter(([, n]) => n >= 2);
   if (gastadas.length)
-    errores.push(`fotos de Commons ya usadas en 2+ videos de los últimos 7 días: ${gastadas.map(([b, n]) => `"${b}" (${n})`).join(", ")}. Busca otra foto de esa marca o lugar, o usa Pexels para lo genérico`);
+    errores.push(`fotos de Commons ya usadas en 2+ videos de los últimos 7 días: ${gastadas.map(([b, n]) => `"${b}" (${n})`).join(", ")}. Busca otra foto de esa marca o lugar, o usa Pixabay para lo genérico`);
 
   const conGente = imgs.filter((im) => im.fuente !== "commons" && PIDE_PERSONAS.test(im.busqueda));
-  if (conGente.length) errores.push(`búsquedas de Pexels que piden personas: ${conGente.map((im) => `"${im.busqueda}"`).join(", ")} (sin fotos de personas; manos sí: "hands …")`);
-  if (!imgs.some((im) => im.fuente === "pexels-video")) avisos.push('ningún clip en movimiento: pon 1-2 imágenes con "fuente": "pexels-video" (gancho o giro)');
+  if (conGente.length) errores.push(`búsquedas de Pixabay que piden personas: ${conGente.map((im) => `"${im.busqueda}"`).join(", ")} (sin fotos de personas; manos sí: "hands …")`);
+  if (!imgs.some((im) => im.fuente === "pixabay-video" || im.fuente === "pexels-video")) avisos.push('ningún clip en movimiento: pon 1-2 imágenes con "fuente": "pixabay-video" (gancho o giro)');
 }
 
 async function main() {

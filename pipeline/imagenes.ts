@@ -107,7 +107,7 @@ let avisoSinClave = false;
 const hayStock = () => Boolean(process.env.PEXELS_API_KEY || process.env.PIXABAY_API_KEY);
 async function deCommonsConClave(q: string, usadas: Set<string>): Promise<Candidato | null> {
   if (!hayStock()) {
-    if (!avisoSinClave) console.warn("  ⚠ Pexels sin clave (ni PEXELS_API_KEY ni PIXABAY_API_KEY en los secretos): las búsquedas de stock quedan sin foto");
+    if (!avisoSinClave) console.warn("  ⚠ Pixabay sin clave (secreto PIXABAY_API_KEY): las búsquedas de stock quedan sin foto");
     avisoSinClave = true;
     return null;
   }
@@ -230,11 +230,13 @@ async function buscarPixabayVideo(q: string, usadas: Set<string>, semilla: strin
   };
 }
 
-/** Banco de stock: Pexels si hay clave (más resolución), si no Pixabay. */
+/** Banco de stock (John, 15-dic: "usemos Pixabay por defecto"): Pixabay primero; Pexels solo si hay su clave y Pixabay no trajo nada. */
 const stockFoto = async (q: string, usadas: Set<string>, semilla: string) =>
-  (await buscarPexels(q, usadas, semilla)) ?? (await buscarPixabay(q, usadas, semilla));
+  (await buscarPixabay(q, usadas, semilla)) ?? (await buscarPexels(q, usadas, semilla));
 const stockVideo = async (q: string, usadas: Set<string>, semilla: string) =>
-  (await buscarPexelsVideo(q, usadas, semilla)) ?? (await buscarPixabayVideo(q, usadas, semilla));
+  (await buscarPixabayVideo(q, usadas, semilla)) ?? (await buscarPexelsVideo(q, usadas, semilla));
+const esClip = (f?: string) => f === "pixabay-video" || f === "pexels-video";
+const esStock = (f?: string) => f === "pixabay" || f === "pexels";
 
 /** ¿La búsqueda es el nombre del archivo de Commons (sin "File:" ni extensión)? */
 const esTituloExacto = (busqueda: string, pagina?: string) => {
@@ -310,9 +312,9 @@ export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () =
         const semilla = `${g.id}#${i}.${j}`;
         const q = img.busqueda;
         const c =
-          img.fuente === "pexels-video"
+          esClip(img.fuente)
             ? (await stockVideo(q, usadas, semilla)) ?? (await stockFoto(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
-            : img.fuente === "pexels"
+            : esStock(img.fuente)
               ? (await stockFoto(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
               : (await buscarCommons(q, usadas)) ?? (await stockFoto(q, usadas, semilla));
         const previa = yaResueltas.get(img.busqueda);

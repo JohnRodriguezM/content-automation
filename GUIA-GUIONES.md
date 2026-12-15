@@ -89,15 +89,15 @@ La voz usa Eleven v4 (con alta similitud a la voz clonada), que interpreta etiqu
 
 **Cambio del 15-dic (John: "muchísimo mejores, que no se repitan y generen más impacto").** En los 100 videos del 8 al 15-dic, "Skyline downtown Bogota" salió en 67 escenas, las 20 búsquedas más usadas fueron el 36 % de las fotos y el 39 % de las fotos repetía otra del mismo video. Desde los guiones del 16-dic el validador lo frena (solo John):
 - **Cada búsqueda una sola vez por video.** Se tolera una repetida (el cierre que vuelve a la foto del gancho).
-- **Una foto de Commons que ya salió en 2 o más videos de los 7 días anteriores, no.** Busca otra foto de esa marca o lugar (Commons tiene decenas de cada sede, tienda y producto grande) o pasa lo genérico a Pexels.
+- **Una foto de Commons que ya salió en 2 o más videos de los 7 días anteriores, no.** Busca otra foto de esa marca o lugar (Commons tiene decenas de cada sede, tienda y producto grande) o pasa lo genérico a Pixabay.
 - **Mejor 2 fotos buenas y un gráfico que 4 fotos de relleno.** 2 por escena (máx. 3), unas 16 por video, más los `motion`.
 
 Tres fuentes, cada una para lo suyo (campo `fuente`):
 - **`commons` (por defecto): lo específico de la historia.** La tienda, la sede, el producto, el logo, el fundador, la ciudad: título exacto del archivo o búsqueda inequívoca. Reglas de siempre (abajo).
-- **`pexels`: lo genérico, en foto vertical moderna a pantalla completa.** Plata, góndolas, una caja registradora, un celular, una bodega, comida. Búsqueda en inglés, visual y concreta: "colombian peso bills close up", "empty supermarket aisle", "hands holding smartphone banking app", "coffee beans roasting". Nunca personas (el validador rechaza "man", "woman", "people"…; manos sí: "hands …"), nunca marcas que no son de la historia. La misma búsqueda en otro video trae otra toma.
-- **`pexels-video`: un clip vertical en movimiento.** 1-2 por video, en el gancho (la primera imagen) o en el giro: es lo que más impacto da. Mismas reglas que `pexels` ("money counting machine", "cargo ship at port aerial", "rain on city street at night", "supermarket checkout conveyor"). Si no hay clip, sale una foto de Pexels.
+- **`pixabay`: lo genérico, en foto de stock moderna.** Plata, góndolas, una caja registradora, un celular, una bodega, comida. Búsqueda en inglés, visual y concreta: "colombian peso bills", "empty supermarket aisle", "smartphone banking app", "coffee beans roasting". Nunca personas (el validador rechaza "man", "woman", "people"…; manos sí: "hands …"), nunca marcas que no son de la historia. La misma búsqueda en otro video trae otra toma.
+- **`pixabay-video`: un clip en movimiento.** 1-2 por video, en el gancho (la primera imagen) o en el giro: es lo que más impacto da. Mismas reglas que `pixabay` ("money counting machine", "cargo ship port aerial", "rain city street night", "supermarket checkout"). Si no hay clip, sale una foto de Pixabay.
 
-Las búsquedas `pexels` y `pexels-video` van al banco de stock: Pexels si hay `PEXELS_API_KEY` en los secretos del repo y, si no, Pixabay con `PIXABAY_API_KEY` (15-dic: Pexels pausó las claves nuevas). Sin ninguna de las dos, esas imágenes quedan sin foto (nunca caen a Commons, que en inglés genérico trae cualquier cosa). Pixabay da fotos de hasta 1280 px: para lo que tiene que verse nítido a pantalla completa, mejor un clip.
+Pixabay es el banco por defecto (John, 15-dic; Pexels pausó las claves nuevas) y necesita `PIXABAY_API_KEY` en los secretos del repo. `pexels` y `pexels-video` siguen funcionando como sinónimos (Pixabay primero; Pexels solo si algún día hay `PEXELS_API_KEY`). Sin clave, esas imágenes quedan sin foto: nunca caen a Commons, que en inglés genérico trae cualquier cosa. Las fotos de Pixabay llegan a 1280 px: para lo que tiene que verse nítido a pantalla completa, mejor un clip.
 
 Encuadre (lo hace el render solo, desde el 15-dic): las fotos verticales y los clips van a pantalla completa; las horizontales llenan la franja central y la cámara las recorre de un lado al otro. `modo: "completa"` sigue sirviendo para forzar pantalla completa.
 
@@ -109,7 +109,7 @@ Reglas de Commons:
 - **Nunca búsquedas de una persona + otra palabra** ("Sara Blakely Spanx" trajo la foto de otra mujer): busca solo el nombre.
 - **Nunca b-roll genérico de apps** ("messaging app" trajo el logo de Threema, competidor de WhatsApp): usa la app real o un objeto.
 - **Nunca búsquedas genéricas de personas** ("businessmen meeting", "office 1970s"): devuelven gente real identificable que no tiene nada que ver (pasó con Gerald Ford).
-- **Nada de b-roll genérico en Commons** ("Colombian peso banknotes" trajo billetes de 1900; "Skyline downtown Bogota" ya está gastado): eso va a Pexels.
+- **Nada de b-roll genérico en Commons** ("Colombian peso banknotes" trajo billetes de 1900; "Skyline downtown Bogota" ya está gastado): eso va a Pixabay.
 - Si la escena lleva `rotulo` con un nombre, una de sus imágenes debe buscar a esa persona por nombre.
 - `modo`: `relleno` (por defecto) o `completa`. `filtro`: `bn` o `sepia` para material antiguo.
 
@@ -178,5 +178,5 @@ Campos nuevos (todos opcionales, el validador y el esquema los conocen):
 
 Antes de elegir tema: revisar el perfil de Didier Sotto (TikTok/Instagram) para no repetir sus historias recientes, o contarlas desde otro ángulo.
 
-Fotos: antes de subir, conviene probar las búsquedas contra Commons (misma API que `pipeline/imagenes.ts`) y cambiar las que devuelvan algo raro; lo genérico va a Pexels (ver "Imágenes"). Nunca capturas ni arte de videojuegos, películas o series.
+Fotos: antes de subir, conviene probar las búsquedas contra Commons (misma API que `pipeline/imagenes.ts`) y cambiar las que devuelvan algo raro; lo genérico va a Pixabay (ver "Imágenes"). Nunca capturas ni arte de videojuegos, películas o series.
 
