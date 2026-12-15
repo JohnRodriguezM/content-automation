@@ -645,9 +645,25 @@
         "postId": "6b21299d90980da4f335245a",
         "franja": "07:30",
         "cuando": "2026-12-15T07:30",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7719507398993530164",
+        "en": "2026-12-15T11:50:44.892Z"
+      },
+      "carrusel:2026-12-15-jabon-rey-dersa": {
+        "postId": "6b213c6fa6316da7b8060834",
+        "franja": "carrusel 12:00",
+        "cuando": "2026-12-15T12:00",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-15T11:50:44.892Z"
+        "en": "2026-12-15T13:10:39.812Z"
+      },
+      "2026-12-15-bancolombia-banco-agricola": {
+        "postId": "6b213c9e085337037d399f7a",
+        "franja": "10:30",
+        "cuando": "2026-12-15T10:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-15T13:10:39.812Z"
       }
     },
     "youtube": {
@@ -1298,9 +1314,18 @@
         "postId": "6b21299fb9a0f133eda086c3",
         "franja": "07:30",
         "cuando": "2026-12-15T07:30",
+        "estado": "failed",
+        "url": "",
+        "en": "2026-12-15T11:50:44.892Z",
+        "error": "YouTube upload session initialization failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+      },
+      "2026-12-15-bancolombia-banco-agricola": {
+        "postId": "6b213ca0b56c40b3872ddfa7",
+        "franja": "10:30",
+        "cuando": "2026-12-15T10:30",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-15T11:50:44.892Z"
+        "en": "2026-12-15T13:10:39.812Z"
       }
     }
   },
