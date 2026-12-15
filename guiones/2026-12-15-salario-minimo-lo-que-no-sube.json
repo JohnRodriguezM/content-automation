@@ -1,0 +1,266 @@
+{
+  "id": "2026-12-15-salario-minimo-lo-que-no-sube",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué [[no sube]] con el salario mínimo?",
+    "dato": "El mínimo sube 10,1 %",
+    "foto": "1.1"
+  },
+  "tema": "Con el mínimo de 2027 subiendo 10,1 %, no todo sube igual: desde la Ley 2294 de 2023 (Plan Nacional de Desarrollo) las multas de tránsito y las cuotas moderadoras y copagos de la EPS van en UVB, que sube con la inflación (cerca de 6 %, estimado de La FM); siguen atadas al mínimo la pensión mínima, los topes de vivienda VIS y, según abogados, cuotas de administración",
+  "pregunta_principal": "¿Cuál cobro te pega más cuando sube?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El mínimo sube 10,1 %. Pero hay cobros que ya no suben con él. ¿Cuáles?",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ya no suben"
+      ],
+      "titulo": "Cobros que [[no suben]] con él"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Antes, muchas tarifas se medían en salarios mínimos.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "salarios mínimos"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Antes: todo en [[salarios mínimos]]",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2023, el Plan de Desarrollo pasó varias a la UVB, que sube con la inflación.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "UVB"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "De salarios mínimos a [[UVB]]",
+          "icono": "documentos"
+        }
+      ],
+      "segun": "según La FM"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Siguen atadas al mínimo la pensión mínima y los topes de vivienda VIS.",
+      "imagenes": [
+        {
+          "busqueda": "Torres del Parque Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pensión mínima"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Pensión mínima"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Topes de vivienda VIS"
+            }
+          ]
+        }
+      ],
+      "segun": "según Bloomberg Línea"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y, según abogados, muchas cuotas de administración.",
+      "imagenes": [
+        {
+          "busqueda": "Torres del Parque Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuotas de administración"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En cambio, las multas de tránsito y las cuotas moderadoras ya van en UVB.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "multas de tránsito"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Multas de tránsito"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Cuotas moderadoras EPS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Subirían cerca del 6 %, no el 10,1 %.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "10,1 %",
+            "texto": "sube el salario mínimo",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "≈6 %",
+            "texto": "multas y cuotas (UVB)",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "segun": "según La FM"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuál cobro te pega más cuando sube?",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El salario mínimo de 2027 sube 10,1 %, pero no todo lo que antes se medía en salarios mínimos sube igual. Desde la Ley 2294 de 2023 (Plan Nacional de Desarrollo), varios cobros quedaron desindexados y se calculan en UVB, una unidad que se actualiza con la inflación. Entre ellos están las multas de tránsito y las cuotas moderadoras y copagos de la EPS, que según La FM subirían alrededor de 6 % en 2027, no 10,1 % (La FM, Consultorsalud).\n\nSiguen atados al mínimo, entre otros, la pensión mínima (la Constitución dice que ninguna pensión puede ser inferior al salario mínimo) y los topes para subsidios de vivienda de interés social y prioritario; un abogado consultado por Bloomberg Línea incluye también las cuotas de administración de propiedad horizontal y algunas multas y sanciones.\n\nFuentes: La FM (15 dic. 2026), Bloomberg Línea (4 dic. 2026), Consultorsalud (2026), Constitución Política, art. 48.",
+  "hashtags": [
+    "#SalarioMínimo",
+    "#SalarioMínimo2027",
+    "#UVB",
+    "#Colombia",
+    "#Economía"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Por la Ley 2294 de 2023 muchos valores están desindexados del salario mínimo; cuotas moderadoras y copagos de la EPS y multas de tránsito se calculan en UVB, que se actualiza con la inflación; para 2027 subirían cerca de 6 %, no 10,1 %",
+      "url": "https://www.lafm.com.co/economia/como-cambian-las-cuotas-moderadas-de-eps-el-soat-y-las-multas-con-el-aumento-del-salario-minimo-para-2027-420326"
+    },
+    {
+      "afirmacion": "Copagos y cuotas moderadoras 2026: montos y topes en UVB (Circular Externa 048 de 2025 de MinSalud)",
+      "url": "https://consultorsalud.com/copagos-y-cuotas-moderadoras-2026/"
+    },
+    {
+      "afirmacion": "Siguen indexados al salario mínimo, entre otros, las pensiones mínimas, los topes de acceso a subsidios de vivienda de interés social y prioritario, las cuotas de administración de propiedad horizontal y algunas multas y sanciones (abogado Vicente Umaña, Posse Herrera Ruiz)",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/lista-de-servicios-y-tarifas-que-suben-de-precio-con-el-salario-minimo-2027-en-colombia/"
+    },
+    {
+      "afirmacion": "Constitución, art. 48: ninguna pensión podrá ser inferior al salario mínimo legal mensual vigente",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991_pr001.html"
+    }
+  ],
+  "respuesta": [
+    "multas de tránsito"
+  ]
+}

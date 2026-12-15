@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-15-salario-minimo-2027-noticia",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Cuánto quedó el [[salario mínimo]] de 2027?",
+    "dato": "Primer acuerdo desde 2022",
+    "foto": "1.1"
+  },
+  "tema": "Hubo acuerdo: el salario mínimo de 2027 sube 10,1 % a $1.927.746 y el auxilio de transporte 18,13 % a $294.254 ($2.222.000 en total); primer acuerdo de la mesa de concertación desde 2022 (2024, 2025 y 2026 fueron por decreto)",
+  "pregunta_principal": "¿Te parece justo el 10,1 % o te quedó corto?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Por primera vez desde 2022, empresarios y sindicatos firmaron el salario mínimo. ¿Cuánto quedó?",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "desde 2022"
+      ],
+      "titulo": "Primer acuerdo [[desde 2022]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Los tres últimos aumentos los fijó el Gobierno por decreto.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por decreto"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "3 años",
+          "etiqueta": "alza del mínimo por decreto: 2024-2026",
+          "icono": "documentos"
+        }
+      ],
+      "segun": "según Infobae"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Los empresarios ofrecían 6,77 %; las centrales pedían 16 %.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,77 %",
+        "16 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "6,77 %",
+            "texto": "ofrecían los empresarios",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "16 %",
+            "texto": "pedían las centrales",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ayer quedaron en 8,86 contra 14,4. Y hoy, último día del primer plazo, firmaron.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "firmaron"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Hoy [[firmaron]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] El auxilio de transporte sube 18,13 %, casi el doble.",
+      "imagenes": [
+        {
+          "busqueda": "TransMilenio Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18,13 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+18,13 %",
+          "etiqueta": "auxilio de transporte 2027: $294.254",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y el mínimo sube 10,1 %: queda en 1.927.746 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.927.746"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+10,1 %",
+          "etiqueta": "salario mínimo 2027: $1.927.746",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Con auxilio, son 2.222.000 pesos al mes desde enero.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Colombian peso banknotes",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.222.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$2.222.000",
+          "etiqueta": "al mes con auxilio, desde enero de 2027",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Te parece justo o te quedó corto?",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Hubo acuerdo. Este 15 de diciembre, el día en que vencía el primer plazo legal, Gobierno, centrales obreras y gremios acordaron que el salario mínimo de 2027 sube 10,1 %: pasa de $1.750.905 a $1.927.746, es decir, $176.841 más (Infobae, Portafolio).\n\nEl auxilio de transporte sube 18,13 %, de $249.095 a $294.254, así que quien lo recibe (hasta dos salarios mínimos) tendrá $2.222.000 al mes desde el 1 de enero de 2027. Los empresarios habían empezado ofreciendo 6,77 % y las centrales pidiendo 16 %; el 14 de diciembre estaban en 8,86 % y 14,4 % (Infobae).\n\nEs el primer acuerdo en la mesa de concertación desde 2022: los aumentos de 2024, 2025 y 2026 se fijaron por decreto (Infobae).\n\nFuentes: Infobae (15 dic. 2026), Portafolio (15 dic. 2026).",
+  "hashtags": [
+    "#SalarioMínimo",
+    "#SalarioMínimo2027",
+    "#Colombia",
+    "#AuxilioDeTransporte",
+    "#Economía"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Acuerdo el 15-dic-2026 (día del primer plazo): mínimo 2027 sube 10,1 %, de $1.750.905 a $1.927.746 (+$176.841); auxilio de transporte +18,13 %, de $249.095 a $294.254; total $2.222.000 desde el 1 de enero; auxilio para quienes ganan hasta dos mínimos; empresarios 6,77 % → 8,86 %, centrales 16 % → 14,4 %; primer acuerdo desde 2022, 2024-2026 por decreto",
+      "url": "https://www.infobae.com/colombia/2026/12/15/hubo-acuerdo-para-el-salario-minimo-de-2027-el-monto-definitivo-sera-de-mas-de-2000000/"
+    },
+    {
+      "afirmacion": "Salario mínimo 2027 sube 10,1 %, de $1.750.905 a $1.927.746 (diferencia de $176.841); acuerdo tras tres años",
+      "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366"
+    }
+  ],
+  "respuesta": [
+    "1.927.746"
+  ]
+}
