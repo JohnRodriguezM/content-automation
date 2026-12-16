@@ -6,8 +6,13 @@ on:
   workflow_dispatch:
     inputs:
       clientes:
-        description: "Carpetas de clientes en Drive (clientes/<cliente>), separadas por espacio"
-        required: true
+        description: "Carpetas de clientes en Drive (clientes/<cliente>), separadas por espacio (modo perfiles)"
+        required: false
+        default: ""
+      modo:
+        description: "perfiles (perfil.json de cada cliente) | candidatos (usuarios de drive:clientes/_prospectos/candidatos.txt)"
+        required: false
+        default: "perfiles"
 
 permissions:
   contents: read
@@ -18,6 +23,8 @@ jobs:
     timeout-minutes: 10
     env:
       CLIENTES: ${{ inputs.clientes }}
+      MODO: ${{ inputs.modo }}
+      META_TOKEN: ${{ secrets.META_TOKEN }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
