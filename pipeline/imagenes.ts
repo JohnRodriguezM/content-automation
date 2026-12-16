@@ -200,9 +200,14 @@ const coinciden = (q: string, tags: string) => {
   const t = new Set(palabras(tags));
   return [...new Set(palabras(q))].filter((w) => t.has(w)).length;
 };
-/** Los que más palabras comparten con la búsqueda (al menos una), en el orden de Pixabay. */
+/**
+ * Los que más palabras comparten con la búsqueda, en el orden de Pixabay. Con una sola palabra basta que coincida; con
+ * dos o más, tienen que coincidir dos: con una sola, "bank vault door" trajo una catedral (por "door"), "colombian
+ * peso bills" un tucán y "retirement savings jar" un frasco de miel (15-dic). Mejor sin foto que con una equivocada.
+ */
+const minimo = (q: string) => Math.min(2, new Set(palabras(q)).size);
 const relevantes = <T,>(xs: T[], q: string, tags: (x: T) => string): T[] => {
-  const con = xs.map((x) => ({ x, n: coinciden(q, tags(x)) })).filter((y) => y.n > 0);
+  const con = xs.map((x) => ({ x, n: coinciden(q, tags(x)) })).filter((y) => y.n > 0 && y.n >= minimo(q));
   const max = Math.max(0, ...con.map((y) => y.n));
   return con.filter((y) => y.n === max).map((y) => y.x);
 };
@@ -213,7 +218,7 @@ async function buscarPixabay(q: string, usadas: Set<string>, semilla: string): P
     const datos = await pedirPixabay("", q, { image_type: "photo", orientation, min_width: "960" });
     const buenas = relevantes(
       (datos?.hits ?? []).filter(
-        (h: any) => h.largeImageURL && !conPersonas(h.tags) && !conPersonas(h.pageURL) && !usadas.has(h.largeImageURL) && Math.max(h.imageWidth, h.imageHeight) >= 1280,
+        (h: any) => h.largeImageURL && !conPersonas(h.tags) && !conPersonas(h.pageURL) && !usadas.has(h.pageURL) && Math.max(h.imageWidth, h.imageHeight) >= 1280,
       ),
       q,
       (h: any) => h.tags,
@@ -248,7 +253,7 @@ async function buscarPixabayVideo(q: string, usadas: Set<string>, semilla: strin
       const horizontal = vs.filter((v: any) => v.width >= v.height && v.height === 1080).sort((a: any, b: any) => b.width - a.width)[0];
       return { h, v: vertical ?? horizontal, vertical: Boolean(vertical) };
     })
-    .filter((x: any) => x.v && x.v.thumbnail && !usadas.has(x.v.thumbnail) && coinciden(q, x.h.tags) > 0);
+    .filter((x: any) => x.v && x.v.thumbnail && !usadas.has(x.h.pageURL) && coinciden(q, x.h.tags) >= minimo(q));
   const verticales = relevantes(candidatos.filter((x: any) => x.vertical), q, (x: any) => x.h.tags);
   const x = (elegir(verticales, semilla + q) ?? elegir(relevantes(candidatos, q, (x: any) => x.h.tags), semilla + q)) as any;
   if (!x) return null;
@@ -321,7 +326,7 @@ async function descargar(url: string): Promise<Response> {
 export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () => Promise<void>): Promise<Guion> {
   const dir = path.join(RAIZ, "public", "img", g.id);
   await mkdir(dir, { recursive: true });
-  const usadas = new Set(g.escenas.flatMap((e) => e.imagenes.map((i) => i.url).filter(Boolean) as string[]));
+  const usadas = new Set(g.escenas.flatMap((e) => e.imagenes.flatMap((i) => [i.url, i.pagina]).filter(Boolean) as string[]));
   // Búsqueda repetida en el guion (p. ej. el cierre vuelve a la foto del gancho): si no hay otra foto, se reusa la misma
   const yaResueltas = new Map<string, Imagen>();
   const pendientes: { i: number; j: number; img: Imagen; rel: string }[] = [];
@@ -362,6 +367,7 @@ export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () =
         img.clip = undefined;
         videoPendiente = video;
         usadas.add(c.url);
+        usadas.add(c.pagina); // Pixabay cambia la URL de la imagen en cada pedido: la misma foto se reconoce por su página
       }
       const r = await descargar(img.url!);
       if (!r.ok) {
