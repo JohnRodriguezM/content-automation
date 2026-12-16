@@ -25,10 +25,10 @@ const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, " ");
 
 /**
  * E9 (John, 15-dic): "Día N hablando de marcas colombianas hasta que una me dé una entrevista". Un solo video del Día por fecha,
- * con el número que le toca (Día 1 = 19-dic), "Día N" como serie de la portada y la marca con su cuenta oficial
+ * con el número que le toca (Día 1 = 16-dic; John lo adelantó el 15-dic), "Día N" como serie de la portada y la marca con su cuenta oficial
  * verificada en temas/cuentas-marcas.json (de ahí salen los @ y el collab de Instagram).
  */
-const INICIO_E9 = "2026-12-19";
+const INICIO_E9 = "2026-12-16";
 async function revisarDia(g: Guion, errores: string[], avisos: string[]) {
   const d = g.dia!;
   const fecha = g.id.slice(0, 10);
