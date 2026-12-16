@@ -11,6 +11,10 @@ on:
         description: "Ruta en Drive de un video para probar solo la transcripción (sin indexar)"
         required: false
         default: ""
+      recortar:
+        description: "1 = volver a cortar desde el original los clips con encuadre viejo o marcados con recortar: true"
+        required: false
+        default: ""
   schedule:
     - cron: "23 0-3,12-23 * * *" # cada hora de 7:23 a. m. a 10:23 p. m. de Bogotá
 
@@ -65,7 +69,9 @@ jobs:
           RCLONE_CONFIG_DRIVE_SCOPE: drive
           RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
           RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
-        run: node pipeline/caras.mjs indexar
+        run: |
+          node pipeline/caras.mjs indexar
+          if [ "${{ inputs.recortar }}" = "1" ]; then node pipeline/caras.mjs recortar; fi
       - name: Guardar el índice
         if: steps.hay.outputs.n != '0'
         run: |
