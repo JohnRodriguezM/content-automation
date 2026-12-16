@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-19-avon-natura",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Avon]]?",
+    "dato": "Ya no es gringa",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Avon nació en Nueva York en 1886; Natura (Brasil, 1969) la compró por unos US$2.000 millones (acuerdo 2019, cierre enero 2020) y quedó cuarta en belleza del mundo; en 2025 vendió Avon International a Regent por una libra esterlina pero se quedó con Avon en Latinoamérica, con foco en México y Colombia",
+  "pregunta_principal": "Sígueme: en el próximo, Margarita contra Yupi.",
+  "promesa": "Margarita contra Yupi",
+  "respuesta": [
+    "Natura",
+    "brasileña"
+  ],
+  "caption": "¿Quién es el dueño de Avon? La marca nació en 1886 en Nueva York, fundada por David H. McConnell (Wikipedia). Pero la Avon que se vende en Colombia hoy es de Natura, la empresa brasileña de cosméticos que empezó en 1969 como una tiendita de su fundador, Luiz Seabra (Portafolio, 7 ene. 2020).\n\nNatura acordó comprar Avon en 2019 por cerca de US$2.000 millones. Juntas quedaron como el cuarto grupo de belleza del mundo y el primero en venta directa, con unos 6,3 millones de representantes (Expansión, 23 may. 2019). La compra se cerró el 3 de enero de 2020 (Portafolio).\n\nEl giro: en 2025 Natura vendió Avon International a la estadounidense Regent por un valor simbólico de una libra esterlina. La venta, cerrada el 31 de diciembre de 2025, no incluyó a Latinoamérica: la marca Avon en la región sigue con Natura (EFE en Swissinfo, 3 ene. 2026), que dijo que se concentrará en mercados clave como México y Colombia (Bloomberg Línea, 18 sep. 2025).\n\nFuentes: Bloomberg Línea (18 sep. 2025), Swissinfo/EFE (3 ene. 2026), Expansión (23 may. 2019), Portafolio (7 ene. 2020), Wikipedia \"Avon Products\".",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Avon",
+    "#Natura",
+    "#Belleza",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Natura vende Avon International a Regent por una libra esterlina; las operaciones de América Latina quedan fuera de la venta; Natura se concentrará en mercados clave como México y Colombia",
+      "url": "https://www.bloomberglinea.com/negocios/que-pasara-con-avon-en-latinoamerica-tras-su-venta-por-parte-de-natura/"
+    },
+    {
+      "afirmacion": "La venta se concluyó el 31 de diciembre de 2025 por un valor simbólico de una libra esterlina; la marca Avon en América Latina permanece con Natura",
+      "url": "https://www.swissinfo.ch/spa/la-brasile%C3%B1a-natura-concluye-venta-de-avon-pero-mantiene-las-operaciones-en-am%C3%A9rica-latina/90719669"
+    },
+    {
+      "afirmacion": "Natura compró Avon por cerca de US$2.000 millones; el grupo quedó cuarto de belleza en el mundo y primero en venta directa, con 6,3 millones de representantes",
+      "url": "https://expansion.mx/empresas/2019/05/23/avon-ya-es-latina-y-este-es-el-plan-de-natura-tras-su-compra"
+    },
+    {
+      "afirmacion": "Natura empezó en 1969 como una pequeña tienda de su fundador Luiz Seabra; cerró la compra de Avon el 3 de enero de 2020",
+      "url": "https://www.portafolio.co/negocios/empresas/la-cuarta-empresa-de-belleza-mundial-536929"
+    },
+    {
+      "afirmacion": "Avon fue fundada en 1886 en Nueva York por David H. McConnell",
+      "url": "https://en.wikipedia.org/wiki/Avon_Products"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Avon nació en Nueva York en 1886. Pero la de Colombia ya no es gringa. ¿Sabes de dónde es?",
+      "destacar": [
+        "1886"
+      ],
+      "titulo": "Ya no es [[gringa]]",
+      "imagenes": [
+        {
+          "busqueda": "lipstick makeup",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "new york skyline",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2019 la compraron por unos 2.000 millones de dólares.",
+      "destacar": [
+        "2.000 millones"
+      ],
+      "fecha": "2019",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$2.000 M",
+          "etiqueta": "lo que pagaron por Avon",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "perfume bottle",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "makeup brushes",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Juntas quedaron cuartas en belleza en el mundo.",
+      "destacar": [
+        "cuartas"
+      ],
+      "segun": "según Expansión",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6,3 M",
+          "etiqueta": "representantes de venta directa",
+          "icono": "celular"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "cosmetics catalog",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "nail polish bottles",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2025 vendió la Avon de afuera por una libra.",
+      "destacar": [
+        "una libra"
+      ],
+      "fecha": "DIC. 2025",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "US$2.000 M",
+            "texto": "lo que pagó (2019)",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "£1",
+            "texto": "Avon International (2025)",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "british pound coin",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "stock market chart red",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Se quedó con la de Latinoamérica: su foco, México y Colombia.",
+      "destacar": [
+        "México",
+        "Colombia"
+      ],
+      "segun": "según Bloomberg Línea",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Colombia"
+            },
+            {
+              "lugar": "monterrey",
+              "etiqueta": "México"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "colombia flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "mexico flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es de Natura, brasileña. Nació en 1969 como una tiendita.",
+      "destacar": [
+        "Natura",
+        "1969"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "saopaulo",
+          "etiqueta": "Natura · Brasil"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Edifício Copan São Paulo"
+        },
+        {
+          "busqueda": "brazil flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La gringa de 1886 hoy responde en portugués.",
+      "destacar": [
+        "portugués"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "De Nueva York a [[São Paulo]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "cosmetics flat lay",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "skincare cream jar",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Margarita contra Yupi.",
+      "destacar": [
+        "Margarita contra Yupi"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "lipstick makeup",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ]
+}

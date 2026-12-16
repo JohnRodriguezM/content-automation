@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-19-margarita-contra-yupi",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Margarita]] o [[Yupi]]?",
+    "dato": "Una juega en otra liga",
+    "foto": "1.2",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Margarita contra Yupi: Yupi (Cali, 1978, hermanos Gilinski) tiene cerca del 11 % de los pasabocas; Margarita es de PepsiCo, que facturó $2,3 billones en Colombia en 2025 y tiene más del 60 % de las papas fritas de paquete; desde octubre de 2025 Yupi la controla Grupo Nutresa (Jaime Gilinski)",
+  "pregunta_principal": "¿Tú eres de Margarita o de Yupi?",
+  "respuesta": [
+    "Nutresa"
+  ],
+  "caption": "Margarita contra Yupi: ¿quién gana la pelea por los pasabocas en Colombia?\n\nYupi nació en 1978 en Cali, fundada por los hermanos Lazar e Isaac Gilinski. Empezó en Yumbo con Yupis y Tozineta, lanzó Rizadas en 1995 y compró Mekato en 2004. Según El Tiempo (26 mar. 2025), tiene cerca del 11 % del mercado y en 2023 tuvo ingresos por $329.367 millones (Supersociedades).\n\nMargarita juega en otra liga: es de PepsiCo, que en Colombia tuvo ingresos operacionales por $2,3 billones en 2025 (Semana, 27 sep. 2026) y tiene más del 60 % del mercado de papas fritas de paquete; solo su planta de Guarne produce unos 2,5 millones de paquetes al día (La República, 1 oct. 2026).\n\nEl giro: en octubre de 2025, Grupo Nutresa, que preside Jaime Gilinski, tomó el control de Inversionista Alcora, la dueña de Productos Yupi (Portafolio y El Colombiano, 25 oct. 2025).\n\nFuentes: El Tiempo (26 mar. 2025), Semana (27 sep. 2026), La República (1 oct. 2026), Portafolio (25 oct. 2025), El Colombiano (25 oct. 2025).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Margarita",
+    "#Yupi",
+    "#Pasabocas",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Yupi fue fundada en 1978 por los hermanos Lazar e Isaac Gilinski, arrancó en Yumbo, lanzó Rizadas en 1995; tiene cerca del 11 % del mercado; ingresos 2023 de $329.367 millones",
+      "url": "https://www.eltiempo.com/economia/empresas/exclusivo-detalles-de-la-operacion-y-el-precio-que-pagaria-nutresa-por-el-40-de-la-reconocida-compania-yupi-3437917"
+    },
+    {
+      "afirmacion": "PepsiCo en Colombia tuvo ingresos operacionales por $2,3 billones en 2025",
+      "url": "https://www.semana.com/economia/empresas/articulo/pepsico-realizara-millonaria-inversion-en-colombia-durante-los-proximos-cinco-anos/202603/"
+    },
+    {
+      "afirmacion": "PepsiCo tiene más del 60 % del mercado de papas fritas de paquete en Colombia; Guarne produce unos 2,5 millones de paquetes al día de Margarita, Doritos, DeTodito y otras",
+      "url": "https://www.larepublica.co/empresas/desde-su-planta-de-guarne-pepsico-produce-2-5-millones-de-snacks-al-dia-4493867"
+    },
+    {
+      "afirmacion": "Grupo Nutresa tomó el control de Inversionista Alcora, dueña de Productos Yupi, por escisión parcial (25 oct. 2025)",
+      "url": "https://www.portafolio.co/negocios/empresas/grupo-nutresa-adquiere-el-control-de-productos-yupi-tras-escision-de-sociedad-alcora-642989"
+    },
+    {
+      "afirmacion": "Grupo Nutresa, liderado por Jaime Gilinski, tomó el control total de Alcora, principal accionista de Productos Yupi",
+      "url": "https://www.elcolombiano.com/negocios/grupo-nutresa-control-total-productos-yupi-adquisicion-alcora-OA30304813"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Margarita contra Yupi: la pelea por tus papas de paquete. ¿Sabes quién va ganando?",
+      "destacar": [
+        "Margarita",
+        "Yupi"
+      ],
+      "titulo": "¿[[Margarita]] o [[Yupi]]?",
+      "imagenes": [
+        {
+          "busqueda": "potato chips falling",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Traditionelle kartoffelchips"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Yupi nació en Cali en 1978, de dos hermanos Gilinski.",
+      "destacar": [
+        "Cali",
+        "1978"
+      ],
+      "fecha": "1978",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "cali",
+              "etiqueta": "Cali · Yupi, 1978"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Plaza de Cayzedo, Cali (10814159486)"
+        },
+        {
+          "busqueda": "corn snacks bowl",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según El Tiempo, tiene cerca del 11 % del mercado.",
+      "destacar": [
+        "11 %"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~11 %",
+          "etiqueta": "del mercado, Yupi",
+          "progreso": 0.11
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "snack packets shelf",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "snack aisle supermarket",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Margarita juega en otra liga: es de PepsiCo, la de Doritos.",
+      "destacar": [
+        "PepsiCo"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "PepsiCo: Margarita y Doritos"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Yupi: Rizadas, Yupis y Tosti"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Guarne Antioquia"
+        },
+        {
+          "busqueda": "potato field harvest",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "PepsiCo facturó 2,3 billones en Colombia en 2025.",
+      "destacar": [
+        "2,3 billones"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$0,33 bill",
+            "texto": "Yupi, ingresos 2023",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$2,3 bill",
+            "texto": "PepsiCo Colombia, 2025",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "factory conveyor belt",
+          "fuente": "pixabay-video"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Y tiene más del 60 % de las papas fritas de paquete.",
+      "destacar": [
+        "60 %"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+60 %",
+          "etiqueta": "papas fritas de paquete, PepsiCo",
+          "progreso": 0.6
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "potato chips bowl",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "raw potatoes sack",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Pero desde 2025 a Yupi la controla Nutresa, la de Jaime Gilinski.",
+      "destacar": [
+        "Nutresa"
+      ],
+      "fecha": "OCT. 2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Yupi ya no pelea [[sola]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Medellín panorámica"
+        },
+        {
+          "busqueda": "chess pieces board",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Margarita o de Yupi?",
+      "destacar": [
+        "Margarita",
+        "Yupi"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Traditionelle kartoffelchips"
+        }
+      ]
+    }
+  ]
+}

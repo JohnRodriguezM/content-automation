@@ -1,0 +1,250 @@
+{
+  "id": "2026-12-19-offcorss-hernandez",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Offcorss]]?",
+    "dato": "Suena gringa, ¿lo es?",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Offcorss, la marca de ropa infantil que suena gringa, es de una pareja antioqueña: Juan Camilo Hernández y María Gloria Mejía la fundaron en 1979 porque no encontraban ropa de colores para su primer hijo; el nombre viene de 'of course' mal escrito; sus primeras prendas se vendieron en el Éxito; hoy tiene el 12 % del mercado de ropa infantil y vende en más de 20 países",
+  "pregunta_principal": "¿Quién es el dueño de Offcorss?",
+  "respuesta": [
+    "Hernández",
+    "Mejía"
+  ],
+  "promesa": "Día 4",
+  "caption": "¿Quién es el dueño de Offcorss? Una pareja colombiana: Juan Camilo Hernández y María Gloria Mejía, según El Tiempo y El Colombiano, que la describe como una \"icónica empresa antioqueña\". La fundaron en 1979 (Valora Analitik): María Gloria trabajaba en una fábrica de ropa infantil y no encontraba ropa de colores para su primer hijo, así que la diseñaron ellos (El Tiempo).\n\nEl nombre viene de \"Off course\" (\"por supuesto\"): según El Tiempo, un empleado lo escribió \"offcors\" y su amigo Michael Arnau, de la agencia DDB, le agregó la s final. Las primeras prendas se vendieron en el Éxito (Valora Analitik), y la primera tienda propia abrió en 1993 en Salitre Plaza, Bogotá (El Tiempo).\n\nHoy tiene el 12 % del mercado de ropa infantil, más de 100 tiendas propias y exporta a más de 20 países (Valora Analitik, 2024). En 2026 abrió 11 tiendas, sobre todo en municipios pequeños como Buga, Sonsón y Puerto Gaitán (Portafolio, 2 dic. 2026).\n\nFuentes: El Tiempo (29 may. 2023), El Colombiano (28 jul. 2023), Valora Analitik (11 may. 2024), Portafolio (2 dic. 2026).",
+  "hashtags": [
+    "#Offcorss",
+    "#DeQuienEs",
+    "#RopaInfantil",
+    "#MarcasColombianas",
+    "#Antioquia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Los fundadores son Juan Camilo Hernández y María Gloria Mejía; María Gloria no encontraba ropa de colores para su primer hijo y la diseñaron; el nombre viene de 'Off Course', un empleado lo escribió 'offcors' y Michael Arnau (DDB) le agregó la s final; primera tienda en 1993 en Salitre Plaza",
+      "url": "https://www.eltiempo.com/economia/empresas/quien-es-el-dueno-de-offcorss-empresa-de-moda-para-ninos-en-colombia-772776"
+    },
+    {
+      "afirmacion": "Offcorss se fundó en 1979; las primeras prendas se vendieron en el Éxito; 106 tiendas propias; exporta a más de 20 países; 12 % del mercado de ropa infantil",
+      "url": "https://www.valoraanalitik.com/la-historia-de-offcorss-la-marca-colombiana-de-ropa-infantil/"
+    },
+    {
+      "afirmacion": "Juan Camilo Hernández, cofundador de Offcorss con su esposa María Gloria Mejía; 'icónica empresa antioqueña'; el nombre salió de un 'Of course' de Michel Arnau",
+      "url": "https://www.elcolombiano.com/negocios/historia-de-juan-camilo-hernandez-creador-de-offcorss-ropa-para-ninos-JE22044418"
+    },
+    {
+      "afirmacion": "En 2026 Offcorss abrió 11 tiendas, sobre todo en municipios pequeños como Buga, Sonsón y Puerto Gaitán",
+      "url": "https://www.portafolio.co/negocios/empresas/el-2026-de-offcorss-11-nuevas-tiendas-expansion-en-el-extranjero-y-retos-por-el-terremoto-del-10-de-agosto-507569"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Offcorss suena gringa. Pero su nombre es un error de ortografía. ¿Sabes de quién es?",
+      "destacar": [
+        "error de ortografía"
+      ],
+      "titulo": "Un nombre [[mal escrito]]",
+      "imagenes": [
+        {
+          "busqueda": "kids clothes hanging rack",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "colorful baby clothes",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Viene de «of course»: «por supuesto».",
+      "destacar": [
+        "of course"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Of course",
+            "texto": "por supuesto, en inglés",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "Offcorss",
+            "texto": "como quedó escrito",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "english dictionary page",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "typewriter keys closeup",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Alguien lo escribió mal, y un amigo publicista le sumó una s.",
+      "destacar": [
+        "una s"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Lo escriben «offcors»"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Un publicista le suma la s"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "handwriting pen notebook",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "letter blocks alphabet",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Nació en 1979: una pareja no encontraba ropa de colores para su hijo.",
+      "destacar": [
+        "1979",
+        "ropa de colores"
+      ],
+      "fecha": "1979",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1979",
+          "etiqueta": "ropa de colores para su primer hijo",
+          "icono": "bombilla"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "sewing machine needle fabric",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colorful fabric rolls",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Sus primeras prendas se vendieron en el Éxito.",
+      "destacar": [
+        "Éxito"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Primero, en las góndolas del [[Éxito]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "clothing store hangers",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "folded children t-shirts",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Sus dueños: Juan Camilo Hernández y María Gloria Mejía. Es antioqueña.",
+      "destacar": [
+        "Hernández",
+        "Mejía"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "medellin",
+              "etiqueta": "Antioquia · Offcorss"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Medellín Metro"
+        },
+        {
+          "busqueda": "baby shoes colorful",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Hoy: 12 % del mercado infantil y más de 20 países.",
+      "destacar": [
+        "12 %",
+        "20 países"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12 %",
+          "etiqueta": "del mercado de ropa infantil",
+          "progreso": 0.12,
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "cardboard boxes shipping",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "world map pins",
+          "fuente": "pixabay"
+        }
+      ],
+      "fecha": "HOY"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 4 del reto.",
+      "destacar": [
+        "Día 4"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "smartphone notification screen",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ]
+}
