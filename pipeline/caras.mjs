@@ -92,6 +92,18 @@ export const FRASES = [
   [55, "H", "No me voy a rendir."],
   [56, "I", "Sígueme: en el próximo viene el reto del día."],
   [57, "I", "Cuéntame en los comentarios, te leo."],
+  // 16-dic, John: "no me gustan los mensajes que suenan como necesitados". Versiones naturales, con seguridad.
+  [58, "G", "Vamos con la marca de hoy."],
+  [59, "G", "La historia de hoy me encanta."],
+  [60, "G", "Esta marca tiene una historia que vale la pena."],
+  [61, "H", "Mañana seguimos."],
+  [62, "H", "Y esto apenas empieza."],
+  [63, "H", "Si los conoces, ya sabes qué hacer."],
+  [64, "B", "¿Tienes cuenta en este banco? Mira esto.", /\b(banco|bancolombia|davivienda|bbva|nequi|daviplata|nu\b|billetera|ita[uú]|scotiabank|av villas|popular|occidente|serfinanza|falabella financiero)/i],
+  [65, "B", "Si mercas aquí, esto te interesa.", /\b(supermercado|\bd1\b|\bara\b|[ée]xito|carulla|olímpica|olimpica|jumbo|metro|makro|isimo|justo y bueno|surtimax|alkosto)/i],
+  [66, "B", "Esto te lo has tomado toda la vida.", /\b(gaseosa|postob[oó]n|colombiana|coca-cola|pony malta|cerveza|bavaria|aguila|águila|poker|jugos? hit|h2o|hatsu|cifrut)/i],
+  [67, "D", "Me la pidieron, así que aquí va la parte 2."],
+  [68, "F", "¿Qué marca quieres que investigue?"],
 ].map(([numero, seccion, texto, claves]) => ({ numero, seccion, texto, claves }));
 
 const log = (...a) => console.log(...a);
@@ -295,7 +307,7 @@ async function elegir(rutaGuion) {
   if (g.dia) {
     const persona = g.dia.tipo === "persona";
     const G = listos.filter((x) => x.seccion === "G");
-    const propios = G.filter((x) => (persona ? [49, 50] : [46, 47, 48]).includes(x.numero));
+    const propios = G.filter((x) => (persona ? [49, 50].includes(x.numero) : ![49, 50].includes(x.numero)));
     const abre = propios.length ? propios : G.filter((x) => !persona ? ![49, 50].includes(x.numero) : true);
     const H = listos.filter((x) => x.seccion === "H");
     if (!abre.length && !H.length) return log(`${g.id}: Día sin clips de cara listos (secciones G y H): sale sin cara`);
