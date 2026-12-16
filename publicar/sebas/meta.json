@@ -105,6 +105,19 @@
         "error": "GET 1591624174023660: API access blocked.",
         "en": "2026-12-16T18:33:44.595Z"
       }
+    },
+    "2026-12-16 13:30": {
+      "item": "corto:2026-12-16-valor-hora-2027",
+      "ig": {
+        "intentos": 3,
+        "error": "POST 17841403086269261/media: API access blocked.",
+        "en": "2026-12-16T19:34:46.272Z"
+      },
+      "fb": {
+        "intentos": 3,
+        "error": "GET 1591624174023660: API access blocked.",
+        "en": "2026-12-16T19:34:46.368Z"
+      }
     }
   }
 }
