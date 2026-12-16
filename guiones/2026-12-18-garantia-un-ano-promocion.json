@@ -1,0 +1,197 @@
+{
+  "id": "2026-12-18-garantia-un-ano-promocion",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "En promoción: [[1 año]] de garantía",
+    "dato": "Si no anunciaste otro plazo",
+    "foto": "1.1",
+    "serie": "Ley del cliente · 2/7"
+  },
+  "tema": "Garantía legal en la temporada: cubre también productos en promoción; si no se anunció otro plazo, es de un año para productos nuevos y tres meses para usados (art. 8 Ley 1480); la reparación es gratis y, si no se puede, se cambia o se devuelve el dinero (art. 11)",
+  "pregunta_principal": "¿Cuánto dura la garantía de lo que vendes si no dijiste nada?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Lo vendiste en promoción. ¿Igual tienes que dar garantía?",
+      "imagenes": [
+        {
+          "busqueda": "christmas shopping mall",
+          "fuente": "pixabay-video",
+          "modo": "completa",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "promoción"
+      ],
+      "titulo": "Garantía: [[1 año]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sí. La garantía legal cubre todo producto, también el que tiene descuento.",
+      "imagenes": [
+        {
+          "busqueda": "sale sign shop window",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "todo producto"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Si no anunciaste otro plazo, para un producto nuevo es un año.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un año"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 año",
+          "etiqueta": "garantía de un producto nuevo",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Si es usado, tres meses, salvo que el cliente acepte por escrito que va sin garantía.",
+      "imagenes": [
+        {
+          "busqueda": "electronics repair tools",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres meses"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] La reparación es gratis. Si no tiene arreglo, cambias el producto o devuelves la plata.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "gratis"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Reparación gratis"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Si no hay arreglo: cambio"
+            },
+            {
+              "icono": "dinero",
+              "texto": "O devolución del dinero"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según la SIC, para reclamar la garantía ni siquiera hace falta la factura.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "factura"
+      ],
+      "segun": "según la SIC"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] ¿Vas a dar otro plazo? Anúncialo antes de vender. Si no, manda el año.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "antes de vender"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio anuncia el plazo de garantía?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La garantía legal cubre todos los productos, también los que se venden en promoción, según la SIC y La República (3 nov. 2026). Si no se anunció otro plazo, el artículo 8 del Estatuto del Consumidor (Ley 1480 de 2011) fija un año para productos nuevos, contado desde la entrega. Para usados, tres meses, salvo que el comprador acepte por escrito que van sin garantía.\n\nEl artículo 11 dice que la reparación es gratuita, incluido el transporte si hace falta; si el bien no admite reparación, procede el cambio o la devolución del dinero. La SIC recuerda que para reclamar la garantía no es necesario presentar la factura. Si tienes dudas sobre un caso, revísalo con tu abogado o contador.\n\nFuentes: Ley 1480 de 2011 (arts. 8 y 11), SIC (Supernavidad), La República (3 nov. 2026), Alegra (15 dic. 2026).",
+  "hashtags": [
+    "#GarantiaLegal",
+    "#EstatutoDelConsumidor",
+    "#Comercio",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 8: a falta de término, un año para productos nuevos; usados sin garantía aceptada por escrito, tres meses. Art. 11: reparación gratuita; si no admite reparación, reposición o devolución",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_1480_2011.htm"
+    },
+    {
+      "afirmacion": "Todos los productos, incluso en promoción, tienen garantía; no es necesario presentar la factura para reclamarla",
+      "url": "https://www.sic.gov.co/minisitios/supernavidad-2019"
+    },
+    {
+      "afirmacion": "La garantía legal protege a todos los bienes; la promoción no la anula",
+      "url": "https://www.larepublica.co/consumo/una-promocion-no-es-excusa-para-negar-el-cambio-de-un-regalo-4514820"
+    },
+    {
+      "afirmacion": "Un año para productos nuevos si no se informó otro término; tres meses para usados",
+      "url": "https://blog.alegra.com/colombia/garantia-legal/"
+    }
+  ]
+}

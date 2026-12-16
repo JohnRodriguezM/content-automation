@@ -1,0 +1,189 @@
+{
+  "id": "2026-12-18-cambio-regalos-no-obligatorio",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "¿Cambiar un regalo? [[No obliga]]",
+    "dato": "Salvo que lo hayas anunciado",
+    "foto": "1.1",
+    "serie": "Ley del cliente · 1/7"
+  },
+  "tema": "Cambio de regalos en diciembre: si el producto está bien, el cambio no es obligatorio por ley; si el negocio anunció una política de cambios, la tiene que cumplir (art. 29 Ley 1480), y si el producto falla es garantía, aunque estuviera en promoción",
+  "pregunta_principal": "¿Un negocio está obligado a cambiar un regalo que no gustó?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Te traen un regalo que no gustó. ¿Tienes que cambiarlo?",
+      "imagenes": [
+        {
+          "busqueda": "gift box christmas",
+          "fuente": "pixabay-video",
+          "modo": "completa",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "regalo"
+      ],
+      "titulo": "¿Cambio? [[No siempre]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Después de Navidad llegan las bolsas con la talla equivocada.",
+      "imagenes": [
+        {
+          "busqueda": "shopping bags",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "talla"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Si el producto está bien, la ley no te obliga a cambiarlo.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no te obliga"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Cambio por gusto: [[opcional]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero ojo. Si anunciaste una política de cambios, ya te obliga.",
+      "imagenes": [
+        {
+          "busqueda": "price tags clothing store",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "te obliga"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El Estatuto del Consumidor dice que lo que anuncias te compromete.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "te compromete"
+      ],
+      "segun": "según la Ley 1480"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y si el producto falla, es garantía. Ahí no vale el letrero de promoción sin cambio.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "garantía"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "No gustó",
+            "texto": "cambio según tu política",
+            "icono": "pregunta"
+          },
+          "despues": {
+            "valor": "Falla",
+            "texto": "garantía, siempre",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Escribe tu política: plazo, recibo y etiquetas. Ponla visible y cúmplela.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "plazo",
+        "recibo"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú cambias regalos sin poner condiciones?",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "En diciembre muchos clientes llegan a cambiar regalos. Si el producto está en buen estado y solo no gustó, el cambio no es obligatorio por ley: depende de la política de cada tienda, según La República (3 nov. 2026) y Alegra (15 dic. 2026).\n\nPero si el negocio anunció una política de cambios, la tiene que cumplir en las condiciones anunciadas (plazo, recibo, etiquetas): el artículo 29 del Estatuto del Consumidor (Ley 1480 de 2011) dice que las condiciones anunciadas en la publicidad obligan al anunciante. Y si el producto tiene una falla, aplica la garantía legal, aunque haya estado en promoción: un letrero de \"sin cambio\" no la anula.\n\nFuentes: Ley 1480 de 2011 (arts. 7 y 29), La República (3 nov. 2026), Alegra (15 dic. 2026).",
+  "hashtags": [
+    "#EstatutoDelConsumidor",
+    "#Comercio",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Navidad"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "El cambio de un producto en buen estado que no gustó es opcional y depende de la política de la tienda; si se ofrece, debe cumplirse; la promoción no anula la garantía",
+      "url": "https://www.larepublica.co/consumo/una-promocion-no-es-excusa-para-negar-el-cambio-de-un-regalo-4514820"
+    },
+    {
+      "afirmacion": "No es obligatorio por ley el cambio por gusto; art. 29 Ley 1480: las condiciones anunciadas en la publicidad obligan al anunciante",
+      "url": "https://blog.alegra.com/colombia/garantia-legal/"
+    },
+    {
+      "afirmacion": "Ley 1480 de 2011: garantía legal (art. 7) y publicidad (art. 29)",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_1480_2011.htm"
+    }
+  ]
+}

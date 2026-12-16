@@ -1,0 +1,189 @@
+{
+  "id": "2026-12-18-retracto-5-dias-15-para-pagar",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Retracto: [[15 días]] para devolver",
+    "dato": "Si vendes por internet",
+    "foto": "1.1",
+    "serie": "Ley del cliente · 5/7"
+  },
+  "tema": "Derecho de retracto en ventas a distancia y con financiación del vendedor: el cliente tiene 5 días hábiles desde la entrega (art. 47 Ley 1480) y, en comercio electrónico, la devolución del dinero no puede pasar de 15 días calendario (Ley 2439 de 2024); hay excepciones y el envío de vuelta lo paga el cliente",
+  "pregunta_principal": "¿Qué pasa si un cliente que te compró por internet se arrepiente?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Vendiste por internet. Al cuarto día, el cliente se arrepiente.",
+      "imagenes": [
+        {
+          "busqueda": "cardboard boxes delivery",
+          "fuente": "pixabay-video",
+          "modo": "completa",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se arrepiente"
+      ],
+      "titulo": "Retracto: [[5 días]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llama derecho de retracto. Aplica a ventas a distancia y a las que financia el vendedor.",
+      "imagenes": [
+        {
+          "busqueda": "laptop online shopping",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "retracto"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El cliente tiene cinco días hábiles desde que recibe el producto.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cinco días hábiles"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "5 días",
+          "etiqueta": "hábiles para retractarse",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y tú tienes quince días calendario para devolverle la plata. Sin descuentos.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "quince días"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "5 días",
+            "texto": "hábiles: el cliente decide",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "15 días",
+            "texto": "calendario: tú devuelves",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ese plazo lo fijó la Ley 2439 de 2024 para el comercio electrónico.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2439"
+      ],
+      "segun": "según la Ley 2439"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Hay excepciones: perecederos, personalizados y de uso personal. El envío de vuelta lo paga el cliente.",
+      "imagenes": [
+        {
+          "busqueda": "parcel package",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "excepciones"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Pon estas reglas en tu página antes del pago. Te ahorran la discusión.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "antes del pago"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Vendes por internet o solo en tu local?",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 47 del Estatuto del Consumidor (Ley 1480 de 2011) da derecho de retracto en ventas con financiación del vendedor, tiempos compartidos y ventas a distancia o por métodos no tradicionales. El cliente tiene cinco días hábiles desde la entrega y el vendedor devuelve lo pagado sin descuentos ni retenciones; los costos de devolver el producto los asume el consumidor.\n\nLa Ley 2439 de 2024 fijó que, en comercio electrónico, la devolución del dinero no puede pasar de 15 días calendario, un plazo que incluye a los bancos, según Holland & Knight (13 ene. 2025) e Infobae (13 nov. 2026). No aplica, entre otros, a bienes perecederos, personalizados o de uso personal. Cada caso conviene revisarlo con tu abogado.\n\nFuentes: Ley 1480 de 2011 (art. 47, modificado por la Ley 2439 de 2024), Holland & Knight (13 ene. 2025), Infobae (13 nov. 2026).",
+  "hashtags": [
+    "#DerechoDeRetracto",
+    "#ComercioElectronico",
+    "#EstatutoDelConsumidor",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 47: retracto de cinco días hábiles en ventas financiadas por el proveedor, tiempos compartidos y ventas a distancia; excepciones; devolución en máximo 15 días calendario (Ley 2439 de 2024); costos de devolución a cargo del consumidor",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_1480_2011.htm"
+    },
+    {
+      "afirmacion": "Ley 2439 de 2024: en comercio electrónico la devolución del dinero en 15 días calendario, incluidos los bancos",
+      "url": "https://www.hklaw.com/en/insights/publications/2025/01/ley-2439-de-2024-modificaciones-al-estatuto-del-consumidor-en-colombia"
+    },
+    {
+      "afirmacion": "Cinco días hábiles desde la entrega; excepciones; costos de envío a cargo del consumidor",
+      "url": "https://www.infobae.com/colombia/2026/11/13/black-friday-2026-esto-es-lo-que-puede-hacer-si-se-arrepiente-de-una-compra-hecha-por-internet-la-ley-lo-protege/"
+    }
+  ]
+}

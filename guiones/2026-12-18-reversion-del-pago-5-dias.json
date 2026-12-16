@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-18-reversion-del-pago-5-dias",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "El banco puede [[reversar]] tu venta",
+    "dato": "Ventas en línea",
+    "foto": "1.1",
+    "serie": "Ley del cliente · 6/7"
+  },
+  "tema": "Reversión del pago en ventas por internet pagadas con medios electrónicos: cinco causales (fraude, operación no solicitada, producto no recibido, distinto o defectuoso), el cliente tiene 5 días hábiles para quejarse con el vendedor y avisar al emisor, y los participantes tienen 15 días hábiles para hacerla efectiva (art. 51 Ley 1480 y Decreto 587 de 2016)",
+  "pregunta_principal": "¿Cuándo te pueden reversar el pago de una venta por internet?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Te pagaron en línea. Y el banco puede devolver esa plata.",
+      "imagenes": [
+        {
+          "busqueda": "credit card payment terminal",
+          "fuente": "pixabay-video",
+          "modo": "completa",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "devolver"
+      ],
+      "titulo": "Pago [[reversado]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llama reversión del pago. Aplica a ventas por internet con pago electrónico.",
+      "imagenes": [
+        {
+          "busqueda": "laptop keyboard",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "reversión"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "No es por arrepentimiento. Son cinco causas: fraude, compra no pedida, producto no recibido, distinto o defectuoso.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cinco causas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "Fraude o compra no pedida"
+            },
+            {
+              "icono": "reloj",
+              "texto": "El producto no llegó"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Llegó distinto o defectuoso"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El cliente tiene cinco días hábiles para quejarse contigo y avisar a su banco.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República en Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cinco días"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "5 días",
+          "etiqueta": "hábiles para pedir la reversión",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Luego, las entidades tienen quince días hábiles para devolverle la plata.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "quince días"
+      ],
+      "segun": "según el Decreto 587"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Guarda la guía de entrega y la descripción de lo que vendiste. Con eso respondes la queja.",
+      "imagenes": [
+        {
+          "busqueda": "delivery package doorstep",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "guía de entrega"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya te reversaron un pago alguna vez?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Avenida carrera Séptima en el Parque del Chicó",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La reversión del pago (artículo 51 del Estatuto del Consumidor, reglamentado por el Decreto 587 de 2016) aplica a ventas por comercio electrónico pagadas con tarjeta, PSE u otro medio electrónico. Hay cinco causales: fraude, operación no solicitada, producto no recibido, producto que no corresponde a lo pedido y producto defectuoso. El simple arrepentimiento no es causal, según Infobae (13 nov. 2026).\n\nEl consumidor tiene cinco días hábiles para presentar la queja al vendedor y avisar al emisor del medio de pago; luego, los participantes del proceso tienen 15 días hábiles para hacer efectiva la reversión. Si tienes un caso puntual, revísalo con tu abogado.\n\nFuentes: Ley 1480 de 2011 (art. 51), Decreto 587 de 2016 (Función Pública), Infobae (13 nov. 2026).",
+  "hashtags": [
+    "#ReversionDelPago",
+    "#ComercioElectronico",
+    "#EstatutoDelConsumidor",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 51: reversión en ventas por comercio electrónico con pago electrónico; queja en cinco días hábiles",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_1480_2011.htm"
+    },
+    {
+      "afirmacion": "Decreto 587 de 2016: cinco causales; cinco días hábiles para la queja y el aviso al emisor; 15 días hábiles para hacer efectiva la reversión",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=69037"
+    },
+    {
+      "afirmacion": "El arrepentimiento no es causal; la entidad financiera devuelve en 15 días hábiles",
+      "url": "https://www.infobae.com/colombia/2026/11/13/black-friday-2026-esto-es-lo-que-puede-hacer-si-se-arrepiente-de-una-compra-hecha-por-internet-la-ley-lo-protege/"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "2026-12-18-dos-precios-paga-el-mas-bajo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Dos precios: paga el [[más bajo]]",
+    "dato": "La etiqueta vieja te cuesta",
+    "foto": "1.1",
+    "serie": "Ley del cliente · 3/7"
+  },
+  "tema": "Si un producto muestra dos precios o hay diferencia entre la etiqueta y la caja, el consumidor solo paga el más bajo (art. 26 Ley 1480); según la SIC, una promoción vencida o una falla del sistema no lo excusan, y el precio anunciado debe incluir impuestos",
+  "pregunta_principal": "¿Qué precio tienes que cobrar si la etiqueta y la caja no coinciden?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Dos precios en el mismo producto. ¿Cuál te paga el cliente?",
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelves",
+          "fuente": "pixabay-video",
+          "modo": "completa",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos precios"
+      ],
+      "titulo": "Dos precios, [[uno vale]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En diciembre cambias precios casi a diario. Y queda una etiqueta vieja.",
+      "imagenes": [
+        {
+          "busqueda": "price tag",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "etiqueta vieja"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El cliente llega a la caja y el sistema le cobra más.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cobra más"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] La ley es clara. Si aparecen dos precios, paga el más bajo.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el más bajo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Dos precios: se cobra el [[más bajo]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según la SIC, ni la promoción vencida ni la falla del sistema te excusan.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no te excusan"
+      ],
+      "segun": "según la SIC"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y el precio que anuncias tiene que incluir los impuestos.",
+      "imagenes": [
+        {
+          "busqueda": "receipt paper",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "impuestos"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Etiqueta = caja"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Impuestos incluidos"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Cuando cambies un precio, quita la etiqueta vieja ese mismo día. Revisa góndola y caja.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ese mismo día"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Te ha tocado cobrar el precio de una etiqueta vieja?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá barrio La Concordia plaza de Mercado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Si un producto tiene dos o más precios, o tachones o enmendaduras, el consumidor solo está obligado a pagar el más bajo: lo dice el artículo 26 del Estatuto del Consumidor (Ley 1480 de 2011), que también exige que el precio anunciado incluya los impuestos y costos adicionales.\n\nLa SIC explica que si el precio cobrado en la caja no coincide con el de la góndola, el comprador tiene derecho a pagar el más bajo. Y, según Semana (15 sep. 2026), la entidad aclara que una promoción vencida, un aviso no retirado a tiempo o una falla del sistema no eliminan esa responsabilidad del vendedor.\n\nFuentes: Ley 1480 de 2011 (art. 26), SIC (Inconvenientes con el precio), Semana (15 sep. 2026).",
+  "hashtags": [
+    "#EstatutoDelConsumidor",
+    "#Precios",
+    "#Comercio",
+    "#Tenderos",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 26: el precio incluye impuestos y costos adicionales; con dos o más precios, el consumidor paga el más bajo",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_1480_2011.htm"
+    },
+    {
+      "afirmacion": "Si el precio de la caja no coincide con el anunciado, el consumidor tiene derecho a pagar el más bajo",
+      "url": "https://sedeelectronica.sic.gov.co/temas/proteccion-al-consumidor/derechos-y-deberes/inconvenientes-precio"
+    },
+    {
+      "afirmacion": "Según la SIC, promoción vencida, aviso no retirado o fallas del sistema no eliminan la responsabilidad",
+      "url": "https://www.semana.com/economia/management/articulo/precio-enganoso-en-supermercados-la-sic-explica-que-pasa-cuando-cobran-mas-de-lo-anunciado/202609/"
+    }
+  ]
+}

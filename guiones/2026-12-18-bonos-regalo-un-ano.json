@@ -1,0 +1,193 @@
+{
+  "id": "2026-12-18-bonos-regalo-un-ano",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tu bono dura mínimo [[1 año]]",
+    "dato": "Y se puede usar por partes",
+    "foto": "1.1",
+    "serie": "Ley del cliente · 7/7"
+  },
+  "tema": "Bonos, certificados y tarjetas de regalo: según la Circular Externa 006 de 2014 de la SIC, tienen una vigencia mínima de un año desde su expedición o activación, deben permitir consumos parciales y deben informar emisor, valor, fecha, vigencia, consecuencias del vencimiento y exclusiones",
+  "pregunta_principal": "¿Cuánto debe durar un bono de regalo que vende tu negocio?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Tu bono de regalo vence en tres meses? No puede.",
+      "imagenes": [
+        {
+          "busqueda": "gift card",
+          "fuente": "pixabay-video",
+          "modo": "completa",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá plaza del 12 de octubre entrada principal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres meses"
+      ],
+      "titulo": "Bono: [[1 año]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En diciembre, el bono es el regalo fácil. Y plata que entra antes.",
+      "imagenes": [
+        {
+          "busqueda": "gift wrapping ribbon",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "plata"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero la SIC fijó reglas. Dura mínimo un año desde que lo expides o activas.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un año"
+      ],
+      "segun": "según la SIC",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 año",
+          "etiqueta": "vigencia mínima del bono",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y se tiene que poder usar por partes, hasta agotar el saldo.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por partes"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Debe decir quién lo emite, el valor, la fecha, la vigencia y las exclusiones.",
+      "imagenes": [
+        {
+          "busqueda": "paper voucher",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "vigencia"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Emisor y valor"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Fecha y vigencia"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Exclusiones"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si compra por menos del saldo, no hay vueltas en efectivo, salvo acuerdo.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "efectivo"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Revisa tus bonos antes de imprimir más. Un año, uso parcial y todo por escrito.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Vendes bonos de regalo en tu negocio?",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Circular Externa 006 de 2014 de la SIC fijó las reglas de los bonos, certificados y tarjetas de regalo: tienen una vigencia mínima de un año desde su expedición o activación (se puede pactar más, nunca menos) y deben permitir consumos parciales hasta agotar el saldo. Si lo que compra el cliente cuesta menos que el saldo, no hay entrega de efectivo por la diferencia, salvo acuerdo.\n\nEl bono debe informar el nombre del emisor, si es nominativo o al portador, el valor, la fecha de expedición, la vigencia, las consecuencias del vencimiento y las exclusiones, según la circular y Asuntos Legales. La SIC lo recuerda en sus recomendaciones de Navidad: la vigencia mínima es de un año.\n\nFuentes: SIC (Circular Externa 006 de 2014; Proteja sus compras en Navidad), Asuntos Legales.",
+  "hashtags": [
+    "#BonosDeRegalo",
+    "#EstatutoDelConsumidor",
+    "#Comercio",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Circular 006 de 2014 SIC: vigencia mínima un año desde expedición o activación; consumos parciales; sin efectivo por la diferencia salvo acuerdo; información mínima",
+      "url": "https://normas.cra.gov.co/gestor/docs/circular_superindustria_0006_2014.htm"
+    },
+    {
+      "afirmacion": "Vigencia no inferior a un año (Circular Externa 006 de 2014); información que debe tener el bono; redención total o parcial",
+      "url": "https://www.asuntoslegales.com.co/analisis/andres-f-hoyos-e-506445/regulacion-sobre-bonos-de-compra-o-certificados-de-regalo-2201786"
+    },
+    {
+      "afirmacion": "Los bonos deben indicar el valor, lo que cubren y una vigencia mínima de un año",
+      "url": "https://sedeelectronica.sic.gov.co/noticias/proteja-sus-compras-en-navidad"
+    }
+  ]
+}

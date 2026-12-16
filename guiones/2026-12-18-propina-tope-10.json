@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-18-propina-tope-10",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Propina: tope del [[10 %]]",
+    "dato": "Y hay que preguntar",
+    "foto": "1.1",
+    "serie": "Ley del cliente · 4/7"
+  },
+  "tema": "La propina en restaurantes y bares es voluntaria (Ley 1935 de 2018): el negocio puede sugerirla pero no puede pasar del 10 % de la cuenta, y quien atiende debe preguntar al cliente si la incluye en la factura; si la cobran sin preguntar, el cliente puede negarse y quejarse ante la SIC",
+  "pregunta_principal": "¿Cuánta propina puede sugerir un restaurante y qué tiene que hacer antes de cobrarla?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tu restaurante sugiere propina. ¿Puede pasar del diez por ciento?",
+      "imagenes": [
+        {
+          "busqueda": "restaurant table dinner",
+          "fuente": "pixabay-video",
+          "modo": "completa",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "propina"
+      ],
+      "titulo": "Propina: [[tope]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En diciembre llegan las cenas de empresa y las cuentas grandes.",
+      "imagenes": [
+        {
+          "busqueda": "restaurant interior empty",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuentas grandes"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La Ley 1935 de 2018 dice que la propina es voluntaria.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "voluntaria"
+      ],
+      "segun": "según la Ley 1935"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Puedes sugerirla. Pero nunca más del diez por ciento de la cuenta.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "diez por ciento"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10 %",
+          "etiqueta": "tope de la propina sugerida",
+          "icono": "dinero",
+          "progreso": 0.1
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Y antes de la factura, quien atiende tiene que preguntar si la incluye.",
+      "imagenes": [
+        {
+          "busqueda": "restaurant bill",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "preguntar"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si la cobras sin preguntar, el cliente puede no pagarla y quejarse ante la SIC.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "quejarse"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "Preguntar antes de facturar"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Máximo 10 % de la cuenta"
+            },
+            {
+              "icono": "dinero",
+              "texto": "El cliente decide el monto"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Entrena a tu equipo para preguntar en cada mesa. Toma un segundo y evita la queja.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cada mesa"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En tu restaurante se pregunta por la propina?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 1935 de 2018 define la propina como un reconocimiento voluntario del consumidor. El establecimiento puede sugerirla, pero si la incluye en la factura con aceptación del cliente, no puede superar el 10 % del valor del servicio. Además, antes de entregar la factura, quien atiende debe preguntar si el cliente quiere que la propina voluntaria se incluya o qué valor quiere dar.\n\nSegún Asuntos Legales, la Circular Única de la SIC tiene un modelo de texto para informar que la propina es voluntaria; si ya aparece en la factura, el cliente puede negarse a pagarla o cambiar el monto, y si el comercio incumple puede quejarse ante la SIC.\n\nFuentes: Ley 1935 de 2018 (arts. 2, 3 y 4), Asuntos Legales (13 feb. 2023).",
+  "hashtags": [
+    "#Propina",
+    "#Restaurantes",
+    "#EstatutoDelConsumidor",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 1935 de 2018: propina voluntaria, sugerida hasta el 10 %, preguntar al consumidor si la incluye en la factura",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=87873"
+    },
+    {
+      "afirmacion": "La propina es voluntaria, no puede superar el 10 %, el comercio debe preguntar e informar; el cliente puede negarse y quejarse ante la SIC",
+      "url": "https://www.asuntoslegales.com.co/consumidor/los-consumidores-no-estan-obligados-a-pagar-propinas-de-las-aplicaciones-de-comida-3542904"
+    }
+  ]
+}
