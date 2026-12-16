@@ -6,6 +6,7 @@ import type { VideoProps } from "./schema";
  * Abre el video con un clip real de John (experimento E3 de estrategia.md): el clip va primero, con su frase como
  * subtítulo, y después el video de siempre corrido esos segundos. Dentro de la Sequence, useVideoConfig() del video
  * devuelve su propia duración, así que la tarjeta final y la música quedan donde siempre.
+ * Cierre (video del Día, E9, 16-dic): otro clip de John después de la tarjeta final, con su frase como subtítulo.
  */
 const Frase: React.FC<{ texto: string; cuadros: number }> = ({ texto, cuadros }) => {
   const f = useCurrentFrame();
@@ -30,17 +31,27 @@ export function conApertura(Video: React.FC<VideoProps>): React.FC<VideoProps> {
   const ConApertura: React.FC<VideoProps> = (props) => {
     const { fps, durationInFrames } = useVideoConfig();
     const a = props.apertura;
-    if (!a) return <Video {...props} />;
-    const n = Math.round(a.duracion * fps);
+    const c = props.cierre;
+    if (!a && !c) return <Video {...props} />;
+    const n = a ? Math.round(a.duracion * fps) : 0;
+    const m = c ? Math.round(c.duracion * fps) : 0;
     return (
       <AbsoluteFill style={{ background: "#000" }}>
-        <Sequence durationInFrames={n}>
-          <OffthreadVideo src={staticFile(a.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-          <Frase texto={a.texto} cuadros={n} />
-        </Sequence>
-        <Sequence from={n} durationInFrames={durationInFrames - n}>
+        {a && (
+          <Sequence durationInFrames={n}>
+            <OffthreadVideo src={staticFile(a.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+            <Frase texto={a.texto} cuadros={n} />
+          </Sequence>
+        )}
+        <Sequence from={n} durationInFrames={durationInFrames - n - m}>
           <Video {...props} />
         </Sequence>
+        {c && (
+          <Sequence from={durationInFrames - m} durationInFrames={m}>
+            <OffthreadVideo src={staticFile(c.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+            <Frase texto={c.texto} cuadros={m} />
+          </Sequence>
+        )}
       </AbsoluteFill>
     );
   };

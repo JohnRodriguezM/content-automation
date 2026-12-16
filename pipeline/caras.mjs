@@ -14,6 +14,8 @@
  * elegir: sección según el video (parte 2 → D, noticia → E, Guerra de marcas → C; si no, la frase de su categoría
  * cuando hay clip para ella, y si no, una genérica A). Entre los clips de la sección elige uno fijo por guion (hash del
  * id), así un re-render sale igual. Los cierres (F) no se usan todavía (desde el 20-dic, cuando termine la prueba E1).
+ * Video del Día (E9, John 16-dic): siempre lleva cara, aunque no traiga "cara": true. Abre con G (49-50 si el Día es
+ * de una persona, 46-48 si es de una empresa; si no hay de esas, cualquier G) y cierra con H después de la tarjeta final.
  *
  * Necesita rclone (remoto "drive:", raíz = carpeta "Content Automation · Videos") y ffmpeg; indexar además
  * ELEVENLABS_API_KEY_JOHN. Nunca imprime claves.
@@ -75,6 +77,19 @@ export const FRASES = [
   [43, "F", "Mándaselo a alguien que use esta marca."],
   [44, "F", "Nos vemos en el próximo."],
   [45, "F", "¿De qué marca quieres que te cuente?"],
+  // 16-dic: serie del Día (E9). G abre el video del Día (49 y 50, los Días de una persona); H lo cierra, después de la tarjeta final.
+  [46, "G", "Sigo hablando de marcas colombianas hasta que una me dé una entrevista."],
+  [47, "G", "Otro día, otra marca. A ver si esta sí me responde."],
+  [48, "G", "Hoy le toca a esta marca. Ojalá me conteste."],
+  [49, "G", "Hoy no es una empresa: es una persona."],
+  [50, "G", "Esta persona volvió su nombre una marca."],
+  [51, "H", "Si los conoces, etiquétalos. Quiero esa entrevista."],
+  [52, "H", "Ayúdame a que me respondan: etiquétalos aquí abajo."],
+  [53, "H", "Si me responden, tú te enteras primero."],
+  [54, "H", "Mañana sigue el reto."],
+  [55, "H", "No me voy a rendir."],
+  [56, "I", "Sígueme: en el próximo viene el reto del día."],
+  [57, "I", "Cuéntame en los comentarios, te leo."],
 ].map(([numero, seccion, texto, claves]) => ({ numero, seccion, texto, claves }));
 
 const log = (...a) => console.log(...a);
@@ -157,14 +172,29 @@ async function indexar() {
   await mkdir("caras", { recursive: true });
   await writeFile(INDICE, JSON.stringify(indice, null, 2) + "\n");
   const listos = indice.filter((x) => x.numero);
-  log(`== índice: ${listos.length} clips listos (${["A", "B", "C", "D", "E", "F"].map((s) => `${s} ${listos.filter((x) => x.seccion === s).length}`).join(", ")})`);
+  log(`== índice: ${listos.length} clips listos (${["A", "B", "C", "D", "E", "F", "G", "H", "I"].map((s) => `${s} ${listos.filter((x) => x.seccion === s).length}`).join(", ")})`);
 }
 
 async function elegir(rutaGuion) {
   await rm("public/caras/elegida.json", { force: true });
   const g = JSON.parse(await readFile(rutaGuion, "utf8"));
-  if (!g.cara) return log(`${g.id}: sin cara (el guion no la pide)`);
+  if (!g.cara && !g.dia) return log(`${g.id}: sin cara (el guion no la pide)`);
   const listos = (await leerIndice()).filter((x) => x.numero && x.archivo);
+  const fijo = (sal, lista) => lista[parseInt(createHash("sha1").update(`${g.id}#${sal}`).digest("hex").slice(0, 8), 16) % lista.length];
+  const bajar = (c) => { rclone("copyto", `drive:caras/listos/${c.archivo}`, `public/caras/${c.archivo}`); return { src: `caras/${c.archivo}`, duracion: c.duracion, texto: c.texto, numero: c.numero, archivo: c.archivo }; };
+  if (g.dia) {
+    const persona = g.dia.tipo === "persona";
+    const G = listos.filter((x) => x.seccion === "G");
+    const propios = G.filter((x) => (persona ? [49, 50] : [46, 47, 48]).includes(x.numero));
+    const abre = propios.length ? propios : G.filter((x) => !persona ? ![49, 50].includes(x.numero) : true);
+    const H = listos.filter((x) => x.seccion === "H");
+    if (!abre.length && !H.length) return log(`${g.id}: Día sin clips de cara listos (secciones G y H): sale sin cara`);
+    await mkdir("public/caras", { recursive: true });
+    const a = abre.length ? bajar(fijo("clip", abre)) : null;
+    const c = H.length ? bajar(fijo("cierre", H)) : null;
+    await writeFile("public/caras/elegida.json", JSON.stringify({ id: g.id, ...(a ?? {}), ...(a ? {} : { src: null }), cierre: c }) + "\n");
+    return log(`${g.id}: Día ${g.dia.n} · apertura ${a ? `#${a.numero} "${a.texto}"` : "ninguna"} · cierre ${c ? `#${c.numero} "${c.texto}"` : "ninguno"}`);
+  }
   let tipo = "";
   try { tipo = JSON.parse(await readFile("temas/historial.json", "utf8")).find((x) => x.id === g.id)?.tipo || ""; } catch {}
   const rivalidad = /guerra de marcas/i.test(g.portada?.serie || "") || /\bcontra\b/i.test(g.portada?.texto || "");
@@ -199,7 +229,11 @@ else if (paso === "stt") {
   const t = await transcribir(`${local}.wav`);
   log(`STT ok: "${t.texto.slice(0, 100)}" (palabras de ${t.inicio} s a ${t.fin} s) → ${reconocer(t.texto)?.numero ?? "sin frase de la lista"}`);
 } else if (paso === "probar") {
-  for (const t of ["Sabías esto", "esto casi nadie lo sabe", "Si tienes plata en este banco mira esto", "parte dos porque me la pidieron", "hola cómo estás"]) {
+  for (const t of ["Sabías esto", "esto casi nadie lo sabe", "Si tienes plata en este banco mira esto", "parte dos porque me la pidieron", "hola cómo estás",
+    "sigo hablando de marcas colombianas hasta que una me dé una entrevista", "otro día otra marca a ver si esta sí me responde", "hoy le toca a esta marca ojalá me conteste",
+    "hoy no es una empresa es una persona", "esta persona volvió su nombre una marca", "si los conoces etiquétalos quiero esa entrevista",
+    "ayúdame a que me respondan etiquétalos aquí abajo", "si me responden tú te enteras primero", "mañana sigue el reto", "no me voy a rendir",
+    "sígueme en el próximo viene el reto del día", "cuéntame en los comentarios te leo", "sígueme que mañana te cuento otra", "mira esto"]) {
     const r = reconocer(t); log(`"${t}" → ${r ? `#${r.numero} (${r.puntaje.toFixed(2)})` : "sin coincidencia"}`);
   }
 } else { console.error("Uso: node pipeline/caras.mjs indexar | elegir <guion.json> | probar"); process.exitCode = 1; }

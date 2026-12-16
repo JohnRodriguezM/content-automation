@@ -350,18 +350,25 @@ async function main() {
   if (tandaLarga && total < 61) console.log(`  ⚠ dura ${total.toFixed(1)} s: la tanda larga de John pasa de 1:00 (alarga el guion)`);
   if (!tandaLarga && guion.narrador === "john" && guion.id >= "2026-12-02" && total > 55) console.log(`  ⚠ dura ${total.toFixed(1)} s: desde el 2-dic John publica de 35 a 50 s (recorta el guion)`);
   const comp = guion.plantilla === "pro" ? "Pro" as const : guion.plantilla === "editorial" ? "Editorial" as const : ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
-  // E3: clip real de John al inicio, si el guion lo pide y pipeline/caras.mjs (paso anterior del workflow) dejó uno listo
+  // E3: clip real de John al inicio, si el guion lo pide y pipeline/caras.mjs (paso anterior del workflow) dejó uno listo.
+  // Video del Día (E9, John 16-dic): siempre con cara, al inicio y al final (después de la tarjeta), si hay clips.
   let apertura: VideoProps["apertura"] = null;
-  if (guion.cara && doc) {
+  let cierreCara: VideoProps["cierre"] = null;
+  if ((guion.cara || guion.dia) && doc) {
     try {
       const elegida = JSON.parse(await readFile(path.join(PUBLIC, "caras", "elegida.json"), "utf8"));
-      if (elegida.id === guion.id && (await existe(path.join(PUBLIC, elegida.src)))) {
+      if (elegida.id === guion.id && elegida.src && (await existe(path.join(PUBLIC, elegida.src)))) {
         apertura = { src: elegida.src, duracion: elegida.duracion, texto: elegida.texto };
         await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: Math.round(elegida.duracion * 1000), numero: elegida.numero, archivo: elegida.archivo }) + "\n");
         console.log(`  apertura con cara: #${elegida.numero} "${elegida.texto}" (${elegida.duracion.toFixed(1)} s)`);
       }
+      const c = elegida.id === guion.id ? elegida.cierre : null;
+      if (c?.src && (await existe(path.join(PUBLIC, c.src)))) {
+        cierreCara = { src: c.src, duracion: c.duracion, texto: c.texto };
+        console.log(`  cierre con cara: #${c.numero} "${c.texto}" (${c.duracion.toFixed(1)} s)`);
+      }
     } catch {}
-    if (!apertura) console.log("  ⚠ el guion pide cara pero no hay clip listo: sale sin apertura");
+    if (!apertura) console.log(`  ⚠ ${guion.dia ? "video del Día" : "el guion pide cara"} pero no hay clip de apertura listo: sale sin apertura`);
   }
   if (comp === "Pro") {
     const m = guion.pro?.musica ? `sonidos/musica-${guion.pro.musica}.mp3` : null;
@@ -372,7 +379,7 @@ async function main() {
     // Sin la música de tensión del documental ni efectos; la cola del cierre (COLA_TARJETA) la da `usuario`
     console.log("  plantilla: editorial (fondo blanco, diseño de la marca)");
     await render({ guion, timing, audio, musica: null, efectos: false, perfil: null, usuario: guion.marca?.contacto ?? "marca", apertura: null }, video, comp);
-  } else await render({ guion, timing, audio, musica, efectos, perfil, usuario, apertura }, video, comp);
+  } else await render({ guion, timing, audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara }, video, comp);
   await normalizarVolumen(video);
 
   // Estrategia por red (11-dic): versión de YouTube con otro gancho (voz y título en pantalla) para su público, que es
@@ -391,7 +398,7 @@ async function main() {
       const vy = acelerar(oy.audio, oy.timing);
       console.log(`  ${vy.timing.duracion.toFixed(1)} s (la normal: ${timing.duracion.toFixed(1)} s)`);
       const videoYt = path.join(OUT, `${guion.id}-${sufijo}-${estilo}-yt.mp4`);
-      await render({ guion: { ...gy, id: guion.id }, timing: vy.timing, audio: vy.audio, musica, efectos, perfil, usuario, apertura }, videoYt, comp);
+      await render({ guion: { ...gy, id: guion.id }, timing: vy.timing, audio: vy.audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara }, videoYt, comp);
       await normalizarVolumen(videoYt);
       console.log(`✓ ${videoYt}`);
     } catch (err) {

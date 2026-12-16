@@ -27,8 +27,8 @@ const Root: React.FC = () => {
     durationInFrames: FPS * 10,
     defaultProps: { guion, timing: estimarTiming(guion), audio: null, musica: null } satisfies VideoProps,
     calculateMetadata: ({ props }: { props: VideoProps }) => ({
-      // con tarjeta final, COLA_TARJETA s más; con apertura (clip de John, E3), su duración antes del video
-      durationInFrames: Math.round((props.apertura?.duracion ?? 0) * FPS) + Math.ceil((props.timing.duracion + (props.usuario ? COLA_TARJETA : 0.6)) * FPS),
+      // con tarjeta final, COLA_TARJETA s más; con apertura (clip de John, E3), su duración antes del video; con cierre (Día), después
+      durationInFrames: Math.round((props.apertura?.duracion ?? 0) * FPS) + Math.ceil((props.timing.duracion + (props.usuario ? COLA_TARJETA : 0.6)) * FPS) + Math.round((props.cierre?.duracion ?? 0) * FPS),
     }),
   };
   return (

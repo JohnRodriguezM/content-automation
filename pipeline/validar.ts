@@ -53,6 +53,24 @@ async function revisarDia(g: Guion, errores: string[], avisos: string[]) {
   }
   const cierre = g.escenas[g.escenas.length - 1]?.narracion ?? "";
   if (!/etiqu[eé]t/i.test(cierre)) avisos.push('cierre del Día sin "etiquétalo/etiquétala": es lo que hace que la gente le avise a la marca');
+
+  // Personas (John, 16-dic: "las marcas de Colombia no son solo empresas, también son personas"). Desde el Día 5, los
+  // Días 5, 8, 11, 14, 17, 20, 23, 26 y 29 son de una persona que volvió su nombre una marca (nunca cae en las
+  // recapitulaciones de los días 7, 15 y 30). Sin fotos de la persona: ni su nombre en una búsqueda de Pixabay ni una
+  // búsqueda de Commons con su nombre que no sea el título exacto de un archivo (de su local, su producto…).
+  const tocaPersona = d.n >= 5 && d.n % 3 === 2;
+  if (tocaPersona && d.tipo !== "persona") errores.push(`el Día ${d.n} es de una persona (Días 5, 8, 11, 14…): pon "dia": {"tipo": "persona"} y escoge una persona que volvió su nombre una marca`);
+  if (!tocaPersona && d.tipo === "persona") errores.push(`el Día ${d.n} es de una empresa: las personas van en los Días 5, 8, 11, 14, 17…`);
+  if (d.tipo === "persona") {
+    const partes = norm(d.marca).normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(" ").filter((w) => w.length >= 4);
+    const nombre = norm(d.marca).normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    for (const im of g.escenas.flatMap((e) => e.imagenes)) {
+      const b = norm(im.busqueda).normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      const esArchivo = /\.(jpe?g|png|webp|tiff?|gif)$/i.test(im.busqueda.trim());
+      if (im.fuente && im.fuente !== "commons" && partes.some((w) => b.includes(w))) errores.push(`búsqueda de Pixabay con el nombre de la persona: "${im.busqueda}" (sin fotos de la persona)`);
+      else if ((im.fuente ?? "commons") === "commons" && b.includes(nombre) && !esArchivo) errores.push(`búsqueda de Commons con el nombre de la persona: "${im.busqueda}". Sin fotos de la persona: usa el título exacto de un archivo de su local, su producto o su ciudad`);
+    }
+  }
 }
 
 async function revisarImagenes(g: Guion, errores: string[], avisos: string[]) {

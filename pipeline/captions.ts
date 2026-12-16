@@ -44,7 +44,8 @@ const lineaDia = (g: Guion) => (g.dia ? `Día ${g.dia.n} hablando de marcas colo
 const llamadoMarca = (g: Guion, red: "instagram" | "tiktok") => {
   if (!g.dia) return "";
   const u = cuentaDe(g.dia.marca, red);
-  return u ? `@${u}, ¿nos cuentan su historia en una entrevista? 🎙️ Día ${g.dia.n}.` : "";
+  if (!u) return "";
+  return g.dia.tipo === "persona" ? `@${u}, ¿me cuentas tu historia en una entrevista? 🎙️ Día ${g.dia.n}.` : `@${u}, ¿nos cuentan su historia en una entrevista? 🎙️ Día ${g.dia.n}.`;
 };
 
 /**

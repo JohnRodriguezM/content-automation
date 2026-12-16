@@ -206,7 +206,9 @@ export const guionSchema = z.object({
   // E9 (John, 15-dic): serie diaria "Día N hablando de marcas colombianas hasta que una me dé una entrevista". Un video por día,
   // de una marca colombiana; `marca` es la clave en temas/cuentas-marcas.json (de ahí salen sus @ y el collab de
   // Instagram). El render pone "DÍA N" fijo arriba a la derecha; el texto de TikTok e Instagram arranca con el día.
-  dia: z.object({ n: z.number().int().min(1).max(999), marca: z.string().min(2).max(40) }).optional(),
+  // tipo (John, 16-dic: "las marcas de Colombia no son solo empresas, también son personas"): "persona" cuando el Día es
+  // de una persona que volvió su nombre una marca; sin tipo = empresa. Desde el Día 5, los Días 5, 8, 11, 14… son de personas.
+  dia: z.object({ n: z.number().int().min(1).max(999), marca: z.string().min(2).max(40), tipo: z.enum(["empresa", "persona"]).optional() }).optional(),
   // E3 (estrategia.md): en los días "con cara" el Radar pone true y el render abre el video con un clip real de John
   // (caras/indice.json, lo elige pipeline/caras.mjs). Sin clips disponibles, el video sale igual que siempre.
   cara: z.boolean().optional(),
@@ -247,5 +249,6 @@ export type Timing = {
 export const COLA_TARJETA = 3;
 // perfil/usuario: foto (opcional) y @ del narrador para la tarjeta final de "sígueme" (estilo documental)
 // apertura: clip de John (2-4 s, en public/) que va antes del video; texto = la frase que dice, como subtítulo
+// cierre: clip de John que va después de la tarjeta final (video del Día, E9, desde el 16-dic)
 export type Apertura = { src: string; duracion: number; texto: string };
-export type VideoProps = { guion: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; perfil?: string | null; usuario?: string | null; apertura?: Apertura | null };
+export type VideoProps = { guion: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; perfil?: string | null; usuario?: string | null; apertura?: Apertura | null; cierre?: Apertura | null };
