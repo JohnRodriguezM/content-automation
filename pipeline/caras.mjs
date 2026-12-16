@@ -9,7 +9,9 @@
  * frases es, recorta desde 0,12 s antes de la primera palabra hasta 0,5 s después de la última, lo deja vertical
  * 1080x1920 a 30 fps con volumen de redes y lo sube a caras/listos/<NN>-<k>.mp4. El índice queda en caras/indice.json
  * (lo sube el workflow caras.yml). Un archivo que no se reconoce queda en el índice con numero null y su transcripción,
- * para no procesarlo otra vez; el log lo avisa.
+ * para no procesarlo otra vez; el log lo avisa. Al final deja en Drive caras/revision/<fecha-hora>-<n>.jpg: una hoja por
+ * cada 8 clips nuevos, con 3 cuadros de cada uno (inicio, mitad, final) y su número, para escoger las mejores tomas.
+ * Una toma que no sirve se marca en el índice con "descartado": true y no se vuelve a usar.
  *
  * elegir: sección según el video (parte 2 → D, noticia → E, Guerra de marcas → C; si no, la frase de su categoría
  * cuando hay clip para ella, y si no, una genérica A). Entre los clips de la sección elige uno fijo por guion (hash del
@@ -131,9 +133,10 @@ async function indexar() {
   let lista = [];
   try { lista = JSON.parse(rclone("lsjson", "drive:caras/", "--files-only")); }
   catch (e) { log("No hay carpeta caras/ en Drive todavía (o rclone no la pudo leer)."); return; }
-  const nuevos = lista.filter((f) => /\.(mov|mp4|m4v|webm)$/i.test(f.Name) && !hechos.has(`${f.Name}|${f.Size}`)).slice(0, 30);
+  const nuevos = lista.filter((f) => /\.(mov|mp4|m4v|webm)$/i.test(f.Name) && !hechos.has(`${f.Name}|${f.Size}`)).slice(0, 60);
   if (!nuevos.length) return log(`Sin clips nuevos (${indice.filter((x) => x.numero).length} listos en el índice).`);
   await mkdir(TMP, { recursive: true });
+  const paraRevisar = [];
   for (const f of nuevos) {
     const crudo = path.join(TMP, f.Name.replace(/[^\w.-]+/g, "_"));
     try {
@@ -161,7 +164,8 @@ async function indexar() {
       rclone("copyto", listo, `drive:caras/listos/${archivo}`);
       const duracion = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", listo], { encoding: "utf8" }).trim());
       indice.push({ origen: f.Name, tam: f.Size, numero: frase.numero, seccion: frase.seccion, texto: frase.texto, dicho: t.texto.slice(0, 120), archivo, duracion: Math.round(duracion * 100) / 100 });
-      log(`✔ ${f.Name} → #${frase.numero} "${frase.texto}" (${duracion.toFixed(1)} s) → caras/listos/${archivo}`);
+      log(`✔ ${f.Name} → #${frase.numero} "${frase.texto}" (${duracion.toFixed(1)} s) → caras/listos/${archivo} · dijo: "${t.texto.slice(0, 120)}"`);
+      paraRevisar.push({ ruta: listo, etiqueta: `#${frase.numero}-${k}  ${duracion.toFixed(1)} s`, duracion });
     } catch (e) {
       log(`✘ ${f.Name}: ${e.message.split("\n")[0]}`);
     } finally {
@@ -171,15 +175,45 @@ async function indexar() {
   }
   await mkdir("caras", { recursive: true });
   await writeFile(INDICE, JSON.stringify(indice, null, 2) + "\n");
-  const listos = indice.filter((x) => x.numero);
+  try { hojasRevision(paraRevisar); } catch (e) { log(`(no salió la hoja de revisión: ${e.message.split("\n")[0]})`); }
+  const listos = indice.filter((x) => x.numero && !x.descartado);
   log(`== índice: ${listos.length} clips listos (${["A", "B", "C", "D", "E", "F", "G", "H", "I"].map((s) => `${s} ${listos.filter((x) => x.seccion === s).length}`).join(", ")})`);
+}
+
+/** Hojas para escoger tomas: por cada clip, 3 cuadros (15 %, 50 % y 85 %) con su número; 8 clips por hoja (2 x 4). */
+function hojasRevision(clips) {
+  if (!clips.length) return;
+  const fuente = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"].find((x) => existsSync(x));
+  const sello = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, "");
+  const tiras = [];
+  clips.forEach((c, i) => {
+    const cuadros = [0.15, 0.5, 0.85].map((p, j) => {
+      const out = path.join(TMP, `rev-${i}-${j}.jpg`);
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", (c.duracion * p).toFixed(2), "-i", c.ruta, "-frames:v", "1", "-vf", "scale=270:480", out]);
+      return out;
+    });
+    const tira = path.join(TMP, `tira-${String(i).padStart(3, "0")}.jpg`);
+    const texto = fuente ? `,drawtext=fontfile=${fuente}:text='${c.etiqueta.replace(/[':\\]/g, "")}':fontsize=34:fontcolor=white:box=1:boxcolor=black@0.7:boxborderw=8:x=12:y=12` : "";
+    execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...cuadros.flatMap((x) => ["-i", x]), "-filter_complex", `[0][1][2]hstack=inputs=3,pad=iw+12:ih+12:6:6:black${texto}`, "-frames:v", "1", tira]);
+    tiras.push(tira);
+  });
+  for (let h = 0; h * 8 < tiras.length; h++) {
+    const lote = tiras.slice(h * 8, h * 8 + 8);
+    const lista = path.join(TMP, `lote-${h}`);
+    execFileSync("mkdir", ["-p", lista]);
+    lote.forEach((t, i) => execFileSync("cp", [t, path.join(lista, `${String(i).padStart(2, "0")}.jpg`)]));
+    const hoja = path.join(TMP, `revision-${sello}-${h + 1}.jpg`);
+    execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-framerate", "1", "-i", path.join(lista, "%02d.jpg"), "-vf", "tile=2x4:color=black", "-frames:v", "1", "-q:v", "3", hoja]);
+    rclone("copyto", hoja, `drive:caras/revision/${path.basename(hoja)}`);
+    log(`REVISION caras/revision/${path.basename(hoja)} (${lote.length} clips)`);
+  }
 }
 
 async function elegir(rutaGuion) {
   await rm("public/caras/elegida.json", { force: true });
   const g = JSON.parse(await readFile(rutaGuion, "utf8"));
   if (!g.cara && !g.dia) return log(`${g.id}: sin cara (el guion no la pide)`);
-  const listos = (await leerIndice()).filter((x) => x.numero && x.archivo);
+  const listos = (await leerIndice()).filter((x) => x.numero && x.archivo && !x.descartado);
   const fijo = (sal, lista) => lista[parseInt(createHash("sha1").update(`${g.id}#${sal}`).digest("hex").slice(0, 8), 16) % lista.length];
   const bajar = (c) => { rclone("copyto", `drive:caras/listos/${c.archivo}`, `public/caras/${c.archivo}`); return { src: `caras/${c.archivo}`, duracion: c.duracion, texto: c.texto, numero: c.numero, archivo: c.archivo }; };
   if (g.dia) {
