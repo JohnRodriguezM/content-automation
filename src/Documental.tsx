@@ -651,6 +651,27 @@ const TarjetaFinal: React.FC<{ foto: string | null; usuario: string; efectos?: b
 };
 
 /** Lugar y fecha a máquina en la esquina, como en un documental. */
+/**
+ * E9 (15-dic): "DÍA N" fijo arriba a la derecha durante todo el video, con la promesa de la serie debajo. Va en pantalla y
+ * no en la voz: los primeros 2 segundos son del gancho.
+ */
+const SelloDia: React.FC<{ n: number }> = ({ n }) => {
+  const f = useCurrentFrame();
+  const e = salida(Math.min(1, f / 10));
+  return (
+    <div style={{ position: "absolute", top: 118, right: 46, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 6, opacity: e, transform: `translateY(${(1 - e) * -16}px)` }}>
+      <div style={{ background: AMARILLO, color: "#0a0b0e", fontFamily: GRUESA, fontWeight: 700, fontSize: 58, lineHeight: 1, padding: "8px 18px 6px", letterSpacing: 1, boxShadow: "0 10px 30px rgba(0,0,0,0.45)" }}>
+        DÍA {n}
+      </div>
+      <div style={{ background: "rgba(10,11,14,0.88)", color: "#fff", fontFamily: MONO, fontWeight: 500, fontSize: 22, padding: "4px 10px", textAlign: "right", lineHeight: 1.25 }}>
+        hasta que una marca
+        <br />
+        colombiana me responda
+      </div>
+    </div>
+  );
+};
+
 const Rotulo: React.FC<{ texto: string; dur: number }> = ({ texto, dur }) => {
   const f = useCurrentFrame();
   const letras = Math.floor(interpolate(f, [4, 4 + texto.length * 1.2], [0, texto.length], clamp));
@@ -852,6 +873,11 @@ export const DocumentalVideo: React.FC<VideoProps> = ({ guion, timing, audio, mu
       <Grade />
       <Textura />
       <Subs palabras={timing.palabras} destacar={destacar} desde={tituloHasta} />
+      {guion.dia && (
+        <Sequence from={4} durationInFrames={Math.max(1, durationInFrames - cola - 4)}>
+          <SelloDia n={guion.dia.n} />
+        </Sequence>
+      )}
       {cola > 0 && (
         <Sequence from={durationInFrames - cola}>
           {guion.marca ? <TarjetaMarca logo={logo} cierre={guion.marca.cierre} contacto={guion.marca.contacto} /> : SELLOS[guion.narrador ?? ""] ? <TarjetaSello sello={SELLOS[guion.narrador!]} usuario={usuario!} /> : <TarjetaFinal foto={perfil ?? null} usuario={usuario!} efectos={efectos} />}

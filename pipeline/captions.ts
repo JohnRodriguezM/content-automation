@@ -13,6 +13,7 @@
  *      npx tsx pipeline/captions.ts --dir <carpeta> guiones/<id>.json [...] → escribe <id>.tiktok.txt e <id>.instagram.txt
  */
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { Guion } from "../src/schema";
 import { sinEtiquetas } from "../src/timing";
@@ -22,6 +23,28 @@ export const CANAL_WHATSAPP = "https://whatsapp.com/channel/0029Vb9euuD7oQhZ81wa
 const hayCanal = (g?: Guion) => process.env.CANAL_WHATSAPP !== "0" && (!g || marcaDe(g).canal);
 export const INVITACION_CANAL = "📲 Cada día un dueño nuevo en mi canal de WhatsApp (enlace en el perfil).";
 const LEMA = "Cada día, el dueño de una marca que usas en Colombia.";
+
+/**
+ * E9 (John, 15-dic): serie "Día N hablando de marcas colombianas hasta que una me responda". El texto arranca con el día
+ * (lo primero que se lee, también en la búsqueda) y antes de las fuentes etiqueta a la marca con su cuenta oficial de
+ * esa red (temas/cuentas-marcas.json, verificada en la web de la marca). Sin cuenta verificada, no se etiqueta.
+ */
+const SERIE_DIA = "#HastaQueMeRespondan";
+type Cuentas = Record<string, { instagram?: string; tiktok?: string }>;
+let cuentasCache: Cuentas | null = null;
+function cuentaDe(marca: string, red: "instagram" | "tiktok"): string {
+  if (!cuentasCache) {
+    try { cuentasCache = JSON.parse(readFileSync(path.resolve(__dirname, "..", "temas/cuentas-marcas.json"), "utf8")); } catch { cuentasCache = {}; }
+  }
+  const u = cuentasCache?.[marca]?.[red];
+  return u && /^[A-Za-z0-9._]{1,30}$/.test(u) ? u : "";
+}
+const lineaDia = (g: Guion) => (g.dia ? `Día ${g.dia.n} hablando de marcas colombianas hasta que una me responda 🇨🇴` : "");
+const llamadoMarca = (g: Guion, red: "instagram" | "tiktok") => {
+  if (!g.dia) return "";
+  const u = cuentaDe(g.dia.marca, red);
+  return u ? `@${u}, ¿nos responden? 👀 Día ${g.dia.n}.` : "";
+};
 
 /**
  * Lo que cambia en los textos según el dueño de la cuenta (narrador del guion). El lema, el canal de WhatsApp, el buscador
@@ -65,8 +88,15 @@ function partes(g: Guion) {
     if (GENERICOS.has(h.toLowerCase()) || tags.some((t) => t.toLowerCase() === h.toLowerCase())) continue;
     tags.push(h);
   }
+  if (g.dia && !tags.some((t) => t.toLowerCase() === SERIE_DIA.toLowerCase())) tags.splice(Math.min(1, tags.length), 0, SERIE_DIA);
   if (m.relleno && tags.length < 5 && !tags.some((t) => t.toLowerCase() === m.relleno.toLowerCase())) tags.push(m.relleno);
   return { pregunta, titulo, gancho, parrafos, fuentes, tags: tags.slice(0, 5) };
+}
+
+/** De dónde salen las fotos que no son propias (desde el 15-dic también Pixabay). */
+function bancos(g: Guion) {
+  const f = new Set(g.escenas.flatMap((e) => e.imagenes.map((i) => (i.fuente === "commons" || !i.fuente ? "Wikimedia Commons" : i.fuente.startsWith("pexels") ? "Pexels" : "Pixabay"))));
+  return [...f].join(", ").replace(/, ([^,]*)$/, " y $1") || "Wikimedia Commons";
 }
 
 /** ¿Todas las fotos del video son propias (licencia "Propia")? */
@@ -84,9 +114,11 @@ export function captionTikTok(g: Guion) {
   const p = partes(g);
   const cabeza = [p.titulo, p.gancho].filter(Boolean).join(" ");
   return [
+    lineaDia(g),
     cabeza,
     p.parrafos.join("\n\n"),
     `${p.pregunta} 👇`,
+    llamadoMarca(g, "tiktok"),
     [p.fuentes, [marcaDe(g).lema, "Sígueme para la próxima."].filter(Boolean).join(" "), hayCanal(g) ? INVITACION_CANAL : ""].filter(Boolean).join("\n"),
     p.tags.join(" "),
   ].filter(Boolean).join("\n\n");
@@ -97,15 +129,17 @@ export function captionInstagram(g: Guion) {
   const m = marcaDe(g);
   const cuerpo = corto(p.parrafos[0] ?? "", 480);
   return [
+    lineaDia(g),
     p.gancho || p.titulo,
     [p.titulo && p.gancho ? p.titulo : "", cuerpo].filter(Boolean).join(" "),
-    `${p.pregunta} Te leo en los comentarios 👇`,
+    g.dia ? `${p.pregunta} 👇` : `${p.pregunta} Te leo en los comentarios 👇`,
+    llamadoMarca(g, "instagram"),
     [
       m.buscador ? "🔎 Busca el dueño de cualquier marca: enlace en el perfil." : "",
       hayCanal(g) ? INVITACION_CANAL : "",
       m.lema,
     ].filter(Boolean).join("\n"),
-    [p.fuentes, fotosPropias(g) ? `Fotos: ${m.fotografo}.` : "Fotos: Wikimedia Commons (créditos en el video)."].filter(Boolean).join("\n"),
+    [p.fuentes, fotosPropias(g) ? `Fotos: ${m.fotografo}.` : `Fotos: ${bancos(g)} (créditos en el video).`].filter(Boolean).join("\n"),
     p.tags.join(" "),
   ].filter(Boolean).join("\n\n");
 }

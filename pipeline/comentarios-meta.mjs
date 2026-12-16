@@ -41,6 +41,15 @@ const DIAS_SEGUIMIENTO = 7; // seguimientos: solo de la última semana
 // Sin nombres de usuario en el log público: la cuenta queda como "@cuenta" y cualquier otra como "@otra_persona".
 const sinUsuarios = (t = "") => String(t).replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, "[correo]").replace(/\+?\d[\d\s().-]{7,}\d/g, "[número]").replace(/@johnjrodriguez[_0-9a-z.]*/gi, "@cuenta").replace(/(^|[^\w.])@(?!cuenta\b)[A-Za-z0-9_.]{2,}/g, "$1@otra_persona");
 const reciente = (f) => Date.now() - Date.parse(f || 0) <= DIAS_SEGUIMIENTO * 864e5;
+
+// E9 (John, 15-dic): si una marca de temas/cuentas-marcas.json comenta en Instagram, nunca se le responde ni se oculta
+// sola: una línea MARCA en el log y la tarea le avisa a John. (En Facebook la API no da el usuario: no se detecta.)
+const MARCAS_IG = new Map();
+try {
+  const c = JSON.parse(await readFile("temas/cuentas-marcas.json", "utf8"));
+  for (const [marca, x] of Object.entries(c)) if (x?.instagram) MARCAS_IG.set(String(x.instagram).toLowerCase().replace(/^@/, ""), marca);
+} catch { /* sin archivo */ }
+const marcaIG = (usuario) => MARCAS_IG.get(String(usuario || "").toLowerCase()) || "";
 const pausa = (min, max) => new Promise((ok) => setTimeout(ok, (min + Math.random() * (max - min)) * 1000));
 const NO_LIKE = /https?:\/\/|www\.|\.com\b|direct|dirесt|te ayudamos|cancelar tu servicio|ladr[oó]n|ladrones|ratas?\b|porquer[ií]a|\bkk\b|cafres?|hp\b|hijueputa|malparid|gonorrea|estafa|mierda/i;
 
@@ -120,6 +129,11 @@ async function sinResponderIG(guiones) {
       if (c.username === IG_USUARIO) continue;
       const hilo = hiloIG(c);
       const base = { red: "ig", id: c.id, guion: guiones.get(String(md.id)) || "", video: primera(md.caption) };
+      for (const x of [{ autor: c.username, texto: c.text, fecha: c.timestamp }, ...hilo.respuestas]) {
+        const m = marcaIG(x.autor);
+        if (m) console.log(`MARCA ${JSON.stringify({ red: "ig", marca: m, segura: true, id: c.id, guion: base.guion, texto: sinUsuarios(x.texto || ""), fecha: x.fecha, respondido: hilo.respuestas.some((r) => r.nuestra) })}`);
+      }
+      if (marcaIG(c.username)) continue; // la contesta John
       if (!hilo.respuestas.some((r) => r.nuestra)) { out.push({ ...base, texto: c.text || "", fecha: c.timestamp }); continue; }
       const s = seguimientoDe(hilo);
       if (s && reciente(s.suya.fecha)) out.push({ ...base, seguimiento: true, texto: s.suya.texto, original: hilo.texto, nuestra: s.nuestra.texto, fecha: s.suya.fecha });
@@ -182,6 +196,7 @@ async function main() {
         const hilo = await hiloActual(r.red, r.id);
         if (seg && !seguimientoDe(hilo)) { console.log(`= ${r.red} ${r.id}: el seguimiento ya no aplica (ya le contestamos o no hay respuesta nueva)`); continue; }
         if (!seg && hilo.respuestas.some((x) => x.nuestra)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
+        if (r.red === "ig" && marcaIG(hilo.autor)) { console.log(`= ig ${r.id}: es de la marca ${marcaIG(hilo.autor)}; la contesta John`); continue; }
         const j = r.red === "ig"
           ? await api("POST", `${r.id}/replies`, { message: texto })
           : await api("POST", `${r.id}/comments`, { message: texto }, await tokenPagina());
@@ -201,6 +216,10 @@ async function main() {
       const motivo = String(o.motivo || "");
       if (!["ig", "fb"].includes(o.red) || !o.id || !["spam", "estafa", "enlace", "odio"].includes(motivo)) { console.log(`✘ inválido: ${JSON.stringify({ red: o.red, id: o.id, motivo })}`); continue; }
       try {
+        if (o.red === "ig") {
+          const u = (await api("GET", o.id, { fields: "username" })).username;
+          if (marcaIG(u)) { console.log(`= ig ${o.id}: es de la marca ${marcaIG(u)}; no se oculta`); continue; }
+        }
         if (o.red === "ig") await api("POST", o.id, { hide: "true" });
         else await api("POST", o.id, { is_hidden: "true" }, await tokenPagina());
         n++; console.log(`⊘ ${o.red} ${o.id} (${motivo})`);

@@ -5,7 +5,12 @@
  * TIPO=guion   DATOS (JSON):
  *   { "items": [ { "id": "AAAA-MM-DD-slug", "guion": {…}, "historial": {…}, "reemplazar": false } ],
  *     "mover": [ { "id": "<id en el historial>", "franja": "14:30" } ],   (opcional: solo cambia la franja)
- *     "mensaje": "Radar 2026-12-08" }                                      (opcional: mensaje del commit)
+ *     "mensaje": "Radar 2026-12-08",                                        (opcional: mensaje del commit)
+ *     "cuentas": { "Frisby": { "colombiana": true, "instagram": "frisbylohace", "tiktok": "elpollofrisby",
+ *                  "fuente": "https://www.frisby.com.co/", "verificado": "AAAA-MM-DD" } } }   (opcional, E9)
+ *   - `cuentas` (E9, serie del Día): cuentas oficiales de marcas colombianas, verificadas en la web oficial de la marca
+ *     (`fuente`). Se mezclan en temas/cuentas-marcas.json antes de validar: de ahí salen los @ del texto, el collab de
+ *     Instagram y el aviso cuando una marca comenta.
  *   - `guion` es el contenido completo de guiones/<id>.json. Sin `reemplazar`, un id que ya existe es un error.
  *   - `historial` es la entrada de temas/historial.json (sin id: se pone solo). Obligatoria para un guion nuevo; con
  *     `reemplazar` es opcional (si viene, se mezcla con la entrada que ya existe).
@@ -16,11 +21,12 @@
  * TIPO=pedidos    DATOS: { "pedidos": [ { "marca": "Frisby", "fecha": "AAAA-MM-DD", "comentario": "<texto>", "video": "<id del guion o url>", "red": "tiktok" } ] }
  *                 → se agregan a temas/pedidos.json (sin nombres de usuario; un mismo comentario no se repite).
  * TIPO=senales    DATOS: { "senales": [ { "id": "<id del comentario>", "fecha": "AAAA-MM-DD", "red": "tiktok",
- *                   "tipo": "negocio|problema|pregunta", "tema": "<2-4 palabras: ventas, crédito, comisiones…>",
+ *                   "tipo": "negocio|problema|pregunta|marca", "tema": "<2-4 palabras: ventas, crédito, comisiones…>",
  *                   "resumen": "<el problema en palabras propias, máx. 200>", "video": "<id del guion>" } ] }
  *                 → temas/senales.json: lo que la audiencia dice que le cuesta o necesita (de ahí sale el producto
  *                   que se le puede vender). Sin nombres, @, teléfonos, correos ni enlaces: se borran. Un mismo
- *                   comentario (id) no se repite.
+ *                   comentario (id) no se repite. Tipo "marca" (E9): una marca colombiana respondió (comentario oficial,
+ *                   collab aceptado, mensaje, entrevista, patrocinio); en `tema`, la marca y el escalón.
  *
  * TIPO=lista     DATOS: { "listas": [ { "id": "AAAA-MM-DD-lista-slug", "lista": {…} } ], "mensaje": "…" }
  *                 → listas/<id>.json (carrusel guardable, experimento IG2; formato en pipeline/lista.ts). Un id que ya
@@ -107,7 +113,7 @@ if (TIPO === "revision") {
       resumen: limpio(x?.resumen, 200),
       video: String(x?.video || "").slice(0, 120),
     };
-    if (!e.id || !["negocio", "problema", "pregunta"].includes(tipo) || !e.resumen || !e.tema) {
+    if (!e.id || !["negocio", "problema", "pregunta", "marca"].includes(tipo) || !e.resumen || !e.tema) {
       console.log(`✘ señal inválida: ${JSON.stringify(x).slice(0, 100)}`); continue;
     }
     if (ya.has(`${e.red}|${e.id}`)) continue;
@@ -149,6 +155,29 @@ if (TIPO === "revision") {
   const mover = Array.isArray(datos) ? [] : datos?.mover || [];
   if (!items.length && !mover.length) throw new Error("guion: no hay items ni cambios de franja");
   if (items.length > 8) throw new Error("guion: máximo 8 guiones por llamada");
+  // E9: cuentas oficiales de marcas, antes de los guiones (el validador del workflow las necesita).
+  const cuentas = Array.isArray(datos) ? null : datos?.cuentas;
+  if (cuentas && typeof cuentas === "object") {
+    const ruta = "temas/cuentas-marcas.json";
+    const todas = existsSync(ruta) ? JSON.parse(await readFile(ruta, "utf8")) : {};
+    const USUARIO = /^[A-Za-z0-9._]{1,30}$/;
+    for (const [marca, c] of Object.entries(cuentas)) {
+      if (!marca || marca.length > 40 || !c || typeof c !== "object") throw new Error(`cuentas: entrada inválida "${marca}"`);
+      const e = {};
+      for (const red of ["instagram", "tiktok", "facebook", "youtube"]) {
+        if (c[red] == null || c[red] === "") continue;
+        const u = String(c[red]).trim().replace(/^@/, "");
+        if (!USUARIO.test(u)) throw new Error(`cuentas: ${marca} ${red} "${c[red]}" no es un usuario válido`);
+        e[red] = u;
+      }
+      if (c.colombiana !== true) throw new Error(`cuentas: ${marca} tiene que ser colombiana ("colombiana": true)`);
+      if (!/^https:\/\/\S+$/.test(String(c.fuente || ""))) throw new Error(`cuentas: ${marca} necesita "fuente" (la web oficial donde se verificó)`);
+      if (!e.instagram && !e.tiktok) throw new Error(`cuentas: ${marca} necesita al menos instagram o tiktok`);
+      todas[marca] = { colombiana: true, ...e, fuente: String(c.fuente), verificado: /^\d{4}-\d{2}-\d{2}$/.test(c.verificado || "") ? c.verificado : new Date().toISOString().slice(0, 10) };
+      console.log(`CUENTA ${marca}: ${Object.entries(e).map(([r, u]) => `${r} @${u}`).join(", ")}`);
+    }
+    await writeFile(ruta, JSON.stringify(todas, null, 2) + "\n");
+  }
   const h = JSON.parse(await readFile("temas/historial.json", "utf8"));
   const escritos = [];
   for (const it of items) {

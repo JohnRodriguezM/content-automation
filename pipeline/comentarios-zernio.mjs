@@ -40,6 +40,26 @@ const DIAS_SEGUIMIENTO = 7; // seguimientos y respuestas a nuestra pregunta: sol
 const sinUsuarios = (t = "") => String(t).replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, "[correo]").replace(/\+?\d[\d\s().-]{7,}\d/g, "[número]").replace(/@johnjrodriguez[_0-9a-z.]*/gi, "@cuenta").replace(/(^|[^\w.])@(?!cuenta\b)[A-Za-z0-9_.]{2,}/g, "$1@otra_persona");
 const reciente = (f) => Date.now() - Date.parse(f || 0) <= DIAS_SEGUIMIENTO * 864e5;
 
+// E9 (John, 15-dic: "Día N hasta que una marca colombiana me responda"). Las cuentas oficiales de las marcas están en
+// temas/cuentas-marcas.json. Si una comenta, es el primer escalón de la serie: nunca se le responde ni se oculta sola.
+// El log la marca con una línea MARCA para que la tarea le avise a John, y él contesta en persona.
+const MARCAS = new Map();
+try {
+  const c = JSON.parse(await readFile("temas/cuentas-marcas.json", "utf8"));
+  for (const [marca, x] of Object.entries(c)) for (const red of ["tiktok", "youtube", "instagram"]) if (x?.[red]) MARCAS.set(String(x[red]).toLowerCase().replace(/^@/, ""), marca);
+} catch { /* sin archivo: no hay marcas que vigilar */ }
+const NOMBRES_MARCA = new Map([...new Set(MARCAS.values())].map((m) => [m.toLowerCase(), m]));
+/** { marca, segura }: segura si coincide el usuario; si solo coincide el nombre visible, puede ser cualquiera. */
+function marcaDe(from) {
+  if (!from) return null;
+  for (const k of [from.username, from.handle, from.userName, from.uniqueId]) {
+    const m = MARCAS.get(String(k || "").toLowerCase().replace(/^@/, ""));
+    if (m) return { marca: m, segura: true };
+  }
+  const n = NOMBRES_MARCA.get(String(from.name || from.displayName || "").toLowerCase().trim());
+  return n ? { marca: n, segura: false } : null;
+}
+
 // Comentarios que ya respondimos aunque TikTok ya no muestre la respuesta (la oculta su filtro de spam).
 // Sin esto, la tarea los vuelve a ver "sin respuesta" cada 30 minutos (7-dic: 10 comentarios, 96 intentos con 422).
 // Se guarda entre corridas con actions/cache (ver comentarios-zernio.yml).
@@ -162,14 +182,18 @@ async function main() {
               for (const r of await respuestas(p.id, cuenta, c)) {
                 if (r.from?.isOwner || r.isHidden || respondidos.has(r.id)) continue;
                 if (!reciente(r.createdTime)) continue;
+                const mr = marcaDe(r.from);
+                if (mr) { console.log(`MARCA ${JSON.stringify({ red, marca: mr.marca, segura: mr.segura, post: p.id, id: r.id, hilo: c.id, guion, texto: sinUsuarios(r.message || ""), fecha: r.createdTime })}`); continue; }
                 lista.push({ red, post: p.id, id: r.id, en_pregunta: true, hilo: c.id, guion, video: String(p.content || "").slice(0, 120),
                   texto: r.message || "", original: c.message || "", fecha: r.createdTime, likes: r.likeCount || 0 });
               }
               continue;
             }
+            const mc = marcaDe(c.from);
+            if (mc) console.log(`MARCA ${JSON.stringify({ red, marca: mc.marca, segura: mc.segura, post: p.id, id: c.id, guion, texto: sinUsuarios(c.message || ""), fecha: c.createdTime, respondido: respondido(c) })}`);
             if (!respondido(c)) {
               if (respondidos.has(c.id)) continue;
-              lista.push({ red, post: p.id, id: c.id, guion, video: String(p.content || "").slice(0, 120), texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0 });
+              lista.push({ red, post: p.id, id: c.id, guion, video: String(p.content || "").slice(0, 120), texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0, ...(mc ? { marca: mc.marca, no_responder: true } : {}) });
               continue;
             }
             if (respondidos.has(`${c.id}#2`)) continue;
@@ -209,6 +233,7 @@ async function main() {
           const suya = hilo && (await respuestas(r.post, cuenta, hilo)).find((x) => x.id === r.id && !x.from?.isOwner);
           if (!suya) { console.log(`= ${r.red} ${r.id}: la respuesta a nuestra pregunta ya no está`); continue; }
           if (respondidos.has(r.id)) { console.log(`= ${r.red} ${r.id}: ya le contestamos`); continue; }
+          if (marcaDe(suya.from)) { console.log(`= ${r.red} ${r.id}: es de la marca ${marcaDe(suya.from).marca}; la contesta John`); continue; }
           let j;
           try { j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto }); }
           catch (e) {
@@ -227,6 +252,7 @@ async function main() {
         }
         const actual = cache.get(r.post).find((c) => c.id === r.id);
         if (!actual) { console.log(`= ${r.red} ${r.id}: el comentario ya no está`); continue; }
+        if (marcaDe(actual.from)) { console.log(`= ${r.red} ${r.id}: es de la marca ${marcaDe(actual.from).marca}; la contesta John`); continue; }
         const seg = r.seguimiento === true;
         const clave = seg ? `${r.id}#2` : r.id;
         if (seg) {
@@ -262,7 +288,11 @@ async function main() {
       const motivo = String(o.motivo || "");
       if (o.red !== "tiktok") { console.log(`· ${o.red} ${o.id}: esta red no deja ocultar por la API; se deja`); continue; }
       if (!o.post || !o.id || !["spam", "estafa", "enlace", "odio"].includes(motivo)) { console.log(`✘ inválido: ${JSON.stringify({ red: o.red, id: o.id, motivo })}`); continue; }
-      try { await z("POST", `/inbox/comments/${o.post}/${o.id}/hide`, { accountId: CUENTAS.tiktok }); n++; console.log(`⊘ tiktok ${o.id} (${motivo})`); }
+      try {
+        const c = (await comentarios(o.post, CUENTAS.tiktok)).find((x) => x.id === o.id);
+        if (c && marcaDe(c.from)) { console.log(`= tiktok ${o.id}: es de la marca ${marcaDe(c.from).marca}; no se oculta`); continue; }
+        await z("POST", `/inbox/comments/${o.post}/${o.id}/hide`, { accountId: CUENTAS.tiktok }); n++; console.log(`⊘ tiktok ${o.id} (${motivo})`);
+      }
       catch (e) { console.log(`✘ ocultar tiktok ${o.id}: ${e.message}`); }
       await pausa(5, 10);
     }

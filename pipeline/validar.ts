@@ -23,6 +23,38 @@ const DESDE_IMAGENES = "2026-12-16";
 const PIDE_PERSONAS = /\b(man|men|woman|women|girl|boy|people|person|couple|family|crowd|portrait|face|businessman|businesswoman|worker|customer|cashier|student|child|kid|hombre|mujer|gente|persona|personas|niño|niña|familia|cliente|trabajador)\b/i;
 const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, " ");
 
+/**
+ * E9 (John, 15-dic): "Día N hablando de marcas colombianas hasta que una me responda". Un solo video del Día por fecha,
+ * con el número que le toca (Día 1 = 19-dic), "Día N" como serie de la portada y la marca con su cuenta oficial
+ * verificada en temas/cuentas-marcas.json (de ahí salen los @ y el collab de Instagram).
+ */
+const INICIO_E9 = "2026-12-19";
+async function revisarDia(g: Guion, errores: string[], avisos: string[]) {
+  const d = g.dia!;
+  const fecha = g.id.slice(0, 10);
+  const n = Math.round((Date.parse(`${fecha}T12:00:00Z`) - Date.parse(`${INICIO_E9}T12:00:00Z`)) / 86400e3) + 1;
+  if (n < 1) errores.push(`dia: la serie del Día arranca el ${INICIO_E9}`);
+  else if (d.n !== n) errores.push(`dia.n es ${d.n} pero el ${fecha} es el Día ${n}`);
+  if (g.portada?.serie !== `Día ${d.n}`) errores.push(`portada.serie tiene que ser "Día ${d.n}"`);
+  let cuentas: Record<string, { colombiana?: boolean; instagram?: string; tiktok?: string }> = {};
+  try { cuentas = JSON.parse(await readFile(path.join(RAIZ, "temas/cuentas-marcas.json"), "utf8")); } catch { /* sin archivo */ }
+  const c = cuentas[d.marca];
+  if (!c) errores.push(`dia.marca "${d.marca}" no está en temas/cuentas-marcas.json: verifica sus cuentas en su web oficial y mándalas en "cuentas" de datos.json`);
+  else {
+    if (c.colombiana !== true) errores.push(`dia.marca "${d.marca}" no está marcada como colombiana`);
+    if (!c.instagram || !c.tiktok) avisos.push(`"${d.marca}" sin ${!c.instagram ? "Instagram" : "TikTok"} verificado: esa red sale sin @ de la marca`);
+  }
+  for (const f of await readdir(path.join(RAIZ, "guiones"))) {
+    if (!f.startsWith(fecha) || f === `${g.id}.json`) continue;
+    try {
+      const otro = JSON.parse(await readFile(path.join(RAIZ, "guiones", f), "utf8"));
+      if (otro.dia && otro.narrador === g.narrador) errores.push(`ya hay un video del Día para el ${fecha}: ${f}`);
+    } catch { /* ignora */ }
+  }
+  const cierre = g.escenas[g.escenas.length - 1]?.narracion ?? "";
+  if (!/etiqu[eé]t/i.test(cierre)) avisos.push('cierre del Día sin "etiquétalo/etiquétala": es lo que hace que la gente le avise a la marca');
+}
+
 async function revisarImagenes(g: Guion, errores: string[], avisos: string[]) {
   const imgs = g.escenas.flatMap((e) => e.imagenes);
   const cuenta = new Map<string, number>();
@@ -173,6 +205,7 @@ async function main() {
         if (e.rotulo && !e.imagenes.some((im) => im.busqueda.toLowerCase().includes(e.rotulo!.toLowerCase().split(" ")[0])))
           avisos.push(`escena ${i + 1}: rótulo "${e.rotulo}" sin una imagen que lo busque por nombre`);
       if (g.narrador === "john" && g.id.slice(0, 10) >= DESDE_IMAGENES) await revisarImagenes(g, errores, avisos);
+      if (g.dia) await revisarDia(g, errores, avisos);
     }
     if (errores.length) fallos++;
     console.log(`${errores.length ? "✗" : "✓"} ${a}`);

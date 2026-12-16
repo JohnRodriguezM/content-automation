@@ -205,6 +205,16 @@ async function collabDe(id) {
     const x = h.find((e) => e.id === id);
     lista = Array.isArray(x?.collab) ? x.collab.map((u) => String(u).trim().replace(/^@/, "")) : [];
   }
+  // E9 (15-dic): el video del Día invita como coautora a la marca de ese día (su Instagram oficial verificado en
+  // temas/cuentas-marcas.json). Si acepta, el reel sale también en su perfil: es el segundo escalón de la serie.
+  if (!lista.length && id && D.narrador === "john") {
+    try {
+      const g = JSON.parse(await readFile(`guiones/${id}.json`, "utf8"));
+      const cuentas = JSON.parse(await readFile("temas/cuentas-marcas.json", "utf8"));
+      const u = g?.dia?.marca ? cuentas[g.dia.marca]?.instagram : "";
+      if (u) lista = [String(u).replace(/^@/, "")];
+    } catch { /* sin guion o sin cuentas: sin collab */ }
+  }
   return [...new Set(lista.filter((u) => /^[A-Za-z0-9._]{1,30}$/.test(u)))].slice(0, 3);
 }
 
