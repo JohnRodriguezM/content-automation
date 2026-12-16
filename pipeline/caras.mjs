@@ -16,8 +16,8 @@
  * elegir: sección según el video (parte 2 → D, noticia → E, Guerra de marcas → C; si no, la frase de su categoría
  * cuando hay clip para ella, y si no, una genérica A). Entre los clips de la sección elige uno fijo por guion (hash del
  * id), así un re-render sale igual. Los cierres (F) no se usan todavía (desde el 20-dic, cuando termine la prueba E1).
- * Video del Día (E9, John 16-dic): siempre lleva cara, aunque no traiga "cara": true. Abre con G (49-50 si el Día es
- * de una persona, 46-48 si es de una empresa; si no hay de esas, cualquier G) y cierra con H después de la tarjeta final.
+ * Video del Día (E9, John 16-dic): siempre lleva cara, aunque no traiga "cara": true. Abre con G (49, 50, 95 y 96 si el
+ * Día es de una persona; las otras G si es de una empresa) y cierra con H después de la tarjeta final.
  *
  * Necesita rclone (remoto "drive:", raíz = carpeta "Content Automation · Videos") y ffmpeg; indexar además
  * ELEVENLABS_API_KEY_JOHN. Nunca imprime claves.
@@ -104,6 +104,42 @@ export const FRASES = [
   [66, "B", "Esto te lo has tomado toda la vida.", /\b(gaseosa|postob[oó]n|colombiana|coca-cola|pony malta|cerveza|bavaria|aguila|águila|poker|jugos? hit|h2o|hatsu|cifrut)/i],
   [67, "D", "Me la pidieron, así que aquí va la parte 2."],
   [68, "F", "¿Qué marca quieres que investigue?"],
+  // 16-dic, John pidió más aperturas y cierres naturales.
+  [69, "A", "Esto no te lo cuentan en ningún lado."],
+  [70, "A", "Te voy a contar algo que poca gente sabe."],
+  [71, "A", "Esta historia está muy buena."],
+  [72, "A", "Pon atención a esto."],
+  [73, "A", "Esto me sorprendió muchísimo."],
+  [74, "A", "Mira lo que encontré."],
+  [75, "A", "Esta no te la sabías."],
+  [76, "A", "¿Te has preguntado de quién es esta marca?"],
+  [77, "B", "Si pagas plan de celular, esto te interesa.", /\b(operador|claro|movistar|tigo|wom|virgin mobile|etb|telefon)/i],
+  [78, "B", "Si vas a viajar en diciembre, mira esto.", /\b(aerol[ií]nea|avianca|latam|jetsmart|wingo|satena|clic)\b/i],
+  [79, "B", "Esto seguro lo tienes en la alacena.", /\b(galleta|chocolate|helado|crem helado|snack|papas|margarita|ramo|zen[uú]|alpina|colanta|nutresa|noel|jet\b|chocoramo)/i],
+  [80, "B", "Esta app seguro la tienes.", /\b(app|rappi|didi|uber|indriver|cabify|picap|temu|shein|mercado libre)/i],
+  [81, "B", "Esto lo pagas todos los meses.", /\b(servicios p[uú]blicos|epm|enel|codensa|vanti|gas natural|acueducto|directv|internet|eps|sura|caja de compensaci[oó]n|cafam|colsubsidio|compensar)/i],
+  [82, "B", "Seguro has comprado aquí.", /\b(gasolinera|terpel|primax|biomax|texaco|oxxo|tienda de barrio|droguer[ií]a|farmatodo|cruz verde)/i],
+  [83, "B", "Esta marca tiene más años de los que crees.", /\b(fundad[ao] en 1[89]\d\d|desde 1[89]\d\d|centenari|m[aá]s de 100 a[nñ]os)/i],
+  [84, "B", "Esta empresa es mucho más grande de lo que parece.", /\b(billones|grupo empresarial|holding|conglomerado|gea\b|grupo aval|sarmiento)/i],
+  [85, "C", "Estas dos marcas no se soportan."],
+  [86, "C", "Esta competencia es durísima."],
+  [87, "C", "Aquí hay una pelea de verdad."],
+  [88, "D", "La historia sigue."],
+  [89, "D", "Aquí va lo que faltó."],
+  [90, "E", "Esto salió hoy."],
+  [91, "E", "Esto pasó esta semana."],
+  [92, "G", "Hoy les traigo una marca que admiro."],
+  [93, "G", "Esta marca es muy colombiana."],
+  [94, "G", "Arrancamos con la de hoy."],
+  [95, "G", "Hoy la historia es de una persona."],
+  [96, "G", "Esta persona convirtió su nombre en un negocio."],
+  [97, "H", "Esta historia la quiero contar completa."],
+  [98, "H", "Me encantaría sentarme a hablar con ellos."],
+  [99, "H", "Ya saben dónde encontrarme."],
+  [100, "H", "Nos vemos mañana con otra."],
+  [101, "F", "Sígueme para más historias así."],
+  [102, "F", "Cuéntame qué marca sigue."],
+  [103, "F", "Nos vemos en la próxima."],
 ].map(([numero, seccion, texto, claves]) => ({ numero, seccion, texto, claves }));
 
 const log = (...a) => console.log(...a);
@@ -307,8 +343,9 @@ async function elegir(rutaGuion) {
   if (g.dia) {
     const persona = g.dia.tipo === "persona";
     const G = listos.filter((x) => x.seccion === "G");
-    const propios = G.filter((x) => (persona ? [49, 50].includes(x.numero) : ![49, 50].includes(x.numero)));
-    const abre = propios.length ? propios : G.filter((x) => !persona ? ![49, 50].includes(x.numero) : true);
+    const DE_PERSONA = [49, 50, 95, 96];
+    const propios = G.filter((x) => (persona ? DE_PERSONA.includes(x.numero) : !DE_PERSONA.includes(x.numero)));
+    const abre = propios.length ? propios : G.filter((x) => !persona ? !DE_PERSONA.includes(x.numero) : true);
     const H = listos.filter((x) => x.seccion === "H");
     if (!abre.length && !H.length) return log(`${g.id}: Día sin clips de cara listos (secciones G y H): sale sin cara`);
     await mkdir("public/caras", { recursive: true });
