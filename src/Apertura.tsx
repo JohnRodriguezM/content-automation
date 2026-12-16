@@ -17,7 +17,7 @@ const Frase: React.FC<{ texto: string; cuadros: number }> = ({ texto, cuadros })
     <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: 330 }}>
       <div
         style={{
-          maxWidth: 940, textAlign: "center", fontFamily: "Oswald, sans-serif", fontWeight: 700, fontSize: 84, lineHeight: 1.08,
+          maxWidth: 940, textAlign: "center", fontFamily: "Oswald, sans-serif", fontWeight: 700, fontSize: texto.length > 90 ? 56 : texto.length > 55 ? 68 : 84, lineHeight: 1.08,
           color: "#fff", textTransform: "uppercase", letterSpacing: -1, opacity: Math.min(entra, sale),
           transform: `translateY(${(1 - entra) * 24}px)`, textShadow: "0 6px 26px rgba(0,0,0,0.9), 0 0 4px rgba(0,0,0,0.9)",
         }}

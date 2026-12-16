@@ -339,8 +339,8 @@ async function elegir(rutaGuion) {
   const siempre = g.narrador === "john" && !g.marca && g.id >= "2026-12-16";
   if (!g.cara && !g.dia && !siempre) return log(`${g.id}: sin cara (el guion no la pide)`);
   const todos = (await leerIndice()).filter((x) => x.seccion && x.archivo && !x.descartado);
-  // Lo que va antes del gancho no puede demorarlo: aperturas de máximo 4,5 s (los cierres H y F pueden durar más)
-  const listos = todos.filter((x) => ["F", "H", "I"].includes(x.seccion) || (x.duracion ?? 0) <= 4.5);
+  // Máximo 4,5 s: una apertura larga demora el gancho y un cierre largo alarga el video y baja el % que lo termina
+  const listos = todos.filter((x) => (x.duracion ?? 0) <= 4.5);
   const fijo = (sal, lista) => lista[parseInt(createHash("sha1").update(`${g.id}#${sal}`).digest("hex").slice(0, 8), 16) % lista.length];
   const bajar = (c) => { rclone("copyto", `drive:caras/listos/${c.archivo}`, `public/caras/${c.archivo}`); return { src: `caras/${c.archivo}`, duracion: c.duracion, texto: c.texto, numero: c.numero, archivo: c.archivo }; };
   if (g.dia) {
