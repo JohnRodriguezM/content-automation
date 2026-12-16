@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-19-dia-1-frisby-apollo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿A quién defendieron [[todas]] estas marcas?",
+    "dato": "Hasta su competencia",
+    "foto": "1.2",
+    "serie": "Día 1"
+  },
+  "dia": {
+    "n": 1,
+    "marca": "Frisby"
+  },
+  "tema": "Día 1 de la serie 'hasta que una marca colombiana me responda': en mayo de 2025 decenas de marcas colombianas, hasta KFC, apoyaron a Frisby cuando una empresa española usaba en España su nombre y su logo; Frisby (Pereira, 1977, 265 restaurantes) respondió 'Estamos desbordados de amor'",
+  "pregunta_principal": "¿Qué marca colombiana debería responderme? Etiquétala.",
+  "respuesta": [
+    "Frisby"
+  ],
+  "caption": "En mayo de 2025, KFC Colombia le escribió a su competencia: \"Con lo original no se juega. Estamos con ustedes\" (El País, 13 may. 2025). No fue la única: Presto, Kokoriko, Alpina, Crepes & Waffles, Rappi, Totto, Avianca y Bancolombia, entre muchas otras, también salieron a apoyar (Noticias Caracol, 15 may. 2025).\n\nEl motivo: Frisby España aseguraba tener en Europa el uso del logo y usaba la marca, la tipografía y las imágenes de Frisby Colombia (Noticias Caracol; El Tiempo, 26 may. 2025). Frisby nació en Pereira en 1977 y en mayo de 2025 tenía 265 restaurantes en 57 municipios (Noticias Caracol).\n\nFrisby les respondió a todas con un video: \"Estamos desbordados de amor, gracias por todo el a-pollo\" (Noticias Caracol). Si las marcas colombianas se responden entre ellas, quiero ver si una me responde a mí. Hoy es el día 1.\n\nFuentes: El País (13 may. 2025), Noticias Caracol (15 may. 2025), El Tiempo (26 may. 2025), Blu Radio (14 may. 2025).",
+  "hashtags": [
+    "#Frisby",
+    "#MarcasColombianas",
+    "#DeQuienEs",
+    "#Pereira"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "KFC Colombia publicó \"Con lo original no se juega. Estamos con ustedes\"; Presto, Buffalo Wings y Kokoriko también apoyaron a Frisby (mayo de 2025)",
+      "url": "https://www.elpais.com.co/colombia/viva-lo-original-marcas-se-solidarizan-con-frisby-colombia-en-medio-de-disputa-legal-1347.html"
+    },
+    {
+      "afirmacion": "Marcas como Presto, Kokoriko, Alpina, Crepes & Waffles, Rappi, Totto, Avianca y Bancolombia apoyaron a Frisby; Frisby respondió \"Estamos desbordados de amor, gracias por todo el a-pollo\"; Frisby nació en 1977 en Pereira y tiene 265 restaurantes en 57 municipios",
+      "url": "https://www.noticiascaracol.com/colombia/frisby-colombia-respondio-al-a-pollo-de-las-marcas-colombianas-estamos-desbordados-de-amor-so35"
+    },
+    {
+      "afirmacion": "Frisby España usaba el logo, la tipografía y las imágenes de Frisby Colombia mientras esperaba una decisión de la EUIPO",
+      "url": "https://www.eltiempo.com/cultura/gente/frisby-espana-se-rinde-ante-frisby-colombia-y-anuncia-el-cambio-total-e-inmedianto-de-la-marca-pero-seguira-en-expansion-por-europa-3457381"
+    },
+    {
+      "afirmacion": "Diversas marcas colombianas, incluidas algunas de su competencia directa, salieron en defensa de Frisby y la volvieron tendencia",
+      "url": "https://www.bluradio.com/sociedad/gente/frisby-logro-unir-al-pais-importantes-marcas-le-mostraron-su-apollo-asi-son-tendencia-rs15"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Hasta KFC le escribió a su competencia: «Estamos con ustedes». ¿Sabes a quién?",
+      "destacar": [
+        "KFC"
+      ],
+      "titulo": "Estamos con [[ustedes]]",
+      "imagenes": [
+        {
+          "busqueda": "fried chicken frying",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Looking down into KFC bucket of fried chicken (34956588243)"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pasó en mayo de 2025. Y no fue la única.",
+      "destacar": [
+        "mayo de 2025"
+      ],
+      "fecha": "MAYO 2025",
+      "motion": [
+        {
+          "tipo": "cita",
+          "texto": "Con lo original no se juega. Estamos con ustedes.",
+          "autor": "KFC Colombia, en sus redes (El País, 13 may. 2025)"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "smartphone social media",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colombia flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Presto, Kokoriko, Alpina, Rappi, Totto y Bancolombia también salieron a apoyar.",
+      "destacar": [
+        "Rappi",
+        "Bancolombia"
+      ],
+      "segun": "según Noticias Caracol",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+25",
+          "etiqueta": "marcas colombianas salieron a apoyar",
+          "icono": "celular"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Avianca Airbus A320"
+        },
+        {
+          "busqueda": "yogurt bottles dairy",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] ¿El motivo? En España usaban el nombre y el logo de una marca colombiana.",
+      "destacar": [
+        "España"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "madrid",
+          "hasta": "pereira",
+          "etiqueta": "el mismo nombre, otro dueño"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "spain flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "european union flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Una que nació en Pereira en 1977 y tenía 265 restaurantes.",
+      "destacar": [
+        "1977",
+        "265"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "265",
+          "etiqueta": "restaurantes en 57 municipios (mayo 2025)",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Pereira Risaralda cathedral"
+        },
+        {
+          "busqueda": "fried chicken plate",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Era Frisby. Y respondió: «Estamos desbordados de amor».",
+      "destacar": [
+        "Frisby"
+      ],
+      "motion": [
+        {
+          "tipo": "cita",
+          "texto": "Estamos desbordados de amor, gracias por todo el a-pollo.",
+          "autor": "Frisby, en sus redes (Noticias Caracol, 15 may. 2025)"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Frisby Colombia"
+        },
+        {
+          "busqueda": "fried chicken bucket",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si las marcas se responden entre ellas, ¿me responderá una a mí? Hoy es el día 1.",
+      "destacar": [
+        "día 1"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Día 1 hasta que una marca [[me responda]]",
+          "icono": "celular"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "typing message smartphone hands",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "speech bubble chat",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué marca colombiana debería responderme? Etiquétala.",
+      "destacar": [
+        "Etiquétala"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Frisby Colombia"
+        }
+      ]
+    }
+  ]
+}
