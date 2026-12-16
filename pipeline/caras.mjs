@@ -139,14 +139,14 @@ function partes(palabras) {
 }
 
 /**
- * Corta [desde, hasta] del original y lo deja vertical 1080x1920, 30 fps, con volumen de redes. Encuadre 2 (16-dic):
- * acerca un 8 % desde arriba para que no se vea el logo de la chaqueta en el pecho (la cara queda igual).
+ * Corta [desde, hasta] del original y lo deja vertical 1080x1920, 30 fps, con volumen de redes. Encuadre 3 (16-dic):
+ * el original completo, sin acercar (John: el logo de la chaqueta no es problema; el 2 acercaba un 8 %).
  */
-const ENCUADRE = 2;
+const ENCUADRE = 3;
 function cortar(crudo, desde, hasta, salida) {
   execFileSync("ffmpeg", [
     "-y", "-loglevel", "error", "-ss", desde.toFixed(2), "-to", hasta.toFixed(2), "-i", crudo,
-    "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,crop=994:1766:43:0,scale=1080:1920,fps=30,setsar=1,format=yuv420p",
+    "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1,format=yuv420p",
     "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-ac", "2",
     "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", salida,
   ]);
