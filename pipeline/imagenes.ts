@@ -37,7 +37,7 @@ type Candidato = Required<Pick<Imagen, "url" | "credito" | "licencia" | "pagina"
  * Pexels trae mucha gente posando. John no quiere fotos de personas (pueden pasar por alguien de la historia): se
  * descartan las que la describen. Manos solas sí ("hands counting money"), porque no identifican a nadie.
  */
-const CON_PERSONAS = /\b(man|men|woman|women|girl|girls|boy|boys|guy|guys|lady|ladies|child|children|kid|kids|baby|toddler|couple|family|friends|crowd|portrait|face|faces|selfie|businessman|businesswoman|businessmen|model|smiling|smile|teen|teenager|elderly|grandma|grandpa|mother|father|mom|dad|daughter|son|bride|groom|student|students|worker|workers|customer|customers|cashier|vendor|chef|doctor|nurse|player|players|athlete|goalkeeper|footballer|cameraman|photographer|kermit|muppet|puppet|mascot)\b/i;
+const CON_PERSONAS = /\b(man|men|woman|women|girl|girls|boy|boys|guy|guys|lady|ladies|child|children|kid|kids|baby|toddler|couple|family|friends|crowd|portrait|face|faces|selfie|businessman|businesswoman|businessmen|model|smiling|smile|teen|teenager|elderly|grandma|grandpa|mother|father|mom|dad|daughter|son|bride|groom|student|students|worker|workers|customer|customers|cashier|vendor|chef|doctor|nurse|player|players|athlete|goalkeeper|footballer|cameraman|photographer|kermit|muppet|puppet|mascot|keeper|goalie|referee|fans|spectators|audience|dancer|singer|musician|actor|actress|soldier|police|policeman)\b/i;
 const conPersonas = (texto = "") => {
   const t = texto.replace(/[-_/]+/g, " ");
   if (CON_PERSONAS.test(t)) return true;
