@@ -13,7 +13,8 @@ const Frase: React.FC<{ texto: string; cuadros: number }> = ({ texto, cuadros })
   const entra = interpolate(f, [0, 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const sale = interpolate(f, [cuadros - 4, cuadros], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
-    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 420 }}>
+    // Arriba de la cabeza (16-dic): en los clips de John la cara queda en la mitad y abajo tapa la interfaz de TikTok
+    <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: 330 }}>
       <div
         style={{
           maxWidth: 940, textAlign: "center", fontFamily: "Oswald, sans-serif", fontWeight: 700, fontSize: 84, lineHeight: 1.08,
