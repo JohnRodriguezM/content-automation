@@ -85,6 +85,8 @@ La voz usa Eleven v4 (con alta similitud a la voz clonada), que interpreta etiqu
 - 3 a 6 por guion. Donde cambia la emoción: curiosidad en el gancho, un suspiro antes del giro, emoción en el resultado, tono serio en la lección.
 - Nunca en el cierre fijo. Nunca dos seguidas. La risa solo cuando el hecho es de verdad irónico o gracioso.
 
+**Rechazos de John (`rechazos.md`):** lo que John rechazó de un video y la regla que salió de ahí. Léelo antes de escribir; manda igual que esta guía.
+
 ## Imágenes (`imagenes`, 2 por escena, todas distintas)
 
 **Cambio del 15-dic (John: "muchísimo mejores, que no se repitan y generen más impacto").** En los 100 videos del 8 al 15-dic, "Skyline downtown Bogota" salió en 67 escenas, las 20 búsquedas más usadas fueron el 36 % de las fotos y el 39 % de las fotos repetía otra del mismo video. Desde los guiones del 16-dic el validador lo frena (solo John):
