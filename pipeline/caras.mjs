@@ -124,7 +124,29 @@ async function transcribir(audio) {
   const j = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(`ElevenLabs speech-to-text ${res.status}: ${j.detail?.message || j.detail?.status || JSON.stringify(j).slice(0, 160)}`);
   const palabras = (j.words || []).filter((w) => w.type === "word");
-  return { texto: j.text || "", inicio: palabras[0]?.start, fin: palabras[palabras.length - 1]?.end };
+  return { texto: j.text || "", palabras, inicio: palabras[0]?.start, fin: palabras[palabras.length - 1]?.end };
+}
+
+/** Partes habladas de un clip: se corta donde hay más de 1,2 s de silencio (si John dijo dos frases en un mismo archivo). */
+function partes(palabras) {
+  const out = [];
+  for (const w of palabras) {
+    const ultima = out[out.length - 1];
+    if (ultima && w.start - ultima.fin <= 1.2) { ultima.fin = w.end; ultima.texto += " " + w.text; }
+    else out.push({ inicio: w.start, fin: w.end, texto: w.text });
+  }
+  return out.map((p) => ({ ...p, texto: p.texto.replace(/\s+([,.;:?!])/g, "$1").replace(/\s+/g, " ").trim() }));
+}
+
+/** Corta [desde, hasta] del original y lo deja vertical 1080x1920, 30 fps, con volumen de redes. */
+function cortar(crudo, desde, hasta, salida) {
+  execFileSync("ffmpeg", [
+    "-y", "-loglevel", "error", "-ss", desde.toFixed(2), "-to", hasta.toFixed(2), "-i", crudo,
+    "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1,format=yuv420p",
+    "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-ac", "2",
+    "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", salida,
+  ]);
+  return Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", salida], { encoding: "utf8" }).trim());
 }
 
 async function indexar() {
@@ -134,7 +156,7 @@ async function indexar() {
   try { lista = JSON.parse(rclone("lsjson", "drive:caras/", "--files-only")); }
   catch (e) { log("No hay carpeta caras/ en Drive todavía (o rclone no la pudo leer)."); return; }
   const nuevos = lista.filter((f) => /\.(mov|mp4|m4v|webm)$/i.test(f.Name) && !hechos.has(`${f.Name}|${f.Size}`)).slice(0, 60);
-  if (!nuevos.length) return log(`Sin clips nuevos (${indice.filter((x) => x.numero).length} listos en el índice).`);
+  if (!nuevos.length) return log(`Sin clips nuevos (${indice.filter((x) => x.seccion && x.archivo && !x.descartado).length} listos en el índice).`);
   await mkdir(TMP, { recursive: true });
   const paraRevisar = [];
   for (const f of nuevos) {
@@ -144,28 +166,41 @@ async function indexar() {
       const wav = `${crudo}.wav`;
       execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", crudo, "-vn", "-ac", "1", "-ar", "16000", wav]);
       const t = await transcribir(wav);
-      const frase = reconocer(t.texto);
-      if (!frase || t.inicio == null) {
-        indice.push({ origen: f.Name, tam: f.Size, numero: null, dicho: t.texto.slice(0, 120), motivo: "no se reconoció la frase" });
-        log(`? ${f.Name}: dijo "${t.texto.slice(0, 80)}" y no coincide con ninguna frase de la lista`);
+      const ps = partes(t.palabras);
+      if (!ps.length) {
+        indice.push({ origen: f.Name, tam: f.Size, numero: null, dicho: t.texto.slice(0, 120), motivo: "no se oye ninguna frase" });
+        log(`? ${f.Name}: no se oye ninguna frase`);
         continue;
       }
-      const desde = Math.max(0, t.inicio - 0.12);
-      const hasta = Math.min(t.fin + 0.5, desde + 5);
-      const k = indice.filter((x) => x.numero === frase.numero).length + 1;
-      const archivo = `${String(frase.numero).padStart(2, "0")}-${k}.mp4`;
-      const listo = path.join(TMP, archivo);
-      execFileSync("ffmpeg", [
-        "-y", "-loglevel", "error", "-ss", desde.toFixed(2), "-to", hasta.toFixed(2), "-i", crudo,
-        "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1,format=yuv420p",
-        "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-ac", "2",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", listo,
-      ]);
-      rclone("copyto", listo, `drive:caras/listos/${archivo}`);
-      const duracion = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", listo], { encoding: "utf8" }).trim());
-      indice.push({ origen: f.Name, tam: f.Size, numero: frase.numero, seccion: frase.seccion, texto: frase.texto, dicho: t.texto.slice(0, 120), archivo, duracion: Math.round(duracion * 100) / 100 });
-      log(`✔ ${f.Name} → #${frase.numero} "${frase.texto}" (${duracion.toFixed(1)} s) → caras/listos/${archivo} · dijo: "${t.texto.slice(0, 120)}"`);
-      paraRevisar.push({ ruta: listo, etiqueta: `#${frase.numero}-${k}  ${duracion.toFixed(1)} s`, duracion });
+      // 16-dic (John): no siempre dice la frase exacta de la lista. Cada parte se corta igual; el subtítulo es lo que dijo.
+      // Si se parece a una frase de la lista (≥ 0,6) toma su número y sección; si se parece algo (≥ 0,35), igual, marcada
+      // "aproximada" para revisarla; si no, queda lista pero sin sección (no se usa hasta que se le asigne una a mano).
+      for (const [ip, pt] of ps.entries()) {
+        const mejor = FRASES.map((fr) => {
+          const d = new Set(norm(pt.texto).split(" ").filter(Boolean));
+          const pal = norm(fr.texto).split(" ").filter(Boolean);
+          const comunes = pal.filter((w) => d.has(w)).length;
+          return { ...fr, puntaje: (2 * comunes) / (pal.length + d.size || 1) };
+        }).sort((a, b) => b.puntaje - a.puntaje)[0];
+        const frase = mejor && mejor.puntaje >= 0.35 ? mejor : null;
+        const desde = Math.max(0, pt.inicio - 0.12);
+        const hasta = Math.min(pt.fin + 0.4, desde + 8);
+        const base = frase ? String(frase.numero).padStart(2, "0") : "libre";
+        const k = indice.filter((x) => x.archivo?.startsWith(`${base}-`)).length + 1;
+        const archivo = `${base}-${k}.mp4`;
+        const listo = path.join(TMP, archivo);
+        const duracion = cortar(crudo, desde, hasta, listo);
+        rclone("copyto", listo, `drive:caras/listos/${archivo}`);
+        const texto = pt.texto.charAt(0).toUpperCase() + pt.texto.slice(1);
+        indice.push({
+          origen: f.Name, tam: f.Size, ...(ps.length > 1 ? { parte: ip + 1 } : {}),
+          numero: frase?.numero ?? null, seccion: frase?.seccion ?? null, texto, ...(frase ? { frase: frase.texto } : {}),
+          ...(frase && frase.puntaje < 0.6 ? { aproximada: true } : {}), desde: Math.round(desde * 100) / 100, hasta: Math.round(hasta * 100) / 100,
+          archivo, duracion: Math.round(duracion * 100) / 100,
+        });
+        log(`${frase ? (frase.puntaje < 0.6 ? "≈" : "✔") : "?"} ${f.Name}${ps.length > 1 ? ` (parte ${ip + 1})` : ""} → ${frase ? `#${frase.numero} ${frase.seccion}` : "sin sección"} (${duracion.toFixed(1)} s) → caras/listos/${archivo} · dijo: "${texto.slice(0, 120)}"`);
+        paraRevisar.push({ ruta: listo, etiqueta: `${frase ? `#${frase.numero}` : "?"} ${archivo.replace(".mp4", "")}  ${duracion.toFixed(1)} s`, duracion });
+      }
     } catch (e) {
       log(`✘ ${f.Name}: ${e.message.split("\n")[0]}`);
     } finally {
@@ -176,18 +211,19 @@ async function indexar() {
   await mkdir("caras", { recursive: true });
   await writeFile(INDICE, JSON.stringify(indice, null, 2) + "\n");
   try { hojasRevision(paraRevisar); } catch (e) { log(`(no salió la hoja de revisión: ${e.message.split("\n")[0]})`); }
-  const listos = indice.filter((x) => x.numero && !x.descartado);
+  const listos = indice.filter((x) => x.seccion && x.archivo && !x.descartado);
   log(`== índice: ${listos.length} clips listos (${["A", "B", "C", "D", "E", "F", "G", "H", "I"].map((s) => `${s} ${listos.filter((x) => x.seccion === s).length}`).join(", ")})`);
 }
 
-/** Hojas para escoger tomas: por cada clip, 3 cuadros (15 %, 50 % y 85 %) con su número; 8 clips por hoja (2 x 4). */
+/** Hojas para revisar tomas: por cada clip, 3 cuadros (inicio, mitad y final, para ver si se cuela la mano que graba o
+ * pausa) con su número; 8 clips por hoja (2 x 4). */
 function hojasRevision(clips) {
   if (!clips.length) return;
   const fuente = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"].find((x) => existsSync(x));
   const sello = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, "");
   const tiras = [];
   clips.forEach((c, i) => {
-    const cuadros = [0.15, 0.5, 0.85].map((p, j) => {
+    const cuadros = [0.03, 0.5, 0.97].map((p, j) => {
       const out = path.join(TMP, `rev-${i}-${j}.jpg`);
       execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", (c.duracion * p).toFixed(2), "-i", c.ruta, "-frames:v", "1", "-vf", "scale=270:480", out]);
       return out;
@@ -213,7 +249,7 @@ async function elegir(rutaGuion) {
   await rm("public/caras/elegida.json", { force: true });
   const g = JSON.parse(await readFile(rutaGuion, "utf8"));
   if (!g.cara && !g.dia) return log(`${g.id}: sin cara (el guion no la pide)`);
-  const listos = (await leerIndice()).filter((x) => x.numero && x.archivo && !x.descartado);
+  const listos = (await leerIndice()).filter((x) => x.seccion && x.archivo && !x.descartado);
   const fijo = (sal, lista) => lista[parseInt(createHash("sha1").update(`${g.id}#${sal}`).digest("hex").slice(0, 8), 16) % lista.length];
   const bajar = (c) => { rclone("copyto", `drive:caras/listos/${c.archivo}`, `public/caras/${c.archivo}`); return { src: `caras/${c.archivo}`, duracion: c.duracion, texto: c.texto, numero: c.numero, archivo: c.archivo }; };
   if (g.dia) {
