@@ -53,11 +53,15 @@ const hash = (s: string) => {
 /** Entre los primeros 4 resultados buenos, uno según la semilla: así una búsqueda repetida en otro video no trae la misma toma. */
 const elegir = <T,>(xs: T[], semilla: string): T | null => (xs.length ? xs[hash(semilla) % Math.min(xs.length, 4)] : null);
 
-async function buscarCommons(q: string, usadas: Set<string>, esLogo = false): Promise<Candidato | null> {
+/**
+ * Commons. Si la búsqueda no trae nada, se intenta una vez más con intitle:"…": el 15-dic, títulos exactos que existen
+ * ("Interior de una Tienda D1 en Ábrego") no salieron con la búsqueda normal y sí con otra palabra.
+ */
+async function buscarCommons(q: string, usadas: Set<string>, esLogo = false, exacta = false): Promise<Candidato | null> {
   const u = new URL("https://commons.wikimedia.org/w/api.php");
   Object.entries({
     action: "query", format: "json", generator: "search", gsrnamespace: "6",
-    gsrsearch: esLogo ? q : `${q} filetype:bitmap`, gsrlimit: "15",
+    gsrsearch: esLogo ? q : exacta ? `intitle:"${q.replace(/"/g, "")}" filetype:bitmap` : `${q} filetype:bitmap`, gsrlimit: "15",
     prop: "imageinfo", iiprop: "url|extmetadata|mime|size", // Anchos estándar de Wikimedia (960, 1280…): ya están en caché. Un ancho no estándar como 1600 obliga a generar la
     // miniatura en el momento, y a los bots les responden 429 con mucha más frecuencia.
     iiurlwidth: esLogo ? "960" : "1280",
@@ -84,6 +88,10 @@ async function buscarCommons(q: string, usadas: Set<string>, esLogo = false): Pr
       ancho: ii.thumbwidth ?? ii.width,
       alto: ii.thumbheight ?? ii.height,
     };
+  }
+  if (!esLogo && !exacta) {
+    await esperar(900);
+    return buscarCommons(q, usadas, esLogo, true);
   }
   return null;
 }
@@ -178,12 +186,37 @@ async function pedirPixabay(ruta: "" | "videos/", q: string, extra: Record<strin
   return r.json();
 }
 
+/**
+ * Pixabay ordena por popularidad y no exige todas las palabras: "industrial robot arm factory" trajo un puente viejo y
+ * "biscuits cookies" un pastel (15-dic). Solo pasan resultados cuyas etiquetas comparten al menos una palabra de la
+ * búsqueda, y se escoge entre los que más comparten.
+ */
+const PARADAS = new Set(["the", "and", "with", "for", "from", "close", "closeup", "view", "top", "shot", "background", "una", "los", "las", "del"]);
+const palabras = (t = "") =>
+  t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z]+/)
+    .filter((w) => w.length >= 3 && !PARADAS.has(w))
+    .map((w) => (w.endsWith("ies") ? w.slice(0, -3) + "y" : w.length > 3 && w.endsWith("s") && !w.endsWith("ss") ? w.slice(0, -1) : w));
+const coinciden = (q: string, tags: string) => {
+  const t = new Set(palabras(tags));
+  return [...new Set(palabras(q))].filter((w) => t.has(w)).length;
+};
+/** Los que más palabras comparten con la búsqueda (al menos una), en el orden de Pixabay. */
+const relevantes = <T,>(xs: T[], q: string, tags: (x: T) => string): T[] => {
+  const con = xs.map((x) => ({ x, n: coinciden(q, tags(x)) })).filter((y) => y.n > 0);
+  const max = Math.max(0, ...con.map((y) => y.n));
+  return con.filter((y) => y.n === max).map((y) => y.x);
+};
+
 /** Foto de Pixabay: primero vertical (pantalla completa); si no hay, cualquiera (la horizontal se recorre con paneo). */
 async function buscarPixabay(q: string, usadas: Set<string>, semilla: string): Promise<Candidato | null> {
   for (const orientation of ["vertical", "all"]) {
     const datos = await pedirPixabay("", q, { image_type: "photo", orientation, min_width: "960" });
-    const buenas = (datos?.hits ?? []).filter(
-      (h: any) => h.largeImageURL && !conPersonas(h.tags) && !conPersonas(h.pageURL) && !usadas.has(h.largeImageURL) && Math.max(h.imageWidth, h.imageHeight) >= 1280,
+    const buenas = relevantes(
+      (datos?.hits ?? []).filter(
+        (h: any) => h.largeImageURL && !conPersonas(h.tags) && !conPersonas(h.pageURL) && !usadas.has(h.largeImageURL) && Math.max(h.imageWidth, h.imageHeight) >= 1280,
+      ),
+      q,
+      (h: any) => h.tags,
     );
     const h = elegir(buenas, semilla + q) as any;
     if (!h) continue;
@@ -215,9 +248,9 @@ async function buscarPixabayVideo(q: string, usadas: Set<string>, semilla: strin
       const horizontal = vs.filter((v: any) => v.width >= v.height && v.height === 1080).sort((a: any, b: any) => b.width - a.width)[0];
       return { h, v: vertical ?? horizontal, vertical: Boolean(vertical) };
     })
-    .filter((x: any) => x.v && x.v.thumbnail && !usadas.has(x.v.thumbnail));
-  const verticales = candidatos.filter((x: any) => x.vertical);
-  const x = (elegir(verticales, semilla + q) ?? elegir(candidatos, semilla + q)) as any;
+    .filter((x: any) => x.v && x.v.thumbnail && !usadas.has(x.v.thumbnail) && coinciden(q, x.h.tags) > 0);
+  const verticales = relevantes(candidatos.filter((x: any) => x.vertical), q, (x: any) => x.h.tags);
+  const x = (elegir(verticales, semilla + q) ?? elegir(relevantes(candidatos, q, (x: any) => x.h.tags), semilla + q)) as any;
   if (!x) return null;
   return {
     url: x.v.thumbnail,
@@ -316,7 +349,7 @@ export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () =
             ? (await stockVideo(q, usadas, semilla)) ?? (await stockFoto(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
             : esStock(img.fuente)
               ? (await stockFoto(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
-              : (await buscarCommons(q, usadas)) ?? (await stockFoto(q, usadas, semilla));
+              : await buscarCommons(q, usadas); // sin caer al stock: "Interior de una Tienda D1 en Ábrego" en Pixabay trajo Ipanema (15-dic)
         const previa = yaResueltas.get(img.busqueda);
         if (!c && previa?.archivo) {
           Object.assign(img, { url: previa.url, credito: previa.credito, licencia: previa.licencia, pagina: previa.pagina, archivo: previa.archivo, clip: previa.clip, ancho: previa.ancho, alto: previa.alto });
