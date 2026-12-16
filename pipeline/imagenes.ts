@@ -108,18 +108,20 @@ async function pedirPexels(ruta: string, q: string): Promise<any | null> {
 }
 
 /**
- * Una búsqueda pensada para Pexels ("empty supermarket aisle") en Commons trae cualquier cosa, a veces con gente. Sin
- * ninguna clave de stock (Pexels o Pixabay) no se intenta: la escena usa otra foto del guion (repetida pero no equivocada) y el log lo dice.
+ * Una búsqueda de stock (Pixabay o Pexels) nunca cae a Commons: en Commons, una búsqueda genérica en inglés trae
+ * cualquier cosa, a veces con gente o con marcas. Sin resultado, la escena queda sin esa foto y usa otra del guion.
  */
 let avisoSinClave = false;
 const hayStock = () => Boolean(process.env.PEXELS_API_KEY || process.env.PIXABAY_API_KEY);
-async function deCommonsConClave(q: string, usadas: Set<string>): Promise<Candidato | null> {
+async function sinStock(q: string, usadas: Set<string>): Promise<Candidato | null> {
   if (!hayStock()) {
     if (!avisoSinClave) console.warn("  ⚠ Pixabay sin clave (secreto PIXABAY_API_KEY): las búsquedas de stock quedan sin foto");
     avisoSinClave = true;
-    return null;
   }
-  return buscarCommons(q, usadas);
+  // Tampoco con clave: "pharmacy shelves" en Commons trajo toallas higiénicas de marcas y "graph down" una gráfica de un
+  // laminador (15-dic). Una búsqueda de stock sin resultado en el stock queda sin foto y la escena usa otra del guion.
+  void q; void usadas;
+  return null;
 }
 
 /** Foto vertical de Pexels, recortada por su CDN a 1080×1920 exactos (pantalla completa sin estirar). */
@@ -351,9 +353,9 @@ export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () =
         const q = img.busqueda;
         const c =
           esClip(img.fuente)
-            ? (await stockVideo(q, usadas, semilla)) ?? (await stockFoto(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
+            ? (await stockVideo(q, usadas, semilla)) ?? (await stockFoto(q, usadas, semilla)) ?? (await sinStock(q, usadas))
             : esStock(img.fuente)
-              ? (await stockFoto(q, usadas, semilla)) ?? (await deCommonsConClave(q, usadas))
+              ? (await stockFoto(q, usadas, semilla)) ?? (await sinStock(q, usadas))
               : await buscarCommons(q, usadas); // sin caer al stock: "Interior de una Tienda D1 en Ábrego" en Pixabay trajo Ipanema (15-dic)
         const previa = yaResueltas.get(img.busqueda);
         if (!c && previa?.archivo) {
