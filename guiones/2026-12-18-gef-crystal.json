@@ -1,0 +1,251 @@
+{
+  "id": "2026-12-18-gef-crystal",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Gef]]?",
+    "dato": "Y de Punto Blanco",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Gef son las iniciales de Gerard Fortier (empresa francesa comprada en 1989) y Punto Blanco nació en Igualada, España, en 1948; en Colombia las dos, más Baby Fresh (1991) y Galax, son de Crystal, la empresa de medias de la familia Echavarría que arrancó en Medellín en 1938; hoy cerca de 300 tiendas en Latinoamérica y 6.000 empleados",
+  "pregunta_principal": "¿Tienes negocio? ¿Qué te cuesta más: fabricar o vender?",
+  "respuesta": [
+    "Crystal",
+    "Echavarría"
+  ],
+  "caption": "¿Quién es el dueño de Gef? Gef son las siglas de Gerard Fortier: era la marca de Textiles Modernos, una firma francesa que la empresa compró en 1989; en 1991 lanzó Baby Fresh (historia oficial de Crystal). Punto Blanco nació en 1948 en Igualada, España, con los hermanos Pere y Manuel Valls; en 1969 la empresa se quedó con la marca para Colombia y hoy la de aquí es independiente de la española (Modaes, 25 jul. 2014).\n\nLas cuatro marcas (Gef, Punto Blanco, Baby Fresh y Galax) son de Crystal, de Medellín. Nació en 1938 como Zigzag, una fábrica de medias para niños de los hermanos Octavio y Julio Echavarría Hernández (Modaes; Crystal). La dirigen el hijo y el sobrino de Carlos Manuel Echavarría, que la hizo crecer (Las2orillas, 30 ene. 2025). Hoy tiene cerca de 300 tiendas en Latinoamérica y unos 6.000 empleados directos (Portafolio, 28 oct. 2026).\n\nFuentes: Crystal, historia oficial; Modaes (25 jul. 2014); Las2orillas (30 ene. 2025); Portafolio (28 oct. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Gef",
+    "#PuntoBlanco",
+    "#Crystal",
+    "#ModaColombiana"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "1938: Zigzag, fábrica de medias fundada en Medellín por Octavio y Julio Echavarría Hernández; 1969 Punto Blanco acredita a Crystal para fabricar en Colombia; 1989 compra de la francesa Textiles Modernos, cuya marca Gef son las siglas de Gerard Fortier; 1991 lanzamiento de Baby Fresh",
+      "url": "https://crystal.com.co/OurHistory/1969"
+    },
+    {
+      "afirmacion": "Crystal nació en 1938 como Zigzag haciendo medias para niños; Punto Blanco fue fundada en 1948 en Igualada por Pere y Manuel Valls; Crystal compró la marca para Colombia en 1969 y es independiente de la española",
+      "url": "https://www.modaes.com/back-stage/el-punto-blanco-colombiano"
+    },
+    {
+      "afirmacion": "Crystal es de la familia Echavarría: la dirigen Juan Carlos Echavarría y Luis Fernando Restrepo Echavarría; marcas Gef, Punto Blanco, Baby Fresh y Galax",
+      "url": "https://www.las2orillas.co/?p=928164"
+    },
+    {
+      "afirmacion": "Crystal, dueña de Gef y Punto Blanco: cerca de 300 tiendas en Latinoamérica y cerca de 6.000 colaboradores directos (oct. 2026)",
+      "url": "https://www.portafolio.co/negocios/empresas/crystal-duena-de-gef-y-punto-blanco-recibio-el-galardon-mercurio-de-oro-de-fenalco-505285"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Gef viene de un francés y Punto Blanco, de España. ¿Sabes de quién son aquí?",
+      "destacar": [
+        "francés",
+        "España"
+      ],
+      "titulo": "Francesa y [[española]]",
+      "imagenes": [
+        {
+          "busqueda": "clothing rack store",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "folded jeans stack",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Punto Blanco nació en Igualada en 1948.",
+      "destacar": [
+        "1948"
+      ],
+      "fecha": "1948",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "barcelona",
+          "hasta": "medellin",
+          "etiqueta": "Punto Blanco · Igualada"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Igualada Catalonia"
+        },
+        {
+          "busqueda": "colorful socks pile",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y Gef son las iniciales de Gerard Fortier.",
+      "destacar": [
+        "Gerard Fortier"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "G · E · F = [[Gerard Fortier]]",
+          "icono": "pregunta"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "france flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "clothing label tag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 1969, una fábrica de medias paisa se quedó con Punto Blanco aquí.",
+      "destacar": [
+        "1969",
+        "paisa"
+      ],
+      "fecha": "1969",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "medellin",
+              "etiqueta": "Medellín · fábrica de medias"
+            }
+          ],
+          "ruta": false
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "knitting machine yarn",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "Medellín Colombia panorama"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 1989 compró la empresa de Gef. En 1991 creó Baby Fresh.",
+      "destacar": [
+        "1989",
+        "Baby Fresh"
+      ],
+      "fecha": "1989",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "1969 · Punto Blanco en Colombia"
+            },
+            {
+              "icono": "edificio",
+              "texto": "1989 · compra la empresa de Gef"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "1991 · crea Baby Fresh"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "sewing machine fabric",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "baby clothes hanging",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy tiene cerca de 300 tiendas en la región.",
+      "destacar": [
+        "300 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~300",
+          "etiqueta": "tiendas en Latinoamérica (2026)",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "shopping mall corridor",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "shopping bags store",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es Crystal, de los Echavarría. Arrancó en 1938 con medias para niños.",
+      "destacar": [
+        "Crystal",
+        "1938"
+      ],
+      "fecha": "1938",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Crystal]]: de unas medias a 4 marcas",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "thread spools textile",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "children socks",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tienes negocio? ¿Qué te cuesta más: fabricar o vender?",
+      "destacar": [
+        "fabricar",
+        "vender"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "folded jeans stack",
+          "fuente": "pixabay"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Gef y Punto Blanco en Colombia? No es francés ni español",
+    "gancho": "[curious] En Colombia, Gef suena francés y Punto Blanco nació en España. ¿Sabes de quién son allí?",
+    "pantalla": "Francesa y [[española]]"
+  }
+}

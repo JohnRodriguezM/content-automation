@@ -1,0 +1,243 @@
+{
+  "id": "2026-12-18-bolivariano-familia",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Bolivariano]]?",
+    "dato": "Más de 500 buses",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Los pasajes de bus intermunicipal subieron con el mínimo (gremio: más de 25 % en 2026; algunas alzas cerca de 30 %). Expreso Bolivariano: arrancó en 1956 uniendo tres flotas de Fusagasugá, más de 500 buses; sigue siendo una empresa familiar: la de su fundador, Ulises Betancur, y la preside su hijo Edward",
+  "pregunta_principal": "¿Tú viajas en bus o en avión en diciembre?",
+  "respuesta": [
+    "familia"
+  ],
+  "caption": "¿Quién es el dueño de Expreso Bolivariano? Viajar en bus a otra ciudad salió más caro este año: el gremio del transporte intermunicipal anunció alzas de más de 25 % para 2026 por el aumento del salario mínimo y del combustible (Portafolio, 30 dic. 2025), y algunas rondaban el 30 % (El Espectador, 21 ene. 2026).\n\nBolivariano nació de la unión de tres flotas de Fusagasugá (Bolivariana, Granada y Real) y empezó a operar en 1956; tiene una flota de más de 500 buses (Las2orillas, 7 jul. 2023 y 29 jun. 2025; Semana, 16 dic. 2023, contenido en colaboración con la empresa).\n\nNo es una multinacional ni un grupo financiero: sigue siendo una empresa familiar. La fundó Ulises Betancur Rodríguez (Las2orillas; Semana escribe Betancourt) y hoy la preside su hijo Edward, con sus hermanos en la subgerencia y la secretaría general (Las2orillas, 29 jun. 2025).\n\nFuentes: Portafolio (30 dic. 2025), El Espectador (21 ene. 2026), Las2orillas (7 jul. 2023 y 29 jun. 2025), Semana (16 dic. 2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Bolivariano",
+    "#ViajarEnBus",
+    "#TransporteIntermunicipal",
+    "#Diciembre"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "El gremio del transporte intermunicipal anunció alzas de tarifas superiores al 25 % en 2026 por el aumento del salario mínimo del 23 % y de los combustibles",
+      "url": "https://www.portafolio.co/economia/finanzas/precios-de-los-pasajes-de-bus-intermunicipal-subiran-25-en-el-2026-por-incremento-del-salario-minimo-485482"
+    },
+    {
+      "afirmacion": "Algunas alzas de tarifas intermunicipales rondan el 30 % (enero de 2026)",
+      "url": "https://www.elespectador.com/economia/costos-del-transporte-intermunicipal-subieron-512-en-2025-tarifas-anticipan-otro-golpe/"
+    },
+    {
+      "afirmacion": "Bolivariano surgió en la terminal de Fusagasugá de la unión de las flotas Bolivariana, Granada y Real; empezó a operar en febrero de 1956; sigue siendo una empresa familiar de los hijos de Ulises Betancur; unos 500 buses parqueados en la pandemia",
+      "url": "https://www.las2orillas.co/?p=784379"
+    },
+    {
+      "afirmacion": "Familia Betancur: Edward presidente, Carlos Enrique subgerente, Juan Orlando secretario general; flota de más de 500 buses",
+      "url": "https://www.las2orillas.co/expreso-bolivariano-copetran-y-berlinas-los-tres-gigantes-que-mandan-en-las-carreteras-colombianas/"
+    },
+    {
+      "afirmacion": "Expreso Bolivariano fue fundada en 1956 por Ulises Betancourt; Edward Betancourt es gerente general (contenido en colaboración con la empresa)",
+      "url": "https://www.semana.com/hablan-las-marcas/articulo/innovacion-y-compromiso-la-historia-de-expreso-bolivariano-en-el-transporte-colombiano/202300/"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Hay pasajes de bus que subieron casi 30 % este año. ¿Sabes de quién es Bolivariano?",
+      "destacar": [
+        "30 %"
+      ],
+      "titulo": "Pasajes [[+30 %]]",
+      "imagenes": [
+        {
+          "busqueda": "bus highway night",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Expreso Bolivariano"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El gremio lo culpó al salario mínimo y al combustible.",
+      "destacar": [
+        "salario mínimo"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+25 %",
+          "etiqueta": "alza anunciada por el gremio para 2026",
+          "icono": "grafica_baja"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "fuel pump nozzle",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y Bolivariano tiene más de 500 buses.",
+      "destacar": [
+        "500 buses"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+500",
+          "etiqueta": "buses en su flota"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "coach bus road",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "empty bus seats",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Arrancó en 1956, uniendo tres flotas de Fusagasugá.",
+      "destacar": [
+        "1956",
+        "tres flotas"
+      ],
+      "fecha": "1956",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Flota Bolivariana"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Flota Granada"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Flota Real"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Fusagasugá Cundinamarca"
+        },
+        {
+          "busqueda": "vintage bus",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En la pandemia, unos 500 buses quedaron parqueados casi un año.",
+      "destacar": [
+        "casi un año"
+      ],
+      "fecha": "2020",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "500 buses [[parqueados]]",
+          "icono": "reloj"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "parked buses depot",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "empty parking lot",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[curious] ¿Y quién está detrás de tantos buses?",
+      "destacar": [
+        "detrás"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Quién [[manda]] ahí?",
+          "icono": "pregunta"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "bus window landscape",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "steering wheel bus",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Una familia: la de su fundador, Ulises. Hoy la preside su hijo Edward.",
+      "destacar": [
+        "familia",
+        "Edward"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sigue siendo [[de una familia]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Terminal Bogotá.JPG"
+        },
+        {
+          "busqueda": "mountain road colombia",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú viajas en bus o en avión en diciembre?",
+      "destacar": [
+        "bus",
+        "avión"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Expreso Bolivariano"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Bolivariano, la flota de buses de Colombia?",
+    "gancho": "[serious] En Colombia, algunos pasajes de bus subieron casi 30 %. ¿Sabes de quién es Bolivariano?",
+    "pantalla": "Pasajes [[+30 %]]"
+  }
+}

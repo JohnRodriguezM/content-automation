@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-18-bre-b-banrep",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Bre-B]]?",
+    "dato": "Antes costaba $8.687",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Pasar plata de Bancolombia a otro banco costaba $8.687 (Itaú $14.518; solo 7 de 30 bancos no cobraban, Superfinanciera vía La República, sep. 2025). Bre-B arrancó el 6-oct-2025: transferencias inmediatas gratis entre personas con llaves; en su primer año 36 millones de usuarios y 1.700 millones de transacciones. Lo hizo el Banco de la República",
+  "pregunta_principal": "¿Tú ya pasas plata por Bre-B o sigues pagando comisión?",
+  "respuesta": [
+    "Banco de la República"
+  ],
+  "caption": "¿Quién está detrás de Bre-B? Hasta 2025, pasar plata desde una cuenta de ahorros de Bancolombia a otro banco costaba $8.687 por transferencia; en Davivienda $9.496 y en Itaú $14.518, la más cara. Solo 7 de los 30 bancos no cobraban, según datos de la Superintendencia Financiera publicados por La República (11 sep. 2025).\n\nEl 6 de octubre de 2025 entró en operación plena Bre-B, el sistema de pagos inmediatos: con una llave (cédula, celular, correo o un código) la plata llega en segundos, cualquier día y a cualquier hora (Banco de la República). Las transferencias entre personas son gratis para los ciudadanos, según Noticias Caracol (14 jul. 2025).\n\nEn su primer año, más de 36 millones de personas registraron al menos una llave y hubo más de 1.700 millones de transacciones por más de $262 billones, con 245 entidades conectadas (Banco de la República, 6 oct. 2026). Lo diseñó y lo opera el Banco de la República, que maneja el directorio de llaves y la liquidación de los pagos.\n\nFuentes: La República (11 sep. 2025), Noticias Caracol (14 jul. 2025), Banco de la República (2 mar. 2026 y 6 oct. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#BreB",
+    "#BancoDeLaRepublica",
+    "#Transferencias",
+    "#Bancos"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Transferencia a otro banco desde cuenta de ahorros: Bancolombia $8.687, Davivienda $9.496, Itaú $14.518 (la más cara); 7 de 30 bancos no cobraban (datos de la Superfinanciera)",
+      "url": "https://www.larepublica.co/finanzas/bancos-que-no-cobran-por-hacer-transferencias-entre-entidades-4221839"
+    },
+    {
+      "afirmacion": "Bre-B entró en operación plena el 6 de octubre de 2025; lo diseñó el Banco de la República, que opera el directorio de llaves (DICE) y el mecanismo de liquidación (MOL)",
+      "url": "https://www.banrep.gov.co/es/node/65614/printable/print"
+    },
+    {
+      "afirmacion": "Primer año de Bre-B: más de 36 millones de usuarios con al menos una llave, más de 1.700 millones de transacciones por más de $262 billones, 245 entidades conectadas",
+      "url": "https://banrep.gov.co/es/noticias/bre-b-cumple-un-anio-en-colombia"
+    },
+    {
+      "afirmacion": "Las llaves son el documento, el celular, el correo o un código alfanumérico; el dinero llega en segundos, cualquier día",
+      "url": "https://www.banrep.gov.co/es/bre-b/que-identificara"
+    },
+    {
+      "afirmacion": "Las transferencias entre personas por Bre-B son gratuitas para los ciudadanos",
+      "url": "https://www.noticiascaracol.com/economia/bre-b-sera-gratis-pilas-asi-funcionarian-los-cobros-por-transferencias-inmediatas-en-colombia-so35"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Pasar plata de Bancolombia a otro banco costaba 8.687 pesos. Hoy es gratis. ¿Sabes quién lo cambió?",
+      "destacar": [
+        "8.687 pesos",
+        "gratis"
+      ],
+      "titulo": "[[$8.687]] por transferir",
+      "imagenes": [
+        {
+          "busqueda": "counting cash hands",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En Itaú era peor: 14.518 pesos.",
+      "destacar": [
+        "14.518"
+      ],
+      "segun": "según la Superfinanciera",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$14.518",
+          "etiqueta": "por transferencia en Itaú (2025)",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "calculator receipt paper",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "wallet bank cards",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Solo siete de los 30 bancos no cobraban.",
+      "destacar": [
+        "siete de los 30"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7 de 30",
+          "etiqueta": "bancos no cobraban por transferir",
+          "progreso": 0.23
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "piggy bank savings",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "bank building columns",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Hasta que el 6 de octubre de 2025 arrancó Bre-B.",
+      "destacar": [
+        "Bre-B"
+      ],
+      "fecha": "OCT. 2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Llega [[Bre-B]]",
+          "icono": "celular"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "smartphone notification screen",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "calendar page october",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Usas una llave, como tu celular, y llega en segundos.",
+      "destacar": [
+        "llave",
+        "segundos"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "celular",
+              "texto": "Llave: celular, cédula o correo"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Llega en segundos"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Gratis entre personas"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "smartphone typing hands",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "phone keypad screen",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En un año: 36 millones de usuarios y 1.700 millones de transacciones.",
+      "destacar": [
+        "36 millones",
+        "1.700 millones"
+      ],
+      "fecha": "OCT. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "36 M",
+          "etiqueta": "de usuarios con llave en un año",
+          "icono": "celular"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "network connection lights",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "payment terminal card",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[curious] ¿Quién lo hizo? Ningún banco privado: el Banco de la República.",
+      "destacar": [
+        "Banco de la República"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Lo hizo el [[Banco de la República]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Edificio Banco de la República"
+        },
+        {
+          "busqueda": "Av 7 Edificio Banco de la República Bogotá"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú ya pasas plata por Bre-B o sigues pagando comisión?",
+      "destacar": [
+        "Bre-B"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titulo": "En Colombia transferir entre bancos costaba hasta $14.518. ¿Quién lo volvió gratis?",
+    "gancho": "[serious] En Colombia, pasar plata a otro banco costaba hasta 14.518 pesos. Hoy es gratis. ¿Sabes quién lo cambió?",
+    "pantalla": "Hasta [[$14.518]] por transferir"
+  }
+}

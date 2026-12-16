@@ -1,0 +1,257 @@
+{
+  "id": "2026-12-18-dia-3-crepes-garaje",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué marca nació en [[un garaje]]?",
+    "dato": "Hoy, más de 200 restaurantes",
+    "foto": "1.2",
+    "serie": "Día 3"
+  },
+  "dia": {
+    "n": 3,
+    "marca": "Crepes & Waffles"
+  },
+  "tema": "Día 3 de la serie 'hasta que una marca colombiana me dé una entrevista': Crepes & Waffles nació en 1980 en un garaje del norte de Bogotá (carrera 85 con 11), con una barra de madera, por dos estudiantes del CESA, Beatriz Fernández y Eduardo Macía; segundo local en 1983 (Centro Internacional), primero fuera del país en Quito en 1995; hoy más de 200 restaurantes y 150 heladerías en seis países, y sigue en la familia",
+  "pregunta_principal": "¿Conoces a alguien en Crepes & Waffles? Etiquétalo: quiero entrevistarlos.",
+  "respuesta": [
+    "Crepes"
+  ],
+  "caption": "Crepes & Waffles abrió al público el 13 de abril de 1980 en la carrera 85 con 11, en Bogotá. La idea arrancó en el garaje de la casa del papá de Beatriz Fernández, según El Tiempo, y Valora Analitik lo describe como \"un pequeño local en un garaje, con apenas una barra de madera\". Sus fundadores, Beatriz Fernández y Eduardo Macía, eran estudiantes del CESA (Forbes Colombia, 8 nov. 2024).\n\nEl segundo local llegó el 10 de octubre de 1983, en el Centro Internacional de Bogotá; después vino Cartagena, y el 13 de junio de 1995 abrió en Ecuador, su primer restaurante fuera del país (Valora Analitik). Hoy está en seis países: Colombia, Chile, Ecuador, España, México y Panamá, con más de 200 restaurantes y heladerías, y en 2023 tuvo ingresos por $714.704 millones (Forbes Colombia).\n\nSigue siendo una empresa familiar: Felipe Macía, hijo de los fundadores, es su director de sostenibilidad (Forbes Colombia). Hoy es el día 3: quiero que una marca colombiana me cuente su historia en una entrevista.\n\nFuentes: El Tiempo (18 abr. 2023), Valora Analitik (10 ene. 2024), Forbes Colombia (8 nov. 2024), Portafolio (25 sep. 2016).",
+  "hashtags": [
+    "#CrepesAndWaffles",
+    "#MarcasColombianas",
+    "#Emprendimiento",
+    "#Bogota",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Beatriz Fernández y Eduardo Macía fundaron la idea en el garaje de la casa del papá de Beatriz; el primer local abrió el 13 de abril de 1980 en la carrera 85 con 11, en Bogotá; el segundo en 1983 en el Centro Internacional; luego Cartagena",
+      "url": "https://www.eltiempo.com/economia/empresas/quien-es-la-duena-de-crepes-and-waffles-historia-y-expansion-760371"
+    },
+    {
+      "afirmacion": "Empezó en un pequeño local en un garaje, con apenas una barra de madera; segundo local el 10 de octubre de 1983 en el Centro Internacional; primer local fuera del país el 13 de junio de 1995 en Ecuador; más de 200 restaurantes y 150 heladerías",
+      "url": "https://www.valoraanalitik.com/?p=348345"
+    },
+    {
+      "afirmacion": "Beatriz Fernández y Eduardo Macía, estudiantes del CESA, abrieron en 1980 una pequeña crepería en el norte de Bogotá; está en seis países (Colombia, Chile, Ecuador, España, México y Panamá); ingresos de 2023 por $714.704 millones; Felipe Macía, hijo de los fundadores, es director de sostenibilidad",
+      "url": "https://forbes.co/2024/11/08/editors-picks/crepes-waffles-beatriz-fernandez"
+    },
+    {
+      "afirmacion": "Crepes & Waffles, creada por la pareja Eduardo Macías y Beatriz Fernández en 1980, es una empresa de origen familiar",
+      "url": "https://www.portafolio.co/negocios/crepes-and-waffles-y-su-posible-venta-500184"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Empezó en un garaje de Bogotá, con una barra de madera. ¿Adivinas qué marca?",
+      "destacar": [
+        "un garaje"
+      ],
+      "titulo": "Nació en [[un garaje]]",
+      "imagenes": [
+        {
+          "busqueda": "garage door opening",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "2019 Bogotá - Casa de ladrillo"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Abrió en abril de 1980, en la carrera 85 con 11.",
+      "destacar": [
+        "1980"
+      ],
+      "fecha": "1980",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1980",
+          "etiqueta": "abre en la carrera 85 con 11, Bogotá",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "wooden bar counter",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "vintage calendar page",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La montaron dos estudiantes del CESA, una pareja.",
+      "destacar": [
+        "dos estudiantes"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Dos estudiantes del CESA"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Una crepería pequeña"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "crepe pan batter",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "Crêpe à la confiture de fruit"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 1983, segundo local. Luego, Cartagena.",
+      "destacar": [
+        "1983",
+        "Cartagena"
+      ],
+      "fecha": "1983",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá · 1980"
+            },
+            {
+              "lugar": "cartagena",
+              "etiqueta": "Cartagena"
+            }
+          ],
+          "ruta": true
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "small restaurant storefront",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "Cartagena old city balconies",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 1995 abrió en Quito. Hoy está en seis países.",
+      "destacar": [
+        "1995",
+        "seis países"
+      ],
+      "fecha": "1995",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6",
+          "etiqueta": "países, el primero afuera fue Ecuador",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Crepes & Waffles in Quito"
+        },
+        {
+          "busqueda": "quito ecuador city",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Crepes & Waffles. Más de 200 restaurantes y 150 heladerías.",
+      "destacar": [
+        "Crepes & Waffles",
+        "200"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1",
+            "texto": "garaje en 1980",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "+200",
+            "texto": "restaurantes hoy",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Ice cream display Crepes Waffles Quito"
+        },
+        {
+          "busqueda": "ice cream scoops colorful",
+          "fuente": "pixabay-video"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y sigue en la familia: su hijo Felipe trabaja ahí.",
+      "destacar": [
+        "la familia"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Día 3 hasta que una marca [[me dé una entrevista]]",
+          "icono": "celular"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Crepes dsc07085"
+        },
+        {
+          "busqueda": "waffle strawberries plate",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a alguien en Crepes? Etiquétalo: quiero entrevistarlos.",
+      "destacar": [
+        "Etiquétalo"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Casa de ladrillo"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titulo": "Nació en un garaje de Bogotá y hoy tiene más de 200 restaurantes. ¿Sabes cuál es?",
+    "gancho": "[curious] En Colombia, una marca empezó en un garaje. Tenía una barra de madera. ¿Adivinas cuál es?",
+    "pantalla": "Nació en [[un garaje]]"
+  }
+}
