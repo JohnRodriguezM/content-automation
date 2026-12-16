@@ -5,7 +5,7 @@
   "portada": {
     "texto": "¿Quién es el dueño de [[Copetran]]?",
     "dato": "La flota que más factura",
-    "foto": "1.1",
+    "foto": "1.2",
     "serie": "¿De quién es?"
   },
   "tema": "Los pasajes de bus suben en temporada (Bogotá-Cartagena en Expreso Brasilia, $368.000 en enero de 2026); en diciembre de 2024 viajaron 12,9 millones por carretera; Copetran es la empresa de transporte en flota que más factura ($229.383 millones en 2025, por encima de Brasilia con $182.752 millones) y no tiene un dueño: es la Cooperativa Santandereana de Transportadores, creada en 1942 con 22 socios",
@@ -16,20 +16,11 @@
       "narracion": "[curious] Bus Bogotá–Cartagena: 368.000 pesos. Y en temporada, sube. ¿Sabes de quién es la flota que más factura?",
       "imagenes": [
         {
+          "busqueda": "bus highway night",
+          "fuente": "pixabay-video"
+        },
+        {
           "busqueda": "Marcopolo Paradiso G6 Expreso Brasilia.jpg",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Terminal Bogotá.JPG",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Cartagena de Indias walled city",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         }
@@ -45,21 +36,12 @@
       "imagenes": [
         {
           "busqueda": "Terminal Bogotá.JPG",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Terminal de Bucaramanga Sder, Col.jpg",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Marcopolo Paradiso G6 Expreso Brasilia.jpg",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "bus station",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -81,21 +63,12 @@
       "imagenes": [
         {
           "busqueda": "Venta de pasajes Copetran en Los Patios NS.jpeg",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Moneda 200 pesos colombianos 2016",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Citizen SLD-100NR calculator",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "bus ticket",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -117,21 +90,12 @@
       "imagenes": [
         {
           "busqueda": "Bus Copetran en Cúcuta.jpeg",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Copetran Los Patios NS may 2021.jpg",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Terminal de Bucaramanga Sder, Col.jpg",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "money bills",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -155,21 +119,12 @@
       "imagenes": [
         {
           "busqueda": "Terminal de Bucaramanga Sder, Col.jpg",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Marcopolo Paradiso G6 Expreso Brasilia.jpg",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Terminal Bogotá.JPG",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "bus interior seats",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -197,21 +152,12 @@
       "imagenes": [
         {
           "busqueda": "Copetran Los Patios NS may 2021.jpg",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Bucaramanga",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Venta de pasajes Copetran en Los Patios NS.jpeg",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "road map",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -239,21 +185,12 @@
       "imagenes": [
         {
           "busqueda": "Bucaramanga",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Copetran Los Patios NS may 2021.jpg",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Venta de pasajes Copetran en Los Patios NS.jpeg",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "vintage bus",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -283,10 +220,8 @@
       "narracion": "¿Tú viajas en Copetran o en Brasilia?",
       "imagenes": [
         {
-          "busqueda": "Bucaramanga",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "bus window landscape",
+          "fuente": "pixabay-video"
         }
       ],
       "destacar": []

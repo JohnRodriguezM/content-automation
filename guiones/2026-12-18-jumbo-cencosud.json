@@ -5,7 +5,7 @@
   "portada": {
     "texto": "¿Quién es el dueño de [[Jumbo]]?",
     "dato": "Vendió sus 40 bombas",
-    "foto": "1.1",
+    "foto": "1.2",
     "serie": "¿De quién es?"
   },
   "tema": "Jumbo heredó de Carrefour unas 40 estaciones de gasolina al llegar a Colombia (compra de noviembre de 2012; eran cerca del 10 % de las ventas en 2013) y en 2025 vendió el negocio de 40 estaciones a Distracom; en el tercer trimestre de 2026 sus ingresos en Colombia cayeron 3,6 % en pesos, sobre todo por ese traspaso, pero su margen Ebitda ajustado pasó de 2,7 % a 5,5 %; Jumbo y Metro son de la chilena Cencosud, de la familia Paulmann",
@@ -22,20 +22,11 @@
       "narracion": "[curious] Jumbo tenía 40 bombas de gasolina en Colombia. Ya las vendió. ¿Sabes de quién es Jumbo?",
       "imagenes": [
         {
+          "busqueda": "gas station night",
+          "fuente": "pixabay-video"
+        },
+        {
           "busqueda": "Tienda Jumbo Btá N",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Gasolinera en Colombia dic 2017",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Bomba de gasolina en Bucaramanga.jpeg",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         }
@@ -50,22 +41,13 @@
       "narracion": "Le llegaron en 2012 con las tiendas de Carrefour.",
       "imagenes": [
         {
-          "busqueda": "Tienda Jumbo Btá N",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Bogotá skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
           "busqueda": "Bomba de gasolina en Bucaramanga.jpeg",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
+        },
+        {
+          "busqueda": "shopping carts row",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -94,22 +76,12 @@
       "narracion": "Eran cerca del 10 % de sus ventas aquí.",
       "imagenes": [
         {
-          "busqueda": "Bomba de gasolina en Bucaramanga.jpeg",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "fuel pump nozzle",
+          "fuente": "pixabay"
         },
         {
-          "busqueda": "Moderncashregisters",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Gasolinera en Colombia dic 2017",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "gas station",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -129,22 +101,13 @@
       "narracion": "[pause] En 2025 se las vendió a Distracom, distribuidora de combustibles.",
       "imagenes": [
         {
-          "busqueda": "Moderncashregisters",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Bogotá skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
           "busqueda": "Costanera Center",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
+        },
+        {
+          "busqueda": "fuel tanker truck",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -165,22 +128,12 @@
       "narracion": "Según Forbes, este tercer trimestre sus ingresos cayeron 3,6 %.",
       "imagenes": [
         {
-          "busqueda": "Citizen SLD-100NR calculator",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "supermarket shelves",
+          "fuente": "pixabay"
         },
         {
-          "busqueda": "Moderncashregisters",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Warehouse distribution-center-1136510",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "graph down",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -202,22 +155,12 @@
       "narracion": "[sighs] Pero su margen se duplicó: de 2,7 a 5,5 %.",
       "imagenes": [
         {
-          "busqueda": "Tienda Jumbo Btá N",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "profit chart up",
+          "fuente": "pixabay"
         },
         {
-          "busqueda": "Citizen SLD-100NR calculator",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Bogotá skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "grocery store aisle",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -245,21 +188,12 @@
       "imagenes": [
         {
           "busqueda": "Santiago de Chile skyline",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Costanera Center",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Santiago Chile skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "santiago chile",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -279,10 +213,8 @@
       "narracion": "Sígueme: en el próximo, el dueño de Copetran.",
       "imagenes": [
         {
-          "busqueda": "Gasolinera en Colombia dic 2017",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "fuel pump",
+          "fuente": "pixabay"
         }
       ],
       "destacar": []

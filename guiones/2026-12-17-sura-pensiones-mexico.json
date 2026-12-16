@@ -5,7 +5,7 @@
   "portada": {
     "texto": "¿De quién es tu [[fondo de pensiones]]?",
     "dato": "Más de 9 millones en México",
-    "foto": "1.1",
+    "foto": "1.2",
     "serie": "¿De quién es?"
   },
   "tema": "Sura Asset Management (filial de Grupo Sura, Medellín) tiene más de 24 millones de clientes en 7 países: más de 9 millones en México (unos US$92.000 millones, camino al 2.º lugar entre las afores) y 8,5 millones en Colombia; controla AFP Integra en Perú (4,8 millones de afiliados, ~48 %) y AFP Capital en Chile (99,71 %); en Colombia, Protección (58,95 %)",
@@ -16,20 +16,11 @@
       "narracion": "[curious] Más de 9 millones de clientes en México. Y la empresa es colombiana. ¿Sabes cuál?",
       "imagenes": [
         {
+          "busqueda": "mexico city aerial",
+          "fuente": "pixabay-video"
+        },
+        {
           "busqueda": "Mexico City skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Paseo de la Reforma",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "piggy bank coins",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         }
@@ -44,22 +35,11 @@
       "narracion": "Allá maneja unos 92.000 millones de dólares, según Portafolio.",
       "imagenes": [
         {
-          "busqueda": "Mexico City",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "Paseo de la Reforma"
         },
         {
-          "busqueda": "Macro dollars bills money stars",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Monterrey Mexico",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "dollar bills",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -80,22 +60,13 @@
       "narracion": "En Perú controla AFP Integra, con cerca del 48 % de los afiliados.",
       "imagenes": [
         {
-          "busqueda": "Lima skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
           "busqueda": "Fuente, Plaza de Armas, Lima, Perú, 2015-07-28, DD 28",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "piggy bank coins",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "piggy bank",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -116,20 +87,13 @@
       "narracion": "En Chile es dueña de AFP Capital.",
       "imagenes": [
         {
-          "busqueda": "Santiago de Chile skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
           "busqueda": "Santiago Chile skyline",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
           "busqueda": "bank vault door",
-          "fuente": "commons",
+          "fuente": "pixabay",
           "modo": "relleno",
           "filtro": "ninguno"
         }
@@ -163,22 +127,12 @@
       "narracion": "[pause] Lo curioso: en Colombia tiene menos clientes que en México.",
       "imagenes": [
         {
-          "busqueda": "Colombian peso banknotes",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "colombian peso bills",
+          "fuente": "pixabay"
         },
         {
-          "busqueda": "Bog Parque Independencia Navidad",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "piggy bank coins",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "retirement savings jar",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -205,22 +159,12 @@
       "narracion": "En total, más de 24 millones en siete países.",
       "imagenes": [
         {
-          "busqueda": "Mexico City skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "world map",
+          "fuente": "pixabay"
         },
         {
-          "busqueda": "Santiago de Chile skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Lima skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "coins jar",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -242,21 +186,12 @@
       "imagenes": [
         {
           "busqueda": "Edificio Suramericana de Seguros",
-          "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Medellín skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "Valley of Medellín- skyline",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "medellin colombia",
+          "fuente": "pixabay"
         }
       ],
       "destacar": [
@@ -277,10 +212,8 @@
       "narracion": "¿Tu pensión: fondo privado o Colpensiones?",
       "imagenes": [
         {
-          "busqueda": "piggy bank coins",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "coins falling piggy bank",
+          "fuente": "pixabay-video"
         }
       ],
       "destacar": []
