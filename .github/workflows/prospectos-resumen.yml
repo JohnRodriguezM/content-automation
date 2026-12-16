@@ -1,0 +1,32 @@
+name: Resumen de los Instagram de los prospectos
+
+# Cuenta, por prospecto, seguidores, fechas, likes, comentarios, teléfonos y reels de su perfil.json
+# (pipeline/prospectos-resumen.mjs) y deja el resultado en drive:clientes/_prospectos/. El log no trae datos de nadie.
+on:
+  workflow_dispatch:
+    inputs:
+      clientes:
+        description: "Carpetas de clientes en Drive (clientes/<cliente>), separadas por espacio"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  resumen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLIENTES: ${{ inputs.clientes }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Instalar rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Resumir
+        run: node pipeline/prospectos-resumen.mjs
