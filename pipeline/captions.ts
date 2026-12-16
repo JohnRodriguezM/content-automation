@@ -25,11 +25,11 @@ export const INVITACION_CANAL = "📲 Cada día un dueño nuevo en mi canal de W
 const LEMA = "Cada día, el dueño de una marca que usas en Colombia.";
 
 /**
- * E9 (John, 15-dic): serie "Día N hablando de marcas colombianas hasta que una me responda". El texto arranca con el día
+ * E9 (John, 15-dic): serie "Día N hablando de marcas colombianas hasta que una me dé una entrevista". El texto arranca con el día
  * (lo primero que se lee, también en la búsqueda) y antes de las fuentes etiqueta a la marca con su cuenta oficial de
  * esa red (temas/cuentas-marcas.json, verificada en la web de la marca). Sin cuenta verificada, no se etiqueta.
  */
-const SERIE_DIA = "#HastaQueMeRespondan";
+const SERIE_DIA = "#HastaLaEntrevista";
 type Cuentas = Record<string, { instagram?: string; tiktok?: string }>;
 let cuentasCache: Cuentas | null = null;
 function cuentaDe(marca: string, red: "instagram" | "tiktok"): string {
@@ -39,11 +39,12 @@ function cuentaDe(marca: string, red: "instagram" | "tiktok"): string {
   const u = cuentasCache?.[marca]?.[red];
   return u && /^[A-Za-z0-9._]{1,30}$/.test(u) ? u : "";
 }
-const lineaDia = (g: Guion) => (g.dia ? `Día ${g.dia.n} hablando de marcas colombianas hasta que una me responda 🇨🇴` : "");
+// La meta (John, 15-dic): que una marca nos responda y nos deje entrevistarla para conocer su historia.
+const lineaDia = (g: Guion) => (g.dia ? `Día ${g.dia.n} hablando de marcas colombianas hasta que una me dé una entrevista 🎙️🇨🇴` : "");
 const llamadoMarca = (g: Guion, red: "instagram" | "tiktok") => {
   if (!g.dia) return "";
   const u = cuentaDe(g.dia.marca, red);
-  return u ? `@${u}, ¿nos responden? 👀 Día ${g.dia.n}.` : "";
+  return u ? `@${u}, ¿nos cuentan su historia en una entrevista? 🎙️ Día ${g.dia.n}.` : "";
 };
 
 /**

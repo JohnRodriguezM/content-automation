@@ -40,7 +40,7 @@ const DIAS_SEGUIMIENTO = 7; // seguimientos y respuestas a nuestra pregunta: sol
 const sinUsuarios = (t = "") => String(t).replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, "[correo]").replace(/\+?\d[\d\s().-]{7,}\d/g, "[número]").replace(/@johnjrodriguez[_0-9a-z.]*/gi, "@cuenta").replace(/(^|[^\w.])@(?!cuenta\b)[A-Za-z0-9_.]{2,}/g, "$1@otra_persona");
 const reciente = (f) => Date.now() - Date.parse(f || 0) <= DIAS_SEGUIMIENTO * 864e5;
 
-// E9 (John, 15-dic: "Día N hasta que una marca colombiana me responda"). Las cuentas oficiales de las marcas están en
+// E9 (John, 15-dic: "Día N hasta que una marca colombiana me dé una entrevista"). Las cuentas oficiales de las marcas están en
 // temas/cuentas-marcas.json. Si una comenta, es el primer escalón de la serie: nunca se le responde ni se oculta sola.
 // El log la marca con una línea MARCA para que la tarea le avise a John, y él contesta en persona.
 const MARCAS = new Map();

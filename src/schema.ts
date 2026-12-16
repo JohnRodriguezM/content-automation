@@ -203,7 +203,7 @@ export const guionSchema = z.object({
   // Prueba del 6-dic: cierre que promete el siguiente video ("Sígueme: en el próximo, el dueño de X"). Es la marca X,
   // que tiene que ser el guion de la franja siguiente del calendario.
   promesa: z.string().min(2).max(40).optional(),
-  // E9 (John, 15-dic): serie diaria "Día N hablando de marcas colombianas hasta que una me responda". Un video por día,
+  // E9 (John, 15-dic): serie diaria "Día N hablando de marcas colombianas hasta que una me dé una entrevista". Un video por día,
   // de una marca colombiana; `marca` es la clave en temas/cuentas-marcas.json (de ahí salen sus @ y el collab de
   // Instagram). El render pone "DÍA N" fijo arriba a la derecha; el texto de TikTok e Instagram arranca con el día.
   dia: z.object({ n: z.number().int().min(1).max(999), marca: z.string().min(2).max(40) }).optional(),

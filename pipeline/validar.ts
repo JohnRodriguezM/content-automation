@@ -24,7 +24,7 @@ const PIDE_PERSONAS = /\b(man|men|woman|women|girl|boy|people|person|couple|fami
 const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, " ");
 
 /**
- * E9 (John, 15-dic): "Día N hablando de marcas colombianas hasta que una me responda". Un solo video del Día por fecha,
+ * E9 (John, 15-dic): "Día N hablando de marcas colombianas hasta que una me dé una entrevista". Un solo video del Día por fecha,
  * con el número que le toca (Día 1 = 19-dic), "Día N" como serie de la portada y la marca con su cuenta oficial
  * verificada en temas/cuentas-marcas.json (de ahí salen los @ y el collab de Instagram).
  */

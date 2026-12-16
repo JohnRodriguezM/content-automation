@@ -652,7 +652,8 @@ const TarjetaFinal: React.FC<{ foto: string | null; usuario: string; efectos?: b
 
 /** Lugar y fecha a máquina en la esquina, como en un documental. */
 /**
- * E9 (15-dic): "DÍA N" fijo arriba a la derecha durante todo el video, con la promesa de la serie debajo. Va en pantalla y
+ * E9 (15-dic): "DÍA N" fijo arriba a la derecha durante todo el video, con la meta de la serie debajo (John: que una marca
+ * nos responda y nos dé una entrevista para conocer su historia). Va en pantalla y
  * no en la voz: los primeros 2 segundos son del gancho.
  */
 const SelloDia: React.FC<{ n: number }> = ({ n }) => {
@@ -664,9 +665,9 @@ const SelloDia: React.FC<{ n: number }> = ({ n }) => {
         DÍA {n}
       </div>
       <div style={{ background: "rgba(10,11,14,0.88)", color: "#fff", fontFamily: MONO, fontWeight: 500, fontSize: 22, padding: "4px 10px", textAlign: "right", lineHeight: 1.25 }}>
-        hasta que una marca
+        hasta que una marca colombiana
         <br />
-        colombiana me responda
+        me dé una entrevista
       </div>
     </div>
   );
