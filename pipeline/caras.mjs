@@ -309,9 +309,10 @@ function hojasRevision(clips) {
   const sello = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, "");
   const tiras = [];
   clips.forEach((c, i) => {
-    const cuadros = [0.03, 0.5, 0.97].map((p, j) => {
+    // inicio (0,05 s), mitad y final (0,2 s antes de terminar: un -ss pegado al final no devuelve cuadro)
+    const cuadros = [["-ss", "0.05"], ["-ss", (c.duracion / 2).toFixed(2)], ["-sseof", "-0.2"]].map((pos, j) => {
       const out = path.join(TMP, `rev-${i}-${j}.jpg`);
-      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", (c.duracion * p).toFixed(2), "-i", c.ruta, "-frames:v", "1", "-vf", "scale=270:480", out]);
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...pos, "-i", c.ruta, "-frames:v", "1", "-update", "1", "-vf", "scale=270:480", out]);
       return out;
     });
     const tira = path.join(TMP, `tira-${String(i).padStart(3, "0")}.jpg`);
@@ -379,6 +380,19 @@ async function elegir(rutaGuion) {
 const [paso, arg] = process.argv.slice(2);
 if (paso === "indexar") await indexar();
 else if (paso === "recortar") await recortar();
+else if (paso === "revisar") {
+  // Hojas de revisión de clips ya listos: node pipeline/caras.mjs revisar "58-1.mp4 59-1.mp4" (o "todos")
+  const indice = await leerIndice();
+  const quiere = (arg || "").split(/[\s,]+/).filter(Boolean);
+  const elegidos = indice.filter((x) => x.archivo && (quiere.includes("todos") || quiere.includes(x.archivo)));
+  await mkdir(TMP, { recursive: true });
+  const clips = elegidos.map((x) => {
+    const ruta = path.join(TMP, x.archivo);
+    rclone("copyto", `drive:caras/listos/${x.archivo}`, ruta);
+    return { ruta, etiqueta: `${x.numero ? `#${x.numero}` : "?"} ${x.seccion ?? "-"} ${x.archivo.replace(".mp4", "")}  ${x.duracion} s`, duracion: x.duracion };
+  });
+  hojasRevision(clips);
+}
 else if (paso === "elegir") await elegir(arg);
 else if (paso === "stt") {
   // Prueba de la clave: transcribe un archivo de Drive sin tocar el índice (workflow caras.yml, input "probar")

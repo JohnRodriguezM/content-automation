@@ -15,6 +15,10 @@ on:
         description: "1 = volver a cortar desde el original los clips con encuadre viejo o marcados con recortar: true"
         required: false
         default: ""
+      revisar:
+        description: "Clips listos para la hoja de revisión (\"58-1.mp4 59-1.mp4\" o \"todos\")"
+        required: false
+        default: ""
   schedule:
     - cron: "23 0-3,12-23 * * *" # cada hora de 7:23 a. m. a 10:23 p. m. de Bogotá
 
@@ -69,9 +73,11 @@ jobs:
           RCLONE_CONFIG_DRIVE_SCOPE: drive
           RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
           RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+          REVISAR: ${{ inputs.revisar }}
         run: |
           node pipeline/caras.mjs indexar
           if [ "${{ inputs.recortar }}" = "1" ]; then node pipeline/caras.mjs recortar; fi
+          if [ -n "$REVISAR" ]; then node pipeline/caras.mjs revisar "$REVISAR"; fi
       - name: Guardar el índice
         if: steps.hay.outputs.n != '0'
         run: |
