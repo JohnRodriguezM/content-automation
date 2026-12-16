@@ -354,7 +354,9 @@ async function main() {
   // Video del Día (E9, John 16-dic): siempre con cara, al inicio y al final (después de la tarjeta), si hay clips.
   let apertura: VideoProps["apertura"] = null;
   let cierreCara: VideoProps["cierre"] = null;
-  if ((guion.cara || guion.dia) && doc) {
+  // John (16-dic): todos sus videos desde el 16-dic llevan su cara (lo elige pipeline/caras.mjs)
+  const conCara = guion.cara || guion.dia || (guion.narrador === "john" && !guion.marca && guion.id >= "2026-12-16");
+  if (conCara && doc) {
     try {
       const elegida = JSON.parse(await readFile(path.join(PUBLIC, "caras", "elegida.json"), "utf8"));
       if (elegida.id === guion.id && elegida.src && (await existe(path.join(PUBLIC, elegida.src)))) {

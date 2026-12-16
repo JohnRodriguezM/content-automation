@@ -335,7 +335,9 @@ function hojasRevision(clips) {
 async function elegir(rutaGuion) {
   await rm("public/caras/elegida.json", { force: true });
   const g = JSON.parse(await readFile(rutaGuion, "utf8"));
-  if (!g.cara && !g.dia) return log(`${g.id}: sin cara (el guion no la pide)`);
+  // John (16-dic): "desde hoy, que los videos incluyan la cara en alguna parte". Todos sus videos desde el 16-dic.
+  const siempre = g.narrador === "john" && !g.marca && g.id >= "2026-12-16";
+  if (!g.cara && !g.dia && !siempre) return log(`${g.id}: sin cara (el guion no la pide)`);
   const todos = (await leerIndice()).filter((x) => x.seccion && x.archivo && !x.descartado);
   // Lo que va antes del gancho no puede demorarlo: aperturas de máximo 4,5 s (los cierres H y F pueden durar más)
   const listos = todos.filter((x) => ["F", "H", "I"].includes(x.seccion) || (x.duracion ?? 0) <= 4.5);
