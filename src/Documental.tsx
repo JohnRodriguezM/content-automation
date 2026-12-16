@@ -30,6 +30,10 @@ const GRUESA = "Oswald, sans-serif";
 const MONO = "'IBM Plex Mono', monospace";
 const SERIF = "'Playfair Display', serif";
 const T = 6; // cuadros de transición entre planos
+// Dinamismo (15-dic, John: "darles un estímulo rápido ayuda demasiado a la retención"): dentro de una foto larga, un salto
+// de cámara (punch-in) cada tanto para que la imagen cambie sin esperar al siguiente plano; en el gancho, más seguido.
+const GOLPE_CADA = 1.25; // segundos
+const GOLPE_GANCHO = 0.85;
 const ADELANTO = 4; // la imagen cambia 4 cuadros antes que la frase: el corte se siente encima de la voz
 const LOGO_CUADROS = 100;
 const TITULO_CUADROS = 84; // el título del gancho (y el contador) se ven ~2,8 s; mientras tanto no hay subtítulos
@@ -443,6 +447,35 @@ const Entrada: React.FC<{ activa: boolean; golpe?: boolean; tipo?: "barrido" | "
   );
 };
 
+/** Saltos de cámara dentro de un plano de foto: cada `cada` cuadros el encuadre salta (2 cuadros) a otro zoom y otro
+ *  punto, como un corte de cámara sobre la misma imagen. Los planos cortos no se tocan y nunca salta en el último tramo. */
+const encuadre = (seed: string, k: number) =>
+  k < 1 ? { s: 1, x: 0, y: 0 } : { s: k % 2 === 1 ? 1.17 : 1.07, x: (random(`${seed}g${k}x`) - 0.5) * 120, y: (random(`${seed}g${k}y`) - 0.5) * 90 };
+const Golpes: React.FC<{ dur: number; cada: number; seed: string; children: React.ReactNode }> = ({ dur, cada, seed, children }) => {
+  const f = useCurrentFrame();
+  const n = Math.floor((dur - cada * 0.6) / cada);
+  if (n < 1 || cada < 1) return <>{children}</>;
+  const k = Math.min(n, Math.floor(f / cada));
+  if (k < 1) return <>{children}</>;
+  const e = Math.min(1, (f - k * cada) / 2);
+  const a = encuadre(seed, k - 1), b = encuadre(seed, k);
+  const s = a.s + (b.s - a.s) * e, x = a.x + (b.x - a.x) * e, y = a.y + (b.y - a.y) * e;
+  return <AbsoluteFill style={{ transform: `translate(${x}px, ${y}px) scale(${s})` }}>{children}</AbsoluteFill>;
+};
+
+/** Golpe de cámara corto (zoom de 4,5 % que vuelve en 9 cuadros) cuando se dice una cifra o una palabra clave. */
+const Pulso: React.FC<{ cuadros: number[]; children: React.ReactNode }> = ({ cuadros, children }) => {
+  const f = useCurrentFrame();
+  let s = 1;
+  for (let i = cuadros.length - 1; i >= 0; i--) {
+    const d = f - cuadros[i];
+    if (d < 0) continue;
+    if (d < 9) s = interpolate(d, [0, 2, 9], [1, 1.045, 1], clamp);
+    break;
+  }
+  return <AbsoluteFill style={s !== 1 ? { transform: `scale(${s})` } : undefined}>{children}</AbsoluteFill>;
+};
+
 const Pieza: React.FC<{ v: Motion; dur: number; seed: string; efectos?: boolean }> = ({ v, dur, seed, efectos }) => {
   switch (v.tipo) {
     case "mapa": return <Mapa v={v} dur={dur} efectos={efectos} />;
@@ -701,6 +734,8 @@ const Logo: React.FC<{ archivo: string; dur: number }> = ({ archivo, dur }) => {
 
 const EscenaDoc: React.FC<{ e: Escena; dur: number; idx: number; efectos?: boolean; logo?: string; linea?: Linea; ultima?: boolean }> = ({ e, dur, idx, efectos, logo, linea, ultima }) => {
   const ps = planos(e);
+  const { fps } = useVideoConfig();
+  const cada = Math.round((idx === 0 ? GOLPE_GANCHO : GOLPE_CADA) * fps);
   // Las piezas 3D (globo, barras) necesitan más tiempo para girar y crecer: pesan el doble que una foto
   const pesos = ps.map((p) => (p.tipo === "pieza" && (p.v.tipo === "globo" || p.v.tipo === "barras3d") ? 2 : 1));
   const totalPeso = pesos.reduce((x, y) => x + y, 0);
@@ -722,7 +757,7 @@ const EscenaDoc: React.FC<{ e: Escena; dur: number; idx: number; efectos?: boole
             <Entrada activa={!(idx === 0 && j === 0)} golpe={idx === 0 && j === 0} tipo={tipo}>
               {p.tipo === "foto" ? (
                 <>
-                  <Foto img={p.img} dur={d + T} seed={seed} />
+                  <Golpes dur={d} cada={cada} seed={seed}><Foto img={p.img} dur={d + T} seed={seed} /></Golpes>
                   <Credito texto={p.img.credito} />
                   {p.img.persona && <Persona nombre={p.img.persona.nombre} cargo={p.img.persona.cargo} />}
                 </>
@@ -856,12 +891,23 @@ export const DocumentalVideo: React.FC<VideoProps> = ({ guion, timing, audio, mu
   // Subida de tensión que termina justo en la revelación (primer bloque "aprendizaje")
   const revela = guion.escenas.findIndex((e) => e.bloque === "aprendizaje");
   const subida = revela > 1 ? rango(revela).from - Math.round(2 * fps) : -1;
+  // Cuadros de las cifras y palabras clave que se dicen (para el golpe de cámara), con al menos 0,8 s entre golpes
+  const golpesClave = React.useMemo(() => {
+    const out: number[] = [];
+    for (const p of timing.palabras ?? []) {
+      if (tipoClave(p, destacar) === "normal") continue;
+      const c = Math.round(p.inicio * fps);
+      if (!out.length || c - out[out.length - 1] >= Math.round(0.8 * fps)) out.push(c);
+    }
+    return out;
+  }, [timing.palabras, destacar, fps]);
   return (
     <AbsoluteFill style={{ background: "#0a111c" }}>
       <FiltrosMovimiento />
       {audio && <Audio src={src(audio)} />}
       {musica && <Audio src={src(musica)} loop volume={volumen} />}
       {subida > 0 && <Sfx n="subida" v={0.32} on={efectos} desde={subida} />}
+      <Pulso cuadros={golpesClave}>
       {guion.escenas.map((e, i) => {
         const { from, dur } = rango(i);
         return (
@@ -871,6 +917,7 @@ export const DocumentalVideo: React.FC<VideoProps> = ({ guion, timing, audio, mu
           </Sequence>
         );
       })}
+      </Pulso>
       <Grade />
       <Textura />
       <Subs palabras={timing.palabras} destacar={destacar} desde={tituloHasta} />

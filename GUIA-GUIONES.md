@@ -112,6 +112,7 @@ Reglas de Commons:
 - **Nunca b-roll genérico de apps** ("messaging app" trajo el logo de Threema, competidor de WhatsApp): usa la app real o un objeto.
 - **Nunca búsquedas genéricas de personas** ("businessmen meeting", "office 1970s"): devuelven gente real identificable que no tiene nada que ver (pasó con Gerald Ford).
 - **Nada de b-roll genérico en Commons** ("Colombian peso banknotes" trajo billetes de 1900; "Skyline downtown Bogota" ya está gastado): eso va a Pixabay.
+- **Búsquedas de Pixabay que traen marcas o países ajenos** (revisión visual del 15-dic): "energy drink can" trajo latas de Monster y "beer can" de Guinness; "pesos banknotes" trajo pesos mexicanos; "money bills" y "dollar" traen dólares (úsalos solo si la cifra es en dólares); "bank transfer phone" trajo Alipay; "bus station" trajo Greyhound; "bogota city night" y "financial district skyline" trajeron calles y ciudades de otros países. Para plata colombiana: "colombian peso" o "colombia money"; para productos, describe el objeto sin la categoría de marca ("ice cubes splash", no "energy drink"), o usa Commons con la marca de la historia.
 - Si la escena lleva `rotulo` con un nombre, una de sus imágenes debe buscar a esa persona por nombre.
 - `modo`: `relleno` (por defecto) o `completa`. `filtro`: `bn` o `sepia` para material antiguo.
 
