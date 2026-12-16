@@ -1,0 +1,237 @@
+{
+  "id": "2026-12-18-juan-valdez-contra-starbucks",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Juan Valdez]] o [[Starbucks]]?",
+    "dato": "374 contra 71",
+    "foto": "1.2",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Guerra de marcas: Juan Valdez (374 tiendas en Colombia y 679 en el mundo al 1T 2026; 702 en dic. 2026; ingresos cercanos a $1 billón en 2026) contra Starbucks (llegó en julio de 2014 al Parque de la 93; 71 tiendas en 2025, operada por la mexicana Alsea); Juan Valdez es de la Federación de Cafeteros y más de 18.000 caficultores accionistas (Procafecol)",
+  "pregunta_principal": "¿Tú eres de Juan Valdez o de Starbucks?",
+  "respuesta": [
+    "caficultores"
+  ],
+  "caption": "Juan Valdez tenía 374 tiendas en Colombia y 305 en el exterior al primer trimestre de 2026 (La República, 15 may. 2026). En diciembre llegó a 702 en el mundo y Procafecol espera cerrar el año con ingresos cercanos a $1 billón y un Ebitda de unos $70.000 millones (La República, 4 dic. 2026).\n\nStarbucks abrió su primera tienda en Colombia en julio de 2014, en el Parque de la 93 de Bogotá (El Universal, 17 jul. 2014). En septiembre de 2025 tenía 71 tiendas en seis ciudades; aquí la opera Alsea, empresa mexicana, que anunció 30 tiendas más en tres años (Portafolio, 26 sep. 2025).\n\nJuan Valdez la opera Procafecol. Sus accionistas son la Federación Nacional de Cafeteros y más de 18.000 caficultores (La República, 4 dic. 2026).\n\nFuentes: La República (15 may. y 4 dic. 2026), Portafolio (26 sep. 2025), El Universal (17 jul. 2014).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#JuanValdez",
+    "#Starbucks",
+    "#CafeColombiano",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Procafecol tenía 679 tiendas activas al 1T 2026: 374 en Colombia y 305 en el exterior",
+      "url": "https://www.larepublica.co/empresas/profecafecol-alcanzo-237-166-millones-y-679-tiendas-activas-en-todo-el-mundo-4394284"
+    },
+    {
+      "afirmacion": "Juan Valdez tiene 702 tiendas en el mundo; cerrará 2026 con ingresos cercanos a $1 billón; accionistas: la Federación y más de 18.000 caficultores",
+      "url": "https://www.larepublica.co/empresas/juan-valdez-planea-abrir-entre-40-y-50-tiendas-nuevas-en-2027-y-ampliar-su-presencia-4539878"
+    },
+    {
+      "afirmacion": "Starbucks tiene 71 tiendas en seis ciudades de Colombia, la opera Alsea y planea 30 tiendas nuevas en tres años",
+      "url": "https://www.portafolio.co/negocios/empresas/esta-es-la-cantidad-exacta-de-starbucks-que-hay-en-colombia-habra-despidos-640802"
+    },
+    {
+      "afirmacion": "La primera tienda de Starbucks en Colombia abrió en julio de 2014 en el Parque de la 93, Bogotá, con Alsea",
+      "url": "https://www.eluniversal.com.co/economica/2014/07/17/el-mercado-colombiano-lo-tenemos-que-ganar-a-pulso-presidente-de-starbucks/"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Juan Valdez tiene 374 tiendas en Colombia; Starbucks, 71. Y su dueño no es una persona. ¿Quién?",
+      "destacar": [
+        "374",
+        "71"
+      ],
+      "titulo": "[[374]] contra 71",
+      "imagenes": [
+        {
+          "busqueda": "coffee pouring cup",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Interior of a Juan Valdez café in a Bucaramanga outlet"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Starbucks abrió en 2014, en el Parque de la 93.",
+      "destacar": [
+        "2014"
+      ],
+      "fecha": "JUL. 2014",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2014",
+          "etiqueta": "primer Starbucks en Colombia",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Starbucks Coffee, Bogotá, Colombia (20315988750)"
+        },
+        {
+          "busqueda": "Bogotá Parque de la 93"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Aquí la opera Alsea, una mexicana, que anunció 30 tiendas más.",
+      "destacar": [
+        "Alsea",
+        "30"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+30",
+          "etiqueta": "tiendas de Starbucks en 3 años",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "mexico flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "coffee takeaway cup lid",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero Juan Valdez ya tiene 702 tiendas en el mundo.",
+      "destacar": [
+        "702"
+      ],
+      "fecha": "DIC. 2026",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Tiendas en Colombia",
+          "items": [
+            {
+              "texto": "Juan Valdez",
+              "valor": 374,
+              "etiqueta": "374"
+            },
+            {
+              "texto": "Starbucks",
+              "valor": 71,
+              "etiqueta": "71"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Juan Valdez 140 E 57th St jeh"
+        },
+        {
+          "busqueda": "Juan Valdez Café NY"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Y este año cerraría con ingresos cercanos al billón.",
+      "destacar": [
+        "billón"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~$1 billón",
+          "etiqueta": "ingresos de Juan Valdez en 2026",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "coffee shop counter",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] ¿Su dueño? La Federación de Cafeteros y más de 18.000 caficultores accionistas.",
+      "destacar": [
+        "18.000 caficultores"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "18.000+",
+          "etiqueta": "caficultores son accionistas",
+          "icono": "documentos"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Federacion nacional de cafeteros de colombia"
+        },
+        {
+          "busqueda": "Coffee tree in Hacienda Guayabal, Colombia"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Una cadena de Estados Unidos contra los cafeteros.",
+      "destacar": [
+        "cafeteros"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Estados Unidos contra [[los cafeteros]]",
+          "icono": "pregunta"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "coffee beans roasting",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "red coffee cherries",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Juan Valdez o de Starbucks?",
+      "destacar": [
+        "Juan Valdez",
+        "Starbucks"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Interior of a Juan Valdez café in a Bucaramanga outlet"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titulo": "Juan Valdez contra Starbucks en Colombia: 374 tiendas contra 71",
+    "gancho": "[curious] En Colombia, Juan Valdez tiene 374 tiendas y Starbucks, 71. Y el dueño de Juan Valdez no es una persona. ¿Quién?",
+    "pantalla": "[[374]] contra 71"
+  }
+}

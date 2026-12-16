@@ -1,0 +1,242 @@
+{
+  "id": "2026-12-18-nu-fundador-paisa",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde es el creador de [[Nu]]?",
+    "dato": "No es brasileño",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Nu (Nubank), banco digital de Brasil, llegó a Colombia en 2021 y en mayo de 2026 ya tenía 5 millones de clientes (1 millón con su primera tarjeta) y en febrero era quinta en saldos de cuentas de ahorro ($5,6 billones); su fundador, David Vélez, nació en Medellín y la creó en 2013 en São Paulo",
+  "pregunta_principal": "¿Tú tienes Nu o sigues con tu banco de siempre?",
+  "respuesta": [
+    "Medellín"
+  ],
+  "promesa": "Juan Valdez contra Starbucks",
+  "caption": "Nu tiene 5 millones de clientes en Colombia, cerca del 15 % de los adultos, y un millón de ellos recibieron ahí su primera tarjeta de crédito (La República y Portafolio, 26 may. 2026). Empezó a operar en el país en 2021, con una tarjeta de crédito como primer producto (Portafolio).\n\nCon cifras de la Superfinanciera, en febrero de 2026 Nu era la quinta entidad en saldos de cuentas de ahorro en Colombia, con $5,6 billones, y el único neobanco del top 10 (El Colombiano, 16 feb. 2026).\n\nNu nació en mayo de 2013 en São Paulo, Brasil, en una casa de dos pisos, con 12 personas (El Espectador; Forbes). Uno de sus tres fundadores es David Vélez, ingeniero nacido en Medellín, que de niño clasificaba botones en la fábrica de ropa de su papá (Forbes Colombia).\n\nFuentes: La República (26 may. 2026), Portafolio (26 may. 2026), El Colombiano (16 feb. 2026), El Espectador, Forbes Colombia.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Nu",
+    "#Nubank",
+    "#BancosDigitales",
+    "#Fintech"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Nu llegó a 5 millones de clientes en Colombia en 2026 (15 % de los adultos); un millón nunca había tenido tarjeta de crédito",
+      "url": "https://www.larepublica.co/finanzas/nu-llego-a-cinco-millones-de-clientes-en-2026-un-crecimiento-de-10-veces-desde-su-llegada-4400622"
+    },
+    {
+      "afirmacion": "Nu Colombia empezó a operar en 2021 con una tarjeta de crédito como primer producto; atiende a 5 millones de personas",
+      "url": "https://www.portafolio.co/mis-finanzas/ahorro/nu-colombia-cumple-cinco-anos-en-el-pais-con-5-millones-de-clientes-494806"
+    },
+    {
+      "afirmacion": "Nu fue quinta en saldos de cuentas de ahorro en Colombia con $5,6 billones (5,75 %), único neobanco del top 10",
+      "url": "https://www.elcolombiano.com/negocios/nubank-top-5-cuentas-ahorro-colombia-2026-LN33585428"
+    },
+    {
+      "afirmacion": "David Vélez nació en Medellín y fundó Nubank en mayo de 2013 en São Paulo con 12 personas",
+      "url": "https://www.elespectador.com/colombia/mas-regiones/david-velez-un-colombiano-en-la-vanguardia-de-la-banca-digital-article/"
+    },
+    {
+      "afirmacion": "Vélez cofundó Nubank en 2013 en São Paulo en una casa de dos pisos con Cristina Junqueira y Edward Wible; de niño clasificaba botones en la fábrica de ropa de su padre",
+      "url": "https://forbes.co/editors-picks/david-velez-el-nuevo-billionaire-colombiano"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Cinco millones de colombianos tienen Nu. Es de Brasil, pero su creador no. ¿Adivinas de dónde es?",
+      "destacar": [
+        "Cinco millones"
+      ],
+      "titulo": "[[5 millones]] en Colombia",
+      "imagenes": [
+        {
+          "busqueda": "hands holding smartphone",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Nubank App Area Pix Dec 2023"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó en 2021 con una tarjeta de crédito.",
+      "destacar": [
+        "2021"
+      ],
+      "fecha": "2021",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2021",
+          "etiqueta": "llega a Colombia con una tarjeta",
+          "icono": "celular"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "credit card close up",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "A un millón de clientes les dio su primera tarjeta.",
+      "destacar": [
+        "un millón"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 millón",
+          "etiqueta": "estrenaron tarjeta de crédito con Nu",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "wallet with cards",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "hands holding credit card",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[excited] En febrero era quinta en plata guardada en cuentas de ahorro: 5,6 billones.",
+      "destacar": [
+        "quinta",
+        "5,6 billones"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$5,6 bill.",
+          "etiqueta": "en cuentas de ahorro · 5.º puesto (feb. 2026)",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "piggy bank savings",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Arrancó en 2013, en una casa de São Paulo.",
+      "destacar": [
+        "2013",
+        "São Paulo"
+      ],
+      "fecha": "2013",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "sao-paulo",
+          "etiqueta": "Nu nace en São Paulo · 2013"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Panorama of Sao Paulo from Avenida Santa Catarina"
+        },
+        {
+          "busqueda": "São Paulo skyline"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Uno de sus fundadores clasificaba botones, de niño, en la fábrica de su papá.",
+      "destacar": [
+        "botones"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Fábrica de ropa de su papá"
+            },
+            {
+              "icono": "celular",
+              "texto": "Banco digital en Brasil"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "colorful sewing buttons",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "sewing machine needle",
+          "fuente": "pixabay-video"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es David Vélez, nacido en Medellín.",
+      "destacar": [
+        "Medellín"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un banco de Brasil con [[creador paisa]]",
+          "icono": "bombilla"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Medellín"
+        },
+        {
+          "busqueda": "medellin colombia city",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Juan Valdez contra Starbucks.",
+      "destacar": [
+        "Juan Valdez",
+        "Starbucks"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "hands holding smartphone",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titulo": "Nu tiene 5 millones de clientes en Colombia. Es de Brasil, pero su creador no",
+    "gancho": "[curious] En Colombia, cinco millones usan Nu, un banco digital de Brasil. Pero su creador no es brasileño. ¿Adivinas de dónde es?",
+    "pantalla": "[[5 millones]] en Colombia"
+  }
+}

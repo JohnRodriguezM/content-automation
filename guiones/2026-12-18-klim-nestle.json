@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-18-klim-nestle",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Klim]]?",
+    "dato": "Su nombre tiene truco",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Klim, la leche en polvo que se vende en Colombia hace más de 70 años y tenía el 23 % del mercado en 2018, nació en Nueva York (Merrell-Soule, hacia 1920), su nombre es 'milk' al revés, pasó a Borden en 1927 y a Nestlé en 1998; Nestlé, con Klim y El Rodeo, tenía casi la mitad de la leche en polvo del país",
+  "pregunta_principal": "¿Qué producto del mercado te subió más este año?",
+  "respuesta": [
+    "Nestlé"
+  ],
+  "caption": "¿Quién es el dueño de Klim? Klim se vende en Colombia hace más de 70 años y en 2018 era la leche en polvo más vendida del país, con el 23 % del mercado según Euromonitor (La República, 29 mar. 2019).\n\nSu nombre tiene truco: es \"milk\" (leche, en inglés) escrito al revés, y sus primeros anuncios lo decían: \"Spell it backwards\". La marca era de Merrell-Soule, una empresa de Syracuse, Nueva York, que ya la vendía en 1920. En la Segunda Guerra Mundial iba en las raciones de selva del ejército de Estados Unidos. En 1927 la compró Borden, y en 1998 Borden se la vendió a Nestlé (Wikipedia, \"Klim (powdered milk)\").\n\nHoy es de Nestlé, la multinacional suiza. Con Klim y El Rodeo, Nestlé tenía casi el 50 % del negocio de la leche en polvo en Colombia: 5 de cada 10 hogares que la compran escogen una de sus marcas (La República, 2019).\n\nFuentes: La República (29 mar. 2019), Wikipedia \"Klim (powdered milk)\", Las2orillas (4 may. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Klim",
+    "#Nestle",
+    "#LecheEnPolvo",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Klim se vende en Colombia hace más de 70 años; Klim 23 % del mercado de leche en polvo (Euromonitor, 2018); Nestlé con Klim y El Rodeo casi 50 % del negocio; 5 de cada 10 hogares compran una marca de Nestlé",
+      "url": "https://www.larepublica.co/empresas/marcas-de-nestle-tienen-la-mitad-del-mercado-de-la-leche-en-polvo-en-el-pais-2845223"
+    },
+    {
+      "afirmacion": "Klim era de Merrell-Soule (Syracuse, Nueva York) en 1920; anuncios con 'Spell it backwards'; raciones de selva del ejército de EE. UU.; Borden la compró en 1927; Nestlé se la compró a Borden en 1998",
+      "url": "https://en.wikipedia.org/wiki/Klim_(powdered_milk)"
+    },
+    {
+      "afirmacion": "Klim estuvo entre los primeros productos que Nestlé distribuyó en Colombia, junto con La Lechera, Nido y Milo",
+      "url": "https://www.las2orillas.co/?p=859037"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Klim lleva más de 70 años en Colombia. Su dueño no es de aquí. ¿Sabes quién?",
+      "destacar": [
+        "70 años"
+      ],
+      "titulo": "Más de [[70 años]]",
+      "imagenes": [
+        {
+          "busqueda": "milk powder spoon",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "powdered milk scoop",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2018 tenía el 23 % del mercado, según La República.",
+      "destacar": [
+        "23 %"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "23 %",
+          "etiqueta": "del mercado de leche en polvo (2018)",
+          "progreso": 0.23
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelf milk",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "glass of milk",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] Y el nombre tiene truco: léelo al revés. Milk.",
+      "destacar": [
+        "al revés",
+        "milk"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "KLIM",
+            "texto": "lo que ves en la lata",
+            "icono": "pregunta"
+          },
+          "despues": {
+            "valor": "MILK",
+            "texto": "leche, en inglés",
+            "icono": "bombilla"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "milk splash",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "wooden letter blocks",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 1920 la vendía una empresa de Nueva York.",
+      "destacar": [
+        "1920",
+        "Nueva York"
+      ],
+      "fecha": "1920",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "nuevayork",
+              "etiqueta": "Syracuse · Nueva York"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Syracuse New York downtown"
+        },
+        {
+          "busqueda": "vintage milk bottles",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] En 1927 pasó a Borden. Y en 1998, a otro dueño.",
+      "destacar": [
+        "1927",
+        "1998"
+      ],
+      "fecha": "1998",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1927",
+            "texto": "la compra Borden",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "1998",
+            "texto": "otro dueño",
+            "icono": "pregunta"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "dairy cows pasture",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "contract signing pen",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Nestlé, la suiza: con El Rodeo, casi la mitad del mercado.",
+      "destacar": [
+        "Nestlé",
+        "la mitad"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "zurich",
+          "etiqueta": "Nestlé · Suiza"
+        },
+        {
+          "tipo": "dato",
+          "valor": "~50 %",
+          "etiqueta": "Klim + El Rodeo (Nestlé)",
+          "progreso": 0.5
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Nestlé headquarters Vevey"
+        },
+        {
+          "busqueda": "switzerland flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Un nombre al revés, vendiendo un siglo.",
+      "destacar": [
+        "un siglo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un nombre al revés, [[un siglo]] vendiendo",
+          "icono": "bombilla"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "jungle rainforest aerial",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "old tin cans",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué producto del mercado te subió más este año?",
+      "destacar": [
+        "te subió más"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "shopping cart groceries",
+          "fuente": "pixabay"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Klim? Su nombre esconde un truco",
+    "gancho": "[curious] En Colombia, Klim es la leche en polvo de toda la vida. Pero su dueño no es de allá. ¿Sabes quién?",
+    "pantalla": "Su nombre tiene [[truco]]"
+  }
+}

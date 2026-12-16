@@ -1,0 +1,263 @@
+{
+  "id": "2026-12-18-indrive-de-donde-es",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde es [[inDrive]]?",
+    "dato": "Nació en el frío extremo",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "inDrive, la app donde el pasajero propone el precio, llegó a Colombia en 2018; Colombia y Perú son sus dos mercados más grandes de América Latina (más de 1 millón de usuarios nuevos en cada uno en 2024); nació en 2012 en Yakutsk (Siberia, Rusia), cuando en una ola de frío los taxis casi doblaron sus tarifas; hoy tiene base en EE. UU.",
+  "pregunta_principal": "¿Tú le pones precio en inDrive o pides taxi?",
+  "respuesta": [
+    "Yakutsk",
+    "Siberia"
+  ],
+  "caption": "inDrive llegó a Colombia en 2018 y hoy opera en más de 40 ciudades del país (Forbes Colombia, 27 abr. 2026). Creció en ciudades intermedias, donde otras apps tienen menos presencia (Pulzo, ago. 2023).\n\nSegún Diario Financiero (8 ago. 2025), Colombia y Perú son sus dos mercados más grandes de la región, y en 2024 la app sumó más de un millón de usuarios nuevos en cada uno. En el mundo opera en 48 mercados y tiene 54 millones de usuarios al mes (Portafolio, 28 abr. 2025).\n\nLa idea nació en 2012 en Yakutsk, Siberia: en una ola de frío, las empresas de taxi casi doblaron las tarifas y la gente armó un grupo en internet donde el pasajero ponía el precio y el conductor aceptaba o regateaba (The Moscow Times, 29 ago. 2018). Su fundador, Arsen Tomsky, es de esa ciudad, donde el termómetro puede llegar a -60 °C (El Tiempo, 20 ago. 2023). Hoy la empresa tiene base en Estados Unidos (Diario Financiero).\n\nFuentes: Diario Financiero (8 ago. 2025), The Moscow Times (29 ago. 2018), El Tiempo (20 ago. 2023), Forbes Colombia (27 abr. 2026), Portafolio (28 abr. 2025), Pulzo (ago. 2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#inDrive",
+    "#Apps",
+    "#Transporte",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Colombia y Perú son los dos mercados más grandes de inDrive en la región; más de 1 millón de usuarios nuevos en cada uno en 2024; de origen ruso con base en EE. UU.",
+      "url": "https://www.df.cl/america/indrive-america-latina-es-sin-duda-la-region-mas-valiosa-a-nivel"
+    },
+    {
+      "afirmacion": "InDriver surgió en 2012 en Yakutsk: en una ola de frío los taxis casi doblaron tarifas y se creó un grupo en línea donde el pasajero ponía el precio",
+      "url": "https://www.themoscowtimes.com/2018/08/29/siberian-uber-imitator-takes-barter-based-business-model-to-us-a62704/pdf"
+    },
+    {
+      "afirmacion": "Arsen Tomsky nació en Yakutsk, Siberia, donde la temperatura puede llegar a -60 °C",
+      "url": "https://www.eltiempo.com/tecnosfera/apps/indrive-arsen-tomsky-habla-del-modelo-de-negocio-de-transporte-por-app-798051"
+    },
+    {
+      "afirmacion": "inDrive llegó a Colombia en 2018 y opera en más de 40 ciudades del país",
+      "url": "https://forbes.co/2026/04/27/actualidad/indrive-colombia-crecimiento-movilidad-senya-andreev/"
+    },
+    {
+      "afirmacion": "inDrive opera en 48 mercados con 54 millones de usuarios mensuales",
+      "url": "https://www.portafolio.co/negocios/empresas/indrive-fortalece-su-presencia-en-colombia-con-millonaria-inversion-628759"
+    },
+    {
+      "afirmacion": "Su éxito en Colombia está ligado a ciudades intermedias",
+      "url": "https://www.pulzo.com/economia/que-es-indrive-empresa-no-es-colombiana-explican-cual-es-su-origen-lejos-PP2979666"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En inDrive tú pones el precio. La idea nació donde hace hasta 60 bajo cero. ¿Adivinas dónde?",
+      "destacar": [
+        "60 bajo cero"
+      ],
+      "titulo": "Hasta [[-60 °C]]",
+      "imagenes": [
+        {
+          "busqueda": "heavy snowfall winter road",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Yakutsk winter"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó a Colombia en 2018.",
+      "destacar": [
+        "2018"
+      ],
+      "fecha": "2018",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40+",
+          "etiqueta": "ciudades de Colombia con inDrive",
+          "icono": "celular"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Cúcuta"
+        },
+        {
+          "busqueda": "smartphone map navigation",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[excited] Según Diario Financiero, Colombia y Perú son sus mercados más grandes de la región.",
+      "destacar": [
+        "Colombia",
+        "Perú"
+      ],
+      "segun": "según Diario Financiero",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "celular",
+              "texto": "Colombia"
+            },
+            {
+              "icono": "celular",
+              "texto": "Perú"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "colombia flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "peru flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2024 la bajaron más de un millón de colombianos nuevos.",
+      "destacar": [
+        "un millón"
+      ],
+      "fecha": "2024",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+1 millón",
+          "etiqueta": "usuarios nuevos en Colombia (2024)",
+          "icono": "celular"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "phone screen apps",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "car dashboard phone holder",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Empezó en 2012: con el frío, los taxis casi doblaron tarifas.",
+      "destacar": [
+        "2012",
+        "doblaron"
+      ],
+      "fecha": "2012",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "x1",
+            "texto": "tarifa de taxi normal",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "casi x2",
+            "texto": "tarifa en la ola de frío",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "frozen car window ice",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "taxi roof sign",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La gente armó un grupo en internet: el pasajero ponía el precio.",
+      "destacar": [
+        "el precio"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "celular",
+              "texto": "El pasajero propone"
+            },
+            {
+              "icono": "dinero",
+              "texto": "El conductor acepta o regatea"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "typing on keyboard hands",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "snow covered car night",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Fue en Yakutsk, en Siberia, Rusia.",
+      "destacar": [
+        "Yakutsk",
+        "Siberia"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "yakutsk",
+          "etiqueta": "inDrive · Yakutsk, 2012"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Yakutsk city"
+        },
+        {
+          "busqueda": "russia flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú le pones precio en inDrive o pides taxi?",
+      "destacar": [
+        "inDrive",
+        "taxi"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Yakutsk winter"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "titulo": "¿De dónde es inDrive? La app donde tú pones el precio nació en el frío extremo",
+    "gancho": "[curious] En inDrive, en Colombia y toda Latinoamérica, tú pones el precio. La idea nació donde hace hasta 60 bajo cero. ¿Adivinas dónde?",
+    "pantalla": "Hasta [[-60 °C]]"
+  }
+}
