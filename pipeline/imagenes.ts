@@ -37,11 +37,24 @@ type Candidato = Required<Pick<Imagen, "url" | "credito" | "licencia" | "pagina"
  * Pexels trae mucha gente posando. John no quiere fotos de personas (pueden pasar por alguien de la historia): se
  * descartan las que la describen. Manos solas sí ("hands counting money"), porque no identifican a nadie.
  */
-const CON_PERSONAS = /\b(man|men|woman|women|girl|girls|boy|boys|guy|guys|lady|ladies|child|children|kid|kids|baby|toddler|couple|family|friends|crowd|portrait|face|faces|selfie|businessman|businesswoman|businessmen|model|smiling|smile|teen|teenager|elderly|grandma|grandpa|mother|father|mom|dad|daughter|son|bride|groom|student|students|worker|workers|customer|customers|cashier|vendor|chef|doctor|nurse)\b/i;
+const CON_PERSONAS = /\b(man|men|woman|women|girl|girls|boy|boys|guy|guys|lady|ladies|child|children|kid|kids|baby|toddler|couple|family|friends|crowd|portrait|face|faces|selfie|businessman|businesswoman|businessmen|model|smiling|smile|teen|teenager|elderly|grandma|grandpa|mother|father|mom|dad|daughter|son|bride|groom|student|students|worker|workers|customer|customers|cashier|vendor|chef|doctor|nurse|player|players|athlete|goalkeeper|footballer|cameraman|photographer|kermit|muppet|puppet|mascot)\b/i;
 const conPersonas = (texto = "") => {
   const t = texto.replace(/[-_/]+/g, " ");
   if (CON_PERSONAS.test(t)) return true;
   return /\b(person|people|someone|somebody)\b/i.test(t) && !/\bhands?\b/i.test(t);
+};
+
+/**
+ * Marcas, monedas y lugares que Pixabay cuela en búsquedas genéricas (revisión visual del 15-dic: latas de Monster y
+ * Guinness, Coca-Cola, Alipay, Greyhound, pesos mexicanos, dólares, una pistola). Se descarta la foto o el clip cuyas
+ * etiquetas traen una de estas palabras si la búsqueda no la pide.
+ */
+const AJENAS = ["coca", "cola", "coke", "pepsi", "monster", "redbull", "guinness", "heineken", "budweiser", "corona", "kfc", "mcdonald", "mcdonalds", "starbucks", "nike", "adidas", "apple", "iphone", "samsung", "alipay", "wechat", "paypal", "amazon", "walmart", "ikea", "greyhound", "disney", "mexico", "mexican", "euro", "euros", "pound", "pounds", "sterling", "yen", "yuan", "rupee", "dollar", "dollars", "usd", "gun", "pistol", "weapon", "rifle", "blood", "horror", "zombie", "skull"];
+const ajena = (q: string, etiquetas = "") => {
+  const pide = new Set(q.toLowerCase().split(/[^a-z]+/));
+  const tiene = new Set(etiquetas.toLowerCase().replace(/red bull/g, "redbull").split(/[^a-z]+/));
+  if (pide.has("red") && pide.has("bull")) pide.add("redbull");
+  return AJENAS.some((w) => tiene.has(w) && !pide.has(w) && !(w.endsWith("s") && pide.has(w.slice(0, -1))) && !pide.has(w + "s"));
 };
 
 /** Hash corto y estable: el mismo guion siempre escoge el mismo resultado, y otro guion con la misma búsqueda, otro. */
@@ -220,7 +233,7 @@ async function buscarPixabay(q: string, usadas: Set<string>, semilla: string): P
     const datos = await pedirPixabay("", q, { image_type: "photo", orientation, min_width: "960" });
     const buenas = relevantes(
       (datos?.hits ?? []).filter(
-        (h: any) => h.largeImageURL && !conPersonas(h.tags) && !conPersonas(h.pageURL) && !usadas.has(h.pageURL) && Math.max(h.imageWidth, h.imageHeight) >= 1280,
+        (h: any) => h.largeImageURL && !conPersonas(h.tags) && !conPersonas(h.pageURL) && !ajena(q, `${h.tags} ${h.pageURL}`) && !usadas.has(h.pageURL) && Math.max(h.imageWidth, h.imageHeight) >= 1280,
       ),
       q,
       (h: any) => h.tags,
@@ -248,7 +261,7 @@ async function buscarPixabayVideo(q: string, usadas: Set<string>, semilla: strin
   const datos = await pedirPixabay("videos/", q, { video_type: "film" });
   const versiones = (h: any) => ["large", "medium", "small"].map((t) => h.videos?.[t]).filter((v: any) => v?.url && v.size > 0 && v.size <= 80e6);
   const candidatos = (datos?.hits ?? [])
-    .filter((h: any) => h.duration >= 5 && h.duration <= 60 && !conPersonas(h.tags) && !conPersonas(h.pageURL))
+    .filter((h: any) => h.duration >= 5 && h.duration <= 60 && !conPersonas(h.tags) && !conPersonas(h.pageURL) && !ajena(q, `${h.tags} ${h.pageURL}`))
     .map((h: any) => {
       const vs = versiones(h);
       const vertical = vs.filter((v: any) => v.height > v.width && v.height >= 1280 && v.height <= 1920).sort((a: any, b: any) => b.height - a.height)[0];
