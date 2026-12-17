@@ -1,0 +1,243 @@
+{
+  "id": "2026-12-20-refisal-blancox-brinsa",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Refisal]]?",
+    "dato": "Sal y blanqueador, un dueño",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Refisal (cerca del 70 % de la sal de consumo) y Blancox son de Brinsa, que vendió $1,42 billones en 2025 (+10,6 %); nació en 1994 de los activos de Álcalis de Colombia, liquidada por el Estado, con la refinería entre Zipaquirá y Cajicá; en 2025 abrió otra en Cajicá por $120.000 millones que duplicó su capacidad; la compraron empresarios antioqueños liderados por John Gómez Restrepo, fundador del Grupo Familia",
+  "pregunta_principal": "¿Qué producto del mercado te ha subido más este año?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Refisal y Blancox son de la misma empresa. Y nació de una liquidación del Estado. ¿Sabes quién la compró?",
+      "imagenes": [
+        {
+          "busqueda": "salt pouring",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "salt shaker",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "misma empresa",
+        "liquidación"
+      ],
+      "titulo": "Sal y cloro, [[un dueño]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es Brinsa. Según Forbes, Refisal tiene cerca del 70 % del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "sea salt crystals",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "salt spoon kitchen",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "70 %"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~70 %",
+          "etiqueta": "del mercado de sal: Refisal",
+          "progreso": 0.7
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025 vendió 1,42 billones.",
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "supermarket aisle shelves",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1,42 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1,42 B",
+          "etiqueta": "ventas de Brinsa en 2025 (+10,6 %)",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Su origen: Álcalis de Colombia, la salinera estatal liquidada.",
+      "imagenes": [
+        {
+          "busqueda": "abandoned factory",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "salt mine tunnel",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Álcalis"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Nació de una [[liquidación]]",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 1994 compraron sus activos: la refinería entre Zipaquirá y Cajicá.",
+      "imagenes": [
+        {
+          "busqueda": "Cajica Cundinamarca (243578783)",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "chemical plant pipes",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1994"
+      ],
+      "fecha": "1994",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Refinería: Zipaquirá–Cajicá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en 2025 duplicó su capacidad en Cajicá.",
+      "imagenes": [
+        {
+          "busqueda": "industrial factory steam",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cleaning supplies bucket",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "duplicó"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "x2",
+          "etiqueta": "capacidad con la refinería de $120.000 millones",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Empresarios antioqueños liderados por John Gómez Restrepo, el fundador de Familia.",
+      "imagenes": [
+        {
+          "busqueda": "medellin colombia",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "toilet paper rolls",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Gómez Restrepo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Refisal → Brinsa → [[antioqueños]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué producto del mercado te ha subido más este año?",
+      "imagenes": [
+        {
+          "busqueda": "salt shaker",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Refisal? Refisal y Blancox son de Brinsa. Refisal tiene cerca del 70 % del mercado de sal de consumo humano y Blancox es su marca de blanqueador; la empresa también hace químicos industriales (Forbes Colombia, 27 ago. 2024). En 2025, Brinsa tuvo ventas netas consolidadas de $1,42 billones, 10,6 % más (Portafolio, 22 may. 2026), y para 2026 proyecta producir más de 400.000 toneladas de sal (La República, 15 jul. 2026).\n\nBrinsa se creó en marzo de 1994 tras comprar los activos de Álcalis de Colombia (El Colombiano, 2010), la empresa estatal liquidada a comienzos de los noventa. Según Forbes Colombia, a finales de 1994 la compraron empresarios antioqueños liderados por John Gómez Restrepo, fundador del Grupo Familia; primero se llamó Refinadora de Sal (Refisal) y después Brinsa. Su refinería Betania queda entre Zipaquirá y Cajicá (El Colombiano, 2010).\n\nEn diciembre de 2025 inauguró una nueva refinería en su planta de Cajicá, con una inversión de unos $120.000 millones, que duplicó su capacidad de producción (Portafolio, 3 dic. 2025).\n\nFuentes: Forbes Colombia (27 ago. 2024), Portafolio (22 may. 2026, 3 dic. 2025, 27 may. 2018), La República (15 jul. 2026), El Colombiano (22 ago. 2010).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Refisal",
+    "#Blancox",
+    "#Brinsa",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Refisal tiene cerca del 70 % del mercado de sal de consumo humano; Blancox es su blanqueador; a finales de 1994 empresarios antioqueños liderados por John Gómez Restrepo, fundador del Grupo Familia, compraron Álcalis de Colombia tras su liquidación estatal; se llamó Refisal y luego Brinsa (27 ago. 2024)",
+      "url": "https://forbes.co/2024/08/27/negocios/el-arte-de-convertir-a-la-sal-en-un-producto-deseable-asi-lo-hace-brinsa-la-empresa-detras-de-refisal/"
+    },
+    {
+      "afirmacion": "Brinsa, dueña de Refisal y Blancox: ventas netas consolidadas de $1,42 billones en 2025, +10,6 % (22 may. 2026)",
+      "url": "https://www.portafolio.co/negocios/empresas/los-duenos-de-refisal-aceleran-su-expansion-ventas-crecieron-10-6-gracias-a-innovacion-y-eficiencia-energetica-494533"
+    },
+    {
+      "afirmacion": "Brinsa inaugura una nueva refinería de sal en su planta de Cajicá con inversión de ~$120.000 millones, que duplica su capacidad de producción (3 dic. 2025)",
+      "url": "https://www.portafolio.co/negocios/empresas/brinsa-la-duena-de-refisal-inaugura-una-nueva-refineria-de-sal-en-cajica-con-inversion-de-120-000-millones-484127"
+    },
+    {
+      "afirmacion": "Brinsa, creada en marzo de 1994, nació tras comprar los activos de Álcalis de Colombia; refinería Betania entre Zipaquirá y Cajicá (22 ago. 2010)",
+      "url": "https://www.elcolombiano.com/historico/brinsa_doblo_la_refineria_de_sal-KEEC_101586"
+    },
+    {
+      "afirmacion": "En 1994 un grupo de inversionistas compró Álcalis al Estado; Brinsa es la empresa de Refisal y Blancox (27 may. 2018)",
+      "url": "https://www.portafolio.co/negocios/empresas/dueno-de-refisal-cosecha-frutos-de-la-reconversion-517523"
+    },
+    {
+      "afirmacion": "Brinsa proyecta producir más de 400.000 toneladas de sal en 2026 (15 jul. 2026)",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-karen-brazdys-ceo-de-brinsa-4435428"
+    }
+  ],
+  "respuesta": [
+    "Gómez Restrepo",
+    "antioqueños"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Refisal y Blancox? La sal de Colombia nació de una liquidación del Estado",
+    "gancho": "[curious] En Colombia, Refisal y Blancox son de la misma empresa. La sal y el blanqueador. Y nació de una liquidación del Estado. ¿Sabes quién la compró?",
+    "pantalla": "Sal y cloro, [[un dueño]]"
+  }
+}

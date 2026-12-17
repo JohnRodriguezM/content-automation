@@ -1,0 +1,255 @@
+{
+  "id": "2026-12-20-zenu-contra-rica",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Zenú]] o [[Rica]]?",
+    "dato": "La pelea de tu cena navideña",
+    "foto": "1.2",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Zenú contra Rica (y Pietrán y Ranchera), las salchichas y jamones de la Navidad: Zenú nació en 1957 con 50 empleados y 12.000 latas al día; Rica viene de Rica Rondo, de Cali; las cuatro marcas son del negocio cárnico de Grupo Nutresa, que tiene el 55,1 % del mercado doméstico (La República) y cuya empresa Alimentos Cárnicos facturó $2,96 billones en 2025; Nutresa la controla Jaime Gilinski (Nugil y JGDB suman 76,71 %, oct. 2026)",
+  "pregunta_principal": "¿Tú eres de Zenú o de Rica?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Zenú contra Rica: la salchicha de tu cena navideña. ¿Sabes cuál gana?",
+      "imagenes": [
+        {
+          "busqueda": "sausages frying pan",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Salchichas Zenú",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Zenú",
+        "Rica"
+      ],
+      "titulo": "¿[[Zenú]] o [[Rica]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Zenú nació en 1957 con 50 empleados.",
+      "imagenes": [
+        {
+          "busqueda": "La feria. Medellín, 1910",
+          "modo": "relleno",
+          "filtro": "sepia"
+        },
+        {
+          "busqueda": "vintage tin cans",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1957"
+      ],
+      "fecha": "1957",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "50",
+          "etiqueta": "empleados tenía Zenú al nacer",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su primer año hacía 12.000 latas al día.",
+      "imagenes": [
+        {
+          "busqueda": "canned food shelf",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "food factory conveyor",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "12.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12.000",
+          "etiqueta": "latas al día en su primer año",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Rica viene de Cali, de Rica Rondo. Y en la nevera también pelean Pietrán y Ranchera.",
+      "imagenes": [
+        {
+          "busqueda": "Plaza Caycedo, Cali.",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "sliced ham plate",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Cali",
+        "Pietrán",
+        "Ranchera"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "Zenú"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Rica · Pietrán · Ranchera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[sighs] Pero esta pelea tiene truco.",
+      "imagenes": [
+        {
+          "busqueda": "hot dog sausages grill",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "refrigerator shelves food",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "truco"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una pelea con [[truco]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Las cuatro son de Nutresa. Según La República, juntas tienen el 55,1 % del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "Valley of Medellín- skyline",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "deli meats sliced",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Nutresa",
+        "55,1 %"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "55,1 %",
+          "etiqueta": "del mercado: el negocio cárnico de Nutresa",
+          "progreso": 0.551
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y Nutresa la controla Jaime Gilinski: sus sociedades tienen el 76,71 %.",
+      "imagenes": [
+        {
+          "busqueda": "christmas dinner table",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Gilinski",
+        "76,71 %"
+      ],
+      "fecha": "OCT. 2026",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Zenú y Rica → Nutresa → [[Gilinski]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Zenú o de Rica?",
+      "imagenes": [
+        {
+          "busqueda": "Salchichas Zenú",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Zenú contra Rica: ¿quién gana la salchicha de la Navidad? Zenú nació el 19 de agosto de 1957 con 50 empleados y en su primer año hacía 12.000 latas al día (El Colombiano, 7 jun. 2013). Rica viene de Rica Rondo, la empresa de Cali que el grupo compró, y en la misma góndola están Pietrán y Ranchera.\n\nEl giro: las cuatro son del negocio cárnico de Grupo Nutresa (Zenú, Ranchera, Rica Rondo, Pietrán, Cunit, Blue Ribbon, Berard), que tiene el 55,1 % del mercado doméstico (La República, 13 feb. 2024). Alimentos Cárnicos, su compañía, tuvo ingresos por $2,96 billones en 2025 (La República, 10 jul. 2026).\n\nNutresa pasó al control del grupo Gilinski en 2024, tras más de 800 días desde la primera OPA (La República, 6 feb. 2024). En octubre de 2026, Nugil Overseas (32,10 %) y JGDB Holding (44,61 %) sumaban el 76,71 % de la compañía y firmaron un acuerdo para coordinar su voto (Forbes Colombia, 15 oct. 2026).\n\nFuentes: El Colombiano (7 jun. 2013), La República (13 feb. 2024, 6 feb. 2024, 10 jul. 2026), Forbes Colombia (15 oct. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#DeQuienEs",
+    "#Zenu",
+    "#Rica",
+    "#Navidad"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Compañía de Productos Zenú fundada el 19 de agosto de 1957 con 50 empleados; 12.000 latas diarias el primer año; Rica Rondo (Cali) entre las adquisiciones",
+      "url": "https://www.elcolombiano.com/historico/zenu_se_crecio_con_las_salchichas-EBEC_245652"
+    },
+    {
+      "afirmacion": "Cárnicos de Nutresa: marcas Zenú, Ranchera, Rica Rondo, Pietrán, Cunit, Blue Ribbon, Berard; 55,1 % del mercado doméstico; Gilinski se quedó con las marcas (13 feb. 2024)",
+      "url": "https://www.larepublica.co/empresas/gilinski-se-quedo-con-mas-de-60-marcas-de-grupo-nutresa-3800007"
+    },
+    {
+      "afirmacion": "Alimentos Cárnicos: ingresos de $2,96 billones en 2025",
+      "url": "https://www.larepublica.co/especiales/las-mil-empresas-mas-grandes-de-2025/las-empresas-mas-grandes-del-sector-alimentos-y-bebidas-en-colombia-en-2025-4432835"
+    },
+    {
+      "afirmacion": "Grupo Gilinski toma el control de Nutresa tras más de 800 días desde la primera OPA (6 feb. 2024)",
+      "url": "https://www.larepublica.co/finanzas/luego-de-800-dias-desde-su-primera-opa-grupo-gilinski-tendra-el-control-de-nutresa-3795055"
+    },
+    {
+      "afirmacion": "Nugil Overseas (32,10 %) y JGDB Holding (44,61 %) suman 76,71 % de Nutresa; acuerdo de accionistas del 8 oct. 2026",
+      "url": "https://forbes.co/negocios/jaime-gilinski-formaliza-control-decisiones-en-grupo-nutresa"
+    },
+    {
+      "afirmacion": "Nutresa: el grupo compró Rica Rondo Industria Nacional de Alimentos y consolidó Productos Zenú (historia oficial)",
+      "url": "https://gruponutresa.com/en/historia"
+    }
+  ],
+  "respuesta": [
+    "Nutresa",
+    "Gilinski"
+  ],
+  "youtube": {
+    "titulo": "Zenú contra Rica: ¿quién gana la guerra de las salchichas en Colombia?",
+    "gancho": "[curious] En Colombia, Zenú y Rica pelean la salchicha de la cena navideña. ¿Sabes cuál gana?",
+    "pantalla": "¿[[Zenú]] o Rica?"
+  }
+}

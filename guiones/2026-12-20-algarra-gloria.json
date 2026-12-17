@@ -1,0 +1,257 @@
+{
+  "id": "2026-12-20-algarra-gloria",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Algarra]]?",
+    "dato": "Dejó de producirse en 2026",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "La leche Algarra dejó de producirse en 2026: en marzo, su dueño, el Grupo Gloria (Perú), suspendió su negocio lácteo en Colombia y cerró parcialmente la planta de Cogua (unos 130.000 litros diarios); también dejó Lechesan y la maquila de leches y yogures para D1 y Ara; perdió más de $42.000 millones en 2024 con ingresos de $410.824 millones; sigue con los jugos California; Gloria compró Algarra en 2004",
+  "pregunta_principal": "¿Tú eras de Algarra o de Alpina?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La leche Algarra dejó de producirse este año. ¿Sabes de quién era?",
+      "imagenes": [
+        {
+          "busqueda": "milk pouring glass",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Holstein cows pasture",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Algarra"
+      ],
+      "titulo": "Adiós a [[Algarra]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su planta de Cogua procesaba unos 130.000 litros diarios.",
+      "imagenes": [
+        {
+          "busqueda": "Milk churns",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "milk factory tanks",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "130.000 litros"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "130.000",
+          "etiqueta": "litros de leche al día en Cogua",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En marzo, su dueño suspendió su negocio de leche en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "milk carton",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "empty supermarket shelf",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "suspendió"
+      ],
+      "fecha": "MAR. 2026",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Fin de la [[leche]]",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y también Lechesan, y lo que maquilaba para D1 y Ara.",
+      "imagenes": [
+        {
+          "busqueda": "yogurt cups",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "dairy cream jar",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Lechesan",
+        "D1",
+        "Ara"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Algarra"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Lechesan"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Maquila para D1 y Ara"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según La República, en 2024 perdió más de 42.000 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "price chart down",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "42.000 millones"
+      ],
+      "segun": "según La República",
+      "fecha": "2024",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-$42.000M",
+          "etiqueta": "pérdidas en 2024",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero no se fue del todo: sigue con los jugos California.",
+      "imagenes": [
+        {
+          "busqueda": "orange juice glass",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "fruit juice bottles",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "California"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Leche",
+            "texto": "Algarra y Lechesan",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "Jugos",
+            "texto": "California sigue",
+            "icono": "bombilla"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es del Grupo Gloria, de Perú, que compró Algarra en 2004.",
+      "imagenes": [
+        {
+          "busqueda": "Leche en sobre Gloria.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Lima financial district",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gloria",
+        "Perú"
+      ],
+      "fecha": "2004",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lima",
+          "etiqueta": "Grupo Gloria · Perú"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eras de Algarra o de Alpina?",
+      "imagenes": [
+        {
+          "busqueda": "Holstein cows pasture",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Algarra? El Grupo Gloria, de Perú, que compró Algarra en 2004 y en 2014 sumó Lechesan, Incolácteos y Conservas California por unos US$86 millones (La República, 1 mar. 2014).\n\nEn marzo de 2026, Gloria Foods anunció la suspensión de su negocio lácteo en Colombia: cierre parcial de la planta de Cogua y fin de la leche Algarra y Lechesan; los jugos California siguen en la planta de Simijaca (Portafolio, 16 mar. 2026). También terminó la maquila de yogures, cremas y leches para D1 y Ara (El Tiempo, 16 mar. 2026). La planta de Cogua procesaba unos 130.000 litros diarios, cerca del 0,56 % de la producción nacional, y en 2024 la empresa perdió más de $42.000 millones con ingresos de $410.824 millones (La República, 17 mar. 2026, con datos de Analac y Supersociedades).\n\nFuentes: La República (1 mar. 2014 y 17 mar. 2026), Portafolio (16 mar. 2026), El Tiempo (16 mar. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Algarra",
+    "#GrupoGloria",
+    "#Leche",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Gloria se despide de Algarra y Lechesan; planta de Cogua de unos 130.000 litros diarios (Analac), cerca de 0,56 % de la producción nacional; pérdidas de más de $42.000 millones en 2024 con ingresos de $410.824 millones (Supersociedades); Gloria Foods es un holding peruano; presencia desde 2004",
+      "url": "https://www.larepublica.co/empresas/salida-del-grupo-gloria-en-el-mercado-lacteo-colombiano-4350190"
+    },
+    {
+      "afirmacion": "16 de marzo de 2026: Gloria Foods anunció la suspensión definitiva de la producción láctea en Colombia; cierre parcial de la planta de Cogua; se deja de producir leche Algarra y Lechesán; jugos California siguen en la planta de Simijaca",
+      "url": "https://www.portafolio.co/negocios/empresas/grupo-gloria-anuncio-suspension-de-operacion-de-planta-de-colombia-que-pasara-con-las-marcas-algarra-y-lechesan-490095"
+    },
+    {
+      "afirmacion": "La empresa peruana Gloria suspendió su operación láctea en Colombia y termina la maquila de yogures, cremas y leches para D1 y Ara",
+      "url": "https://www.eltiempo.com/economia/empresas/por-que-leche-algarra-y-lechesan-se-van-de-colombia-los-detalles-tras-el-cierre-de-operaciones-de-gloria-foods-en-cogua-3540433"
+    },
+    {
+      "afirmacion": "El Grupo Gloria adquirió Algarra en 2004; en 2014 compró Lechesan, Incolácteos y Conservas California por unos US$86 millones",
+      "url": "https://www.larepublica.co/empresas/grupo-gloria-compro-a-lechesan-incolacteos-y-california-2103284"
+    }
+  ],
+  "respuesta": [
+    "Gloria",
+    "Perú"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Algarra? La leche de Cundinamarca que dejó de producirse en 2026",
+    "gancho": "[curious] En Colombia, la leche Algarra dejó de producirse en 2026. Su planta procesaba 130.000 litros al día. ¿Sabes de quién era?",
+    "pantalla": "Adiós a [[Algarra]]"
+  }
+}

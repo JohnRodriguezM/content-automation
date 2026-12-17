@@ -1,0 +1,269 @@
+{
+  "id": "2026-12-20-gourmet-alianza-team",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Gourmet]]?",
+    "dato": "El aceite de los buñuelos",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "El aceite Gourmet (temporada de buñuelos) es de Alianza Team, multilatina de origen colombiano que nació de unir seis empresas colombianas (1999) y lleva más de 80 años en grasas y aceites; también hace Olivetto, Campi y Jappi; 4 fábricas en Colombia (Bogotá, Barranquilla, Buga) y producción en México, Chile, Estados Unidos (Goldsboro, 2025) y Países Bajos; sus ingresos se multiplicaron 3,91 veces desde 2011",
+  "pregunta_principal": "Sígueme: en el próximo, Zenú contra Rica.",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El dueño de Gourmet tiene fábricas hasta en Holanda. ¿Sabes quién es?",
+      "imagenes": [
+        {
+          "busqueda": "oil frying pan",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Buñuelos colombianos",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Gourmet",
+        "Holanda"
+      ],
+      "titulo": "Fábricas en [[Holanda]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según La República, su dueño también hace Olivetto, Campi y Jappi.",
+      "imagenes": [
+        {
+          "busqueda": "cooking oil bottle",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "olive oil pouring",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Olivetto",
+        "Campi"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "Gourmet"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Olivetto"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Campi · Jappi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tiene cuatro fábricas en Colombia: Bogotá, Barranquilla y Buga.",
+      "imagenes": [
+        {
+          "busqueda": "Vista de la ciudad de Barranquilla desde el río Magdalena",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "industrial storage tanks",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "cuatro fábricas"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá · 2 plantas"
+            },
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla"
+            }
+          ],
+          "ruta": false
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y produce en México, Chile y Estados Unidos, donde abrió planta en 2025.",
+      "imagenes": [
+        {
+          "busqueda": "factory exterior night",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "palm oil fruit",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "2025"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "México"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Chile"
+            },
+            {
+              "icono": "edificio",
+              "texto": "EE. UU. (2025)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Desde 2011, sus ingresos se multiplicaron por casi cuatro.",
+      "imagenes": [
+        {
+          "busqueda": "frying donuts oil",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "growth chart arrow",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "casi cuatro"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "x3,91",
+          "etiqueta": "ingresos desde 2011",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es Alianza Team, una multilatina de origen colombiano.",
+      "imagenes": [
+        {
+          "busqueda": "golden fried dough balls",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "colombia flag",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Alianza Team"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Gourmet → [[Alianza Team]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Nació de unir seis empresas colombianas y lleva más de 80 años en aceites.",
+      "imagenes": [
+        {
+          "busqueda": "sunflower oil seeds",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "puzzle pieces",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "seis empresas",
+        "80 años"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6",
+          "etiqueta": "empresas colombianas se unieron",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Zenú contra Rica.",
+      "imagenes": [
+        {
+          "busqueda": "Buñuelos colombianos",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño del aceite Gourmet? En la temporada de buñuelos, Gourmet es parte de Team Foods, la línea de consumo de Alianza Team, que también agrupa marcas como Campi, Olivetto, Jappi, La Buena y Gota de Oro (La República, 13 ene. 2020).\n\nAlianza Team se describe como una compañía multilocal de origen colombiano con más de 80 años de experiencia y operaciones de manufactura en Colombia, México, Chile, Estados Unidos y Países Bajos; en 2025 inauguró su planta de Goldsboro, Carolina del Norte, y desde 2011 sus ingresos crecieron 3,91 veces (Alianza Team, informe 2025). En Colombia tiene cuatro fábricas: dos en Bogotá, una en Barranquilla y una en Buga, y la alianza se formó con seis empresas colombianas (Alianza Team, web oficial).\n\nEn 2015, Team reportó ingresos por $644.470 millones, según la Superintendencia de Sociedades (La República, 7 dic. 2016).\n\nFuentes: La República (13 ene. 2020, 7 dic. 2016), Alianza Team (informe 2025, web oficial).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#AceiteGourmet",
+    "#AlianzaTeam",
+    "#Bunuelos",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Team Foods (Alianza Team) agrupa Gourmet, Campi, Olivetto, Jappi, La Buena, Oliosoya, Gota de Oro; multilatina colombiana de grasas y aceites (13 ene. 2020)",
+      "url": "https://www.larepublica.co/empresas/alianza-team-renueva-su-marca-y-reorganiza-su-portafolio-en-tres-grupos-de-negocio-2951196"
+    },
+    {
+      "afirmacion": "Alianza Team: origen colombiano, más de 80 años; manufactura en Colombia, México, Chile, Estados Unidos y Países Bajos; planta de Goldsboro (EE. UU.) inaugurada en 2025; ingresos crecieron 3,91 veces desde 2011",
+      "url": "https://www.alianzateam.com/wp-content/uploads/2026/04/Alianza-Team_Executive-Report_2025.pdf"
+    },
+    {
+      "afirmacion": "Alianza Team: 4 fábricas en Colombia (2 en Bogotá, 1 en Barranquilla, 1 en Buga); creada con 6 empresas colombianas",
+      "url": "https://alianzateam.com/en/?p=10478"
+    },
+    {
+      "afirmacion": "Marcas de Alianza Team: Gourmet, Olivetto, Campi, Jappi (informe 2023)",
+      "url": "https://www.alianzateam.com/igs-2023-content/assets/pdf/1-quienes-somos.pdf"
+    },
+    {
+      "afirmacion": "Team: ingresos de $644.470 millones en 2015 (Supersociedades)",
+      "url": "https://www.larepublica.co/empresas/team-ha-aumentado-20-sus-ingresos-en-2016-2449966"
+    }
+  ],
+  "respuesta": [
+    "Alianza Team"
+  ],
+  "promesa": "Zenú contra Rica",
+  "youtube": {
+    "titulo": "¿Quién es el dueño del aceite Gourmet? Tiene fábricas hasta en Holanda",
+    "gancho": "[curious] Gourmet es una marca de aceite de cocina en Colombia. Su dueño tiene fábricas hasta en Holanda. ¿Sabes quién es?",
+    "pantalla": "Fábricas en [[Holanda]]"
+  }
+}

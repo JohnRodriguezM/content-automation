@@ -1,0 +1,263 @@
+{
+  "id": "2026-12-20-dia-5-silvia-tcherassi",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué barranquillera vendió [[primero afuera]]?",
+    "dato": "Aruba y Brasil, antes",
+    "foto": "1.2",
+    "serie": "Día 5"
+  },
+  "dia": {
+    "n": 5,
+    "marca": "Silvia Tcherassi",
+    "tipo": "persona"
+  },
+  "tema": "Día 5 (persona) de la serie 'hasta que una marca colombiana me dé una entrevista': Silvia Tcherassi, de Barranquilla, empezó a finales de los 80 haciendo su propia ropa; sus primeros pedidos grandes llegaron de Aruba y Brasil; apostó por una marca internacional ('la decisión más importante'), desfiló en París y Milán, tiene tiendas en Colombia, EE. UU., España, Italia y República Dominicana (10 tiendas en 5 países, 2026) y hoteles en Cartagena",
+  "pregunta_principal": "¿Conoces a Silvia Tcherassi? Etiquétala: quiero entrevistarla.",
+  "respuesta": [
+    "Silvia Tcherassi"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Una barranquillera vendió su ropa primero en Aruba y Brasil. ¿Sabes quién es?",
+      "titulo": "Primero [[afuera]]",
+      "destacar": [
+        "Aruba",
+        "Brasil"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "sewing machine needle",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "aruba beach",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Empezó a finales de los ochenta en Barranquilla, haciendo su propia ropa.",
+      "fecha": "1987",
+      "destacar": [
+        "Barranquilla"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla · el taller"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "fabric rolls colorful",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "tailor scissors fabric",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[thoughtful] Y tomó la que llama su decisión más importante: ser marca internacional.",
+      "segun": "según Forbes",
+      "destacar": [
+        "internacional"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La decisión: una marca [[internacional]]",
+          "icono": "bombilla"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "brazil flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "world map pins",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Desfiló en París y en Milán.",
+      "destacar": [
+        "París",
+        "Milán"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "camara_digital",
+              "texto": "Desfiles en París"
+            },
+            {
+              "icono": "camara_digital",
+              "texto": "Desfiles en Milán"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "eiffel tower paris",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "milan cathedral",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy tiene tiendas en cinco países, de Miami y Madrid a Capri.",
+      "destacar": [
+        "cinco países"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "5",
+          "etiqueta": "países con tiendas propias (2026)",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "boutique dress mannequin",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "capri italy",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y su nombre ya no es solo ropa: también son hoteles en Cartagena.",
+      "destacar": [
+        "hoteles",
+        "Cartagena"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Hoteles en Cartagena"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Moda, novias y resort"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "cartagena colombia colonial",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "hotel pool night",
+          "fuente": "pixabay-video"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Silvia Tcherassi: arriesgada en lo creativo, conservadora en lo financiero.",
+      "destacar": [
+        "Silvia Tcherassi"
+      ],
+      "motion": [
+        {
+          "tipo": "cita",
+          "texto": "Arriesgada en lo creativo y conservadora en lo financiero.",
+          "autor": "Silvia Tcherassi, a Forbes Colombia (8 may. 2026)"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "silk fabric texture",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "clothing rack boutique",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a Silvia Tcherassi? Etiquétala: quiero entrevistarla.",
+      "destacar": [
+        "Etiquétala"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "sewing machine needle",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "Silvia Tcherassi nació en Barranquilla y empezó su marca a finales de los años 80 haciendo su propia ropa; abrió su primera tienda en Barranquilla en 1992 y ese año hizo su primer desfile en Colombiamoda (Modaes, 4 jul. 2018). Sus primeras ventas grandes no fueron en Colombia: llegaron de Aruba y Brasil, y ella llama a la apuesta por una marca internacional \"la decisión más importante\" (Forbes Colombia, 8 may. 2026; Modaes).\n\nFue la primera diseñadora latinoamericana en presentar una colección en París y desfiló varias veces en la Semana de la Moda de Milán (Modaes; El Universal, 28 sep. 2015). Hoy tiene 10 tiendas físicas en 5 países: Estados Unidos, Colombia, España, Italia y República Dominicana (Forbes Colombia); su boutique de Madrid abrió en 2015 (El Universal) y la de Capri, en Italia, en 2023 (El Tiempo, 21 abr. 2023). Su nombre también está en hoteles en Cartagena: el primero abrió en 2009 (Modaes) y con los años sumó restaurantes (La República, 13 sep. 2024).\n\nEn 2025 fue la primera diseñadora internacional invitada a la Semana de la Moda de Madrid, según Forbes. Ella se define \"arriesgada en lo creativo y conservadora en lo financiero\" (Forbes Colombia).\n\nFuentes: Forbes Colombia (8 may. 2026), Modaes (4 jul. 2018), El Universal (28 sep. 2015), La República (13 sep. 2024), El Tiempo (21 abr. 2023), silviatcherassi.com.",
+  "hashtags": [
+    "#SilviaTcherassi",
+    "#MarcasColombianas",
+    "#Barranquilla",
+    "#ModaColombiana",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Diseñadora y empresaria de Barranquilla; primeras ventas grandes en Brasil y Aruba; la apuesta internacional fue 'la decisión más importante'; 10 tiendas físicas en 5 países (EE. UU., Colombia, España, Italia y República Dominicana); Tcherassi Hotels; se define 'arriesgada en lo creativo y conservadora en lo financiero'; primera diseñadora internacional invitada a Madrid Fashion Week (2025)",
+      "url": "https://forbes.co/2026/05/08/forbes-women/silvia-tcherassi-convertir-la-moda-en-poder-hecho-a-la-medida/"
+    },
+    {
+      "afirmacion": "La empresa nació a finales de los 80 en Barranquilla; empezó haciendo su propia ropa; primera tienda en 1992; primeros pedidos de tiendas en Aruba y Brasil; primera diseñadora latinoamericana en París; tres veces en Milán; tienda de Madrid a finales de 2015; Tcherassi Hotel en Cartagena desde 2009",
+      "url": "https://www.modaes.com/empresa/silvia-tcherassi-adn-colombiano-en-europa"
+    },
+    {
+      "afirmacion": "Barranquilla, su ciudad natal; tiendas en Colombia, Miami y Madrid; desfiles en París y Milán; hoteles y restaurantes en Cartagena",
+      "url": "https://www.eluniversal.com.co/suplementos/facetas/2015/09/28/silvia-tcherassi-un-largo-camino-que-no-se-detiene/"
+    },
+    {
+      "afirmacion": "Silvia Tcherassi abre su primera boutique en Capri, Italia",
+      "url": "https://www.eltiempo.com/vida/tendencias/silvia-tcherassi-abre-su-primera-boutique-en-capri-italia-761524"
+    },
+    {
+      "afirmacion": "La marca pasó de casa de diseño a tener restaurantes y hoteles",
+      "url": "https://www.larepublica.co/alta-gerencia/silvia-tcherassi-comparte-lecciones-de-liderazgo-3952578"
+    },
+    {
+      "afirmacion": "Web oficial: empezó su carrera en la moda en 1987; nacida en el Caribe colombiano; hotel en Cartagena; enlaza instagram.com/silviatcherassi, TikTok @silviatcherassi y facebook.com/SilviaTcherassi",
+      "url": "https://co.silviatcherassi.com/pages/about"
+    }
+  ],
+  "youtube": {
+    "titulo": "Una diseñadora colombiana vendió primero en Aruba y Brasil. ¿Sabes quién es?",
+    "gancho": "[curious] En Colombia, una diseñadora vendió su ropa primero en Aruba y Brasil. ¿Sabes quién es?",
+    "pantalla": "Primero [[afuera]]"
+  }
+}

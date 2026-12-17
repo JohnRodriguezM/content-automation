@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-20-kikes-incubadora-santander",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Huevos Kikes]]?",
+    "dato": "5,5 millones de huevos al día",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Huevos Kikes produce 5,5 millones de huevos al día de los ~53 millones del país (uno de cada diez), llega a 47.000 tiendas de barrio y factura casi $1 billón al año; cada colombiano come 366 huevos al año; es de Incubadora Santander, empresa familiar fundada en Bucaramanga en 1962, hoy dirigida por Juan Felipe Montoya, tercera generación",
+  "pregunta_principal": "¿Qué es lo que más te duele pagar en el mercado?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Uno de cada diez huevos colombianos sale de una empresa. ¿Sabes de quién?",
+      "imagenes": [
+        {
+          "busqueda": "eggs carton",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Huevos Kikes",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "uno de cada diez"
+      ],
+      "titulo": "[[1 de cada 10]] huevos"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según La República, Huevos Kikes produce 5,5 millones al día.",
+      "imagenes": [
+        {
+          "busqueda": "egg production line",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "brown eggs basket",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "5,5 millones"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "5,5M",
+          "etiqueta": "huevos al día de Huevos Kikes",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El país produce unos 53 millones diarios.",
+      "imagenes": [
+        {
+          "busqueda": "hens farm",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "egg trays stacked",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "53 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Huevos al día · millones",
+          "items": [
+            {
+              "texto": "Colombia",
+              "valor": 53,
+              "etiqueta": "53M"
+            },
+            {
+              "texto": "Kikes",
+              "valor": 5.5,
+              "etiqueta": "5,5M"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y cada colombiano se come 366 huevos al año.",
+      "imagenes": [
+        {
+          "busqueda": "fried egg breakfast",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "scrambled eggs pan",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "366"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "366",
+          "etiqueta": "huevos por persona al año",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Llega a 47.000 tiendas de barrio y factura casi un billón al año.",
+      "imagenes": [
+        {
+          "busqueda": "small grocery shop eggs",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "47.000",
+        "un billón"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "47.000",
+          "etiqueta": "tiendas de barrio",
+          "icono": "edificio"
+        },
+        {
+          "tipo": "dato",
+          "valor": "~$1 B",
+          "etiqueta": "ventas al año",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es de Incubadora Santander, nacida en Bucaramanga en 1962.",
+      "imagenes": [
+        {
+          "busqueda": "Bucaramanga",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "chicks hatching",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": [
+        "Incubadora Santander",
+        "1962"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bucaramanga",
+              "etiqueta": "Bucaramanga · 1962"
+            },
+            {
+              "lugar": "caloto",
+              "etiqueta": "Caloto, Cauca"
+            }
+          ],
+          "ruta": true
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Una empresa familiar: la dirige Juan Felipe Montoya, de la tercera generación.",
+      "imagenes": [
+        {
+          "busqueda": "hen eggs nest",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "eggs in cardboard",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "familiar"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Kikes → Incubadora Santander → [[una familia]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué es lo que más te duele pagar en el mercado?",
+      "imagenes": [
+        {
+          "busqueda": "Huevos Kikes",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Huevos Kikes? Produce 5,5 millones de huevos al día, cuando el país produce unos 53 millones; llega a unas 47.000 tiendas de barrio, tiene 54 % de recordación (top of mind) en huevos, y cada colombiano consume 366 huevos al año, según su presidente, Juan Felipe Montoya (La República, 14 abr. 2026). Factura casi $1 billón al año y tiene entre 12 % y 14 % del mercado; el segundo productor ronda el 8 % (Valora Analitik, 3 may. 2025).\n\nLa marca es de Incubadora Santander, fundada en 1962 en Bucaramanga; en 1995 ya era líder del huevo en el país con 500.000 unidades diarias (La República, 22 feb. 2021). Hoy el 60 % de su producción está en Caloto (Cauca) y el 40 % en Santander (Valora Analitik). Es una empresa familiar: Montoya es la tercera generación, nieto del fundador por línea materna (La República, 14 abr. 2026).\n\nFuentes: La República (14 abr. 2026, 22 feb. 2021), Valora Analitik (3 may. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#HuevosKikes",
+    "#Huevos",
+    "#Bucaramanga",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Huevos Kikes: 5,5 millones de huevos al día; el país ~53 millones; 47.000 tiendas de barrio; 366 huevos por persona al año; empresa familiar fundada hace 64 años por el abuelo materno de Juan Felipe Montoya, tercera generación (14 abr. 2026)",
+      "url": "https://www.larepublica.co/especiales/protagonistas-de-la-economia-en-la-fm/entrevista-a-juan-felipe-montoya-presidente-de-huevos-kikes-4399475"
+    },
+    {
+      "afirmacion": "Incubadora Santander fundada en 1962 en Bucaramanga; marca Huevos Kikes; líder del país en 1995 con 500.000 huevos diarios; empresa familiar (22 feb. 2021)",
+      "url": "https://www.larepublica.co/especiales/empresarios-del-ano-2020/huevos-kikes-una-idea-familiar-de-59-anos-de-trayectoria-protagonista-en-los-hogares-3128661"
+    },
+    {
+      "afirmacion": "Huevos Kikes factura casi $1 billón al año; 12 %-14 % del mercado; el segundo ~8 %; 60 % de la producción en Cauca (Caloto) y 40 % en Santander (3 may. 2025)",
+      "url": "https://www.valoraanalitik.com/?p=462473"
+    }
+  ],
+  "respuesta": [
+    "Incubadora Santander"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Huevos Kikes? Pone 5,5 millones de huevos al día en Colombia",
+    "gancho": "[curious] En Colombia, uno de cada diez huevos sale de una sola empresa. ¿Sabes de quién es?",
+    "pantalla": "[[1 de cada 10]] huevos"
+  }
+}

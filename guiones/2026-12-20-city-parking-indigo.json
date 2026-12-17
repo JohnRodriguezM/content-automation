@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-20-city-parking-indigo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[City Parking]]?",
+    "dato": "$253 el minuto",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "En Bogotá el parqueadero puede cobrar hasta $230 el minuto en carro ($253 con Sello Oro) en 2026; 23 centros comerciales de Bogotá recibieron $152.416 millones con parqueaderos en 2025; City Parking, fundada en Bogotá (171 parqueaderos), compró Central Parking System (aprobado por la SIC, enero 2026) y juntas suman 209 parqueaderos en 25 ciudades y 34 % del mercado; su dueño es el grupo francés Indigo, el mayor operador de parqueaderos del mundo",
+  "pregunta_principal": "¿Tú pagas parqueadero o das vueltas buscando calle?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En Bogotá, el minuto de parqueadero llega a 253 pesos. ¿Sabes quién tiene la cadena más grande?",
+      "imagenes": [
+        {
+          "busqueda": "parking garage cars",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Bogotá Unicentro",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "253 pesos",
+        "15.000"
+      ],
+      "titulo": "[[$253]] el minuto"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el tope con Sello Oro; sin sello, 230.",
+      "imagenes": [
+        {
+          "busqueda": "parking ticket machine",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "parking sign",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Sello Oro",
+        "230"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$230",
+            "texto": "tope por minuto",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "$253",
+            "texto": "con Sello Oro",
+            "icono": "reloj"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Portafolio, en 2025 23 centros comerciales bogotanos recibieron 152.416 millones por parqueo.",
+      "imagenes": [
+        {
+          "busqueda": "Andino centro comercial Bogotá.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "shopping mall parking lot",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "152.416 millones"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$152.416M",
+          "etiqueta": "ingresos por parqueo de CC de Bogotá, 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] La cadena nació aquí: City Parking, 171 parqueaderos.",
+      "imagenes": [
+        {
+          "busqueda": "underground parking lot",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "parking barrier gate",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "171",
+        "City Parking"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "171",
+          "etiqueta": "parqueaderos de City Parking en 18 ciudades",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En enero compró a su rival, Central Parking System.",
+      "imagenes": [
+        {
+          "busqueda": "car keys",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "empty parking spaces",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "su rival"
+      ],
+      "fecha": "ENE. 2026",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Compró a su [[rival]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Juntas suman 209 parqueaderos: el 34 % del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "multistorey car park",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "209",
+        "34 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "34 %",
+          "etiqueta": "del mercado de parqueaderos",
+          "progreso": 0.34
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] ¿El dueño? Indigo, francesa, el mayor operador de parqueaderos del mundo.",
+      "imagenes": [
+        {
+          "busqueda": "Tour Eiffel",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "france flag",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Indigo"
+      ],
+      "fecha": "DIC. 2026",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "paris",
+          "etiqueta": "Indigo · Francia"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú pagas parqueadero o das vueltas buscando calle?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Unicentro",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de City Parking? En Bogotá, la tarifa máxima de 2026 en parqueaderos fuera de vía es de $230 por minuto para carros y de $253 con Sello Oro; en motos, $161 y $177 (Alcaldía de Bogotá, 2 feb. 2026; Publimetro, 11 feb. 2026). Según Blu Radio (30 ene. 2026), el tope aplica aunque el parqueadero esté en un centro comercial.\n\nLos 23 centros comerciales de Bogotá analizados por Portafolio (24 may. 2026) recibieron $152.416 millones por parqueaderos en 2025, 16,6 % más, y eso fue el 26,6 % de sus ingresos; Unicentro encabeza con $24.467 millones.\n\nCity Parking nació en Bogotá y gestiona 171 parqueaderos en 18 ciudades; en enero de 2026 la SIC aprobó su compra del 100 % de Central Parking System (Valora Analitik, 14 ene. 2026). Con esa compra, el grupo francés Indigo, dueño de City Parking y considerado el mayor operador de parqueaderos del mundo, llegó a 209 parqueaderos en 25 ciudades de Colombia y a una participación del 34 % (Portafolio, 1 feb. 2026). Indigo había comprado cerca del 50 % de City Parking en 2016 (La República, 15 nov. 2025).\n\nFuentes: Alcaldía de Bogotá (2 feb. 2026), Publimetro (11 feb. 2026), Blu Radio (30 ene. 2026), Portafolio (24 may. 2026 y 1 feb. 2026), Valora Analitik (14 ene. 2026), La República (15 nov. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#CityParking",
+    "#Indigo",
+    "#Parqueaderos",
+    "#Bogota"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Tarifas máximas 2026 en parqueaderos fuera de vía en Bogotá: carros $230 por minuto, $253 con Sello Oro; motos $161 y $177",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/tarifas-de-parqueaderos-y-parqueo-en-que-regiran-en-bogota-en-2026"
+    },
+    {
+      "afirmacion": "Mismas tarifas máximas por minuto 2026 (Decretos 026 y 027 de 2026) (11 feb. 2026)",
+      "url": "https://www.publimetro.co/noticias/2026/02/12/bogota-actualiza-sus-tarifas-de-parqueo-para-2026-estos-son-los-nuevos-precios-por-minuto/"
+    },
+    {
+      "afirmacion": "El tope de $230 ($253 con Sello Oro) no se puede superar aunque el parqueadero esté en un centro comercial (30 ene. 2026)",
+      "url": "https://lakalle.bluradio.com/sociedad/informacion-de-servicio/te-cobran-de-mas-este-es-el-tope-legal-por-minuto-en-parqueaderos-de-bogota-so35"
+    },
+    {
+      "afirmacion": "Centros comerciales de Bogotá: $152.416 millones por parqueaderos en 2025 (+16,6 %), 26,6 % de sus ingresos; Unicentro $24.467 millones (24 may. 2026)",
+      "url": "https://www.portafolio.co/negocios/comercio/estos-son-los-centros-comerciales-de-bogota-que-lideran-la-millonaria-industria-de-los-parqueaderos-494661"
+    },
+    {
+      "afirmacion": "City Parking, fundada en Bogotá, del grupo francés Indigo; 171 parqueaderos en 18 ciudades; compra del 100 % de Central Parking System aprobada por la SIC (14 ene. 2026)",
+      "url": "https://www.valoraanalitik.com/city-parking-compra-a-central-parking-system/"
+    },
+    {
+      "afirmacion": "Indigo, multinacional francesa considerada el mayor operador de parqueaderos del mundo, dueña de City Parking; con Central Parking System llega a 209 parqueaderos en 25 ciudades y 34 % de participación (1 feb. 2026)",
+      "url": "https://www.portafolio.co/negocios/empresas/indigo-adquiere-central-parking-system-y-amplia-su-red-de-parqueaderos-en-colombia-como-sera-ahora-487329"
+    },
+    {
+      "afirmacion": "Indigo es francesa; se hizo con cerca del 50 % de City Parking en 2016; City Parking tiene 171 puntos (15 nov. 2025)",
+      "url": "https://www.larepublica.co/empresas/indigo-busca-adquirir-central-parking-system-y-ampliar-su-presencia-4271059"
+    }
+  ],
+  "respuesta": [
+    "Indigo"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de City Parking, la cadena de parqueaderos más grande de Colombia?",
+    "gancho": "[curious] En Colombia, en Bogotá, parquear cuesta hasta 253 pesos el minuto. ¿Sabes de quién es la cadena de parqueaderos más grande del país?",
+    "pantalla": "[[$253]] el minuto"
+  }
+}
