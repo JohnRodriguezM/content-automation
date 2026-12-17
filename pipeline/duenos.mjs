@@ -32,6 +32,7 @@ function leer(dueno) {
     carpeta: c.drive.carpeta,
     carpetasViejas: c.drive.carpetasViejas || [],
     franjas: c.franjas || null,
+    carruseles: c.carruseles || null,
     meta: {
       secreto: c.meta.secreto,
       pagina: env("META_PAGE_ID") || c.meta.pagina || "",

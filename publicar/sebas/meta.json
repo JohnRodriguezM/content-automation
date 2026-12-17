@@ -81,68 +81,27 @@
       }
     },
     "2026-12-16 10:30": {
-      "item": "corto:2026-12-16-auxilio-transporte-2027",
-      "ig": {
-        "intentos": 3,
-        "error": "POST 17841403086269261/media: API access blocked.",
-        "en": "2026-12-16T16:33:41.099Z"
-      },
-      "fb": {
-        "intentos": 3,
-        "error": "GET 1591624174023660: API access blocked.",
-        "en": "2026-12-16T16:33:41.146Z"
-      }
+      "item": "corto:2026-12-16-auxilio-transporte-2027"
     },
     "2026-12-16 12:30": {
-      "item": "corto:2026-12-16-costo-empleado-minimo-2027",
-      "ig": {
-        "intentos": 3,
-        "error": "POST 17841403086269261/media: API access blocked.",
-        "en": "2026-12-16T18:33:44.533Z"
-      },
-      "fb": {
-        "intentos": 3,
-        "error": "GET 1591624174023660: API access blocked.",
-        "en": "2026-12-16T18:33:44.595Z"
-      }
+      "item": "corto:2026-12-16-costo-empleado-minimo-2027"
     },
     "2026-12-16 13:30": {
-      "item": "corto:2026-12-16-valor-hora-2027",
-      "ig": {
-        "intentos": 3,
-        "error": "POST 17841403086269261/media: API access blocked.",
-        "en": "2026-12-16T19:34:46.272Z"
-      },
-      "fb": {
-        "intentos": 3,
-        "error": "GET 1591624174023660: API access blocked.",
-        "en": "2026-12-16T19:34:46.368Z"
-      }
+      "item": "corto:2026-12-16-valor-hora-2027"
     },
     "2026-12-16 16:30": {
-      "item": "corto:2026-12-16-domingo-festivo-2027",
-      "ig": {
-        "intentos": 3,
-        "error": "POST 17841403086269261/media: API access blocked.",
-        "en": "2026-12-16T22:33:05.897Z"
-      },
-      "fb": {
-        "intentos": 3,
-        "error": "GET 1591624174023660: API access blocked.",
-        "en": "2026-12-16T22:33:05.940Z"
-      }
+      "item": "corto:2026-12-16-domingo-festivo-2027"
     },
     "2026-12-16 19:30": {
-      "item": "corto:2026-12-16-dia-de-trabajo-2027",
+      "item": "corto:2026-12-16-dia-de-trabajo-2027"
+    },
+    "carrusel 2026-12-15 21:30": {
+      "item": "ninguno",
       "ig": {
-        "intentos": 1,
-        "error": "POST 17841403086269261/media: API access blocked.",
-        "en": "2026-12-17T00:32:49.584Z"
+        "omitido": "carruseles de Sebas no cargaban (bug en duenos.mjs, arreglado 16-dic)"
       },
       "fb": {
-        "intentos": 1,
-        "error": "GET 1591624174023660: API access blocked.",
-        "en": "2026-12-17T00:32:49.696Z"
+        "omitido": "carruseles de Sebas no cargaban (bug en duenos.mjs, arreglado 16-dic)"
       }
     }
   }
