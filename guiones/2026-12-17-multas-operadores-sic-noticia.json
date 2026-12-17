@@ -1,0 +1,242 @@
+{
+  "id": "2026-12-17-multas-operadores-sic-noticia",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué operador pagó [[más multas]] en 2026?",
+    "dato": "37.500 millones entre tres",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Noticia (16-17 dic. 2026): la SIC reportó multas por más de $37.532 millones a Claro, Tigo y Movistar en 2026 por protección al consumidor y datos personales: Claro $14.792 millones en 37 decisiones más $2.809 millones por contactar sin permiso a usuarios de otros operadores (Resolución 94075 del 23-nov) = ~$17.601 millones; Movistar $12.513 millones (14 decisiones); Tigo $7.416 millones (20 decisiones)",
+  "pregunta_principal": "¿Claro, Tigo o Movistar: con cuál te quedas?",
+  "respuesta": [
+    "Claro"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Tres operadores de celular suman 37.500 millones en multas este año. ¿Adivinas cuál pagó más?",
+      "titulo": "[[37.500 millones]] en multas",
+      "destacar": [
+        "37.500 millones"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "smartphone ringing",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Superintendencia de Industria y Comercio Colombia"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo reportó la Superintendencia de Industria y Comercio: fallas con usuarios y con sus datos.",
+      "segun": "según la SIC",
+      "fecha": "2026",
+      "destacar": [
+        "Superintendencia"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$37.532 M",
+          "etiqueta": "en multas a 3 operadores en 2026",
+          "icono": "documentos"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "judge gavel",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "documents stamp",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tigo acumuló 7.400 millones en 20 sanciones.",
+      "destacar": [
+        "7.400 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$7.416 M",
+          "etiqueta": "Tigo · 20 sanciones",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "cell tower antenna",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "sim card",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Movistar subió a 12.500 millones en solo 14 decisiones.",
+      "destacar": [
+        "12.500 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$12.513 M",
+          "etiqueta": "Movistar · 14 decisiones",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "phone bill paper",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "calculator receipt",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero hubo una que además contactaba a clientes de la competencia sin su permiso.",
+      "destacar": [
+        "sin su permiso"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "celular",
+              "texto": "Contactó clientes ajenos"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Sin autorización previa"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "phone incoming call",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "telephone keypad",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Esa sanción sola fue de 2.809 millones, la máxima que permite la ley.",
+      "destacar": [
+        "2.809 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$2.809 M",
+          "etiqueta": "multa máxima por datos personales",
+          "icono": "documentos"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "padlock data privacy",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "server room cables",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Era Claro. Con todo, suma unos 17.600 millones: la que más pagó.",
+      "destacar": [
+        "Claro",
+        "17.600 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Multas 2026 · SIC",
+          "items": [
+            {
+              "texto": "Claro",
+              "valor": 17.6,
+              "etiqueta": "$17.601 M"
+            },
+            {
+              "texto": "Movistar",
+              "valor": 12.5,
+              "etiqueta": "$12.513 M"
+            },
+            {
+              "texto": "Tigo",
+              "valor": 7.4,
+              "etiqueta": "$7.416 M"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Claro Colombia"
+        },
+        {
+          "busqueda": "receipts pile",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Claro, Tigo o Movistar: con cuál te quedas?",
+      "destacar": [],
+      "imagenes": [
+        {
+          "busqueda": "smartphone ringing",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Qué operador recibió más multas en 2026? La Superintendencia de Industria y Comercio reportó sanciones por más de $37.532 millones a Claro, Tigo y Movistar este año, por incumplir normas de protección al consumidor y de datos personales (Infobae y El Heraldo, 17 dic. 2026).\n\nPor protección al consumidor: Claro $14.792 millones en 37 decisiones, Movistar $12.513 millones en 14 y Tigo $7.416 millones en 20 (Colombia Móvil $3.773 millones y UNE EPM $3.643 millones). En todo el sector de telecomunicaciones hubo 109 decisiones por $39.877 millones (Infobae).\n\nAdemás, la Delegatura de Datos Personales le impuso a Claro $2.809 millones, la sanción máxima de la Ley 1581 de 2012, por usar números del Plan Nacional de Numeración para contactar con fines comerciales a usuarios de otros operadores sin su autorización previa, expresa e informada (Resolución 94075 del 23 de noviembre; El Tiempo, 15 dic. 2026). En total, Claro suma unos $17.601 millones. Varias decisiones fueron apeladas o se resolvieron en recursos. La SIC recomienda guardar facturas, radicados y respuestas a los reclamos.\n\nFuentes: Infobae (17 dic. 2026), El Heraldo (17 dic. 2026), El Tiempo (15 dic. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Claro",
+    "#Tigo",
+    "#Movistar",
+    "#SIC"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "SIC: multas por $37.532 millones a Claro, Tigo y Movistar en 2026; Claro $14.792 millones en 37 decisiones; Tigo $7.416 millones en 20; Movistar $12.513 millones en 14; 109 decisiones en telecomunicaciones por $39.877 millones; guardar facturas y radicados",
+      "url": "https://www.infobae.com/colombia/2026/12/17/sic-reporto-multas-por-mas-de-37500-millones-a-claro-y-tigomovistar-sanciones-responden-a-distintos-incumplimientos/"
+    },
+    {
+      "afirmacion": "Más de $37.532 millones: $34.722 millones por protección al consumidor y $2.809 millones por datos personales solo a Claro; desglose por operador",
+      "url": "https://www.elheraldo.co/colombia/2026/12/17/sic-multa-a-claro-tigo-y-movistar-con-mas-de-37532-millones-por-incumplir-normas-de-proteccion-al-consumidor-y-datos-personales/"
+    },
+    {
+      "afirmacion": "Claro: multa de $2.809 millones, máxima de la Ley 1581 de 2012, por contactar sin autorización previa, expresa e informada a usuarios de otros operadores; Resolución 94075 del 23 de noviembre de 2026",
+      "url": "https://www.eltiempo.com/economia/empresas/sic-multa-a-claro-con-2-809-millones-por-contactar-sin-permiso-a-usuarios-de-otros-operadores-3609633"
+    }
+  ]
+}
