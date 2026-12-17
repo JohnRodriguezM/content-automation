@@ -1,0 +1,209 @@
+{
+  "id": "2026-12-19-temporada-prestaciones-proporcionales",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Un mes también paga [[prima]]",
+    "dato": "Y cesantías y vacaciones",
+    "foto": "1.1",
+    "serie": "Equipo temporal · 2/7"
+  },
+  "tema": "Los trabajadores de temporada con contrato a término fijo o por obra o labor tienen derecho a vacaciones y prestaciones sociales en proporción al tiempo laborado (parágrafo 1 del art. 6 de la Ley 2466 de 2025): prima, cesantías, intereses y vacaciones al liquidar, además de seguridad social y recargos como un empleado fijo",
+  "pregunta_principal": "¿Un trabajador de temporada que trabajó un mes tiene derecho a prima, cesantías y vacaciones?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Trabajó un mes en diciembre. ¿Le debes prima?",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "prima"
+      ],
+      "titulo": "Un mes, [[prima]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Muchos negocios creen que el de temporada solo cobra su sueldo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "solo"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] La Ley 2466 dice otra cosa.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ley 2466"
+      ],
+      "segun": "según la Ley 2466"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En contratos a término fijo y por obra, hay vacaciones y prestaciones en proporción al tiempo trabajado.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "proporción"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Sueldo",
+            "texto": "lo que muchos creen",
+            "icono": "pregunta"
+          },
+          "despues": {
+            "valor": "Sueldo +",
+            "texto": "prestaciones proporcionales",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Al liquidar, eso es prima, cesantías, intereses y vacaciones. Aunque haya sido un mes.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cesantías"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Prima de servicios"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Cesantías e intereses"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Vacaciones proporcionales"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "También tiene seguridad social y recargos nocturnos, dominicales y festivos, como un empleado fijo.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "como un empleado fijo"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Haz la cuenta desde el primer día. Y separa cada semana la plata de esa liquidación.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primer día"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La liquidación se [[ahorra]] desde el día uno",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya separaste la plata de esas liquidaciones?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El parágrafo 1 del artículo 6 de la Ley 2466 de 2025 dice que, en los contratos a término fijo y por obra o labor, el trabajador tiene derecho al pago de vacaciones y prestaciones sociales en proporción al tiempo laborado. Es decir: el de temporada no cobra solo su sueldo.\n\nPortafolio recuerda que al terminar el contrato hay que pagar lo pendiente y calcular prima, cesantías, intereses y vacaciones según el tiempo trabajado, reportar la salida en la PILA y entregar el detalle de la liquidación. Según el abogado Juan Daniel Sierra, citado por Infobae, los temporales tienen los mismos derechos que los permanentes en prestaciones sociales, seguridad social y recargos nocturnos, dominicales y festivos. Cada caso puede tener detalles: revísalo con tu contador.\n\nFuentes: Ley 2466 de 2025, art. 6 (Función Pública), Portafolio (30 nov. 2026), Infobae (22 nov. 2026).",
+  "hashtags": [
+    "#ReformaLaboral",
+    "#PrimaDeServicios",
+    "#Cesantias",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 2466 de 2025, art. 6, parágrafo 1: vacaciones y prestaciones sociales en proporción al tiempo laborado en contratos a término fijo y por obra o labor",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Al terminar: pagar lo pendiente y calcular prima, cesantías, intereses y vacaciones según el tiempo trabajado",
+      "url": "https://www.portafolio.co/negocios/empresas/va-a-contratar-personal-en-diciembre-estas-son-las-obligaciones-que-debe-cumplir-507393"
+    },
+    {
+      "afirmacion": "Temporales con los mismos derechos que los permanentes en prestaciones, seguridad social y recargos nocturnos, dominicales y festivos (Juan Daniel Sierra)",
+      "url": "https://www.infobae.com/colombia/2026/11/23/trabajadores-temporales-deben-tener-en-cuenta-la-reforma-laboral-antes-de-aceptar-contratos-en-diciembre-asi-pueden-evitar-que-los-tumben/"
+    }
+  ]
+}

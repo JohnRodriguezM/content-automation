@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-19-horas-extra-tope-12",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Horas extra: tope de [[12]] a la semana",
+    "dato": "Y con registro",
+    "foto": "1.1",
+    "serie": "Equipo temporal · 5/7"
+  },
+  "tema": "Horas extra en la temporada de diciembre: la Ley 2466 de 2025 eliminó el permiso previo del Ministerio del Trabajo, pero mantiene un tope de 2 horas extra diarias y 12 semanales (diurnas o nocturnas, con excepciones en salud y seguridad) y obliga a llevar un registro del trabajo suplementario de cada trabajador; esas horas también cambian la base de aportes",
+  "pregunta_principal": "¿Cuántas horas extra le puedes pedir a un trabajador en la temporada de diciembre?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Diciembre aprieta. ¿Cuántas horas extra puedes pedirle a tu equipo?",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "horas extra"
+      ],
+      "titulo": "Horas extra: [[tope]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Con la reforma laboral ya no necesitas permiso del Ministerio del Trabajo.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "permiso"
+      ],
+      "segun": "según la Ley 2466"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] Pero hay un techo: dos horas extra al día y doce a la semana.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "doce a la semana"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2 h",
+            "texto": "extra al día, máximo",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "12 h",
+            "texto": "extra a la semana, máximo",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Vale para horas diurnas y nocturnas. Salud y seguridad privada tienen reglas propias.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "diurnas y nocturnas"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y debes llevar un registro de las horas extra de cada trabajador.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "registro"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Registro por trabajador"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Máximo 2 diarias y 12 semanales"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Suben la base de aportes"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Esas horas también suben la base de aportes. Si el pico no cabe en doce, no estires turnos: suma gente.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "suma gente"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Si no cabe en 12, [[suma gente]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En tu negocio se anotan las horas extra?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 2466 de 2025 modificó el artículo 22 de la Ley 50 de 1990: en ningún caso las horas extras, diurnas o nocturnas, pueden exceder de dos horas diarias y doce semanales (con excepciones para el sector de seguridad privada y el de salud). La misma ley dice que no se requiere permiso del Ministerio del Trabajo para laborar horas extras y obliga al empleador a llevar un registro del trabajo suplementario de cada trabajador.\n\nSegún Forbes, ese registro debe ser detallado y hay que entregarle copia al trabajador. Portafolio recuerda que las horas agregadas en una semana pico deben quedar en la nómina y que horas extra, recargos y comisiones cambian la base de aportes en la PILA. Si tu caso tiene particularidades, revísalo con tu contador.\n\nFuentes: Ley 2466 de 2025, arts. 12 y 13 (Función Pública), Forbes Colombia (23 oct. 2025), Portafolio (30 nov. 2026).",
+  "hashtags": [
+    "#HorasExtra",
+    "#ReformaLaboral",
+    "#Nomina",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 2466 de 2025, art. 13: horas extra máximo 2 diarias y 12 semanales, diurnas o nocturnas, excepto seguridad y salud; art. 12: registro del trabajo suplementario y sin permiso del Ministerio",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Máximo dos horas extra diarias y doce semanales; se eliminó la autorización previa del MinTrabajo; registro detallado y copia al trabajador",
+      "url": "https://forbes.co/2025/10/23/capital-humano/los-7-cambios-de-la-reforma-laboral-2025-que-afectan-su-empresa"
+    },
+    {
+      "afirmacion": "Horas de la semana pico en nómina; horas extra y recargos cambian la base de aportes",
+      "url": "https://www.portafolio.co/negocios/empresas/va-a-contratar-personal-en-diciembre-estas-son-las-obligaciones-que-debe-cumplir-507393"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-19-liquidacion-dia-de-retraso",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Liquidación tarde: [[1 día]] de salario por día",
+    "dato": "Hasta 24 meses",
+    "foto": "1.1",
+    "serie": "Equipo temporal · 7/7"
+  },
+  "tema": "Liquidación del personal de temporada: si al terminar el contrato el empleador no paga salarios y prestaciones, el artículo 65 del CST (Ley 789 de 2002, art. 29) prevé una indemnización de un día de salario por cada día de retardo, hasta 24 meses para quien gana más de un mínimo (luego intereses de mora); no es automática, y la Corte Suprema (SL913-2026) dijo que demandar después de 24 meses no la elimina",
+  "pregunta_principal": "¿Qué pasa si no le pagas la liquidación a un trabajador de temporada cuando termina el contrato?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Terminó la temporada. Cada día sin pagar la liquidación puede costarte.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cada día"
+      ],
+      "titulo": "Liquidación: [[cada día]] cuenta",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Al terminar el contrato debes pagar lo pendiente: salario, prima, cesantías, intereses y vacaciones.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "lo pendiente"
+      ],
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] Si no pagas, el trabajador puede reclamar un día de salario por cada día de retraso.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un día de salario"
+      ],
+      "segun": "según el artículo 65",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 día",
+          "etiqueta": "de salario por cada día de retraso",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si gana más del mínimo, hasta veinticuatro meses. Después corren intereses de mora.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "veinticuatro meses"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "24 meses",
+            "texto": "un día de salario por día",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "Mes 25",
+            "texto": "intereses de mora",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Y la Corte Suprema dijo este año que demandar tarde ya no borra esa indemnización.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Corte Suprema"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] No es automática: el juez mira si tuviste razones serias para no pagar. Lo más barato es pagar a tiempo.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pagar a tiempo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La liquidación se paga [[al terminar]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En tu negocio la liquidación sale el último día?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 65 del Código Sustantivo del Trabajo, modificado por el artículo 29 de la Ley 789 de 2002, dice que si a la terminación del contrato el empleador no paga los salarios y prestaciones debidas, debe pagar una suma igual al último salario diario por cada día de retardo, hasta por 24 meses; desde el mes 25 corren intereses moratorios. Ese tope aplica a quienes ganan más de un salario mínimo; para los demás sigue la regla anterior del artículo 65.\n\nSegún Portafolio, la Sala Laboral de la Corte Suprema, en la sentencia SL913-2026, concluyó que presentar la demanda después de 24 meses no elimina la indemnización moratoria, y recordó que no es automática: se examina si el empleador tuvo razones serias para no pagar. Portafolio también recuerda que al terminar hay que calcular prima, cesantías, intereses y vacaciones según el tiempo trabajado. Revisa tu caso con tu contador o abogado laboral.\n\nFuentes: Corte Constitucional, sentencia C-781 de 2003 (texto del art. 29 de la Ley 789 de 2002), Portafolio (2 dic. 2026), Portafolio (30 nov. 2026).",
+  "hashtags": [
+    "#Liquidacion",
+    "#DerechoLaboral",
+    "#EmpleoTemporal",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 65 CST (Ley 789 de 2002, art. 29): último salario diario por cada día de retardo, hasta 24 meses; desde el mes 25 intereses moratorios; aplica a quienes devengan más de un salario mínimo",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2003/c-781-03.htm"
+    },
+    {
+      "afirmacion": "Corte Suprema, SL913-2026: demandar después de 24 meses no elimina la indemnización moratoria; no es automática, se examina si hubo razones serias",
+      "url": "https://www.portafolio.co/economia/gobierno/corte-suprema-cambia-regla-laboral-demandar-tarde-ya-no-elimina-indemnizacion-507606"
+    },
+    {
+      "afirmacion": "Al terminar: pagar lo pendiente y calcular prima, cesantías, intereses y vacaciones según el tiempo trabajado",
+      "url": "https://www.portafolio.co/negocios/empresas/va-a-contratar-personal-en-diciembre-estas-son-las-obligaciones-que-debe-cumplir-507393"
+    }
+  ]
+}

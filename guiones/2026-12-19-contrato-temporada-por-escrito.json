@@ -1,0 +1,219 @@
+{
+  "id": "2026-12-19-contrato-temporada-por-escrito",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Sin contrato escrito: [[indefinido]]",
+    "dato": "Aunque sea solo para diciembre",
+    "foto": "1.1",
+    "serie": "Equipo temporal · 1/7"
+  },
+  "tema": "Contratar personal de temporada tras la Ley 2466 de 2025: el contrato a término fijo y el de obra o labor deben celebrarse por escrito (la obra, descrita de forma precisa); si no, se entienden a término indefinido desde el inicio. Entre noviembre y enero se concentra cerca del 30 % de las solicitudes de personal del año, según Adecco",
+  "pregunta_principal": "¿Qué pasa si contratas a alguien para la temporada de diciembre sin contrato escrito?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Contrataste a alguien solo para diciembre? Sin papel, cuidado.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "diciembre"
+      ],
+      "titulo": "Sin papel: [[indefinido]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Adecco, entre noviembre y enero se concentra cerca del treinta por ciento de las solicitudes de personal del año.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "treinta por ciento"
+      ],
+      "segun": "según Infobae",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 %",
+          "etiqueta": "de las solicitudes de personal del año",
+          "icono": "grafica_baja",
+          "progreso": 0.3
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Desde la reforma laboral, la regla general es el contrato indefinido.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "indefinido"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] El contrato a término fijo y el de obra o labor tienen que ir por escrito.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "segun": "según la Ley 2466",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Término fijo: por escrito"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Obra o labor: por escrito"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Término fijo: máximo 4 años"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si no hay escrito, la ley lo entiende indefinido desde el primer día.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primer día"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Verbal",
+            "texto": "acuerdo de palabra",
+            "icono": "pregunta"
+          },
+          "despues": {
+            "valor": "Indefinido",
+            "texto": "desde el inicio",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en el de obra, el papel debe describir la obra con precisión.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "precisión"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes del primer turno, firma duración, horario y causa del contrato.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primer turno"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Primero [[el papel]], después el turno",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu equipo de diciembre ya firmó contrato?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Desde la Ley 2466 de 2025 (reforma laboral), la regla general es vincular a los trabajadores con contrato a término indefinido. El contrato a término fijo (máximo cuatro años) y el de obra o labor determinada deben celebrarse por escrito; en el de obra, el documento debe describir la obra de forma precisa y detallada. Si no se cumple, el contrato se entiende celebrado a término indefinido desde el inicio de la relación laboral (artículo 6 de la ley).\n\nLa temporada pesa: según Adecco, citado por Infobae, entre noviembre y enero se concentra cerca del 30 % de las solicitudes de personal del año. Portafolio recuerda que el contrato a término fijo debe indicar duración y horario, e Infobae cuenta que los contratos verbales y la falta de definición de la obra están entre las fallas frecuentes. Si tu caso tiene particularidades, revísalo con tu contador o abogado laboral.\n\nFuentes: Ley 2466 de 2025, art. 6 (Función Pública), Infobae (22 nov. 2026), Portafolio (30 nov. 2026).",
+  "hashtags": [
+    "#ReformaLaboral",
+    "#ContratoDeTrabajo",
+    "#EmpleoTemporal",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 2466 de 2025, art. 6: término fijo y obra o labor por escrito; sin escrito, indefinido desde el inicio; término fijo máximo 4 años; regla general indefinido (art. 5)",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Cerca del 30 % de las solicitudes anuales de personal se concentran entre noviembre y enero, según Adecco; contratos verbales y falta de definición de la obra como fallas frecuentes; documentar la causa",
+      "url": "https://www.infobae.com/colombia/2026/11/23/trabajadores-temporales-deben-tener-en-cuenta-la-reforma-laboral-antes-de-aceptar-contratos-en-diciembre-asi-pueden-evitar-que-los-tumben/"
+    },
+    {
+      "afirmacion": "El contrato a término fijo debe constar por escrito e indicar duración y horario",
+      "url": "https://www.portafolio.co/negocios/empresas/va-a-contratar-personal-en-diciembre-estas-son-las-obligaciones-que-debe-cumplir-507393"
+    }
+  ]
+}

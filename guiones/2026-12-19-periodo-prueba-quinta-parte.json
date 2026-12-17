@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-19-periodo-prueba-quinta-parte",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Contrato de un mes: prueba de [[6 días]]",
+    "dato": "Y solo si está por escrito",
+    "foto": "1.1",
+    "serie": "Equipo temporal · 3/7"
+  },
+  "tema": "Período de prueba en contratos de temporada: debe pactarse por escrito (art. 77 CST), no puede pasar de dos meses y, en contratos a término fijo de menos de un año, no puede superar la quinta parte del término pactado (art. 78 CST, Ley 50 de 1990): seis días en un contrato de un mes, dieciocho en uno de tres meses; en contratos sucesivos con la misma persona solo vale en el primero",
+  "pregunta_principal": "¿Cuánto puede durar el período de prueba en un contrato de temporada de un mes?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Contrato de un mes con dos meses de prueba. No se puede.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos meses"
+      ],
+      "titulo": "Prueba de [[2 meses]]: no",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El período de prueba sirve para ver si la persona encaja. Durante él se puede terminar sin indemnización.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin indemnización"
+      ],
+      "segun": "según El Colombiano"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] Pero tiene reglas. Primera: se pacta por escrito.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "segun": "según el Código del Trabajo"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Segunda: nunca pasa de dos meses.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos meses"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2 meses",
+          "etiqueta": "tope del período de prueba",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en un contrato a término fijo de menos de un año, máximo la quinta parte del plazo.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "quinta parte"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1 mes",
+            "texto": "de contrato",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "6 días",
+            "texto": "de prueba, como máximo",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Un contrato de tres meses: máximo dieciocho días de prueba.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dieciocho días"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si no lo escribiste, no hay prueba. Y si recontratas a la misma persona, solo valía en el primer contrato.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "primer contrato"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Por escrito"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Máximo 1/5 del plazo"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Solo en el primer contrato"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tus contratos de temporada traen período de prueba?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El período de prueba debe estipularse por escrito (artículo 77 del Código Sustantivo del Trabajo) y no puede exceder de dos meses. En los contratos a término fijo de menos de un año, no puede superar la quinta parte del término inicialmente pactado, sin pasar de dos meses (artículo 78, modificado por el artículo 7 de la Ley 50 de 1990). Con esa regla, Gerencie calcula seis días para un contrato de un mes y dieciocho para uno de tres meses.\n\nLa misma norma dice que, cuando hay contratos sucesivos entre las mismas partes, el período de prueba solo es válido en el primero. Según El Colombiano, si el contrato termina durante el período de prueba no se exige indemnización. Ojo: el Ministerio del Trabajo ha dicho que esa decisión debe basarse en la falta de aptitudes del trabajador. Ante dudas, revísalo con tu contador o abogado laboral.\n\nFuentes: Ley 50 de 1990, art. 7 (Cancillería, normograma), Ministerio del Trabajo (concepto 184305 de 2015), El Colombiano (24 jul. 2025), Gerencie (2026).",
+  "hashtags": [
+    "#PeriodoDePrueba",
+    "#ContratoDeTrabajo",
+    "#EmpleoTemporal",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 50 de 1990, art. 7 (art. 78 CST): máximo dos meses; en término fijo menor a un año, no más de la quinta parte del término; en contratos sucesivos solo vale el primero",
+      "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0050_1990.htm"
+    },
+    {
+      "afirmacion": "Concepto Mintrabajo: período de prueba debe estipularse por escrito (art. 77 CST), no puede exceder dos meses, la terminación debe basarse en falta de aptitudes",
+      "url": "https://normograma.icfes.gov.co/docs/pdf/concepto_mintrabajo_0184305_2015.pdf"
+    },
+    {
+      "afirmacion": "Período de prueba por escrito, máximo dos meses; terminación durante la prueba sin indemnización",
+      "url": "https://www.elcolombiano.com/empleos/contenidos/cuanto-dura-el-periodo-de-prueba-de-un-contrato-indefinido-en-colombia-LA28288663"
+    },
+    {
+      "afirmacion": "Contrato de un mes: 6 días de prueba; de tres meses: 18 días (quinta parte)",
+      "url": "https://www.gerencie.com/periodo-de-prueba-en-el-contrato-de-trabajo.html"
+    }
+  ]
+}

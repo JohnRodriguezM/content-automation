@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-19-empresa-temporal-6-meses",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Temporales: [[6 meses]] más 6",
+    "dato": "Y solo en tres casos",
+    "foto": "1.1",
+    "serie": "Equipo temporal · 6/7"
+  },
+  "tema": "Empresas de servicios temporales (art. 77 Ley 50 de 1990): solo se pueden usar para labores ocasionales o transitorias, reemplazos por vacaciones, licencia o incapacidad, e incrementos en producción, ventas o servicios, en este último caso por seis meses prorrogables hasta seis más; la temporal es la empleadora, y si se exceden los límites la empresa usuaria puede ser reconocida como empleadora real",
+  "pregunta_principal": "¿Por cuánto tiempo puede una empresa usar trabajadores de una empresa de servicios temporales para la temporada?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Pediste gente a una temporal. ¿Cuánto tiempo puede quedarse?",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "temporal"
+      ],
+      "titulo": "Temporal: [[6 + 6]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La empresa de servicios temporales es la empleadora. Ella contrata, paga y afilia.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "empleadora"
+      ],
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] Pero solo la puedes usar en tres casos.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres casos"
+      ],
+      "segun": "según la Ley 50 de 1990",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Labores ocasionales o transitorias"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Reemplazos: vacaciones, licencias"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Picos de ventas o producción"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Para un pico de ventas, el plazo es de seis meses, prorrogable hasta seis más.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "seis meses"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "6 meses",
+            "texto": "plazo inicial",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "+6 meses",
+            "texto": "prórroga máxima",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Si te pasas de esos límites, te pueden reconocer como el empleador real.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "empleador real"
+      ],
+      "segun": "según Infobae"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Usa la temporal para el pico. No para un cargo que necesitas todo el año.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el pico"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Temporal para el [[pico]], no para siempre",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu pico de diciembre lo cubres con temporales o contratos propios?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 77 de la Ley 50 de 1990 dice que una empresa solo puede contratar con empresas de servicios temporales en tres casos: labores ocasionales, accidentales o transitorias; reemplazo de personal en vacaciones, licencia o incapacidad; y para atender incrementos en la producción, el transporte, las ventas, las cosechas o los servicios, en este caso por seis meses prorrogables hasta por seis meses más.\n\nPortafolio explica que la empresa de servicios temporales autorizada es la empleadora de los trabajadores que envía. Según Infobae, si se exceden los límites del artículo 77, la empresa usuaria puede ser reconocida como empleadora real, y si la causa subsiste no se puede prorrogar el servicio ni contratarlo con otra temporal. Cada caso tiene detalles: revísalo con tu contador o abogado laboral.\n\nFuentes: Ley 50 de 1990, art. 77 (Cancillería, normograma), Portafolio (30 nov. 2026), Infobae (22 nov. 2026).",
+  "hashtags": [
+    "#EmpresasTemporales",
+    "#EmpleoTemporal",
+    "#ReformaLaboral",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 50 de 1990, art. 77: tres casos para usar empresas de servicios temporales; incrementos de producción o ventas por seis meses prorrogables hasta seis más",
+      "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_0050_1990.htm"
+    },
+    {
+      "afirmacion": "La empresa de servicios temporales autorizada es la empleadora de los trabajadores que envía",
+      "url": "https://www.portafolio.co/negocios/empresas/va-a-contratar-personal-en-diciembre-estas-son-las-obligaciones-que-debe-cumplir-507393"
+    },
+    {
+      "afirmacion": "Si se exceden los límites del art. 77, la usuaria puede ser reconocida como empleadora real; si la causa subsiste no se puede prorrogar",
+      "url": "https://www.infobae.com/colombia/2026/11/23/trabajadores-temporales-deben-tener-en-cuenta-la-reforma-laboral-antes-de-aceptar-contratos-en-diciembre-asi-pueden-evitar-que-los-tumben/"
+    }
+  ]
+}

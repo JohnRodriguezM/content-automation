@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-19-arl-un-dia-antes",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "ARL: afilia [[un día antes]]",
+    "dato": "La cobertura no es inmediata",
+    "foto": "1.1",
+    "serie": "Equipo temporal · 4/7"
+  },
+  "tema": "Afiliación a la ARL del personal de temporada: la cobertura de riesgos laborales empieza el día calendario siguiente a la afiliación (Decreto 1295 de 1994, art. 4 lit. k, y Decreto 1772 de 1994, compilados en el Decreto 1072 de 2015), así que hay que afiliar a más tardar el día antes del primer turno; si el trabajador no está afiliado, el empleador responde por las prestaciones",
+  "pregunta_principal": "¿Desde cuándo está cubierto por la ARL un trabajador de temporada que afilias hoy?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Lo afiliaste hoy a la ARL. ¿Ya está cubierto?",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ARL"
+      ],
+      "titulo": "ARL: [[un día antes]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En diciembre entra gente nueva a bodegas, cocinas y cajas.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "gente nueva"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] La cobertura de riesgos laborales empieza el día calendario siguiente a la afiliación.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "día siguiente"
+      ],
+      "segun": "según el Decreto 1072",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Día 1",
+            "texto": "afilias",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "Día 2",
+            "texto": "empieza la cobertura",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Afiliarlo el mismo día que empieza no alcanza: ese primer turno queda sin cobertura.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no alcanza"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Y si no está afiliado y se accidenta, responde el empleador: atención médica, incapacidades e indemnizaciones.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "responde el empleador"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Atención médica"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Incapacidades"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Indemnizaciones"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Afilia a más tardar el día antes del primer turno. Y guarda el comprobante.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "día antes"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Primero la [[ARL]], después el turno",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu equipo nuevo quedó afiliado antes de empezar?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La cobertura del Sistema General de Riesgos Laborales empieza a partir del día calendario siguiente al de la afiliación (literal k del artículo 4 del Decreto 1295 de 1994, reglamentado por el Decreto 1772 de 1994 y compilado en el Decreto 1072 de 2015). Portafolio lo resume así: la cobertura arranca al día siguiente de que la ARL recibe el formulario, por eso la afiliación debe quedar lista antes de asignar turnos.\n\nSegún Gerencie, el literal e) del mismo artículo hace responsable al empleador que no afilie a sus trabajadores: si hay un accidente, asume la atención médica, las incapacidades y las indemnizaciones que habría pagado la ARL. Si tienes dudas con un caso puntual, revísalo con tu contador o con tu ARL.\n\nFuentes: Decreto 1772 de 1994 (Cancillería, normograma), Portafolio (30 nov. 2026), Gerencie (2026).",
+  "hashtags": [
+    "#ARL",
+    "#RiesgosLaborales",
+    "#EmpleoTemporal",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cobertura a partir del día calendario siguiente al de la afiliación (Decreto 1295 de 1994, art. 4 lit. k; Decreto 1772 de 1994, arts. 6 y 15; Decreto 1072 de 2015)",
+      "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1772_1994.htm"
+    },
+    {
+      "afirmacion": "La cobertura empieza al día siguiente de que la ARL recibe el formulario; afiliar antes de asignar turnos",
+      "url": "https://www.portafolio.co/negocios/empresas/va-a-contratar-personal-en-diciembre-estas-son-las-obligaciones-que-debe-cumplir-507393"
+    },
+    {
+      "afirmacion": "Si el empleador no afilia, responde por atención médica, incapacidades e indemnizaciones (Decreto 1295, art. 4 lit. e); afiliar a más tardar el día anterior",
+      "url": "https://www.gerencie.com/que-le-puede-pasar-si-usted-no-afilia-a-sus-trabajadores-a-seguridad-social.html"
+    }
+  ]
+}
