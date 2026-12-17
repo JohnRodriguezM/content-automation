@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-19-gato-negro-san-pedro",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Gato Negro]]?",
+    "dato": "El vino de las anchetas",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Gato Negro fue el vino más vendido de Colombia (unas 700.000 botellas al año en 2011, según su distribuidor en El Colombiano; marca más vendida en 2016 con más de 100.000 cajas, 900.000 litros, según La República) y es fijo en las anchetas de diciembre; es de Viña San Pedro (Chile, fundada en 1865), hoy Viña San Pedro Tarapacá, filial de la chilena CCU, la misma que con Postobón creó Central Cervecera (cerveza Andina)",
+  "pregunta_principal": "¿En Navidad tú eres de vino o de aguardiente?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un gato negro fue el vino más vendido de Colombia. ¿Adivinas de dónde es?",
+      "imagenes": [
+        {
+          "busqueda": "black cat",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "red wine bottle",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "más vendido"
+      ],
+      "titulo": "El vino [[más vendido]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2011 vendía unas 700.000 botellas al año.",
+      "imagenes": [
+        {
+          "busqueda": "wine bottles shelf",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "red wine pouring glass",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": [
+        "700.000"
+      ],
+      "fecha": "2011",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "700.000",
+          "etiqueta": "botellas al año en Colombia",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] Según La República, en 2016 era la marca más vendida: 900.000 litros.",
+      "imagenes": [
+        {
+          "busqueda": "wine cellar barrels",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "wine glasses table",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "900.000 litros"
+      ],
+      "segun": "según La República",
+      "fecha": "2016",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "900.000 L",
+          "etiqueta": "más de 100.000 cajas: la marca más vendida",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y en diciembre aparece en muchas anchetas.",
+      "imagenes": [
+        {
+          "busqueda": "christmas gift basket",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "christmas tree lights",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "anchetas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Entre $30.000 y $70.000"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Regalo fijo de diciembre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero ese gato viene de una viña de 1865.",
+      "imagenes": [
+        {
+          "busqueda": "vineyard rows",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "grapes harvest",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1865"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1865",
+          "etiqueta": "año en que nació su viña",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Es de Viña San Pedro, de Chile, controlada por la chilena CCU.",
+      "imagenes": [
+        {
+          "busqueda": "Santiago Chile skyline",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "chile andes vineyard",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Chile",
+        "CCU"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "etiqueta": "Gato Negro · Chile"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "La misma CCU que, con Postobón, hace cerveza Andina.",
+      "imagenes": [
+        {
+          "busqueda": "beer glass foam",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "brewery tanks",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Postobón",
+        "Andina"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Gato Negro → San Pedro → [[CCU]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En Navidad tú eres de vino o de aguardiente?",
+      "imagenes": [
+        {
+          "busqueda": "black cat",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Gato Negro? Es chileno. En 2011 su distribuidor en Colombia, Dislicores, decía que se vendían unas 700.000 botellas al año y lo describía como líder del mercado (El Colombiano, 8 abr. 2011). En 2016, con más de 100.000 cajas (900.000 litros), era la marca de vino más vendida del país, por delante de Frontera y Casillero del Diablo (La República, 2 jun. 2016).\n\nGato Negro es de Viña San Pedro, fundada en 1865 en Molina (Chile) y hoy parte de VSPT Wine Group; una botella cuesta entre $30.000 y $70.000 en Colombia y es uno de los regalos más comunes de las anchetas (Las2orillas, 31 dic. 2023; Pulzo, 25 dic. 2023). Viña San Pedro Tarapacá es filial de CCU Inversiones, del grupo chileno CCU, que ya en 2008 tenía el 58,14 % de San Pedro (Diario Financiero, 15 jul. 2008).\n\nLa conexión colombiana: CCU es la misma compañía chilena que, en unión con Postobón, creó Central Cervecera, la que produce la cerveza Andina en Sesquilé (La República, 30 abr. 2019).\n\nFuentes: El Colombiano (8 abr. 2011), La República (2 jun. 2016; 30 abr. 2019), Las2orillas (31 dic. 2023), Pulzo (25 dic. 2023), Diario Financiero (15 jul. 2008), Stock Analysis (perfil de VSPT).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#GatoNegro",
+    "#Vino",
+    "#VinoChileno",
+    "#Navidad"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Gato Negro, de Viña San Pedro: en Colombia se venden unas 700.000 botellas al año (Sebastián Toro, Dislicores); 'líder del mercado' (8 abr. 2011)",
+      "url": "https://www.elcolombiano.com/historico/el_vino_de_las_700_mil_vidas-MGEC_128994"
+    },
+    {
+      "afirmacion": "Con más de 100.000 cajas equivalentes a 900.000 litros, Gato Negro de la viña San Pedro es la marca más vendida en territorio nacional; Frontera y Casillero del Diablo en el top tres (2 jun. 2016)",
+      "url": "https://www.larepublica.co/empresas/gato-negro-frontera-y-casillero-del-diablo-los-vinos-mas-comprados-2385526"
+    },
+    {
+      "afirmacion": "Gato Negro es propiedad de Viña San Pedro (VSPT Wine Group); muy frecuente en las anchetas, uno de los regalos más comunes; botella entre $30.000 y $70.000 en Colombia",
+      "url": "https://www.pulzo.com/economia/quien-es-dueno-gato-negro-vino-regalado-navidad-con-ancheta-PP3341875"
+    },
+    {
+      "afirmacion": "Viña San Pedro fue fundada en 1865 en Molina (Chile); Gato Negro fue su primera marca; botella entre $30.000 y $70.000 en Colombia",
+      "url": "https://www.las2orillas.co/los-hermanos-chilenos-que-crearon-el-vino-gato-negro-el-licor-que-conquisto-los-paladares-en-colombia/"
+    },
+    {
+      "afirmacion": "Viña San Pedro Tarapacá S.A. (fundada en 1865, Santiago de Chile; marcas incluyen GatoNegro) opera como subsidiaria de CCU Inversiones S.A.",
+      "url": "https://stockanalysis.com/quote/snse/VSPT/company/"
+    },
+    {
+      "afirmacion": "CCU tenía el 58,14 % de Viña San Pedro y anunció su fusión con Viña Tarapacá (15 jul. 2008)",
+      "url": "https://www.df.cl/empresas/ccu-anuncio-fusion-de-vinas-san-pedro-y-tarapaca"
+    },
+    {
+      "afirmacion": "Central Cervecera nació de la unión de Postobón y la chilena Compañía Cervecerías Unidas (CCU); su planta de Sesquilé produce cerveza Andina (30 abr. 2019)",
+      "url": "https://www.larepublica.co/empresas/el-viernes-central-cervecera-inaugurara-su-nueva-planta-en-sesquile-2857116"
+    }
+  ],
+  "respuesta": [
+    "Chile",
+    "San Pedro"
+  ]
+}

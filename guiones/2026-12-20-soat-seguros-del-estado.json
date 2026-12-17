@@ -1,0 +1,261 @@
+{
+  "id": "2026-12-20-soat-seguros-del-estado",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Seguros del Estado]]?",
+    "dato": "La que más SOAT vendía",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "El SOAT de moto de 100 a 200 c. c. pasaría de $343.300 a ~$364.928 en 2027 (proyección de Portafolio; carros familiares, ~0,38 %); en 2025 se expidieron 10,6 millones de pólizas; Seguros del Estado, que en 2019 emitía el 33 % de los SOAT según Fasecolda, es privada (fundada en 1956) y la española Mutua Madrileña, que entró con el 45 % (anunciado en 2019), aprobó en mayo de 2026 quedarse con el 100 %, sujeto a autorizaciones",
+  "pregunta_principal": "¿Tú eres de moto o de carro?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Tu SOAT de moto subiría a casi 365.000 pesos. ¿Sabes de quién es la que más lo vendía?",
+      "imagenes": [
+        {
+          "busqueda": "motorcycle traffic city",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Moto AKT 125",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "365.000",
+        "del Estado"
+      ],
+      "titulo": "SOAT de moto: [[$365.000]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Portafolio, así iría en 2027. Hoy pagas 343.300.",
+      "imagenes": [
+        {
+          "busqueda": "motorcycle helmet",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "2027",
+        "343.300"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$343.300",
+            "texto": "SOAT moto 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "~$364.928",
+            "texto": "proyección 2027",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025 se expidieron 10,6 millones de pólizas.",
+      "imagenes": [
+        {
+          "busqueda": "motorcycles parked row",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "documents stamp desk",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "10,6 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10,6M",
+          "etiqueta": "pólizas de SOAT expedidas en 2025",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2019, Seguros del Estado emitía un tercio, según Fasecolda.",
+      "imagenes": [
+        {
+          "busqueda": "car keys table",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "calculator receipt",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "un tercio"
+      ],
+      "segun": "según Fasecolda",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "33 %",
+          "etiqueta": "de los SOAT en 2019: Seguros del Estado",
+          "progreso": 0.33
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero no es estatal: es privada, fundada en 1956.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá traffic",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "office building facade glass",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "privada"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "\"Del Estado\", pero [[privada]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] En 2019 vendió el 45 % a un socio. En mayo, ese socio aprobó comprar todo.",
+      "imagenes": [
+        {
+          "busqueda": "pen signing contract",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "hands handshake",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "45 %",
+        "100 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "45 %",
+            "texto": "el socio desde 2019",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "100 %",
+            "texto": "lo que aprobó en mayo",
+            "icono": "documentos"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Es Mutua Madrileña, una aseguradora española.",
+      "imagenes": [
+        {
+          "busqueda": "Madrid Gran Via",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "spain flag",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Mutua Madrileña"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "madrid",
+          "etiqueta": "Mutua Madrileña · España"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de moto o de carro?",
+      "imagenes": [
+        {
+          "busqueda": "Moto AKT 125",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Seguros del Estado? El SOAT de 2027 todavía no es oficial: la Superintendencia Financiera publica las tarifas por circular, normalmente en la última semana de diciembre. Según la proyección de Portafolio (14 dic. 2026), el de las motos de 100 a 200 c. c. pasaría de $343.300 a cerca de $364.928, y el de las de menos de 100 c. c., de $256.200 a cerca de $272.341; el de los carros particulares subiría alrededor de 0,38 %. En 2025 se expidieron 10,6 millones de pólizas, 7 % más que en 2024 (Valora Analitik, 30 dic. 2025).\n\nEn 2019, según cifras de Fasecolda, Seguros del Estado tenía el 33 % de la emisión del SOAT, seguida por Seguros Mundial (22,1 %) y Sura (16,5 %) (La República, 11 oct. 2019). Pese al nombre, es una compañía privada (Forbes Colombia, 7 nov. 2019), fundada en 1956 (ECO, 11 may. 2026).\n\nLa española Mutua Madrileña anunció en noviembre de 2019 la compra del 45 % (Forbes Colombia). En mayo de 2026 aprobó pasar al 100 % de Seguros del Estado y Seguros de Vida del Estado, operación que se cerraría una vez lleguen las autorizaciones (Valora Analitik, 11 may. 2026); en junio la SIC estudiaba la solicitud de su filial MM Internacional Colombia (Portafolio, 18 jun. 2026).\n\nFuentes: Portafolio (14 dic. 2026 y 18 jun. 2026), Valora Analitik (30 dic. 2025 y 11 may. 2026), La República (11 oct. 2019), Forbes Colombia (7 nov. 2019), ECO (11 may. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#SOAT",
+    "#SegurosDelEstado",
+    "#MutuaMadrileña",
+    "#Motos"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Proyección SOAT 2027: motos de 100 a 200 c. c. de $343.300 a ~$364.928; menos de 100 c. c. de $256.200 a ~$272.341; carros particulares ~0,38 %; la Superfinanciera publica las tarifas oficiales en la última semana de diciembre (14 dic. 2026)",
+      "url": "https://www.portafolio.co/negocios/vehiculo/soat-2027-como-quedarian-las-tarifas-para-motos-y-carros-el-proximo-ano-508266"
+    },
+    {
+      "afirmacion": "Pólizas de SOAT expedidas: de 9,9 millones (2024) a 10,6 millones (2025), +7 %; aumento de ~0,38 % para cerca del 50 % del parque (30 dic. 2025)",
+      "url": "https://www.valoraanalitik.com/incrementos-soat-2026/"
+    },
+    {
+      "afirmacion": "Según Fasecolda, Seguros del Estado 33 %, Mundial 22,1 %, Sura 16,5 %, Axa Colpatria 8,9 %, Previsora 7,5 % en el SOAT (11 oct. 2019)",
+      "url": "https://www.larepublica.co/finanzas/seguros-del-estado-mundial-y-sura-lideran-la-emision-de-polizas-del-soat-2919871"
+    },
+    {
+      "afirmacion": "Mutua Madrileña adquiere el 45 % de Seguros del Estado, compañía privada (7 nov. 2019)",
+      "url": "https://forbes.co/2019/11/07/negocios/mutua-madrilena-adquiere-45-de-seguros-del-estado"
+    },
+    {
+      "afirmacion": "Grupo Mutua aprobó pasar del 45 % al 100 % de Seguros del Estado y Seguros de Vida del Estado; se concretaría al recibir las autorizaciones (11 may. 2026)",
+      "url": "https://www.valoraanalitik.com/grupo-mutua-adquirio-el-100-de-seguros-del-estado-en-colombia/"
+    },
+    {
+      "afirmacion": "Seguros del Estado fue fundada en 1956; Mutua tenía ~45 % desde 2019 y compra el 55 % restante (11 may. 2026)",
+      "url": "https://eco.sapo.pt/2026/05/11/mutua-madrilena-torna-se-dona-a-100-da-colombiana-seguros-del-estado/"
+    },
+    {
+      "afirmacion": "MM Internacional Colombia (filial de Mutua Madrileña) pidió a la SIC autorización para tomar el control de Seguros del Estado; Seguros del Estado opera en SOAT (18 jun. 2026)",
+      "url": "https://www.portafolio.co/negocios/empresas/inversionistas-espanoles-compraran-seguros-del-estado-496475"
+    }
+  ],
+  "respuesta": [
+    "Mutua Madrileña"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Seguros del Estado, la que más SOAT vendía en Colombia?",
+    "gancho": "[serious] En Colombia, el seguro obligatorio de moto subiría a casi 365.000 pesos. Y la aseguradora que más lo vendía se llama \"del Estado\". ¿Sabes de quién es?",
+    "pantalla": "Se llama [[del Estado]]"
+  }
+}

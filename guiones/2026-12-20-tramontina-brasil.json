@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-20-tramontina-brasil",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Tramontina]]?",
+    "dato": "Nació en una herrería",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Tramontina (ollas, sartenes, cuchillos y cubiertos) tiene oficina en Colombia desde 1999, unas 3.000 referencias en el país, ventas de unos US$12 millones al año y cinco tiendas propias (2023); en 2025 abrió en Bogotá su primera tienda solo de herramientas; vende en 120 países y es brasileña: la fundó Valentin Tramontina en 1911 como una pequeña herrería en Carlos Barbosa (Rio Grande do Sul)",
+  "pregunta_principal": "¿Quién es el dueño de Tramontina?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Esa olla Tramontina nació en una herrería de 1911. ¿Adivinas de dónde?",
+      "imagenes": [
+        {
+          "busqueda": "cooking pot stove",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Tramontina Pocket Knife G1.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1911"
+      ],
+      "titulo": "Nació en [[una herrería]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En Colombia vende unas 3.000 referencias: ollas, sartenes, cuchillos, cubiertos.",
+      "imagenes": [
+        {
+          "busqueda": "stainless steel cookware",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cutlery set table",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "3.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "3.000",
+          "etiqueta": "referencias en Colombia",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Forbes, factura unos 12 millones de dólares al año.",
+      "imagenes": [
+        {
+          "busqueda": "frying pan kitchen",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "kitchen knives block",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "12 millones"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$12M",
+          "etiqueta": "ventas al año en Colombia",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Tiene oficina en el país desde 1999 y cinco tiendas propias.",
+      "imagenes": [
+        {
+          "busqueda": "kitchenware store shelves",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "kitchen utensils hanging",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1999",
+        "cinco tiendas"
+      ],
+      "fecha": "1999",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Oficina en Colombia desde 1999"
+            },
+            {
+              "icono": "edificio",
+              "texto": "5 tiendas propias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 2025 abrió en Bogotá su primera tienda de herramientas.",
+      "imagenes": [
+        {
+          "busqueda": "hand tools workshop",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "Mačeta Tramontina Brazílie 41.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "herramientas"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Primera tienda de [[herramientas]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero Colombia es solo uno de 120 países.",
+      "imagenes": [
+        {
+          "busqueda": "cargo containers port",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "world map globe",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "120 países"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "120",
+          "etiqueta": "países donde vende",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La fundó Valentin Tramontina en Carlos Barbosa, en el sur de Brasil.",
+      "imagenes": [
+        {
+          "busqueda": "anvil hammer",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "brazil flag",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Brasil",
+        "Carlos Barbosa"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Carlos Barbosa · Brasil"
+            },
+            {
+              "icono": "reloj",
+              "texto": "1911: una pequeña herrería"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Valentin Tramontina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 5 del reto.",
+      "imagenes": [
+        {
+          "busqueda": "Tramontina Pocket Knife G1.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Tramontina? Es brasileña: Valentin Tramontina la fundó en 1911 como una pequeña herrería en Carlos Barbosa (Rio Grande do Sul). Hoy vende en 120 países, tiene nueve fábricas y más de 10.000 empleados, según el Jornal do Comércio (18 may. 2025).\n\nEn Colombia abrió oficina en 1999 y el país llegó a ser su sexto mercado de exportación (Portafolio, 9 feb. 2017). Según Forbes Colombia (7 abr. 2023), aquí vende unos US$12 millones al año, con 3.000 referencias y cinco tiendas propias en Bogotá, Medellín y Bucaramanga; Portafolio (27 mar. 2023) reportó que creció 40 % en 2021 y 23 % en 2022. En octubre de 2025 abrió en Bogotá su primera tienda dedicada solo a herramientas, la T tools (Mercado&Consumo, 12 oct. 2025).\n\nFuentes: Forbes Colombia (7 abr. 2023), Portafolio (9 feb. 2017 y 27 mar. 2023), Jornal do Comércio (18 may. 2025), Mercado&Consumo (12 oct. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Tramontina",
+    "#Cocina",
+    "#MarcasDeBrasil",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Tramontina vende unos US$12 millones al año en Colombia; 3.000 referencias en Colombia; quinta tienda propia (dos en Medellín, dos en Bogotá, una en Bucaramanga); creció 22 % en 2022; marca brasileña",
+      "url": "https://forbes.co/2023/04/07/empresas/la-brasilera-tramontina-se-expande-en-colombia-con-la-apertura-de-su-quinta-tienda-insignia-en-bogota/"
+    },
+    {
+      "afirmacion": "Ventas de unos US$12 millones al año en Colombia; creció 40 % en 2021 y 23 % en 2022; cinco tiendas; productos: cuchillos y cubiertos, sartenes, electrodomésticos, cocinas",
+      "url": "https://www.portafolio.co/negocios/empresas/empresas-tramontina-amplia-su-oferta-con-un-nuevo-concepto-580507"
+    },
+    {
+      "afirmacion": "Tramontina abrió oficina en Colombia en 1999; Colombia era su sexto mercado de exportación; exporta a más de 120 países",
+      "url": "https://www.portafolio.co/negocios/empresas/colombia-clave-para-tramontina-503280"
+    },
+    {
+      "afirmacion": "Valentin Tramontina fundó la empresa en 1911 en Carlos Barbosa (Rio Grande do Sul, Brasil) como una pequeña herrería; vende en 120 países; nueve fábricas; más de 10.000 empleados",
+      "url": "https://www.jornaldocomercio.com/cadernos/empresas-e-negocios/2025/05/1202366-tramontina-marca-presenca-em-120-paises.html"
+    },
+    {
+      "afirmacion": "Octubre de 2025: Tramontina abrió en Bogotá su primera tienda dedicada a herramientas (T tools); cinco puntos de venta en Colombia",
+      "url": "https://mercadoeconsumo.com.br/12/10/2025/destaque-do-dia/tramontina-inaugura-na-colombia-sua-primeira-loja-especializada-em-ferramentas/"
+    }
+  ],
+  "respuesta": [
+    "Brasil",
+    "Carlos Barbosa"
+  ],
+  "promesa": "Día 5",
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Tramontina? La olla de tu cocina nació en una herrería de 1911",
+    "gancho": "[curious] En Colombia, Tramontina vende unas 3.000 referencias de cocina. Pero nació en una herrería de 1911. ¿Adivinas en qué país?",
+    "pantalla": "Nació en una [[herrería]]"
+  }
+}

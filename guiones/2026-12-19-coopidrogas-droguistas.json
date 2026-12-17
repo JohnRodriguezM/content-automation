@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-19-coopidrogas-droguistas",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Coopidrogas]]?",
+    "dato": "Surte 10.000 droguerías",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Coopidrogas cerró 2025 con 10.159 droguerías activas y ventas de $4,6 billones (+14,6 %), con 33,7 % de participación en unidades en el canal independiente (IQVIA, vía Portafolio); llega a 816 municipios y despacha desde 6 centros de distribución en 24-48 horas; no tiene un dueño: es la Cooperativa Nacional de Droguistas Detallistas, de sus más de 6.500 asociados (droguistas)",
+  "pregunta_principal": "¿Qué te duele más al comprar remedios: el precio o que no haya?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Más de 10.000 droguerías compran al mismo proveedor. ¿Sabes de quién es?",
+      "imagenes": [
+        {
+          "busqueda": "pharmacy shelves medicine",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "medicine boxes",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "10.000"
+      ],
+      "titulo": "[[10.000]] droguerías, un proveedor"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llama Coopidrogas y llega a 816 municipios.",
+      "imagenes": [
+        {
+          "busqueda": "pharmacy Colombia",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "pill blister pack",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Coopidrogas",
+        "816"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "816",
+          "etiqueta": "municipios con droguerías de la red",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025 vendió 4,6 billones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "pharmacy counter",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "4,6 billones"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$4,6 B",
+          "etiqueta": "ventas de Coopidrogas en 2025 (+14,6 %)",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Según Portafolio, mueve una de cada tres unidades en las droguerías independientes.",
+      "imagenes": [
+        {
+          "busqueda": "medicine bottles",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "capsules pills",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "una de cada tres"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "33,7 %",
+          "etiqueta": "de las unidades del canal independiente (IQVIA)",
+          "progreso": 0.337
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Despacha desde seis centros de distribución, en 24 a 48 horas.",
+      "imagenes": [
+        {
+          "busqueda": "warehouse shelves boxes",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "delivery truck highway",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": [
+        "seis centros"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6",
+          "etiqueta": "centros de distribución · entrega en 24-48 h",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] ¿El dueño? No hay uno: es una cooperativa.",
+      "imagenes": [
+        {
+          "busqueda": "puzzle pieces",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cardboard boxes stack",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "cooperativa"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "¿Un dueño? No"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Cooperativa de droguistas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Coopidrogas es de sus más de 6.500 asociados: los mismos droguistas.",
+      "imagenes": [
+        {
+          "busqueda": "pharmacy storefront night",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "hands holding medicine",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "6.500 asociados"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sus dueños: [[6.500 droguistas]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué te duele más al comprar remedios: el precio o que no haya?",
+      "imagenes": [
+        {
+          "busqueda": "pharmacy shelves medicine",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Coopidrogas? Nadie en particular: es la Cooperativa Nacional de Droguistas Detallistas, y sus asociados son droguistas. En 2025 vendió $4,6 billones, 14,6 % más que en 2024, y cerró el año con 10.159 droguerías activas, tras vincular 1.587 nuevas; según cifras de IQVIA, tiene el 33,7 % del canal independiente en unidades y el 29,3 % en valores (Portafolio, 23 feb. 2026).\n\nEn 2024 había vendido $4 billones, con más de 6.500 asociados y activos por más de $1,3 billones (Valora Analitik, 4 abr. 2025; Forbes Colombia, 9 abr. 2025). Llega a 816 municipios y opera seis centros de distribución: Cota, Cali, Bello, Pereira, Bucaramanga y Barranquilla (Forbes Colombia, 28 jul. 2025); entrega en 24 a 48 horas (Valora Analitik, 23 nov. 2024).\n\nCumplió 55 años en 2024: en 2019 tenía 5.041 asociados y en septiembre de 2024 pasaba de 6.000 (Portafolio, 3 dic. 2024). Sus asociados son los dueños de las droguerías de la red (La República, 16 mar. 2018).\n\nFuentes: Portafolio (23 feb. 2026; 3 dic. 2024), Forbes Colombia (9 abr. 2025; 28 jul. 2025), Valora Analitik (23 nov. 2024; 4 abr. 2025), La República (16 mar. 2018).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Coopidrogas",
+    "#Droguerias",
+    "#Medicamentos",
+    "#Cooperativas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Coopidrogas facturó $4,6 billones en 2025 (+14,6 %); 10.159 droguerías activas al cierre de 2025 (1.587 nuevas); participación de 33,7 % en unidades y 29,3 % en valores dentro del canal independiente, según IQVIA",
+      "url": "https://www.portafolio.co/negocios/empresas/coopidrogas-facturo-4-6-billones-en-2025-y-alcanzo-33-7-de-participacion-en-unidades-488851"
+    },
+    {
+      "afirmacion": "Coopidrogas, red de droguistas: 816 municipios; seis centros de distribución (Cota, Cali, Bello, Pereira, Bucaramanga y Barranquilla); 'conecta 10.000 droguerías'",
+      "url": "https://forbes.co/2025/07/28/negocios/esta-empresa-conecta-10-000-droguerias-en-colombia-y-apunta-a-crecer-121-en-2025/"
+    },
+    {
+      "afirmacion": "Cooperativa Nacional de Droguistas Detallistas (Coopidrogas): ventas brutas de $4 billones en 2024, más de 6.500 asociados, más de 9.000 droguerías, activos de más de $1,3 billones",
+      "url": "https://forbes.co/negocios/coopidrogas-cerro-el-2024-con-ventas-por-4-billones"
+    },
+    {
+      "afirmacion": "Coopidrogas (Cooperativa Nacional de Droguistas Detallistas): $4 billones en 2024; más de 6.500 asociados; más de 9.000 droguerías en 755 municipios",
+      "url": "https://www.valoraanalitik.com/?p=453215"
+    },
+    {
+      "afirmacion": "Coopidrogas cumplió 55 años; red de droguistas detallistas más grande de Colombia; seis centros de distribución, entregas en 24 a 48 horas",
+      "url": "https://www.valoraanalitik.com/?p=416468"
+    },
+    {
+      "afirmacion": "Cooperativa de droguistas más grande del país; 55 años; más de 6.000 asociados en sept. 2024 (5.041 en 2019)",
+      "url": "https://www.portafolio.co/negocios/empresas/coopidrogas-celebra-55-anos-liderando-el-abastecimiento-farmaceutico-en-colombia-618768"
+    },
+    {
+      "afirmacion": "Al corte de 2017, la cooperativa cerró con más de 4.600 asociados, dueños de cerca de 6.800 droguerías",
+      "url": "https://www.larepublica.co/empresas/coopidrogas-sumara-100-usuarios-y-abrira-sede-en-bucaramanga-en-2019-2611389"
+    }
+  ],
+  "respuesta": [
+    "cooperativa",
+    "asociados"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-19-procinal-cineprox",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Procinal]]?",
+    "dato": "Tiene truco",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Procinal abrió sus primeras salas en Medellín en 1985 (Monterrey y Las Américas) y en noviembre de 2025, a los 40 años, pasó a llamarse Cineprox (14 complejos, 75 pantallas); el Procinal de Bogotá (Procinal Bogotá Ltda.) es una empresa independiente que solo comparte la marca y en feb. 2025 logró un acuerdo de reorganización para pagar más de $51.000 millones en 10 años; Cineprox la fundó Óscar Mayungo Toro, que empezó como mensajero en Cine Colombia, en sociedad con las familias Gaviria y Reimert",
+  "pregunta_principal": "¿Qué te molesta más de ir a cine?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Me pidieron Procinal en los comentarios. Y tiene truco: en Medellín cambió de nombre. ¿Sabes de quién es?",
+      "imagenes": [
+        {
+          "busqueda": "cinema seats red",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "movie theater screen",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Procinal"
+      ],
+      "titulo": "¿De quién es [[Procinal]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Abrió sus primeras salas en 1985.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín Colombia panorama",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "vintage film projector",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1985"
+      ],
+      "fecha": "1985",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "medellin",
+              "etiqueta": "Procinal · 1985"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, a los 40 años, pasó a llamarse Cineprox.",
+      "imagenes": [
+        {
+          "busqueda": "cinema ticket",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "neon sign cinema",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Cineprox"
+      ],
+      "fecha": "NOV. 2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Procinal → [[Cineprox]]",
+          "icono": "tv"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Según El Colombiano, suma 75 pantallas.",
+      "imagenes": [
+        {
+          "busqueda": "popcorn bucket",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "empty cinema hall",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "75 pantallas"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "75",
+          "etiqueta": "pantallas en 14 complejos",
+          "icono": "tv"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Y el de Bogotá? Según El Tiempo, es otra empresa.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá centro comercial Salitre Plaza",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "3d glasses",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "otra empresa"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Medellín: Cineprox"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Bogotá: Procinal Bogotá"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Sin vínculos entre sí"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Solo comparten la marca. Y esa tiene deudas por más de 51.000 millones.",
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "film reel",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "51.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$51.000M",
+          "etiqueta": "a pagar en 10 años (reorganización, 2025)",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Cineprox la fundó Óscar Mayungo, exmensajero de Cine Colombia, con los Gaviria y los Reimert.",
+      "imagenes": [
+        {
+          "busqueda": "old letters envelope",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "popcorn machine",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": [
+        "Óscar Mayungo",
+        "mensajero"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La fundó [[Óscar Mayungo]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué te molesta más de ir a cine?",
+      "imagenes": [
+        {
+          "busqueda": "cinema seats red",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Procinal? La respuesta tiene truco: son dos empresas. Cinemas Procinal nació en Medellín, abrió sus primeros teatros en 1985 en los centros comerciales Monterrey y Las Américas, y en noviembre de 2025, al cumplir 40 años, pasó a llamarse Cineprox. Tiene 14 complejos, 75 pantallas y 11.779 sillas (El Colombiano, 7 nov. 2025).\n\nLa fundó Óscar Mayungo Toro, que empezó como mensajero en Cine Colombia y manejó el Teatro Lido, en sociedad con las familias Gaviria y Reimert (El Colombiano, 7 nov. 2025 y 10 feb. 2026).\n\nEl Procinal de Bogotá es otra compañía: según sus ejecutivos, las salas de Antioquia y las de Bogotá son de empresas independientes, sin vínculos patrimoniales, administrativos ni financieros, que comparten la marca (El Tiempo, 7 mar. 2025). Procinal Bogotá Ltda., golpeada por el cierre de salas en la pandemia, logró en febrero de 2025 un acuerdo de reorganización ante la Superintendencia de Sociedades para pagar pasivos por más de $51.000 millones en 10 años, con 170 empleos directos protegidos (Portafolio, 27 feb. 2025; Valora Analitik, 27 feb. 2025).\n\nFuentes: El Colombiano (7 nov. 2025; 10 feb. 2026), El Tiempo (7 mar. 2025), Portafolio (27 feb. 2025), Valora Analitik (27 feb. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Procinal",
+    "#Cineprox",
+    "#Cine",
+    "#Medellin"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cinemas Procinal nació en Medellín hace 40 años; primeros teatros en 1985 en Monterrey y Las Américas; desde el 7 de noviembre de 2025 se llama Cineprox; 14 complejos, 75 pantallas y 11.779 sillas; fundador Óscar Mayungo Toro, que empezó como mensajero en Cine Colombia, en sociedad con las familias Gaviria y Reimert",
+      "url": "https://www.elcolombiano.com/cultura/cine/cinemas-procinal-40-anos-cambia-nombre-cineprox-LN30680586"
+    },
+    {
+      "afirmacion": "Procinal/Cineprox fue fundada en 1985 por Óscar Mayungo Toro junto con las familias Gaviria y Reimert; la sede de Las Américas aparece como Cineprox (antes Procinal)",
+      "url": "https://www.elcolombiano.com/cultura/cine/sala-de-cine-mas-linda-medellin-cineprox-las-americas-historia-DH33432625"
+    },
+    {
+      "afirmacion": "Las salas de Procinal Antioquia y las de Bogotá pertenecen a compañías completamente independientes, sin vínculos patrimoniales, administrativos ni financieros; comparten la marca",
+      "url": "https://www.eltiempo.com/cultura/cine-y-tv/cinemas-procinal-en-bogota-estan-en-la-quiebra-esto-responden-sus-ejecutivos-3433043"
+    },
+    {
+      "afirmacion": "Supersociedades confirmó (26 feb. 2025) el acuerdo de reorganización de Procinal Bogotá Ltda.: 10 años para pagar pasivos por más de $51.000 millones; crisis desde 2020 por la pandemia; 170 empleos directos",
+      "url": "https://www.portafolio.co/negocios/empresas/aceptan-acuerdo-de-reorganizacion-de-procinal-bogota-624740"
+    },
+    {
+      "afirmacion": "Procinal Bogotá Ltda. (distinta de Cinemas Procinal Antioquia): acuerdo de reorganización por más de $51.000 millones a 10 años",
+      "url": "https://www.valoraanalitik.com/?p=441890"
+    }
+  ],
+  "respuesta": [
+    "Mayungo",
+    "Gaviria"
+  ]
+}

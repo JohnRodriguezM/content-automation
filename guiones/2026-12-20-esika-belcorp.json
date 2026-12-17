@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-20-esika-belcorp",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Ésika]]?",
+    "dato": "Se hace en Cundinamarca",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Ésika, L'Bel y Cyzone se fabrican en Tocancipá (Cundinamarca), la planta más grande de Belcorp en la región: unos 700.000 productos al día, el 84 % del portafolio, para 13 países; se venden en Colombia desde 1985, por catálogo, con más de 850.000 consultoras en Latinoamérica; cerca del 80 % del volumen que exporta sale de Colombia; Belcorp es del peruano Eduardo Belmont, que la fundó en 1988",
+  "pregunta_principal": "¿Tú eres de Ésika o de Yanbal?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ese labial Ésika del catálogo se hace en Cundinamarca. ¿Sabes de quién es?",
+      "imagenes": [
+        {
+          "busqueda": "lipstick makeup",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Cosmetics-1078712 1280",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Cundinamarca"
+      ],
+      "titulo": "Hecho en [[Cundinamarca]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sale de Tocancipá: unos 700.000 productos al día.",
+      "imagenes": [
+        {
+          "busqueda": "Quebrada Honda Tocancipa Cund.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "cosmetic bottles",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "700.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "700.000",
+          "etiqueta": "productos al día en Tocancipá",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ahí se hacen Ésika, L'Bel y Cyzone, para 13 países.",
+      "imagenes": [
+        {
+          "busqueda": "perfume bottle",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "Lipsticks - Κραγιόν",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "13 países"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "bombilla",
+              "texto": "Ésika"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "L'Bel"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Cyzone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Sin tiendas: vende por catálogo, con más de 850.000 consultoras en la región.",
+      "imagenes": [
+        {
+          "busqueda": "hands catalog magazine",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "makeup brushes",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "catálogo",
+        "850.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "850.000",
+          "etiqueta": "consultoras en Latinoamérica",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Portafolio, casi el 80 % de lo que exporta sale de aquí.",
+      "imagenes": [
+        {
+          "busqueda": "cardboard boxes warehouse",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cargo truck highway",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "80 %"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "80 %",
+          "etiqueta": "del volumen que exporta sale de Colombia",
+          "progreso": 0.8
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Se vende aquí desde 1985. Pero no es colombiana.",
+      "imagenes": [
+        {
+          "busqueda": "nail polish bottles",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "compact mirror makeup",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1985"
+      ],
+      "fecha": "1985",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "No es [[colombiana]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es de Belcorp, del peruano Eduardo Belmont, que la fundó en 1988.",
+      "imagenes": [
+        {
+          "busqueda": "Logobelcorp.png",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Lima skyline",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Belcorp",
+        "Belmont"
+      ],
+      "fecha": "1988",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lima",
+          "etiqueta": "Belcorp · Perú"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Ésika o de Yanbal?",
+      "imagenes": [
+        {
+          "busqueda": "lipstick makeup",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Ésika? Es Belcorp, la empresa de belleza que el peruano Eduardo Belmont fundó en 1988, según Bloomberg Línea, que le calcula una fortuna de US$1.300 millones. Belcorp vende Ésika, L'Bel y Cyzone por catálogo, con consultoras de belleza: más de 850.000 en Latinoamérica, según Valora Analitik (30 abr. 2023).\n\nLo curioso es que se hace en Colombia. La planta de Tocancipá (Cundinamarca) es la más grande de Belcorp en la región: produce el 84 % del portafolio, envasa unos 700.000 productos al día y abastece a 13 países (Valora Analitik). Sus productos se venden en Colombia desde 1985. Según Portafolio (19 feb. 2018), cerca del 80 % del volumen que la compañía vende a otros países se produce en Colombia, y Ésika es el foco de su estrategia aquí.\n\nFuentes: Valora Analitik (30 abr. 2023), Portafolio (19 feb. 2018), Bloomberg Línea (16 ago. 2021).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Esika",
+    "#Belcorp",
+    "#Belleza",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "La planta de Tocancipá es la más grande de Belcorp en la región, produce el 84 % del portafolio, envasa unos 700.000 productos al día, abastece a 13 países; ahí se hacen Ésika, L'Bel y Cyzone; más de 850.000 consultoras en Latinoamérica; Belcorp es un grupo peruano; vende en Colombia desde 1985",
+      "url": "https://www.valoraanalitik.com/?p=261810"
+    },
+    {
+      "afirmacion": "Cerca del 80 % del volumen que Belcorp vende a otros países se produce en Colombia; Ésika es el foco de la estrategia en Colombia; marcas L'Bel, Ésika y Cyzone",
+      "url": "https://www.portafolio.co/negocios/produccion-desde-colombia-clave-en-de-belcorp-514448"
+    },
+    {
+      "afirmacion": "Eduardo Belmont, de Perú, es dueño y presidente de Belcorp, que fundó en 1988; fortuna estimada de US$1.300 millones; venta con consultoras de belleza",
+      "url": "https://bloomberglinea.com/2021/08/16/eduardo-belmont"
+    }
+  ],
+  "respuesta": [
+    "Belcorp",
+    "Belmont"
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de Ésika? Se hace en Colombia, pero la marca no es colombiana",
+    "gancho": "[curious] En Colombia, una planta hace 700.000 productos de belleza al día. Son de Ésika, L'Bel y Cyzone. ¿Sabes de quién son?",
+    "pantalla": "Hecho en [[Colombia]]"
+  }
+}
