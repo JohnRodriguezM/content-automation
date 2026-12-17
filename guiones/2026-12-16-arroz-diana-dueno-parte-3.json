@@ -1,0 +1,271 @@
+{
+  "id": "2026-12-16-arroz-diana-dueno-parte-3",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué otra comida venden los dueños de [[Arroz Diana]]?",
+    "dato": "Compra de agosto de 2025",
+    "foto": "1.1",
+    "serie": "Parte 3"
+  },
+  "tema": "Grupo Diana (familia Murra, dueña de Arroz Diana y de Glacial) anunció en agosto de 2025 la adquisición de Alimentos Nutrión, fabricante bogotano de concentrado seco para perros y gatos (marcas Nutrión y Élite), sexto del sector en Colombia y con más de 31 años; el mercado de comida para mascotas pasa de US$1.000 millones al año (Valora Analitik, GlobalPETS, IMAP, Las2orillas, 2025)",
+  "pregunta_principal": "¿Sabías que los dueños de Arroz Diana venden comida para perros?",
+  "youtube": {
+    "titulo": "La familia dueña del arroz más famoso de Colombia se metió a vender otra comida",
+    "gancho": "[curious] En Colombia, la familia dueña del arroz más famoso ya tiene gaseosa. Pero en 2025 entró a otra comida. ¿Para quién?",
+    "pantalla": "Arroz… ¿y [[otra comida]]?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que los dueños de Arroz Diana tienen gaseosa. Pero en 2025 entraron a otra comida. ¿Para quién?",
+      "imagenes": [
+        {
+          "busqueda": "rice grains falling",
+          "fuente": "pixabay-video",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bisby Finley, Glass Soda Bottle, c. 1940, NGA 22676",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otra comida"
+      ],
+      "titulo": "Arroz… ¿y [[otra comida]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Además del arroz, venden fríjoles, harinas, aceite y salsas.",
+      "imagenes": [
+        {
+          "busqueda": "red beans bowl",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "corn flour bowl",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "fríjoles",
+        "salsas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Arroz · fríjoles · harinas"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Aceite · salsas · gaseosa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] Según Valora Analitik, en agosto de 2025 anunciaron una compra.",
+      "imagenes": [
+        {
+          "busqueda": "business documents desk",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "signing contract pen",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "agosto de 2025"
+      ],
+      "segun": "según Valora Analitik",
+      "fecha": "AGO. 2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una [[compra]] en Bogotá",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Con más de 31 años, es la sexta de su sector.",
+      "imagenes": [
+        {
+          "busqueda": "factory warehouse pallets",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "grain silo",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sexta"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6.ª",
+          "etiqueta": "de su sector en Colombia",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Su planta hace comida seca. Pero no para personas.",
+      "imagenes": [
+        {
+          "busqueda": "kibble pellets macro",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "empty food bowl",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no para personas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Comida seca… [[no para personas]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Es Nutrión: concentrado para perros y gatos.",
+      "imagenes": [
+        {
+          "busqueda": "dog eating from bowl",
+          "fuente": "pixabay-video",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "cat eating food bowl",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Nutrión"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es [[Nutrión]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ese mercado ya pasa de mil millones de dólares al año.",
+      "imagenes": [
+        {
+          "busqueda": "dog and cat together",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mil millones"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$1.000M",
+          "etiqueta": "al año en comida para mascotas",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien tiene perro y compra Arroz Diana.",
+      "imagenes": [
+        {
+          "busqueda": "dog looking at camera",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Qué otra comida venden los dueños de Arroz Diana? Concentrado para perros y gatos. Según Valora Analitik (19 ago. 2025), Grupo Diana, de la familia Murra, anunció la adquisición de Alimentos Nutrión S.A., fabricante bogotano que es el sexto productor de alimento para mascotas del país, con una planta en Bogotá que hace solo concentrado seco para perros y gatos y dos marcas: Nutrión y Élite. GlobalPETS (4 sep. 2025) e IMAP, que asesoró a Nutrión, hablan de una participación en la empresa.\n\nNutrión es una marca colombiana con más de 31 años (Las2orillas, 17 ago. 2025; GlobalPETS). Además del arroz, el grupo vende fríjoles, harinas, aceites, salsas y bebidas, entre ellas las gaseosas Glacial (Valora Analitik). Según Valora Analitik, el mercado de comida para mascotas en Colombia ya pasa de US$1.000 millones al año; ahí Diana compite con marcas como Ringo, Purina y Royal Canin (Las2orillas).\n\nFuentes: Valora Analitik (19 ago. 2025; 12 mar. 2025), GlobalPETS (4 sep. 2025), Las2orillas (17 ago. 2025), IMAP.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#ArrozDiana",
+    "#Nutrion",
+    "#Mascotas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Grupo Diana anunció la adquisición de Alimentos Nutrión S.A. (19 ago. 2025); planta en Bogotá que hace solo concentrado seco para perros y gatos; marcas Nutrión y Élite; sexto productor de alimento para mascotas en Colombia; el grupo participa en arroz, harinas, fríjoles, aceites, salsas y bebidas; el mercado de alimento para mascotas en Colombia supera US$1.000 millones al año",
+      "url": "https://www.valoraanalitik.com/?p=497665"
+    },
+    {
+      "afirmacion": "Grupo Diana adquirió (una participación de) Alimentos Nutrión, de Bogotá, que produce alimento para mascotas desde hace más de 31 años; sexto fabricante del país; Andrés Murra, CEO, confirmó la compra",
+      "url": "https://globalpetindustry.com/news/colombia-rice-producer-grupo-diana-moves-into-pet-segment-with-new-acquisition/"
+    },
+    {
+      "afirmacion": "Alimentos Nutrión vendió una participación a Grupo Diana (Diana Corporación); Inverlink (IMAP Colombia) asesoró a Nutrión",
+      "url": "https://www.imap.com/de-de/transactions/grupo-diana-alimentos-nutrion~t"
+    },
+    {
+      "afirmacion": "Grupo Diana entra al alimento para mascotas con la compra de Nutrión, marca 100 % colombiana fundada hace más de 31 años; competirá con Ringo, Nutris, Purina, Royal Canin y Hill's; Glacial hace parte del grupo",
+      "url": "https://www.las2orillas.co/?p=965436"
+    },
+    {
+      "afirmacion": "Grupo Diana (familia Murra) es dueño de la Embotelladora de Bebidas del Tolima, de las gaseosas Glacial",
+      "url": "https://www.valoraanalitik.com/?p=446213"
+    }
+  ],
+  "respuesta": [
+    "Nutrión",
+    "perros"
+  ]
+}
