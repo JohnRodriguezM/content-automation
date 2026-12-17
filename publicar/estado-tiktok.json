@@ -853,16 +853,16 @@
         "postId": "6b22f837f6aae6c32cb1d51d",
         "franja": "18:00",
         "cuando": "2026-12-16T18:00",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7720056855489154325",
         "en": "2026-12-16T20:43:56.448Z"
       },
       "2026-12-16-postobon-contra-coca-cola": {
         "postId": "6b2316031710a5a848e12a27",
         "franja": "19:30",
         "cuando": "2026-12-16T19:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7720063805622947078",
         "en": "2026-12-16T22:50:33.014Z"
       },
       "2026-12-16-cinepolis-ramirez": {
@@ -872,6 +872,22 @@
         "estado": "scheduled",
         "url": "",
         "en": "2026-12-16T22:50:33.014Z"
+      },
+      "carrusel:2026-12-16-postobon-contra-coca-cola": {
+        "postId": "6b23323051bfe56ba1fd9039",
+        "franja": "carrusel 20:45",
+        "cuando": "2026-12-16T20:45",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-17T00:50:47.666Z"
+      },
+      "2026-12-16-arturo-calle-afuera": {
+        "postId": "6b23326bb08547f03c1d872d",
+        "franja": "21:00",
+        "cuando": "2026-12-16T21:00",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-17T00:50:47.666Z"
       }
     },
     "youtube": {
@@ -1715,8 +1731,8 @@
         "postId": "6b22f839e8e84d7017d756e0",
         "franja": "18:00",
         "cuando": "2026-12-16T18:00",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=O1weR3OB5fY",
         "en": "2026-12-16T20:43:56.448Z"
       },
       "2026-12-02-big-cola-peruana": {
@@ -1731,8 +1747,8 @@
         "postId": "6b23160694cbae0d8f18f526",
         "franja": "19:30",
         "cuando": "2026-12-16T19:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=B9LdQ9TweS4",
         "en": "2026-12-16T22:50:33.014Z"
       },
       "2026-12-16-cinepolis-ramirez": {
@@ -1742,6 +1758,14 @@
         "estado": "scheduled",
         "url": "",
         "en": "2026-12-16T22:50:33.014Z"
+      },
+      "2026-12-16-arturo-calle-afuera": {
+        "postId": "6b23326fa5661edd9fee19a8",
+        "franja": "21:00",
+        "cuando": "2026-12-16T21:00",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-17T00:50:47.666Z"
       }
     }
   },
