@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-21-studio-f-cali",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde es [[Studio F]]?",
+    "dato": "450 tiendas en 11 países",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Studio F (STF Group) tiene más de 450 tiendas en 11 países más 103 córners en Liverpool (México) y 4.500 empleados directos (Portafolio, feb. 2026); en noviembre de 2023 abrió tres tiendas en Madrid; en 2023 esperaba vender más de $900.000 millones (Forbes). Es caleña: nació en 1994 (Modaes) a partir de una tienda de Faride Hazzi en la Avenida Sexta de Cali, y la preside su hijo, Carlos Alberto Acosta Hazzi",
+  "pregunta_principal": "¿De dónde es Studio F?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Studio F tiene más de 450 tiendas en 11 países. ¿Adivinas de dónde es?",
+      "imagenes": [
+        {
+          "busqueda": "clothing rack boutique",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Liverpool department store, Centro, Mexico City at night.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "450",
+        "11 países"
+      ],
+      "titulo": "[[450]] tiendas, 11 países"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En México está en 103 córners de Liverpool.",
+      "imagenes": [
+        {
+          "busqueda": "Liverpool department store at Antea Lifestyle Center, Querétaro city.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "clothes hangers shop",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "103 córners"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "103",
+          "etiqueta": "córners en Liverpool, México",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "También en Chile, Panamá, Perú y Curazao.",
+      "imagenes": [
+        {
+          "busqueda": "panama canal ship",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "curacao colorful houses",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Curazao"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "cdmx",
+              "etiqueta": "México"
+            },
+            {
+              "lugar": "panama",
+              "etiqueta": "Panamá"
+            },
+            {
+              "lugar": "lima",
+              "etiqueta": "Perú"
+            },
+            {
+              "lugar": "santiago",
+              "etiqueta": "Chile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En noviembre de 2023 cruzó el océano: tres tiendas en Madrid.",
+      "imagenes": [
+        {
+          "busqueda": "Calle Goya 43 (Madrid) 01.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "shopping bags",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "tres tiendas",
+        "Madrid"
+      ],
+      "fecha": "NOV. 2023",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Tres tiendas en [[Madrid]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Forbes, ese año esperaba vender más de 900.000 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "folded sweaters stack",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "900.000 millones"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+$900.000M",
+          "etiqueta": "ventas esperadas en 2023",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero todo arrancó en 1994, con una tienda en la Avenida Sexta.",
+      "imagenes": [
+        {
+          "busqueda": "sewing machine thread",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Zona centro de Cali 20.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1994",
+        "Avenida Sexta"
+      ],
+      "fecha": "1994",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Una tienda en la Avenida Sexta"
+            },
+            {
+              "icono": "reloj",
+              "texto": "1994"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es caleña. La fundó Faride Hazzi; hoy la preside su hijo, Carlos.",
+      "imagenes": [
+        {
+          "busqueda": "CAM Cali.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tanque de agua de Chipichape 01.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "caleña",
+        "Hazzi"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "cali",
+              "etiqueta": "Cali · STF Group"
+            }
+          ]
+        },
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Fundadora: Faride Hazzi"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Presidente: Carlos Acosta Hazzi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras en Studio F o en Zara?",
+      "imagenes": [
+        {
+          "busqueda": "clothing rack boutique",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De dónde es Studio F? Es caleña. STF Group, la casa matriz de Studio F y Ela, tiene más de 450 tiendas en 11 países (Colombia, México, Panamá, Chile, Puerto Rico, Guatemala, Ecuador, Venezuela, Perú, Honduras y Curazao), más 103 córners de Studio F en Liverpool, en México, y más de 4.500 colaboradores directos, según Portafolio (feb. 2026). El grupo anunció una inversión de más de US$10 millones en tres años.\n\nEn noviembre de 2023 la marca abrió tres tiendas en Madrid (Gran Plaza 2, Plaza Norte 2 y calle Goya), según Portafolio. Ese año, según Forbes, el grupo esperaba superar los $900.000 millones en ventas.\n\nTodo empezó en Cali: Faride Hazzi arrancó el negocio con una tienda en la Avenida Sexta y hoy lo preside su hijo, Carlos Acosta Hazzi, según La República. Modaes fecha la fundación de la marca en 1994.\n\nFuentes: Portafolio (27 feb. 2026 y 8 nov. 2023), Forbes Colombia (26 may. 2023), La República (22 ago. 2017), Modaes (16 ene. 2018).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#StudioF",
+    "#Moda",
+    "#Cali",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "STF Group (Studio F y Ela): más de 450 tiendas en 11 países (Colombia, México, Panamá, Chile, Puerto Rico, Guatemala, Ecuador, Venezuela, Perú, Honduras y Curazao) y 103 córners de Studio F en Liverpool (México); más de 4.500 colaboradores directos; inversión de más de US$10 millones en tres años; fundador y presidente Carlos Alberto Acosta Hazzi",
+      "url": "https://www.portafolio.co/negocios/comercio/stf-group-propietario-de-studio-f-y-ela-inicia-nueva-etapa-estrategica-con-inversion-superior-a-us-10-millones-489129"
+    },
+    {
+      "afirmacion": "Studio F abrió en noviembre de 2023 tres tiendas en Madrid: Gran Plaza 2, Plaza Norte 2 y calle Goya",
+      "url": "https://www.portafolio.co/negocios/empresas/studio-f-revela-plan-de-expansion-en-europa-proxima-parada-sera-madrid-espana-591902"
+    },
+    {
+      "afirmacion": "STF Group, compañía caleña, esperaba en 2023 superar los $900.000 millones en ventas",
+      "url": "https://forbes.co/2023/05/26/empresas/stf-group-la-compania-detras-de-studio-f-espera-vender-900-000-millones-este-ano/"
+    },
+    {
+      "afirmacion": "Faride Hazzi empezó el negocio con una tienda en la Avenida Sexta de Cali; su hijo Carlos Acosta Hazzi es el presidente",
+      "url": "https://www.larepublica.co/empresas/studio-f-y-ela-se-expanden-con-tiendas-y-corners-en-mexico-chile-y-estados-unidos-2538856"
+    },
+    {
+      "afirmacion": "Studio F se fundó en 1994 en Cali, donde tiene su sede; empresa familiar de STF Group",
+      "url": "https://www.modaes.com/empresa/studio-f-dos-decadas-en-el-trono-de-la-distribucion-en-latinoamerica"
+    }
+  ],
+  "respuesta": [
+    "caleña",
+    "Hazzi"
+  ]
+}

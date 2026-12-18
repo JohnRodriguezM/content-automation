@@ -1,0 +1,237 @@
+{
+  "id": "2026-12-21-doria-nutresa",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Doria]]?",
+    "dato": "La pasta que más se vende",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "La pasta en Colombia mueve unos $770.000 millones al año y cada colombiano come 3,4 kilos (2,5 en 2020; unos 12 en Venezuela); Doria es la marca líder con cerca del 23 % y su fabricante tiene cerca del 37 % sumando marcas (Portafolio, 6 oct. 2026); Doria puede producir 250 toneladas al día (La República, 2022) y es de Grupo Nutresa, cuyas más de 60 marcas pasaron al grupo Gilinski (El Tiempo, 2023; La República, 2024)",
+  "pregunta_principal": "¿Quién es el dueño de Doria?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En Colombia se venden 770.000 millones al año en pasta. ¿Sabes quién se lleva la mayor tajada?",
+      "imagenes": [
+        {
+          "busqueda": "spaghetti boiling pot",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "dry spaghetti bundle",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "770.000 millones"
+      ],
+      "titulo": "Pasta: [[$770.000M]] al año"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Cada colombiano come 3,4 kilos al año. En 2020 eran 2,5.",
+      "imagenes": [
+        {
+          "busqueda": "spaghetti fork plate",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "kitchen scale",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "3,4 kilos"
+      ],
+      "fecha": "2020",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2,5 kg",
+            "texto": "por persona en 2020",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "3,4 kg",
+            "texto": "por persona hoy",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En Venezuela comen unos 12.",
+      "imagenes": [
+        {
+          "busqueda": "venezuela flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "macaroni bowl",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "12"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12 kg",
+          "etiqueta": "de pasta por persona al año en Venezuela",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Según Portafolio, la marca líder es Doria, con cerca del 23 %.",
+      "imagenes": [
+        {
+          "busqueda": "pasta shells",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "pasta packages",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Doria",
+        "23 %"
+      ],
+      "segun": "según Portafolio",
+      "fecha": "OCT. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "23 %",
+          "etiqueta": "del mercado de pasta: Doria",
+          "progreso": 0.23
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Su fabricante, sumando marcas, llega al 37 %.",
+      "imagenes": [
+        {
+          "busqueda": "fusilli pasta",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "pie chart",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "37 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "37 %",
+          "etiqueta": "del mercado: el fabricante de Doria",
+          "progreso": 0.37
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Doria puede hacer 250 toneladas al día. Pero no anda sola.",
+      "imagenes": [
+        {
+          "busqueda": "wheat flour",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "factory conveyor belt",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "250 toneladas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "250 t",
+          "etiqueta": "de pasta al día puede producir",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es de Nutresa, que pasó a manos de Jaime Gilinski.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín panorámica",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Nutresa",
+        "Gilinski"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Doria → Nutresa → [[Gilinski]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué producto del mercado te pega más en el bolsillo?",
+      "imagenes": [
+        {
+          "busqueda": "spaghetti boiling pot",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Doria? La pasta mueve en Colombia unos $770.000 millones al año y cada colombiano come 3,4 kilos al año, contra unos 2,5 en 2020; en Venezuela son unos 12 y en Chile unos 8, según Portafolio (6 oct. 2026). Doria es la marca líder, con cerca del 23 % del mercado, y su fabricante tiene cerca del 37 % sumando sus marcas.\n\nEn 2022, cuando cumplió 70 años, Doria tenía capacidad para producir 250 toneladas de pasta al día, más de 700 empleados y exportaba a cinco países (La República, 25 oct. 2022).\n\nDoria es de Grupo Nutresa, que también tiene Monticello y Comarrico en pastas. En 2023, con el acuerdo con el GEA, el grupo Gilinski se quedó con las cerca de 60 marcas de Nutresa (El Tiempo, 25 may. 2023; La República, 13 feb. 2024).\n\nFuentes: Portafolio (6 oct. 2026), La República (25 oct. 2022), El Tiempo (25 may. 2023), La República (13 feb. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Doria",
+    "#Pasta",
+    "#Nutresa",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Categoría de pastas de unos $770.000 millones al año; consumo de 3,4 kilos por persona (2,5 en 2020; Venezuela unos 12, Chile unos 8); el fabricante tiene cerca del 37 % y la marca Doria cerca del 23 %, líder; Doria es de Nutresa",
+      "url": "https://www.portafolio.co/negocios/empresas/doria-proyecta-crecer-15-en-2027-y-le-hace-homenaje-a-la-popular-coca-para-animar-el-consumo-de-pasta-503976"
+    },
+    {
+      "afirmacion": "Doria, de Grupo Nutresa, cumplió 70 años con capacidad de 250 toneladas de pasta al día, más de 700 empleados y exportaciones a cinco países",
+      "url": "https://www.larepublica.co/empresas/doria-celebra-su-aniversario-70-con-produccion-de-250-toneladas-de-pastas-al-dia-3476580"
+    },
+    {
+      "afirmacion": "Marcas de Nutresa que cambian de dueño tras el acuerdo con Gilinski; en pastas: Doria, Monticello y Comarrico",
+      "url": "https://www.eltiempo.com/economia/empresas/nutresa-las-marcas-que-ahora-son-del-grupo-gilinski-771554"
+    },
+    {
+      "afirmacion": "Gilinski se quedó con las más de 60 marcas de Grupo Nutresa; en pastas, Doria, Monticello y Comarrico",
+      "url": "https://www.larepublica.co/empresas/gilinski-se-quedo-con-mas-de-60-marcas-de-grupo-nutresa-3800007"
+    }
+  ],
+  "respuesta": [
+    "Nutresa",
+    "Gilinski"
+  ]
+}

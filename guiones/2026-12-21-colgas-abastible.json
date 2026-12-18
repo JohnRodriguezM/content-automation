@@ -1,0 +1,261 @@
+{
+  "id": "2026-12-21-colgas-abastible",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Colgas]]?",
+    "dato": "La pipeta que más se vende",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "La pipeta de gas (cilindro de GLP de 40 libras) costó en promedio $87.234 en el primer trimestre de 2026 y en Bogotá el precio máximo promedio fue $126.130 (Superservicios); unos 12 millones de personas cocinan con GLP y Colgas lidera con 41 % del mercado, seguida de Gasco (15 %) y Gas País (13 %) (Valora Analitik, jun. 2026); Colgas es la filial en Colombia de Abastible, empresa chilena controlada por Empresas Copec (99,2 %), que entró al país en 2011 comprando Norgas; Gasco también es chilena",
+  "pregunta_principal": "¿Quién es el dueño de Colgas?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La pipeta de gas de 40 libras: 87.000 pesos en promedio. ¿Sabes de quién es la que más vende?",
+      "imagenes": [
+        {
+          "busqueda": "blue gas flame",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "metal gas cylinders",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "87.000 pesos"
+      ],
+      "titulo": "Pipeta de gas: [[$87.234]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En Bogotá, según Superservicios, la más cara promedió 126.000.",
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "price increase chart",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "126.000"
+      ],
+      "segun": "según Superservicios",
+      "fecha": "1T 2026",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$87.234",
+            "texto": "promedio nacional, 40 lb",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$126.130",
+            "texto": "máximo promedio en Bogotá",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Unos 12 millones de colombianos cocinan con ese gas.",
+      "imagenes": [
+        {
+          "busqueda": "cooking pot stove",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "rice cooking pot",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "12 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12 M",
+          "etiqueta": "personas cocinan con gas de pipeta",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Una sola empresa vende el 41 %: Colgas.",
+      "imagenes": [
+        {
+          "busqueda": "tanker truck highway",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "pie chart",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "41 %",
+        "Colgas"
+      ],
+      "fecha": "JUN. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "41 %",
+          "etiqueta": "del mercado de gas en pipeta: Colgas",
+          "progreso": 0.41
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Le siguen Gasco, con 15 %, y Gas País, con 13 %.",
+      "imagenes": [
+        {
+          "busqueda": "industrial storage tanks",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "kitchen gas stove",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "15 %",
+        "13 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Gas en pipeta · 2026",
+          "items": [
+            {
+              "texto": "Colgas",
+              "valor": 41,
+              "etiqueta": "41 %"
+            },
+            {
+              "texto": "Gasco",
+              "valor": 15,
+              "etiqueta": "15 %"
+            },
+            {
+              "texto": "Gas País",
+              "valor": 13,
+              "etiqueta": "13 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Y aunque se llame Colgas, no es colombiana.",
+      "imagenes": [
+        {
+          "busqueda": "colombia flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "puzzle pieces",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "no es colombiana"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Col-gas, pero [[no es colombiana]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es de Abastible, chilena, del grupo Copec. Gasco también es chilena.",
+      "imagenes": [
+        {
+          "busqueda": "Costanera Center",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "chile flag",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Abastible",
+        "chilena"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "etiqueta": "Abastible · Chile"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "Colgas → [[Abastible]] → Copec",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu pipeta es Colgas o Gasco?",
+      "imagenes": [
+        {
+          "busqueda": "blue gas flame",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Colgas? La pipeta de gas de 40 libras costó en promedio $87.234 en el país en el primer trimestre de 2026, y en Bogotá el precio máximo promedio llegó a $126.130, según el boletín tarifario de la Superintendencia de Servicios Públicos.\n\nUnos 12 millones de personas (3,7 millones de hogares) cocinan con gas licuado. Colgas tiene el 41 % del mercado, seguida por Gasco (15 %), Gas País (13 %), Montagas (5 %) y Roscogas (4 %), según Valora Analitik (6 jun. 2026).\n\nColgas no es colombiana: es la filial en Colombia de Abastible, la distribuidora chilena de gas licuado que entró al país en 2011 con la compra de Norgas y que es 99,2 % de Empresas Copec (Reporte Integrado Abastible 2024). En 2024, Colgas vendió 252.000 toneladas. Gasco, la segunda, también es chilena, con las marcas Vidagas y Unigas (La República, 23 dic. 2024).\n\nFuentes: Superservicios (boletín tarifario GLP, 1T 2026), Valora Analitik (6 jun. 2026), Abastible (Reporte Integrado 2024), La República (23 dic. 2024), Las2orillas (17 ago. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Colgas",
+    "#GasPropano",
+    "#Abastible",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cilindro de 40 lb: promedio nacional $87.234 en el primer trimestre de 2026; en Bogotá, máximo promedio $126.130",
+      "url": "https://www.superservicios.gov.co/sites/default/files/2026-06/Boletin-tarifario-GPL-primer-trimestre-2026.pdf"
+    },
+    {
+      "afirmacion": "Unos 12 millones de personas (3,7 millones de hogares) cocinan con GLP; participación: Colgas 41 %, Gasco 15 %, GasPaís 13 %, Montagas 5 %, Roscogas 4 %",
+      "url": "https://www.valoraanalitik.com/?p=587358"
+    },
+    {
+      "afirmacion": "Colgas es la distribuidora de Abastible en Colombia: vendió 252 mil toneladas en 2024 (34,2 % de participación según la empresa); la expansión regional empezó con la compra de Norgas en Colombia en 2011; Empresas Copec es dueña del 99,2023 % de Abastible",
+      "url": "https://abastible.cl/wp-content/uploads/2025/04/RI_ABASTIBLE-2024.pdf"
+    },
+    {
+      "afirmacion": "Gasco es una empresa chilena; en Colombia tiene las marcas Unigas y Vidagas y 16,5 % del mercado de GLP",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-juan-manuel-morales-director-general-de-gasco-colombia-sobre-la-actualidad-de-la-compania-4026982"
+    },
+    {
+      "afirmacion": "Colgas y Norgas pertenecen a la chilena Abastible, filial de Empresas Copec (grupo Angelini); Gasco y Gas País también son chilenas",
+      "url": "https://www.las2orillas.co/?p=1011780"
+    }
+  ],
+  "respuesta": [
+    "Abastible",
+    "chilena"
+  ]
+}

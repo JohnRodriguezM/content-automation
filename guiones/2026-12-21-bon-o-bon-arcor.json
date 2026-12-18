@@ -1,0 +1,255 @@
+{
+  "id": "2026-12-21-bon-o-bon-arcor",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Bon o Bon]]?",
+    "dato": "10.000 por minuto",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Bon o Bon se fabrica a unos 10.000 por minuto y está en más de 80 países; en México sale de la planta Mundo Dulce (Toluca), una coinversión con Bimbo de US$60 millones inaugurada en 2007. Su dueña llegó a Colombia hacia 1997 con la chocolatina El Golpe y en 2002 apuntaba al 10 % del mercado de chocolates (El Tiempo). Es Arcor, argentina, nacida en 1951 en Arroyito (Córdoba) como fábrica de caramelos; Bon o Bon nació en 1984",
+  "pregunta_principal": "¿Quién es el dueño de Bon o Bon?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Cada minuto se fabrican 10.000 Bon o Bon. ¿Adivinas de dónde es?",
+      "imagenes": [
+        {
+          "busqueda": "melted chocolate pouring",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "chocolate bonbons box",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "10.000"
+      ],
+      "titulo": "[[10.000]] por minuto"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Está en más de 80 países.",
+      "imagenes": [
+        {
+          "busqueda": "world map pins",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cargo containers port",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "80 países"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+80",
+          "etiqueta": "países donde se vende",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En México lo hace una planta con Bimbo: 60 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "mexico flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "candy factory machine",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Bimbo",
+        "60 millones"
+      ],
+      "fecha": "2007",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$60M",
+          "etiqueta": "planta Mundo Dulce, Toluca · con Bimbo",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "A Colombia llegó su dueña hacia 1997, con la chocolatina El Golpe.",
+      "imagenes": [
+        {
+          "busqueda": "chocolate bar pieces",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "candy shelf store",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1997",
+        "El Golpe"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Hacia 1997: chocolatina El Golpe"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Después: Bon o Bon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según El Tiempo, en 2002 apuntaba al 10 % del chocolate.",
+      "imagenes": [
+        {
+          "busqueda": "cocoa beans",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "10 %"
+      ],
+      "segun": "según El Tiempo",
+      "fecha": "2002",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10 %",
+          "etiqueta": "del mercado de chocolates: su meta en Colombia",
+          "progreso": 0.1,
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] ¿Mexicano? No. Lo creó en 1984 una fábrica de caramelos de Córdoba. Pero no la de Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "hard candies colorful",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "Catedral y Cabildo de Cordoba.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1984",
+        "Córdoba"
+      ],
+      "fecha": "1984",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Córdoba, pero [[no la de Colombia]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es Arcor, argentina, nacida en 1951.",
+      "imagenes": [
+        {
+          "busqueda": "Panoramic photo of Cordoba, Argentina.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Arroyito, Córdoba, Argentina 13.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Arcor",
+        "argentina"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "buenosaires",
+          "etiqueta": "Arcor · Argentina"
+        },
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Arroyito, Córdoba · 1951"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Bon o Bon · 1984"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Vive 100 contra Speed Max.",
+      "imagenes": [
+        {
+          "busqueda": "melted chocolate pouring",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Bon o Bon? Es Grupo Arcor, de Argentina. Arcor nació en 1951 en Arroyito (Córdoba) como fábrica de caramelos y Bon o Bon salió en 1984, según Expansión. Según la propia Arcor, sus plantas hacen unos 10.000 Bon o Bon por minuto y la marca está en más de 80 países; El Cronista contó que se exporta a 80 países, de Angola a Japón.\n\nEn México, Bon o Bon sale de la planta Mundo Dulce, en Toluca: una coinversión de Arcor con Bimbo de US$60 millones, inaugurada en 2007, según Expansión.\n\nEn Colombia la historia es más vieja: según El Tiempo (2002), Arcor había llegado unos cinco años antes con la chocolatina El Golpe, después trajo el bombón Bon o Bon y esperaba quedarse con el 10 % del mercado de chocolates, con ventas de algo más de US$10 millones.\n\nFuentes: Expansión (10 dic. 2026), Arcor (web oficial), El Cronista (24 ago. 2021), El Tiempo (13 jul. 2002).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#BonOBon",
+    "#Arcor",
+    "#Chocolates",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Arcor produce unos 10.000 Bon o Bon por minuto; la marca está en más de 80 países; nació en 1984; plantas en Argentina, México y Brasil",
+      "url": "https://www.arcor.com/en/brands/bon-o-bon-travels-across-the-world"
+    },
+    {
+      "afirmacion": "Bon o Bon nació en 1984 (Fulvio Pagani, fundador de Arcor); 10.000 por minuto; se exporta a 80 países",
+      "url": "https://www.cronista.com/apertura/empresas/el-secreto-del-bon-o-bon-para-ser-la-golosina-preferida-de-los-argentinos-y-llegar-a-80-paises-la-rompen-hasta-en-japon"
+    },
+    {
+      "afirmacion": "Grupo Arcor se fundó en 1951 en Arroyito, Córdoba, como fábrica de caramelos; Bon o Bon nació en 1984; en México se fabrica en la planta Mundo Dulce (Toluca), coinversión con Bimbo de US$60 millones inaugurada en septiembre de 2007",
+      "url": "https://expansion.mx/empresas/2026/12/10/bon-o-bon-mexicano-chocolates-alianza-bimbo-argentina"
+    },
+    {
+      "afirmacion": "Arcor llegó a Colombia unos cinco años antes de 2002 con la chocolatina El Golpe; luego el bombón Bon o Bon; esperaba una tajada del 10 % del mercado de chocolates, con ventas de algo más de US$10 millones",
+      "url": "https://www.eltiempo.com/archivo/documento/MAM-1315612"
+    }
+  ],
+  "respuesta": [
+    "Arcor",
+    "argentina"
+  ],
+  "promesa": "Vive 100 contra Speed Max"
+}

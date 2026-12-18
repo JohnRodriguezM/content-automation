@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-21-vive-100-contra-speed-max",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Vive 100]] o [[Speed Max]]?",
+    "dato": "La guerra del energizante",
+    "foto": "1.2",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Vive 100 (Quala) contra Speed Max (Postobón), la guerra de los energizantes en Colombia: en 2016 Vive 100 lideraba con 42,9 % del mercado, contra 20,2 % de Postobón (con Peak, lanzado en 2010) y 12,1 % de Red Bull (La República, 18 jun. 2016); el mercado pasó de 73 millones de litros en 2017 a 157,6 millones en 2022 (Euromonitor), y en 2023, según Nielsen, Postobón con Speed Max tenía 55 % del volumen y 51 % del valor, contra 35,4 % de Quala y 11,3 % de Red Bull (La República, 28 mar. 2023): el retador le dio la vuelta al líder",
+  "pregunta_principal": "¿Tú eres de Vive 100 o de Speed Max?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Vive 100 contra Speed Max: la guerra del energizante. ¿Sabes quién va ganando?",
+      "imagenes": [
+        {
+          "busqueda": "ice cubes splash",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Vive 100",
+        "Speed Max"
+      ],
+      "titulo": "¿[[Vive 100]] o [[Speed Max]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según La República, en 2016 mandaba Vive 100, de Quala: 42,9 % del mercado.",
+      "imagenes": [
+        {
+          "busqueda": "plastic bottles row",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "42,9 %"
+      ],
+      "segun": "según La República",
+      "fecha": "2016",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "42,9 %",
+          "etiqueta": "Vive 100 (Quala) en 2016",
+          "progreso": 0.429
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Postobón, con Peak, tenía el 20,2 %.",
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "cold bottles condensation",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "20,2 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "20,2 %",
+            "texto": "Postobón (Peak)",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "42,9 %",
+            "texto": "Quala (Vive 100)",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] Y Red Bull, solo el 12 %.",
+      "imagenes": [
+        {
+          "busqueda": "lightning storm night",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "aluminum cans recycling",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "12 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Energizantes · 2016",
+          "items": [
+            {
+              "texto": "Vive 100",
+              "valor": 42.9,
+              "etiqueta": "42,9 %"
+            },
+            {
+              "texto": "Peak",
+              "valor": 20.2,
+              "etiqueta": "20,2 %"
+            },
+            {
+              "texto": "Red Bull",
+              "valor": 12.1,
+              "etiqueta": "12,1 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero Postobón jugó otra carta: Speed Max.",
+      "imagenes": [
+        {
+          "busqueda": "Postobon.soda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "playing cards table",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Speed Max"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La otra carta: [[Speed Max]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Y el mercado se duplicó: casi 158 millones de litros.",
+      "imagenes": [
+        {
+          "busqueda": "liquid pouring glass",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "warehouse pallets boxes",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "158 millones"
+      ],
+      "segun": "según Euromonitor",
+      "fecha": "2022",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "73 M",
+            "texto": "litros en 2017",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "157,6 M",
+            "texto": "litros en 2022",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Según Nielsen, en 2023 Postobón, con Speed Max, ya tenía el 55 %. Quala, el 35 %.",
+      "imagenes": [
+        {
+          "busqueda": "rising chart arrow",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "gold trophy",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "55 %",
+        "35 %"
+      ],
+      "fecha": "2023",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Energizantes · 2023",
+          "items": [
+            {
+              "texto": "Speed Max",
+              "valor": 55,
+              "etiqueta": "55 %"
+            },
+            {
+              "texto": "Quala",
+              "valor": 35.4,
+              "etiqueta": "35,4 %"
+            },
+            {
+              "texto": "Red Bull",
+              "valor": 11.3,
+              "etiqueta": "11,3 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Vive 100 o de Speed Max?",
+      "imagenes": [
+        {
+          "busqueda": "ice cubes splash",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Vive 100 o Speed Max? En 2016, Vive 100, de Quala, era el energizante más vendido de Colombia con el 42,9 % del mercado; Postobón, con Peak (su marca de energizantes desde 2010), tenía el 20,2 %, y Red Bull el 12,1 %, según La República (18 jun. 2016). En 2015, el país tomó 31,3 millones de litros de energizantes.\n\nEl giro: según datos de Nielsen citados por La República, en 2023 Postobón, con SpeedMax, tenía el 55 % del volumen y el 51 % del valor del mercado; Quala, el 35,4 %, y Red Bull, el 11,3 % (La República, 28 mar. 2023). Según Euromonitor, el mercado pasó de 73 millones de litros en 2017 a 157,6 millones en 2022. Las cifras de 2016 y 2023 vienen de mediciones distintas, pero el orden se invirtió: el retador le pasó al líder.\n\nFuentes: La República (18 jun. 2016), La República (28 mar. 2023), Postobón (comunicado 120 años, 15 oct. 2024).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Vive100",
+    "#SpeedMax",
+    "#Energizantes",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "2016: Quala (Vive 100) 42,9 %, Postobón (Peak) 20,2 %, Red Bull 12,1 %, Monster 5,8 %; Peak lanzado en 2010; 31,3 millones de litros en 2015",
+      "url": "https://www.larepublica.co/empresas/vive-100-peak-y-red-bull-son-las-marcas-de-bebidas-energizantes-mas-vendidas-2390861"
+    },
+    {
+      "afirmacion": "Nielsen: Postobón (SpeedMax) 55 % del volumen y 51 % del valor; Quala 35,4 %; Red Bull 11,3 %; Euromonitor: 73 millones de litros (2017) a 157,6 millones (2022)",
+      "url": "https://www.larepublica.co/empresas/quienes-lideran-en-las-bebidas-energizantes-3578134"
+    },
+    {
+      "afirmacion": "Postobón entró a energizantes con Peak en 2010; Speed Max es una de las marcas que se sumaron después",
+      "url": "https://www.postobon.com/sites/default/files/20241015_com_de_prensa_120_an_os_postobon_vf.pdf"
+    }
+  ],
+  "respuesta": [
+    "55 %"
+  ]
+}
