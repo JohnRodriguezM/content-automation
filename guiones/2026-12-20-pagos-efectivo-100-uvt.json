@@ -1,0 +1,191 @@
+{
+  "id": "2026-12-20-pagos-efectivo-100-uvt",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Pago en efectivo: tope [[$5,2 M]]",
+    "dato": "Por encima, no se deduce",
+    "foto": "1.1",
+    "serie": "Cierra el año · 6/7"
+  },
+  "tema": "Límites a los pagos en efectivo para que se acepten como costo o deducción en renta (art. 771-5 del Estatuto Tributario): cada pago de más de 100 UVT ($5.237.400 en 2026) debe hacerse por medios financieros, y en el año el efectivo aceptado es el menor entre el 40 % de los pagos (tope de 40.000 UVT) y el 35 % de los costos y deducciones",
+  "pregunta_principal": "¿Cuánto puede pagar en efectivo un negocio sin perder la deducción en renta?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Le pagaste en efectivo al proveedor. ¿Te lo acepta la DIAN?",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "efectivo"
+      ],
+      "titulo": "Efectivo: [[100 UVT]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El artículo 771-5 del Estatuto Tributario pone dos límites.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Avenida carrera Séptima en el Parque del Chicó",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos límites"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] Uno: si eres empresa o tienes negocio, cada pago de más de 100 UVT va por banco.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 UVT"
+      ],
+      "segun": "según Gerencie",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$5,2 M",
+          "etiqueta": "100 UVT en 2026: tope por pago",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2026: $5.237.400. Si pagas en efectivo, no se deduce en renta.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no se deduce"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Dos: en el año, se acepta el menor entre 40 % de lo pagado y 35 % de costos y deducciones.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 %",
+        "35 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "40 %",
+            "texto": "de los pagos del año",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "35 %",
+            "texto": "de costos y deducciones",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes del 31, suma lo que pagaste en efectivo. Y transfiere los pagos grandes.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "transfiere"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Lo grande, [[por banco]]",
+          "icono": "celular"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Hay excepciones, como el sector agropecuario. Revísalo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "excepciones"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Todavía pagas proveedores en efectivo?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 771-5 del Estatuto Tributario pone dos límites al efectivo para que un pago se acepte como costo, deducción o impuesto descontable. El individual: las personas jurídicas y las personas naturales con rentas no laborales deben hacer por medios financieros (transferencia, tarjeta, cheque al primer beneficiario) todo pago de más de 100 UVT; con la UVT de 2026 ($52.374) son $5.237.400 (RC Abogados, Gerencie).\n\nEl general: en el año se acepta en efectivo el menor entre el 40 % de lo pagado, sin pasar de 40.000 UVT, y el 35 % de los costos y deducciones. Según RC Abogados, la DIAN confirmó en el Concepto 010383 de 2026 que los dos límites se aplican a la vez. Hay excepciones (sector agropecuario con 70 %, juegos de suerte y azar con 52 %), así que revisa tu caso con tu contador. Con la UVT de 2027 la cifra en pesos cambiará.\n\nFuentes: Gerencie (2026), RC Abogados (11 nov. 2026), Estatuto Tributario, art. 771-5.",
+  "hashtags": [
+    "#DIAN",
+    "#Impuestos",
+    "#PagosEnEfectivo",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Límite individual de 100 UVT por pago ($5.237.400 con UVT 2026 de $52.374) para personas jurídicas y naturales con rentas no laborales; límite general: menor entre 40 % de los pagos (máx. 40.000 UVT) y 35 % de costos y deducciones; Concepto DIAN 010383 de 2026",
+      "url": "https://rcabogados.com.co/2026/11/11/pagos-en-efectivo-deducibles-articulo-771-5/"
+    },
+    {
+      "afirmacion": "Límites del art. 771-5 en 2026 y excepciones: agropecuario 70 %, juegos de suerte y azar 52 %",
+      "url": "https://www.gerencie.com/pagos-en-efectivo-no-seran-deducibles.html"
+    },
+    {
+      "afirmacion": "Texto del art. 771-5 del Estatuto Tributario",
+      "url": "https://estatuto.co/771-5"
+    }
+  ]
+}

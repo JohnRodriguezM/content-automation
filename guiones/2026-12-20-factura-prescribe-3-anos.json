@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-20-factura-prescribe-3-anos",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Esa factura vence en [[3 años]]",
+    "dato": "Luego, sin cobro ejecutivo",
+    "foto": "1.1",
+    "serie": "Cierra el año · 3/7"
+  },
+  "tema": "La acción cambiaria directa para cobrar una factura que es título valor prescribe en tres años desde su vencimiento (art. 789 del Código de Comercio); si la factura no trae vencimiento, se entiende pagadera a 30 días de su emisión; cómo ordenar la cartera antes de que se pierda esa vía de cobro",
+  "pregunta_principal": "¿Cuánto tiempo tiene un negocio para cobrar por vía ejecutiva una factura que no le pagaron?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Esa factura que no te pagan también tiene fecha de vencimiento.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "vencimiento"
+      ],
+      "titulo": "Factura: [[3 años]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Una factura con todos los requisitos, y aceptada, es un título valor.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "título valor"
+      ],
+      "segun": "según Gerencie"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Si no dice cuándo vence, se entiende pagadera a treinta días de emitida.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "treinta días"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 días",
+          "etiqueta": "si la factura no trae vencimiento",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] Con ella cobras por vía ejecutiva. Pero esa acción prescribe a los tres años del vencimiento.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres años"
+      ],
+      "segun": "según el art. 789",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Día 0",
+            "texto": "vence la factura",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "3 años",
+            "texto": "prescribe el cobro ejecutivo",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Pasado ese plazo, pierdes esa vía. Y cobrar se vuelve mucho más difícil.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pierdes"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ordena hoy tu cartera por fecha de vencimiento. Primero, cobro por escrito y acuerdo de pago firmado.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ordena tu cartera por [[vencimiento]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si es una deuda grande, revísalo con tu abogado.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "abogado"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuál es la factura más vieja que te deben?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Según el artículo 789 del Código de Comercio, la acción cambiaria directa prescribe en tres años a partir del día del vencimiento. Gerencie explica que la factura electrónica de venta funciona como título valor cuando cumple los requisitos y queda aceptada y registrada; si no trae fecha de vencimiento, se entiende pagadera a los treinta días de su emisión.\n\nCuando la acción prescribe, el título ya no sirve para un proceso ejecutivo y queda, según Gerencie, solo una acción de enriquecimiento que prescribe en un año. RC Abogados recomienda, antes de demandar, un requerimiento escrito y un acuerdo de pago firmado. Presentar la demanda interrumpe la prescripción si se notifica a tiempo; cada caso tiene matices, así que revísalo con tu abogado.\n\nFuentes: Código de Comercio, art. 789 (leyes.co), Gerencie (2026), RC Abogados (18 nov. 2026).",
+  "hashtags": [
+    "#Cartera",
+    "#FacturaElectronica",
+    "#CobroDeCartera",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 789 C. Co.: la acción cambiaria directa prescribe en tres años a partir del día del vencimiento",
+      "url": "https://leyes.co/codigo_de_comercio/789.htm"
+    },
+    {
+      "afirmacion": "La factura electrónica circula como título valor cuando es aceptada y registrada; prescripción de 3 años; la demanda interrumpe la prescripción; después solo queda la acción de enriquecimiento (1 año)",
+      "url": "https://www.gerencie.com/cuando-procede-la-accion-cambiaria.html"
+    },
+    {
+      "afirmacion": "Factura sin vencimiento: pagadera a los 30 días de su emisión; prescripción tres años desde el vencimiento",
+      "url": "https://www.gerencie.com/prescripcion-de-los-titulos-valores.html"
+    },
+    {
+      "afirmacion": "Aceptación tácita, requisitos del art. 774; antes de demandar, requerimiento escrito y acuerdo de pago firmado",
+      "url": "https://rcabogados.com.co/2026/11/18/cobrar-factura-titulo-valor-aceptacion-tacita/"
+    }
+  ]
+}

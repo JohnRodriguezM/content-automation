@@ -1,0 +1,234 @@
+{
+  "id": "2026-12-20-banrep-sube-12-50",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Crédito más caro: [[12,50 %]]",
+    "dato": "Subió en la última reunión",
+    "foto": "1.1",
+    "serie": "Cierra el año · 1/7"
+  },
+  "tema": "El Banco de la República subió su tasa de interés de 12,25 % a 12,50 % el 18 de diciembre de 2026, en una decisión dividida (4 por subir, 2 por mantener y 1 por bajar), por la inflación de 6,6 % en noviembre y el alza del salario mínimo de 2027; qué significa para un negocio que tiene o va a pedir crédito",
+  "pregunta_principal": "¿Qué significa para un negocio que el Banco de la República subiera la tasa a 12,50 % en diciembre?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Contra los pronósticos, la tasa del Banco subió en diciembre.",
+      "imagenes": [
+        {
+          "busqueda": "Av 7 Edificio Banco de la República Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "subió"
+      ],
+      "titulo": "Tasa: [[12,50 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El 18 de diciembre la subió de 12,25 % a 12,50 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12,50 %"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "12,25 %",
+            "texto": "desde octubre",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "12,50 %",
+            "texto": "desde el 18 de diciembre",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "No fue unánime. Cuatro votaron por subir, dos por mantener y uno por bajar.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "No fue unánime"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Votos de la Junta",
+          "items": [
+            {
+              "texto": "Subir",
+              "valor": 4,
+              "etiqueta": "4"
+            },
+            {
+              "texto": "Mantener",
+              "valor": 2,
+              "etiqueta": "2"
+            },
+            {
+              "texto": "Bajar",
+              "valor": 1,
+              "etiqueta": "1"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] La inflación subió a 6,6 % en noviembre. La de alimentos, a 8,3 %.",
+      "imagenes": [
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,6 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6,6 %",
+          "etiqueta": "inflación anual en noviembre",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y advirtió que el alza del mínimo de 2027 puede presionar los precios.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mínimo"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Esa tasa es la referencia de otras tasas. Y no hay calendario para bajarla.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "referencia"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sin fecha para [[bajar]] la tasa",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si vas a pedir crédito, compara la tasa efectiva anual, no solo la cuota.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tasa efectiva"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Tasa efectiva anual"
+            },
+            {
+              "icono": "documentos",
+              "texto": "No solo la cuota"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Pides el crédito en enero o esperas?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El 18 de diciembre de 2026, en su última reunión del año, la Junta Directiva del Banco de la República subió la tasa de interés de política monetaria 25 puntos básicos, de 12,25 % a 12,50 %. La decisión fue dividida: cuatro miembros votaron por subir, dos por mantenerla y uno propuso bajarla 50 puntos (Portafolio, Infobae). La República señaló que el alza fue contraria a los pronósticos.\n\nLas razones: la inflación anual subió a 6,6 % en noviembre (6,3 % en octubre), la de alimentos pasó de 7,3 % a 8,3 % y la de regulados de 6,6 % a 7,3 %. El Banco también dijo que el aumento del salario mínimo de 2027 supera la inflación esperada y la productividad, y que eso podría presionar los precios. No fijó un calendario de bajadas: las decisiones dependerán de la nueva información.\n\nLa tasa de política es la referencia para calcular otras tasas de interés, según el Banco de la República. Si vas a pedir crédito, compara la tasa efectiva anual de cada oferta.\n\nFuentes: Portafolio (18 dic. 2026), Infobae (18 dic. 2026), La República (18 dic. 2026), Banco de la República (glosario).",
+  "hashtags": [
+    "#BancoDeLaRepublica",
+    "#TasasDeInteres",
+    "#CreditoEmpresarial",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Sube de 12,25 % a 12,50 % el 18 de diciembre de 2026; votación 4-2-1; inflación de noviembre 6,6 %, alimentos 8,3 %, regulados 7,3 %; el mínimo de 2027 podría presionar la inflación; decisiones futuras según nueva información",
+      "url": "https://www.portafolio.co/economia/crecimiento/banco-de-la-republica-subio-a-12-50-la-tasa-de-interes-en-su-ultima-reunion-del-ano-508616"
+    },
+    {
+      "afirmacion": "Alza de 25 puntos básicos a 12,50 %; tasa en 12,25 % desde octubre; votación 4-2-1; postura restrictiva",
+      "url": "https://www.infobae.com/colombia/2026/12/18/el-banco-de-la-republica-incremento-la-tasa-de-interes-al-1250-equivalente-a-un-aumento-de-25-puntos-basicos/"
+    },
+    {
+      "afirmacion": "El alza fue contraria a los pronósticos",
+      "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921"
+    },
+    {
+      "afirmacion": "La tasa de política monetaria es de referencia porque sirve para el cálculo de otras tasas de interés",
+      "url": "https://www.banrep.gov.co/es/glosario/tasa-interes-politica-monetaria"
+    }
+  ]
+}

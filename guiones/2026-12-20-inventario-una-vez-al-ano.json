@@ -1,0 +1,210 @@
+{
+  "id": "2026-12-20-inventario-una-vez-al-ano",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Inventario: [[una vez]] al año, mínimo",
+    "dato": "Lo exige el Código de Comercio",
+    "foto": "1.1",
+    "serie": "Cierra el año · 2/7"
+  },
+  "tema": "Todo comerciante debe elaborar un inventario y un balance general al iniciar actividades y por lo menos una vez al año (art. 52 del Código de Comercio); el conteo anual suele hacerse al cierre del 31 de diciembre y un sistema de inventario permanente no reemplaza el conteo físico",
+  "pregunta_principal": "¿Cada cuánto tiene que hacer inventario un negocio en Colombia?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Cuándo contaste por última vez lo que tienes en bodega?",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "bodega"
+      ],
+      "titulo": "Inventario [[obligatorio]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "No es solo una buena práctica. Es una obligación del Código de Comercio.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "obligación"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] El artículo 52 dice que todo comerciante hace inventario y balance al empezar, y por lo menos una vez al año.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "una vez al año"
+      ],
+      "segun": "según el Código de Comercio",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Al empezar el negocio"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Mínimo una vez al año"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo usual es hacerlo al cierre del año, el 31 de diciembre.",
+      "imagenes": [
+        {
+          "busqueda": "Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "31 de diciembre"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "31 dic.",
+          "etiqueta": "el cierre del ejercicio",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Y ojo: tener un sistema que descuenta cada venta no reemplaza contar.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no reemplaza"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El sistema [[no reemplaza]] el conteo",
+          "icono": "celular"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Cuenta lo físico, compáralo con el sistema y anota las diferencias.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "diferencias"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Cuenta lo físico"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Compara con el sistema"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Anota las diferencias"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ahí aparecen los faltantes, lo vencido y lo dañado.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "faltantes"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya tienes fecha para el conteo?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 52 del Código de Comercio obliga a todo comerciante a elaborar un inventario y un balance general al iniciar sus actividades y, por lo menos, una vez al año. El Consejo de Estado lo recordó en una sentencia de 1998 (expediente 8664) al confirmar una sanción a una empresa que no llevaba el libro de inventarios y balances.\n\nSegún DLP Systems, el conteo anual se hace por lo general al cierre del ejercicio contable, el 31 de diciembre, y usar un sistema de inventario permanente no exime de ese conteo físico. Comparar lo contado con lo que dice el sistema deja ver faltantes, productos vencidos o dañados. Cómo registrar las diferencias en la contabilidad y en impuestos depende de cada negocio: revísalo con tu contador.\n\nFuentes: Código de Comercio, art. 52 (leyes.co), Consejo de Estado, exp. 8664 (1998), DLP Systems (abr. 2026).",
+  "hashtags": [
+    "#Inventario",
+    "#CierreContable",
+    "#Comerciantes",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 52 C. Co.: al iniciar actividades y por lo menos una vez al año, todo comerciante elaborará un inventario y un balance general",
+      "url": "https://leyes.co/codigo_de_comercio/52.htm"
+    },
+    {
+      "afirmacion": "Consejo de Estado, Sección Cuarta, exp. 8664 (6 feb. 1998): el comerciante debe hacer inventario y balance al iniciar y por lo menos una vez al año; el inventario se hace al terminar cada ejercicio",
+      "url": "https://www.javeriana.edu.co/personales/hbermude/jurisprudencia/8664.htm"
+    },
+    {
+      "afirmacion": "El conteo anual se hace por lo general al cierre del ejercicio (31 de diciembre); el inventario permanente no exime del conteo físico anual",
+      "url": "https://www.dlpsystems.co/normatividad/cada-cuanto-hacerse-inventario-fisico-segun-la-norma/"
+    }
+  ]
+}

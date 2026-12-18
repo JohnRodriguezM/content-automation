@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-20-reporte-centrales-20-dias",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "¿Reportarlo? Avisa [[20 días]] antes",
+    "dato": "Sin aviso, se retira",
+    "foto": "1.1",
+    "serie": "Cierra el año · 5/7"
+  },
+  "tema": "Antes de reportar a un cliente moroso en centrales de riesgo, la fuente debe enviarle una comunicación previa y solo puede reportarlo 20 días calendario después (art. 12 Ley 1266 de 2008); si reporta sin aviso, la Ley 2157 de 2021 ordena retirar el reporte, y el dato negativo dura el doble del tiempo de mora, máximo cuatro años",
+  "pregunta_principal": "¿Qué tiene que hacer un negocio antes de reportar a un cliente en centrales de riesgo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Vas a reportar en centrales al cliente que no te paga?",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "reportar"
+      ],
+      "titulo": "Primero, [[20 días]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Si vendes a crédito y reportas, eres fuente de información. Y necesitas su autorización.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "autorización"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] Antes del reporte negativo, debes enviarle una comunicación al deudor.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "comunicación"
+      ],
+      "segun": "según la Ley 1266"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Solo puedes reportarlo veinte días calendario después de enviarla, a su última dirección registrada.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "veinte días"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "20 días",
+          "etiqueta": "después de enviar el aviso",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Si reportas sin aviso, la Ley 2157 obliga a retirar el reporte.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "retirar"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sin aviso, el reporte [[se retira]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y cuando pague, el dato negativo dura el doble de la mora. Máximo cuatro años.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuatro años"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "6 meses",
+            "texto": "de mora",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "12 meses",
+            "texto": "de reporte (tope: 4 años)",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Guarda la prueba del envío. Es tu respaldo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "prueba"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú avisas antes de reportar?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 1266 de 2008 (habeas data) llama fuente de información a quien, por una relación comercial y con autorización legal o del titular, entrega datos de sus clientes a un operador como las centrales de riesgo. Su artículo 12 dice que el reporte negativo solo se puede hacer después de avisarle al titular, para que pague o discuta la deuda, y que la fuente puede reportar veinte días calendario después de enviar esa comunicación a la última dirección registrada.\n\nLa Ley 2157 de 2021 agregó que si se reportó sin la comunicación previa, el reporte negativo debe retirarse, y fijó que el dato negativo permanece el doble del tiempo de la mora, máximo cuatro años, contados desde que se paga. Para deudas pequeñas (hasta 15 % de un salario mínimo) se exigen dos comunicaciones en días distintos (Fepasde, Función Pública).\n\nFuentes: Ley 1266 de 2008 y Ley 2157 de 2021 (Función Pública), Fepasde (2022).",
+  "hashtags": [
+    "#CentralesDeRiesgo",
+    "#HabeasData",
+    "#Cartera",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 12 Ley 1266: comunicación previa al titular; reporte veinte días calendario después del envío a la última dirección registrada; definición de fuente (art. 3 lit. b); parágrafo de la Ley 2157 sobre retiro del reporte sin comunicación",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=34488"
+    },
+    {
+      "afirmacion": "Ley 2157 de 2021: retiro del reporte negativo si no hubo comunicación previa; permanencia del doble de la mora, máximo cuatro años; deudas de hasta 15 % del mínimo con dos comunicaciones y 20 días calendario",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=173246"
+    },
+    {
+      "afirmacion": "Antes del reporte negativo la fuente debe enviar comunicación previa; si pasan 20 días calendario y la mora sigue, puede reportar",
+      "url": "https://fepasde.com/noticias/esto-deben-realizar-las-entidades-antes-de-reportarte-en-centrales-de-informacion/"
+    }
+  ]
+}

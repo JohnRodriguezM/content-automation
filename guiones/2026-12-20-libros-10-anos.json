@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-20-libros-10-anos",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "No botes papeles: [[10 años]]",
+    "dato": "Libros y soportes",
+    "foto": "1.1",
+    "serie": "Cierra el año · 7/7"
+  },
+  "tema": "Los libros y papeles del comerciante se conservan diez años desde el último asiento, documento o comprobante, en papel o en un medio electrónico que garantice su reproducción exacta (art. 28 de la Ley 962 de 2005); para efectos tributarios, los soportes se guardan hasta que quede en firme la declaración de renta (art. 46)",
+  "pregunta_principal": "¿Cuánto tiempo tiene que guardar un negocio sus libros, facturas y soportes?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Vas a botar las facturas viejas este fin de año?",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "botar"
+      ],
+      "titulo": "Papeles: [[10 años]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El cierre es buen momento para ordenar la bodega y el archivo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "archivo"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] La Ley 962 de 2005 dice que los libros y papeles del comerciante se guardan diez años.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "diez años"
+      ],
+      "segun": "según la Ley 962",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10 años",
+          "etiqueta": "libros y papeles del comerciante",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Se cuentan desde el último asiento, documento o comprobante.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "último asiento"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo bueno: pueden ser digitales, si garantizan una copia exacta.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "digitales"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Papel",
+            "texto": "cajas en la bodega",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "Digital",
+            "texto": "copia exacta",
+            "icono": "celular"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Para impuestos, los soportes se guardan hasta que quede en firme la declaración de renta.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "en firme"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de botar, digitaliza y organiza por año. Si dudas, pregúntale a tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "digitaliza"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Digitaliza, [[no botes]]",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu archivo está en cajas o en la nube?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 28 de la Ley 962 de 2005 dice que los libros y papeles del comerciante deben conservarse por diez años, contados desde la fecha del último asiento, documento o comprobante. Se pueden guardar en papel o en cualquier medio técnico, magnético o electrónico que garantice su reproducción exacta (Función Pública).\n\nSegún Auren, citando a la Superintendencia de Sociedades, el medio electrónico debe permitir consultar la información después y conservar su formato, origen, destino y fecha; garantizada la reproducción exacta, se pueden destruir los originales en papel. Para efectos tributarios, el artículo 46 de la misma ley dice que los soportes del artículo 632 del Estatuto Tributario se guardan hasta que quede en firme la declaración de renta. Si dudas sobre un documento puntual, revísalo con tu contador.\n\nFuentes: Ley 962 de 2005 (Función Pública), Auren, INCP (dic. 2025).",
+  "hashtags": [
+    "#LibrosContables",
+    "#Contabilidad",
+    "#CierreContable",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 28 Ley 962 de 2005: conservar libros y papeles del comerciante diez años desde el último asiento, documento o comprobante, en papel o medio electrónico con reproducción exacta; art. 46: soportes del art. 632 ET hasta que quede en firme la declaración de renta",
+      "url": "https://funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=17004"
+    },
+    {
+      "afirmacion": "Requisitos del medio electrónico (Supersociedades, Ley 527 de 1999) y posibilidad de destruir el papel garantizada la reproducción exacta",
+      "url": "https://auren.com/co/blog/conservacion-de-libros-y-papeles-del-comerciante-en-medios-magneticos-o-electronicos/"
+    },
+    {
+      "afirmacion": "Diez años desde el último asiento, en papel o medio electrónico (art. 28 Ley 962)",
+      "url": "https://incp.org.co/wp-content/uploads/2026/01/Conservacion-absurda.pdf"
+    }
+  ]
+}

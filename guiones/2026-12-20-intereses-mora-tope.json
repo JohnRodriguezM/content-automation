@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-20-intereses-mora-tope",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Interés de mora: tope [[29,27 %]]",
+    "dato": "Si te pasas, pierdes intereses",
+    "foto": "1.1",
+    "serie": "Cierra el año · 4/7"
+  },
+  "tema": "Cuánto se puede cobrar de interés de mora a un cliente que paga tarde: si no se pactó, es una y media veces el interés bancario corriente (art. 884 del Código de Comercio); en diciembre de 2026 el bancario corriente es 19,51 % y la usura 29,27 % efectivo anual, y quien cobra por encima pierde los intereses",
+  "pregunta_principal": "¿Cuánto interés de mora le puede cobrar un negocio a un cliente que paga tarde?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Le cobras intereses al cliente que te paga tarde?",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "intereses"
+      ],
+      "titulo": "Mora: [[29,27 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En los negocios mercantiles, el tope lo pone el Código de Comercio.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tope"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[serious] Si no pactaste la mora, es una vez y media el interés bancario corriente.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "una vez y media"
+      ],
+      "segun": "según el art. 884",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1,5 veces",
+          "etiqueta": "el interés bancario corriente",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En diciembre, el bancario corriente es 19,51 %. La usura, 29,27 % efectivo anual.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "29,27 %"
+      ],
+      "segun": "según la Superfinanciera",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "19,51 %",
+            "texto": "bancario corriente",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "29,27 %",
+            "texto": "usura: el tope",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Si cobras por encima, el Código dice que pierdes todos los intereses.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pierdes"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Pacta la tasa de mora por escrito. Y revisa el tope cada mes, porque la usura cambia.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La usura [[cambia]] cada mes",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Con un caso puntual, revísalo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "contador"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú cobras mora o prefieres no hacerlo?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 884 del Código de Comercio dice que, en los negocios mercantiles, si no se pactó el interés de mora, este equivale a una y media veces el interés bancario corriente; si se cobra por encima de los límites, el acreedor pierde todos los intereses, sin perjuicio de lo que dice el artículo 72 de la Ley 45 de 1990.\n\nPara diciembre de 2026, la Superintendencia Financiera certificó un interés bancario corriente de 19,51 % efectivo anual para crédito de consumo y ordinario (Resolución 1908 de 2026), y la usura quedó en 29,27 %, 0,93 puntos más que en noviembre, según La República. Las tasas se certifican por períodos, así que el tope cambia. Para un caso puntual, revísalo con tu contador o abogado.\n\nFuentes: Código de Comercio, art. 884 (leyes.co), Superintendencia Financiera, Resolución 1908 de 2026 (Cerlatam), La República (30 nov. 2026).",
+  "hashtags": [
+    "#InteresDeMora",
+    "#TasaDeUsura",
+    "#Cartera",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 884 C. Co.: interés de mora no pactado = una y media veces el bancario corriente; si se excede, se pierden todos los intereses",
+      "url": "https://leyes.co/codigo_de_comercio/884.htm"
+    },
+    {
+      "afirmacion": "Concepto: la mora no puede exceder una y media veces el bancario corriente; sanción del art. 72 de la Ley 45 de 1990",
+      "url": "https://www.superfinanciera.gov.co/publicaciones/15129/intereses-15129/"
+    },
+    {
+      "afirmacion": "Resolución 1908 de 2026: interés bancario corriente de consumo y ordinario 19,51 % E. A. para diciembre de 2026",
+      "url": "https://www.cerlatam.com/normatividad/superintendencia-financiera-de-colombia-resolucion-1908-de-2026-30-de-noviembre-de-2026/"
+    },
+    {
+      "afirmacion": "Usura de diciembre de 2026: 29,27 % E. A., 0,93 puntos más que en noviembre (28,34 %)",
+      "url": "https://www.larepublica.co/finanzas/la-tasa-usura-subio-durante-el-mes-de-mas-consumo-del-ano-y-quedo-en-29-27-4537018"
+    }
+  ]
+}
