@@ -1,0 +1,243 @@
+{
+  "id": "2026-12-21-limpido-jgb-clorox",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Límpido]]?",
+    "dato": "Lo creó una empresa caleña",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Límpido se creó en JGB, la empresa caleña que nació en 1875 como una pequeña farmacia en el barrio San Nicolás (El Tiempo, 2025; hoy vende el Tarrito Rojo y multivitamínicos) y que hacia 1997 se la vendió a Clorox con el compromiso de no volver por un tiempo a los blanqueadores; en 2005 JGB volvió con Yes (Semana); en 2020 Clorox retiró a Blanquita de la imagen de Límpido por ser un estereotipo racial (Forbes); en Colombia Clorox es el producto estrella seguido de Límpido, las dos de la misma empresa (Portafolio, 2022)",
+  "pregunta_principal": "¿Quién es el dueño de Límpido?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Límpido lo creó una empresa caleña de 150 años. Hoy es de otro. ¿Sabes de quién?",
+      "imagenes": [
+        {
+          "busqueda": "pouring liquid detergent",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "white towels stack",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "150 años"
+      ],
+      "titulo": "Nació en [[Cali]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es JGB: nació en 1875 como una botica en Cali.",
+      "imagenes": [
+        {
+          "busqueda": "Cali skyline",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "old pharmacy bottles",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "JGB",
+        "1875"
+      ],
+      "fecha": "1875",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "cali",
+              "etiqueta": "Cali · JGB, desde 1875"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy vende el Tarrito Rojo y multivitamínicos.",
+      "imagenes": [
+        {
+          "busqueda": "toothpaste tube",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "vitamin pills bottle",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Tarrito Rojo"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Tarrito Rojo · 27 % de ventas"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Multivitamínicos · 35 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero hacia 1997 vendió Límpido y prometió no volver al blanqueador.",
+      "imagenes": [
+        {
+          "busqueda": "white plastic bottles",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "contract signature pen",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1997"
+      ],
+      "fecha": "1997",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Vendió Límpido y [[no podía volver]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Semana, volvió en 2005 con otro: Yes.",
+      "imagenes": [
+        {
+          "busqueda": "laundry basket white",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "washing machine drum",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "2005",
+        "Yes"
+      ],
+      "segun": "según Semana",
+      "fecha": "2005",
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Semana",
+          "fecha": "26 may. 2005",
+          "titular": "La batalla por el blanco"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] En 2020, la marca retiró a Blanquita por estereotipo racial.",
+      "imagenes": [
+        {
+          "busqueda": "vintage television",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cleaning products shelf",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Blanquita"
+      ],
+      "fecha": "2020",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2020",
+          "etiqueta": "adiós a Blanquita en Límpido",
+          "icono": "tv"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Su dueña es Clorox: la del blanqueador de al lado.",
+      "imagenes": [
+        {
+          "busqueda": "supermarket aisle cart",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "bleach bottles shelf",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Clorox"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Límpido y Clorox: [[una sola dueña]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué producto de aseo te parece más caro en el mercado?",
+      "imagenes": [
+        {
+          "busqueda": "shopping cart groceries",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Límpido? El blanqueador se creó en JGB y JGB se lo vendió a Clorox, según Semana (2005); con esa venta, JGB no podía volver a los blanqueadores por un tiempo, y regresó en 2005 con la marca Yes. Un artículo de la Universidad Externado de 2020 ubica esa venta hace 23 años, hacia 1997.\n\nJGB nació en 1875 como una pequeña farmacia del barrio San Nicolás, en Cali, y hoy vende multivitamínicos (35 % de sus ventas), botiquines y la línea Tarrito Rojo (27 %), según El Tiempo. En 2020, Clorox anunció que retiraba a Blanquita de la imagen de Límpido por ser un estereotipo racial (Forbes).\n\nEl giro: en Colombia, el Clorox sigue siendo el producto estrella de la compañía, seguido de Límpido, según Portafolio. Las dos marcas son de la misma empresa.\n\nFuentes: Semana (26 may. 2005), El Tiempo (29 ago. 2025), Forbes Colombia (19 jun. 2020), Portafolio (6 mar. 2022), Conexión Externado (2020).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Limpido",
+    "#Clorox",
+    "#Aseo",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Límpido fue creada en JGB y vendida a Clorox hace ocho años (art. de 2005); por esa venta JGB no podía volver al negocio de blanqueadores por un tiempo; JGB lanzó Yes en 2005; Límpido con 16-20 % del mercado (26 may. 2005)",
+      "url": "https://www.semana.com/la-batalla-blanco/27617/"
+    },
+    {
+      "afirmacion": "JGB empezó en 1875 como una pequeña farmacia en el barrio San Nicolás de Cali; 150 años; Tarrito Rojo 27 % de ventas, multivitamínicos 35 % (29 ago. 2025)",
+      "url": "https://www.eltiempo.com/colombia/cali/150-anos-de-la-reconocida-empresa-calena-del-tarrito-rojo-en-el-pais-jgb-celebra-con-aumento-de-ventas-utilidades-crecieron-en-un-3485901"
+    },
+    {
+      "afirmacion": "Clorox retirará la imagen de Blanquita de Límpido por ser un estereotipo racial; 'nuestra confiada marca de Límpido' (19 jun. 2020)",
+      "url": "https://forbes.co/negocios/blanquita-dejara-de-ser-la-imagen-de-limpido-por-ser-un-estereotipo-racial"
+    },
+    {
+      "afirmacion": "En Colombia el Clorox sigue siendo el producto estrella de la compañía, seguido de Límpido (6 mar. 2022)",
+      "url": "https://www.portafolio.co/negocios/empresas/clorox-duplicar-ventas-en-linea-de-toallitas-desinfectantes-562560"
+    },
+    {
+      "afirmacion": "JGB vendió Límpido a Clorox hace 23 años (texto de 2020, hacia 1997)",
+      "url": "https://conexion.uexternado.edu.co/blanquita-la-cara-negra-de-limpido/"
+    }
+  ],
+  "respuesta": [
+    "Clorox"
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": "2026-12-21-ath-cajeros-de-cuatro-bancos",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de los cajeros [[ATH]]?",
+    "dato": "Casi 3.000 cajeros en Colombia",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Retirar en un cajero de otra red cuesta entre $2.500 (Dale!) y $9.600 (CFA) por retiro, según las tarifas certificadas ante la Superfinanciera (La República, 3 dic. 2026; Bancolombia $8.294); la red ATH (A Toda Hora) opera casi 3.000 cajeros y más de 86.000 corresponsales, lleva más de tres décadas al servicio de varios bancos y en octubre de 2024 pasó a llamarse Aval Valor Compartido (AVC): es del Grupo Aval y la comparten Banco de Bogotá, Occidente, Popular y AV Villas (AV Villas cobra $9.450 por retirar en cajero ajeno)",
+  "pregunta_principal": "¿Quién es el dueño de los cajeros ATH?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Retirar en un cajero de otro banco: hasta 9.600 pesos. ¿Sabes de quién es la red ATH?",
+      "imagenes": [
+        {
+          "busqueda": "atm machine cash",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "atm keypad closeup",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "9.600 pesos"
+      ],
+      "titulo": "Retiro ajeno: [[$9.600]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según La República, va de 2.500 a 9.600 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "receipt paper roll",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "2.500",
+        "9.600"
+      ],
+      "segun": "según La República",
+      "fecha": "DIC. 2026",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Retiro en cajero de otra red",
+          "items": [
+            {
+              "texto": "Dale!",
+              "valor": 2500,
+              "etiqueta": "$2.500"
+            },
+            {
+              "texto": "Davivienda",
+              "valor": 8000,
+              "etiqueta": "$8.000"
+            },
+            {
+              "texto": "Bancolombia",
+              "valor": 8294,
+              "etiqueta": "$8.294"
+            },
+            {
+              "texto": "CFA",
+              "valor": 9600,
+              "etiqueta": "$9.600"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Bancolombia cobra 8.294 por retiro.",
+      "imagenes": [
+        {
+          "busqueda": "hands debit card",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "empty wallet",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "8.294"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$8.294",
+          "etiqueta": "por cada retiro en cajero ajeno",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La red ATH tiene casi 3.000 cajeros y más de 86.000 corresponsales.",
+      "imagenes": [
+        {
+          "busqueda": "atm screen",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "small shop counter",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "3.000",
+        "86.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~3.000",
+          "etiqueta": "cajeros de la red ATH",
+          "icono": "dinero"
+        },
+        {
+          "tipo": "dato",
+          "valor": "+86.000",
+          "etiqueta": "corresponsales",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Lleva más de tres décadas al servicio de varios bancos.",
+      "imagenes": [
+        {
+          "busqueda": "server room",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "network cables",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "tres décadas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Más de 30 años"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Varios bancos, una sola red"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2024 cambió de nombre: ahora es AVC.",
+      "imagenes": [
+        {
+          "busqueda": "blank signboard",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "paint roller wall",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": [
+        "AVC"
+      ],
+      "fecha": "OCT. 2024",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "ATH",
+            "texto": "A Toda Hora · hasta 2024",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "AVC",
+            "texto": "el nombre nuevo",
+            "icono": "pregunta"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Aval Valor Compartido: es del Grupo Aval, de Bogotá, Occidente, Popular y AV Villas.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de occidente",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Banco Popular-Medellin",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Banco av villas sede cc Rosetta Btá",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Grupo Aval"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "La República",
+          "fecha": "9 oct. 2024",
+          "titular": "Los cajeros A Toda Hora, ATH, de Grupo Aval ahora serán Aval Valor Compartido, AVC",
+          "resaltar": "de Grupo Aval"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Pagas la comisión o caminas hasta tu cajero?",
+      "imagenes": [
+        {
+          "busqueda": "atm machine cash",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de los cajeros ATH? Retirar en un cajero de otra red cuesta desde $2.500 (Dale!) hasta $9.600 (CFA) por retiro, según las tarifas certificadas ante la Superintendencia Financiera que publicó La República; en Bancolombia, $8.294, y en Davivienda, $8.000.\n\nLa red A Toda Hora (ATH) opera casi 3.000 cajeros y más de 86.000 corresponsales y por más de tres décadas manejó las plataformas tecnológicas y operaciones compartidas de las entidades del grupo, según Forbes y La República. En octubre de 2024 pasó a llamarse Aval Valor Compartido (AVC).\n\nEs del Grupo Aval: la comparten Banco de Bogotá, Banco de Occidente, Banco Popular y Banco AV Villas (El Colombiano, vía Pulzo). Y AV Villas cobra $9.450 por retirar en un cajero de otra red (La República).\n\nFuentes: La República (3 dic. 2026, 9 oct. 2024), Forbes Colombia (10 oct. 2024), Portafolio (9 oct. 2024), Blu Radio (13 oct. 2024), El Colombiano (10 oct. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#ATH",
+    "#GrupoAval",
+    "#Cajeros",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cobro por retiro en cajero de otra red (tarifas certificadas por la Superfinanciera): de $2.500 (Dale!) a $9.600 (CFA); Bancolombia $8.294, Davivienda $8.000, AV Villas $9.450; las entidades del Grupo Aval comparten la red ATH (3 dic. 2026)",
+      "url": "https://www.larepublica.co/finanzas/cuanto-le-cobra-su-banco-por-retirar-efectivo-en-un-cajero-de-otra-entidad-financiera-4539360"
+    },
+    {
+      "afirmacion": "Los cajeros ATH de Grupo Aval ahora serán Aval Valor Compartido (AVC); por más de tres décadas gestionó plataformas y operaciones compartidas; red de más de 86 mil corresponsales y casi 3.000 cajeros (9 oct. 2024)",
+      "url": "https://www.larepublica.co/finanzas/grupo-aval-anuncio-el-lanzamiento-de-avc-entidad-que-llega-como-reemplazo-de-ath-3972821"
+    },
+    {
+      "afirmacion": "Aval Valor Compartido, la nueva marca de la red de cajeros ATH del Grupo Aval; casi 3.000 cajeros y más de 86.000 corresponsales (10 oct. 2024)",
+      "url": "https://forbes.co/2024/10/10/economia-y-finanzas/aval-valor-compartido-la-nueva-marca-de-la-red-de-cajeros-a-toda-hora-ath-del-grupo-aval"
+    },
+    {
+      "afirmacion": "Cambian cajeros ATH y avisan a clientes de Banco de Bogotá, Popular, AV Villas y Occidente (El Colombiano vía Pulzo, 10 oct. 2024)",
+      "url": "https://www.pulzo.com/economia/cajeros-ath-cambian-banco-bogota-banco-popular-banco-av-villas-mas-PP4003394A"
+    },
+    {
+      "afirmacion": "AVC será la nueva etapa de A Toda Hora (ATH); más de 86.000 corresponsales y casi 3.000 cajeros (9 oct. 2024)",
+      "url": "https://www.portafolio.co/negocios/empresas/grupo-aval-anuncia-cambios-en-su-red-ath-615152"
+    },
+    {
+      "afirmacion": "Después de más de tres décadas, ATH da paso a Aval Valor Compartido (AVC) (13 oct. 2024)",
+      "url": "https://www.bluradio.com/economia/finanzas-personales/adios-a-cajeros-ath-si-quiere-retirar-en-bancos-del-grupo-aval-debera-buscar-este-nombre-so35"
+    },
+    {
+      "afirmacion": "ATH es propiedad de Grupo Aval; bancos miembros: Banco de Bogotá, Banco de Occidente, Banco Popular y Banco AV Villas",
+      "url": "https://en.wikipedia.org/wiki/A_Toda_Hora"
+    }
+  ],
+  "respuesta": [
+    "Grupo Aval"
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "2026-12-21-dia-6-alpina-500-botellas",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué marca empezó con [[500 botellas]]?",
+    "dato": "Nació en 1945",
+    "foto": "2.1",
+    "serie": "Día 6"
+  },
+  "dia": {
+    "n": 6,
+    "marca": "Alpina"
+  },
+  "tema": "Día 6 de la serie 'hasta que una marca colombiana me dé una entrevista': Alpina empezó en 1945 en Sopó recogiendo unas 500 botellas de leche al día; sus fundadores, Walter Goggel y Max Bazinger, eran suizos que huían de la Segunda Guerra y sabían hacer quesos; trajeron emmental, gruyère y parmesano; luego vinieron el arequipe y la leche UHT; hoy opera en Ecuador y Estados Unidos",
+  "pregunta_principal": "¿Conoces a alguien en Alpina? Etiquétalo: quiero conocer su historia.",
+  "respuesta": [
+    "Alpina"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Empezó con 500 botellas de leche al día. ¿Sabes qué marca colombiana es?",
+      "imagenes": [
+        {
+          "busqueda": "milk pouring glass",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "glass milk bottles",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "500 botellas"
+      ],
+      "titulo": "[[500]] botellas al día"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fue en 1945, en Sopó, un valle que les recordaba a Suiza.",
+      "imagenes": [
+        {
+          "busqueda": "Sopó Cundinamarca",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "green valley cows grazing",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1945",
+        "Suiza"
+      ],
+      "fecha": "1945",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "sopo",
+              "etiqueta": "Sopó · 1945"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[thoughtful] Sus fundadores eran dos suizos que sabían hacer queso.",
+      "imagenes": [
+        {
+          "busqueda": "swiss alps village",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cheese dairy farm",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "dos suizos"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Walter Goggel"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Max Bazinger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Trajeron quesos que casi nadie conocía aquí: emmental, gruyère y parmesano.",
+      "imagenes": [
+        {
+          "busqueda": "aged cheese wheels",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "parmesan cheese block",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "emmental",
+        "parmesano"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Quesos que Colombia [[no conocía]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Después vinieron el arequipe y la leche larga vida.",
+      "imagenes": [
+        {
+          "busqueda": "caramel sauce jar",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "milk cartons shelf",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "arequipe"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "bombilla",
+              "texto": "Arequipe"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Leche larga vida (UHT)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy vende en Ecuador y Estados Unidos.",
+      "imagenes": [
+        {
+          "busqueda": "refrigerated truck highway",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "dairy factory tanks",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Ecuador",
+        "Estados Unidos"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "ruta": true,
+          "puntos": [
+            {
+              "lugar": "sopo",
+              "etiqueta": "Sopó · origen"
+            },
+            {
+              "lugar": "quito",
+              "etiqueta": "Ecuador"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Alpina. Lo que empezó con 500 botellas hoy cruza fronteras.",
+      "imagenes": [
+        {
+          "busqueda": "Alpina Sopó",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "yogurt cup spoon",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Alpina"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "500",
+            "texto": "botellas al día · 1945",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "3 países",
+            "texto": "Colombia, Ecuador y EE. UU.",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a alguien en Alpina? Etiquétalo: quiero conocer su historia.",
+      "imagenes": [
+        {
+          "busqueda": "milk splash slow motion",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Alpina empezó en 1945 en Sopó, Cundinamarca, recogiendo unas 500 botellas de leche al día, según Las2orillas y Wikipedia. Sus fundadores, los suizos Max Bazinger y Walter Goggel, llegaron huyendo de la Segunda Guerra Mundial y escogieron ese valle porque se parecía a las montañas de Suiza, según Portafolio y la propia empresa.\n\nTrajeron a Colombia quesos madurados como el emmental, el gruyère y el parmesano. En las décadas siguientes vinieron el arequipe, la leche UHT (larga vida), Bon Yurt y Alpinito, según Alpina y Las2orillas. Hoy opera en Ecuador y en Estados Unidos, donde en 2021 compró el 70 % de Clover Sonoma (Wikipedia, Portafolio).\n\nFuentes: Alpina, \"Nuestra historia\" (alpina.com), Portafolio (29 oct. 2017), Las2orillas (16 abr. 2023), Wikipedia.",
+  "hashtags": [
+    "#Alpina",
+    "#MarcasColombianas",
+    "#Sopo",
+    "#HistoriasDeMarcas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Alpina nació en 1945; los suizos Max Bänziger y Walter Güggel llegaron a Sopó huyendo de la Segunda Guerra Mundial a hacer quesos y mantequilla; primeros quesos madurados (emmental, gruyère, parmesano); primer arequipe industrial; tecnología UHT; Venezuela y Ecuador; opera en EE. UU. desde 2011",
+      "url": "https://alpina.com/our-history"
+    },
+    {
+      "afirmacion": "Alpina fue fundada en 1945 por suizos que escogieron Sopó porque se parece a las montañas de Suiza; conocimiento en quesos maduros; opera en Colombia, Ecuador y Venezuela",
+      "url": "https://www.portafolio.co/negocios/alpina-icono-de-gran-tradicion-511118"
+    },
+    {
+      "afirmacion": "Max Bazinger y Walter Goggel empezaron en Sopó en 1945 recogiendo unas 500 botellas de leche al día; emmental, gruyère y parmesano; arequipe, leche UHT, Bonyurt y Alpinito en los 70 y 80; exportaciones a Ecuador y EE. UU.; Grupo Alpina tiene el 94,9 % de las acciones",
+      "url": "https://www.las2orillas.co/alpina-un-pequeno-negocio-de-dos-suizos-en-sopo-convertido-en-gran-multinacional/"
+    },
+    {
+      "afirmacion": "Fundadores Walter Goggel y Max Bazinger, 1945; 500 botellas de leche; operaciones en Colombia, Ecuador y Venezuela y EE. UU.; en diciembre de 2021 compró el 70 % de Clover Sonoma",
+      "url": "https://en.wikipedia.org/wiki/Alpina_Productos_Alimenticios"
+    },
+    {
+      "afirmacion": "La mayor parte de las acciones de Alpina están en el holding Grupo Alpina (94,9 %); el resto, familiares de los fundadores y otros inversionistas",
+      "url": "https://www.pulzo.com/economia/quien-es-dueno-alpina-negocio-leche-colombia-con-alianzas-que-tiene-PP4084066"
+    }
+  ]
+}

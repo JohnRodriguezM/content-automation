@@ -1,0 +1,273 @@
+{
+  "id": "2026-12-21-volt-aje",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Volt]]?",
+    "dato": "El energizante del Real Madrid",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Volt, el energizante que se vende en las tiendas de Colombia, es desde febrero de 2024 la bebida energética oficial del Real Madrid en 15 países (Colombia entre ellos); su dueño dice que es el número 3 del mundo y quiere el 1 (Forbes Perú). Es del Grupo AJE, peruano, nacido en 1988 en el patio de una casa en Huamanga (Ayacucho) por la familia Añaños, el mismo de Big Cola: llegó a Colombia en junio de 2007, montó plantas en Funza y Malambo y hoy emplea a más de 3.000 personas en el país",
+  "pregunta_principal": "¿Quién es el dueño de Volt?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ese Volt es el energizante oficial del Real Madrid. ¿Adivinas de dónde es?",
+      "imagenes": [
+        {
+          "busqueda": "ice cubes splash",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Estadio Santiago Bernabeu - vista exterior.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Real Madrid"
+      ],
+      "titulo": "Energizante del [[Real Madrid]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Desde 2024, en 15 países, Colombia incluida.",
+      "imagenes": [
+        {
+          "busqueda": "soccer ball grass",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "stadium floodlights night",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "15 países",
+        "Colombia"
+      ],
+      "fecha": "FEB. 2024",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "15",
+          "etiqueta": "países donde es el energizante oficial del Madrid",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Según Forbes, su dueño la ve como número 3 del mundo.",
+      "imagenes": [
+        {
+          "busqueda": "lightning bolt sky",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "gold trophy",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "número 3"
+      ],
+      "segun": "según Forbes",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "N.º 3",
+            "texto": "hoy, según su dueño",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "N.º 1",
+            "texto": "la meta",
+            "icono": "bombilla"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En Colombia, su dueña montó plantas en Funza y Malambo.",
+      "imagenes": [
+        {
+          "busqueda": "bottles conveyor belt",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "Iglesia Santa María Magdalena -2.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Funza",
+        "Malambo"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Funza · Sabana de Bogotá"
+            },
+            {
+              "lugar": "malambo",
+              "etiqueta": "Malambo · Atlántico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Portafolio, aquí emplea a más de 3.000 personas.",
+      "imagenes": [
+        {
+          "busqueda": "beverage warehouse pallets",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "delivery truck highway",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "3.000"
+      ],
+      "segun": "según Portafolio",
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+3.000",
+          "etiqueta": "empleos directos e indirectos en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero su dueña no es española. Nació en 1988, en el patio de una casa.",
+      "imagenes": [
+        {
+          "busqueda": "old house courtyard",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "Catedral de Huamanga - Ayacucho.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1988",
+        "patio"
+      ],
+      "fecha": "1988",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Empezó en [[un patio]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] En Ayacucho, Perú: es el Grupo AJE, los mismos de Big Cola.",
+      "imagenes": [
+        {
+          "busqueda": "Big-Cola-3L.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Campanario de la Catedral de Ayacucho.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Perú",
+        "AJE",
+        "Big Cola"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lima",
+          "etiqueta": "Grupo AJE · Perú"
+        },
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Grupo AJE · familia Añaños"
+            },
+            {
+              "icono": "dinero",
+              "texto": "También Big Cola y Cielo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú eres de Volt o de Vive 100?",
+      "imagenes": [
+        {
+          "busqueda": "ice cubes splash",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Volt? Desde febrero de 2024, Volt es la bebida energética oficial del Real Madrid en 15 países de Latinoamérica y África, Colombia entre ellos, según Forbes Perú. Ahí mismo, Augusto Bauer, vicepresidente ejecutivo del grupo dueño, dijo que esperan llevar a Volt de número 3 del mundo entre los energizantes al número 1.\n\nVolt es del Grupo AJE, peruano. Según Exitosa, la familia Añaños lo arrancó en 1988 en Huamanga (Ayacucho), con sus primeras máquinas en el patio de su casa; hoy está en más de 20 países. Es el mismo grupo de Big Cola: llegó a Colombia en junio de 2007 y tenía plantas en Funza y Malambo, según La República. Según Portafolio, en Colombia vende Big Cola, Agua Cielo, Volt, Cifrut, Sporade y DiLyte, y emplea a más de 3.000 personas directa e indirectamente.\n\nFuentes: Forbes Perú (8 feb. 2024), Exitosa (23 jun. 2023), El Financiero (19 abr. 2026), La República (14 may. y 27 nov. 2014), Portafolio (23 jul. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Volt",
+    "#Energizantes",
+    "#GrupoAJE",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Volt es desde el 8 de febrero de 2024 la bebida energética oficial del Real Madrid en países de Latinoamérica y África: Perú, México, Ecuador, Bolivia, Colombia, Venezuela, Guatemala, Honduras, Nicaragua, El Salvador, Panamá, Costa Rica, Egipto, Camerún y Nigeria (15); Augusto Bauer (vicepresidente ejecutivo de Grupo AJE) espera que Volt pase de número 3 del mundo a número 1",
+      "url": "https://forbes.pe/negocios/2024-02-08/grupo-aje-es-el-nuevo-patrocinador-regional-del-real-madrid"
+    },
+    {
+      "afirmacion": "Grupo AJE nació en 1988 en Huamanga (Ayacucho), con las primeras máquinas en el patio de la casa de la familia; presencia en más de 20 países; Volt entre sus marcas",
+      "url": "https://www.exitosanoticias.pe/actualidad/grupo-aje-cumple-35-anos-operaciones-mas-20-paises-n102014"
+    },
+    {
+      "afirmacion": "La historia de Big Cola empieza en Ayacucho a finales de los 80 con la familia Añaños; el grupo llegó a Colombia y hoy opera en más de 20 países",
+      "url": "https://www.elfinanciero.com.mx/food-and-drink/2026/04/19/historia-del-refresco-big-cola-de-peru-que-compite-con-coca-cola-y-pepsi/"
+    },
+    {
+      "afirmacion": "AJE entró a Colombia en junio de 2007 con Big Cola; en su portafolio en Colombia está Volt, bebida energizante",
+      "url": "https://www.larepublica.co/empresas/aje-busca-democratizacion-del-consumo-de-bebidas-con-marcas-como-big-cola-2121816"
+    },
+    {
+      "afirmacion": "AJE tiene dos plantas en Colombia, en Malambo y Funza",
+      "url": "https://www.larepublica.co/empresas/aje-amplio-la-distribucion-de-la-gaseosa-big-cola-pina-que-fabrica-en-funza-2196706"
+    },
+    {
+      "afirmacion": "AJE (peruana) vende en Colombia Big Cola, Agua Cielo, Volt, Cifrut, Sporade y DiLyte, y emplea a más de 3.000 personas directa e indirectamente",
+      "url": "https://www.portafolio.co/negocios/empresas/este-es-el-plan-de-los-duenos-de-big-cola-para-crece-en-colombia-635991"
+    }
+  ],
+  "respuesta": [
+    "AJE",
+    "Perú",
+    "Big Cola"
+  ]
+}

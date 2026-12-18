@@ -1,0 +1,272 @@
+{
+  "id": "2026-12-21-aguila-646-millones",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Águila]]?",
+    "dato": "La marca vale US$646 millones",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "La marca Águila vale 646 millones de dólares según Brand Finance (Portafolio, mar. 2024) y es la única colombiana en su ranking de cervezas más valiosas (puesto 37, El País); la familia Santo Domingo compró la cervecería de Barranquilla en 1935 (El Espectador); en 1966 la Cervecería Águila cambió acciones con Bavaria (fundada en 1889); Bavaria tiene más del 90 % del mercado y facturó $9,3 billones en 2025 (Portafolio, oct. 2026); SABMiller compró Bavaria en 2005 por US$7.800 millones (La República) y desde 2016 es de AB InBev, la cervecera belga más grande del mundo (Portafolio)",
+  "pregunta_principal": "¿Quién es el dueño de Águila?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Solo la marca Águila fue valorada en 646 millones de dólares. ¿Sabes de quién es?",
+      "imagenes": [
+        {
+          "busqueda": "beer pouring glass",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Cerveza el aguila 2019",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "646 millones"
+      ],
+      "titulo": "[[US$646 millones]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Portafolio, es la única colombiana del ranking.",
+      "imagenes": [
+        {
+          "busqueda": "gold trophy cup",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "beer bottle caps",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "única colombiana"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Portafolio",
+          "fecha": "13 mar. 2024",
+          "titular": "Águila, única marca colombiana en lista de cervezas más valiosas de Brand Finance",
+          "resaltar": "única marca colombiana"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[thoughtful] En 1935 la compró la familia Santo Domingo, en Barranquilla.",
+      "imagenes": [
+        {
+          "busqueda": "Port of Barranquilla",
+          "modo": "relleno",
+          "filtro": "sepia"
+        },
+        {
+          "busqueda": "Puerto Mocho, Barranquilla",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1935",
+        "Santo Domingo"
+      ],
+      "fecha": "1935",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla · Águila"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 1966 cambió acciones con Bavaria, fundada en 1889.",
+      "imagenes": [
+        {
+          "busqueda": "Bavaria brewery Bogotá",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "vintage beer bottles",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1966",
+        "Bavaria"
+      ],
+      "fecha": "1966",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Cervecería Águila · Barranquilla"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Cambio de acciones con Bavaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Hoy Bavaria tiene más del 90 % del mercado cervecero.",
+      "imagenes": [
+        {
+          "busqueda": "brewery steel tanks",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "beer crates stacked",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "90 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+90 %",
+          "etiqueta": "del mercado cervecero de Colombia",
+          "progreso": 0.9
+        },
+        {
+          "tipo": "dato",
+          "valor": "$9,3 bn",
+          "etiqueta": "ingresos de Bavaria en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero en 2005 la vendieron por 7.800 millones de dólares.",
+      "imagenes": [
+        {
+          "busqueda": "money counting machine",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "SABMiller beers",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2005",
+        "7.800 millones"
+      ],
+      "fecha": "2005",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$7.800M",
+          "etiqueta": "pagó SABMiller por Bavaria",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Desde 2016 es de AB InBev, la cervecera belga más grande del mundo.",
+      "imagenes": [
+        {
+          "busqueda": "belgium flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "bottling line factory",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "AB InBev",
+        "belga"
+      ],
+      "fecha": "2016",
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lovaina",
+          "etiqueta": "AB InBev · Bélgica"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "Águila → Bavaria → [[AB InBev]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 6 del reto.",
+      "imagenes": [
+        {
+          "busqueda": "beer pouring glass",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Águila? Solo la marca fue valorada en 646 millones de dólares en el informe de 2023 de Brand Finance que publicó Portafolio: es la única marca colombiana en su lista de las cervezas más valiosas del mundo. El País (Cali) la ubicó en el puesto 37 de ese ranking.\n\nLa historia arranca en Barranquilla: según El Espectador, la familia Santo Domingo adquirió la cervecería en 1935, y en 1966 la Cervecería Águila cambió acciones con Bavaria, fundada en 1889 (La República). Hoy Bavaria tiene más del 90 % del mercado cervecero colombiano y reportó ingresos operacionales de $9,3 billones en 2025, según Portafolio.\n\nEl giro: en 2005 SABMiller compró Bavaria por US$7.800 millones (La República), y en 2016 SABMiller se fusionó con AB InBev, la empresa belga que pasó a ser la cervecera más grande del mundo, con presencia en Colombia a través de Bavaria (Portafolio).\n\nFuentes: Portafolio (13 mar. 2024, 11 oct. 2016, 11 oct. 2026), El País (4 may. 2024), Blu Radio (13 mar. 2024), El Espectador (30 mar. 2023), La República (26 sep. 2015).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Aguila",
+    "#Cerveza",
+    "#Bavaria",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Águila, marca del portafolio de Bavaria, tiene una valoración de 646 millones de dólares (Brand Finance); única marca colombiana en la lista de cervezas más valiosas (13 mar. 2024)",
+      "url": "https://www.portafolio.co/negocios/empresas/cerveza-aguila-marca-de-cerveza-mas-valiosa-de-colombia-600430"
+    },
+    {
+      "afirmacion": "Águila, la cerveza colombiana más valiosa, 646 millones de dólares según Brand Finance; única representante colombiana en el ranking global (13 mar. 2024)",
+      "url": "https://www.bluradio.com/economia/aguila-cerveza-mas-valiosa-colombia-646-millones-de-dolares-rs15"
+    },
+    {
+      "afirmacion": "Águila en el puesto 37 del ranking de Brand Finance, con 646 millones de dólares (4 may. 2024)",
+      "url": "https://www.elpais.com.co/economia/estas-son-las-mejores-cervezas-del-mundo-y-una-marca-colombiana-se-metio-en-el-top-50-0300.html"
+    },
+    {
+      "afirmacion": "La familia Santo Domingo adquirió la empresa en 1935, según el biógrafo Heriberto Fiorillo (30 mar. 2023)",
+      "url": "https://www.elespectador.com/el-magazin-cultural/alvaro-cepeda-samudio-y-el-mito-de-la-creacion-de-aguila-sin-igual-y-siempre-igual/"
+    },
+    {
+      "afirmacion": "Bavaria fundada en 1889; en 1966 intercambió acciones con la Cervecería Águila de Barranquilla, de la familia Santo Domingo; SABMiller la adquirió en 2005 por US$7.800 millones (26 sep. 2015)",
+      "url": "https://www.larepublica.co/empresas/compra-de-ab-inbev-por-sabmiller-aumentaria-valor-comercial-de-bavaria-2305176"
+    },
+    {
+      "afirmacion": "Bavaria tiene una participación superior al 90 % del mercado cervecero; ingresos operacionales de $9,3 billones en 2025 (11 oct. 2026)",
+      "url": "https://www.portafolio.co/negocios/empresas/bavaria-supera-el-90-del-mercado-cervecero-colombiano-y-central-cervecera-busca-ganar-espacio-504278"
+    },
+    {
+      "afirmacion": "AB InBev y SABMiller serán una sola compañía; AB InBev, la empresa belga, se convierte en la cervecería más grande del mundo, con presencia en Colombia a través de Bavaria (11 oct. 2016)",
+      "url": "https://www.portafolio.co/negocios/sabmiller-y-ab-inbev-se-fusionan-en-colombia-500941"
+    }
+  ],
+  "respuesta": [
+    "AB InBev",
+    "belga"
+  ],
+  "promesa": "Día 6"
+}
