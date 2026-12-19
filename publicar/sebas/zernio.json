@@ -254,9 +254,10 @@
         "postId": "6b2682e7f8cef5c52060a387",
         "franja": "carrusel 12:00",
         "cuando": "2026-12-19T12:00",
-        "estado": "scheduled",
+        "estado": "failed",
         "url": "",
-        "en": "2026-12-19T13:12:50.178Z"
+        "en": "2026-12-19T13:12:50.178Z",
+        "error": "TikTok is currently rejecting public photo posts (a TikTok-side issue we have reported). Video posts and photo posts with Followers, Friends or Only-me visibility work. Retry later or change visibility."
       },
       "2026-12-19-temporada-prestaciones-proporcionales": {
         "postId": "6b26830fef7686163bac9a43",
@@ -270,17 +271,25 @@
         "postId": "6b26a80c0e12d00cee3b5f4d",
         "franja": "12:30",
         "cuando": "2026-12-19T12:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@sebastianbarrero_1/video/7721068999622118676",
         "en": "2026-12-19T15:51:30.688Z"
       },
       "2026-12-19-arl-un-dia-antes": {
         "postId": "6b26aaa3476ae7d0f39a6556",
         "franja": "13:30",
         "cuando": "2026-12-19T13:30",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@sebastianbarrero_1/video/7721084584238140680",
+        "en": "2026-12-19T16:02:25.827Z"
+      },
+      "2026-12-19-horas-extra-tope-12": {
+        "postId": "6b26df5c3fb7989a7b57e483",
+        "franja": "16:30",
+        "cuando": "2026-12-19T16:30",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-19T16:02:25.827Z"
+        "en": "2026-12-19T19:47:24.910Z"
       }
     },
     "youtube": {
@@ -504,17 +513,25 @@
         "postId": "6b26a80e96b9833e2c3f4b00",
         "franja": "12:30",
         "cuando": "2026-12-19T12:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=_7xJBG0WqIg",
         "en": "2026-12-19T15:51:30.688Z"
       },
       "2026-12-19-arl-un-dia-antes": {
         "postId": "6b26aaa45b4be6b7d9b2c04e",
         "franja": "13:30",
         "cuando": "2026-12-19T13:30",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=ATEKGNOHkNI",
+        "en": "2026-12-19T16:02:25.827Z"
+      },
+      "2026-12-19-horas-extra-tope-12": {
+        "postId": "6b26df5d3fb7989a7b57e48b",
+        "franja": "16:30",
+        "cuando": "2026-12-19T16:30",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-19T16:02:25.827Z"
+        "en": "2026-12-19T19:47:24.910Z"
       }
     }
   },
