@@ -1151,25 +1151,54 @@
         "postId": "6b26df63d0a09e816200258b",
         "franja": "13:30",
         "cuando": "ahora",
-        "estado": "publishing",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7721104172283628821",
         "en": "2026-12-19T19:47:26.992Z"
       },
       "2026-12-19-copetran-cooperativa": {
         "postId": "6b26df74d0a09e81620025c4",
         "franja": "15:30",
         "cuando": "2026-12-19T15:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7721115260802862356",
         "en": "2026-12-19T19:47:26.992Z"
       },
       "2026-12-19-avon-natura": {
         "postId": "6b26dfa33fb7989a7b57e5aa",
         "franja": "16:30",
         "cuando": "2026-12-19T16:30",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7721130690091306261",
+        "en": "2026-12-19T19:47:26.992Z"
+      },
+      "carrusel:2026-12-19-margarita-contra-yupi": {
+        "postId": "6b270c497a5408082daeb9e9",
+        "franja": "carrusel 20:45",
+        "cuando": "2026-12-19T20:45",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-19T19:47:26.992Z"
+        "en": "2026-12-19T22:58:18.095Z"
+      },
+      "2026-12-19-juan-valdez-contra-starbucks-parte-2": {
+        "estado": "omitido",
+        "motivo": "la franja 14:30 pasó hace más de 3 h",
+        "en": "2026-12-19T22:58:18.095Z"
+      },
+      "2026-12-19-margarita-contra-yupi": {
+        "postId": "6b270c657a5408082daeba2e",
+        "franja": "19:30",
+        "cuando": "2026-12-19T19:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-19T22:58:18.095Z"
+      },
+      "2026-12-19-gato-negro-san-pedro": {
+        "postId": "6b270c73123eddd2d46bacd0",
+        "franja": "20:15",
+        "cuando": "2026-12-19T20:15",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-19T22:58:18.095Z"
       }
     },
     "youtube": {
@@ -2293,17 +2322,46 @@
         "postId": "6b26df76ab033d88b3507f79",
         "franja": "15:30",
         "cuando": "2026-12-19T15:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=OyqjJGZ4mD8",
         "en": "2026-12-19T19:47:26.992Z"
       },
       "2026-12-19-avon-natura": {
         "postId": "6b26dfa53fb7989a7b57e5b6",
         "franja": "16:30",
         "cuando": "2026-12-19T16:30",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=LbK3VukxruE",
+        "en": "2026-12-19T19:47:26.992Z"
+      },
+      "2026-12-03-tigo-epm-millicom": {
+        "postId": "6b270c25434011b182ce5896",
+        "franja": "archivo 2026-12-19",
+        "cuando": "2026-12-19T21:30",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-19T19:47:26.992Z"
+        "en": "2026-12-19T22:58:18.095Z"
+      },
+      "2026-12-19-juan-valdez-contra-starbucks-parte-2": {
+        "estado": "omitido",
+        "motivo": "la franja 14:30 pasó hace más de 3 h",
+        "en": "2026-12-19T22:58:18.095Z"
+      },
+      "2026-12-19-margarita-contra-yupi": {
+        "postId": "6b270c667a5408082daeba35",
+        "franja": "19:30",
+        "cuando": "2026-12-19T19:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-19T22:58:18.095Z"
+      },
+      "2026-12-19-gato-negro-san-pedro": {
+        "postId": "6b270c74123eddd2d46bacde",
+        "franja": "20:15",
+        "cuando": "2026-12-19T20:15",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-19T22:58:18.095Z"
       }
     }
   },
