@@ -1118,9 +1118,10 @@
         "postId": "6b2682e2cfd9935b6b8c016a",
         "franja": "carrusel 12:00",
         "cuando": "2026-12-19T12:00",
-        "estado": "scheduled",
+        "estado": "failed",
         "url": "",
-        "en": "2026-12-19T13:12:39.881Z"
+        "en": "2026-12-19T13:12:39.881Z",
+        "error": "TikTok is currently rejecting public photo posts (a TikTok-side issue we have reported). Video posts and photo posts with Followers, Friends or Only-me visibility work. Retry later or change visibility."
       },
       "2026-12-19-dia-4-colombina-bon-bon-bum": {
         "postId": "6b26831fef7686163bac9aa7",
@@ -1134,17 +1135,41 @@
         "postId": "6b26a8107d68d61b307389f4",
         "franja": "11:30",
         "cuando": "2026-12-19T11:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7721053424229387541",
         "en": "2026-12-19T15:51:35.596Z"
       },
       "2026-12-19-servibanca-gilinski": {
         "postId": "6b26a819002b34c189038b05",
         "franja": "12:30",
         "cuando": "2026-12-19T12:30",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7721069070962986260",
+        "en": "2026-12-19T15:51:35.596Z"
+      },
+      "2026-12-19-procinal-cineprox": {
+        "postId": "6b26df63d0a09e816200258b",
+        "franja": "13:30",
+        "cuando": "ahora",
+        "estado": "publishing",
+        "url": "",
+        "en": "2026-12-19T19:47:26.992Z"
+      },
+      "2026-12-19-copetran-cooperativa": {
+        "postId": "6b26df74d0a09e81620025c4",
+        "franja": "15:30",
+        "cuando": "2026-12-19T15:30",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-19T15:51:35.596Z"
+        "en": "2026-12-19T19:47:26.992Z"
+      },
+      "2026-12-19-avon-natura": {
+        "postId": "6b26dfa33fb7989a7b57e5aa",
+        "franja": "16:30",
+        "cuando": "2026-12-19T16:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-19T19:47:26.992Z"
       }
     },
     "youtube": {
@@ -2244,17 +2269,41 @@
         "postId": "6b26a81124f8c0b96f5cc541",
         "franja": "11:30",
         "cuando": "2026-12-19T11:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=52pqIRlm89w",
         "en": "2026-12-19T15:51:35.596Z"
       },
       "2026-12-19-servibanca-gilinski": {
         "postId": "6b26a81b365ff988fdba46f3",
         "franja": "12:30",
         "cuando": "2026-12-19T12:30",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=IRuOSsFWZwU",
+        "en": "2026-12-19T15:51:35.596Z"
+      },
+      "2026-12-19-procinal-cineprox": {
+        "postId": "6b26df66d0a09e8162002598",
+        "franja": "13:30",
+        "cuando": "ahora",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=nR19nhj4e04",
+        "en": "2026-12-19T19:47:26.992Z"
+      },
+      "2026-12-19-copetran-cooperativa": {
+        "postId": "6b26df76ab033d88b3507f79",
+        "franja": "15:30",
+        "cuando": "2026-12-19T15:30",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-19T15:51:35.596Z"
+        "en": "2026-12-19T19:47:26.992Z"
+      },
+      "2026-12-19-avon-natura": {
+        "postId": "6b26dfa53fb7989a7b57e5b6",
+        "franja": "16:30",
+        "cuando": "2026-12-19T16:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-19T19:47:26.992Z"
       }
     }
   },
