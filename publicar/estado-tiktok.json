@@ -1069,9 +1069,10 @@
         "postId": "6b25b90c4912a97fef62f234",
         "franja": "carrusel 20:45",
         "cuando": "2026-12-18T20:45",
-        "estado": "scheduled",
+        "estado": "failed",
         "url": "",
-        "en": "2026-12-18T22:50:48.634Z"
+        "en": "2026-12-18T22:50:48.634Z",
+        "error": "TikTok Business API /business/photo/publish/ failed (code 40002): The request parameter type is incorrect. (request_id 2026121909454631236ADAC06DC947C039)"
       },
       "2026-12-18-juan-valdez-contra-starbucks": {
         "postId": "6b25b9184912a97fef62f277",
@@ -1093,16 +1094,16 @@
         "postId": "6b25d392decadcfd9e9a13df",
         "franja": "21:00",
         "cuando": "2026-12-18T21:00",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7720829420214291718",
         "en": "2026-12-19T00:44:29.222Z"
       },
       "2026-12-18-jumbo-cencosud-parte-2": {
         "postId": "6b25db74888d0b3d71a086f4",
         "franja": "21:45",
         "cuando": "2026-12-18T21:45",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7720840822928739585",
         "en": "2026-12-19T01:18:23.367Z"
       }
     },
@@ -2147,8 +2148,8 @@
         "postId": "6b25b8d1b0952bc41338a5e1",
         "franja": "archivo 2026-12-18",
         "cuando": "2026-12-18T21:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=m2ZlN3q5zWs",
         "en": "2026-12-18T22:50:48.634Z"
       },
       "2026-12-18-juan-valdez-contra-starbucks": {
@@ -2171,16 +2172,16 @@
         "postId": "6b25d3951e92ece02641035b",
         "franja": "21:00",
         "cuando": "2026-12-18T21:00",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=OTc2shBPdgo",
         "en": "2026-12-19T00:44:29.222Z"
       },
       "2026-12-18-jumbo-cencosud-parte-2": {
         "postId": "6b25db78cfd1a24e42b10dec",
         "franja": "21:45",
         "cuando": "2026-12-18T21:45",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=plCn-BmtLC0",
         "en": "2026-12-19T01:18:23.367Z"
       }
     }
