@@ -221,9 +221,10 @@
         "postId": "6b25b90fb0952bc41338a652",
         "franja": "carrusel 20:45",
         "cuando": "2026-12-18T20:45",
-        "estado": "scheduled",
+        "estado": "failed",
         "url": "",
-        "en": "2026-12-18T22:51:04.308Z"
+        "en": "2026-12-18T22:51:04.308Z",
+        "error": "TikTok Business API /business/photo/publish/ failed (code 40002): The request parameter type is incorrect. (request_id 202612190945448A8AC2DDD9321847102E)"
       },
       "2026-12-18-reversion-del-pago-5-dias": {
         "postId": "6b25b9185f632918978c2cea",
@@ -237,8 +238,8 @@
         "postId": "6b25cf8e0ce8291fe6e77882",
         "franja": "21:00",
         "cuando": "2026-12-18T21:00",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@sebastianbarrero_1/video/7720829422332349748",
         "en": "2026-12-19T00:27:53.245Z"
       }
     },
@@ -439,8 +440,8 @@
         "postId": "6b25cf8ff13e55be448eaa07",
         "franja": "21:00",
         "cuando": "2026-12-18T21:00",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=M9yCWRhqRK4",
         "en": "2026-12-19T00:27:53.245Z"
       }
     }
