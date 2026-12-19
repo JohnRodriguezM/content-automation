@@ -1,0 +1,222 @@
+{
+  "id": "2026-12-19-juan-valdez-contra-starbucks-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué tiene [[Starbucks]] en el Eje Cafetero?",
+    "dato": "2012 vs. 2014",
+    "foto": "4.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Starbucks abrió su primera tienda en Colombia en 2014, pero desde 2012 tiene en Manizales un Centro de Apoyo a Caficultores (el primero en Suramérica, más de 110.000 cafeteros beneficiados); en Colombia sus espressos usan café 100 % colombiano y con la Federación invirtió 7,2 millones de dólares en renovar cafetales",
+  "pregunta_principal": "¿En qué ciudad cafetera llegó Starbucks antes que a Bogotá?",
+  "respuesta": [
+    "Manizales"
+  ],
+  "caption": "Starbucks abrió su primera tienda en Colombia en 2014, pero desde 2012 tiene en Manizales un Centro de Apoyo a Caficultores, creado para ayudar a los campesinos a mejorar la calidad y el rendimiento del café con herramientas, información y capital. Era el primero de la compañía en Suramérica (La República, 20 jun. 2012; El Tiempo, 28 ago. 2024).\n\nSegún Starbucks, más de 110.000 caficultores colombianos se han beneficiado de ese centro. En 2022, junto con la Federación Nacional de Cafeteros, la compañía amplió a 7,2 millones de dólares su inversión para entregar plántulas y renovar cafetales, en beneficio de más de 12.000 caficultores (Starbucks, 20 abr. 2022; El Tiempo, 28 ago. 2024).\n\nEn Colombia, todas sus bebidas a base de espresso usan café 100 % colombiano. Las tiendas las opera la mexicana Alsea (El Tiempo, 28 ago. 2024).\n\nFuentes: La República (20 jun. 2012), Starbucks (20 abr. 2022), El Tiempo (28 ago. 2024).",
+  "hashtags": [
+    "#Starbucks",
+    "#JuanValdez",
+    "#Manizales",
+    "#CafeColombiano",
+    "#EjeCafetero"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Starbucks abrió en 2012 un centro de apoyo agrícola en Manizales para ayudar a los campesinos a mejorar calidad y rendimiento del café; sería el primero en Suramérica",
+      "url": "https://www.larepublica.co/empresas/cadena-starbucks-creara-un-centro-de-apoyo-agricola-en-colombia-2013417"
+    },
+    {
+      "afirmacion": "El Farmer Support Center de Manizales abrió en 2012 y más de 110.000 caficultores colombianos se han beneficiado; Starbucks y la FNC invierten 7,2 millones de dólares en plántulas para más de 12.000 caficultores; primera tienda en Colombia en 2014",
+      "url": "https://historias.starbucks.com/en-es/press/2022/starbucks-and-the-colombian-coffee-growers-federation-strengthen-partnership/"
+    },
+    {
+      "afirmacion": "En 2012 Starbucks creó un Centro de Apoyo a los Agricultores en Manizales; en Colombia todas las bebidas a base de espresso usan café 100 % colombiano; con la FNC invirtió 7,2 millones de dólares; Alsea opera la marca; llegó en 2014",
+      "url": "https://www.eltiempo.com/economia/empresas/starbucks-anuncia-inversion-por-us-12-millones-en-colombia-al-celebrar-10-anos-de-operaciones-en-esto-utilizara-los-recursos-3376108"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Juan Valdez es de los caficultores. Pero Starbucks llegó a una ciudad cafetera antes que a Bogotá. ¿Cuál?",
+      "destacar": [
+        "ciudad cafetera"
+      ],
+      "titulo": "Antes que a [[Bogotá]]",
+      "imagenes": [
+        {
+          "busqueda": "coffee pouring cup",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Starbucks Coffee, Bogotá, Colombia (20315988750)"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Antes que a [[Bogotá]]?",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su primera tienda colombiana abrió en 2014.",
+      "destacar": [
+        "2014"
+      ],
+      "fecha": "2014",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2014",
+          "etiqueta": "primera tienda en Colombia",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Starbucks Coffee, Bogotá, Colombia (20315988750)"
+        },
+        {
+          "busqueda": "bogota city skyline",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Aquí todos sus espressos usan café cien por ciento colombiano.",
+      "destacar": [
+        "cien por ciento colombiano"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100 %",
+          "etiqueta": "café colombiano en sus espressos",
+          "icono": "pregunta"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "coffee beans roasting",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "coffee takeaway cup lid",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero desde 2012 tiene aquí un centro de apoyo a caficultores.",
+      "destacar": [
+        "2012"
+      ],
+      "fecha": "2012",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2012",
+          "etiqueta": "centro de apoyo a caficultores",
+          "icono": "documentos"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Coffee tree in Hacienda Guayabal, Colombia"
+        },
+        {
+          "busqueda": "red coffee cherries",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Starbucks, más de 110.000 cafeteros se han beneficiado.",
+      "destacar": [
+        "110.000"
+      ],
+      "segun": "según Starbucks",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "110.000+",
+          "etiqueta": "caficultores beneficiados",
+          "icono": "documentos"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "coffee plantation Colombia"
+        },
+        {
+          "busqueda": "Colombian coffee plantation"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] ¿La ciudad? Manizales. Su primer centro en Suramérica.",
+      "destacar": [
+        "Manizales"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Manizales]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "manizales colombia"
+        },
+        {
+          "busqueda": "manizales",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y con la Federación invirtió 7,2 millones de dólares en cafetales.",
+      "destacar": [
+        "7,2 millones de dólares"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$7,2 M",
+          "etiqueta": "con la Federación, para renovar cafetales",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Federacion nacional de cafeteros de colombia"
+        },
+        {
+          "busqueda": "coffee plantation hills"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien cree que Starbucks no tiene nada colombiano.",
+      "destacar": [
+        "Starbucks"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "coffee cup cafe table",
+          "fuente": "pixabay"
+        }
+      ]
+    }
+  ]
+}
