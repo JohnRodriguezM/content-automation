@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-22-panamericana-libros-usados",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién fundó [[Panamericana]]?",
+    "dato": "Empezó con libros usados",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Panamericana (39 puntos de venta, más de 2.000 empleados directos): su fundador, Carlos Federico Ruiz, de niño compraba y vendía libros usados en el centro de Bogotá; el 1 de junio de 1964 abrió su local en la avenida Jiménez con carrera décima, donde antes vendían telas; sumó papelería, regalos y tecnología; premio Vida y Obra de Portafolio 2022",
+  "pregunta_principal": "¿Tienes negocio? ¿Qué te cuesta más: empezar o crecer?",
+  "respuesta": [
+    "Carlos Federico"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Panamericana llegó a 39 tiendas. Su fundador empezó vendiendo libros usados. ¿Sabes quién es?",
+      "imagenes": [
+        {
+          "busqueda": "flipping book pages",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Tienda Panamericana cc P I Btá.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "39"
+      ],
+      "titulo": "[[39]] tiendas"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Los vendía puerta a puerta, en el centro de Bogotá.",
+      "imagenes": [
+        {
+          "busqueda": "stack of old books",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "old books spines",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "puerta a puerta"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Libros [[usados]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] En 1964 abrió su propio local en la avenida Jiménez.",
+      "imagenes": [
+        {
+          "busqueda": "Av. Jiménez carrera 9.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Carrera 8 av. Jiménez.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1964"
+      ],
+      "fecha": "1964",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Av. Jiménez con 10.ª · 1964"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Donde antes vendían telas, puso libros. Luego, papelería y regalos.",
+      "imagenes": [
+        {
+          "busqueda": "fabric rolls shelf",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "school supplies notebooks",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "papelería"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Libros"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Papelería"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Regalos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Después, tecnología y tiendas en otras ciudades.",
+      "imagenes": [
+        {
+          "busqueda": "Panamericana Librería y Papelería S.A..jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "laptop keyboard closeup",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "otras ciudades"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "39",
+          "etiqueta": "puntos de venta en el país",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Carlos Federico Ruiz. En 2022 ganó el premio Vida y Obra de Portafolio.",
+      "imagenes": [
+        {
+          "busqueda": "gold trophy award",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colored pencils box",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Carlos Federico Ruiz"
+      ],
+      "fecha": "2022",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Premio [[Vida y Obra]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Hoy su empresa da más de 2.000 empleos directos.",
+      "imagenes": [
+        {
+          "busqueda": "gift wrapping paper",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "bookstore shelves empty",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "2.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+2.000",
+          "etiqueta": "empleos directos",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tienes negocio? ¿Qué te cuesta más: empezar o crecer?",
+      "imagenes": [
+        {
+          "busqueda": "flipping book pages",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién fundó Panamericana? Carlos Federico Ruiz. De niño compraba y vendía libros usados en el centro de Bogotá, puerta a puerta (Portafolio, 24 nov. 2022; Las2orillas, 2023). El 1 de junio de 1964 abrió su primer local en la avenida Jiménez con carrera décima, en un espacio donde antes vendían telas (Portafolio; Las2orillas).\n\nA los libros les sumó papelería en los setenta, regalos y manualidades en los ochenta y tecnología en los noventa, y la cadena llegó a otras ciudades (Portafolio; Pulzo, dic. 2022). En 2022 tenía 39 puntos de venta en el país y más de 2.000 empleados directos, y Ruiz recibió el premio Vida y Obra de los Premios Portafolio (Portafolio, 24 y 25 nov. 2022; Pulzo).\n\nFuentes: Portafolio (24 y 25 nov. 2022), Pulzo (dic. 2022), Las2orillas (2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Panamericana",
+    "#Emprendimiento",
+    "#Bogota",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Carlos Federico Ruiz: desde 1958 ayudó a su familia a comprar y vender libros usados en el centro de Bogotá; el 1 de junio de 1964 abrió su primer local en la Av. Jiménez con carrera décima, donde antes vendían telas; sumó papelería (70), regalos (80) y tecnología (90); 39 puntos de venta; más de 2.000 empleados directos; premio Vida y Obra 2022",
+      "url": "https://www.portafolio.co/negocios/empresas/carlos-federico-ruiz-el-artifice-de-ir-a-la-fija-a-panamericana-574591"
+    },
+    {
+      "afirmacion": "Panamericana: 39 puntos de venta, presencia en 14 ciudades, más de 2.000 empleados directos; Carlos Federico Ruiz, premio Vida y Obra 2022",
+      "url": "https://www.portafolio.co/negocios/empresas/panamericana-libreria-que-transformo-su-negocio-para-convertirse-en-almacen-de-grandes-superficies-574588"
+    },
+    {
+      "afirmacion": "Empezó como librería en la avenida Jiménez, en el centro de Bogotá; el fundador es Carlos Federico Ruiz, premio Vida y Obra de Portafolio 2022",
+      "url": "https://www.pulzo.com/economia/librerias-panamericana-negocio-secreto-que-hace-ganar-miles-millones-PP2440870A"
+    },
+    {
+      "afirmacion": "De niño vendía libros usados puerta a puerta; el primer local, en la avenida Jiménez con carrera décima, donde antes vendían telas",
+      "url": "https://www.las2orillas.co/el-hombre-que-convirtio-una-papeleria-de-barrio-en-la-poderosa-cadena-panamericana/"
+    }
+  ],
+  "youtube": {
+    "titulo": "¿Quién fundó Panamericana? Empezó vendiendo libros usados en Bogotá",
+    "gancho": "[curious] En Colombia, Panamericana llegó a 39 tiendas. Su fundador empezó vendiendo libros usados. ¿Sabes quién es?",
+    "pantalla": "[[39]] tiendas"
+  }
+}

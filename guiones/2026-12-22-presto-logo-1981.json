@@ -1,0 +1,249 @@
+{
+  "id": "2026-12-22-presto-logo-1981",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién está detrás del nuevo [[Presto]]?",
+    "dato": "Volvió a su logo de 1981",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Presto (primer restaurante en Bogotá, 1981) estuvo a punto de liquidarse; en diciembre de 2026 volvió a su logo de 1981, recuperó la receta de su salsa original, reabre 10 restaurantes (70 empleos directos) y llevará el cambio a sus 96 restaurantes, empezando por la calle 100 con Autopista (Bogotá) y Las Vegas (Medellín); lo decidió en menos de 45 días Grupo Nutresa (Gilinski), que la compró y que, por medio de IRCC, también tiene El Corral",
+  "pregunta_principal": "¿Tienes negocio? ¿Alguna vez te tocó volver a empezar?",
+  "respuesta": [
+    "Nutresa",
+    "Gilinski"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Presto acaba de volver a su logo de 1981. ¿Sabes quién lo decidió en menos de 45 días?",
+      "imagenes": [
+        {
+          "busqueda": "burger grill flames",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "burger fries tray",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1981",
+        "45 días"
+      ],
+      "titulo": "Logo de [[1981]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su primer restaurante abrió en Bogotá en 1981.",
+      "imagenes": [
+        {
+          "busqueda": "vintage diner sign",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "Presto logo.svg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1981"
+      ],
+      "fecha": "1981",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1981",
+          "etiqueta": "primer Presto, en Bogotá",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Este año estuvo a punto de liquidarse.",
+      "imagenes": [
+        {
+          "busqueda": "closed sign shop",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "empty restaurant chairs",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "liquidarse"
+      ],
+      "fecha": "2026",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Casi [[se liquida]]",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Ahora vuelve su salsa original y reabre 10 restaurantes, con 70 empleos.",
+      "imagenes": [
+        {
+          "busqueda": "burger sauce closeup",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "restaurant kitchen grill",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "10",
+        "70 empleos"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "bombilla",
+              "texto": "Salsa original"
+            },
+            {
+              "icono": "edificio",
+              "texto": "10 reaperturas"
+            },
+            {
+              "icono": "documentos",
+              "texto": "70 empleos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Los primeros: calle 100 en Bogotá y Las Vegas en Medellín.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Chapinero de noche",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Medellín panorámica",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "calle 100",
+        "Las Vegas"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Calle 100 con Autopista"
+            },
+            {
+              "lugar": "medellin",
+              "etiqueta": "Las Vegas"
+            }
+          ],
+          "ruta": true
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Lo decidió Nutresa, la de los Gilinski, que la compró.",
+      "imagenes": [
+        {
+          "busqueda": "hamburger closeup",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "food factory line",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Nutresa",
+        "Gilinski"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "96",
+          "etiqueta": "restaurantes Presto en la red",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La misma dueña de El Corral.",
+      "imagenes": [
+        {
+          "busqueda": "Hamburguesas el corral",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Restaurante El Corral Av PS Bogotá",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "El Corral"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Mismo dueño que [[El Corral]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tienes negocio? ¿Alguna vez te tocó volver a empezar?",
+      "imagenes": [
+        {
+          "busqueda": "burger grill flames",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién está detrás del nuevo Presto? La cadena abrió su primer restaurante en Bogotá en 1981 y este año estuvo a punto de liquidarse. Ahora volvió a su logo de 1981: Grupo Nutresa, que la compró, tomó la decisión en menos de 45 días, según Felipe Baquero, presidente de Alimentos al Consumidor de Nutresa (La República, 15 dic. 2026; Valora Analitik, 15 dic. 2026).\n\nEl plan: recuperar la receta de la salsa original, reabrir 10 restaurantes con 70 empleos directos y llevar la nueva imagen a sus 96 restaurantes, empezando por los de la calle 100 con Autopista, en Bogotá, y Las Vegas, en Medellín (La República; Valora Analitik).\n\nNutresa es el conglomerado de alimentos del Grupo Gilinski. La compró como unidad productiva por medio de IRCC, la misma empresa que tiene El Corral, El Corral Gourmet y Mimo's (Valora Analitik).\n\nFuentes: La República (15 dic. 2026), Valora Analitik (15 dic. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Presto",
+    "#Nutresa",
+    "#Hamburguesas",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Presto relanza su marca con el logo de 1981; Nutresa es la dueña tras rescatarla de la liquidación; decisión en menos de 45 días (Felipe Baquero); primeros restaurantes: calle 100 con Autopista (Bogotá) y Las Vegas (Medellín); 10 reaperturas, 70 empleos directos; 96 restaurantes; receta original de la salsa; primer restaurante en Bogotá en 1981",
+      "url": "https://www.larepublica.co/empresas/presto-relanza-su-marca-evocando-las-raices-del-restaurante-con-su-logo-de-1981-4547395"
+    },
+    {
+      "afirmacion": "Vuelve el logo de 1981; se recuperó la receta de la salsa original; 10 reaperturas y 70 empleos; 96 restaurantes; menos de 45 días después de la compra; Presto era de Franquicias y Concesiones, en liquidación judicial; Nutresa (Grupo Gilinski) la compró por medio de IRCC, dueña de El Corral, El Corral Gourmet y Mimo's; primer restaurante en Bogotá en 1981",
+      "url": "https://www.valoraanalitik.com/presto-control-nutresa-gilinski-logo/"
+    }
+  ],
+  "youtube": {
+    "titulo": "Presto volvió a su logo de 1981 en Colombia. ¿Quién tomó la decisión?",
+    "gancho": "[curious] En Colombia, Presto volvió a su logo de 1981. ¿Sabes quién lo decidió?",
+    "pantalla": "Logo de [[1981]]"
+  }
+}

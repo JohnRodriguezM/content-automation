@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-22-detodito-pepsico",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[DeTodito]]?",
+    "dato": "Alerta en Estados Unidos",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "DeTodito, el mecato con chicharrón: en mayo de 2025 el servicio de inspección de alimentos de EE. UU. (FSIS) emitió una alerta porque se vendían allá bolsas importadas entre agosto de 2024 y marzo de 2025, y Colombia no puede exportarle productos cárnicos; su dueña, PepsiCo (estadounidense, la misma de Margarita), dijo que lo hace en Funza y Guarne solo para Colombia y que nunca autorizó exportarlo",
+  "pregunta_principal": "¿Quién es el dueño de DeTodito?",
+  "respuesta": [
+    "PepsiCo"
+  ],
+  "promesa": "Día 7",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Estados Unidos lanzó una alerta por DeTodito. ¿Sabes de quién es la marca?",
+      "imagenes": [
+        {
+          "busqueda": "potato chips falling",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Traditionelle kartoffelchips",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "alerta"
+      ],
+      "titulo": "Alerta por [[DeTodito]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fue en mayo de 2025, por bolsas que aparecieron allá.",
+      "imagenes": [
+        {
+          "busqueda": "snack bags shelf",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "warehouse cardboard boxes",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "mayo de 2025"
+      ],
+      "fecha": "MAYO 2025",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Alerta de salud pública"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Bolsas sin permiso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "¿El problema? Traían chicharrón de cerdo.",
+      "imagenes": [
+        {
+          "busqueda": "pork rinds crispy",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "fried pork skin",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "chicharrón"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Traía [[chicharrón]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y Colombia no puede exportarles productos cárnicos.",
+      "imagenes": [
+        {
+          "busqueda": "cargo containers port",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "customs inspection boxes",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "cárnicos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "AGO→MAR",
+          "etiqueta": "bolsas importadas, 2024-2025",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Entraron entre agosto de 2024 y marzo de 2025. Pero su dueño dice que nunca las exportó.",
+      "imagenes": [
+        {
+          "busqueda": "magnifying glass document",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "empty grocery shelf",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "nunca las exportó"
+      ],
+      "fecha": "2024-2025",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "EE. UU.",
+            "texto": "dónde aparecieron",
+            "icono": "pregunta"
+          },
+          "despues": {
+            "valor": "Colombia",
+            "texto": "para dónde se hacen",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Es PepsiCo, la estadounidense. Lo hace en Funza y Guarne, solo para Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Guarne Antioquia",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "potato chips bowl",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "PepsiCo"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "guarne",
+              "etiqueta": "Guarne · planta PepsiCo"
+            },
+            {
+              "lugar": "bogota",
+              "etiqueta": "Funza · planta PepsiCo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "La misma dueña de las papas Margarita.",
+      "imagenes": [
+        {
+          "busqueda": "potato field harvest",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "crisps snack closeup",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Margarita"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Mismo dueño que [[Margarita]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 7 del reto.",
+      "imagenes": [
+        {
+          "busqueda": "potato chips falling",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de DeTodito? En mayo de 2025, el servicio de inspección de alimentos del Departamento de Agricultura de EE. UU. (FSIS) emitió una alerta de salud pública por paquetes de DeTodito que se vendían allá: traían chicharrón de cerdo, y Colombia no puede exportar productos cárnicos a ese país. Las bolsas se importaron entre agosto de 2024 y marzo de 2025 y no tenían marcas de importación (La República, 2 y 3 may. 2025).\n\nLa marca es de PepsiCo. PepsiCo Alimentos Colombia dijo que fabrica estos productos en Colombia, en sus plantas de Funza y Guarne, solo para el mercado local, y que no ha autorizado a nadie a exportarlos o venderlos afuera (La República; Xataka, 5 may. 2025). No hubo reportes de reacciones adversas.\n\nPepsiCo también es la dueña de las papas Margarita (La República; Portafolio).\n\nFuentes: La República (2 y 3 may. 2025), Xataka (5 may. 2025), Portafolio.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#DeTodito",
+    "#PepsiCo",
+    "#Mecato",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "El FSIS (EE. UU.) emitió una alerta de salud pública por De Todito (PepsiCo) con chicharrón de cerdo, importado de Colombia entre agosto de 2024 y marzo de 2025; Colombia no puede exportar productos cárnicos a EE. UU.",
+      "url": "https://www.larepublica.co/empresas/ee-uu-emitio-alerta-de-salud-por-los-pasabocas-de-todito-que-contienen-chicharron-4124306"
+    },
+    {
+      "afirmacion": "PepsiCo Alimentos Colombia: los productos se hacen en Colombia solo para venta en Colombia; no exporta ni autorizó exportarlos; los paquetes no tenían marcas de importación",
+      "url": "https://www.larepublica.co/empresas/pepsico-nego-haber-autorizado-ventas-de-paquetes-de-de-todito-en-estados-unidos-4124422"
+    },
+    {
+      "afirmacion": "PepsiCo Alimentos Colombia fabrica De Todito en sus plantas de Funza y Guarne, solo para el mercado local; no hubo reacciones adversas",
+      "url": "https://www.xataka.com.co/servicios/pepsico-no-exporta-productos-todito-vende-colombia-compania-responde-alerta-emitida-eeuu/amp"
+    },
+    {
+      "afirmacion": "Las papas Margarita son de PepsiCo (plantas de Guarne y Funza)",
+      "url": "https://www.larepublica.co/empresas/desde-su-planta-de-guarne-pepsico-produce-2-5-millones-de-snacks-al-dia-4493867"
+    },
+    {
+      "afirmacion": "Margarita y De Todito, marcas de PepsiCo",
+      "url": "https://www.portafolio.co/negocios/empresas/las-papas-que-se-utilizan-para-fabricar-la-marca-margarita-y-de-todito-519460"
+    }
+  ],
+  "youtube": {
+    "titulo": "¿De quién es DeTodito? El mecato colombiano que alertó a Estados Unidos",
+    "gancho": "[curious] En Colombia todos conocen DeTodito. Pero Estados Unidos lanzó una alerta por ese mecato. ¿Sabes de quién es la marca?",
+    "pantalla": "Alerta en [[Estados Unidos]]"
+  }
+}

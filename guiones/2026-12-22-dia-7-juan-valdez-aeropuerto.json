@@ -1,0 +1,264 @@
+{
+  "id": "2026-12-22-dia-7-juan-valdez-aeropuerto",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué marca arrancó en un [[aeropuerto]]?",
+    "dato": "6 historias, 0 entrevistas",
+    "foto": "1.2",
+    "serie": "Día 7"
+  },
+  "dia": {
+    "n": 7,
+    "marca": "Juan Valdez"
+  },
+  "tema": "Día 7 (recapitulación) de la serie 'hasta que una marca colombiana me dé una entrevista': Frisby, Kokoriko, Crepes & Waffles, Colombina, Silvia Tcherassi y Alpina, cero entrevistas todavía; hoy, Juan Valdez: su primera tienda abrió el 14 de diciembre de 2002 en el aeropuerto El Dorado, hoy tiene 702 tiendas en el mundo y sus dueños son la Federación de Cafeteros y más de 18.000 caficultores (Procafecol)",
+  "pregunta_principal": "¿Conoces a alguien en Juan Valdez? Etiquétalo: van siete.",
+  "respuesta": [
+    "Juan Valdez"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[laughs softly] Día 7. Seis historias, cero entrevistas… todavía. Hoy voy por una cadena que arrancó en un aeropuerto. ¿Adivinas cuál?",
+      "imagenes": [
+        {
+          "busqueda": "airplane window clouds",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "El Dorado airport Bogotá terminal",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Día 7",
+        "cero"
+      ],
+      "titulo": "Día 7: [[cero]] entrevistas"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Frisby, Kokoriko y Crepes: escalón cero.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Frisby Suba, Bogotá",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "crepes stack plate",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "escalón cero"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "Frisby: 0"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Kokoriko: 0"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Crepes & Waffles: 0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Colombina, Silvia Tcherassi y Alpina: igual.",
+      "imagenes": [
+        {
+          "busqueda": "colorful lollipops",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "fresh milk bottle",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "igual"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "Colombina: 0"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Silvia Tcherassi: 0"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Alpina: 0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Abrió el 14 de diciembre de 2002, en El Dorado, en Bogotá.",
+      "imagenes": [
+        {
+          "busqueda": "BOG 04 2012 Juan Valdez 1334.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá El Dorado",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2002"
+      ],
+      "fecha": "DIC. 2002",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "14-12-2002",
+          "etiqueta": "primera tienda, aeropuerto El Dorado",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según La República, hoy son 702 tiendas en el mundo.",
+      "imagenes": [
+        {
+          "busqueda": "Juan Valdez Café NY.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Juan Valdez Cafe in Santa Cruz de la Sierra.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "702"
+      ],
+      "segun": "según La República",
+      "fecha": "2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "702",
+          "etiqueta": "tiendas en el mundo",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Juan Valdez. Sus dueños: la Federación y más de 18.000 caficultores.",
+      "imagenes": [
+        {
+          "busqueda": "Interior of a Juan Valdez café",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "coffee beans roasting",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Juan Valdez",
+        "18.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+18.000",
+          "etiqueta": "caficultores accionistas",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Esa historia quiero que me la cuenten ellos.",
+      "imagenes": [
+        {
+          "busqueda": "coffee plantation hills",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "coffee cherries branch",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "ellos"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Quiero [[entrevistarlos]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a alguien en Juan Valdez? Etiquétalo: van siete.",
+      "imagenes": [
+        {
+          "busqueda": "coffee pouring cup",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Día 7 del reto: seis historias de marcas colombianas (Frisby, Kokoriko, Crepes & Waffles, Colombina, Silvia Tcherassi y Alpina) y todavía ninguna entrevista. Seguimos.\n\nHoy, Juan Valdez. Su primera tienda abrió el 14 de diciembre de 2002 en el aeropuerto internacional El Dorado de Bogotá (Juan Valdez; Noticias Caracol, 26 abr. 2024). Hoy tiene 702 tiendas en el mundo y espera cerrar 2026 con ingresos cercanos a $1 billón (La República). Sus accionistas son la Federación Nacional de Cafeteros y más de 18.000 caficultores (La República); la marca la administra Procafecol, creada por la Federación en 2002 (Noticias Caracol).\n\nQuiero que me cuenten cómo una marca de los cafeteros llegó a 702 tiendas. Si conoces a alguien ahí, etiquétalo.\n\nFuentes: La República (2026), Noticias Caracol (26 abr. 2024), Juan Valdez (sitio oficial), Portafolio (17 nov. 2026).",
+  "hashtags": [
+    "#JuanValdez",
+    "#MarcasColombianas",
+    "#DeQuienEs",
+    "#CafeDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Primera tienda de Juan Valdez Café: 14 de diciembre de 2002, aeropuerto internacional El Dorado (Bogotá)",
+      "url": "https://juanvaldez.com/en/who-we-are"
+    },
+    {
+      "afirmacion": "Primera tienda el 14 de diciembre de 2002 en el aeropuerto El Dorado; la Federación creó Procafecol en 2002 para administrar la marca; más de 500.000 familias caficultoras",
+      "url": "https://www.noticiascaracol.com/economia/quien-es-el-dueno-de-la-marca-juan-valdez-so35"
+    },
+    {
+      "afirmacion": "Juan Valdez tiene 702 tiendas en el mundo; ingresos cercanos a $1 billón en 2026; accionistas: la Federación y más de 18.000 caficultores",
+      "url": "https://www.larepublica.co/empresas/juan-valdez-planea-abrir-entre-40-y-50-tiendas-nuevas-en-2027-y-ampliar-su-presencia-4539878"
+    },
+    {
+      "afirmacion": "Juan Valdez llegó a 700 tiendas en el mundo con la apertura en Guarulhos (nov. 2026)",
+      "url": "https://www.portafolio.co/negocios/empresas/juan-valdez-llega-a-las-700-tiendas-en-el-mundo-con-apertura-en-brasil-y-anuncia-nuevos-planes-de-expansion-506528"
+    }
+  ],
+  "youtube": {
+    "titulo": "Día 7: seis marcas colombianas y cero entrevistas. Hoy, la que arrancó en un aeropuerto",
+    "gancho": "[laughs softly] Día 7 del reto en Colombia: seis historias, cero entrevistas. Hoy, una cadena que arrancó en un aeropuerto. ¿Adivinas cuál?",
+    "pantalla": "Día 7: [[cero]] entrevistas"
+  }
+}

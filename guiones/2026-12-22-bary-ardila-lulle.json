@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-22-bary-ardila-lulle",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Bary]]?",
+    "dato": "Le pelea las salsas a Fruco",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Las salsas Bary (también atún, avena y pasabocas, hechos en Itagüí) le compiten a Fruco (1948, Unilever); Bary es de Nutrium, la empresa de alimentos de la Organización Ardila Lülle (Postobón, RCN), que también tiene Tostao y Hatsu y en junio de 2026 acordó comprar Vector Foods, dueña de las papas MonteRojo",
+  "pregunta_principal": "¿Quién es el dueño de Bary?",
+  "respuesta": [
+    "Ardila"
+  ],
+  "promesa": "Olímpica contra Éxito",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Bary le pelea a Fruco las salsas de tu mesa. ¿Sabes quién es su dueño?",
+      "imagenes": [
+        {
+          "busqueda": "sauce pouring slow motion",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "pink sauce bowl",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Fruco"
+      ],
+      "titulo": "¿De quién es [[Bary]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fruco nació en 1948 y es de Unilever.",
+      "imagenes": [
+        {
+          "busqueda": "tomato sauce bowl",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "french fries dip",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1948"
+      ],
+      "fecha": "1948",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1948",
+          "etiqueta": "Fruco · hoy de Unilever",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Bary hace salsas, atún, avena y pasabocas en Itagüí.",
+      "imagenes": [
+        {
+          "busqueda": "Vistapanorámica de la Estación del Ferrocarril Itagüí. Barrio Yarumito. Itagüí (Antioquia). Colombia.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "oat flakes bowl",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Itagüí"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "medellin",
+              "etiqueta": "Itagüí · planta de Bary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En junio de 2026, su empresa acordó comprar las papas MonteRojo.",
+      "imagenes": [
+        {
+          "busqueda": "potato chips bowl",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "plantain chips",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "MonteRojo"
+      ],
+      "fecha": "JUN. 2026",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Va por [[MonteRojo]]",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Es la misma empresa de los cafés Tostao y del té Hatsu.",
+      "imagenes": [
+        {
+          "busqueda": "Granos de cafe cultivado en Colombia.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "iced tea glass lemon",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Tostao",
+        "Hatsu"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Bary"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Tostao"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Hatsu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Su dueño es la Organización Ardila Lülle. Sí, la de Postobón.",
+      "imagenes": [
+        {
+          "busqueda": "Postobón Cúcuta",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Postobón S. A. logo",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ardila Lülle"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Dueño: [[Ardila Lülle]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y la de RCN: la salsa y la gaseosa, mismo dueño.",
+      "imagenes": [
+        {
+          "busqueda": "television remote control",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "Gaseosas Postobón",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mismo dueño"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "tv",
+              "texto": "RCN"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Postobón"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Bary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Olímpica contra Éxito.",
+      "imagenes": [
+        {
+          "busqueda": "sauce pouring slow motion",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Quién es el dueño de Bary? Las salsas Bary compiten de frente con Fruco, la marca nacida en 1948 que hoy es de Unilever (Pulzo, 5 sep. 2023). Bary hace salsas, condimentos, atún, avena y pasabocas, con planta en Itagüí (Pulzo; Valora Analitik, 25 jun. 2026).\n\nBary es de Nutrium, la empresa de alimentos de la Organización Ardila Lülle, la misma de Postobón y RCN (Pulzo; Valora Analitik; El Colombiano, 26 jun. 2026). Nutrium también tiene Tostao y Hatsu, y en junio de 2026 acordó comprar Vector Foods, dueña de las papas MonteRojo y UAU!, un negocio que estaba pendiente de aprobación de la SIC (El Colombiano; Valora Analitik).\n\nFuentes: Pulzo (5 sep. 2023), Valora Analitik (25 jun. 2026), El Colombiano (26 jun. 2026), Portafolio (2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Bary",
+    "#ArdilaLulle",
+    "#Salsas",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Bary es de Nutrimenti de Colombia S.A.S., del grupo Organización Ardila Lülle; planta en Itagüí; salsas, condimentos, avena, pasabocas y atún; competencia directa de Fruco (1948, Unilever); el grupo tiene RCN y Postobón",
+      "url": "https://www.pulzo.com/economia/grupo-ardila-lule-duenos-salsas-baratas-bary-competencia-directa-fruco-PP3015567"
+    },
+    {
+      "afirmacion": "Nutrium, filial de la Organización Ardila Lülle, tiene Tostao, Bary y HATSU Foods; salsas, atún, avena y snacks; plantas en Itagüí, Tuluá y Bogotá; compra de Vector Foods (MonteRojo, UAU)",
+      "url": "https://www.valoraanalitik.com/ardila-lulle-vector-foods-papas-monterojo/"
+    },
+    {
+      "afirmacion": "La Organización Ardila Lülle va por Vector Foods (MonteRojo, UAU! Snacks) a través de Nutrium, que ya tiene Tostao, Bary y Hatsu; pendiente de aprobación de la SIC",
+      "url": "https://www.elcolombiano.com/negocios/papas-monterojo-ardila-lule-vector-foods-EN38244246"
+    },
+    {
+      "afirmacion": "Fruco cumple 75 años (2023): nació en 1948",
+      "url": "https://www.portafolio.co/negocios/empresas/la-nota-empresarial-fruco-celebra-75-anos-de-existencia-llegando-a-los-hogares-colombianos-483326"
+    }
+  ],
+  "youtube": {
+    "titulo": "¿Quién es el dueño de las salsas Bary? Le pelea a Fruco en Colombia",
+    "gancho": "[curious] En Colombia, las salsas Bary le pelean la mesa a Fruco. ¿Sabes quién es su dueño?",
+    "pantalla": "¿De quién es [[Bary]]?"
+  }
+}

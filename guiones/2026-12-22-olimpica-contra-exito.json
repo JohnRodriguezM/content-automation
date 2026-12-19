@@ -1,0 +1,265 @@
+{
+  "id": "2026-12-22-olimpica-contra-exito",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Cuál sigue siendo [[colombiano]]?",
+    "dato": "Olímpica contra Éxito",
+    "foto": "1.2",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Olímpica contra Éxito: en 2025 el Éxito vendió $16,9 billones y Olímpica cerca de $7 billones ($6,9 billones según Valora; $7,1 billones según Mall & Retail); el Éxito pasó de Casino a la familia Calleja (El Salvador, Súper Selectos), que quedó con el 86,84 %; Olímpica sigue siendo de la familia Char, de Barranquilla",
+  "pregunta_principal": "¿Tú mercas en Olímpica o en el Éxito?",
+  "respuesta": [
+    "Calleja",
+    "Char"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El Éxito vende más del doble que Olímpica. Pero solo uno sigue en manos colombianas. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "shopping cart supermarket",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Almacenes Éxito",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más del doble"
+      ],
+      "titulo": "Éxito contra [[Olímpica]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, el Éxito vendió 16,9 billones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Exito Colombia",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "16,9 billones"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "~$7 bill.",
+            "texto": "Olímpica",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$16,9 bill",
+            "texto": "Éxito",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Olímpica, cerca de 7 billones. Menos de la mitad.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Olímpica Av 7 Bog 2018",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Tienda Olímpica Chía",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~$7 bill.",
+          "etiqueta": "ventas de Olímpica en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero el Éxito cambió de dueño.",
+      "imagenes": [
+        {
+          "busqueda": "Supermercado Éxito",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "price tags supermarket",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "cambió de dueño"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Cambió de [[dueño]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo compró una familia que empezó con un supermercado en El Salvador.",
+      "imagenes": [
+        {
+          "busqueda": "San Salvador historic center",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Super Selectos El Salvador",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "El Salvador"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "sansalvador",
+          "etiqueta": "El Salvador → Colombia"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Los Calleja, de Súper Selectos. Tienen el 86,84 %.",
+      "imagenes": [
+        {
+          "busqueda": "el salvador flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "supermarket shelves products",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Calleja",
+        "86,84 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "86,84 %",
+          "etiqueta": "del Grupo Éxito, de los Calleja",
+          "progreso": 0.8684
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Olímpica sigue siendo de una familia de Barranquilla: los Char.",
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla skyline",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Barranquilla panoramica",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Char"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Olímpica · familia Char"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú mercas en Olímpica o en el Éxito?",
+      "imagenes": [
+        {
+          "busqueda": "Almacenes Éxito",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Olímpica contra Éxito. En 2025, el Éxito vendió $16,9 billones y Olímpica cerca de $7 billones: $6,9 billones de ingresos operacionales según Valora Analitik y $7,1 billones según el Mapa Nacional del Retail (El Colombiano, 17 jul. 2026; Valora Analitik, 18 abr. 2026; Clevel).\n\nEl Éxito ya no es de dueños colombianos ni franceses: Casino vendió su parte y la familia Calleja, de El Salvador, quedó con el 86,84 % del Grupo Éxito (Bloomberg Línea, oct. 2023; Valora Analitik). Los Calleja empezaron con Daniel Calleja, carnicero en el primer supermercado de El Salvador, que terminó comprando la tienda; hoy tienen Súper Selectos (Valora Analitik).\n\nOlímpica, en cambio, sigue en manos de la familia Char, de Barranquilla, dueña también del Banco Serfinanza y de Ísimo (Portafolio; Bloomberg Línea).\n\nFuentes: El Colombiano (17 jul. 2026), Valora Analitik (2024 y 18 abr. 2026), Clevel (2026), Bloomberg Línea (2023 y 2025), Portafolio (2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Olimpica",
+    "#Exito",
+    "#Supermercados",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ingresos 2025: Éxito $16,9 billones; Olímpica $7,1 billones (Mapa Nacional del Retail)",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    },
+    {
+      "afirmacion": "Ingresos operacionales de Olímpica en 2025: $6,9 billones; 412 tiendas",
+      "url": "https://www.valoraanalitik.com/?p=572922"
+    },
+    {
+      "afirmacion": "Éxito $16,92 billones en 2025",
+      "url": "https://revistaclevel.com/d1-exito-y-ara-los-supermercados-mas-grandes-de-colombia-por-ingresos-en-2025"
+    },
+    {
+      "afirmacion": "Casino vende su participación en el Éxito",
+      "url": "https://www.bloomberglinea.com/2023/10/16/casino-vendera-su-participacion-en-la-red-colombiana-exito-por-us556-millones/"
+    },
+    {
+      "afirmacion": "Calleja queda con el 86,84 % de Grupo Éxito",
+      "url": "https://www.valoraanalitik.com/?p=352155"
+    },
+    {
+      "afirmacion": "Daniel Calleja, carnicero en el primer supermercado de El Salvador, compró la tienda; Súper Selectos",
+      "url": "https://www.valoraanalitik.com/carlos-calleja-historia-de-exito-de-el-salvador/"
+    },
+    {
+      "afirmacion": "El Grupo Empresarial Olímpica está controlado por la familia Char, de Barranquilla (Olímpica, Ísimo)",
+      "url": "https://www.portafolio.co/negocios/empresas/isimo-alcanzo-ventas-mensuales-de-alrededor-de-80-mil-millones-y-se-expandio-a-315-tiendas-en-colombia-494277"
+    },
+    {
+      "afirmacion": "Banco de la familia Char; matriz Supertiendas y Droguerías Olímpica",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-de-la-familia-char-apostara-en-2025-por-creditos-de-vivienda-y-libranzas/"
+    }
+  ],
+  "youtube": {
+    "titulo": "Éxito contra Olímpica: solo uno de estos supermercados de Colombia sigue siendo colombiano",
+    "gancho": "[curious] En Colombia, el Éxito vende más del doble que Olímpica. Pero solo uno sigue en manos colombianas. ¿Cuál?",
+    "pantalla": "Éxito contra [[Olímpica]]"
+  }
+}

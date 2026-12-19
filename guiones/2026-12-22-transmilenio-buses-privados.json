@@ -1,0 +1,267 @@
+{
+  "id": "2026-12-22-transmilenio-buses-privados",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De quién son los buses de [[TransMilenio]]?",
+    "dato": "Pasaje de $3.550",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "El pasaje de TransMilenio cuesta $3.550 desde el 14 de enero de 2026 (subió $350, 10,9 %); el sistema mueve cerca de 4 millones de usuarios al día y aun así el Distrito pone más de $3 billones al año (Fondo de Estabilización Tarifaria: $3,2 billones en 2026); TransMilenio S. A. es la empresa gestora, con el Distrito como dueño de la mayoría (73,38 %), pero los buses son de concesionarios privados que ganaron licitaciones para proveer la flota y operarla",
+  "pregunta_principal": "¿De quién son los buses de TransMilenio?",
+  "respuesta": [
+    "privados",
+    "concesionarios"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[sighs] Pagas 3.550 pesos por un pasaje de TransMilenio. ¿Sabes de quién son los buses rojos?",
+      "imagenes": [
+        {
+          "busqueda": "Buses TransMilenio BOG 03 2018 8534.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "money counting machine",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": [
+        "3.550"
+      ],
+      "titulo": "Pasaje: [[$3.550]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Subió 350 pesos en enero de 2026: un 10,9 %.",
+      "imagenes": [
+        {
+          "busqueda": "Articulado de Transmilenio en el Eje Ambiental.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "10,9 %"
+      ],
+      "fecha": "ENE. 2026",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$3.200",
+            "texto": "pasaje 2025",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$3.550",
+            "texto": "pasaje 2026",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Mueve cerca de cuatro millones de usuarios al día.",
+      "imagenes": [
+        {
+          "busqueda": "Estación TransMilenio Calle 26 con Articulado.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "bus station platform",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "cuatro millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~4M",
+          "etiqueta": "usuarios al día",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y aun así no alcanza: la ciudad pone más de 3 billones al año.",
+      "imagenes": [
+        {
+          "busqueda": "piggy bank coins",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "calculator bills desk",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "3 billones"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$3,2 bill.",
+          "etiqueta": "fondo para cubrir el pasaje, 2026",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Bogotá tiene la mayoría de TransMilenio S. A., que planea y controla.",
+      "imagenes": [
+        {
+          "busqueda": "2017 Bogotá articulado en la estación Guatoque Veraguas de Transmilenio.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "city map planning",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "planea y controla"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "73,38 %",
+          "etiqueta": "de TransMilenio S. A. es del Distrito",
+          "progreso": 0.7338
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero los buses no son suyos. Son de concesionarios privados.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Transmilenio Estación Mundo Aventura.JPG",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "bus depot parking",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "concesionarios privados"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Buses [[privados]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ganaron licitaciones para poner los buses y operarlos.",
+      "imagenes": [
+        {
+          "busqueda": "Av Jmnz tm Bogotá.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "contract signing pen",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "licitaciones"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Licitación de flota"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Licitación de operación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú pagarías más o tendrías menos buses?",
+      "imagenes": [
+        {
+          "busqueda": "Buses TransMilenio BOG 03 2018 8534.jpg",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿De quién son los buses de TransMilenio? Desde el 14 de enero de 2026 el pasaje troncal cuesta $3.550: subió $350, un 10,9 % (Alcaldía de Bogotá, 9 ene. 2026; Portafolio, 14 ene. 2026). El sistema mueve cerca de 4 millones de usuarios al día (Alcaldía de Bogotá, jul. 2026).\n\nLo que se recoge en pasajes no alcanza: operar el sistema cuesta entre $6 y $7 billones al año y el Fondo de Estabilización Tarifaria, que pone el Distrito, fue de $3,2 billones en 2026 (Portafolio, 22 nov. 2026); Valora Analitik habla de un diferencial cercano a $3,3 billones al año.\n\nTransMilenio S. A. es la empresa gestora: planea, gestiona y controla, y el Distrito tiene el 73,38 % de sus acciones. Los buses son de sus propietarios, los concesionarios, que ganaron por licitación la provisión de la flota y la operación (Alcaldía de Bogotá, 2018 y 2021).\n\nFuentes: Alcaldía de Bogotá (2018, 2021, 2025, 2026), Portafolio (14 ene. y 22 nov. 2026), Valora Analitik (27 nov. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#TransMilenio",
+    "#Bogota",
+    "#Pasaje",
+    "#TransportePublico"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Nueva tarifa de TransMilenio desde el 14 de enero de 2026: $3.550 (antes $3.200)",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/tarifa-transmilenio-transmicable-y-transmizonal-2026-bogota"
+    },
+    {
+      "afirmacion": "El pasaje queda en 3.550 pesos desde el 14 de enero de 2026",
+      "url": "https://www.portafolio.co/economia/finanzas/asi-quedan-los-precios-de-transmilenio-y-del-sitp-en-bogota-a-partir-de-este-14-de-enero-486242"
+    },
+    {
+      "afirmacion": "Cerca de 4 millones de usuarios al día",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/24000-operadores-del-sistema-que-todos-los-dias-mueven-bogota"
+    },
+    {
+      "afirmacion": "Más de 4 millones de viajes diarios (2025)",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/transmilenio-bogota-acelero-electrificacion-logros-en-2025"
+    },
+    {
+      "afirmacion": "FET de $3,2 billones en 2026 y $3,67 billones proyectados para 2027; operar cuesta $6-7 billones al año y los pasajes recaudan unos $3 billones",
+      "url": "https://portafolio.co/negocios/empresas/la-cuenta-de-transmilenio-no-dejaria-de-crecer-bogota-proyecta-3-67-billones-en-subsidios-para-506858"
+    },
+    {
+      "afirmacion": "Diferencial cercano a los $3,3 billones anuales",
+      "url": "https://www.valoraanalitik.com/?p=625212"
+    },
+    {
+      "afirmacion": "TransMilenio S. A. es el ente gestor; el Distrito tiene el 73,38 % de las acciones; los buses son de sus propietarios (concesionarios o el concesionario proveedor de flota)",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/transmilenio/transmilenio-propiedad-de-los-bogotanos"
+    },
+    {
+      "afirmacion": "La renovación de flota de 2018 adjudicó por licitación a privados la provisión de flota y, por separado, la operación",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/licitacion-buses-de-transmilenio-adudicada"
+    }
+  ],
+  "youtube": {
+    "titulo": "¿De quién son los buses de TransMilenio en Bogotá? El pasaje no alcanza",
+    "gancho": "[sighs] En Bogotá, Colombia, el pasaje de TransMilenio cuesta 3.550 pesos. ¿Sabes de quién son los buses rojos?",
+    "pantalla": "Pasaje: [[$3.550]]"
+  }
+}
