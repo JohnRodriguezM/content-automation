@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-22-lista-nevera-de-quien-es",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "Lo que hay en tu [[nevera]]: de quién es",
+    "serie": "Guárdalo",
+    "foto": "1.1"
+  },
+  "tema": "Lista guardable: de quién son 6 bebidas que se toman en Colombia (Coca-Cola, Kola Román, Big Cola, Vive 100, Hatsu, Club Colombia)",
+  "pregunta_principal": "¿Cuál de estas no falta en tu nevera?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "Lo que hay en tu nevera: ¿de quién es?",
+      "titulo": "¿De [[quién]] es?",
+      "imagenes": [
+        {
+          "busqueda": "6 Coca-Cola bottles",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Coca-Cola → en Colombia la embotella y distribuye la mexicana Coca-Cola FEMSA",
+      "destacar": [
+        "mexicana Coca-Cola FEMSA"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Ayco Motocarro Coca-Cola",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Kola Román → nació en Cartagena en 1865; hoy la produce Coca-Cola FEMSA",
+      "destacar": [
+        "Coca-Cola FEMSA"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Cartagena de Indias walled city",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Big Cola → de AJE, empresa de origen peruano, con plantas en Malambo y Funza",
+      "destacar": [
+        "origen peruano"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Fuente, Plaza de Armas, Lima, Perú, 2015-07-28, DD 28",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Vive 100 → de Quala, colombiana nacida en Bogotá en 1980",
+      "destacar": [
+        "Quala"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Usaquén",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hatsu → nació en Colombia; en 2015 la compró Postobón (Organización Ardila Lülle)",
+      "destacar": [
+        "Postobón"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Gaseosas Postobón",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Club Colombia → de Bavaria, que desde 2016 es de la belga AB InBev",
+      "destacar": [
+        "belga AB InBev"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Cerveza Club Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuál de estas no falta en tu nevera?",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    }
+  ],
+  "caption": "De quién son seis bebidas que se toman en Colombia.\n\nCoca-Cola: la marca es de The Coca-Cola Company, pero en Colombia la embotella y distribuye la mexicana Coca-Cola FEMSA (Forbes, nov. 2026; Portafolio). Kola Román nació en Cartagena en 1865, 21 años antes que Coca-Cola; la produce y vende Coca-Cola FEMSA con un contrato de licencia (Noticias Caracol; Pulzo; Forbes). Big Cola es de AJE, empresa de origen peruano, con plantas en Malambo y Funza (Portafolio; La República). Vive 100 es de Quala, colombiana nacida en Bogotá en 1980 (Pulzo; El Tiempo). Hatsu nació en Colombia y en 2015 la compró Postobón, de la Organización Ardila Lülle (Valora Analitik; Tetra Pak). Y Club Colombia es de Bavaria, parte de la belga AB InBev desde 2016 (Semana; Wikipedia).\n\nGuárdalo y mándaselo a quien siempre surte la nevera.\n\nFuentes: Forbes, Portafolio, Noticias Caracol, Pulzo, La República, El Tiempo, Valora Analitik, Tetra Pak, Semana, Wikipedia.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Bebidas",
+    "#MarcasDeColombia",
+    "#Guardalo"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Coca-Cola FEMSA, embotelladora mexicana, embotella y distribuye Coca-Cola en Colombia",
+      "url": "https://forbes.co/2026/11/03/negocios/colombia-impulsa-el-crecimiento-mundial-de-coca-cola-femsa-aporta-el-26/"
+    },
+    {
+      "afirmacion": "Coca-Cola FEMSA en Colombia: 104,3 millones de cajas unidad en el 3T 2026",
+      "url": "https://www.portafolio.co/negocios/industrias/coca-cola-femsa-aumento-40-5-sus-ingresos-en-colombia-en-el-tercer-trimestre-y-24-7-a-septiembre-505372"
+    },
+    {
+      "afirmacion": "Kola Román nació en 1865 en Cartagena, 21 años antes que Coca-Cola",
+      "url": "https://www.noticiascaracol.com/los-informantes/capitulos/kola-roman-la-gaseosa-que-se-creo-antes-que-coca-cola-y-tras-161-anos-sigue-siendo-simbolo-nacional-pr30"
+    },
+    {
+      "afirmacion": "El embotellador de Coca-Cola produce y distribuye Kola Román con un contrato de licencia de uso de marca",
+      "url": "https://www.pulzo.com/economia/cual-es-gaseosa-antigua-colombia-mundo-mayor-que-postobon-PP4646928"
+    },
+    {
+      "afirmacion": "Coca-Cola FEMSA en Colombia: marcas como Coca-Cola, Del Valle y Kola Román",
+      "url": "https://forbes.co/2026/11/13/sostenibilidad/andres-torres-colombia-es-nuestra-casa-y-estamos-profundamente-comprometidos-con-sus-territorios/"
+    },
+    {
+      "afirmacion": "AJE, empresa de origen peruano; marcas Big Cola, Volt, Cifrut",
+      "url": "https://www.portafolio.co/negocios/empresas/este-es-el-plan-de-los-duenos-de-big-cola-para-crece-en-colombia-635991"
+    },
+    {
+      "afirmacion": "AJE: plantas en Malambo y Funza",
+      "url": "https://www.larepublica.co/empresas/aje-amplio-la-distribucion-de-la-gaseosa-big-cola-pina-que-fabrica-en-funza-2196706"
+    },
+    {
+      "afirmacion": "Vive 100 es de Quala, colombiana nacida en 1980 en Bogotá",
+      "url": "https://www.pulzo.com/economia/quien-es-dueno-vive-100-que-tienen-que-ver-con-frutino-marcas-PP2718996"
+    },
+    {
+      "afirmacion": "Vive 100 es de Quala",
+      "url": "https://www.eltiempo.com/archivo/documento/CMS-14210291"
+    },
+    {
+      "afirmacion": "En 2015 la Organización Ardila Lülle, a través de Postobón, compró el negocio de Hatsu, marca colombiana",
+      "url": "https://www.valoraanalitik.com/?p=142356"
+    },
+    {
+      "afirmacion": "Hatsu se fundó en Colombia; comprada por Postobón",
+      "url": "https://www.tetrapak.com/es-co/insights/cases-articles/hatsu-leading-lifestyle-iced-tea-brand"
+    },
+    {
+      "afirmacion": "Bavaria, parte de SABMiller desde 2005 y de AB InBev desde 2016; marcas Águila, Póker, Club Colombia",
+      "url": "https://www.semana.com/economia/articulo/que-negociazo/86065-3"
+    },
+    {
+      "afirmacion": "Bavaria tiene más del 90 % del mercado cervecero",
+      "url": "https://www.portafolio.co/negocios/empresas/bavaria-supera-el-90-del-mercado-cervecero-colombiano-y-central-cervecera-busca-ganar-espacio-504278"
+    },
+    {
+      "afirmacion": "Bavaria es parte de AB InBev desde el 10 de octubre de 2016; marcas Águila, Póker, Club Colombia",
+      "url": "https://en.wikipedia.org/wiki/Bavaria_Brewery_(Colombia)"
+    }
+  ]
+}
