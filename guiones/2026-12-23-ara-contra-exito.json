@@ -1,0 +1,277 @@
+{
+  "id": "2026-12-23-ara-contra-exito",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Ara]] alcanza al [[Éxito]]?",
+    "dato": "A medio billón",
+    "foto": "1.2",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Ara contra Éxito: en 2025 el Éxito facturó $16,9 billones y Ara $16,37 billones (Supersociedades / Mapa Nacional del Retail); en el primer semestre de 2026 Ara vendió $8,5 billones y creció 21 %, mientras el Éxito en Colombia creció 4,2 % a septiembre ($12,6 billones). Ninguno es colombiano: Ara es de Jerónimo Martins (Portugal, fundada en Lisboa en 1792) y el Éxito de la familia Calleja (El Salvador), con el 86,84 %",
+  "pregunta_principal": "¿Tú mercas en Ara o en el Éxito?",
+  "respuesta": [
+    "Jerónimo Martins",
+    "Calleja"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ara quedó a medio billón de alcanzar al Éxito. ¿Sabes de dónde son sus dueños?",
+      "titulo": "Ara contra [[Éxito]]",
+      "destacar": [
+        "medio billón"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "supermarket checkout conveyor",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Tiendas Ara Cúcuta my 2021",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, el Éxito facturó 16,9 billones. Ara, 16,4.",
+      "fecha": "2025",
+      "segun": "según Supersociedades",
+      "destacar": [
+        "16,9",
+        "16,4"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ingresos 2025 (billones)",
+          "items": [
+            {
+              "texto": "Éxito",
+              "valor": 16.9,
+              "etiqueta": "$16,9"
+            },
+            {
+              "texto": "Ara",
+              "valor": 16.4,
+              "etiqueta": "$16,4"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Éxito Tunal",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pero en el primer semestre de 2026, Ara creció 21 %.",
+      "fecha": "2026",
+      "destacar": [
+        "21 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+21 %",
+          "etiqueta": "ventas de Ara, 1.er semestre 2026",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "shopping cart aisle",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "growth chart arrow",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El Éxito, en Colombia, creció 4,2 % hasta septiembre.",
+      "destacar": [
+        "4,2 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "+4,2 %",
+            "texto": "Éxito en Colombia",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "+21 %",
+            "texto": "Ara",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Tienda Éxito Country Bogotá sep 2018 - 1",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "supermarket price tags",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y lo curioso: ninguno de los dos es colombiano.",
+      "destacar": [
+        "ninguno"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ninguno es [[colombiano]]",
+          "icono": "pregunta"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "empty supermarket aisle",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "shopping bags groceries",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Ara es de Jerónimo Martins, portuguesa, fundada en 1792.",
+      "fecha": "1792",
+      "destacar": [
+        "Jerónimo Martins"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lisboa",
+          "etiqueta": "Jerónimo Martins · Lisboa"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "View of Lisbon and Tejo - 01",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "portugal flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y el Éxito es de los Calleja, de El Salvador. Tienen el 86,84 %.",
+      "segun": "según Valora Analitik",
+      "destacar": [
+        "Calleja",
+        "86,84 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "86,84 %",
+          "etiqueta": "del Grupo Éxito es de los Calleja",
+          "progreso": 0.8684
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "san salvador city",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "el salvador flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú mercas en Ara o en el Éxito?",
+      "destacar": [
+        "Ara",
+        "Éxito"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "supermarket checkout conveyor",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "Ara contra Éxito: la carrera más apretada del mercado colombiano. En 2025 el Éxito facturó $16,9 billones y Ara $16,4 billones ($16,37 billones según los datos de Supersociedades que recogió C-Level), según el Mapa Nacional del Retail publicado por El Colombiano. Quedaron a medio billón.\n\nEn 2026 la distancia se acortó: Ara vendió $8,5 billones en Colombia en el primer semestre, 21 % más que un año antes, y llegó a 1.708 tiendas (La República; El Colombiano, 3 ago. 2026). El Éxito, en Colombia, sumó $12,6 billones de enero a septiembre, 4,2 % más (La República, 10 nov. 2026; Forbes Colombia, 11 nov. 2026).\n\nNinguno de los dos es colombiano. Ara es de Jerónimo Martins, el grupo portugués con sede en Lisboa que nació en 1792 (Portafolio; Publimetro; Noticias RCN). El Éxito es de la familia salvadoreña Calleja, de Súper Selectos, que quedó con el 86,84 % (Valora Analitik).\n\nFuentes: El Colombiano (17 jul. y 3 ago. 2026), C-Level (2026), La República (3 ago. y 10 nov. 2026), Forbes Colombia (11 nov. 2026), Portafolio, Publimetro (17 may. 2023), Noticias RCN, Valora Analitik.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Ara",
+    "#Exito",
+    "#GuerraDeMarcas",
+    "#Supermercados"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Mapa Nacional del Retail: ingresos 2025 de Almacenes Éxito $16,9 billones y Ara $16,4 billones",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    },
+    {
+      "afirmacion": "Ingresos 2025 (Supersociedades): Éxito $16,92 billones; Ara $16,37 billones (+18,4 %)",
+      "url": "https://revistaclevel.com/d1-exito-y-ara-los-supermercados-mas-grandes-de-colombia-por-ingresos-en-2025"
+    },
+    {
+      "afirmacion": "Tiendas Ara superó $8,5 billones en ventas en el primer semestre de 2026 y creció 21 %; 1.708 tiendas",
+      "url": "https://www.larepublica.co/empresas/tiendas-ara-supero-8-5-billones-en-ventas-y-crecio-21-en-el-primer-semestre-4449902"
+    },
+    {
+      "afirmacion": "Tiendas Ara: ventas de $8,5 billones en Colombia en el primer semestre de 2026, 21 % más; 1.708 tiendas",
+      "url": "https://www.elcolombiano.com/negocios/tiendas-ara-supero-ventas-85-billones-abrio-locales-colombia-2026-PL39542591"
+    },
+    {
+      "afirmacion": "Grupo Éxito: ingresos operacionales en Colombia de $12,6 billones entre enero y septiembre de 2026, 4,2 % más",
+      "url": "https://www.larepublica.co/empresas/grupo-exito-reporto-ingresos-por-15-8-billones-con-corte-a-septiembre-4521927"
+    },
+    {
+      "afirmacion": "Éxito: $12,6 billones en Colombia entre enero y septiembre (+4,2 %); Carlos Calleja, dueño y presidente ejecutivo",
+      "url": "https://forbes.co/2026/11/11/negocios/grupo-exito-gano-436-000-millones-hasta-septiembre-14-mas-que-un-ano-atras/"
+    },
+    {
+      "afirmacion": "Jerónimo Martins, con sede en Lisboa, es la dueña de Tiendas Ara",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-jeronimo-martins-la-empresa-duena-de-tiendas-ara-que-donara-12-millones-de-euros-a-colombia-500848"
+    },
+    {
+      "afirmacion": "Jerónimo Martins abrió su primera tienda en Lisboa en 1792; la familia Soares dos Santos la administra desde 1921",
+      "url": "https://www.publimetro.co/noticias/2023/05/17/este-es-el-poderoso-dueno-de-tiendas-ara-hace-una-fortuna-con-mi"
+    },
+    {
+      "afirmacion": "Jerónimo Martins fue fundado en Lisboa en 1792 y es dueño de Tiendas Ara",
+      "url": "https://www.noticiasrcn.com/economia/tiendas-ara-dueno-quien-es-1052487"
+    },
+    {
+      "afirmacion": "La familia Calleja (El Salvador) quedó con el 86,84 % de Grupo Éxito",
+      "url": "https://www.valoraanalitik.com/?p=352155"
+    }
+  ]
+}

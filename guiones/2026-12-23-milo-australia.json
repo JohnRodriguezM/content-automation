@@ -1,0 +1,221 @@
+{
+  "id": "2026-12-23-milo-australia",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde es el [[Milo]]?",
+    "dato": "Se hace en el Valle",
+    "foto": "4.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Milo: se produce en la planta de Nestlé en Bugalagrande (Valle del Cauca) desde 1960 y llegó a Colombia en 1944; 75 % de penetración en hogares (Kantar) y, según Nestlé, 60 % del mercado de modificadores de leche; lo inventó el químico Thomas Mayne en Australia en 1934, pensado para nutrir a los niños durante la Gran Depresión; es de Nestlé (Suiza)",
+  "pregunta_principal": "Sígueme: en el próximo, el Día 8 del reto.",
+  "promesa": "Día 8",
+  "respuesta": [
+    "Australia"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Milo se hace en el Valle del Cauca desde 1960. Pero no nació aquí. ¿Adivinas dónde?",
+      "titulo": "Hecho en el [[Valle]]",
+      "destacar": [
+        "Valle del Cauca",
+        "1960"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "chocolate milk pouring",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Bugalagrande"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Está en tres de cada cuatro hogares, según Kantar.",
+      "segun": "según Kantar",
+      "destacar": [
+        "tres de cada cuatro"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "75 %",
+          "etiqueta": "de los hogares lo compró en un año",
+          "progreso": 0.75
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "breakfast table mug",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cocoa powder spoon",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y Nestlé dice que tiene el 60 % de su categoría.",
+      "destacar": [
+        "60 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "60 %",
+          "etiqueta": "de los modificadores de leche (Nestlé)",
+          "progreso": 0.6
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "glass of chocolate milk",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "supermarket shelves aisle",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó a Colombia en 1944.",
+      "fecha": "1944",
+      "destacar": [
+        "1944"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1944",
+            "texto": "llega a Colombia",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "1960",
+            "texto": "se hace en el Valle",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "sugar cane field",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "vintage tin can",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero se inventó en plena Gran Depresión, para alimentar a los niños.",
+      "destacar": [
+        "Gran Depresión"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Nació para [[alimentar niños]]",
+          "icono": "bombilla"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "old laboratory glassware",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "malt barley grains",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Nació en Australia, en 1934. Lo creó un químico, Thomas Mayne.",
+      "fecha": "1934",
+      "destacar": [
+        "Australia"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Nació en [[Australia]]",
+          "icono": "reloj"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "sydney harbour bridge",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "australia flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y hoy es de Nestlé, la multinacional suiza.",
+      "destacar": [
+        "Nestlé"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Nestlé headquarters Vevey"
+        },
+        {
+          "busqueda": "switzerland flag mountains",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 8 del reto.",
+      "destacar": [
+        "Día 8"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "chocolate milk pouring",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "¿De dónde es el Milo? Nestlé lo trajo a Colombia en 1944 y desde 1960 lo produce en su planta de Bugalagrande, Valle del Cauca (Semana, 29 may. 2019; El Colombiano, 4 oct. 2024). Según datos de Kantar citados por El Colombiano, está en el 75 % de los hogares del país, y Nestlé dice que tiene el 60 % del mercado de modificadores de leche (El Colombiano). En 2019 Semana reportó que una parte del Milo hecho en Colombia se exporta a Perú, el Caribe y Centroamérica.\n\nPero no nació aquí: lo creó en 1934, en Australia, el químico Thomas Mayne, como una bebida para nutrir a los niños durante la Gran Depresión (El Colombiano; Wikipedia). Se lanzó en la Royal Easter Show de Sídney y hoy la marca es de Nestlé, la multinacional suiza (Semana; Wikipedia).\n\nFuentes: El Colombiano (4 oct. 2024), Semana (29 may. 2019), Wikipedia (Milo).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Milo",
+    "#Nestle",
+    "#MarcasDeColombia",
+    "#Desayuno"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Milo nació en 1934 en Australia, creado por el ingeniero químico Thomas Mayne para combatir la desnutrición infantil durante la Gran Depresión; llegó a Colombia en 1944; se produce en la planta de Bugalagrande (Valle del Cauca); 60 % del mercado de modificadores de leche según Nestlé; 75 % de penetración en hogares según Kantar",
+      "url": "https://www.elcolombiano.com/negocios/bebida-milo-cumple-80-anos-como-obtuvo-su-exito-CH25554215"
+    },
+    {
+      "afirmacion": "Nestlé trajo Milo a Colombia en 1944; desde 1960 lo produce en su fábrica de Bugalagrande; creado en Australia en 1934 y luego de la multinacional suiza Nestlé; parte se exporta a Perú, el Caribe y Centroamérica",
+      "url": "https://semana.com/amp/empresas/confidencias-on-line/articulo/milo-con-desarrollos-locales/272642"
+    },
+    {
+      "afirmacion": "Thomas Mayne, químico australiano de Nestlé, desarrolló Milo en 1934 como bebida balanceada para niños; se lanzó en la Royal Easter Show de Sídney",
+      "url": "https://en.wikipedia.org/wiki/Milo_(drink)"
+    }
+  ]
+}

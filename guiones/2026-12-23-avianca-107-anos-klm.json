@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-23-avianca-107-anos-klm",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué aerolínea es más vieja que [[Avianca]]?",
+    "dato": "107 años y es la segunda",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Avianca cumplió 107 años el 5-dic-2026: nació en Barranquilla el 5-dic-1919 como SCADTA, fundada por cinco colombianos y tres alemanes; primer vuelo oficial Barranquilla-Girardot en octubre de 1920; es la segunda aerolínea más antigua del mundo que sigue volando; la primera es KLM, fundada el 7-oct-1919 en Holanda, menos de dos meses antes; hoy Avianca tiene más de 160 rutas y más de 15.000 empleados",
+  "pregunta_principal": "Sígueme: en el próximo, D1 contra Oxxo.",
+  "promesa": "D1 contra Oxxo",
+  "respuesta": [
+    "KLM"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Avianca es la segunda aerolínea más antigua del mundo. ¿Sabes cuál le gana?",
+      "titulo": "La [[segunda]] más vieja",
+      "destacar": [
+        "segunda"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "airplane takeoff runway",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Avianca Airbus A320neo",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Avianca nació en Barranquilla el 5 de diciembre de 1919.",
+      "fecha": "1919",
+      "destacar": [
+        "Barranquilla",
+        "1919"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla · 5 dic. 1919"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Barranquilla Montage",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "magdalena river boat",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La fundaron cinco colombianos y tres alemanes. Se llamaba Scadta.",
+      "destacar": [
+        "Scadta"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "5 colombianos"
+            },
+            {
+              "icono": "documentos",
+              "texto": "3 alemanes"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "SCADTA Junkers",
+          "modo": "relleno",
+          "filtro": "sepia"
+        },
+        {
+          "busqueda": "old seaplane",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Su primer vuelo oficial fue de Barranquilla a Girardot, en 1920.",
+      "fecha": "1920",
+      "destacar": [
+        "Girardot"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1920",
+          "etiqueta": "primer vuelo: Barranquilla → Girardot",
+          "icono": "reloj"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "vintage propeller plane",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "river aerial jungle",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero dos meses antes, en Holanda, ya había nacido otra.",
+      "destacar": [
+        "Holanda"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "amsterdam",
+          "etiqueta": "Holanda · octubre de 1919"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "amsterdam canal houses",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "netherlands flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] KLM, de 1919 también. Le gana por menos de dos meses.",
+      "destacar": [
+        "KLM"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "7 oct 1919",
+            "texto": "KLM",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "5 dic 1919",
+            "texto": "Avianca",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "KLM Boeing 777",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "airplane window clouds",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Hoy Avianca tiene más de 160 rutas y 15.000 empleados.",
+      "segun": "según Forbes",
+      "destacar": [
+        "160 rutas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+160",
+          "etiqueta": "rutas de Avianca (2026)",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "airport departures terminal",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "airplane wing sunset",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, D1 contra Oxxo.",
+      "destacar": [
+        "D1",
+        "Oxxo"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "airplane takeoff runway",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "Avianca cumplió 107 años el 5 de diciembre: nació en Barranquilla en 1919 (Forbes Colombia, 5 dic. 2026; Portafolio). Se llamaba Scadta y la fundaron cinco colombianos y tres alemanes; su primer vuelo oficial fue de Barranquilla a Girardot, en octubre de 1920, en un hidroavión Junkers F-13 (Portafolio; Wikipedia).\n\nDe las aerolíneas que siguen volando, Avianca es la segunda más antigua, según Portafolio. La primera es la holandesa KLM, fundada el 7 de octubre de 1919, menos de dos meses antes (CNN Travel; Yahoo News). En la lista de CNN de las aerolíneas más antiguas que siguen operando, KLM va primera y Avianca segunda.\n\nHoy Avianca tiene más de 160 rutas, más de 105 desde Colombia, y más de 15.000 empleados, el 70 % en el país (Forbes Colombia).\n\nFuentes: Forbes Colombia (5 dic. 2026), Portafolio (2019), CNN Travel, Yahoo News, Wikipedia (Avianca).",
+  "hashtags": [
+    "#Avianca",
+    "#KLM",
+    "#Aerolineas",
+    "#MarcasDeColombia",
+    "#Barranquilla"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Avianca, fundada en Barranquilla el 5 de diciembre de 1919; más de 160 rutas (más de 105 desde Colombia); más de 15.000 colaboradores, 70 % en Colombia; integrante del Grupo Abra",
+      "url": "https://forbes.co/2026/12/05/negocios/avianca-celebra-107-anos-de-historia-y-reporta-la-dimension-de-su-operacion-en-colombia/"
+    },
+    {
+      "afirmacion": "Avianca es la segunda aerolínea más antigua de las que existen; fundada en Barranquilla el 5 de diciembre de 1919 por cinco colombianos y tres alemanes; se llamó Scadta; primer vuelo oficial 19-20 de octubre de 1920, Barranquilla-Girardot, en un Junkers F-13",
+      "url": "https://www.portafolio.co/negocios/empresas/los-100-anos-de-avianca-un-vuelo-lleno-de-historia-536260"
+    },
+    {
+      "afirmacion": "SCADTA fundada el 5-dic-1919 en Barranquilla por cinco colombianos y tres alemanes",
+      "url": "https://en.wikipedia.org/wiki/Avianca"
+    },
+    {
+      "afirmacion": "Lista de las aerolíneas más antiguas que siguen operando: KLM primera (fundada formalmente en octubre de 1919), Avianca segunda (Barranquilla, 1919, SCADTA)",
+      "url": "https://amp.cnn.com/cnn/travel/article/worlds-oldest-airlines"
+    },
+    {
+      "afirmacion": "KLM fue fundada el 7 de octubre de 1919: la aerolínea más antigua del mundo",
+      "url": "https://uk.news.yahoo.com/on-this-day--world-s-oldest-airline-klm-founded-153304024.html?vp=1"
+    },
+    {
+      "afirmacion": "Avianca cumple 107 años: fundada en Barranquilla el 5 de diciembre de 1919; más de 160 rutas y más de 15.000 empleados (contenido patrocinado)",
+      "url": "https://www.larepublica.co/empresas/avianca-cumple-107-anos-y-muestra-el-peso-de-su-operacion-en-el-mercado-colombiano-4541550"
+    }
+  ]
+}

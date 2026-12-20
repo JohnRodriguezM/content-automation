@@ -1,0 +1,227 @@
+{
+  "id": "2026-12-23-mercado-libre-725-marcas",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde es [[Mercado Libre]]?",
+    "dato": "725 marcas nuevas en 2026",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Mercado Libre en Colombia: según la empresa, en 2026 sumó 725 marcas con tienda oficial (récord en sus 26 años en el país) y supera las 1.900 tiendas oficiales activas, con más de 8 millones de usuarios activos (contenido patrocinado en Forbes y Semana). Nació en agosto de 1999 en un garaje del barrio Saavedra, en Buenos Aires, fundada por el argentino Marcos Galperin mientras estudiaba en Stanford; hoy es la tecnológica cotizada más grande de Latinoamérica",
+  "pregunta_principal": "¿Tú compras en Mercado Libre o prefieres la tienda física?",
+  "respuesta": [
+    "Galperin",
+    "argentino"
+  ],
+  "angulo": "latam",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Este año, 725 marcas abrieron tienda oficial en Mercado Libre Colombia. ¿Sabes dónde nació?",
+      "titulo": "[[725]] marcas en un año",
+      "destacar": [
+        "725"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "cardboard boxes conveyor",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Mercadolibre edificio saavedra",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según la empresa, ya pasa de 1.900 tiendas oficiales en el país.",
+      "segun": "según Mercado Libre",
+      "destacar": [
+        "1.900"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+1.900",
+          "etiqueta": "tiendas oficiales en Colombia",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "smartphone online shopping cart",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cardboard parcels stack",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y dice tener más de ocho millones de usuarios activos.",
+      "destacar": [
+        "ocho millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+8 M",
+          "etiqueta": "usuarios activos en Colombia",
+          "icono": "celular"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "laptop keyboard typing hands",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "delivery package doorstep",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó a Colombia hace 26 años.",
+      "destacar": [
+        "26 años"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "warehouse shelves boxes",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "parcel tape packing",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero todo empezó en 1999, con un estudiante en Stanford.",
+      "fecha": "1999",
+      "destacar": [
+        "1999",
+        "Stanford"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Empezó con un [[estudiante]]",
+          "icono": "bombilla"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Stanford University Main Quad",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "old computer desk",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Marcos Galperin, argentino. Arrancó en un garaje de Buenos Aires.",
+      "destacar": [
+        "argentino",
+        "Buenos Aires"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "buenosaires",
+          "etiqueta": "Buenos Aires → Colombia"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "buenos aires obelisk",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "argentina flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Hoy es la tecnológica en bolsa más grande de Latinoamérica.",
+      "destacar": [
+        "más grande"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La tecnológica [[más grande]] de la región",
+          "icono": "grafica_baja"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "stock market screen",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "MercadoLibre logo",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras en Mercado Libre o prefieres la tienda física?",
+      "destacar": [
+        "Mercado Libre"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "cardboard boxes conveyor",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "Mercado Libre dice que en 2026 sumó 725 marcas con tienda oficial en Colombia, la cifra más alta en sus 26 años en el país, y que ya supera las 1.900 tiendas oficiales activas y los 8 millones de usuarios activos (contenido patrocinado publicado por Forbes Colombia, 17 dic. 2026, y Semana, 15 dic. 2026: son cifras de la empresa). Entre las marcas nuevas están Levi's, Xiaomi, Bosi, Pepe Ganga y 3M.\n\nLa empresa nació en agosto de 1999 en un garaje del barrio Saavedra, en Buenos Aires. La fundó el argentino Marcos Galperin, con compañeros de Stanford, mientras estudiaba allá; empezó como una versión latinoamericana de eBay (iProfesional; Wikipedia). Hoy es la tecnológica cotizada en bolsa más grande de América Latina, según Wikipedia y Expansión.\n\nFuentes: Forbes Colombia (17 dic. 2026, contenido patrocinado), Semana (15 dic. 2026, contenido patrocinado), iProfesional, Wikipedia (Marcos Galperin), Expansión (21 oct. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#MercadoLibre",
+    "#ComprasOnline",
+    "#MarcasDeColombia",
+    "#Argentina"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "725 marcas abrieron tienda oficial en 2026; más de 1.900 tiendas oficiales activas; 26 años en Colombia; más de 8 millones de usuarios activos (contenido patrocinado; cifras de la empresa)",
+      "url": "https://forbes.co/negocios/mercado-libre-suma-725-marcas-en-2026-y-supera-las-1-900-tiendas-oficiales-en-colombia"
+    },
+    {
+      "afirmacion": "Mercado Libre superó las 1.900 tiendas oficiales activas tras sumar 725 marcas en 2026, la mayor cifra anual en sus 26 años; más de 8 millones de usuarios activos (contenido en colaboración con Mercado Libre)",
+      "url": "https://www.semana.com/hablan-las-marcas/articulo/mercado-libre-supera-las-1900-tiendas-oficiales-en-colombia-tras-sumar-725-marcas-en-2026/202658/"
+    },
+    {
+      "afirmacion": "Mercado Libre se fundó en agosto de 1999 en un garaje del barrio Saavedra (Buenos Aires); Marcos Galperin estudiaba en Stanford cuando decidió crearla con compañeros",
+      "url": "https://www.iprofesional.com/management/395332-de-un-garage-a-exito-internacional-la-historia-de-mercado-libre"
+    },
+    {
+      "afirmacion": "Marcos Galperin, empresario argentino nacido en Buenos Aires, cofundó Mercado Libre en 1999 mientras estaba en Stanford; la empresa es la mayor tecnológica cotizada de América Latina",
+      "url": "https://en.wikipedia.org/wiki/Marcos_Galperin"
+    },
+    {
+      "afirmacion": "Cómo Mercado Libre se convirtió en la empresa más valiosa de Latinoamérica",
+      "url": "https://expansion.mx/tecnologia/2024/10/21/como-mercado-libre-se-convirtio-empresa-mas-valiosa-latinoamerica"
+    }
+  ]
+}

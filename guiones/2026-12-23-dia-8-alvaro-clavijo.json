@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-23-dia-8-alvaro-clavijo",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién cocina en el [[segundo mejor]] de Latinoamérica?",
+    "dato": "Está en Bogotá",
+    "foto": "1.2",
+    "serie": "Día 8"
+  },
+  "dia": {
+    "n": 8,
+    "marca": "Álvaro Clavijo",
+    "tipo": "persona"
+  },
+  "tema": "Día 8 (persona) de la serie 'hasta que una marca colombiana me dé una entrevista': Álvaro Clavijo, chef bogotano de El Chato. Estudió en la escuela Hofmann de Barcelona y en Le Cordon Bleu de París, cocinó en restaurantes con estrellas Michelin de París, Nueva York y Copenhague, volvió a Bogotá y abrió El Chato (hace casi una década, de forma conservadora). Número 1 de Latin America's 50 Best en 2025, número 2 en 2026 (Guadalajara, 1-dic-2026) y puesto 46 de The World's 50 Best 2026 (Lima, 4-nov-2026). Le compra directo a campesinos, pescadores y pequeños productores",
+  "pregunta_principal": "¿Alguien conoce a Álvaro Clavijo? Etiquétenlo: quiero entrevistarlo.",
+  "respuesta": [
+    "Álvaro Clavijo",
+    "El Chato"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El segundo mejor restaurante de Latinoamérica está en Bogotá. ¿Sabes quién lo cocina?",
+      "titulo": "El [[número 2]] de la región",
+      "destacar": [
+        "segundo mejor",
+        "Bogotá"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "fine dining plating",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "gourmet dish plate",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo eligieron el primero de diciembre, en Guadalajara.",
+      "fecha": "DIC. 2026",
+      "segun": "según Portafolio",
+      "destacar": [
+        "Guadalajara"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "#2",
+          "etiqueta": "Latin America's 50 Best 2026",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "restaurant table setting",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "trophy gold award",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Un año antes había sido el número uno.",
+      "fecha": "DIC. 2025",
+      "destacar": [
+        "número uno"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "#1",
+            "texto": "2025",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "#2",
+            "texto": "2026",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "wine glasses restaurant",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "candle dinner table",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Su chef estudió en Barcelona y París, y trabajó en cocinas con estrellas Michelin.",
+      "destacar": [
+        "Barcelona",
+        "París"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barcelona",
+              "etiqueta": "Barcelona · escuela"
+            },
+            {
+              "lugar": "paris",
+              "etiqueta": "París · Le Cordon Bleu"
+            },
+            {
+              "lugar": "nuevayork",
+              "etiqueta": "Nueva York · cocinas Michelin"
+            }
+          ],
+          "ruta": true
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "barcelona city rooftops",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "copenhagen nyhavn",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero volvió a Bogotá y abrió su propio restaurante.",
+      "destacar": [
+        "su propio restaurante"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Volvió a [[Bogotá]]",
+          "icono": "bombilla"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "bogota mountains monserrate",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "restaurant kitchen fire",
+          "fuente": "pixabay-video"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Su apuesta: comprarle directo a campesinos y pescadores colombianos.",
+      "destacar": [
+        "directo"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Directo a campesinos"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Directo a pescadores"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "andean potatoes colorful",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "fresh fish ice market",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Álvaro Clavijo, de El Chato. En noviembre quedó puesto 46 del mundo.",
+      "segun": "según Forbes",
+      "destacar": [
+        "Álvaro Clavijo",
+        "46"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "#46",
+          "etiqueta": "The World's 50 Best 2026",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "kitchen herbs chopping board",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "dessert plate elegant",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Alguien conoce a Álvaro Clavijo? Etiquétenlo: quiero entrevistarlo.",
+      "destacar": [
+        "Etiquétenlo"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "fine dining plating",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "El Chato, en Chapinero Alto (Bogotá), quedó segundo en The 50 Best Restaurants Latin America 2026, presentada el 1 de diciembre en Guadalajara (Portafolio, 2 dic. 2026; Emol, 2 dic. 2026). Un año antes había sido el número uno de la región, en la ceremonia de Antigua Guatemala (Vanguardia, 4 dic. 2025; Alcaldía de Bogotá, 9 nov. 2026).\n\nSu chef y dueño es el bogotano Álvaro Clavijo. Se formó en la escuela Hofmann de Barcelona y en Le Cordon Bleu de París, y trabajó en cocinas con estrellas Michelin de París, Nueva York y Copenhague (Vanguardia; Bloomberg Línea, 24 jun. 2024). El Chato nació hace casi una década y empezó \"de manera conservadora\", según Vanguardia. Su modelo: comprarle directo a campesinos, pescadores y pequeños productores de Colombia (Forbes Colombia, 5 nov. 2026; Alcaldía de Bogotá).\n\nEl 4 de noviembre, en Lima, El Chato quedó en el puesto 46 de The World's 50 Best Restaurants 2026 (Forbes Colombia; Alcaldía de Bogotá).\n\nFuentes: Portafolio (2 dic. 2026), Emol (2 dic. 2026), Forbes Colombia (5 nov. 2026), Alcaldía de Bogotá (9 nov. 2026), Vanguardia (4 dic. 2025), Bloomberg Línea (24 jun. 2024).",
+  "hashtags": [
+    "#ElChato",
+    "#AlvaroClavijo",
+    "#Bogota",
+    "#GastronomiaColombiana",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "El Chato (Bogotá), del chef y dueño Álvaro Clavijo, segundo en The 50 Best Restaurants Latin America 2026, presentada el 1 de diciembre en Guadalajara; 50 restaurantes de 10 territorios; en 2025 fue primero",
+      "url": "https://www.portafolio.co/negocios/empresas/colombia-tiene-el-segundo-mejor-restaurante-de-america-latina-esta-en-bogota-y-este-es-su-nombre-507567"
+    },
+    {
+      "afirmacion": "El Chato se quedó con el segundo lugar de Latinoamérica 2026, en Guadalajara; primero Kjolle (Lima)",
+      "url": "https://www.emol.com/noticias/Tendencias/2026/12/02/1218819/mejores-restaurantes-america-latina-2026.html"
+    },
+    {
+      "afirmacion": "El Chato, primer lugar de Latin America's 50 Best Restaurants 2025 (Antigua Guatemala, 2-dic-2025); Clavijo se formó en la escuela Hoffman de Barcelona y Le Cordon Bleu de París y trabajó en restaurantes con estrellas Michelin de París, Nueva York y Copenhague; el proyecto nació hace casi una década y empezó de manera conservadora",
+      "url": "https://www.vanguardia.com/colombia/2025/12/04/el-chato-de-bogota-es-elegido-el-mejor-restaurante-de-america-latina-2025/"
+    },
+    {
+      "afirmacion": "Chef bogotano; formación en la Escuela de Hostelería Hofmann (Barcelona) y Le Cordon Bleu (París); trabajó en L'Atelier de Joël Robuchon, Per Se (Nueva York) y Noma (Copenhague); El Chato abrió en 2017",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/quien-es-el-dueno-de-el-chato-el-mejor-restaurante-de-colombia-segun-the-worlds-50-best-restaurants/"
+    },
+    {
+      "afirmacion": "El Chato, puesto 46 de The World's 50 Best Restaurants 2026 (Lima, 4-nov-2026); mejor restaurante de Latinoamérica 2025; cadenas directas con pequeños agricultores, pescadores y recolectores",
+      "url": "https://forbes.co/forbes-life/dos-restaurantes-colombianos-entre-los-50-mejores-del-mundo"
+    },
+    {
+      "afirmacion": "El Chato, en Chapinero Alto, puesto 46 de The World's 50 Best 2026; primero de Latin America's 50 Best 2025; trabaja con campesinos, pescadores y pequeños productores",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-11/el-chato-de-bogota-entre-los-50-mejores-restaurantes-del-mundo-en-202"
+    },
+    {
+      "afirmacion": "Web oficial de El Chato (https://elchato.co): enlaza instagram.com/elchato_rest",
+      "url": "https://brandfetch.com/elchato.co.md"
+    }
+  ]
+}

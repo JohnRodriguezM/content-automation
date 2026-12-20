@@ -1,0 +1,281 @@
+{
+  "id": "2026-12-23-d1-contra-oxxo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[D1]] o [[Oxxo]]?",
+    "dato": "¿Quién está detrás?",
+    "foto": "2.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "D1 contra Oxxo: D1 pasa de 2.700 tiendas (2.745 en feb-2026; 2.850 en ago-2026) y vendió $21,6 billones en 2025; Oxxo llegó a su tienda 700 en nov-2026, espera más de $1,6 billones en 2026 y abre una tienda cada tres días. D1 la fundaron en Medellín en 2009 el chileno Michel Olmi y el venezolano Luis Abudei; hoy es de Valorem (familia Santo Domingo, 60,25 %). Oxxo es de FEMSA (México) y Colombia es su segundo mercado por tiendas",
+  "pregunta_principal": "¿Tú compras en D1 o en Oxxo?",
+  "respuesta": [
+    "Santo Domingo",
+    "FEMSA"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] D1 tiene casi cuatro veces más tiendas que Oxxo. ¿Sabes quién está detrás de cada una?",
+      "titulo": "D1 contra [[Oxxo]]",
+      "destacar": [
+        "cuatro veces"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "convenience store night",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Tiendas D1 Bog may 2018 - 2",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "D1 pasa de 2.700. Oxxo acaba de llegar a 700.",
+      "fecha": "2026",
+      "destacar": [
+        "2.700",
+        "700"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Tiendas en Colombia (2026)",
+          "items": [
+            {
+              "texto": "D1",
+              "valor": 2850,
+              "etiqueta": "+2.700"
+            },
+            {
+              "texto": "Oxxo",
+              "valor": 700,
+              "etiqueta": "700"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "OXXO store",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "shopping basket groceries",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En plata, D1 vendió 21,6 billones en 2025.",
+      "segun": "según Mall & Retail",
+      "fecha": "2025",
+      "destacar": [
+        "21,6 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$21,6 bill",
+          "etiqueta": "ventas de D1 en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Interior de una Tienda D1 en Ábrego",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "colombia money",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Oxxo espera 1,6 billones. Pero abre una tienda cada tres días.",
+      "destacar": [
+        "cada tres días"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$21,6 bill",
+            "texto": "D1 (2025)",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "+$1,6 bill",
+            "texto": "Oxxo (2026)",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "coffee cup to go",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "shop opening sign",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Lo curioso: a D1 la fundaron un chileno y un venezolano.",
+      "fecha": "2009",
+      "destacar": [
+        "chileno",
+        "venezolano"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "medellin",
+              "etiqueta": "Medellín · primera D1 (2009)"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "chile flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "venezuela flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Hoy es de Valorem, de los Santo Domingo. Colombianos.",
+      "segun": "según Portafolio",
+      "destacar": [
+        "Santo Domingo"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "60,25 %",
+          "etiqueta": "de D1 es de Valorem",
+          "progreso": 0.6025
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelves products",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "colombian flag waving",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y Oxxo es de FEMSA, mexicana. Colombia ya es su segundo país.",
+      "destacar": [
+        "FEMSA",
+        "mexicana"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "monterrey",
+          "etiqueta": "FEMSA · Monterrey"
+        }
+      ],
+      "imagenes": [
+        {
+          "busqueda": "monterrey mexico city",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "mexico flag",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras en D1 o en Oxxo?",
+      "destacar": [
+        "D1",
+        "Oxxo"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "convenience store night",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "D1 contra Oxxo: dos formas de llegarle a la tienda de barrio. D1 tenía 2.745 tiendas en febrero (La República) y 2.850 en agosto de 2026, con planes de abrir \"casi una por día\" (Valora Analitik). En 2025 vendió $21,6 billones y fue el primer comercio del país, según el ranking de Mall & Retail que publicó El Colombiano.\n\nOxxo abrió su tienda 700 en Colombia a finales de noviembre (Portafolio; Technocio) y hoy abre una cada tres días; espera cerrar 2026 con ingresos superiores a $1,6 billones (Portafolio; Valora Analitik). Colombia ya es su segundo mercado por número de tiendas, después de México.\n\nLos dueños: D1 nació en Medellín en 2009, fundada por el chileno Michel Olmi y el venezolano Luis Abudei; hoy el 60,25 % es de Valorem, el holding de la familia Santo Domingo (Portafolio; Cambio). Oxxo es de FEMSA, el grupo mexicano (Portafolio; Forbes Colombia).\n\nFuentes: Valora Analitik (18 ago. 2026 y dic. 2026), La República (feb. 2026), El Colombiano (17 jul. 2026), Portafolio (24 jun. 2025 y 24 nov. 2026), Technocio (28 nov. 2026), Cambio (nov. 2024), Forbes Colombia (5 nov. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#D1",
+    "#Oxxo",
+    "#GuerraDeMarcas",
+    "#Supermercados"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "D1: 2.850 tiendas, 28.000 empleados, plan de abrir 300-400 tiendas ('casi una por día')",
+      "url": "https://www.valoraanalitik.com/?p=606497"
+    },
+    {
+      "afirmacion": "D1 tenía 2.745 tiendas en febrero de 2026",
+      "url": "https://www.larepublica.co/empresas/las-grandes-cadenas-del-formato-hard-discount-superaran-4-700-tiendas-este-ano-4326966"
+    },
+    {
+      "afirmacion": "D1, primer retail de Colombia, con ingresos de $21,6 billones en 2025 (ranking de Mall & Retail)",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    },
+    {
+      "afirmacion": "D1: ingresos de 21,56 billones de pesos en 2025",
+      "url": "https://www.valoraanalitik.com/formula-d1-ganancias-200-tiendas-al-ano/"
+    },
+    {
+      "afirmacion": "Oxxo, de Femsa, inaugura su tienda 700 en Colombia (26-nov-2026); Colombia es su segundo mercado por número de tiendas después de México; espera ingresos superiores a $1,6 billones en 2026",
+      "url": "https://www.portafolio.co/negocios/comercio/colombia-protagonista-en-la-operacion-internacional-de-oxxo-que-proyecta-crecer-20-este-ano-en-el-pais-507009"
+    },
+    {
+      "afirmacion": "Oxxo abrió su tienda número 700; abre una tienda cada tres días en promedio; nació en México; Colombia es su segundo mercado",
+      "url": "https://www.technocio.com/oxxo-alcanza-las-700-tiendas-en-colombia-y-fortalece-su-apuesta-por-el-crecimiento-en-el-pais/"
+    },
+    {
+      "afirmacion": "Oxxo alcanzó 700 tiendas en 2026, hoy abre una cada tres días e ingresos cercanos a 1,7 billones",
+      "url": "https://www.valoraanalitik.com/oxxo-apuntaria-abrir-una-tienda-cada-dos-dias-en-colombia/"
+    },
+    {
+      "afirmacion": "D1 la fundaron en Medellín en 2009 el chileno Michel Olmi y el venezolano Luis Abudei; Valorem (grupo Santo Domingo) tiene el 60,25 %",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-el-dueno-de-tiendas-d1-y-como-obtuvo-la-empresa-en-colombia-633834"
+    },
+    {
+      "afirmacion": "D1 nació en 2009 en Medellín, fundada por el chileno Michel Olmi y el venezolano Luis Abudei; hoy es de Valorem, conglomerado de la familia Santo Domingo",
+      "url": "https://cambiocolombia.com/empresas/articulo/2024/11/d1-las-tiendas-de-bajo-costo-que-en-15-anos-dominaron-el-negocio-de-los-supermercados-en/"
+    },
+    {
+      "afirmacion": "Oxxo es del grupo FEMSA; Colombia es su segundo mercado por número de tiendas después de México",
+      "url": "https://forbes.co/2025/11/05/negocios/asi-es-como-oxxo-esta-conquistando-a-colombia-tienda-por-tienda-cierran-el-202"
+    }
+  ]
+}

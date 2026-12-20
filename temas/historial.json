@@ -4736,7 +4736,7 @@
     ],
     "categoria": "marcas-colombia",
     "franja": "21:00",
-    "cierre": "problema"
+    "cierre": "bando"
   },
   {
     "id": "2026-12-20-banrep-sube-12-50",
@@ -4931,7 +4931,7 @@
       "Grupo Nutresa"
     ],
     "franja": "21:00",
-    "cierre": "problema",
+    "cierre": "bando",
     "narrador": "john",
     "categoria": "marcas-colombia"
   },
@@ -4949,5 +4949,92 @@
     "cierre": "envio",
     "tipo": "parte2",
     "parte_de": "2026-12-18-juan-valdez-contra-starbucks"
+  },
+  {
+    "id": "2026-12-23-milo-australia",
+    "narrador": "john",
+    "categoria": "marcas-colombia",
+    "tema": "Milo: se produce en la planta de Nestlé en Bugalagrande (Valle del Cauca) desde 1960 y llegó a Colombia en 1944; 75 % de penetración en hogares (Kantar) y, según Nestlé, 60 % del mercado de modificadores de leche; lo inventó el químico Thomas Mayne en Australia en 1934, pensado para nutrir a los niños durante la Gran Depresión; es de Nestlé (Suiza)",
+    "pilar": "negocios",
+    "protagonistas": [
+      "Milo",
+      "Nestlé"
+    ],
+    "franja": "07:30",
+    "cierre": "promesa"
+  },
+  {
+    "id": "2026-12-23-dia-8-alvaro-clavijo",
+    "narrador": "john",
+    "categoria": "marcas-colombia",
+    "tema": "Día 8 (persona) de la serie 'hasta que una marca colombiana me dé una entrevista': Álvaro Clavijo, chef bogotano de El Chato. Estudió en la escuela Hofmann de Barcelona y en Le Cordon Bleu de París, cocinó en restaurantes con estrellas Michelin de París, Nueva York y Copenhague, volvió a Bogotá y abrió El Chato (hace casi una década, de forma conservadora). Número 1 de Latin America's 50 Best en 2025, número 2 en 2026 (Guadalajara, 1-dic-2026) y puesto 46 de The World's 50 Best 2026 (Lima, 4-nov-2026). Le compra directo a campesinos, pescadores y pequeños productores",
+    "pilar": "biografias",
+    "protagonistas": [
+      "Álvaro Clavijo",
+      "El Chato"
+    ],
+    "franja": "10:30",
+    "serie": "dia",
+    "dia": 8,
+    "experimento": "E9",
+    "cierre": "dia"
+  },
+  {
+    "id": "2026-12-23-ara-contra-exito",
+    "narrador": "john",
+    "categoria": "marcas-colombia",
+    "tema": "Ara contra Éxito: en 2025 el Éxito facturó $16,9 billones y Ara $16,37 billones (Supersociedades / Mapa Nacional del Retail); en el primer semestre de 2026 Ara vendió $8,5 billones y creció 21 %, mientras el Éxito en Colombia creció 4,2 % a septiembre ($12,6 billones). Ninguno es colombiano: Ara es de Jerónimo Martins (Portugal, fundada en Lisboa en 1792) y el Éxito de la familia Calleja (El Salvador), con el 86,84 %",
+    "pilar": "negocios",
+    "protagonistas": [
+      "Ara",
+      "Éxito",
+      "Jerónimo Martins",
+      "Calleja"
+    ],
+    "franja": "12:30",
+    "cierre": "bando"
+  },
+  {
+    "id": "2026-12-23-avianca-107-anos-klm",
+    "narrador": "john",
+    "categoria": "marcas-colombia",
+    "tema": "Avianca cumplió 107 años el 5-dic-2026: nació en Barranquilla el 5-dic-1919 como SCADTA, fundada por cinco colombianos y tres alemanes; primer vuelo oficial Barranquilla-Girardot en octubre de 1920; es la segunda aerolínea más antigua del mundo que sigue volando; la primera es KLM, fundada el 7-oct-1919 en Holanda, menos de dos meses antes; hoy Avianca tiene más de 160 rutas y más de 15.000 empleados",
+    "pilar": "negocios",
+    "protagonistas": [
+      "Avianca",
+      "KLM",
+      "SCADTA"
+    ],
+    "franja": "16:30",
+    "cierre": "promesa"
+  },
+  {
+    "id": "2026-12-23-d1-contra-oxxo",
+    "narrador": "john",
+    "categoria": "marcas-colombia",
+    "tema": "D1 contra Oxxo: D1 pasa de 2.700 tiendas (2.745 en feb-2026; 2.850 en ago-2026) y vendió $21,6 billones en 2025; Oxxo llegó a su tienda 700 en nov-2026, espera más de $1,6 billones en 2026 y abre una tienda cada tres días. D1 la fundaron en Medellín en 2009 el chileno Michel Olmi y el venezolano Luis Abudei; hoy es de Valorem (familia Santo Domingo, 60,25 %). Oxxo es de FEMSA (México) y Colombia es su segundo mercado por tiendas",
+    "pilar": "negocios",
+    "protagonistas": [
+      "D1",
+      "Oxxo",
+      "Valorem",
+      "FEMSA"
+    ],
+    "franja": "19:30",
+    "cierre": "bando"
+  },
+  {
+    "id": "2026-12-23-mercado-libre-725-marcas",
+    "narrador": "john",
+    "categoria": "marcas-colombia",
+    "tema": "Mercado Libre en Colombia: según la empresa, en 2026 sumó 725 marcas con tienda oficial (récord en sus 26 años en el país) y supera las 1.900 tiendas oficiales activas, con más de 8 millones de usuarios activos (contenido patrocinado en Forbes y Semana). Nació en agosto de 1999 en un garaje del barrio Saavedra, en Buenos Aires, fundada por el argentino Marcos Galperin mientras estudiaba en Stanford; hoy es la tecnológica cotizada más grande de Latinoamérica",
+    "pilar": "tecnologia",
+    "protagonistas": [
+      "Mercado Libre",
+      "Marcos Galperin"
+    ],
+    "franja": "21:00",
+    "cierre": "bando",
+    "angulo": "latam"
   }
 ]
