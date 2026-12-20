@@ -1221,9 +1221,10 @@
         "postId": "6b27dd72f0e75d0e5e92da58",
         "franja": "carrusel 12:00",
         "cuando": "2026-12-20T12:00",
-        "estado": "scheduled",
+        "estado": "failed",
         "url": "",
-        "en": "2026-12-20T13:50:52.442Z"
+        "en": "2026-12-20T13:50:52.442Z",
+        "error": "TikTok is currently rejecting photo posts that omit a Commercial Music track (a TikTok-side issue we have reported). Workaround: attach a track via tiktokSettings.musicSoundInfo.musicSoundId (from GET /v1/accounts/{accountId}/tiktok/commercial-music) on a non-draft post, or publish as a video post."
       },
       "2026-12-20-dia-5-silvia-tcherassi": {
         "postId": "6b27dd7e1c3e55fed42e7f71",
@@ -1237,8 +1238,8 @@
         "postId": "6b27f99569e1a7948e5ad3da",
         "franja": "12:30",
         "cuando": "2026-12-20T12:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7721440164379135233",
         "en": "2026-12-20T15:50:54.115Z"
       }
     },
@@ -2416,8 +2417,8 @@
         "postId": "6b27f99ad4e0da3719b46f6b",
         "franja": "12:30",
         "cuando": "2026-12-20T12:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=v0zob3J5DsY",
         "en": "2026-12-20T15:50:54.115Z"
       }
     }
