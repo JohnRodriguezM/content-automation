@@ -60,8 +60,9 @@
           "filtro": "ninguno"
         },
         {
-          "busqueda": "magdalena river boat",
-          "fuente": "pixabay"
+          "busqueda": "Port of Barranquilla",
+          "modo": "relleno",
+          "filtro": "ninguno"
         }
       ]
     },
@@ -158,13 +159,13 @@
         {
           "tipo": "contraste",
           "antes": {
-            "valor": "7 oct 1919",
-            "texto": "KLM",
+            "valor": "octubre",
+            "texto": "KLM · 1919",
             "icono": "reloj"
           },
           "despues": {
-            "valor": "5 dic 1919",
-            "texto": "Avianca",
+            "valor": "diciembre",
+            "texto": "Avianca · 1919",
             "icono": "reloj"
           }
         }
@@ -216,8 +217,9 @@
       ],
       "imagenes": [
         {
-          "busqueda": "airplane takeoff runway",
-          "fuente": "pixabay-video"
+          "busqueda": "Avianca Airbus A320neo",
+          "modo": "relleno",
+          "filtro": "ninguno"
         }
       ]
     }
