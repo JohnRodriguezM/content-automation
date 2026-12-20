@@ -246,6 +246,21 @@ async function prepararCarrusel(id) {
   return { id, clave: `carrusel:${id}`, laminas: archivos, texto, titulo: titulo.replace(/#\S+/g, "").slice(0, 90).trim() };
 }
 
+// 20-dic: TikTok rechaza los carruseles de fotos sin una canción de la Commercial Music Library ("rejecting photo posts
+// that omit a Commercial Music track"; auto_add_music ya no basta). Se le pone una canción en tendencia en Colombia
+// (clip.id, como recomienda Zernio). Si no se puede leer la lista, el carrusel sale como antes.
+let _musica;
+async function musicaCarrusel(semilla) {
+  if (_musica === undefined) {
+    try {
+      const r = await z("GET", `/accounts/${CUENTAS.tiktok}/tiktok/commercial-music?countryCode=CO`);
+      _musica = (r.tracks || []).map((t) => t.clip?.id || t.id).filter(Boolean).slice(0, 20);
+    } catch (err) { log(`  música comercial: ${err.message}`); _musica = []; }
+  }
+  if (!_musica.length) return null;
+  let n = 0; for (const ch of semilla) n = (n * 31 + ch.charCodeAt(0)) >>> 0;
+  return _musica[n % _musica.length];
+}
 async function crearCarrusel(v, cuando) {
   const mediaItems = [];
   for (const l of v.laminas) {
@@ -262,6 +277,8 @@ async function crearCarrusel(v, cuando) {
       description: v.texto, auto_add_music: true, content_preview_confirmed: true, express_consent_given: true,
     },
   };
+  const cancion = await musicaCarrusel(v.id);
+  if (cancion) body.tiktokSettings.musicSoundInfo = { musicSoundId: cancion };
   if (cuando === "ahora") body.publishNow = true;
   else { body.scheduledFor = `${cuando}:00`; body.timezone = "America/Bogota"; }
   const r = await z("POST", "/posts", body, { "Idempotency-Key": `tiktok-carrusel-${v.id}-${cuando}` });
