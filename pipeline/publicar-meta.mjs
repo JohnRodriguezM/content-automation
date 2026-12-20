@@ -31,6 +31,7 @@
  *      node pipeline/publicar-meta.mjs publicar
  * Nunca imprime tokens.
  */
+import { readFileSync } from "node:fs";
 import { readFile, writeFile, mkdir, appendFile, rm, readdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -166,8 +167,10 @@ async function bajar(dir, nombre) {
 }
 
 // Temas que pasaron de 17.000 vistas en TikTok (TikTok Studio, 5-dic-2026), de más a menos.
-const PRIORIDAD = ["carrefour-contra-exito", "bancolombia-sura", "oxxo-femsa", "avianca-abra", "falabella-compra-corona",
+// Desde el 19-dic manda temas/archivo-prioridad.json (ids de guion ordenados por vistas en TikTok); esta lista queda de respaldo.
+const PRIORIDAD_VIEJA = ["carrefour-contra-exito", "bancolombia-sura", "oxxo-femsa", "avianca-abra", "falabella-compra-corona",
   "coca-cola-femsa", "cencosud-makro", "claro-carlos-slim", "primax-uno-corp"];
+const PRIORIDAD = (() => { try { return JSON.parse(readFileSync("temas/archivo-prioridad.json", "utf8")).orden.map((id) => id.slice(11)); } catch { return PRIORIDAD_VIEJA; } })();
 // 6-dic: no salen del archivo los que ya no sirven: resultados de una empresa que la gente no usa (Tecnoglass), una norma
 // que puede haber cambiado (IVA de Shein y Temu) y el Presto viejo (sale la versión nueva, presto-nutresa).
 const EXCLUIR = ["tecnoglass-aranceles", "shein-temu-iva", "presto-rescate"];

@@ -202,6 +202,16 @@ if (TIPO === "revision") {
       if (nueva.narrador === "john" && nueva.categoria === "marcas-colombia" && id.slice(0, 10) >= "2026-12-20" &&
           !["07:30", "10:30", "12:30", "14:30", "16:30", "19:30", "21:00", "21:45", "pausado"].includes(nueva.franja))
         throw new Error(`${id}: la franja ${nueva.franja} no se publica desde el 20-dic (John, 19-dic: 6 guiones de calendario por día: 07:30, 10:30, 12:30, 16:30, 19:30 y 21:00). No escribas guiones para esa franja.`);
+      // Solo marcas de primera fila (John, 19-dic): todos los hits del canal salieron de marcas que la gente usa a diario.
+      // Aplica a los guiones nuevos de calendario y noticias de John (no al Día ni a las partes 2 de un hit).
+      if (nueva.narrador === "john" && nueva.categoria === "marcas-colombia" && i < 0 && nueva.serie !== "dia" && nueva.tipo !== "parte2") {
+        const norm = (t) => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z0-9&' ]+/g, " ").trim();
+        const lista = Object.values(JSON.parse(await readFile("temas/marcas-primera-fila.json", "utf8")).categorias).flat().map(norm);
+        const prot = (nueva.protagonistas || []).map(norm);
+        const esta = (p) => lista.some((m) => (" " + p + " ").includes(" " + m + " "));
+        if (!prot.some(esta))
+          throw new Error(`${id}: ninguna marca de "protagonistas" (${(nueva.protagonistas || []).join(", ") || "vacío"}) está en temas/marcas-primera-fila.json. Desde el 19-dic (John) el calendario y las noticias van solo con marcas de primera fila: escoge otra marca de esa lista (o una rivalidad entre dos de ellas) y pon su nombre tal cual en protagonistas.`);
+      }
       // el id primero, como en el resto del archivo
       const ordenada = { id, ...Object.fromEntries(Object.entries(nueva).filter(([k]) => k !== "id")) };
       if (i >= 0) h[i] = ordenada; else h.push(ordenada);
