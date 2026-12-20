@@ -1175,9 +1175,10 @@
         "postId": "6b270c497a5408082daeb9e9",
         "franja": "carrusel 20:45",
         "cuando": "2026-12-19T20:45",
-        "estado": "scheduled",
+        "estado": "failed",
         "url": "",
-        "en": "2026-12-19T22:58:18.095Z"
+        "en": "2026-12-19T22:58:18.095Z",
+        "error": "TikTok is currently rejecting public photo posts (a TikTok-side issue we have reported). Video posts and photo posts with Followers, Friends or Only-me visibility work. Retry later or change visibility."
       },
       "2026-12-19-juan-valdez-contra-starbucks-parte-2": {
         "estado": "omitido",
@@ -1196,7 +1197,7 @@
         "postId": "6b270c73123eddd2d46bacd0",
         "franja": "20:15",
         "cuando": "2026-12-19T20:15",
-        "estado": "scheduled",
+        "estado": "published",
         "url": "",
         "en": "2026-12-19T22:58:18.095Z"
       },
@@ -2367,16 +2368,16 @@
         "postId": "6b270c74123eddd2d46bacde",
         "franja": "20:15",
         "cuando": "2026-12-19T20:15",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=jPVBLboBfOo",
         "en": "2026-12-19T22:58:18.095Z"
       },
       "2026-12-19-coopidrogas-droguistas": {
         "postId": "6b27248baa6fa060cc1825a5",
         "franja": "21:00",
         "cuando": "2026-12-19T21:00",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=FBxvjUWjDD8",
         "en": "2026-12-20T00:42:42.215Z"
       }
     }
