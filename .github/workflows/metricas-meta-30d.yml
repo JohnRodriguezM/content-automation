@@ -1,0 +1,16 @@
+name: Métricas IG y FB · 30 días
+
+# Tendencia de vistas en Instagram y Facebook. Solo números y fechas. Nunca imprime tokens.
+on:
+  workflow_dispatch:
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    env:
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node pipeline/metricas-meta-30d.mjs
