@@ -57,27 +57,34 @@ const FRANJAS_JOHN = [
   { hora: "07:30", corto: "07:30", hasta: "2026-12-12" },
   // Experimento IG1 (estrategia por red, 11-dic): desde el 13-dic la franja de 07:30 de Instagram y Facebook sale del
   // archivo (tercera franja de archivo); el corto de 07:30 sigue en TikTok y YouTube. Se decide el 19-dic.
-  { hora: "07:30", desde: "2026-12-13" }, // archivo
+  { hora: "07:30", desde: "2026-12-13", hasta: "2026-12-19" }, // archivo
   { hora: "11:30", hasta: "2026-12-05" }, // archivo (hasta el 5-dic)
-  { hora: "10:30", corto: "10:30", desde: "2026-12-06" },
-  { hora: "13:30", corto: "12:30" },
+  { hora: "10:30", corto: "10:30", desde: "2026-12-06", hasta: "2026-12-19" },
+  { hora: "13:30", corto: "12:30", hasta: "2026-12-19" },
   { hora: "15:30", corto: "14:30", desde: "2026-12-06", hasta: "2026-12-07" }, // hasta el 7-dic: la parte 2 desplazaba al archivo
   // Desde el 8-dic las partes 2 (y la noticia desplazada) salen en su propia franja y no le quitan el puesto al archivo,
   // que es lo que más rinde en Instagram (6-dic: 63.000 de 112.000 vistas). Si ese día no hay, la franja se salta.
-  { hora: "14:30", corto: "14:30", soloCorto: true, desde: "2026-12-08" },
-  { hora: "15:30", desde: "2026-12-08" }, // archivo
+  { hora: "14:30", corto: "14:30", soloCorto: true, desde: "2026-12-08", hasta: "2026-12-19" },
+  { hora: "15:30", desde: "2026-12-08", hasta: "2026-12-19" }, // archivo
   // Meta de 20.000 al 5-ene (John, 14-dic): Instagram es el que convierte (~2,8 seguidores por 1.000 vistas) y no recibía
   // los cortos de las 13:30 y las 21:00 de TikTok. Desde el 14-dic salen también aquí (sin corto, la franja usa el archivo).
-  { hora: "11:30", corto: "13:30", desde: "2026-12-14" },
-  { hora: "17:30", corto: "16:30" },
-  { hora: "19:30", corto: "19:30" },
+  { hora: "11:30", corto: "13:30", desde: "2026-12-14", hasta: "2026-12-19" },
+  { hora: "17:30", corto: "16:30", hasta: "2026-12-19" },
+  { hora: "19:30", corto: "19:30", hasta: "2026-12-19" },
   { hora: "21:30", corto: "21:45", desde: "2026-12-06", hasta: "2026-12-07" }, // hasta el 7-dic: archivo salvo parte 2
-  { hora: "20:30", corto: "21:00", desde: "2026-12-14" },
-  { hora: "21:30", desde: "2026-12-08" }, // archivo
-  { hora: "22:30", corto: "21:45", soloCorto: true, desde: "2026-12-08" }, // parte 2 de las 21:45 de TikTok
+  { hora: "20:30", corto: "21:00", desde: "2026-12-14", hasta: "2026-12-19" },
+  { hora: "21:30", desde: "2026-12-08", hasta: "2026-12-19" }, // archivo
+  { hora: "22:30", corto: "21:45", soloCorto: true, desde: "2026-12-08", hasta: "2026-12-19" }, // parte 2 de las 21:45 de TikTok
   // Estrategia por red (11-dic): Instagram y Facebook se quedan en 7 reels al día (4 cortos nuevos + 3 de archivo) más
   // partes 2 y carruseles. Los extra de calendario (13:30, 21:00 y, si se sube a 10, 11:30, 15:30 y 20:15) salen solo en
   // TikTok y YouTube: así cada franja de aquí tiene su corrida y el publicador no se atrasa.
+  // Menos volumen (John, 19-dic): con 12-17 piezas al día la mediana por reel cayó de ~2.200 a ~800 vistas en IG.
+  // Desde el 20-dic: 5 reels al día (4 cortos + 1 de archivo, el que más rinde) y sin carruseles de feed.
+  { hora: "10:30", corto: "10:30", desde: "2026-12-20" },
+  { hora: "13:30", corto: "12:30", desde: "2026-12-20" },
+  { hora: "17:30", corto: "16:30", desde: "2026-12-20" },
+  { hora: "19:30", corto: "19:30", desde: "2026-12-20" },
+  { hora: "21:30", desde: "2026-12-20" }, // archivo
 ];
 
 // Sebas: cada franja publica su corto de esa misma hora; si ese día no hay, la franja se salta (no tiene archivo).
@@ -89,8 +96,8 @@ const FRANJAS = D.franjas ? D.franjas.map((h) => ({ hora: h, corto: h, soloCorto
 const FRANJAS_CARRUSEL = DUENO !== "john" ? (D.carruseles?.meta || []) : [
   // IG2 (estrategia.md, desde el 20-dic): si ese día hay una lista en listas/<fecha>-lista-*.json, el carrusel de las
   // 13:30 es la lista (carrusel guardable); si no hay, el del corto de las 07:30 como siempre.
-  { hora: "13:30", corto: "07:30", desde: "2026-12-11", listaDesde: "2026-12-20" },
-  { hora: "21:30", corto: "19:30", desde: "2026-12-11" }, // Guerra de marcas: la que más comentarios saca
+  { hora: "13:30", corto: "07:30", desde: "2026-12-11", hasta: "2026-12-19", listaDesde: "2026-12-20" },
+  { hora: "21:30", corto: "19:30", desde: "2026-12-11", hasta: "2026-12-19" }, // Guerra de marcas: la que más comentarios saca
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -137,7 +144,7 @@ function carruselesVencidos(e, ahora = new Date()) {
     const fecha = fechaBogota(new Date(ahora.getTime() - dias * 24 * 3600e3));
     for (const f of FRANJAS_CARRUSEL) {
       const t = horaFranja(fecha, f.hora);
-      if (t > ahora || ahora - t > 24 * 3600e3 || (f.desde && fecha < f.desde)) continue;
+      if (t > ahora || ahora - t > 24 * 3600e3 || (f.desde && fecha < f.desde) || (f.hasta && fecha > f.hasta)) continue;
       const clave = `carrusel ${fecha} ${f.hora}`;
       if (!franjaLista(e.franjas[clave])) out.push({ clave, fecha, t, ...f });
     }

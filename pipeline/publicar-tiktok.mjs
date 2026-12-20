@@ -179,13 +179,17 @@ async function revisar(e) {
 }
 
 /** Cortos de hoy (de las franjas) que les falta alguna red. */
+// Menos volumen (John, 19-dic): desde el 20-dic John publica solo estas franjas por red (TikTok 6 videos, YouTube 2) y
+// sin carruseles de TikTok ni archivo de YouTube. Los demás cortos del día quedan en Drive sin publicar.
+const LIMITE = DUENO === "john" ? { desde: "2026-12-20", tiktok: ["07:30", "10:30", "12:30", "16:30", "19:30", "21:00"], youtube: ["12:30", "19:30"] } : null;
+const permitido = (red, franja, hoy) => !LIMITE || hoy < LIMITE.desde || LIMITE[red]?.includes(franja);
 async function cortosDeHoy(e, ahora) {
   const hoy = fechaBogota(ahora);
   if (hoy < INICIO) return [];
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
   return h
     .filter((x) => esDelDueno(x) && esDelDia(x, hoy) && /^\d\d:\d\d$/.test(x.franja || "") && x.publicado !== true)
-    .map((x) => ({ id: x.id, franja: x.franja, t: horaFranja(hoy, x.franja), cuando: `${hoy}T${x.franja}`, faltan: REDES.filter((r) => !hecho(e, r, x.id)) }))
+    .map((x) => ({ id: x.id, franja: x.franja, t: horaFranja(hoy, x.franja), cuando: `${hoy}T${x.franja}`, faltan: REDES.filter((r) => !hecho(e, r, x.id) && permitido(r, x.franja, hoy)) }))
     .filter((x) => x.faltan.length)
     .sort((a, b) => a.t - b.t);
 }
@@ -267,6 +271,7 @@ async function crearCarrusel(v, cuando) {
 async function carruselesTikTok(e, ahora) {
   if (!REDES.includes("tiktok")) return;
   const hoy = fechaBogota(ahora);
+  if (LIMITE && hoy >= LIMITE.desde) return;
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
   for (const c of CARRUSELES) {
     if (hoy < c.desde) continue;
@@ -338,7 +343,7 @@ async function prepararIg(it) {
 async function archivoYouTube(e, ahora) {
   if (!REDES.includes("youtube") || DUENO !== "john") return; // el archivo de YouTube es de John
   const hoy = fechaBogota(ahora);
-  if (hoy < INICIO) return;
+  if (hoy < INICIO || (LIMITE && hoy >= LIMITE.desde)) return;
   const cuando = `${hoy}T${FRANJA_ARCHIVO}`;
   if (Object.values(e.posts.youtube).some((r) => r.cuando === cuando || r.franja === `archivo ${hoy}`)) return;
   const horas = (horaFranja(hoy, FRANJA_ARCHIVO) - ahora) / 3600e3;
