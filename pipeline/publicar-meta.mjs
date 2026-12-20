@@ -79,12 +79,15 @@ const FRANJAS_JOHN = [
   // partes 2 y carruseles. Los extra de calendario (13:30, 21:00 y, si se sube a 10, 11:30, 15:30 y 20:15) salen solo en
   // TikTok y YouTube: así cada franja de aquí tiene su corrida y el publicador no se atrasa.
   // Menos volumen (John, 19-dic): con 12-17 piezas al día la mediana por reel cayó de ~2.200 a ~800 vistas en IG.
-  // Desde el 20-dic: 5 reels al día (4 cortos + 1 de archivo, el que más rinde) y sin carruseles de feed.
+  // Desde el 20-dic: 5 reels al día (4 cortos + 1 de archivo, el que más rinde), las partes 2 cuando hay hit, y sin
+  // carruseles de feed (sacan 30-450 vistas).
   { hora: "10:30", corto: "10:30", desde: "2026-12-20" },
   { hora: "13:30", corto: "12:30", desde: "2026-12-20" },
   { hora: "17:30", corto: "16:30", desde: "2026-12-20" },
   { hora: "19:30", corto: "19:30", desde: "2026-12-20" },
   { hora: "21:30", desde: "2026-12-20" }, // archivo
+  { hora: "14:30", corto: "14:30", soloCorto: true, desde: "2026-12-20" }, // parte 2 (solo si hubo hit)
+  { hora: "22:30", corto: "21:45", soloCorto: true, desde: "2026-12-20" }, // parte 2 (solo si hubo hit)
 ];
 
 // Sebas: cada franja publica su corto de esa misma hora; si ese día no hay, la franja se salta (no tiene archivo).

@@ -197,6 +197,11 @@ if (TIPO === "revision") {
       if (!nueva.narrador || !nueva.categoria || !(FRANJA.test(nueva.franja || "") || nueva.franja === "pausado"))
         throw new Error(`${id}: el historial necesita narrador, categoria y franja (HH:MM o "pausado")`);
       if (i >= 0 && !it.reemplazar) throw new Error(`${id}: ya está en el historial`);
+      // Menos volumen (John, 19-dic): desde el 20-dic el canal de John produce 6 guiones de calendario por día
+      // (07:30, 10:30, 12:30, 16:30, 19:30 y 21:00) más las partes 2 (14:30 y 21:45). Lo demás no se publica.
+      if (nueva.narrador === "john" && nueva.categoria === "marcas-colombia" && id.slice(0, 10) >= "2026-12-20" &&
+          !["07:30", "10:30", "12:30", "14:30", "16:30", "19:30", "21:00", "21:45", "pausado"].includes(nueva.franja))
+        throw new Error(`${id}: la franja ${nueva.franja} no se publica desde el 20-dic (John, 19-dic: 6 guiones de calendario por día: 07:30, 10:30, 12:30, 16:30, 19:30 y 21:00). No escribas guiones para esa franja.`);
       // el id primero, como en el resto del archivo
       const ordenada = { id, ...Object.fromEntries(Object.entries(nueva).filter(([k]) => k !== "id")) };
       if (i >= 0) h[i] = ordenada; else h.push(ordenada);

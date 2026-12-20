@@ -179,9 +179,10 @@ async function revisar(e) {
 }
 
 /** Cortos de hoy (de las franjas) que les falta alguna red. */
-// Menos volumen (John, 19-dic): desde el 20-dic John publica solo estas franjas por red (TikTok 6 videos, YouTube 2) y
-// sin carruseles de TikTok ni archivo de YouTube. Los demás cortos del día quedan en Drive sin publicar.
-const LIMITE = DUENO === "john" ? { desde: "2026-12-20", tiktok: ["07:30", "10:30", "12:30", "16:30", "19:30", "21:00"], youtube: ["12:30", "19:30"] } : null;
+// Menos volumen (John, 19-dic): desde el 20-dic John publica 6 videos de calendario en TikTok (más las partes 2 de los
+// hits, 14:30 y 21:45) y 2 en YouTube, sin archivo de YouTube. Los carruseles de TikTok siguen (son lo más visto del día
+// y reusan el guion de su video: no cuestan producción). guardar.mjs ya no acepta guiones de John en las otras franjas.
+const LIMITE = DUENO === "john" ? { desde: "2026-12-20", tiktok: ["07:30", "10:30", "12:30", "14:30", "16:30", "19:30", "21:00", "21:45"], youtube: ["12:30", "19:30"] } : null;
 const permitido = (red, franja, hoy) => !LIMITE || hoy < LIMITE.desde || LIMITE[red]?.includes(franja);
 async function cortosDeHoy(e, ahora) {
   const hoy = fechaBogota(ahora);
@@ -271,7 +272,6 @@ async function crearCarrusel(v, cuando) {
 async function carruselesTikTok(e, ahora) {
   if (!REDES.includes("tiktok")) return;
   const hoy = fechaBogota(ahora);
-  if (LIMITE && hoy >= LIMITE.desde) return;
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
   for (const c of CARRUSELES) {
     if (hoy < c.desde) continue;
