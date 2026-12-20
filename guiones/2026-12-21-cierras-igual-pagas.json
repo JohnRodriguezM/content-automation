@@ -1,0 +1,198 @@
+{
+  "id": "2026-12-21-cierras-igual-pagas",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "¿Cierras en fiestas? [[Igual pagas]]",
+    "dato": "Artículo 140 del Código",
+    "foto": "1.1",
+    "serie": "Fiestas y equipo · 3/7"
+  },
+  "tema": "Si el empleador decide cerrar o mandar a casa a sus trabajadores entre Navidad y Año Nuevo, debe pagar el salario (artículo 140 del CST, Corte Suprema SL2475-2023); alternativas: vacaciones con aviso de 15 días o licencia no remunerada si el trabajador la acepta",
+  "pregunta_principal": "¿Hay que pagar el salario si el negocio cierra unos días en fiestas?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Cierras entre Navidad y Año Nuevo? El sueldo corre igual.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sueldo"
+      ],
+      "titulo": "Cierras, [[igual pagas]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Imagina que bajas la persiana unos días porque no hay clientes.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "bajas la persiana"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Si tú decides que tu equipo no trabaje, manda el artículo 140 del Código.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "artículo 140"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Artículo 140 del Código"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "¿Quién decidió cerrar?"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El trabajador tiene derecho al salario aunque no trabaje por disposición del empleador.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "derecho al salario"
+      ],
+      "segun": "según la Corte Suprema",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sin trabajo, [[con salario]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Y no puedes suspender el contrato por tu cuenta.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "suspender"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "La salida legal: dar vacaciones, incluso anticipadas, con aviso de 15 días.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "vacaciones"
+      ],
+      "segun": "según Gerencie",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Vacaciones: aviso de 15 días"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Licencia: si él la acepta"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] O una licencia sin sueldo, pero solo si el trabajador la acepta.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "licencia sin sueldo"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio cierra o abre esa semana?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 140 del Código Sustantivo del Trabajo dice que, mientras el contrato esté vigente, el trabajador tiene derecho a recibir el salario aunque no preste el servicio por disposición o culpa del empleador. La Sala Laboral de la Corte Suprema lo reiteró en la sentencia SL2475-2023: la facultad del empleador de ordenar que no se trabaje no depende de una circunstancia particular (Corte Suprema, Ámbito Jurídico).\n\nGerencie explica que el empleador no puede dejar al trabajador sin salario ni suspender el contrato por su cuenta, ni siquiera si faltan pedidos. Alternativas que menciona: otorgar vacaciones, incluso anticipadas, con aviso de 15 días, o acordar una licencia no remunerada, que requiere la voluntad del trabajador. Revisa tu caso con tu asesor laboral.\n\nFuentes: Corte Suprema de Justicia (ficha SL2475-2023), Ámbito Jurídico (26 dic. 2023), Gerencie.",
+  "hashtags": [
+    "#DerechoLaboral",
+    "#Nomina",
+    "#Vacaciones",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 140 CST: derecho a percibir el salario aun sin prestación del servicio por disposición o culpa del empleador; la facultad no depende de una circunstancia particular",
+      "url": "https://www.cortesuprema.gov.co/corte/wp-content/uploads/relatorias/la/bnov2023/Ficha%20SL2475-2023.pdf"
+    },
+    {
+      "afirmacion": "Corte Suprema, Sala Laboral, SL2475-2023 sobre el art. 140",
+      "url": "https://www.ambitojuridico.com/noticias/penal/trabajador-tiene-derecho-recibir-salario-aun-cuando-no-haya-prestado-servicios-por"
+    },
+    {
+      "afirmacion": "El empleador no puede dejar sin salario ni suspender el contrato por su cuenta; alternativas: vacaciones incluso anticipadas con aviso de 15 días, licencia no remunerada con voluntad del trabajador",
+      "url": "https://www.gerencie.com/pago-de-salarios-sin-prestacion-del-servicio-por-disposicion-del-empleador.html"
+    }
+  ]
+}

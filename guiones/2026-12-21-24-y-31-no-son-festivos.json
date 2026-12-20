@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-21-24-y-31-no-son-festivos",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "24 y 31: [[no]] son festivos",
+    "dato": "El 25 y el 1, sí",
+    "foto": "1.1",
+    "serie": "Fiestas y equipo · 1/7"
+  },
+  "tema": "El 24 y el 31 de diciembre no son festivos en Colombia (Ley 51 de 1983): se pagan como día ordinario salvo pacto; después de las 7 p. m. corre el recargo nocturno de 35 % y las horas que pasan al 1 de enero llevan recargo festivo de 90 %",
+  "pregunta_principal": "¿Hay que pagar recargo por trabajar el 24 y el 31 de diciembre?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El 24 y el 31 no son festivos. ¿Pagas recargo?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no son festivos"
+      ],
+      "titulo": "24 y 31: [[día normal]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La Ley 51 de 1983 fija los festivos: el 25 de diciembre y el 1 de enero, sí.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ley 51"
+      ],
+      "segun": "según Función Pública",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Ley 51 de 1983"
+            },
+            {
+              "icono": "reloj",
+              "texto": "25 dic. y 1 ene.: festivos"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El 24 y el 31 no aparecen. Son días ordinarios.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ordinario"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "24 y 31: día [[ordinario]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Sin recargo por la fecha, salvo que tu contrato o reglamento diga otra cosa.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin recargo"
+      ],
+      "segun": "según Noticias RCN"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero de noche cambia: desde las 7 corre el recargo nocturno de 35 %.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "35 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "35 %",
+          "etiqueta": "recargo nocturno desde las 7 p. m.",
+          "icono": "reloj",
+          "progreso": 0.35
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y si el turno pasa de medianoche, esas horas ya son festivo: recargo de 90 %.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "90 %"
+      ],
+      "segun": "según Publimetro",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "31 dic.",
+            "texto": "día ordinario",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "90 %",
+            "texto": "horas del 1 de enero",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Al armar turnos, separa las horas por día y franja.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "separa las horas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Hasta las 12: día 31"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Después: festivo"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio abre el 31 hasta tarde?",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El 24 y el 31 de diciembre no son festivos nacionales. La Ley 51 de 1983 fija los días de descanso obligatorio remunerado y, en diciembre, solo incluye el 8 y el 25; el año arranca con el 1 de enero como festivo (Función Pública, Publimetro).\n\nSi tu equipo trabaja el 24 o el 31, es un día ordinario: no hay recargo solo por la fecha, salvo que el contrato, el reglamento interno o una convención digan otra cosa (Noticias RCN). Lo que sí aplica es el recargo nocturno de 35 % desde las 7:00 p. m., y si el turno pasa de medianoche, las horas del 1 de enero llevan el recargo festivo, que desde el 1 de julio de 2026 es de 90 % (Publimetro, Ley 2466 de 2025).\n\nFuentes: Función Pública (Ley 51 de 1983), Publimetro (8 dic. 2026), Noticias RCN (31 dic. 2025), Función Pública (Ley 2466 de 2025).",
+  "hashtags": [
+    "#RecargoNocturno",
+    "#Festivos",
+    "#Nomina",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Días de descanso obligatorio remunerado: incluye 1 de enero, 8 y 25 de diciembre; no incluye 24 ni 31",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954"
+    },
+    {
+      "afirmacion": "El 24 y el 31 de diciembre no son festivos nacionales; recargo festivo de 90 % desde el 1 de julio de 2026; jornada nocturna desde las 7:00 p. m. con recargo de 35 %, combinable con el festivo",
+      "url": "https://www.publimetro.co/noticias/2026/12/08/le-toca-trabajar-en-navidad-o-ano-nuevo-esto-es-lo-que-deben-pagarle-por-laborar-en-festivo/"
+    },
+    {
+      "afirmacion": "Trabajar el 31 se paga como día ordinario, salvo pacto en contrato, reglamento o convención; si la jornada pasa al 1 de enero, esas horas tienen recargo",
+      "url": "https://www.noticiasrcn.com/economia/trabajar-el-31-de-diciembre-tiene-recargo-en-colombia-976408"
+    },
+    {
+      "afirmacion": "Art. 14 de la Ley 2466 de 2025: recargo dominical y festivo de 90 % desde el 1 de julio de 2026 y 100 % desde el 1 de julio de 2027",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    }
+  ]
+}

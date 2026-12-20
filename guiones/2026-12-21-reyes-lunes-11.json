@@ -1,0 +1,204 @@
+{
+  "id": "2026-12-21-reyes-lunes-11",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Reyes 2027: festivo el [[11]]",
+    "dato": "El 6 de enero es normal",
+    "foto": "1.1",
+    "serie": "Fiestas y equipo · 6/7"
+  },
+  "tema": "En 2027 el 6 de enero cae miércoles y, por la Ley 51 de 1983, el festivo de Reyes se traslada al lunes 11 de enero; quien trabaje ese lunes tiene recargo festivo de 90 % (art. 14 Ley 2466 de 2025), que sube a 100 % el 1 de julio de 2027",
+  "pregunta_principal": "¿Qué día es el festivo de Reyes en 2027 y cuánto se paga?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El 6 de enero de 2027 no es festivo. ¿Entonces cuál?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no es festivo"
+      ],
+      "titulo": "Reyes: [[lunes 11]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La Ley 51 de 1983 corre algunos festivos al lunes siguiente.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "lunes siguiente"
+      ],
+      "segun": "según Función Pública"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Reyes es uno. El 6 cae miércoles, así que el descanso pasa al lunes 11.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "lunes 11"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "6 ene.",
+            "texto": "miércoles: día normal",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "11 ene.",
+            "texto": "lunes festivo",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si tu equipo trabaja el miércoles 6, es un día ordinario.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ordinario"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Quien trabaje el lunes 11 tiene recargo festivo de 90 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "90 %"
+      ],
+      "segun": "según la Ley 2466",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "90 %",
+          "etiqueta": "recargo festivo hasta junio de 2027",
+          "icono": "dinero",
+          "progreso": 0.9
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y ese recargo sube a 100 % desde el 1 de julio de 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 %"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "1 jul. 2027"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Recargo festivo al 100 %"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Arma los turnos de enero con el calendario nuevo, no con la costumbre.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "calendario nuevo"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio abre el lunes 11 de enero?",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 51 de 1983 traslada al lunes siguiente algunos festivos cuando no caen en lunes, entre ellos el 6 de enero (Función Pública). En 2027 el 6 de enero cae miércoles, así que el festivo de Reyes es el lunes 11 de enero (Buk). El miércoles 6 es un día ordinario.\n\nQuien trabaje el lunes 11 tiene recargo festivo. El artículo 14 de la Ley 2466 de 2025, que modificó el artículo 179 del Código Sustantivo del Trabajo, lo fijó de forma gradual: 90 % desde el 1 de julio de 2026 y 100 % desde el 1 de julio de 2027 (Función Pública, Publimetro).\n\nFuentes: Función Pública (Ley 51 de 1983 y Ley 2466 de 2025), Buk (calendario de festivos 2027), Publimetro (8 dic. 2026).",
+  "hashtags": [
+    "#Festivos2027",
+    "#RecargoFestivo",
+    "#Nomina",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 51 de 1983: el 6 de enero se traslada al lunes siguiente cuando no cae en lunes",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954"
+    },
+    {
+      "afirmacion": "Festivo de Reyes 2027: lunes 11 de enero; recargo festivo 90 % hasta el 30 de junio de 2027 y 100 % desde el 1 de julio de 2027",
+      "url": "https://www.buk.co/blog/calendario-festivos-2027-colombia"
+    },
+    {
+      "afirmacion": "Art. 14 de la Ley 2466 de 2025: recargo 90 % desde el 1 de julio de 2026 y 100 % desde el 1 de julio de 2027",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Recargo festivo mínimo de 90 % vigente desde el 1 de julio de 2026; 100 % desde el 1 de julio de 2027",
+      "url": "https://www.publimetro.co/noticias/2026/12/08/le-toca-trabajar-en-navidad-o-ano-nuevo-esto-es-lo-que-deben-pagarle-por-laborar-en-festivo/"
+    }
+  ]
+}

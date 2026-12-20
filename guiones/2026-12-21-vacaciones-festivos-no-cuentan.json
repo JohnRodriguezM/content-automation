@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-21-vacaciones-festivos-no-cuentan",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Vacaciones: festivos [[no cuentan]]",
+    "dato": "Son 15 días hábiles",
+    "foto": "1.1",
+    "serie": "Fiestas y equipo · 5/7"
+  },
+  "tema": "Las vacaciones son 15 días hábiles consecutivos (art. 186 CST): domingos y festivos no se cuentan, el sábado depende de si se trabaja; quien sale el lunes 21 de diciembre con jornada de lunes a viernes vuelve el 14 de enero de 2027 (se saltan 25 de diciembre, 1 y 11 de enero)",
+  "pregunta_principal": "¿Cómo se cuentan las vacaciones en diciembre si hay festivos?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Sale a vacaciones hoy. ¿Qué día vuelve?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "vuelve"
+      ],
+      "titulo": "15 días [[hábiles]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Por ley son 15 días hábiles consecutivos de vacaciones pagadas.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 días hábiles"
+      ],
+      "segun": "según Gerencie",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "15",
+          "etiqueta": "días hábiles de vacaciones",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hábiles. Los domingos y los festivos no se cuentan.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no se cuentan"
+      ],
+      "segun": "según el Ministerio",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Domingos y festivos: [[no cuentan]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En esta temporada se saltan el 25 de diciembre, el 1 de enero y el lunes 11.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25 de diciembre"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "25 de diciembre"
+            },
+            {
+              "icono": "reloj",
+              "texto": "1 de enero"
+            },
+            {
+              "icono": "reloj",
+              "texto": "11 de enero, Reyes"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] El sábado depende: si tu equipo no trabaja sábados, tampoco cuenta.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sábado"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si sale el lunes 21 y trabaja de lunes a viernes, vuelve el jueves 14 de enero.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "14 de enero"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "21 dic.",
+            "texto": "sale a vacaciones",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "14 ene.",
+            "texto": "vuelve a trabajar",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Deja la fecha de regreso por escrito. Evitas descuentos y discusiones.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿A quién le das vacaciones en estas fiestas?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 186 del Código Sustantivo del Trabajo da 15 días hábiles consecutivos de vacaciones remuneradas por cada año de servicio (Gerencie). Un concepto del entonces Ministerio de la Protección Social explica que los domingos y festivos son días de descanso obligatorio y no se cuentan como hábiles; el sábado solo se excluye si no se trabaja ese día por acuerdo, convención o decisión del empleador.\n\nEn esta temporada eso alarga el calendario: el 25 de diciembre, el 1 de enero y el lunes 11 de enero de 2027 (Reyes, trasladado por la Ley 51 de 1983) no se descuentan. Ejemplo: con jornada de lunes a viernes, quien sale el lunes 21 de diciembre termina sus 15 días el miércoles 13 y vuelve el jueves 14 de enero. Si el trabajador labora habitualmente domingos o festivos, para él sí son hábiles: revisa cada caso.\n\nFuentes: Gerencie, Ministerio de la Protección Social (concepto de sept. 2009), Función Pública (Ley 51 de 1983).",
+  "hashtags": [
+    "#Vacaciones",
+    "#Festivos",
+    "#Nomina",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 186 CST: 15 días hábiles consecutivos; domingos y festivos no se cuentan si se descansan; el sábado depende de la jornada",
+      "url": "https://www.gerencie.com/los-dias-de-vacaciones-son-habiles.html"
+    },
+    {
+      "afirmacion": "Concepto del Ministerio de la Protección Social: domingos y festivos no son hábiles para vacaciones; sábado inhábil solo por acuerdo, convención o decisión del empleador",
+      "url": "https://www.cijuf.org.co/conceptosminproteccion/2009/agosto/c304007.htm"
+    },
+    {
+      "afirmacion": "Ley 51 de 1983: 25 de diciembre y 1 de enero son festivos; el 6 de enero se traslada al lunes siguiente (11 de enero de 2027)",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954"
+    }
+  ]
+}
