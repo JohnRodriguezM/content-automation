@@ -1,0 +1,191 @@
+{
+  "id": "2026-12-22-menos-de-10-escucharlo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Menos de 10 empleados: [[escúchalo]]",
+    "dato": "Antes de sancionar",
+    "foto": "1.1",
+    "serie": "Fin de contrato · 5/7"
+  },
+  "tema": "La Ley 2466 de 2025 exceptúa del procedimiento disciplinario completo a micro y pequeñas empresas de menos de 10 trabajadores (definidas en el Decreto 957 de 2019) y a trabajadores del hogar, pero les exige escuchar previamente al trabajador sobre los hechos",
+  "pregunta_principal": "¿Una empresa con menos de 10 empleados tiene que hacer proceso disciplinario?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Tu negocio tiene menos de diez empleados? Hay una regla para ti.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "menos de diez"
+      ],
+      "titulo": "Menos de [[10]] empleados"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La reforma laboral fijó siete pasos para sancionar a un trabajador.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "siete pasos"
+      ],
+      "segun": "según Función Pública",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7",
+          "etiqueta": "pasos del proceso disciplinario",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero exceptuó a las micro y pequeñas empresas con menos de 10 trabajadores.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "exceptuó"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ellas no tienen que agotar todo el procedimiento.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "todo el procedimiento"
+      ],
+      "segun": "según Asuntos Legales"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero sí deben escuchar antes al trabajador sobre los hechos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "escuchar antes"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Primero, [[escúchalo]]",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "La definición de micro y pequeña empresa sale del Decreto 957 de 2019.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Decreto 957"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Deja constancia de esa conversación: fecha, hechos y su respuesta.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "constancia"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Fecha"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Hechos"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Su respuesta"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántas personas trabajan en tu negocio?",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 7 de la Ley 2466 de 2025 fijó un procedimiento disciplinario de siete pasos mínimos: apertura formal, hechos por escrito, traslado de pruebas, plazo para descargos de al menos cinco días, decisión motivada, sanción proporcional y posibilidad de impugnar (Función Pública).\n\nEl mismo artículo dice que ese procedimiento no aplica a trabajadores del hogar ni a micro y pequeñas empresas de menos de 10 trabajadores, definidas en el Decreto 957 de 2019. Esos empleadores sí deben escuchar previamente al trabajador sobre los hechos que se le imputan (Asuntos Legales). Revisa tu caso con tu asesor laboral.\n\nFuentes: Función Pública (Ley 2466 de 2025), Asuntos Legales (13 nov. 2025).",
+  "hashtags": [
+    "#ProcesoDisciplinario",
+    "#ReformaLaboral",
+    "#Microempresas",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 7 Ley 2466 de 2025: siete pasos mínimos; parágrafo: no aplica a trabajadores del hogar ni a micro y pequeñas empresas de menos de 10 trabajadores, que solo deben escuchar previamente",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Micro y pequeñas empresas de menos de diez trabajadores, definidas en el Decreto 957 de 2019, no agotan el procedimiento pero deben escuchar previamente al trabajador",
+      "url": "https://www.asuntoslegales.com.co/consultorio/como-cumplir-el-proceso-disciplinario-en-una-empresa-4268612"
+    }
+  ]
+}

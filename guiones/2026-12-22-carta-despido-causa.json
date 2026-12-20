@@ -1,0 +1,199 @@
+{
+  "id": "2026-12-22-carta-despido-causa",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "La causa va [[en la carta]]",
+    "dato": "Después no se cambia",
+    "foto": "1.1",
+    "serie": "Fin de contrato · 6/7"
+  },
+  "tema": "Quien termina unilateralmente el contrato debe manifestar la causa o motivo en el momento de la extinción y después no puede alegar causas distintas (parágrafo del art. 62 CST); la Corte Constitucional (C-594 de 1997) exige precisar los hechos; una carta sin causa vuelve injusto el despido y obliga a indemnizar",
+  "pregunta_principal": "¿Qué debe decir una carta de despido con justa causa?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Despediste con justa causa. Pero la carta no la dice.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la carta"
+      ],
+      "titulo": "La causa, [[en la carta]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El artículo 62 del Código del Trabajo pide decir el motivo al terminar.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "artículo 62"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Quien termina el contrato debe dar la causa en el momento de la terminación.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "en el momento"
+      ],
+      "segun": "según el Código del Trabajo",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Causa por escrito"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Al terminar, no después"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Después no puede alegar causas distintas.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "causas distintas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Después, [[otra causa no]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y no basta citar la norma: hay que precisar los hechos.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "precisar los hechos"
+      ],
+      "segun": "según la Corte Constitucional"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si la carta no dice ninguna causa, el despido se toma como injusto. Hay indemnización.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "injusto"
+      ],
+      "segun": "según Gerencie",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Sin causa",
+            "texto": "en la carta",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "Injusto",
+            "texto": "paga indemnización",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Escribe los hechos concretos, con fechas, antes de entregarla.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "hechos concretos"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu última carta de despido decía los hechos?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El parágrafo del artículo 62 del Código Sustantivo del Trabajo dice que la parte que termina unilateralmente el contrato debe manifestar a la otra, en el momento de la extinción, la causal o motivo de esa decisión, y que posteriormente no pueden alegarse válidamente causales o motivos distintos (normograma de la Cancillería).\n\nLa Corte Constitucional, en la sentencia C-594 de 1997, explicó que no basta con citar en abstracto una causal legal: hay que precisar los hechos concretos para que la otra parte pueda defenderse. Según Gerencie, si la carta no expresa ninguna causa, el despido se considera injusto y el empleador debe pagar la indemnización. Revisa cada caso con tu asesor laboral.\n\nFuentes: Código Sustantivo del Trabajo (normograma de la Cancillería), Corte Constitucional (C-594 de 1997), Gerencie.",
+  "hashtags": [
+    "#CartaDeDespido",
+    "#JustaCausa",
+    "#DerechoLaboral",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Parágrafo del art. 62 CST: manifestar la causal en el momento de la extinción; después no pueden alegarse causales distintas",
+      "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/codigo_sustantivo_trabajo_pr001.htm"
+    },
+    {
+      "afirmacion": "Sentencia C-594 de 1997: hay que precisar los hechos concretos, no solo citar la causal",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/1997/C-594-97.htm"
+    },
+    {
+      "afirmacion": "Carta sin causa: despido injusto con indemnización",
+      "url": "https://www.gerencie.com/carta-de-despido-al-trabajador.html"
+    }
+  ]
+}

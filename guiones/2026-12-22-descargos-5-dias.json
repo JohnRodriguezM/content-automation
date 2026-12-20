@@ -1,0 +1,191 @@
+{
+  "id": "2026-12-22-descargos-5-dias",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Descargos: mínimo [[5 días]]",
+    "dato": "Ley 2466 de 2025",
+    "foto": "1.1",
+    "serie": "Fin de contrato · 4/7"
+  },
+  "tema": "La Ley 2466 de 2025 (art. 7, art. 115 CST) volvió obligatorio el debido proceso disciplinario: apertura formal, hechos por escrito, traslado de pruebas, plazo para descargos no inferior a cinco días, decisión motivada, sanción proporcional y posibilidad de impugnar; las empresas de menos de 10 trabajadores solo deben escuchar antes al trabajador",
+  "pregunta_principal": "¿Qué pasos hay que seguir para sancionar a un trabajador después de la reforma laboral?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Vas a sancionar a un empleado? Primero, cinco días.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cinco días"
+      ],
+      "titulo": "Descargos: [[5 días]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La reforma laboral convirtió en ley el debido proceso disciplinario.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "debido proceso"
+      ],
+      "segun": "según Función Pública"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Abres el proceso formalmente, escribes los hechos y entregas todas las pruebas.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pruebas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Apertura formal"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Hechos por escrito"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Todas las pruebas"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] El trabajador tiene un plazo para defenderse. Nunca menor a cinco días.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cinco días"
+      ],
+      "segun": "según Asuntos Legales",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "5",
+          "etiqueta": "días mínimo para descargos",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Después, una decisión motivada, una sanción proporcional y la opción de impugnar.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "impugnar"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Guarda todo por escrito: la citación, los descargos y la decisión.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Todo [[por escrito]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Con menos de 10 trabajadores, la regla es más simple. Revísalo con tu asesor.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "menos de 10"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu reglamento interno ya tiene estos pasos?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 7 de la Ley 2466 de 2025 (que modificó el artículo 115 del Código Sustantivo del Trabajo) fijó el procedimiento mínimo para imponer una sanción disciplinaria: comunicación formal de la apertura, indicación por escrito de los hechos, traslado de todas las pruebas, un plazo para que el trabajador se pronuncie y aporte pruebas, decisión motivada, sanción proporcional y posibilidad de impugnar (Función Pública, Asuntos Legales).\n\nEl plazo para los descargos en ningún caso puede ser inferior a cinco días. Las micro y pequeñas empresas de menos de 10 trabajadores no tienen que agotar todo el procedimiento, pero deben escuchar antes al trabajador. Revisa tu reglamento con tu asesor laboral.\n\nFuentes: Función Pública (Ley 2466 de 2025), Asuntos Legales (13 nov. 2025).",
+  "hashtags": [
+    "#ProcesoDisciplinario",
+    "#ReformaLaboral",
+    "#DerechoLaboral",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 7 Ley 2466 de 2025: siete pasos mínimos; plazo de descargos no inferior a 5 días; excepción para micro y pequeñas empresas de menos de 10 trabajadores, que deben escuchar previamente",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Pasos del proceso; plazo que en ningún caso podrá ser inferior a cinco días; excepción para empresas de menos de diez trabajadores",
+      "url": "https://www.asuntoslegales.com.co/consultorio/como-cumplir-el-proceso-disciplinario-en-una-empresa-4268612"
+    }
+  ]
+}

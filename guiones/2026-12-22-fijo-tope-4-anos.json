@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-22-fijo-tope-4-anos",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Contrato fijo: tope de [[4 años]]",
+    "dato": "Después, indefinido",
+    "foto": "1.1",
+    "serie": "Fin de contrato · 2/7"
+  },
+  "tema": "Con la Ley 2466 de 2025, un contrato a término fijo no puede superar cuatro años sumando el periodo inicial y las prórrogas; para los contratos vigentes el conteo arranca con la ley; superado el tope debe pasar a término indefinido; los de menos de un año, desde la cuarta prórroga, mínimo un año",
+  "pregunta_principal": "¿Cuántas veces se puede renovar un contrato a término fijo con la reforma laboral?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Renuevas el mismo contrato fijo cada año? Tiene tope.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tope"
+      ],
+      "titulo": "Contrato fijo: [[4 años]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La reforma laboral, Ley 2466 de 2025, cambió el contrato a término fijo.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ley 2466"
+      ],
+      "segun": "según Función Pública"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ahora no puede pasar de cuatro años, sumando el inicial y todas las prórrogas.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuatro años"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "4 años",
+          "etiqueta": "máximo, con todas las prórrogas",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En los contratos que ya existían, esa cuenta arrancó con la ley.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "arrancó con la ley"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pasado el tope, el contrato debe volverse a término indefinido.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "indefinido"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Después de 4 años: [[indefinido]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Y los de menos de un año? Desde la cuarta renovación, mínimo un año.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuarta renovación"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "3",
+            "texto": "renovaciones cortas",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "1 año",
+            "texto": "desde la cuarta",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Haz una lista con la fecha de inicio y las prórrogas de cada contrato.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "fecha de inicio"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántas veces has renovado a tu empleado más antiguo?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 2466 de 2025 (artículo 6, que modificó el artículo 46 del Código Sustantivo del Trabajo) fijó que el contrato a término fijo no puede superar cuatro años. Para los contratos que ya estaban vigentes, el conteo empieza con la entrada en vigor de la ley (Función Pública).\n\nPortafolio explica que el tope incluye el periodo inicial y todas las prórrogas, y que al superarlo el contrato debe convertirse en uno a término indefinido; el Ministerio del Trabajo advirtió que la prórroga automática no puede usarse para evitarlo. Los contratos de menos de un año pueden renovarse hasta tres veces por periodos iguales o menores; desde la cuarta, la prórroga debe ser de al menos un año. Revisa tus contratos con tu asesor laboral.\n\nFuentes: Función Pública (Ley 2466 de 2025), Portafolio (3 nov. 2025).",
+  "hashtags": [
+    "#ContratoATerminoFijo",
+    "#ReformaLaboral",
+    "#DerechoLaboral",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 6 Ley 2466 de 2025: término no mayor a 4 años; para contratos vigentes el conteo empieza con la entrada en vigor de la ley; cuarta prórroga de un año en contratos menores a un año",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Tope de 4 años incluye el inicial y las prórrogas; después debe pasar a indefinido; hasta 3 renovaciones cortas y desde la cuarta mínimo un año",
+      "url": "https://www.portafolio.co/economia/empleo/cuantas-veces-una-empresa-puede-renovar-un-contrato-a-termino-fijo-esto-dice-la-reforma-laboral-482564"
+    }
+  ]
+}
