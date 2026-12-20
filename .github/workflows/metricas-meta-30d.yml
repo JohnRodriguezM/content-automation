@@ -1,6 +1,6 @@
 name: Métricas IG y FB · 30 días
 
-# Tendencia de vistas en Instagram y Facebook. Solo números y fechas. Nunca imprime tokens.
+# Rama metricas-ig-sebas: métricas globales del Instagram de Sebas. Solo números, fechas y enlaces. Nunca imprime tokens.
 on:
   workflow_dispatch:
 
@@ -8,9 +8,13 @@ jobs:
   metricas:
     runs-on: ubuntu-latest
     env:
-      META_TOKEN: ${{ secrets.META_TOKEN }}
+      META_TOKEN: ${{ secrets.META_TOKEN_SEBAS }}
+      IG_ID: "17841403086269261"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: node pipeline/metricas-meta-30d.mjs
+      - run: node pipeline/metricas-ig-global.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: metricas-ig-sebas, path: salida/, retention-days: 7 }
