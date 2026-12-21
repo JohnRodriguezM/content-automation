@@ -124,12 +124,17 @@ export const proSchema = z.object({
  * hecha con código (src/IA.tsx): agentes que se mandan mensajes, un contador, una "boda", un modelo que nace, etc.
  */
 export const iaSchema = z.object({
-  visual: z.enum(["agentes", "contador", "boda", "hija", "pruebas", "red", "alerta", "apagado", "pregunta"]),
+  visual: z.enum(["agentes", "contador", "boda", "hija", "pruebas", "red", "alerta", "apagado", "pregunta",
+    "chip", "datacenter", "chat", "neuronal", "barras", "dinero", "versus", "codigo", "titular", "cita"]),
   chip: z.string().max(32).optional(), // etiqueta pequeña arriba, en mono ("OPENAI · EIM1")
   titulo: z.string().max(42).optional(), // título grande arriba; [[x]] en el acento
   valor: z.number().optional(), // "contador": sube hasta aquí
   etiqueta: z.string().max(44).optional(), // texto bajo la pieza o bajo el número
-  lineas: z.array(z.string().max(40)).max(6).optional(), // "pruebas": líneas de la terminal
+  lineas: z.array(z.string().max(44)).max(7).optional(), // "pruebas", "alerta", "codigo": líneas; "chat": "U: …" (persona) / "IA: …"
+  items: z.array(z.object({ k: z.string().max(22), v: z.number().optional() })).max(5).optional(), // "barras": nombre y valor; "versus": los 2 lados
+  prefijo: z.string().max(6).optional(), // "dinero": "US$"
+  sufijo: z.string().max(24).optional(), // "dinero" y "contador": "mil millones", "%"
+  cita: z.string().max(140).optional(), // "cita": la frase (la persona va en `etiqueta`)
 });
 
 export const escenaSchema = z.object({

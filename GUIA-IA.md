@@ -37,7 +37,7 @@ trabaja con agentes y modelos todos los días, en español, sin humo. John (21-d
 
 `"plantilla": "ia"`, `"pilar": "tecnologia"`, `"narrador": "john"`, y en cada escena `"imagenes": []` y un `"ia"`.
 Sin fotos ni video generado con IA (decisión de John, 21-dic): todo es motion 3D hecho con código (src/IA.tsx) y,
-cuando haya, escenas de Blender. Cada escena tiene UN visual que muestra lo que dice la frase:
+cuando haya, escenas de Blender. Cada escena tiene UN visual que muestra lo que dice la frase, y nunca el mismo visual dos veces seguidas:
 
 | visual | para qué | campos |
 |---|---|---|
@@ -50,6 +50,16 @@ cuando haya, escenas de Blender. Cada escena tiene UN visual que muestra lo que 
 | alerta | un monitor o alarma de seguridad | chip, lineas (la primera es la alerta) |
 | apagado | algo que se apaga o se pausa | chip |
 | pregunta | cierre: un agente que respira | — |
+| chip | hardware, GPUs, chips (Nvidia, TPU, Apple) | chip, titulo, etiqueta |
+| datacenter | centros de datos, cómputo, energía (la cámara avanza por el pasillo) | chip, titulo |
+| chat | un asistente que responde o hace algo en el celular | chip, lineas ("U: …" la persona, "IA: …" el asistente; máx. 4) |
+| neuronal | cómo aprende o razona un modelo, parámetros | chip, titulo, etiqueta |
+| barras | comparaciones con números (benchmarks, cuotas, usuarios) | chip, items [{k, v}] (máx. 5), sufijo (" %") |
+| dinero | rondas, valuaciones, inversiones (número + curva que sube) | chip, valor, prefijo ("US$"), sufijo ("mil millones"), etiqueta |
+| versus | dos empresas o modelos que se enfrentan | chip, items [{k: "OpenAI"}, {k: "Google"}] |
+| codigo | lo que hizo un agente o un programa, en código simple | chip, lineas (comentarios con #) |
+| titular | una frase grande sola (el giro, el dato que no se esperaba) | titulo |
+| cita | una frase textual de alguien (sin foto) | cita, etiqueta (quién la dijo y dónde) |
 
 `chip` = etiqueta corta arriba en mayúsculas ("OPENAI · EIM1", "17 DE DICIEMBRE"); `titulo` = 2-5 palabras con
 [[acento]]; `etiqueta` = el dato bajo la pieza ("600.000 parámetros"). En el gancho, `titulo` va en la escena
