@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-21-coopidrogas-droguistas-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué cadena de droguerías tiene [[Coopidrogas]]?",
+    "dato": "1.300 droguerías",
+    "foto": "1.2",
+    "serie": "Parte 2"
+  },
+  "tema": "Farmacenter, la marca comercial de Coopidrogas (lanzada en 2014): 1.300 droguerías en 29 departamentos y 290 municipios, 912 asociados que conservan su negocio y comparten marca, ventas 2025 de $619.389 millones (+17,3 %) y meta de 2.000 droguerías al cierre de 2027 (Portafolio, 25-nov-2026; Portafolio, 15-mar-2018)",
+  "pregunta_principal": "¿Qué cadena de droguerías tiene Coopidrogas?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Coopidrogas es de los mismos droguistas. Pero tiene una cadena que seguro ves en tu barrio. ¿Cuál?",
+      "imagenes": [
+        {
+          "busqueda": "pharmacy street night sign",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "green cross pharmacy",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "tu barrio"
+      ],
+      "titulo": "La cadena de [[tu barrio]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en 2014 como red de droguerías modernas.",
+      "imagenes": [
+        {
+          "busqueda": "medicine boxes shelf",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "pharmacy interior",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "2014"
+      ],
+      "fecha": "2014",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2014",
+          "etiqueta": "nace la cadena de Coopidrogas",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Cada dueño conserva su droguería, pero comparte la marca.",
+      "imagenes": [
+        {
+          "busqueda": "shop keys door",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "store sign blank",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "comparte la marca"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "El negocio sigue siendo suyo"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "La marca es compartida"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hoy son 1.300 droguerías en 290 municipios.",
+      "imagenes": [
+        {
+          "busqueda": "colombia map",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "medication tablets colorful",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "1.300"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1.300",
+          "etiqueta": "droguerías en 29 departamentos",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Según Portafolio, en 2025 vendieron más de 619.000 millones de pesos, 17 % más.",
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cash register drawer",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "619.000 millones"
+      ],
+      "segun": "según Portafolio",
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$619.389 M",
+          "etiqueta": "ventas en 2025 (+17,3 %)",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y la meta es llegar a 2.000 droguerías en 2027.",
+      "imagenes": [
+        {
+          "busqueda": "growth chart arrow up",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "delivery van road",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": [
+        "2.000"
+      ],
+      "fecha": "2027",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1.300",
+            "texto": "droguerías hoy",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "2.000",
+            "texto": "meta a 2027",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es Farmacenter: 912 droguistas de Coopidrogas bajo un mismo nombre.",
+      "imagenes": [
+        {
+          "busqueda": "pharmacy storefront",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "pill organizer",
+          "fuente": "pixabay"
+        }
+      ],
+      "destacar": [
+        "Farmacenter"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La cadena: [[Farmacenter]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien compra en la Farmacenter de su barrio.",
+      "imagenes": [
+        {
+          "busqueda": "pharmacy street night sign",
+          "fuente": "pixabay-video"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Qué cadena de droguerías tiene Coopidrogas? Farmacenter, su marca comercial: cada propietario conserva su droguería y comparte la marca. Hoy son 1.300 droguerías en 29 departamentos y 290 municipios, con 912 asociados de Coopidrogas, y la meta es llegar a 2.000 al cierre de 2027. En 2025 vendió $619.389 millones, frente a $528.143 millones de 2024, un alza de 17,3 % (Portafolio, 25 nov. 2026).\n\nLa cadena arrancó en 2014 como una red de droguerías modernas y sistematizadas; al cierre de 2017 ya pasaba de 700 puntos en 167 municipios (Portafolio, 15 mar. 2018).\n\nCoopidrogas también tiene marca propia de medicamentos: Icom, con más de 426 productos (analgésicos, antigripales, multivitamínicos, sales de rehidratación), que en 2025 pesaba el 6,2 % de sus ventas (Portafolio, 24 jul. 2025) y se vende solo en droguerías afiliadas (Semana, 11 jul. 2025).\n\nFuentes: Portafolio (25 nov. 2026; 24 jul. 2025; 15 mar. 2018), Semana (11 jul. 2025).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Coopidrogas",
+    "#Farmacenter",
+    "#Droguerias",
+    "#Cooperativas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Farmacenter, marca comercial de Coopidrogas: 1.300 droguerías en 29 departamentos y 290 municipios; 912 asociados de Coopidrogas hacen parte; cada propietario conserva su negocio y comparte marca; ventas de $619.389 millones en 2025 frente a $528.143 millones en 2024 (+17,3 %); meta de 2.000 establecimientos al cierre de 2027",
+      "url": "https://www.portafolio.co/negocios/empresas/farmacenter-acelera-su-expansion-en-colombia-y-busca-llegar-a-2-000-droguerias-en-507104"
+    },
+    {
+      "afirmacion": "Farmacenter fue lanzada en 2014 por Coopidrogas como cadena de droguerías modernas, sistematizadas y competitivas; al cierre de 2017 tenía más de 700 droguerías en 167 municipios de 28 departamentos",
+      "url": "https://www.portafolio.co/negocios/fortalecer-su-red-logistica-la-apuesta-de-coopidrogas-515297"
+    },
+    {
+      "afirmacion": "Icom es la marca propia de Coopidrogas, con más de 426 productos (analgésicos, antigripales, multivitamínicos, sales de rehidratación oral), 6,2 % de sus ventas",
+      "url": "https://www.portafolio.co/negocios/empresas/coopidrogas-revela-sus-planes-para-crecer-12-en-2025-y-muestra-las-tendencias-de-consumo-que-mueven-este-mercado-636101"
+    },
+    {
+      "afirmacion": "Los productos Icom de Coopidrogas se venden solo en droguerías afiliadas",
+      "url": "https://www.semana.com/economia/empresas/articulo/el-secreto-de-coopidrogas-su-estrategia-de-distribucion-asi-garantiza-el-abastecimiento-farmaceutico/202500/"
+    }
+  ],
+  "respuesta": [
+    "Farmacenter"
+  ]
+}
