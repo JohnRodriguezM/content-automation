@@ -36,7 +36,9 @@ const salida = (p: number) => Easing.out(Easing.cubic)(Math.min(1, Math.max(0, p
 const suave = (p: number) => Easing.inOut(Easing.cubic)(Math.min(1, Math.max(0, p)));
 type V3 = [number, number, number];
 /** Centro vertical de las piezas: un poco arriba del centro, para dejar abajo los subtítulos (top 1170 px). */
-const ALTO_PIEZA = 0.95;
+const ALTO_PIEZA = 0.8;
+/** Piezas que ocupan casi todo el ancho: se achican para no chocar con el título de arriba ni con los subtítulos. */
+const GRANDES = new Set(["boda", "agentes", "contador", "pruebas", "apagado", "alerta", "red", "hija", "pregunta"]);
 /** px por unidad del mundo en z=0 con la cámara a 10 y fov 40 (7,28 unidades de alto en 1920 px). */
 const PX = H / (2 * 10 * Math.tan((20 * Math.PI) / 180));
 
@@ -289,8 +291,8 @@ const Hija: React.FC<{ dur: number }> = ({ dur }) => {
 const Red: React.FC<{ dur: number }> = ({ dur }) => {
   const f = useCurrentFrame();
   const p = salida(interpolate(f, [dur * 0.12, dur * 0.55], [0, 1], clamp));
-  const caja: V3 = [-0.95, -0.75, 0];
-  const globo: V3 = [0.85, 1.05, -0.2];
+  const caja: V3 = [-1, -0.95, 0];
+  const globo: V3 = [0.9, 0.5, -0.2];
   const rojo = p >= 1;
   const bordes = React.useMemo(() => new THREE.EdgesGeometry(new THREE.BoxGeometry(1.3, 1.3, 1.3)), []);
   const dentro = React.useMemo(() => esfera(7, 0.4), []);
@@ -821,7 +823,7 @@ export const EscenaIA: React.FC<{ v: IAVisual; dur: number; idx: number }> = ({ 
   return (
     <AbsoluteFill style={{ background: fondo }}>
       <AbsoluteFill style={{ opacity: entra * (atenuado ? 0.55 : 1), transform: `scale(${0.94 + 0.06 * entra})` }}>
-        <ThreeCanvas width={W} height={H} camera={{ fov: 40, position: [0, 0, 10] }} gl={{ antialias: false, alpha: false, powerPreference: "high-performance" }}>
+        <ThreeCanvas width={W} height={H} dpr={0.75} camera={{ fov: 40, position: [0, 0, 10] }} gl={{ antialias: false, alpha: false, powerPreference: "high-performance" }}>
           <color attach="background" args={[fondo]} />
           <fog attach="fog" args={[fondo, propia ? 6 : 10, propia ? 24 : 26]} />
           {!propia && <Camara dur={dur} fija={fija} />}
@@ -830,9 +832,9 @@ export const EscenaIA: React.FC<{ v: IAVisual; dur: number; idx: number }> = ({ 
           <ambientLight intensity={0.35} />
           <pointLight position={[3, 4, 6]} intensity={30} color={CIAN} />
           <pointLight position={[-4, -2, 5]} intensity={20} color={VIOLETA} />
-          <group position={[0, ALTO_PIEZA, 0]}>{pieza}</group>
-          <EffectComposer multisampling={0}>
-            <Bloom intensity={1.15} luminanceThreshold={0.18} luminanceSmoothing={0.35} mipmapBlur radius={0.75} />
+          <group position={[0, ALTO_PIEZA, 0]} scale={GRANDES.has(v.visual) ? 0.82 : 1}>{pieza}</group>
+          <EffectComposer multisampling={0} frameBufferType={THREE.UnsignedByteType}>
+            <Bloom intensity={1.15} luminanceThreshold={0.18} luminanceSmoothing={0.35} mipmapBlur radius={0.75} levels={5} />
             <Vignette offset={0.28} darkness={0.75} />
           </EffectComposer>
         </ThreeCanvas>
