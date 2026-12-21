@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-23-exoneracion-hasta-3-minimos",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Exoneración de aportes: [[3 mínimos]]",
+    "dato": "Antes era hasta 10",
+    "foto": "1.1",
+    "serie": "Ley de Rescate · 2/7"
+  },
+  "tema": "La Ley de Rescate Económico aprobada el 21 de diciembre de 2026 deja la exoneración de aportes a salud, SENA e ICBF de los empleadores solo por trabajadores que ganen hasta 3 salarios mínimos (hoy, menos de 10); el proyecto proponía 2; con el mínimo de 2027 son $5.783.238; por el excedente se pagan aportes",
+  "pregunta_principal": "¿Por qué empleados vuelve a pagar salud, SENA e ICBF una empresa desde 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Tu empleado gana más de tres mínimos? Te costará más.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres mínimos"
+      ],
+      "titulo": "Exoneración: [[3 mínimos]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy muchas empresas no pagan salud, SENA ni ICBF por quien gana menos de diez mínimos.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "diez mínimos"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate, aprobada el 21 de diciembre, baja ese tope a tres mínimos.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres mínimos"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "10",
+            "texto": "mínimos: tope de hoy",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "3",
+            "texto": "mínimos: tope aprobado",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Con el mínimo de 2027, tres mínimos son $5.783.238 al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$5.783.238"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$5,78 M",
+          "etiqueta": "3 salarios mínimos de 2027",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Sobre lo que pase de ese tope, la empresa vuelve a pagar esos aportes.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "vuelve a pagar"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "El proyecto decía dos mínimos. Quedó en tres. Y falta la sanción presidencial.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Quedó en tres"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Haz la lista de quién pasa ese tope y revísala con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la lista"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Haz la [[lista]] de tu nómina",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántos de tu equipo pasan de tres mínimos?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Hoy, por el artículo 114-1 del Estatuto Tributario, muchas empresas están exoneradas de pagar salud, SENA e ICBF por los trabajadores que ganan menos de diez salarios mínimos (La República). El proyecto de Ley de Rescate proponía bajar ese tope a dos mínimos.\n\nEl texto conciliado que el Congreso aprobó el 21 de diciembre de 2026 lo dejó en tres: los empleadores quedan exonerados por los trabajadores que ganen hasta 3 salarios mínimos, y por lo que exceda ese tope pagan aportes con tarifas marginales (El Tiempo, La FM). Con el mínimo de 2027 ($1.927.746), tres mínimos son $5.783.238 al mes.\n\nLa ley quedó lista para sanción presidencial. Haz la cuenta de tu nómina con tu contador cuando se publique el texto final.\n\nFuentes: El Tiempo (21 dic. 2026), La FM (21 dic. 2026), La República (oct. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#Nomina",
+    "#AportesParafiscales",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Exoneración a empleadores de salud, Sena e Icbf por trabajadores de hasta 3 SMMLV; por el excedente pagan; cifras con mínimo 2027 de $1.927.746",
+      "url": "https://www.eltiempo.com/economia/sectores/estos-son-los-impuestos-que-trae-la-ley-de-rescate-fiscal-y-tributario-aprobada-por-el-congreso-todo-lo-que-debe-saber-3610836"
+    },
+    {
+      "afirmacion": "Empleadores: la exoneración se mantiene hasta 3 SMMLV; por encima, tarifas marginales",
+      "url": "https://www.lafm.com.co/politica/congreso-aprueba-ley-de-rescate-economico-y-pasa-a-sancion-presidencial-estos-son-los-puntos-clave-420821"
+    },
+    {
+      "afirmacion": "Hoy la exoneración aplica a trabajadores de menos de 10 salarios mínimos; el proyecto proponía bajarla a 2",
+      "url": "https://www.larepublica.co/economia/empresas-quedarian-exoneradas-de-aportes-al-sena-icbf-y-salud-por-salarios-de-hasta-dos-minimos-4514782"
+    },
+    {
+      "afirmacion": "Aprobación de la conciliación el 21 de diciembre de 2026 y paso a sanción presidencial",
+      "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-y-ahora-pasa-a-sancion-presidencial-estos-son-los-cambios-que-contempla/"
+    }
+  ]
+}

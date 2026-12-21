@@ -1,0 +1,202 @@
+{
+  "id": "2026-12-23-iva-licores-19",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Licores: IVA de 5 % a [[19 %]]",
+    "dato": "Desde el 1 de mayo de 2027",
+    "foto": "1.1",
+    "serie": "Ley de Rescate · 3/7"
+  },
+  "tema": "Con la Ley de Rescate Económico aprobada el 21 de diciembre de 2026, los licores, vinos y aperitivos pagan IVA de 5 % durante los primeros cuatro meses y luego 19 % (desde el 1 de mayo de 2027, según Infobae y El Colombiano); el viche y bebidas ancestrales quedan excluidos; una botella de $60.000 podría costar unos $68.000",
+  "pregunta_principal": "¿Cuánto sube una botella de licor con el IVA de 19 % de la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Una botella de $60.000 podría costar $68.000.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$68.000"
+      ],
+      "titulo": "Licores: IVA [[19 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy los licores, vinos y aperitivos pagan apenas 5 % de IVA en Colombia.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5 %"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate lo deja así cuatro meses. Después, 19 %.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "19 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "5 %",
+            "texto": "IVA de licores hoy",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "19 %",
+            "texto": "tras cuatro meses",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Infobae, el cambio llega el 1 de mayo de 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 de mayo"
+      ],
+      "segun": "según Infobae",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 MAY",
+          "etiqueta": "IVA de 19 % a licores y vinos",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Si tienes bar, tienda o licorera, tu costo de compra sube.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "costo de compra"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ojo: el viche y otras bebidas ancestrales quedan excluidos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá barrio La Concordia plaza de Mercado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "viche"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de mayo, revisa inventario y lista de precios con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "lista de precios"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Revisa precios [[antes de mayo]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Subes precios o aguantas el margen?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre de 2026, sube el IVA de los licores, vinos, aperitivos y similares. Durante los primeros cuatro meses de vigencia se mantiene en 5 % y después pasa a la tarifa general de 19 % (La República, El Tiempo). Según Infobae y El Colombiano, el 19 % empieza el 1 de mayo de 2027.\n\nPortafolio calcula que una botella de aguardiente de $60.000 podría costar unos $68.000 y un vino de $80.000, unos $90.700. El viche y otras bebidas ancestrales que cumplan las condiciones quedan excluidos de IVA (El Tiempo, La FM).\n\nLa ley está pendiente de sanción presidencial. Si vendes licor, revisa con tu contador el inventario y los precios antes de mayo.\n\nFuentes: Infobae (21 dic. 2026), El Colombiano (21 dic. 2026), La República (21 dic. 2026), El Tiempo (21 dic. 2026), Portafolio (21 dic. 2026), La FM (21 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#IVA",
+    "#Licores",
+    "#Pymes",
+    "#Restaurantes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Licores, vinos y aperitivos: IVA de 5 % los primeros cuatro meses y luego 19 %",
+      "url": "https://www.larepublica.co/economia/asi-quedaron-los-nuevos-impuestos-para-cigarrillos-vapeadores-tabaco-licores-y-cervezas-4551277"
+    },
+    {
+      "afirmacion": "IVA de licores de 5 % a 19 % desde el 1 de mayo de 2027",
+      "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-que-quedo-aprobado-que-cambio-y-que-medidas-se-eliminaron/"
+    },
+    {
+      "afirmacion": "IVA general de 19 % para licores, vinos y aperitivos empieza el 1 de mayo de 2027",
+      "url": "https://www.elcolombiano.com/negocios/congreso-aprobo-ley-rescate-fiscal-impuestos-bolsillo-empresas-II45099526"
+    },
+    {
+      "afirmacion": "Aguardiente de $60.000 podría costar unos $68.000; vino de $80.000, unos $90.700",
+      "url": "https://www.portafolio.co/economia/gobierno/estos-son-los-impuestos-que-llegan-con-la-aprobacion-de-la-ley-de-rescate-fiscal-que-cambia-508699"
+    },
+    {
+      "afirmacion": "Viche y bebidas ancestrales excluidos de IVA; licores 5 % cuatro meses y luego 19 %",
+      "url": "https://www.eltiempo.com/economia/sectores/estos-son-los-impuestos-que-trae-la-ley-de-rescate-fiscal-y-tributario-aprobada-por-el-congreso-todo-lo-que-debe-saber-3610836"
+    },
+    {
+      "afirmacion": "Viche y bebidas ancestrales que cumplan las condiciones: excluidos de IVA",
+      "url": "https://www.lafm.com.co/politica/congreso-aprueba-ley-de-rescate-economico-y-pasa-a-sancion-presidencial-estos-son-los-puntos-clave-420821"
+    }
+  ]
+}

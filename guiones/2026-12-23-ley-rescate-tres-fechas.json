@@ -1,0 +1,226 @@
+{
+  "id": "2026-12-23-ley-rescate-tres-fechas",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Ley de Rescate: [[3 fechas]]",
+    "dato": "Enero, mayo y julio de 2027",
+    "foto": "1.1",
+    "serie": "Ley de Rescate · 1/7"
+  },
+  "tema": "La Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre de 2026 y enviada a sanción presidencial, trae tres fechas para el negocio: 1 de enero de 2027 (aportes a salud por tramos de salario), 1 de mayo (IVA de licores de 5 % a 19 % y nuevo componente a la cerveza) y 1 de julio (cigarrillos a $9.500 por cajetilla); la oposición anunció demandas ante la Corte Constitucional",
+  "pregunta_principal": "¿Qué fechas de la Ley de Rescate tiene que anotar el dueño de un negocio?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ley de Rescate aprobada. Tres fechas tocan tu caja.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Tres fechas"
+      ],
+      "titulo": "Ley de Rescate: [[3 fechas]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El 21 de diciembre, el Congreso la aprobó y la mandó a sanción presidencial.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "21 de diciembre"
+      ],
+      "segun": "según Infobae",
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Infobae",
+          "fecha": "21 dic 2026",
+          "titular": "Ley de Rescate Económico fue aprobada en el Congreso y quedó lista para sanción presidencial",
+          "resaltar": "sanción presidencial"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Primera: 1 de enero. El aporte a salud cambia según el salario.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 de enero"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 ENE",
+          "etiqueta": "Aportes a salud por tramos de salario",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Segunda: 1 de mayo. El IVA de los licores pasa de 5 % a 19 %, y sube la cerveza.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 de mayo",
+        "19 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "5 %",
+            "texto": "IVA de licores hoy",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "19 %",
+            "texto": "desde el 1 de mayo de 2027",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Tercera: 1 de julio. La cajetilla de cigarrillos paga $9.500 de impuesto fijo.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 de julio",
+        "$9.500"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Pero la oposición anunció que irá a la Corte. Puede cambiar.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la Corte"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Anota las tres fechas y revisa tus precios con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres fechas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "1 ene: aportes a salud"
+            },
+            {
+              "icono": "dinero",
+              "texto": "1 may: licores y cerveza"
+            },
+            {
+              "icono": "documentos",
+              "texto": "1 jul: cigarrillos"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuál de las tres le pega más a tu negocio?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El Congreso aprobó en la madrugada del 21 de diciembre de 2026 el informe de conciliación de la Ley de Rescate Económico: 111 votos contra 42 en la Cámara y 55 contra 36 en el Senado. Quedó lista para sanción presidencial, y sectores de la oposición anunciaron que acudirán a la Corte Constitucional (Infobae, El Colombiano).\n\nTres fechas para el negocio. Desde el 1 de enero de 2027, el aporte a salud de los empleados depende del salario (El Tiempo, Portafolio). Los licores, vinos y aperitivos pagan IVA de 5 % los primeros cuatro meses y luego 19 %; según Infobae, desde el 1 de mayo de 2027, la misma fecha en que la cerveza suma $40 por grado de alcohol (El Tiempo). Y desde el 1 de julio de 2027, el componente fijo de los cigarrillos sube a $9.500 por cajetilla de 20 (La República, El Tiempo).\n\nEs una ley recién aprobada: revisa con tu contador cómo te toca cuando se publique el texto sancionado.\n\nFuentes: Infobae (21 dic. 2026), El Colombiano (21 dic. 2026), El Tiempo (21 dic. 2026), Portafolio (21 dic. 2026), La República (21 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#Impuestos",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Cambia2027"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Aprobación de la conciliación el 21 de diciembre de 2026, 111-42 en Cámara y 55-36 en Senado, pasa a sanción presidencial; oposición acudirá a la Corte Constitucional",
+      "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-y-ahora-pasa-a-sancion-presidencial-estos-son-los-cambios-que-contempla/"
+    },
+    {
+      "afirmacion": "Votaciones y paso a sanción; IVA general de 19 % para licores desde el 1 de mayo de 2027; cigarrillos desde el 1 de julio de 2027",
+      "url": "https://www.elcolombiano.com/negocios/congreso-aprobo-ley-rescate-fiscal-impuestos-bolsillo-empresas-II45099526"
+    },
+    {
+      "afirmacion": "Aportes a salud por tramos desde el 1 de enero de 2027; licores 5 % cuatro meses y luego 19 %; cerveza $40 por grado desde el 1 de mayo de 2027; cigarrillos $9.500 desde el 1 de julio de 2027",
+      "url": "https://www.eltiempo.com/economia/sectores/estos-son-los-impuestos-que-trae-la-ley-de-rescate-fiscal-y-tributario-aprobada-por-el-congreso-todo-lo-que-debe-saber-3610836"
+    },
+    {
+      "afirmacion": "Aportes a salud desde el 1 de enero de 2027; IVA licores de 5 % a 19 %",
+      "url": "https://www.portafolio.co/economia/gobierno/estos-son-los-impuestos-que-llegan-con-la-aprobacion-de-la-ley-de-rescate-fiscal-que-cambia-508699"
+    },
+    {
+      "afirmacion": "Cigarrillos $9.500 por cajetilla de 20 desde el 1 de julio de 2027; licores 5 % por cuatro meses y luego 19 %",
+      "url": "https://www.larepublica.co/economia/asi-quedaron-los-nuevos-impuestos-para-cigarrillos-vapeadores-tabaco-licores-y-cervezas-4551277"
+    },
+    {
+      "afirmacion": "Licores: IVA de 5 % por cuatro meses y desde el 1 de mayo de 2027 pasa a 19 %",
+      "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-que-quedo-aprobado-que-cambio-y-que-medidas-se-eliminaron/"
+    }
+  ]
+}
