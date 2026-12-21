@@ -1,0 +1,435 @@
+{
+  "id": "2026-12-21-gpt-ada-openai-voyager",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "ia",
+  "formato": "explicado",
+  "portada": {
+    "texto": "La IA que OpenAI [[no te deja usar]]",
+    "dato": "Te explico por qué",
+    "serie": "IA explicada"
+  },
+  "tema": "GPT-Ada (OpenAI, 21-dic-2026): diseñó un núcleo RISC-V que en simulación arranca Linux y rinde ~5x la referencia (Astra 2,1x); kernels que bajarían US$100M de hardware a US$28M (SemiAnalysis); ~70 agentes hicieron un motor de JavaScript de 375.000+ líneas en 2 días; pato destructible de 53 pedazos en 4 horas; robot que aprendió piano en <20 min. No es público: riesgo crítico en ciberseguridad (igual que GPT-6.3 Astra, que sí es público) y negocio: programa Voyager por invitación, acuerdos de nueve cifras (Axios)",
+  "pregunta_principal": "¿OpenAI esconde GPT-Ada por riesgo o por negocio?",
+  "respuesta": [
+    "negocio"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] OpenAI mostró un modelo mejor que todo lo que usas. Y no te lo va a dejar usar.",
+      "imagenes": [],
+      "destacar": [
+        "mejor"
+      ],
+      "ia": {
+        "visual": "neuronal",
+        "chip": "OpenAI · 21 de diciembre",
+        "etiqueta": "y no está en ChatGPT"
+      },
+      "titulo": "La IA que [[no puedes usar]]"
+    },
+    {
+      "bloque": "gancho",
+      "narracion": "¿Por qué una empresa no deja usar lo mejor que tiene? La respuesta dice mucho de lo que viene.",
+      "imagenes": [],
+      "destacar": [
+        "no deja usar"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "¿Por qué [[no la suelta]]?"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llama GPT-Ada, por Ada Lovelace, considerada la primera programadora de la historia, en mil ochocientos cuarenta y tres.",
+      "imagenes": [],
+      "destacar": [
+        "GPT-Ada"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "el nombre",
+        "lineas": [
+          "# 1843 · Ada Lovelace",
+          "# escribe el primer programa",
+          "",
+          "modelo = \"GPT-Ada\""
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "No es el chat que tienes en el celular. Es un modelo hecho para trabajos largos: horas, incluso días, en un solo problema.",
+      "imagenes": [],
+      "destacar": [
+        "días"
+      ],
+      "ia": {
+        "visual": "agentes",
+        "chip": "modelo de razonamiento",
+        "titulo": "Trabaja por [[días]]",
+        "etiqueta": "en un solo problema"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Primero, chips. Con una descripción por escrito, diseñó desde cero el núcleo de un procesador: la parte que ejecuta cada instrucción.",
+      "imagenes": [],
+      "destacar": [
+        "desde cero"
+      ],
+      "ia": {
+        "visual": "chip",
+        "chip": "diseño de chips",
+        "titulo": "Un procesador [[desde cero]]",
+        "etiqueta": "núcleo RISC-V de 64 bits"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En simulación, ese núcleo arranca Linux y rinde, en promedio, unas cinco veces lo del diseño de referencia.",
+      "imagenes": [],
+      "destacar": [
+        "cinco veces"
+      ],
+      "ia": {
+        "visual": "pruebas",
+        "chip": "en simulación",
+        "lineas": [
+          "$ boot linux",
+          "linux ............ OK",
+          "memtest .......... OK",
+          "vs. referencia ... 5,0x"
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El modelo anterior de OpenAI llegaba a dos veces. Este, a cinco.",
+      "imagenes": [],
+      "destacar": [
+        "cinco"
+      ],
+      "ia": {
+        "visual": "barras",
+        "chip": "rendimiento vs. referencia",
+        "items": [
+          {
+            "k": "GPT-Ada",
+            "v": 5.0
+          },
+          {
+            "k": "GPT-6.3 Astra",
+            "v": 2.1
+          },
+          {
+            "k": "GPT-6.2 Astra",
+            "v": 1.6
+          }
+        ],
+        "sufijo": "x"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Segundo, y aquí está la plata: el código que pone a trabajar los chips de inteligencia artificial.",
+      "imagenes": [],
+      "destacar": [
+        "la plata"
+      ],
+      "ia": {
+        "visual": "datacenter",
+        "chip": "kernels",
+        "titulo": "El código de las [[GPU]]"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Se llaman kernels: las instrucciones que le dicen a cada GPU cómo hacer sus cuentas. Si están mal hechos, pagas por chips que trabajan a medias.",
+      "imagenes": [],
+      "destacar": [
+        "kernels"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "qué es un kernel",
+        "lineas": [
+          "# un kernel le dice a la GPU",
+          "# cómo hacer sus cuentas",
+          "def kernel(A, B):",
+          "    return A @ B"
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según SemiAnalysis, con el código de Ada, una cuenta de cien millones de dólares en chips podría bajar hasta veintiocho millones, para el mismo tráfico.",
+      "imagenes": [],
+      "destacar": [
+        "veintiocho millones"
+      ],
+      "ia": {
+        "visual": "dinero",
+        "chip": "mismo tráfico · SemiAnalysis",
+        "valor": 28,
+        "prefijo": "US$",
+        "sufijo": "millones",
+        "etiqueta": "antes: US$100 millones"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Traducido: la inteligencia artificial podría salir mucho más barata de correr.",
+      "imagenes": [],
+      "destacar": [
+        "más barata"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "IA más [[barata]]"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Tercero, agentes. Un ingeniero le pidió un motor de JavaScript, el programa que corre el código de las páginas web.",
+      "imagenes": [],
+      "destacar": [
+        "agentes"
+      ],
+      "ia": {
+        "visual": "chat",
+        "chip": "Codex · 2 días",
+        "lineas": [
+          "U: Necesito un motor de JavaScript",
+          "IA: Lo divido entre 70 agentes",
+          "U: Dale. Que pase las pruebas"
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ada puso a trabajar unos setenta agentes al tiempo. En dos días escribieron más de trescientas setenta y cinco mil líneas de código.",
+      "imagenes": [],
+      "destacar": [
+        "setenta agentes"
+      ],
+      "ia": {
+        "visual": "contador",
+        "chip": "en 2 días",
+        "valor": 375000,
+        "etiqueta": "líneas de código y pruebas"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El ingeniero escribió apenas dos mil ciento treinta palabras. Ya no programaba: dirigía.",
+      "imagenes": [],
+      "destacar": [
+        "dirigía"
+      ],
+      "ia": {
+        "visual": "agentes",
+        "chip": "88 mensajes",
+        "titulo": "Ya no programa: [[dirige]]",
+        "etiqueta": "2.130 palabras del ingeniero"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Para un videojuego, un pato de madera que se rompe en cincuenta y tres pedazos le toma días a un artista. Ada lo hizo en cuatro horas.",
+      "imagenes": [],
+      "destacar": [
+        "cuatro horas"
+      ],
+      "ia": {
+        "visual": "versus",
+        "chip": "videojuegos · Unreal Engine",
+        "items": [
+          {
+            "k": "Artista: días"
+          },
+          {
+            "k": "GPT-Ada: 4 horas"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y un robot con Ada aprendió un pasaje de piano: de fallar doce notas a tocar las cincuenta y nueve, en menos de veinte minutos.",
+      "imagenes": [],
+      "destacar": [
+        "cincuenta y nueve"
+      ],
+      "ia": {
+        "visual": "contador",
+        "chip": "robótica · piano",
+        "valor": 59,
+        "etiqueta": "notas de 59, sin fallar"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Entonces, ¿por qué no lo puedes usar? OpenAI habla de cuidado: lo calificó con riesgo crítico en ciberseguridad, el nivel más alto de su escala.",
+      "imagenes": [],
+      "destacar": [
+        "crítico"
+      ],
+      "ia": {
+        "visual": "alerta",
+        "chip": "marco de preparación",
+        "lineas": [
+          "⚠ CIBERSEGURIDAD: CRÍTICO",
+          "BIOLÓGICO Y QUÍMICO: ALTO",
+          "ACELERAR LA IA: ALTO"
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero ojo: GPT-6.3 Astra, el modelo que sí es público, tiene esa misma calificación. Ada puntúa más alto, pero el riesgo no lo explica todo.",
+      "imagenes": [],
+      "destacar": [
+        "misma calificación"
+      ],
+      "ia": {
+        "visual": "versus",
+        "chip": "riesgo de ciberseguridad",
+        "items": [
+          {
+            "k": "GPT-Ada: crítico"
+          },
+          {
+            "k": "GPT-6.3 Astra: crítico"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La otra parte es negocio. Ada es el primer modelo de Voyager, un programa solo para empresas escogidas, como AMD, Shopify y Epic Games.",
+      "imagenes": [],
+      "destacar": [
+        "negocio"
+      ],
+      "ia": {
+        "visual": "neuronal",
+        "chip": "OpenAI Voyager",
+        "titulo": "Solo [[invitados]]",
+        "etiqueta": "AMD · Shopify · Epic Games"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Axios, algunos acuerdos por modelos así son de nueve cifras, y hay ejecutivos que se sienten presionados a pagar.",
+      "imagenes": [],
+      "destacar": [
+        "nueve cifras"
+      ],
+      "ia": {
+        "visual": "dinero",
+        "chip": "según Axios",
+        "valor": 100,
+        "prefijo": "US$",
+        "sufijo": "millones o más",
+        "etiqueta": "acuerdos de nueve cifras"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "La lógica: si tu competencia paga y tú no, ella tiene una herramienta que tú no tienes.",
+      "imagenes": [],
+      "destacar": [
+        "competencia"
+      ],
+      "ia": {
+        "visual": "versus",
+        "chip": "la presión",
+        "items": [
+          {
+            "k": "Con Ada"
+          },
+          {
+            "k": "Sin Ada"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y Anthropic ya hizo algo parecido con Mythos. Lo mejor de la IA ya no sale primero al público.",
+      "imagenes": [],
+      "destacar": [
+        "no sale primero"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "IA de [[dos velocidades]]"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "OpenAI dice que muchas de estas capacidades llegarán a sus modelos públicos con el tiempo. No dio fecha.",
+      "imagenes": [],
+      "destacar": [
+        "No dio fecha"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "¿y para el público?",
+        "lineas": [
+          "# llegará a los modelos públicos",
+          "# «con el tiempo»",
+          "fecha = None"
+        ]
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Como ingeniero, me preocupa más quién decide quién la usa. ¿Debería ser pública?",
+      "imagenes": [],
+      "destacar": [
+        "quién decide"
+      ],
+      "ia": {
+        "visual": "pregunta"
+      }
+    }
+  ],
+  "caption": "OpenAI presentó GPT-Ada, un modelo que en sus propias pruebas supera a GPT-6.3 Astra, el más capaz que tiene abierto al público. Y no lo va a abrir por ahora.\n\nCon una descripción por escrito diseñó desde cero un núcleo de procesador RISC-V de 64 bits que, en simulación, arranca Linux y rinde en promedio unas 5 veces el diseño de referencia (Astra llegaba a 2,1). Según SemiAnalysis, sus kernels podrían bajar una cuenta de US$100 millones en hardware hasta US$28 millones para el mismo tráfico. Unos 70 agentes escribieron en dos días un motor de JavaScript de más de 375.000 líneas, con 2.130 palabras del ingeniero (OpenAI, 21 dic. 2026). Un pato de madera destructible de 53 pedazos para un videojuego salió en 4 horas (The Decoder).\n\nOpenAI lo calificó con riesgo crítico en ciberseguridad y alto en riesgo biológico y químico y en acelerar la investigación de IA; GPT-6.3 Astra, que es público, también es crítico en ciberseguridad. Ada es el primer modelo de Voyager, un programa por invitación con socios como AMD, Shopify y Epic Games; según Axios, algunos acuerdos por modelos no publicados son de nueve cifras. OpenAI dice que muchas de estas capacidades llegarán a sus modelos públicos \"con el tiempo\", sin fecha. Las imágenes son una recreación en 3D.\n\nFuentes: OpenAI (21 dic. 2026), TechCrunch (21 dic. 2026), Axios (21 dic. 2026), The Decoder (21 dic. 2026), VentureBeat (21 dic. 2026), Digital Trends (21 dic. 2026).",
+  "hashtags": [
+    "#InteligenciaArtificial",
+    "#OpenAI",
+    "#GPTAda",
+    "#ChatGPT",
+    "#IA"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "OpenAI: GPT-Ada, primer modelo de Voyager; núcleo RV64GC desde una especificación, 90% de diseños cumplen, 5,0x vs 2,1x (GPT-6.3 Astra) y 1,6x (GPT-6.2 Astra), arranca Linux en simulación; kernels +30% en Codex y US$100M→US$28M validado por SemiAnalysis; motor de JavaScript: ~70 agentes, 2 días, 375.000+ líneas, 2.130 palabras en 88 mensajes; robot piano 12 de 59 notas falladas → 59 en menos de 20 min; Critical en ciberseguridad y High en bio/química y automejora; GPT-6.3 Astra también Critical en ciberseguridad; capacidades llegarán a modelos públicos con el tiempo",
+      "url": "https://openai.com/index/voyager/"
+    },
+    {
+      "afirmacion": "TechCrunch: GPT-Ada, entre los LLM más potentes; Voyager con AMD, Shopify y Epic Games; US$100M→US$28M (SemiAnalysis); nombre por Ada Lovelace",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    {
+      "afirmacion": "Axios: OpenAI y Anthropic ofrecen acceso a modelos no publicados; acuerdos de nueve cifras; algunos los ven coercitivos; rechazarlo es riesgoso si la competencia paga; GPT-6.3 Astra sigue siendo el más capaz disponible; Anthropic dio acceso anticipado a Mythos",
+      "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+    },
+    {
+      "afirmacion": "The Decoder: pato de madera de 16 piezas grandes y 37 fragmentos (53), días a una semana para un artista, 4 horas con GPT-Ada y Codex; dos juegos en dos semanas",
+      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
+    },
+    {
+      "afirmacion": "VentureBeat: calificaciones del marco de preparación iguales a GPT-6.3 Astra; 70 agentes, 375.000 líneas; 5,0x vs 2,1x",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program"
+    },
+    {
+      "afirmacion": "Digital Trends: crítico en ciberseguridad, alto en armas químicas/biológicas y en acelerar el desarrollo de IA; 'empezamos con pocos socios' (Reuters)",
+      "url": "https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/"
+    }
+  ]
+}
