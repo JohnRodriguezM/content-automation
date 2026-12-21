@@ -9,6 +9,10 @@ on:
         description: "id del media de Instagram (vacío = no tocar IG)"
         required: false
         default: ""
+      ver:
+        description: "solo consultar si un media de Instagram sigue publicado (no borra)"
+        required: false
+        default: ""
       fb:
         description: "id del video o reel de Facebook (vacío = no tocar FB)"
         required: false
@@ -22,6 +26,7 @@ jobs:
       META_TOKEN: ${{ secrets.META_TOKEN }}
       IG: ${{ inputs.ig }}
       FB: ${{ inputs.fb }}
+      VER: ${{ inputs.ver }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
