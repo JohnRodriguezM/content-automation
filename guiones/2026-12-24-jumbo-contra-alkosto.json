@@ -1,0 +1,273 @@
+{
+  "id": "2026-12-24-jumbo-contra-alkosto",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Jumbo]] o [[Alkosto]]?",
+    "dato": "Uno vende más del triple",
+    "foto": "1.2",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Jumbo contra Alkosto en 2025 (Supersociedades): Colombiana de Comercio (Alkosto y Ktronix, Grupo Corbeta, familia Mejía, Medellín) facturó $14,5 billones y ganó $403.753 millones; Cencosud Colombia (Jumbo, Metro, Easy), de Chile, facturó $4,4 billones y perdió $138.038 millones",
+  "pregunta_principal": "¿Esta Navidad compraste en Jumbo o en Alkosto?",
+  "respuesta": [
+    "Mejía",
+    "Cencosud"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Jumbo contra Alkosto: uno vende más del triple que el otro. Y uno perdió plata. ¿Sabes cuál?",
+      "titulo": "Uno vende [[el triple]]",
+      "destacar": [
+        "el triple",
+        "perdió"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "supermarket aisle shopping",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Tienda Alkosto C170 Bog",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Supersociedades, uno facturó 14,5 billones en 2025.",
+      "destacar": [
+        "14,5 billones"
+      ],
+      "segun": "según Supersociedades",
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "shopping carts row",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$14,5 B",
+          "etiqueta": "ingresos 2025 de uno de los dos",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El otro, 4,4 billones.",
+      "destacar": [
+        "4,4 billones"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "supermarket shelves products",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cash register receipt",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$4,4 B",
+          "etiqueta": "ingresos 2025 del otro",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y el giro: uno ganó más de 400.000 millones.",
+      "destacar": [
+        "400.000 millones"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "money counting machine",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "growth chart arrow",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$403.753M",
+          "etiqueta": "de utilidad en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] El otro perdió 138.000 millones.",
+      "destacar": [
+        "perdió"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "price decrease chart",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "empty supermarket aisle",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-$138.038M",
+          "etiqueta": "de pérdida en 2025",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] El que gana es Alkosto, de la familia Mejía, de Medellín.",
+      "destacar": [
+        "Alkosto",
+        "Mejía"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Tienda Alkosto Suba Btá",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "medellin city night",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ingresos 2025 · billones",
+          "items": [
+            {
+              "texto": "Alkosto",
+              "valor": 14.5,
+              "etiqueta": "$14,5 B"
+            },
+            {
+              "texto": "Cencosud",
+              "valor": 4.4,
+              "etiqueta": "$4,4 B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El que pierde: Cencosud, la chilena dueña de Jumbo, Metro y Easy.",
+      "destacar": [
+        "Cencosud"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "santiago chile skyline",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "chile flag",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "etiqueta": "Cencosud · Chile"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Ser gigante en Chile no garantiza ganar en Colombia.",
+      "destacar": [
+        "no garantiza"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "chess pieces board",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "shopping bags hands",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Grande afuera no es [[ganar]] aquí",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Esta Navidad compraste en Jumbo o en Alkosto?",
+      "destacar": [
+        "Jumbo",
+        "Alkosto"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "supermarket aisle shopping",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Jumbo o Alkosto? En 2025, Colombiana de Comercio, la empresa de Alkosto y Ktronix, facturó $14,58 billones y ganó $403.753 millones, según datos de la Superintendencia de Sociedades (Valora Analitik, 1 jul. 2026; La República, 27 jul. 2026). Cencosud Colombia, la dueña de Jumbo, Metro y Easy, facturó unos $4,4 billones y perdió $138.038 millones (La República; Valora Analitik).\n\nColombiana de Comercio es el Grupo Corbeta, que Santiago Mejía Olarte fundó en Medellín en 1938 y que dirige su hijo Manuel Santiago Mejía (El Colombiano). Cencosud es un grupo chileno que llegó a Colombia en 2012 comprando las tiendas de Carrefour y que en 2026 acordó comprar Makro (Forbes Colombia; La República).\n\nFuentes: Valora Analitik (1 jul. 2026), La República (27 jul. 2026), El Colombiano (27 nov. 2022), Pulzo (2 dic. 2024), Forbes Colombia (10 sep. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Alkosto",
+    "#Jumbo",
+    "#Supermercados",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Colombiana de Comercio (Alkosto y Ktronix): ingresos 2025 $14,58 billones, utilidad $403.753 millones; Cencosud Colombia: $4,43 billones y pérdida de $138.037 millones (Supersociedades)",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "Colombiana de Comercio (Alkosto): ingresos de $14,5 billones y utilidad neta de $403.753 millones; Cencosud: unos $4,4 billones y pérdidas de $138.038 millones; Cencosud adquirió Makro",
+      "url": "https://www.larepublica.co/empresas/quien-es-quien-entre-los-retails-que-tienen-mayor-facturacion-en-el-mercado-4443616"
+    },
+    {
+      "afirmacion": "Colombiana de Comercio (Grupo Corbeta), fundada en 1938 en Medellín por Santiago Mejía Olarte; dueña de Alkosto, Alkomprar y Ktronix; la dirige Manuel Santiago Mejía",
+      "url": "https://www.elcolombiano.com/forjadores/historia-grupo-corbeta-empresas-medellin-FJ19670252"
+    },
+    {
+      "afirmacion": "Alkosto y Ktronix son del Grupo Corbeta",
+      "url": "https://www.pulzo.com/economia/quien-es-dueno-ktronix-empresa-tecnologia-cercana-con-alkosto-colombia-PP4134166"
+    },
+    {
+      "afirmacion": "Cencosud, grupo chileno dueño de Jumbo, Metro y Easy, compró Makro Colombia",
+      "url": "https://forbes.co/2026/09/10/negocios/cencosud-compro-makro-colombia/"
+    },
+    {
+      "afirmacion": "Cencosud llegó a Colombia en 2012 comprando las tiendas de Carrefour",
+      "url": "https://cooperativa.cl/noticias/economia/retail/supermercados/cencosud-oficializo-compra-de-hipermercados-carrefour-en-colombia/2012-10-18/210943.html"
+    }
+  ]
+}

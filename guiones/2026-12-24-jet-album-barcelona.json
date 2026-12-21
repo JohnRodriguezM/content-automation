@@ -1,0 +1,237 @@
+{
+  "id": "2026-12-24-jet-album-barcelona",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién dibujó el álbum [[Jet]]?",
+    "dato": "1 millón al día",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Chocolatina Jet: en Colombia se consume más de un millón al día (Portafolio, El Espectador, 2024); la hace la Compañía Nacional de Chocolates (Grupo Nutresa); la marca se registró en junio de 1961 y en 1962 salió el primer álbum, 'La conquista del espacio', con 250 láminas, una con cada chocolatina, dibujado por Miguel Conde Sans, un joven ilustrador de Barcelona (Vanguardia/El Colombiano, 2023)",
+  "pregunta_principal": "¿Quién dibujó el primer álbum Jet?",
+  "respuesta": [
+    "Barcelona"
+  ],
+  "promesa": "Día 9",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En Colombia se comen un millón de chocolatinas Jet al día. ¿Sabes quién dibujó su primer álbum?",
+      "titulo": "[[1 millón]] al día",
+      "destacar": [
+        "un millón"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "chocolate bar breaking",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "milk chocolate pieces",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La hace Nacional de Chocolates, de Nutresa.",
+      "destacar": [
+        "Nutresa"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "cocoa beans pile",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cocoa pod tree",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+1.000.000",
+          "etiqueta": "chocolatinas Jet al día en Colombia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Jet se registró en junio de 1961.",
+      "destacar": [
+        "1961"
+      ],
+      "fecha": "JUN. 1961",
+      "imagenes": [
+        {
+          "busqueda": "vintage chocolate factory",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "chocolate molds",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1961",
+          "etiqueta": "se registra la marca Jet",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y en 1962 llegó la jugada: una lámina con cada chocolatina.",
+      "destacar": [
+        "una lámina"
+      ],
+      "fecha": "1962",
+      "imagenes": [
+        {
+          "busqueda": "trading cards collection",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "sticker album pages",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Compras la chocolatina"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Te llevas una lámina"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Quieres llenar el álbum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El primer álbum, La conquista del espacio, traía 250 láminas.",
+      "destacar": [
+        "250"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "rocket launch space",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "planets solar system illustration",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "250",
+          "etiqueta": "láminas en 'La conquista del espacio'",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Lo dibujó Miguel Conde Sans, un joven ilustrador de Barcelona.",
+      "destacar": [
+        "Barcelona"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "barcelona aerial view",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "park guell mosaic",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "barcelona",
+          "etiqueta": "El álbum · Barcelona"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Jet no vendía solo chocolate. Vendía las ganas de llenar el álbum.",
+      "destacar": [
+        "las ganas"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "colored pencils drawing",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "illustration sketchbook",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "No vendía chocolate: vendía [[colección]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 9 del reto.",
+      "destacar": [
+        "Día 9"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "chocolate bar breaking",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Quién dibujó el álbum Jet? En Colombia se consume más de un millón de chocolatinas Jet cada día (Portafolio y El Espectador, abril de 2024). Las hace la Compañía Nacional de Chocolates, del Grupo Nutresa (Portafolio).\n\nLa marca 'Chocolates Jet' se registró en junio de 1961, bajo la gerencia de Samuel Muñoz Duque. En 1962 salió el primer álbum, 'La conquista del espacio', con 250 cromos: cada chocolatina traía una lámina. Lo ilustró Miguel Conde Sans, un joven ilustrador de Barcelona (Vanguardia y El Colombiano, septiembre de 2023). Desde entonces van más de diez ediciones del álbum (Portafolio).\n\nFuentes: Portafolio (22 abr. 2024), El Espectador (23 abr. 2024), Vanguardia (6 sep. 2023), El Colombiano vía Pulzo (6 sep. 2023).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Jet",
+    "#ChocolatinaJet",
+    "#AlbumJet",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Más de un millón de chocolatinas Jet al día; las hace Nacional de Chocolates, del Grupo Nutresa; 10 ediciones del álbum",
+      "url": "https://www.portafolio.co/negocios/empresas/a-un-millon-diario-llega-consumo-de-chocolatinas-jet-603324"
+    },
+    {
+      "afirmacion": "Los colombianos consumen un millón de chocolatinas Jet al día; marca de la Compañía Nacional de Chocolates (Grupo Nutresa)",
+      "url": "https://www.elespectador.com/gastronomia-y-recetas/los-colombianos-consumimos-un-millon-de-chocolatinas-jet-diarias/"
+    },
+    {
+      "afirmacion": "Marca 'Chocolates Jet' registrada en junio de 1961; primer álbum 'La conquista del espacio' (1962), 250 cromos, una lámina con cada chocolatina; ilustrador Miguel Conde Sans, joven ilustrador de Barcelona",
+      "url": "https://www.vanguardia.com/entretenimiento/tendencias/quien-invento-la-chocolatina-jet-y-su-inolvidable-album-CB7434576"
+    },
+    {
+      "afirmacion": "Registro de la marca en junio de 1961; primer álbum de 1962 con 250 cromos; ilustrado por Miguel Conde Sans, joven ilustrador de Barcelona",
+      "url": "https://www.pulzo.com/economia/historia-famosa-chocolatina-jet-quien-invento-su-exitoso-album-PP3022125A"
+    }
+  ]
+}

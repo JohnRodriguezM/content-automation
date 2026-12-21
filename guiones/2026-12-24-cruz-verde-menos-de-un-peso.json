@@ -1,0 +1,234 @@
+{
+  "id": "2026-12-24-cruz-verde-menos-de-un-peso",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Cuánto gana [[Cruz Verde]]?",
+    "dato": "Vendió $6,2 billones",
+    "foto": "2.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Cruz Verde, la que más factura del negocio farmacéutico en Colombia: ingresos de $6,2 billones en 2025 (+12,55 %) y utilidad neta de $4.297 millones (Supersociedades): menos de un peso de ganancia por cada $1.000 vendidos; es de FEMSA, la dueña de Oxxo",
+  "pregunta_principal": "¿Tus remedios: Cruz Verde o la droguería del barrio?",
+  "respuesta": [
+    "menos de un peso"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La droguería que más factura en Colombia vendió 6,2 billones en 2025. ¿Adivinas cuánto le quedó?",
+      "titulo": "[[6,2]] billones",
+      "destacar": [
+        "6,2 billones"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "pills falling closeup",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "medicine pills blister",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es Cruz Verde, que creció 12,55 % en un año.",
+      "destacar": [
+        "Cruz Verde",
+        "12,55 %"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Droguería cruz verde Usaquén Btá",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "pharmacy cross sign",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+12,55 %",
+          "etiqueta": "crecieron sus ingresos en 2025",
+          "progreso": 0.1255,
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es de FEMSA, la mexicana dueña de Oxxo.",
+      "destacar": [
+        "FEMSA"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "mexico city skyline",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "convenience store shelves",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "monterrey",
+          "etiqueta": "FEMSA · México"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Con esa plata, uno pensaría en una ganancia enorme.",
+      "destacar": [
+        "ganancia"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "cash register receipt roll",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$6,2 B",
+          "etiqueta": "ingresos 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Pero según Supersociedades, su utilidad fue de 4.297 millones.",
+      "destacar": [
+        "4.297 millones"
+      ],
+      "segun": "según Supersociedades",
+      "imagenes": [
+        {
+          "busqueda": "calculator receipt",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "piggy bank",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$6,2 B",
+            "texto": "vendidos en 2025",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$4.297 M",
+            "texto": "de ganancia",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] O sea: de cada 1.000 pesos que vendió, le quedó menos de un peso.",
+      "destacar": [
+        "menos de un peso"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "coins falling table",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "magnifying glass coin",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$0,69",
+          "etiqueta": "de ganancia por cada $1.000 vendidos",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Vender mucho no es lo mismo que ganar mucho.",
+      "destacar": [
+        "ganar"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "balance scale",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "receipt paper",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Vender no es [[ganar]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tus remedios: Cruz Verde o la droguería del barrio?",
+      "destacar": [
+        "Cruz Verde"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "medicine bottles shelf",
+          "fuente": "pixabay"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Cuánto gana Cruz Verde? En 2025, Droguerías y Farmacias Cruz Verde fue la empresa que más facturó en el mercado farmacéutico del país: $6,2 billones, 12,55 % más que en 2024. Su utilidad neta fue de $4.297 millones (La República, 7 nov. 2026, con datos de Supersociedades; Valora Analitik, 1 jul. 2026). Eso es cerca de 0,7 pesos de ganancia por cada $1.000 vendidos.\n\nCruz Verde es de FEMSA, el grupo mexicano dueño de Oxxo, que tomó el control total en 2020 (Pulzo; El Tiempo).\n\nFuentes: La República (7 nov. 2026), Valora Analitik (1 jul. 2026), El Tiempo, Pulzo.",
+  "hashtags": [
+    "#DeQuienEs",
+    "#CruzVerde",
+    "#Droguerias",
+    "#FEMSA",
+    "#Negocios"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cruz Verde, primer lugar del mercado farmacéutico en 2025: ingresos de $6,2 billones (+12,55 %), utilidad neta de $4.297 millones",
+      "url": "https://www.larepublica.co/empresas/estas-son-las-companias-que-mas-facturan-en-el-mercado-nacional-farmaceutico-4518547"
+    },
+    {
+      "afirmacion": "Droguerías y Farmacias Cruz Verde: ingresos 2025 de $6,20 billones y utilidad de $4.297 millones (Supersociedades)",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "FEMSA, dueña de Cruz Verde (control total en 2020), también es dueña de OXXO",
+      "url": "https://www.pulzo.com/economia/droguerias-cruz-verde-colombia-quien-es-duena-esa-empresa-PP2915906"
+    },
+    {
+      "afirmacion": "FEMSA compró la matriz de Cruz Verde y luego todas las acciones de Socofar",
+      "url": "https://www.eltiempo.com/economia/quienes-son-los-duenos-de-la-farmacia-cruz-verde-754631"
+    }
+  ]
+}

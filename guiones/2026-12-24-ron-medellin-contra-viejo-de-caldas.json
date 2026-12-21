@@ -1,0 +1,257 @@
+{
+  "id": "2026-12-24-ron-medellin-contra-viejo-de-caldas",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién manda en el [[ron]] de Antioquia?",
+    "dato": "8 de cada 10 botellas",
+    "foto": "2.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Ron Medellín (Fábrica de Licores de Antioquia, que vendió 73,2 millones de botellas en 2025) contra Ron Viejo de Caldas (Industria Licorera de Caldas): en 2026 Viejo de Caldas superó 7,6 millones de botellas en Antioquia, cerca de 80 de cada 100 rones vendidos allá; la licorera dice tener entre 73 % y 85 % del ron del país",
+  "pregunta_principal": "¿Esta Nochebuena brindas con Ron Medellín o con Viejo de Caldas?",
+  "respuesta": [
+    "Viejo de Caldas"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Antioquia tiene su ron. Pero casi 8 de cada 10 que compra vienen de otro lado. ¿Sabes de dónde?",
+      "titulo": "[[8 de 10]] rones",
+      "destacar": [
+        "8 de cada 10"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "amber liquor pouring glass",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "rum glass ice",
+          "fuente": "pixabay"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ron Medellín es de la Fábrica de Licores de Antioquia.",
+      "destacar": [
+        "Ron Medellín"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "medellin colombia",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "antioquia green mountains",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "medellin",
+              "etiqueta": "Medellín · FLA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y esa fábrica vendió 73,2 millones de botellas en 2025.",
+      "destacar": [
+        "73,2 millones"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "empty glass bottles",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "bottling line factory",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "73,2 M",
+          "etiqueta": "botellas vendidas por la FLA en 2025",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero en ron, en su casa, manda otro.",
+      "destacar": [
+        "manda otro"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "sugar cane field",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "oak barrels cellar",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "En su casa manda [[otro]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Este año vendió allá más de 7,6 millones de botellas.",
+      "destacar": [
+        "7,6 millones"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "whiskey barrels warehouse",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "liquor glass candlelight",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+7,6 M",
+          "etiqueta": "botellas en Antioquia en 2026",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Ron Viejo de Caldas, de la licorera de Caldas.",
+      "destacar": [
+        "Viejo de Caldas"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Manizales de noche",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Catedral de Manizales Completa",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "manizales",
+              "etiqueta": "Manizales · Viejo de Caldas"
+            },
+            {
+              "lugar": "medellin",
+              "etiqueta": "Medellín · Ron Medellín"
+            }
+          ],
+          "ruta": true
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y dice tener más de 7 de cada 10 rones del país.",
+      "destacar": [
+        "7 de cada 10"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "coffee region mountains colombia",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "rum barrel close up",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+70 %",
+          "etiqueta": "del ron en Colombia, según su licorera",
+          "progreso": 0.73
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Esta Nochebuena: Medellín o Viejo de Caldas?",
+      "destacar": [
+        "Nochebuena"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "christmas table candles",
+          "fuente": "pixabay"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Quién manda en el ron de Antioquia? En 2026, Ron Viejo de Caldas superó los 7,6 millones de botellas vendidas en Antioquia y se acercó al 80 % de la categoría de ron en el departamento, según cifras de la Industria Licorera de Caldas (Telemedellín, 14 dic. 2026; Minuto30, 15 dic. 2026).\n\nRon Medellín es de la Fábrica de Licores de Antioquia (La FM; Forbes Colombia), que en 2025 vendió 73,2 millones de botellas de 750 ml sumando todos sus licores, 4,5 % más que en 2024 (El Colombiano; Valora Analitik).\n\nEn el país, la licorera de Caldas reclama el liderazgo: su gerente dijo que de 100 botellas de ron vendidas, 85 son Viejo de Caldas (La Patria, feb. 2026); el gobernador habló de 80 de cada 100 (Gobernación de Caldas, 2025) y Valora Analitik reportó 73 %.\n\nFuentes: Telemedellín (14 dic. 2026), Minuto30 (15 dic. 2026), El Colombiano (19 mar. 2026), Valora Analitik (20 mar. y 18 jul. 2026), La Patria (18 feb. 2026), Gobernación de Caldas (23 jul. 2025), La FM, Forbes Colombia (13 jun. 2025).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#RonViejoDeCaldas",
+    "#RonMedellin",
+    "#Nochebuena",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ron Viejo de Caldas superó 7,6 millones de unidades en Antioquia en 2026 y se acercó al 80 % de su categoría allí",
+      "url": "https://telemedellin.tv/se-sorprendera-estos-son-los-licores-ilc-2026/"
+    },
+    {
+      "afirmacion": "Ron Viejo de Caldas: más de 7,6 millones de unidades en Antioquia en 2026, cerca de 80 de cada 100 botellas de ron vendidas en el departamento",
+      "url": "https://www.minuto30.com/ron-viejo-de-caldas-aguardiente-amarillo-cierre-2026-antioquia/464407/"
+    },
+    {
+      "afirmacion": "La FLA vendió 73,2 millones de botellas de 750 ml en 2025, +4,5 %",
+      "url": "https://www.elcolombiano.com/negocios/fabrica-licores-antioquia-record-historico-ventas-2025-JH34775792"
+    },
+    {
+      "afirmacion": "La FLA alcanzó 73,2 millones de unidades de 750 ml en 2025, +4,5 %",
+      "url": "https://www.valoraanalitik.com/la-fla-incremento-sus-ventas-un-45-en-2025/"
+    },
+    {
+      "afirmacion": "Gerente de la ILC: de 100 botellas de ron vendidas en el mercado nacional, 85 son Viejo de Caldas",
+      "url": "https://www.lapatria.com/economia/ilc-batio-record-en-produccion-ventas-y-ganancias-de-100-botellas-vendidas-de-ron-85-son"
+    },
+    {
+      "afirmacion": "Gobernador de Caldas: 80 de cada 100 botellas de ron vendidas en Colombia son Ron Viejo de Caldas; la junta de la ILC la preside el gobernador",
+      "url": "https://www.caldas.gov.co/noticias-gobernacion/15505-industria-licorera-de-caldas-con-cifras-historicas-en-el-ultimo-ano-y-medio-en-lo-que-va-de-2025-ha-vendido-33-9-mas-que-en-el-mismo-periodo-de-2024"
+    },
+    {
+      "afirmacion": "Ron Viejo de Caldas, participación de 73 % en Colombia",
+      "url": "https://www.valoraanalitik.com/?p=597587"
+    },
+    {
+      "afirmacion": "La FLA exporta ron Medellín Añejo y aguardiente antioqueño",
+      "url": "https://www.lafm.com.co/colombia/fabrica-de-licores-de-antioquia-exportara-ron-y-aguardiente-china"
+    },
+    {
+      "afirmacion": "Ron Medellín, ron de la FLA (contenido patrocinado)",
+      "url": "https://forbes.co/actualidad/ron-medellin-dos-maderas-lujo-colombiano-embotellado-con-18-anos-de-paciencia-y-arte"
+    }
+  ]
+}

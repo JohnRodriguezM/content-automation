@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-24-dia-9-ramo-chocoramo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué marca nació en una [[oficina]]?",
+    "dato": "Una receta de casa, 1950",
+    "foto": "1.2",
+    "serie": "Día 9"
+  },
+  "dia": {
+    "n": 9,
+    "marca": "Ramo"
+  },
+  "tema": "Día 9 de la serie 'hasta que una marca colombiana me dé una entrevista': Productos Ramo. Rafael Molano, empleado de Bavaria, vendía a sus compañeros los ponqués que horneaba su esposa, Ana Luisa Camacho (1950); en 1972 nació el Chocoramo, una tajada de ponqué Gala cubierta de chocolate, receta afinada por el pastelero Olimpo López; hoy se hacen cientos de miles al día y sigue siendo una empresa familiar colombiana",
+  "pregunta_principal": "¿Conoces a alguien en Ramo? Etiquétalo: quiero que me lo cuenten.",
+  "respuesta": [
+    "Chocoramo"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un empleado de Bavaria vendía ponqués en la oficina. Los horneaba su esposa. ¿Sabes qué marca nació ahí?",
+      "titulo": "Ponqués en la [[oficina]]",
+      "destacar": [
+        "Bavaria",
+        "su esposa"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "pound cake slices",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Chocoramo",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Era 1950. Pidieron más, y el negocio creció.",
+      "destacar": [
+        "1950"
+      ],
+      "fecha": "1950",
+      "imagenes": [
+        {
+          "busqueda": "baking pans oven",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "homemade loaf cake",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1950",
+          "etiqueta": "los primeros ponqués, hechos en casa",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 1972 vino la idea que lo cambió todo.",
+      "destacar": [
+        "1972"
+      ],
+      "fecha": "1972",
+      "imagenes": [
+        {
+          "busqueda": "chocolate melting pot",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "cake slice plate",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1950",
+            "texto": "ponqué de casa",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "1972",
+            "texto": "ponqué con chocolate",
+            "icono": "bombilla"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Cubrir una tajada de ponqué Gala con chocolate.",
+      "destacar": [
+        "chocolate"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "chocolate covered cake",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "dark chocolate glaze",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Una tajada de Gala"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Cubierta de chocolate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La afinó Olimpo López, el pastelero de la casa.",
+      "destacar": [
+        "Olimpo López"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "pastry chef hands",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "bakery kitchen trays",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La receta: [[Olimpo López]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Nació el Chocoramo. Hoy se hacen cientos de miles al día.",
+      "destacar": [
+        "Chocoramo"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "snack cakes factory",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "chocolate cake bars",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1972",
+          "etiqueta": "nace el Chocoramo",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Hoy sigue en manos de una familia colombiana.",
+      "destacar": [
+        "familia colombiana"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "colombia flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "kitchen table breakfast",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Quiero que me lo [[cuenten]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a alguien en Ramo? Etiquétalo: quiero que me lo cuenten.",
+      "destacar": [
+        "Ramo"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "pound cake slices",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "Día 9 del reto. Hoy, Productos Ramo.\n\nRafael Molano trabajaba en Bavaria y les vendía a sus compañeros los ponqués que horneaba su esposa, Ana Luisa Camacho; la gente pidió más y el negocio creció (Valora Analitik; Portafolio). La empresa la fundaron los dos en 1950 (Bloomberg Línea).\n\nEn 1972 nació el Chocoramo: una tajada de ponqué Gala cubierta de chocolate, receta que perfeccionó el pastelero Olimpo López (Valora Analitik; Portafolio; Productos Ramo). Valora Analitik habla de unos 600.000 al día y La República, de entre 493.000 y 600.000 en Colombia. Ramo sigue siendo una empresa familiar, la de los Molano (Forbes; Bloomberg Línea).\n\nQuiero que me cuenten cómo una receta de casa se volvió el ponqué de todo un país.\n\nFuentes: Valora Analitik (16 jul. 2023), Portafolio (21 oct. 2025), La República (24 sep. 2022), Bloomberg Línea (20 dic. 2024), Forbes Colombia (10 mar. 2020), Productos Ramo (sitio oficial).",
+  "hashtags": [
+    "#Chocoramo",
+    "#Ramo",
+    "#MarcasColombianas",
+    "#DeQuienEs",
+    "#Navidad"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Fundada en 1950; Rafael Molano vendía a compañeros de Bavaria los ponqués que horneaba su esposa Ana Luisa; Chocoramo en 1972, Olimpo López cubrió una tajada de ponqué Gala con chocolate; ~600.000 Chocoramos al día",
+      "url": "https://www.valoraanalitik.com/2023/07/16/asi-nacio-la-historia-de-ponques-ramo-en-colombia/"
+    },
+    {
+      "afirmacion": "Rafael Molano Olarte, ejecutivo de Bavaria, vendía a sus compañeros los ponqués de su esposa Ana Luisa Camacho; la distribución creció; Chocoramo en 1972, receta perfeccionada por Olimpo López; 75 años de la marca en 2025",
+      "url": "https://www.portafolio.co/negocios/empresas/la-nota-empresarial-la-historia-del-ponque-tajado-que-conquisto-a-colombia-642652"
+    },
+    {
+      "afirmacion": "Chocoramo creado en septiembre de 1972; entre 493.000 y 600.000 unidades al día en Colombia",
+      "url": "https://www.larepublica.co/empresas/productos-ramo-vende-alrededor-de-180-millones-de-ponque-chocoramos-en-el-ano-3455046"
+    },
+    {
+      "afirmacion": "Ramo fundada en 1950 por los esposos Rafael Molano Olarte y Ana Luisa Camacho; empresa familiar",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/cinco-empresas-familiares-colombianas-que-fueron-un-exito-en-2024/"
+    },
+    {
+      "afirmacion": "Ramo es una empresa de la familia Molano",
+      "url": "https://forbes.co/2020/03/10/negocios/como-salio-ramo-de-su-peor-ano/"
+    },
+    {
+      "afirmacion": "Chocoramo, desde 1972, evolución del Ponqué Gala creado por don Olimpo López; redes oficiales de Ramo",
+      "url": "https://www.ramo.com.co/el-corazon-de-colombia-esta-cubierto-de-chocolate/"
+    }
+  ]
+}

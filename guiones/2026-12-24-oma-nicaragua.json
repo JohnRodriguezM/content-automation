@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-24-oma-nicaragua",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Oma]]?",
+    "dato": "Bogotá, 1970",
+    "foto": "1.2",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Café Oma, nacido en Bogotá en 1970, entró en insolvencia en 2023 cuando lo controlaba la costarricense Mesafoods; en abril de 2026 los acreedores aprobaron 10 años para pagar unos $76.000 millones, y en diciembre de 2026 se supo que Northpoint Credit (Panamá), de la familia nicaragüense Baltodano, tomó el control de Restcafé; esa familia ya manejaba el café empacado de Oma (Tostacafé) desde 2019",
+  "pregunta_principal": "¿Quién es el dueño de Café Oma?",
+  "respuesta": [
+    "Nicaragua",
+    "Baltodano"
+  ],
+  "promesa": "Jumbo contra Alkosto",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Café Oma nació en Bogotá en 1970. Y acaba de cambiar de dueños. ¿Sabes de dónde son?",
+      "titulo": "Oma: [[nuevos]] dueños",
+      "destacar": [
+        "1970"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "espresso machine pouring",
+          "fuente": "pixabay-video"
+        },
+        {
+          "busqueda": "Café Oma en el edificio Seguros Tequendama",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Más de 50 años de café colombiano.",
+      "destacar": [
+        "50 años"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "Café Oma en el Centro Internacional Tequendama",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "coffee beans sack",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+50",
+          "etiqueta": "años de Oma en Colombia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[sighs] Pero en 2023 entró en insolvencia.",
+      "destacar": [
+        "insolvencia"
+      ],
+      "fecha": "2023",
+      "imagenes": [
+        {
+          "busqueda": "empty cafe chairs",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "closed sign shop",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "2023: [[insolvencia]]",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Entonces la controlaba Mesafoods, un grupo de Costa Rica.",
+      "destacar": [
+        "Costa Rica"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "costa rica flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "coffee cup saucer",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Mesafoods · Costa Rica"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Crisis de liquidez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En abril, sus acreedores le dieron 10 años para pagar unos 76.000 millones.",
+      "destacar": [
+        "10 años",
+        "76.000 millones"
+      ],
+      "fecha": "ABR. 2026",
+      "imagenes": [
+        {
+          "busqueda": "colombian peso",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "calendar pages",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$76.000 M",
+          "etiqueta": "de deuda, a 10 años",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Ahora la controla la familia Baltodano, de Nicaragua, desde una sociedad en Panamá.",
+      "destacar": [
+        "Nicaragua",
+        "Panamá"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "nicaragua flag",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "panama city skyline",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "panama",
+          "etiqueta": "Northpoint · Panamá"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y ya conocían el negocio: desde 2019 tenían el café empacado de Oma.",
+      "destacar": [
+        "2019"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "coffee bag package",
+          "fuente": "pixabay"
+        },
+        {
+          "busqueda": "ground coffee spoon",
+          "fuente": "pixabay"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "De distribuir el café a [[quedarse]] con Oma",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, Jumbo contra Alkosto.",
+      "destacar": [
+        "Jumbo",
+        "Alkosto"
+      ],
+      "imagenes": [
+        {
+          "busqueda": "supermarket shopping cart",
+          "fuente": "pixabay-video"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Quién es el dueño de Café Oma? La marca nació en Bogotá en 1970 y lleva más de cinco décadas en Colombia (Portafolio; Forbes Colombia).\n\nA mediados de 2023, Restcafé, la empresa que opera Oma, entró en una crisis de liquidez y pidió protección por insolvencia; entonces la controlaba la costarricense Mesafoods. En abril de 2026 se aprobó un acuerdo de reorganización con el 76 % de los acreedores, que le da 10 años para pagar unos $76.000 millones (La República; Forbes Colombia).\n\nEn diciembre se conoció que Northpoint Credit, una sociedad de Panamá detrás de la cual está la familia nicaragüense Baltodano, tomó el control de la española Mastranto, matriz de Restcafé. Esa familia maneja desde 2019 Tostacafé, que vende el café empacado de Oma (La República; Portafolio; Forbes Colombia).\n\nFuentes: La República (11 dic. 2026), Portafolio (7 y 12 dic. 2026), Forbes Colombia (11 dic. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#CafeOma",
+    "#Oma",
+    "#Cafe",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Northpoint Credit (Panamá) tomó el control de Mastranto, matriz de Restcafé; detrás, la familia nicaragüense Baltodano; crisis de liquidez e insolvencia a mediados de 2023 bajo control de Mesafoods (Costa Rica); acuerdo de abril de 2026 con 76 % de acreedores, ~$76.000 millones a 10 años; la familia controla Tostacafé desde 2019",
+      "url": "https://www.larepublica.co/empresas/los-empresarios-nicaraguenses-que-estan-detras-del-cambio-de-control-de-oma-cafe-4544705"
+    },
+    {
+      "afirmacion": "Northpoint (Panamá) y la familia Baltodano de Nicaragua toman el control; Mesafoods (Costa Rica) controlaba Restcafé en 2023; acuerdo de reorganización de abril de 2026 por ~$76.000 millones a 10 años",
+      "url": "https://www.portafolio.co/negocios/empresas/cafe-oma-cambia-de-duenos-quienes-son-los-empresarios-que-toman-el-control-del-negocio-508196"
+    },
+    {
+      "afirmacion": "Café Oma fundado en Bogotá en 1970; más de 50 años; los nuevos dueños distribuyen el café empacado de Oma desde 2019 (Tostacafé)",
+      "url": "https://www.portafolio.co/negocios/empresas/cafe-oma-tiene-nuevos-duenos-en-colombia-la-marca-inicia-una-nueva-etapa-tras-mas-de-50-anos-507884"
+    },
+    {
+      "afirmacion": "Oma lleva más de cinco décadas en Colombia; insolvencia en 2023; acuerdo confirmado el 20 de abril con 76,3 %, diez años para pagar ~$76.000 millones; los inversionistas son dueños de Tostacafé desde 2019",
+      "url": "https://forbes.co/2026/12/11/negocios/la-segunda-oportunidad-de-cafe-oma/"
+    }
+  ]
+}
