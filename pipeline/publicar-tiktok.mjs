@@ -151,7 +151,7 @@ async function crear(v, cuando, red) {
   else if (cuando === "ahora") body.publishNow = true;
   else { body.scheduledFor = `${cuando}:00`; body.timezone = "America/Bogota"; }
   // Misma llave en los reintentos del mismo video, red y hora: Zernio no lo duplica.
-  const llave = cuando === "borrador" ? randomUUID() : `${red}-${v.id}-${cuando}`;
+  const llave = cuando === "borrador" ? randomUUID() : `${red}-${v.id}-${cuando}${process.env.VERSION ? "-" + process.env.VERSION : ""}`;
   const r = await z("POST", "/posts", body, { "Idempotency-Key": llave });
   return r.post;
 }

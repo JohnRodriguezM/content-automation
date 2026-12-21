@@ -21,6 +21,10 @@ on:
         description: "id del guion (ej. 2026-12-06-presto-nutresa), para ensayo o ahora"
         required: false
         default: ""
+      version:
+        description: "solo para volver a publicar un video que se borró en la app: cualquier texto distinto (cambia la llave de Zernio)"
+        required: false
+        default: ""
       redes:
         description: "tiktok,youtube | tiktok | youtube"
         required: false
@@ -50,6 +54,7 @@ jobs:
       ZERNIO_TIKTOK_ID: ${{ matrix.dueno == 'sebas' && vars.ZERNIO_TIKTOK_ID_SEBAS || '' }}
       ZERNIO_YOUTUBE_ID: ${{ matrix.dueno == 'sebas' && vars.ZERNIO_YOUTUBE_ID_SEBAS || '' }}
       INICIO_SEBAS: ${{ vars.INICIO_SEBAS }}
+      VERSION: ${{ inputs.version }}
       MODO: ${{ inputs.modo || 'programado' }}
       ITEM: ${{ inputs.item }}
       REDES: ${{ inputs.redes || 'tiktok,youtube' }}
