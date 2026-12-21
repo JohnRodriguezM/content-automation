@@ -202,6 +202,9 @@ if (TIPO === "revision") {
       if (nueva.narrador === "john" && nueva.categoria === "marcas-colombia" && id.slice(0, 10) >= "2026-12-20" &&
           !["07:30", "10:30", "12:30", "14:30", "16:30", "19:30", "21:00", "21:45", "pausado"].includes(nueva.franja))
         throw new Error(`${id}: la franja ${nueva.franja} no se publica desde el 20-dic (John, 19-dic: 6 guiones de calendario por día: 07:30, 10:30, 12:30, 16:30, 19:30 y 21:00). No escribas guiones para esa franja.`);
+      // Prueba de IA (John, 21-dic): desde el 22-dic las 16:30 y 21:00 son de los videos de IA
+      if (nueva.narrador === "john" && nueva.categoria === "marcas-colombia" && id.slice(0, 10) >= "2026-12-22" && ["16:30", "21:00"].includes(nueva.franja))
+        throw new Error(`${id}: desde el 22-dic las 16:30 y 21:00 son de los videos de IA (prueba de John, Límite 12): el calendario de marcas va en 07:30, 10:30, 12:30 y 19:30.`);
       // Solo marcas de primera fila (John, 19-dic): todos los hits del canal salieron de marcas que la gente usa a diario.
       // Aplica a los guiones nuevos de calendario y noticias de John (no al Día ni a las partes 2 de un hit).
       if (nueva.narrador === "john" && nueva.categoria === "marcas-colombia" && i < 0 && nueva.serie !== "dia" && nueva.tipo !== "parte2") {

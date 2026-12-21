@@ -140,6 +140,19 @@ export const FRASES = [
   [101, "F", "Sígueme para más historias así."],
   [102, "F", "Cuéntame qué marca sigue."],
   [103, "F", "Nos vemos en la próxima."],
+  // 21-dic: videos de IA (plantilla ia). I = apertura, J = cierre (después de la tarjeta, como el Día).
+  [104, "I", "Como ingeniero de IA, esto me preocupa."],
+  [105, "I", "Esto pasó esta semana y casi nadie lo explica bien."],
+  [106, "I", "Te lo explico como ingeniero de IA."],
+  [107, "I", "Lo que nadie te está diciendo de esta noticia."],
+  [108, "I", "Trabajo con agentes de IA todos los días, y esto es raro."],
+  [109, "I", "¿Exageración o algo serio? Te explico."],
+  [110, "I", "Mi opinión, sin humo."],
+  [111, "I", "Esto cambia cómo vamos a trabajar."],
+  [112, "J", "¿Tú qué opinas?"],
+  [113, "J", "Esto apenas empieza."],
+  [114, "J", "Sígueme: la IA sin humo, cada día."],
+  [115, "J", "Comenta IA y te mando la noticia completa."],
 ].map(([numero, seccion, texto, claves]) => ({ numero, seccion, texto, claves }));
 
 const log = (...a) => console.log(...a);
@@ -335,8 +348,9 @@ function hojasRevision(clips) {
 async function elegir(rutaGuion) {
   await rm("public/caras/elegida.json", { force: true });
   const g = JSON.parse(await readFile(rutaGuion, "utf8"));
-  // John (16-dic): "desde hoy, que los videos incluyan la cara en alguna parte". Todos sus videos desde el 16-dic.
-  const siempre = g.narrador === "john" && !g.marca && g.id >= "2026-12-16";
+  // John (16-dic) pidió la cara en todos sus videos; el 21-dic la acotó: cara en los videos de IA, el Día y los que la
+  // pidan ("cara": true). El calendario de marcas (¿De quién es?, rivalidades) va sin cara desde el 22-dic.
+  const siempre = g.narrador === "john" && !g.marca && (g.plantilla === "ia" || (g.id >= "2026-12-16" && g.id < "2026-12-22"));
   if (!g.cara && !g.dia && !siempre) return log(`${g.id}: sin cara (el guion no la pide)`);
   const todos = (await leerIndice()).filter((x) => x.seccion && x.archivo && !x.descartado);
   // Máximo 4,5 s: una apertura larga demora el gancho y un cierre largo alarga el video y baja el % que lo termina
@@ -356,6 +370,18 @@ async function elegir(rutaGuion) {
     const c = H.length ? bajar(fijo("cierre", H)) : null;
     await writeFile("public/caras/elegida.json", JSON.stringify({ id: g.id, ...(a ?? {}), ...(a ? {} : { src: null }), cierre: c }) + "\n");
     return log(`${g.id}: Día ${g.dia.n} · apertura ${a ? `#${a.numero} "${a.texto}"` : "ninguna"} · cierre ${c ? `#${c.numero} "${c.texto}"` : "ninguno"}`);
+  }
+  if (g.plantilla === "ia") {
+    // Apertura de IA (I); mientras John no grabe esas frases, una genérica que no hable de marcas
+    const I = listos.filter((x) => x.seccion === "I");
+    const abre = I.length ? I : listos.filter((x) => x.seccion === "A" && !/marca|due[nñ]o/i.test(x.texto || ""));
+    const J = listos.filter((x) => x.seccion === "J");
+    if (!abre.length && !J.length) return log(`${g.id}: IA sin clips de cara listos: sale sin cara`);
+    await mkdir("public/caras", { recursive: true });
+    const a = abre.length ? bajar(fijo("clip", abre)) : null;
+    const c = J.length ? bajar(fijo("cierre", J)) : null;
+    await writeFile("public/caras/elegida.json", JSON.stringify({ id: g.id, ...(a ?? {}), ...(a ? {} : { src: null }), cierre: c }) + "\n");
+    return log(`${g.id}: IA · apertura ${a ? `#${a.numero} "${a.texto}"` : "ninguna"} · cierre ${c ? `#${c.numero} "${c.texto}"` : "ninguno"}`);
   }
   let tipo = "";
   try { tipo = JSON.parse(await readFile("temas/historial.json", "utf8")).find((x) => x.id === g.id)?.tipo || ""; } catch {}

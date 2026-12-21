@@ -363,7 +363,8 @@ async function main() {
   let apertura: VideoProps["apertura"] = null;
   let cierreCara: VideoProps["cierre"] = null;
   // John (16-dic): todos sus videos desde el 16-dic llevan su cara (lo elige pipeline/caras.mjs)
-  const conCara = guion.cara || guion.dia || (guion.narrador === "john" && !guion.marca && guion.id >= "2026-12-16");
+  // Cara (John, 21-dic): en los videos de IA, el Día y los que la pidan; el calendario de marcas sin cara desde el 22-dic
+  const conCara = guion.cara || guion.dia || (guion.narrador === "john" && !guion.marca && (guion.plantilla === "ia" || (guion.id >= "2026-12-16" && guion.id < "2026-12-22")));
   if (conCara && doc) {
     try {
       const elegida = JSON.parse(await readFile(path.join(PUBLIC, "caras", "elegida.json"), "utf8"));
