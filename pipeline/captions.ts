@@ -57,7 +57,9 @@ const MARCAS: Record<string, Marca> = {
   john: { lema: LEMA, canal: true, buscador: true, tagsFijos: ["#DeQuienEs"], relleno: "#MarcasColombianas", fotografo: "John Rodríguez" },
   sebas: { lema: "", canal: false, buscador: false, tagsFijos: [], relleno: "", fotografo: "Sebastián Barrero" },
 };
-const marcaDe = (g: Guion) => MARCAS[(g.narrador ?? "john").toLowerCase()] ?? MARCAS.john;
+// Videos de IA de John (plantilla ia, 21-dic): sin el lema, el canal ni el buscador de marcas, ni #DeQuienEs
+const IA: Marca = { lema: "", canal: false, buscador: false, tagsFijos: [], relleno: "#InteligenciaArtificial", fotografo: "" };
+const marcaDe = (g: Guion) => (g.plantilla === "ia" ? IA : MARCAS[(g.narrador ?? "john").toLowerCase()] ?? MARCAS.john);
 const GENERICOS = new Set(["#negocios", "#colombia", "#fyp", "#parati", "#viral", "#emprendimiento"]);
 
 const sinCorchetes = (t: string) => t.replace(/\[\[|\]\]/g, "");
@@ -141,7 +143,7 @@ export function captionInstagram(g: Guion) {
       hayCanal(g) ? INVITACION_CANAL : "",
       m.lema,
     ].filter(Boolean).join("\n"),
-    [p.fuentes, fotosPropias(g) ? `Fotos: ${m.fotografo}.` : `Fotos: ${bancos(g)} (créditos en el video).`].filter(Boolean).join("\n"),
+    [p.fuentes, g.plantilla === "ia" ? "Animación: recreación en 3D." : fotosPropias(g) ? `Fotos: ${m.fotografo}.` : `Fotos: ${bancos(g)} (créditos en el video).`].filter(Boolean).join("\n"),
     p.tags.join(" "),
   ].filter(Boolean).join("\n\n");
 }
