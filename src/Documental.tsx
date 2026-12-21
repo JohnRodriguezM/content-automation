@@ -941,7 +941,7 @@ export const DocumentalVideo: React.FC<VideoProps> = ({ guion, timing, audio, mu
       )}
       {cola > 0 && (
         <Sequence from={durationInFrames - cola}>
-          {guion.marca ? <TarjetaMarca logo={logo} cierre={guion.marca.cierre} contacto={guion.marca.contacto} /> : SELLOS[guion.narrador ?? ""] ? <TarjetaSello sello={SELLOS[guion.narrador!]} usuario={usuario!} /> : <TarjetaFinal foto={perfil ?? null} usuario={usuario!} efectos={efectos} />}
+          {guion.marca ? <TarjetaMarca logo={logo} cierre={guion.marca.cierre} contacto={guion.marca.contacto} /> : SELLOS[guion.narrador ?? ""] && guion.plantilla !== "ia" ? <TarjetaSello sello={SELLOS[guion.narrador!]} usuario={usuario!} /> : <TarjetaFinal foto={perfil ?? null} usuario={usuario!} efectos={efectos} />}
           <Sfx n="swish" v={0.3} on={efectos} />
         </Sequence>
       )}
