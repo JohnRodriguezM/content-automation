@@ -1,0 +1,191 @@
+{
+  "id": "2026-12-23-cigarrillos-9500",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Cigarrillos: [[$9.500]] por cajetilla",
+    "dato": "Desde el 1 de julio de 2027",
+    "foto": "1.1",
+    "serie": "Ley de Rescate · 5/7"
+  },
+  "tema": "Con la Ley de Rescate Económico aprobada el 21 de diciembre de 2026, el componente fijo del impuesto al consumo de cigarrillos sube de $4.446 a $9.500 por cajetilla de 20 desde el 1 de julio de 2027 ($5.054 más); los vapeadores pagarán $2.000 por mililitro",
+  "pregunta_principal": "¿Cuánto sube el impuesto a los cigarrillos con la Ley de Rescate y desde cuándo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El impuesto por cajetilla pasa de $4.446 a $9.500.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$9.500"
+      ],
+      "titulo": "Cajetilla: [[$9.500]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el componente fijo del impuesto al consumo, por cajetilla de veinte.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "componente fijo"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate lo sube desde el 1 de julio de 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 de julio"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$4.446",
+            "texto": "por cajetilla hoy",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$9.500",
+            "texto": "desde el 1 de julio de 2027",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Son $5.054 más por paquete. Más del doble.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$5.054",
+        "doble"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+$5.054",
+          "etiqueta": "de impuesto por cajetilla",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Los vapeadores también suben: $2.000 por mililitro de líquido.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$2.000"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Para una tienda, el cigarrillo es plata que rota rápido. Ahora pesa más en la caja.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá barrio La Concordia plaza de Mercado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "rota rápido"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de julio, mira cuánto de tu venta es cigarrillo y ajusta tus compras.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "antes de julio"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ajusta compras [[antes de julio]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuánto de tu venta diaria es cigarrillo?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre de 2026, sube el componente fijo del impuesto al consumo de cigarrillos de $4.446 a $9.500 por cajetilla de 20 unidades desde el 1 de julio de 2027 (El Tiempo, Portafolio, La República). Según Portafolio, son $5.054 más por paquete.\n\nTambién suben otros productos: los líquidos de vapeadores pagarán $2.000 por mililitro, el tabaco calentado $1.261 por gramo y la nicotina oral $3.800 por cada 20 unidades (La República).\n\nLa ley está pendiente de sanción presidencial. Si tu tienda vende cigarrillos, revisa con tu contador cómo cambia tu costo antes de julio.\n\nFuentes: El Tiempo (21 dic. 2026), Portafolio (21 dic. 2026), La República (21 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#Cigarrillos",
+    "#Impuestos",
+    "#Tenderos",
+    "#TiendasDeBarrio"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Componente fijo por cajetilla de 20 sube a $9.500 desde el 1 de julio de 2027, frente a $4.446 hoy",
+      "url": "https://www.eltiempo.com/economia/sectores/estos-son-los-impuestos-que-trae-la-ley-de-rescate-fiscal-y-tributario-aprobada-por-el-congreso-todo-lo-que-debe-saber-3610836"
+    },
+    {
+      "afirmacion": "Impuesto fijo sube de $4.446 a $9.500 por cajetilla de 20 desde el 1 de julio de 2027: $5.054 más por paquete",
+      "url": "https://www.portafolio.co/economia/gobierno/estos-son-los-impuestos-que-llegan-con-la-aprobacion-de-la-ley-de-rescate-fiscal-que-cambia-508699"
+    },
+    {
+      "afirmacion": "Cigarrillos $9.500 por cajetilla desde el 1 de julio de 2027; vapeadores $2.000 por mililitro; tabaco calentado $1.261 por gramo; nicotina oral $3.800 por 20 unidades",
+      "url": "https://www.larepublica.co/economia/asi-quedaron-los-nuevos-impuestos-para-cigarrillos-vapeadores-tabaco-licores-y-cervezas-4551277"
+    }
+  ]
+}

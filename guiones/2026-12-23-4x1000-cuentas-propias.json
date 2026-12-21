@@ -1,0 +1,202 @@
+{
+  "id": "2026-12-23-4x1000-cuentas-propias",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "4x1000 entre tus cuentas: [[$0]]",
+    "dato": "Aunque sean bancos distintos",
+    "foto": "1.1",
+    "serie": "Ley de Rescate · 7/7"
+  },
+  "tema": "La Ley de Rescate Económico aprobada el 21 de diciembre de 2026 exime del 4x1000 (GMF) los traslados entre cuentas y depósitos de un mismo titular, incluso entre entidades financieras distintas; el gravamen general no se elimina",
+  "pregunta_principal": "¿Mover plata entre mis propias cuentas en bancos distintos seguirá pagando 4x1000?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Mover plata entre tus cuentas dejará de pagar 4x1000.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4x1000"
+      ],
+      "titulo": "4x1000: [[$0]] entre tus cuentas"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy, pasar plata de tu banco a otro banco a tu nombre suele cobrar cuatro por mil.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República en Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuatro por mil"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate exime esos traslados, aunque sean entidades distintas.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "exime"
+      ],
+      "segun": "según El Heraldo",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "celular",
+              "texto": "Banco A, a tu nombre"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Banco B, a tu nombre"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Sin 4x1000"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Mover diez millones hoy cuesta $40.000. Con la ley, cero.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$40.000",
+        "cero"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$40.000",
+            "texto": "por mover $10 millones hoy",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$0",
+            "texto": "entre cuentas tuyas",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero el 4x1000 no se elimina. Pagos y retiros lo siguen pagando.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no se elimina"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ojo: aplica a cuentas del mismo titular. La de la empresa y la tuya son titulares distintos.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mismo titular"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Mientras la ley no esté sancionada y vigente, el cobro sigue. Confírmalo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sancionada"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En cuántos bancos tienes la plata del negocio?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre de 2026, exime del gravamen a los movimientos financieros (4x1000) los traslados entre cuentas y depósitos de un mismo titular, incluso entre entidades financieras distintas (El Heraldo, El Colombiano, La República).\n\nEl gravamen en general no se elimina (El Colombiano, Infobae): pagos a terceros y retiros lo siguen pagando. A la tarifa de 4 por mil, mover $10 millones cuesta $40.000. La exención es para el mismo titular: una empresa y su dueño son personas distintas.\n\nLa ley está pendiente de sanción presidencial; mientras no esté vigente, el cobro sigue. Revisa tu caso con tu contador.\n\nFuentes: El Heraldo (21 dic. 2026), El Colombiano (21 dic. 2026), La República (20 dic. 2026), Infobae (21 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#4x1000",
+    "#GMF",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Traslados entre cuentas y depósitos de un mismo titular quedan exentos del 4x1000, incluso entre entidades financieras distintas; pendiente de sanción",
+      "url": "https://www.elheraldo.co/politica/2026/12/21/ley-de-rescate-economico-que-quedo-que-cambio-y-que-se-cayo-tras-la-conciliacion-en-el-congreso/"
+    },
+    {
+      "afirmacion": "El 4x1000 no se elimina en general; se elimina en transferencias entre cuentas del mismo titular en distintas entidades",
+      "url": "https://www.elcolombiano.com/negocios/congreso-aprobo-ley-rescate-fiscal-impuestos-bolsillo-empresas-II45099526"
+    },
+    {
+      "afirmacion": "Las transferencias entre cuentas de una misma persona no pagarán el 4x1.000",
+      "url": "https://www.larepublica.co/economia/en-que-va-la-ley-de-rescate-lo-que-se-aprobo-se-cayo-y-se-definira-en-la-ultima-sesion-4550954"
+    },
+    {
+      "afirmacion": "El gravamen se mantiene en general",
+      "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-que-quedo-aprobado-que-cambio-y-que-medidas-se-eliminaron/"
+    },
+    {
+      "afirmacion": "Exoneración del 4x1.000 para traslados entre cuentas de un mismo titular en distintas entidades",
+      "url": "https://www.eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-el-congreso-tras-la-aprobacion-en-ambas-corporaciones-3610592"
+    }
+  ]
+}

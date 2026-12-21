@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-23-compras-200-dolares-iva",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Compras de menos de US$200: [[19 %]]",
+    "dato": "Se acaba la exención de IVA",
+    "foto": "1.1",
+    "serie": "Ley de Rescate · 6/7"
+  },
+  "tema": "La Ley de Rescate Económico aprobada el 21 de diciembre de 2026 elimina la exención de IVA para compras internacionales de menos de US$200 (plataformas como Shein y Temu), que pagarán 19 %: un pedido de $250.000 pagaría $47.500; qué significa para el comercio local",
+  "pregunta_principal": "¿Qué cambia para el comercio local si las compras de menos de US$200 pagan IVA?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tu cliente compraba afuera sin IVA. Eso se acaba.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin IVA"
+      ],
+      "titulo": "Menos de US$200: [[19 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy los pedidos al exterior de menos de 200 dólares no pagan IVA.",
+      "imagenes": [
+        {
+          "busqueda": "parcel package",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "200 dólares"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate elimina esa exención. Plataformas como Shein y Temu: 19 %.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "19 %"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "0 %",
+            "texto": "IVA en compras de menos de US$200",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "19 %",
+            "texto": "con la Ley de Rescate",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Un pedido de $250.000 pagaría $47.500 de IVA.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$47.500"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$47.500",
+          "etiqueta": "de IVA en un pedido de $250.000",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Para el comercio local, que sí cobra IVA, la diferencia de precio se achica.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se achica"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Pero falta la sanción presidencial y saber desde qué fecha rige.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "qué fecha"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Compara tu precio con el de esas plataformas, ya con IVA. Ahí está tu argumento.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ya con IVA"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Compara [[ya con IVA]]",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu competencia es la tienda de al lado o el celular?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre de 2026, elimina la exención de IVA para las compras internacionales de menos de US$200, como las de Shein o Temu, que pasan a pagar 19 % (El Tiempo, Portafolio, La República). Según Portafolio y El Tiempo, una compra de $250.000 tendría un gravamen de $47.500.\n\nPara el comercio local, que ya cobra IVA en sus ventas gravadas, eso reduce la diferencia de precio frente a esos pedidos. Las notas publicadas no indican una fecha específica de inicio para este cambio, y la ley está pendiente de sanción presidencial.\n\nFuentes: El Tiempo (21 dic. 2026), Portafolio (21 dic. 2026), La República (20 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#IVA",
+    "#ComercioLocal",
+    "#ComprasInternacionales",
+    "#Pymes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Se elimina la exención de IVA para pedidos de menos de US$200 (Shein, Temu); un pedido de $250.000 pagaría $47.500; sin fecha específica",
+      "url": "https://www.eltiempo.com/economia/sectores/estos-son-los-impuestos-que-trae-la-ley-de-rescate-fiscal-y-tributario-aprobada-por-el-congreso-todo-lo-que-debe-saber-3610836"
+    },
+    {
+      "afirmacion": "Se elimina la exención de IVA para compras inferiores a US$200, tarifa de 19 %; compra de $250.000 con gravamen de $47.500",
+      "url": "https://www.portafolio.co/economia/gobierno/estos-son-los-impuestos-que-llegan-con-la-aprobacion-de-la-ley-de-rescate-fiscal-que-cambia-508699"
+    },
+    {
+      "afirmacion": "Aprobado en Cámara y Senado: IVA de 19 % a compras inferiores a US$200 en plataformas como Shein y Temu",
+      "url": "https://www.larepublica.co/economia/en-que-va-la-ley-de-rescate-lo-que-se-aprobo-se-cayo-y-se-definira-en-la-ultima-sesion-4550954"
+    }
+  ]
+}
