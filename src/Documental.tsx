@@ -623,7 +623,7 @@ const TarjetaSello: React.FC<{ sello: string; usuario: string }> = ({ sello, usu
 };
 
 /** Tarjeta final de "sígueme". Con foto del narrador: foto + @. Sin foto: botón "Seguir" que se toca y pasa a "Siguiendo". */
-const TarjetaFinal: React.FC<{ foto: string | null; usuario: string; efectos?: boolean }> = ({ foto, usuario, efectos }) => {
+const TarjetaFinal: React.FC<{ foto: string | null; usuario: string; efectos?: boolean; ia?: boolean }> = ({ foto, usuario, efectos, ia }) => {
   const f = useCurrentFrame();
   const e = salida(f / 10);
   if (foto) {
@@ -664,7 +664,7 @@ const TarjetaFinal: React.FC<{ foto: string | null; usuario: string; efectos?: b
         </div>
         <div style={{ fontFamily: GRUESA, fontWeight: 500, fontSize: 62, color: "#fff", marginTop: 40 }}>{usuario}</div>
         <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 30, color: "rgba(255,255,255,0.78)", marginTop: 14, textAlign: "center", lineHeight: 1.35 }}>
-          Quién es el dueño de<br />las marcas que usas
+          {ia ? <>IA explicada por<br />un ingeniero de IA</> : <>Quién es el dueño de<br />las marcas que usas</>}
         </div>
         <div style={{ position: "relative", marginTop: 48 }}>
           {tocado && (
@@ -941,7 +941,7 @@ export const DocumentalVideo: React.FC<VideoProps> = ({ guion, timing, audio, mu
       )}
       {cola > 0 && (
         <Sequence from={durationInFrames - cola}>
-          {guion.marca ? <TarjetaMarca logo={logo} cierre={guion.marca.cierre} contacto={guion.marca.contacto} /> : SELLOS[guion.narrador ?? ""] && guion.plantilla !== "ia" ? <TarjetaSello sello={SELLOS[guion.narrador!]} usuario={usuario!} /> : <TarjetaFinal foto={perfil ?? null} usuario={usuario!} efectos={efectos} />}
+          {guion.marca ? <TarjetaMarca logo={logo} cierre={guion.marca.cierre} contacto={guion.marca.contacto} /> : SELLOS[guion.narrador ?? ""] && guion.plantilla !== "ia" ? <TarjetaSello sello={SELLOS[guion.narrador!]} usuario={usuario!} /> : <TarjetaFinal foto={perfil ?? null} usuario={usuario!} efectos={efectos} ia={guion.plantilla === "ia"} />}
           <Sfx n="swish" v={0.3} on={efectos} />
         </Sequence>
       )}
