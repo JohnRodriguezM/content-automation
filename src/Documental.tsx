@@ -677,7 +677,7 @@ const TarjetaFinal: React.FC<{ foto: string | null; usuario: string; efectos?: b
           {/* dedo: círculo de toque */}
           <div style={{ position: "absolute", left: "50%", top: "50%", width: 96, height: 96, marginLeft: -48 + dedoX, marginTop: -48 + dedoY, borderRadius: 48, background: "rgba(255,255,255,0.85)", border: "6px solid rgba(255,255,255,0.35)", opacity: dedoO, transform: `scale(${presion})`, boxShadow: "0 8px 30px rgba(0,0,0,0.45)" }} />
         </div>
-        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 30, color: AMARILLO, marginTop: 40, opacity: linea2, transform: `translateY(${interpolate(linea2, [0, 1], [16, 0])}px)` }}>Una marca nueva cada día</div>
+        <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 30, color: AMARILLO, marginTop: 40, opacity: linea2, transform: `translateY(${interpolate(linea2, [0, 1], [16, 0])}px)` }}>{ia ? "La IA sin humo" : "Una marca nueva cada día"}</div>
       </div>
       <Sfx n="ping" v={0.35} on={efectos} desde={TOQUE} />
     </AbsoluteFill>
