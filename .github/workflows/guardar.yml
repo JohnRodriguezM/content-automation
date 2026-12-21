@@ -83,9 +83,21 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           ARCHIVOS: ${{ steps.g.outputs.archivos }}
         run: |
-          gh workflow run producir-video.yml --ref main -f guiones="$ARCHIVOS"
-          sleep 8
-          echo "RENDER $(gh run list --workflow producir-video.yml -L 1 --json databaseId,url -q '.[0] | "\(.databaseId) \(.url)"')"
+          # Los videos de IA "explicados" (hasta 3:00) se renderizan por tramos en producir-largo.yml
+          largos=""; cortos=""
+          for f in $ARCHIVOS; do
+            if [ -f "$f" ] && [ "$(jq -r '.formato // ""' "$f")" = "explicado" ]; then largos="$largos $f"; else cortos="$cortos $f"; fi
+          done
+          if [ -n "${cortos// /}" ]; then
+            gh workflow run producir-video.yml --ref main -f guiones="${cortos# }"
+            sleep 8
+            echo "RENDER $(gh run list --workflow producir-video.yml -L 1 --json databaseId,url -q '.[0] | "\(.databaseId) \(.url)"')"
+          fi
+          if [ -n "${largos// /}" ]; then
+            gh workflow run producir-largo.yml --ref main -f guiones="${largos# }"
+            sleep 8
+            echo "RENDER $(gh run list --workflow producir-largo.yml -L 1 --json databaseId,url -q '.[0] | "\(.databaseId) \(.url)"') (largo, por tramos: 25-35 min)"
+          fi
       - name: Lanzar las listas
         if: env.TIPO == 'lista' && env.ENSAYO != '1' && steps.g.outputs.archivos != '' && steps.c.outputs.cambios == '1'
         env:

@@ -4,6 +4,12 @@ Prueba de John (Límite 12 de estrategia.md): 2 videos de IA y tecnología al d�
 John es AI engineer (forward deployed engineer). Estos videos son su terreno: noticias de IA contadas por alguien que
 trabaja con agentes y modelos todos los días, en español, sin humo. John (21-dic): "la forma de narrar importa mucho".
 
+**Desde el 21-dic (tarde), los videos de IA son explicados: largos y educativos.** John: "deben ser videos educativos,
+largos y que realmente la gente entienda el trasfondo; para estos temas sí necesitamos profundización". Formato
+`"formato": "explicado"` (ver "Explicado" abajo). El primero: guiones/2026-12-21-gpt-ada-openai-voyager.json. Ojo con el
+dato del 30-nov al 6-dic: los videos de más de 1 minuto de marcas no subieron seguidores y casi nadie los terminaba; en
+los primeros 2-3 explicados se mide el % que lo ve completo y los seguidores por 1.000 contra los cortos de IA.
+
 ## Qué noticia escoger
 
 1. Lo más raro o lo más grave de las últimas 24-48 horas, de un nombre grande: OpenAI, Anthropic, Google/DeepMind,
@@ -28,10 +34,31 @@ trabaja con agentes y modelos todos los días, en español, sin humo. John (21-d
   humano.") y una pregunta de bando ("¿Tú qué opinas?"). Máximo 15 palabras.
 - Frases cortas, verbos concretos, cifras en palabras como se dicen ("quince mil"). Nada de jerga sin explicar: si
   dices "agente", "parámetros" o "benchmark", que se entienda por el contexto.
-- 78-100 palabras (30-38 s). 7-9 escenas. Bloques en orden: gancho → contexto → decision → consecuencia →
-  aprendizaje → cierre. `respuesta`: la palabra del giro (aparece en la segunda mitad).
+- Corto (antes del explicado): 78-100 palabras (30-38 s), 7-9 escenas. Bloques en orden: gancho → contexto → decision →
+  consecuencia → aprendizaje → cierre. `respuesta`: la palabra del giro (aparece en la segunda mitad).
 - Tono: curioso y con criterio, nunca alarmista ni "la IA nos va a matar". Si algo da miedo, di qué tan grave es de
   verdad.
+
+## Explicado (el formato de los videos de IA desde el 21-dic)
+
+- `"formato": "explicado"`. 400-490 palabras, 18-28 escenas de 15-25 palabras (máx. 32: más de ~10 s con el mismo visual
+  aburre). Con la voz acelerada (x1,12) salen ~2,9 palabras por segundo: 478 palabras = 2:43 de voz, 2:50 con la cara y la
+  tarjeta. **Tope 3:00**: más largo, Instagram no lo toma como Reel ni YouTube como Short. Facebook acepta Reels de hasta 90 s:
+  si rechaza el largo, el publicador lo omite ahí.
+- Estructura (la del de GPT-Ada):
+  1. Gancho, 2 escenas: el hecho raro en ≤10 palabras + la pregunta que el video responde ("¿Por qué no te deja usarlo?").
+  2. Contexto, 2 escenas: qué es, en palabras de la calle (no es el ChatGPT del celular; para qué sirve).
+  3. 3-5 hechos con cifra, en orden ("Primero, chips… Segundo… Tercero…"). Cada término técnico se explica en UNA frase
+     la primera vez ("Se llaman kernels: las instrucciones que le dicen a cada GPU cómo hacer sus cuentas") y se aterriza
+     ("Traducido: la IA podría salir mucho más barata").
+  4. El giro (`respuesta`, en la segunda mitad): lo que la empresa dice contra lo que muestran los datos o la otra fuente.
+     Ahí está el trasfondo: quién gana, quién paga, qué no se dice. Siempre con lo que dice la empresa también.
+  5. Qué significa para quien ve el video, y qué falta saber (fechas que no dieron, cifras preliminares).
+  6. Cierre: la postura de John como ingeniero + pregunta de bando, máx. 15 palabras.
+- Un visual por escena y nunca el mismo seguido (el validador lo marca como error). Con 24 escenas se repiten visuales,
+  pero separados y con datos distintos.
+- Se produce con producir-largo.yml (lo lanza guardar.yml o un push): voz y portada en un job, 10 tramos + el audio en
+  paralelo y la unión, ~25-35 min. producir-video.yml no los toma.
 
 ## Cómo se ve (plantilla "ia")
 
@@ -70,4 +97,4 @@ mensaje a John: así se agrega a la plantilla.
 
 `caption`: mini-artículo de 2-4 párrafos con cada dato y su medio, la frase "Las imágenes son una recreación en 3D."
 y al final "Fuentes: medio (fecha), …". Hashtags 4-6: #InteligenciaArtificial, la empresa, el tema (#AgentesDeIA,
-#ChatGPT…). En el historial: `"categoria": "ia"`, `"experimento": "IA1"`, franja "16:30" o "21:00".
+#ChatGPT…). En el historial: `"categoria": "ia"`, `"experimento": "IA2"` (explicado; "IA1" eran los cortos), franja "16:30" o "21:00".
