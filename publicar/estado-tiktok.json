@@ -1310,16 +1310,32 @@
         "postId": "6b29834e065469bed029a94f",
         "franja": "16:30",
         "cuando": "2026-12-21T16:30",
-        "estado": "scheduled",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7721873212790951176",
         "en": "2026-12-21T19:50:58.695Z"
       },
       "2026-12-21-gpt-ada-openai-voyager": {
         "postId": "6b299a12911a068b89d3ecb8",
         "cuando": "ahora",
-        "estado": "publishing",
-        "url": "",
+        "estado": "published",
+        "url": "https://www.tiktok.com/@johnjrodriguez_/video/7721872426551790849",
         "en": "2026-12-21T21:28:55.108Z"
+      },
+      "carrusel:2026-12-21-vive-100-contra-speed-max": {
+        "postId": "6b29ad9a0f9d64cee1cc82c3",
+        "franja": "carrusel 20:45",
+        "cuando": "2026-12-21T20:45",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-21T22:51:06.688Z"
+      },
+      "2026-12-21-vive-100-contra-speed-max": {
+        "postId": "6b29adc50baa25584b3e16e3",
+        "franja": "19:30",
+        "cuando": "2026-12-21T19:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-21T22:51:06.688Z"
       }
     },
     "youtube": {
@@ -2514,6 +2530,14 @@
         "estado": "published",
         "url": "https://www.youtube.com/watch?v=qAw3UOQigzQ",
         "en": "2026-12-21T21:00:11.964Z"
+      },
+      "2026-12-21-vive-100-contra-speed-max": {
+        "postId": "6b29adc7a5b8078d646b4a3c",
+        "franja": "19:30",
+        "cuando": "2026-12-21T19:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-21T22:51:06.688Z"
       }
     }
   },
