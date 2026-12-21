@@ -85,7 +85,8 @@ async function preparar(id) {
   if (!rutas.some((x) => x.endsWith(".mp4")))
     rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-${D.narrador}*`, "--filter", "- **").split("\n").filter(Boolean);
   // La versión de YouTube (-yt.mp4, estrategia por red) solo la sube YouTube; las demás redes, la normal.
-  const mp4 = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4"));
+  // Copias de revisión (.liviana.mp4 de hoja-video.yml, .crudo.mp4) nunca se publican: solo el render final.
+  const mp4 = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4") && !/\.(liviana|crudo)\.mp4$/.test(x));
   const mp4Yt = rutas.find((x) => x.endsWith("-yt.mp4"));
   const txt = rutas.find((x) => x.endsWith(".descripcion.txt"));
   if (!mp4 || !txt) throw new Error(`no está en Drive (${id}-${D.narrador}*.mp4 y .descripcion.txt)`);

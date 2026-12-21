@@ -246,7 +246,8 @@ async function preparar(item) {
       rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${ref}-${D.narrador}*`, "--filter", `+ ${ref}-portada.jpg`, "--filter", "- **")
         .split("\n").filter(Boolean);
     }
-    const n = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4"));
+    // Copias de revisión (.liviana.mp4 de hoja-video.yml, .crudo.mp4) nunca se publican: solo el render final.
+    const n = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4") && !/\.(liviana|crudo)\.mp4$/.test(x));
     const d = rutas.find((x) => x.endsWith(".descripcion.txt") && path.dirname(x) === path.dirname(n || ""));
     if (!n || !d) throw new Error(`no está en Drive (${ref}-${D.narrador}*)`);
     dir = path.dirname(n);
