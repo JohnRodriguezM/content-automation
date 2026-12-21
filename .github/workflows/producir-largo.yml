@@ -3,8 +3,8 @@ name: Producir videos largos
 # Videos de IA "explicados" (John, 21-dic: educativos, largos, hasta 3:00). La plantilla ia es 3D por software y un
 # video de 2:50 no cabe en un job (~45 s de render por segundo), así que:
 #   preparar → voz, cara, portada, carrusel y las props del render (producir.ts con RENDER_EXTERNO=1)
-#   tramos   → 10 jobs en paralelo, cada uno renderiza su pedazo sin audio (pipeline/tramo.ts), más uno con el audio
-#   unir     → pega los tramos, pone el audio, normaliza a -14 LUFS, hace la hoja de cuadros y sube todo a Drive
+#   tramos   → 10 jobs en paralelo; cada uno renderiza su pedazo (video MPEG-TS + su audio AAC, como Remotion Lambda)
+#   unir     → combineChunks los pega sin cortes, normaliza a -14 LUFS, hace la hoja de cuadros y sube todo a Drive
 # producir-video.yml ignora estos guiones (formato "explicado").
 on:
   push:
@@ -132,7 +132,7 @@ jobs:
       fail-fast: false
       matrix:
         guion: ${{ fromJson(needs.listar.outputs.matriz) }}
-        parte: ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "audio"]
+        parte: ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -148,8 +148,7 @@ jobs:
       - name: Render del tramo
         run: |
           props=$(ls out/${{ steps.clave.outputs.id }}-*.props.json | head -1)
-          if [ "${{ matrix.parte }}" = "audio" ]; then npx tsx pipeline/tramo.ts audio "$props"
-          else npx tsx pipeline/tramo.ts video "$props" "${{ matrix.parte }}" 10; fi
+          npx tsx pipeline/tramo.ts video "$props" "${{ matrix.parte }}" 10
       - uses: actions/upload-artifact@v5
         with:
           name: tramo-${{ steps.clave.outputs.id }}-${{ matrix.parte }}
@@ -169,6 +168,7 @@ jobs:
       - uses: actions/setup-node@v5
         with: { node-version: 22, cache: npm }
       - run: npm ci
+      - run: npx remotion browser ensure
       - name: Instalar ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && ffmpeg -version | head -1
       - name: Instalar rclone (versión actual)
