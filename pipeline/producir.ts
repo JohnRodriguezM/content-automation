@@ -335,7 +335,8 @@ async function main() {
   if (sinVoz) console.log("  sin voz: cada escena dura su pro.duracion");
   await writeFile(path.join(OUT, `${guion.id}.timing.json`), JSON.stringify(timing, null, 2));
   console.log(`  ${timing.duracion.toFixed(1)} s, ${timing.palabras.length} palabras`);
-  if (timing.duracion > 90) console.warn("  ⚠ más de 90 s: recorta el guion");
+  const explicado = guion.plantilla === "ia" && guion.formato === "explicado";
+  if (timing.duracion > (explicado ? 170 : 90)) console.warn(`  ⚠ más de ${explicado ? 170 : 90} s: recorta el guion`);
 
   console.log("→ render");
   const video = path.join(OUT, `${guion.id}-${sufijo}-${estilo}.mp4`);
@@ -353,10 +354,11 @@ async function main() {
   const perfil = !guion.marca && usuario && (await existe(path.join(PUBLIC, fotoPerfil))) ? fotoPerfil : null;
   if (doc) console.log(`  tarjeta final: ${process.env.VIDEO_CLIENTE === "1" ? "la de la marca" : usuario ? usuario + (guion.narrador === "john" ? " con el sello 3D (public/marca/sello-john.mp4)" : perfil ? " con foto" : " sin foto (botón Seguir animado)") : "no"}`);
   const total = timing.duracion + (usuario ? COLA_TARJETA : 0.6); // mismo cálculo que src/Root.tsx
-  if (total > 90) console.log(`  ⚠ dura ${total.toFixed(1)} s con la tarjeta final: pasa de 1:30`);
-  const tandaLarga = guion.narrador === "john" && guion.id >= "2026-11-30" && guion.escenas.length >= 12;
+  if (!explicado && total > 90) console.log(`  ⚠ dura ${total.toFixed(1)} s con la tarjeta final: pasa de 1:30`);
+  if (explicado && total > 176) console.log(`  ⚠ dura ${total.toFixed(1)} s con la tarjeta final: con la apertura puede pasar de 3:00 (deja de ser Reel/Short)`);
+  const tandaLarga = !explicado && guion.narrador === "john" && guion.id >= "2026-11-30" && guion.escenas.length >= 12;
   if (tandaLarga && total < 61) console.log(`  ⚠ dura ${total.toFixed(1)} s: la tanda larga de John pasa de 1:00 (alarga el guion)`);
-  if (!tandaLarga && guion.narrador === "john" && guion.id >= "2026-12-02" && total > 55) console.log(`  ⚠ dura ${total.toFixed(1)} s: desde el 2-dic John publica de 35 a 50 s (recorta el guion)`);
+  if (!tandaLarga && !explicado && guion.narrador === "john" && guion.id >= "2026-12-02" && total > 55) console.log(`  ⚠ dura ${total.toFixed(1)} s: desde el 2-dic John publica de 35 a 50 s (recorta el guion)`);
   const comp = guion.plantilla === "pro" ? "Pro" as const : guion.plantilla === "editorial" ? "Editorial" as const : ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
   // E3: clip real de John al inicio, si el guion lo pide y pipeline/caras.mjs (paso anterior del workflow) dejó uno listo.
   // Video del Día (E9, John 16-dic): siempre con cara, al inicio y al final (después de la tarjeta), si hay clips.
@@ -380,6 +382,15 @@ async function main() {
       }
     } catch {}
     if (!apertura) console.log(`  ⚠ ${guion.dia ? "video del Día" : "el guion pide cara"} pero no hay clip de apertura listo: sale sin apertura`);
+  }
+  // Videos largos (formato "explicado", hasta 3:00): el render de un solo job no alcanza (3D por software, ~45 s de
+  // render por segundo de video). Con RENDER_EXTERNO=1 se guardan las props y producir-largo.yml lo renderiza por tramos
+  // en paralelo (pipeline/tramo.ts) y los une.
+  if (process.env.RENDER_EXTERNO === "1") {
+    const props = { guion, timing, audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara };
+    await writeFile(path.join(OUT, `${guion.id}-${sufijo}.props.json`), JSON.stringify({ comp, video: path.basename(video), props }) + "\n");
+    console.log(`  render externo: props en out/${guion.id}-${sufijo}.props.json (composición ${comp})`);
+    return;
   }
   if (comp === "Pro") {
     const m = guion.pro?.musica ? `sonidos/musica-${guion.pro.musica}.mp3` : null;

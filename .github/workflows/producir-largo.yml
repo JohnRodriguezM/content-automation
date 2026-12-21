@@ -1,0 +1,226 @@
+name: Producir videos largos
+
+# Videos de IA "explicados" (John, 21-dic: educativos, largos, hasta 3:00). La plantilla ia es 3D por software y un
+# video de 2:50 no cabe en un job (~45 s de render por segundo), así que:
+#   preparar → voz, cara, portada, carrusel y las props del render (producir.ts con RENDER_EXTERNO=1)
+#   tramos   → 10 jobs en paralelo, cada uno renderiza su pedazo sin audio (pipeline/tramo.ts), más uno con el audio
+#   unir     → pega los tramos, pone el audio, normaliza a -14 LUFS, hace la hoja de cuadros y sube todo a Drive
+# producir-video.yml ignora estos guiones (formato "explicado").
+on:
+  push:
+    branches: [main]
+    paths: ["guiones/*.json"]
+  workflow_dispatch:
+    inputs:
+      guiones:
+        description: "Guiones explicados separados por espacio (ej. guiones/2026-12-21-gpt-ada-openai-voyager.json). Vacío = los del último commit"
+        required: false
+
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.lista.outputs.matriz }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { fetch-depth: 2 }
+      - id: lista
+        run: |
+          if [ -n "${{ inputs.guiones }}" ]; then
+            archivos="${{ inputs.guiones }}"
+          else
+            archivos=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'guiones/*.json' 2>/dev/null | tr '\n' ' ' || true)
+          fi
+          largos=""
+          for f in $archivos; do
+            [ -f "$f" ] && [ "$(jq -r '.formato // ""' "$f")" = "explicado" ] && largos="$largos $f"
+          done
+          echo "Largos: ${largos:-ninguno}"
+          echo "matriz=$(printf '%s\n' $largos | jq -R . | jq -sc 'map(select(length>0))')" >> "$GITHUB_OUTPUT"
+
+  preparar:
+    needs: listar
+    if: needs.listar.outputs.matriz != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        guion: ${{ fromJson(needs.listar.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - name: Instalar ffmpeg (acelera la voz)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && ffmpeg -version | head -1
+      - name: Instalar rclone (versión actual)
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash && rclone version
+
+      - name: Validar
+        run: npx tsx pipeline/validar.ts "${{ matrix.guion }}"
+
+      # Misma clave de caché que producir-video.yml: si el texto no cambia, la voz no se vuelve a pagar
+      - name: Clave de la voz
+        id: clave
+        run: |
+          id=$(basename "${{ matrix.guion }}" .json)
+          h=$(jq -c '[.narrador, .modelo_voz, [.escenas[].narracion]]' "${{ matrix.guion }}" | sha256sum | cut -c1-16)
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+          echo "hash=$h" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4
+        id: voz
+        with:
+          path: public/audio/${{ steps.clave.outputs.id }}-*
+          key: voz-${{ steps.clave.outputs.id }}-${{ steps.clave.outputs.hash }}
+
+      - name: Clip de cara
+        env:
+          RCLONE_CONFIG_DRIVE_TYPE: drive
+          RCLONE_CONFIG_DRIVE_SCOPE: drive
+          RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+          RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+        run: node pipeline/caras.mjs elegir "${{ matrix.guion }}"
+
+      - name: Voz, portada y props del render
+        timeout-minutes: 20
+        env:
+          ELEVENLABS_API_KEY_SEBAS: ${{ secrets.ELEVENLABS_API_KEY_SEBAS }}
+          ELEVENLABS_VOICE_ID_SEBAS: ${{ secrets.ELEVENLABS_VOICE_ID_SEBAS }}
+          ELEVENLABS_API_KEY_JOHN: ${{ secrets.ELEVENLABS_API_KEY_JOHN }}
+          ELEVENLABS_VOICE_ID_JOHN: ${{ secrets.ELEVENLABS_VOICE_ID_JOHN }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          ESTILO: documental
+          RENDER_EXTERNO: "1"
+          CANAL_WHATSAPP: ${{ vars.CANAL_WHATSAPP }}
+        run: npx tsx pipeline/producir.ts "${{ matrix.guion }}"
+
+      - name: Carrusel
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: npx tsx pipeline/carrusel.ts "${{ matrix.guion }}"
+
+      - name: ¿Hay voz para guardar?
+        id: hayvoz
+        if: always() && steps.voz.outputs.cache-hit != 'true'
+        run: ls public/audio/${{ steps.clave.outputs.id }}-* >/dev/null 2>&1 && echo "si=1" >> "$GITHUB_OUTPUT" || true
+      - uses: actions/cache/save@v4
+        if: always() && steps.hayvoz.outputs.si == '1'
+        with:
+          path: public/audio/${{ steps.clave.outputs.id }}-*
+          key: voz-${{ steps.clave.outputs.id }}-${{ steps.clave.outputs.hash }}
+
+      - uses: actions/upload-artifact@v5
+        with:
+          name: base-${{ steps.clave.outputs.id }}
+          path: |
+            public/audio/${{ steps.clave.outputs.id }}-*
+            public/caras/
+            out/
+          retention-days: 1
+
+  tramos:
+    needs: [listar, preparar]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        guion: ${{ fromJson(needs.listar.outputs.matriz) }}
+        parte: ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "audio"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - id: clave
+        run: echo "id=$(basename "${{ matrix.guion }}" .json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v5
+        with:
+          name: base-${{ steps.clave.outputs.id }}
+          path: .
+      - name: Render del tramo
+        run: |
+          props=$(ls out/${{ steps.clave.outputs.id }}-*.props.json | head -1)
+          if [ "${{ matrix.parte }}" = "audio" ]; then npx tsx pipeline/tramo.ts audio "$props"
+          else npx tsx pipeline/tramo.ts video "$props" "${{ matrix.parte }}" 10; fi
+      - uses: actions/upload-artifact@v5
+        with:
+          name: tramo-${{ steps.clave.outputs.id }}-${{ matrix.parte }}
+          path: out/tramos/
+          retention-days: 1
+
+  unir:
+    needs: [listar, tramos]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        guion: ${{ fromJson(needs.listar.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && ffmpeg -version | head -1
+      - name: Instalar rclone (versión actual)
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash && rclone version
+      - id: clave
+        run: echo "id=$(basename "${{ matrix.guion }}" .json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v5
+        with:
+          name: base-${{ steps.clave.outputs.id }}
+          path: .
+      - uses: actions/download-artifact@v5
+        with:
+          pattern: tramo-${{ steps.clave.outputs.id }}-*
+          merge-multiple: true
+          path: out/tramos
+      - name: Unir tramos y audio
+        run: |
+          ls -la out/tramos
+          props=$(ls out/${{ steps.clave.outputs.id }}-*.props.json | head -1)
+          npx tsx pipeline/tramo.ts unir "$props" 10
+
+      - name: Hoja de cuadros
+        run: |
+          id=${{ steps.clave.outputs.id }}
+          for v in out/"$id"-*.mp4; do
+            [ -f "$v" ] || continue
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$v") || continue
+            ffmpeg -v error -y -i "$v" -vf "fps=24/$d,scale=270:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x4" -frames:v 1 -q:v 4 "${v%.mp4}.hoja.jpg" \
+              && echo "HOJA ${v#out/}" || echo "no salió la hoja de ${v#out/}"
+          done
+
+      - name: Subir a Google Drive
+        env:
+          RCLONE_CONFIG_DRIVE_TYPE: drive
+          RCLONE_CONFIG_DRIVE_SCOPE: drive
+          RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+          RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+        run: |
+          id=${{ steps.clave.outputs.id }}
+          fecha=${id:0:10}
+          rclone lsd drive: >/dev/null 2>&1 || { echo "::error::rclone no pudo leer la carpeta de Drive (token o DRIVE_FOLDER_ID)"; exit 1; }
+          if ls out/"$id"-john* >/dev/null 2>&1; then dueno=JOHN; elif ls out/"$id"-sebas* >/dev/null 2>&1; then dueno=SEBAS; else dueno="Sin dueño"; fi
+          echo "Carpeta: $dueno/$fecha"
+          rclone copy out/ "drive:$dueno/$fecha/" --include "$id-*.mp4" --include "$id-*.descripcion.txt" --include "$id-*.apertura.json" --include "$id-*portada.jpg" --include "$id-*-carrusel-*.jpg" --include "$id-*.hoja.jpg" -v
+
+      - uses: actions/upload-artifact@v5
+        if: always()
+        continue-on-error: true
+        with:
+          name: video-${{ steps.clave.outputs.id }}
+          path: |
+            out/${{ steps.clave.outputs.id }}-*.mp4
+            out/${{ steps.clave.outputs.id }}-*.descripcion.txt
+            out/${{ steps.clave.outputs.id }}-*.hoja.jpg
+          retention-days: 2

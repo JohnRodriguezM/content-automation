@@ -135,12 +135,26 @@ async function main() {
       // (7-10 escenas) porque la prueba larga no subió seguidores y casi nadie terminaba los videos.
       const tandaLarga = g.narrador === "john" && g.id >= "2026-11-30" && g.id <= "2026-12-06" && g.escenas.length >= 12;
       // Videos de clientes (con `marca`): mismo largo que los cortos del canal (30-38 s), según la oferta de 30 a 40 s.
-      const john6dic = g.narrador === "john" && g.id >= "2026-12-06" && !tandaLarga;
-      if (john6dic) {
+      // John (21-dic): IA explicada, larga y educativa. Tope 3:00 con apertura y tarjeta (Reel y Short): a ~3 palabras/s
+      // con la voz acelerada, 400-490 palabras dejan la narración en 2:15-2:45.
+      const explicado = g.plantilla === "ia" && g.formato === "explicado";
+      if (g.formato === "explicado" && g.plantilla !== "ia") errores.push('formato "explicado" es solo para la plantilla ia');
+      if (!explicado && g.escenas.length > 16) errores.push(`${g.escenas.length} escenas: máximo 16 (más solo en formato "explicado")`);
+      const john6dic = g.narrador === "john" && g.id >= "2026-12-06" && !tandaLarga && !explicado;
+      if (explicado) {
+        if (palabras < 380 || palabras > 500) errores.push(`${palabras} palabras de narración (explicado: 400-490 para quedar entre 2:15 y 2:50)`);
+        else if (palabras > 490) avisos.push(`${palabras} palabras: puede pasar de 2:50 con la apertura y la tarjeta; apunta a 400-490`);
+        if (g.escenas.length < 16) avisos.push(`${g.escenas.length} escenas: en un explicado van 18-28 (una idea y un visual por escena, 6-8 s cada una)`);
+        const largas = g.escenas.map((e, i) => [i + 1, sinEtiquetas(e.narracion).split(/\s+/).length] as const).filter(([, n]) => n > 32);
+        if (largas.length) avisos.push(`escenas de más de 32 palabras (más de ~10 s con el mismo visual): ${largas.map(([i, n]) => `${i} (${n})`).join(", ")}`);
+        const repetidos = g.escenas.map((e) => e.ia?.visual).flatMap((v, i, a) => (i && v && v === a[i - 1] ? [i + 1] : []));
+        if (repetidos.length) errores.push(`visual repetido en escenas seguidas: ${repetidos.join(", ")}`);
+      }
+      if (john6dic || explicado) {
         // 5-dic: los cortos que pegaron tenían 83-96 palabras (31-39 s) y los terminaba el 25-33 %; los de 44-55 s, el 2-8 %.
-        if (palabras < 75 || palabras > 105) errores.push(`${palabras} palabras de narración (John: 78-100 para quedar en 30-38 s)`);
+        if (explicado) {} else if (palabras < 75 || palabras > 105) errores.push(`${palabras} palabras de narración (John: 78-100 para quedar en 30-38 s)`);
         else if (palabras > 100) avisos.push(`${palabras} palabras: puede pasar de 38 s; apunta a 78-100`);
-        if (g.escenas.length < 7 || g.escenas.length > 9) avisos.push(`${g.escenas.length} escenas: para 30-38 s van 8 (7-9)`);
+        if (!explicado && (g.escenas.length < 7 || g.escenas.length > 9)) avisos.push(`${g.escenas.length} escenas: para 30-38 s van 8 (7-9)`);
       } else if (g.narrador === "john" && g.id >= "2026-12-02" && !tandaLarga) {
         if (palabras < 95 || palabras > 140) errores.push(`${palabras} palabras de narración (John: 100-135 para quedar en 35-50 s)`);
         else if (palabras > 135) avisos.push(`${palabras} palabras: puede pasar de 50 s; apunta a 100-135`);
@@ -158,7 +172,7 @@ async function main() {
       if (nPrimera > 12) avisos.push(`gancho: la primera frase tiene ${nPrimera} palabras (máx. 10): "${primera}"`);
       // 5-dic: el gancho deja la pregunta abierta y no dice la respuesta (con la respuesta en la primera frase, la retención
       // a los 5 s cayó de 55 % a 40 % y ningún video volvió a pasar de 5.000 vistas).
-      if (john6dic) {
+      if (john6dic || explicado) {
         const escenasGancho = g.escenas.filter((e) => e.bloque === "gancho");
         const textoGancho = sinEtiquetas(escenasGancho.map((e) => e.narracion).join(" "));
         if (!textoGancho.includes("?")) errores.push('el gancho no deja pregunta abierta: termina con "¿Sabes quién?", "¿Cuál?", "¿Adivinas de dónde?"');

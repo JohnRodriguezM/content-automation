@@ -239,7 +239,10 @@ export const guionSchema = z.object({
     gancho: z.string().min(10).max(260).optional(),
     pantalla: z.string().min(2).max(40).optional(),
   }).optional(),
-  escenas: z.array(escenaSchema).min(5).max(16), // John (videos de más de 1 min): 12-16 escenas
+  // John (21-dic): los videos de IA son educativos y largos ("que la gente entienda el trasfondo"): formato "explicado",
+  // hasta 3:00 (Reel y Short en todas las redes), 18-28 escenas. Se producen por tramos en paralelo (producir-largo.yml).
+  formato: z.enum(["explicado"]).optional(),
+  escenas: z.array(escenaSchema).min(5).max(28), // John (videos de más de 1 min): 12-16 escenas; "explicado": hasta 28
   caption: z.string().max(1800), // + crédito + hashtags debe quedar bajo 2.200 (Instagram)
   hashtags: z.array(z.string().regex(/^#\S+$/)).min(3).max(10),
   fuentes: z.array(z.object({ afirmacion: z.string(), url: z.string().url() })),
