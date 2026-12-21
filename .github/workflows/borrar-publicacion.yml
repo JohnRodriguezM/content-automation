@@ -1,0 +1,30 @@
+name: Borrar publicación de IG o FB
+
+# Borra con la API de Meta una publicación hecha por los publicadores (archivo equivocado, error en el video).
+# Solo manual. Instagram exige el permiso instagram_manage_contents en el token; si no lo tiene, el paso lo dice.
+on:
+  workflow_dispatch:
+    inputs:
+      ig:
+        description: "id del media de Instagram (vacío = no tocar IG)"
+        required: false
+        default: ""
+      fb:
+        description: "id del video o reel de Facebook (vacío = no tocar FB)"
+        required: false
+        default: ""
+
+jobs:
+  borrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+      IG: ${{ inputs.ig }}
+      FB: ${{ inputs.fb }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Borrar
+        run: node pipeline/borrar-meta.mjs
