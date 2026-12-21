@@ -224,6 +224,14 @@ async function portada(guion: Guion, salida: string) {
     console.log(`✓ portada: ${salida}`);
     return;
   }
+  // Plantilla ia: la portada es un cuadro del propio video (la pieza 3D del gancho con su título), sin fotos
+  if (guion.plantilla === "ia") {
+    const props: VideoProps = { guion, timing: { ...estimarTiming(guion), palabras: [] }, audio: null, musica: null, usuario: null };
+    const comp = await selectComposition({ serveUrl, id: "Documental", inputProps: props, browserExecutable });
+    await renderStill({ composition: comp, serveUrl, frame: Math.min(40, comp.durationInFrames - 1), output: salida, inputProps: props, browserExecutable, imageFormat: "jpeg", jpegQuality: 90 });
+    console.log(`✓ portada: ${salida}`);
+    return;
+  }
   const inputProps: VideoProps = editorial
     ? { guion, timing: { ...estimarTiming(guion), palabras: [] }, audio: null, musica: null, usuario: guion.marca?.contacto ?? "marca" }
     : { guion, timing: { duracion: 1, escenas: guion.escenas.map(() => ({ inicio: 0, fin: 1 })), palabras: [] }, audio: null, musica: null };
@@ -302,7 +310,7 @@ async function main() {
       e.imagenes.filter((im) => !im.archivo).forEach((im) => sinImagen.push(`${i + 1}: "${im.busqueda}"`));
       e.imagenes = buenas;
     });
-    const editorialSinFoto = (e: Guion["escenas"][number]) => (guion.plantilla === "editorial" && Boolean(e.editorial)) || (guion.plantilla === "pro" && Boolean(e.pro?.clips?.length || e.pro?.capa));
+    const editorialSinFoto = (e: Guion["escenas"][number]) => (guion.plantilla === "editorial" && Boolean(e.editorial)) || (guion.plantilla === "pro" && Boolean(e.pro?.clips?.length || e.pro?.capa)) || (guion.plantilla === "ia" && Boolean(e.ia));
     guion.escenas.forEach((e, i) => {
       if (e.imagenes.length || editorialSinFoto(e)) return;
       const vecina = [...guion.escenas.slice(0, i)].reverse().find((x) => x.imagenes.length) ?? guion.escenas.slice(i + 1).find((x) => x.imagenes.length);

@@ -1,4 +1,5 @@
 import "@fontsource/oswald/500.css";
+import { EscenaIA } from "./IA";
 import "@fontsource/oswald/700.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import "@fontsource/playfair-display/800.css";
@@ -735,6 +736,18 @@ const Logo: React.FC<{ archivo: string; dur: number }> = ({ archivo, dur }) => {
 const EscenaDoc: React.FC<{ e: Escena; dur: number; idx: number; efectos?: boolean; logo?: string; linea?: Linea; ultima?: boolean }> = ({ e, dur, idx, efectos, logo, linea, ultima }) => {
   const ps = planos(e);
   const { fps } = useVideoConfig();
+  // Plantilla "ia" (21-dic): la escena es una pieza 3D hecha con código (src/IA.tsx), sin fotos
+  if (e.ia) {
+    return (
+      <AbsoluteFill>
+        {/* en el gancho, el título del guion va arriba con el estilo de la plantilla (no la caja del documental) */}
+        <EscenaIA v={idx === 0 && e.titulo && !e.ia.titulo ? { ...e.ia, titulo: e.titulo } : e.ia} dur={dur} idx={idx} />
+        {idx > 0 && <Sfx n="whoosh" v={0.22} on={efectos} />}
+        {idx === 0 && <Sfx n="impacto" v={0.35} on={efectos} />}
+        {idx > 0 && <Sequence durationInFrames={18}><Destello seed={`d${idx}`} /></Sequence>}
+      </AbsoluteFill>
+    );
+  }
   const cada = Math.round((idx === 0 ? GOLPE_GANCHO : GOLPE_CADA) * fps);
   // Las piezas 3D (globo, barras) necesitan más tiempo para girar y crecer: pesan el doble que una foto
   const pesos = ps.map((p) => (p.tipo === "pieza" && (p.v.tipo === "globo" || p.v.tipo === "barras3d") ? 2 : 1));

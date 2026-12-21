@@ -119,6 +119,19 @@ export const proSchema = z.object({
   nota: z.string().max(160).optional(),
 });
 
+/**
+ * Plantilla "ia" (John, 21-dic): videos de IA y tecnología en motion 3D, sin fotos. Cada escena es una pieza 3D
+ * hecha con código (src/IA.tsx): agentes que se mandan mensajes, un contador, una "boda", un modelo que nace, etc.
+ */
+export const iaSchema = z.object({
+  visual: z.enum(["agentes", "contador", "boda", "hija", "pruebas", "red", "alerta", "apagado", "pregunta"]),
+  chip: z.string().max(32).optional(), // etiqueta pequeña arriba, en mono ("OPENAI · EIM1")
+  titulo: z.string().max(42).optional(), // título grande arriba; [[x]] en el acento
+  valor: z.number().optional(), // "contador": sube hasta aquí
+  etiqueta: z.string().max(44).optional(), // texto bajo la pieza o bajo el número
+  lineas: z.array(z.string().max(40)).max(6).optional(), // "pruebas": líneas de la terminal
+});
+
 export const escenaSchema = z.object({
   bloque: z.enum(["gancho", "contexto", "decision", "consecuencia", "aprendizaje", "cierre"]),
   narracion: z.string().min(1),
@@ -145,6 +158,7 @@ export const escenaSchema = z.object({
   // Plantilla editorial: qué mostrar en esta escena
   editorial: editorialSchema.optional(),
   pro: proSchema.optional(),
+  ia: iaSchema.optional(),
 });
 
 export const guionSchema = z.object({
@@ -177,7 +191,7 @@ export const guionSchema = z.object({
     codigo: z.string().regex(/^[A-Z0-9-]{3,12}$/).optional(),
   }).optional(),
   // Plantilla del video. "editorial": fondo blanco y diseño de revista (clientes como JJ Autos). Sin plantilla: la del estilo.
-  plantilla: z.enum(["editorial", "pro"]).optional(),
+  plantilla: z.enum(["editorial", "pro", "ia"]).optional(),
   pro: z.object({
     tema: z.enum(["recorrido", "cine", "juego", "noche"]).default("recorrido"),
     musica: z.enum(["lujo", "cine", "juego", "energia", "tension"]).optional(),
@@ -226,13 +240,14 @@ export const guionSchema = z.object({
   fuentes: z.array(z.object({ afirmacion: z.string(), url: z.string().url() })),
 }).superRefine((g, ctx) => {
   g.escenas.forEach((e, i) => {
-    if (!e.imagenes.length && !(g.plantilla === "editorial" && e.editorial) && !(g.plantilla === "pro" && (e.pro?.clips?.length || e.pro?.capa)))
+    if (!e.imagenes.length && !(g.plantilla === "editorial" && e.editorial) && !(g.plantilla === "pro" && (e.pro?.clips?.length || e.pro?.capa)) && !(g.plantilla === "ia" && e.ia))
       ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["escenas", i, "imagenes"], message: "cada escena necesita al menos 1 imagen" });
   });
 });
 
 export type Imagen = z.infer<typeof imagenSchema>;
 export type Motion = z.infer<typeof motionSchema>;
+export type IAVisual = z.infer<typeof iaSchema>;
 export type Escena = z.infer<typeof escenaSchema>;
 export type Guion = z.infer<typeof guionSchema>;
 export type GuionEntrada = z.input<typeof guionSchema>;
