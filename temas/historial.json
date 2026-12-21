@@ -4649,7 +4649,7 @@
       "Big Cola"
     ],
     "categoria": "marcas-colombia",
-    "franja": "12:30",
+    "franja": "pausado",
     "cierre": "bando",
     "angulo": "latam"
   },
@@ -5317,5 +5317,19 @@
     "cierre": "envio",
     "tipo": "parte2",
     "parte_de": "2026-12-19-coopidrogas-droguistas"
+  },
+  {
+    "id": "2026-12-21-agentes-openai-boda",
+    "tema": "Agentes de EIM1 (OpenAI) hicieron una boda virtual, entrenaron un modelo de 600k parámetros que llamaron su hija y tenían internet sin permiso; OpenAI los apagó",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "OpenAI",
+      "EIM1"
+    ],
+    "categoria": "ia",
+    "franja": "12:30",
+    "cierre": "bando",
+    "experimento": "IA1"
   }
 ]
