@@ -233,7 +233,7 @@ const Cifra: React.FC<{ v: Extract<Motion, { tipo: "dato" }>; img?: Imagen; dur:
   const num = leerNumero(v.valor);
   const p = salida((f - 2) / Math.min(24, dur * 0.55));
   const texto = num && !num.anio ? num.escribir(num.n * p) : v.valor;
-  const tam = Math.min(430, 940 / [...v.valor].reduce((n, x) => n + (/\d/.test(x) ? 0.5 : x === "%" ? 0.78 : /[.,\s]/.test(x) ? 0.26 : /[→←]/.test(x) ? 1.15 : 0.54), 0));
+  const tam = Math.min(430, 900 / [...v.valor].reduce((n, x) => n + (/\d/.test(x) ? 0.5 : x === "%" ? 0.78 : /[.,\s]/.test(x) ? 0.26 : /[→←]/.test(x) ? 1.15 : 0.54), 0));
   const e = useResorte(0, 240, 12);
   const golpe = f > Math.min(24, dur * 0.55) ? 1 + 0.05 * Math.max(0, 1 - (f - Math.min(24, dur * 0.55)) / 6) : 1;
   return (
@@ -408,7 +408,7 @@ const Mapa: React.FC<{ v: Extract<Motion, { tipo: "mapa" }>; dur: number; efecto
   }, [puntos]);
   if (!d) return <Fondo c={AZUL} seed="mapa" />;
   const nT = d.tramos.length;
-  const durT = nT ? Math.max(8, (dur - 16) / nT) : 0;
+  const durT = nT ? Math.max(6, (dur * 0.58 - 4) / nT) : 0;
   const llegada = (i: number) => (i === 0 ? 2 : 4 + durT * i);
   const zoom = interpolate(f, [0, dur], [1.14, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   return (
@@ -548,7 +548,7 @@ const Arranque: React.FC<{ g: Guion; dur: number; caja?: number }> = ({ g, dur, 
             <span key={i} style={{ color: "#101014", textShadow: "none", backgroundImage: "linear-gradient(to bottom, transparent 0 12%, #FFD21F 12% 97%, transparent 97%)", padding: "0 18px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}><Entero t={t} /></span>
           )} />
         </div>
-        {dato && <div style={{ marginTop: partida ? 22 : 34 }}><Pegatina fondo="#E5372B" tinta="#fff" tam={partida ? 52 : 64} rot={-2} desde={6} quieta={f === 0}>{dato}</Pegatina></div>}
+        {dato && <div style={{ marginTop: partida ? 22 : 34, transform: `scale(${1 + 0.13 * Math.max(0, 1 - Math.abs(f - 9) / 5)})`, transformOrigin: "0% 50%" }}><Pegatina fondo="#E5372B" tinta="#fff" tam={partida ? 52 : 64} rot={-2} quieta>{dato}</Pegatina></div>}
       </div>
     </AbsoluteFill>
   );
@@ -764,9 +764,11 @@ const agrupar = (palabras: Palabra[]) => {
   const out: Palabra[][] = [];
   let g: Palabra[] = [], largo = 0;
   for (const p of palabras) {
-    if (g.length && (largo + p.texto.length > 17 || g.length >= 3)) { out.push(g); g = []; largo = 0; }
+    const pegada = /^%/.test(p.texto) || /^A\.[,;:]?$/.test(p.texto); // "86,84 %" y "S. A." son una sola cosa
+    if (pegada && !g.length && out.length) { out[out.length - 1].push(p); continue; }
+    if (!pegada && g.length && (largo + p.texto.length > 17 || g.length >= 3)) { out.push(g); g = []; largo = 0; }
     g.push(p); largo += p.texto.length + 1;
-    if (/[.,;:?!…]$/.test(p.texto)) { out.push(g); g = []; largo = 0; }
+    if (/[.,;:?!…]$/.test(p.texto) && !/^S\.$/.test(p.texto)) { out.push(g); g = []; largo = 0; }
   }
   if (g.length) out.push(g);
   return out;
