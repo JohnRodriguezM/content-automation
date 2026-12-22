@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-25-farmatodo-contra-cruz-verde",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Farmatodo]] o [[Cruz Verde]]?",
+    "dato": "Una es de los dueños de Oxxo",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Farmatodo contra Cruz Verde, droguerías: Dolex Avanzado x 24 a $32.100 (precio normal) en Farmatodo (dic. 2026). En 2025 Cruz Verde facturó $6,2 billones (+12,55 %) y ganó $4.297 millones; Farmatodo, $1,97 billones (+25,3 %). Cruz Verde es de FEMSA (México), la que opera Oxxo; Farmatodo es venezolana, nació en 1918 como Farmacia Lara (familia Zubillaga)",
+  "pregunta_principal": "¿Tus remedios: Farmatodo o Cruz Verde?",
+  "respuesta": [
+    "Cruz Verde es de FEMSA"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un Dolex de 24 en Farmatodo: 32.100 pesos. Y una de estas droguerías es de los dueños de Oxxo. ¿Cuál?",
+      "titulo": "Una es de [[los de Oxxo]]",
+      "destacar": [
+        "32.100 pesos",
+        "Oxxo"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Farmatodo en Suba Btá.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Droguería cruz verde Usaquén Btá.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$32.100",
+          "etiqueta": "Dolex x 24 en Farmatodo",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, Cruz Verde vendió 6,2 billones de pesos.",
+      "destacar": [
+        "6,2 billones"
+      ],
+      "fecha": "2025",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "frascos de farmacia #3377670"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · billones",
+          "items": [
+            {
+              "texto": "Cruz Verde",
+              "valor": 6.2,
+              "etiqueta": "$6,2 B"
+            },
+            {
+              "texto": "Farmatodo",
+              "valor": 1.97,
+              "etiqueta": "$1,97 B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Farmatodo, 1,97 billones. Pero creció el doble de rápido: 25 %.",
+      "destacar": [
+        "25 %"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Farmatodo n Btá N.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "12,5 %",
+            "texto": "crecimiento Cruz Verde",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "25,3 %",
+            "texto": "crecimiento Farmatodo",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] El giro: Cruz Verde ganó apenas 4.297 millones.",
+      "destacar": [
+        "4.297 millones"
+      ],
+      "segun": "según La República",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pastillas en blíster #257349"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$4.297M",
+          "etiqueta": "utilidad de Cruz Verde en 2025",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Menos de un peso por cada mil que vendió.",
+      "destacar": [
+        "menos de un peso"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Menos de [[$1 por cada $1.000]]",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Cruz Verde es de FEMSA, la mexicana que maneja Oxxo.",
+      "destacar": [
+        "FEMSA",
+        "Oxxo"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Oxxo Suba Bogotá.png"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "monterrey",
+          "etiqueta": "FEMSA · México"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y Farmatodo es venezolana: nació en 1918.",
+      "destacar": [
+        "venezolana",
+        "1918"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Farmatodo El Hatillo 2013 001.JPG"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "caracas",
+          "etiqueta": "Farmatodo · Venezuela"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Vender mucho no es lo mismo que ganar mucho.",
+      "destacar": [
+        "ganar mucho"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Vender no es [[ganar]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tus remedios: Farmatodo o Cruz Verde?",
+      "destacar": [
+        "Farmatodo",
+        "Cruz Verde"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Farmatodo en Suba Btá.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Farmatodo o Cruz Verde? En la tienda en línea de Farmatodo, una caja de Dolex Avanzado de 24 tabletas tiene precio normal de $32.100 (consultado el 22 dic. 2026).\n\nEn 2025, Cruz Verde fue la que más facturó del negocio farmacéutico: $6,2 billones, 12,55 % más que en 2024, con una utilidad neta de $4.297 millones (La República, 7 nov. 2026). Farmatodo facturó $1,97 billones y creció 25,3 %, el mayor crecimiento entre las grandes (La República; Pulzo, 21 ago. 2026).\n\nCruz Verde nació en Chile en 1984 y en 2015 pasó a manos de FEMSA, el grupo mexicano que opera Oxxo (El Tiempo, 29 mar. 2023; FEMSA). Farmatodo nació en Venezuela en 1918 como Farmacia Lara, de la familia Zubillaga (Forbes Colombia, 26 may. 2021).\n\nFuentes: Farmatodo (22 dic. 2026), La República (7 nov. 2026), Pulzo (21 ago. 2026), El Tiempo (29 mar. 2023), FEMSA (9 ene. 2020), Forbes Colombia (26 may. 2021).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Farmatodo",
+    "#CruzVerde",
+    "#Droguerias",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Dolex Avanzado acetaminofén 500 mg x 24 tabletas: precio normal $32.100 (oferta $27.200) en Farmatodo",
+      "url": "https://www.farmatodo.com.co/producto/221950270-dolex-avanzado-acetaminofen-500mg-haleon-caja-x-24-tabletas"
+    },
+    {
+      "afirmacion": "2025: Cruz Verde primer lugar con ingresos de $6,2 billones (+12,55 %) y utilidad neta de $4.297 millones; Farmatodo Colombia $1,97 billones (+25,33 %)",
+      "url": "https://www.larepublica.co/empresas/estas-son-las-companias-que-mas-facturan-en-el-mercado-nacional-farmaceutico-4518547"
+    },
+    {
+      "afirmacion": "Cruz Verde $6,20 billones en 2025 (+12,5 %); Farmatodo $1,97 billones (+25,3 %), el mayor crecimiento entre los grandes operadores",
+      "url": "https://www.pulzo.com/economia/cruz-verde-vs-farmatodo-asi-se-reparten-millonario-negocio-droguerias-PP5280408A"
+    },
+    {
+      "afirmacion": "Cruz Verde fundada en 1984 en Viña del Mar, Chile; en 2015 Grupo FEMSA adquirió su matriz; FEMSA compró luego todas las acciones de Socofar",
+      "url": "https://www.eltiempo.com/economia/quienes-son-los-duenos-de-la-farmacia-cruz-verde-754631"
+    },
+    {
+      "afirmacion": "FEMSA, único accionista de Socofar; Cruz Verde entre sus marcas de farmacias; su división Proximidad opera OXXO",
+      "url": "https://www.femsa.com/en/press-room/press-release/femsa-becomes-sole-shareholder-of-grupo-socofar/"
+    },
+    {
+      "afirmacion": "Farmatodo nació en 1918 en Venezuela como Farmacia Lara, de la familia Zubillaga",
+      "url": "https://forbes.co/2021/05/26/negocios/como-farmatodo-sobrevivio-al-exodo-venezolano-y-triunfo-en-colombia/"
+    }
+  ],
+  "copy": {
+    "gancho": "Farmatodo contra Cruz Verde: una es de los mismos dueños de Oxxo 💊 ¿Cuál?",
+    "cuerpo": "Una vendió más del triple en 2025. La otra creció el doble de rápido. Y la que más vende ganó menos de un peso por cada mil.",
+    "envio": "al que hoy amaneció buscando una droguería abierta"
+  },
+  "fijado": "¿Cuál es tu droguería de confianza: la de cadena o la del barrio? 👇"
+}

@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-25-johnsons-kimberly-clark",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De quién es [[Johnson's]]?",
+    "dato": "Ya no es de Johnson & Johnson",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Johnson's ya no es de Johnson & Johnson: en 2023 J&J separó su negocio de consumo (Kenvue: Johnson's, Listerine, Neutrogena, Band-Aid) y el 2 de noviembre de 2026 Kimberly-Clark (Huggies, Kleenex, Scott) completó la compra de Kenvue; en Colombia, Kimberly opera en Barbosa (Antioquia) y Kenvue tiene su centro de operaciones en Yumbo (Valle). Precio de referencia: shampoo Johnson's Original 400 ml a $30.950 en Farmatodo (dic. 2026)",
+  "pregunta_principal": "¿En tu casa el shampoo de bebé lo usan solo los bebés?",
+  "respuesta": [
+    "Kimberly-Clark"
+  ],
+  "promesa": "Día 10",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Shampoo Johnson's de 400 mililitros: 30.950 pesos en Farmatodo. Y ya no es de Johnson & Johnson. ¿De quién es?",
+      "titulo": "Ya no es de [[J&J]]",
+      "destacar": [
+        "30.950 pesos",
+        "ya no"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Johnson & Johnson HQ - IMG 2615.JPG"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "botella de shampoo #1860642"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$30.950",
+          "etiqueta": "shampoo Johnson's 400 ml en Farmatodo",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2023, Johnson & Johnson soltó su negocio de consumo.",
+      "destacar": [
+        "2023"
+      ],
+      "fecha": "2023",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Johnson & Johnson George St from NJT jeh.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "J&J [[se partió]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llamó Kenvue: Johnson's, Listerine, Neutrogena.",
+      "destacar": [
+        "Kenvue"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "productos de baño #4887139"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Johnson's"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Listerine"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Neutrogena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y en noviembre de 2026, otra empresa la compró completa.",
+      "destacar": [
+        "2 de noviembre"
+      ],
+      "fecha": "NOV. 2026",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "patito de hule en la bañera #5450267"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2023",
+            "texto": "Kenvue, sola",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "2026",
+            "texto": "nuevo dueño",
+            "icono": "pregunta"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Una que ya tienes en el baño.",
+      "destacar": [
+        "en el baño"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "rollo de papel higiénico #1338433"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ya estaba [[en tu baño]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Kimberly-Clark, la de Huggies, Kleenex y Scott.",
+      "destacar": [
+        "Kimberly-Clark",
+        "Scott"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Kimberly-Clark Corporation Headquarters - Irving - Texas.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Huggies"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Kleenex"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Scott"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En Colombia opera en Barbosa, Antioquia.",
+      "destacar": [
+        "Barbosa",
+        "Yumbo"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "medellin",
+              "etiqueta": "Barbosa · Kimberly"
+            }
+          ],
+          "ruta": false
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El shampoo del bebé y el papel higiénico: misma dueña.",
+      "destacar": [
+        "misma dueña"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "shampoo de toronja #4507972"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 10 del reto.",
+      "destacar": [
+        "Día 10"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "botella de shampoo #1860642"
+        }
+      ]
+    }
+  ],
+  "caption": "¿De quién es Johnson's? Ya no de Johnson & Johnson. En agosto de 2023, J&J terminó de separar su negocio de consumo, Kenvue, dueño de Johnson's, Listerine, Neutrogena y Band-Aid (Valora Analitik, 29 ago. 2023; Johnson & Johnson, 24 jul. 2023).\n\nEl 2 de noviembre de 2026, Kimberly-Clark, la dueña de Huggies, Kleenex y Scott, completó la compra de Kenvue (NewsFragancias, 3 nov. 2026; Tissue Online Latinoamérica, 4 nov. 2026). En Colombia, Colombiana Kimberly Colpapel opera en Barbosa (Antioquia) y Kenvue tiene su centro de operaciones en Yumbo (Valle del Cauca) (Pulzo, 19 mar. 2026).\n\nPrecio de referencia: shampoo Johnson's Original de 400 ml, $30.950 en la tienda en línea de Farmatodo (consultado el 22 dic. 2026).\n\nFuentes: Valora Analitik (29 ago. 2023), Johnson & Johnson (24 jul. 2023), NewsFragancias (3 nov. 2026), Tissue Online Latinoamérica (4 nov. 2026), Pulzo (19 mar. 2026), Farmatodo (22 dic. 2026).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Johnsons",
+    "#KimberlyClark",
+    "#CuidadoPersonal",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Shampoo Johnson's Original x 400 ml: $30.950 en Farmatodo",
+      "url": "https://www.farmatodo.com.co/producto/105111831-shampoo-johnsons-original-x-400ml"
+    },
+    {
+      "afirmacion": "Kenvue se separó definitivamente de Johnson & Johnson (ago. 2023); sus marcas incluyen Neutrogena, Listerine, Johnson's, Band-Aid",
+      "url": "https://www.valoraanalitik.com/kenvue-se-separa-definitivamente-de-johnson-johnson/"
+    },
+    {
+      "afirmacion": "Kenvue era el negocio de salud del consumidor de Johnson & Johnson; J&J lanzó en julio de 2023 la oferta de canje para separarlo",
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-launches-exchange-offer-for-separation-of-kenvue-inc"
+    },
+    {
+      "afirmacion": "Kimberly-Clark completó la compra de Kenvue; las acciones de Kenvue dejaron de cotizar el 2 de noviembre de 2026; suma Neutrogena, Johnson's Baby y Listerine a Huggies, Kleenex, Kotex y Scott",
+      "url": "https://www.newsfragancias.com/profesionales/kimberly-clark-kenvue/"
+    },
+    {
+      "afirmacion": "Kimberly-Clark completó el 2 de noviembre la adquisición de Kenvue; cartera con Huggies, Listerine, Neutrogena, Kleenex, Johnson's Baby, Kotex y Scott",
+      "url": "https://tissueonlinelatinoamerica.com/kimberly-clark-completa-la-adquisicion-de-kenvue-y-consolida-un-gigante-global-de-cuidado-personal/"
+    },
+    {
+      "afirmacion": "Kimberly-Clark, casa matriz de Huggies, Kleenex y Scott; Colombiana Kimberly Colpapel opera en Barbosa, Antioquia; el centro de operaciones de Kenvue está en Yumbo, Valle del Cauca",
+      "url": "https://www.pulzo.com/economia/kimberly-clark-compra-kenvue-que-pasara-con-huggies-johnsons-baby-kotex-PP5103068"
+    }
+  ],
+  "copy": {
+    "gancho": "El shampoo Johnson's ya no es de Johnson & Johnson 🧴 ¿Sabes quién se quedó con él?",
+    "cuerpo": "En 2023 J&J soltó su negocio de consumo. Y en noviembre de 2026 alguien se lo compró completo: una marca que ya tienes en el baño, al lado del shampoo.",
+    "envio": "a quien todavía se lava el pelo con shampoo de bebé"
+  },
+  "fijado": "¿En tu casa el shampoo de bebé lo usan solo los bebés? 👇"
+}
