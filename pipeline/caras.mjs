@@ -375,7 +375,11 @@ async function elegir(rutaGuion) {
     // Apertura de IA (I); mientras John no grabe esas frases, una genérica que no hable de marcas
     const I = listos.filter((x) => x.seccion === "I");
     const abre = I.length ? I : listos.filter((x) => x.seccion === "A" && !/marca|due[nñ]o/i.test(x.texto || ""));
-    const J = listos.filter((x) => x.seccion === "J");
+    // 115 ("Comenta IA y te mando la noticia completa") promete un mensaje directo: solo entra cuando el envío automático
+    // esté montado ("dmIA": true en duenos/john/config.json)
+    let dmIA = false;
+    try { dmIA = JSON.parse(await readFile("duenos/john/config.json", "utf8")).dmIA === true; } catch {}
+    const J = listos.filter((x) => x.seccion === "J" && (dmIA || x.numero !== 115));
     if (!abre.length && !J.length) return log(`${g.id}: IA sin clips de cara listos: sale sin cara`);
     await mkdir("public/caras", { recursive: true });
     const a = abre.length ? bajar(fijo("clip", abre)) : null;
