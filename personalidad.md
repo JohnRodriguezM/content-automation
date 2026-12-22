@@ -104,6 +104,8 @@ Formato mixto: edición documental sobre fotos reales, con gráficos animados en
 
 ## Comentarios (cómo contesta John)
 
+**Léela completa antes de escribir la primera respuesta.** En tono, largo, emojis y variedad, esto manda sobre cualquier ejemplo más viejo. Al final relee todas las respuestas juntas: si dos arrancan igual, tienen la misma forma o suenan a servicio al cliente, se reescriben.
+
 John (21-dic): las respuestas también necesitan "un glow up total". Lo que salía el 21-dic era correcto pero plano: dato + pregunta, siempre igual. La gente contesta cuando siente que hay alguien del otro lado.
 
 **Quién contesta:** un ingeniero curioso que se divierte con esto y sabe de lo que habla. Cálido y con chispa, nunca de servicio al cliente.
