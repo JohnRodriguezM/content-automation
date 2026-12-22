@@ -1,0 +1,43 @@
+name: Buscador visual de fotos
+
+# Hojas numeradas con los candidatos de Wikimedia Commons (o de Pixabay, con el prefijo "pixabay:") para escoger las fotos de un
+# guion viéndolas (pipeline/fotos.ts). Quedan en Drive, en fotos/<fecha>/<corrida>/; el log trae el título exacto de cada foto.
+on:
+  workflow_dispatch:
+    inputs:
+      busquedas:
+        description: "Búsquedas separadas por ';' (máx. 40). Ej.: Tienda D1 Colombia; pixabay:potato chips"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Instalar ffmpeg y rclone
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Buscar
+        env:
+          BUSQUEDAS: ${{ inputs.busquedas }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: npx tsx pipeline/fotos.ts
+      - name: Subir a Google Drive
+        env:
+          RCLONE_CONFIG_DRIVE_TYPE: drive
+          RCLONE_CONFIG_DRIVE_SCOPE: drive
+          RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+          RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+          CORRIDA: ${{ github.run_id }}
+        run: |
+          d="fotos/$(TZ=America/Bogota date +%F)/$CORRIDA"
+          rclone copy out/fotos/ "drive:$d/" --include "*.jpg"
+          echo "Carpeta: $d"
