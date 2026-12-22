@@ -1,0 +1,206 @@
+{
+  "id": "2026-12-24-uvt-2027-55673",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "UVT 2027: [[$55.673]]",
+    "dato": "6,3 % más que en 2026",
+    "foto": "1.1",
+    "serie": "Impuestos 2027 · 1/7"
+  },
+  "tema": "La DIAN publicó el 25 de noviembre de 2026 el proyecto de resolución que fija la UVT de 2027 en $55.673 (art. 868 ET), 6,30 % más que los $52.374 de 2026, según la variación del IPC de ingresos medios certificada por el DANE; todo tope, sanción o base en UVT sube con ella",
+  "pregunta_principal": "¿Cuánto vale la UVT en 2027 y qué le cambia a mi negocio?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Desde enero, la DIAN te mide con $55.673.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$55.673"
+      ],
+      "titulo": "UVT 2027: [[$55.673]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es la UVT: la unidad en que se fijan topes, sanciones y bases de retención.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "UVT"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Según el proyecto de la DIAN, pasa de $52.374 a $55.673. Sube 6,3 %.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,3 %"
+      ],
+      "segun": "según la DIAN",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$52.374",
+            "texto": "UVT 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$55.673",
+            "texto": "UVT 2027, proyecto DIAN",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Sale de la inflación de octubre a octubre, certificada por el DANE.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "inflación"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Así, un tope de 1.000 UVT pasa de $52,4 a $55,7 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.000 UVT"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$55,7 M",
+          "etiqueta": "1.000 UVT en 2027 (2026: $52,4 M)",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Revisa todo lo de tu negocio que dependa de UVT: retenciones, sanciones y topes.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "retenciones"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Bases de retención"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Sanciones"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Topes de IVA y renta"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La resolución definitiva aún no sale. Confirma el valor con tu contador en enero.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "definitiva"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Sabes qué topes de tu negocio están en UVT?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La DIAN publicó el 25 de noviembre de 2026 el proyecto de resolución que fija la Unidad de Valor Tributario (UVT) de 2027 en $55.673, frente a $52.374 de 2026: un alza de $3.299, o 6,30 %. El ajuste sale de la variación del IPC de ingresos medios entre el 1 de octubre de 2025 y el 1 de octubre de 2026, certificada por el DANE (artículo 868 del Estatuto Tributario).\n\nComo topes, sanciones y bases de retención se expresan en UVT, todos suben en pesos: un límite de 1.000 UVT pasa de $52,4 millones a $55,7 millones, según La República.\n\nEl proyecto recibió comentarios hasta el 4 de diciembre; la resolución definitiva aún no se ha expedido. Confirma los valores con tu contador.\n\nFuentes: DIAN, proyecto de resolución (25 nov. 2026), La República (27 nov. 2026), Forbes Colombia (27 nov. 2026), Actualícese (dic. 2026).",
+  "hashtags": [
+    "#UVT2027",
+    "#DIAN",
+    "#ImpuestosColombia",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Proyecto de resolución: UVT 2027 en $55.673, art. 868 ET, IPC ingresos medios 1 oct 2025-1 oct 2026 de 6,30 % (certificación DANE)",
+      "url": "https://www.dian.gov.co/normatividad/Proyectosnormas/Proyecto-Resolucion-000000-de-25-11-2026.pdf"
+    },
+    {
+      "afirmacion": "UVT 2026 $52.374; alza de $3.299 (6,30 %); 1.000 UVT = $55.673 millones en 2027 y $52.374 millones en 2026; comentarios hasta el 4 de diciembre",
+      "url": "https://www.larepublica.co/economia/la-dian-plantea-subir-la-uvt-a-55-673-en-2027-un-aumento-de-6-3-frente-a-este-ano-4535269"
+    },
+    {
+      "afirmacion": "UVT 2027 propuesta $55.673, 6,30 %, comentarios hasta el 4 de diciembre de 2026",
+      "url": "https://forbes.co/economia-y-finanzas/dian-propone-aumentar-la-uvt-a-55-673-para-2027"
+    },
+    {
+      "afirmacion": "La resolución definitiva aún no ha sido expedida; UVT 2026 fijada por la Resolución 000238 de 2025",
+      "url": "https://actualicese.com/valor-de-uvt/"
+    }
+  ]
+}

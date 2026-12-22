@@ -1,0 +1,201 @@
+{
+  "id": "2026-12-24-descuento-ica-4x1000",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Recupera [[50 %]] del ICA y del 4x1000",
+    "dato": "Se resta del impuesto de renta",
+    "foto": "1.1",
+    "serie": "Impuestos 2027 · 6/7"
+  },
+  "tema": "La Ley de Rescate Económico aprobada el 21 de diciembre de 2026 permite a las empresas descontar del impuesto de renta el 50 % del ICA y el 50 % del GMF (4x1000) pagados en el año; el sector financiero queda excluido; pendiente de sanción presidencial",
+  "pregunta_principal": "¿Cuánto del ICA y del 4x1000 podré restarle al impuesto de renta con la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La mitad del ICA que pagas podría bajar tu impuesto de renta.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "La mitad"
+      ],
+      "titulo": "ICA y 4x1000: [[50 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tu empresa paga ICA al municipio y 4x1000 en sus movimientos bancarios.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República en Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ICA"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate deja descontar del impuesto de renta el 50 % de ambos.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "50 %"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "50 % del ICA"
+            },
+            {
+              "icono": "dinero",
+              "texto": "50 % del 4x1000"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Se restan del impuesto de renta"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Un descuento resta del impuesto, peso por peso. Pesa más que un gasto deducible.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "peso por peso"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si pagaste $4 millones de ICA, podrías restar $2 millones del impuesto.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$2 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$4 M",
+            "texto": "ICA pagado",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$2 M",
+            "texto": "menos impuesto de renta",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] El sector financiero queda por fuera. Y falta la sanción presidencial.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sanción presidencial"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Guarda los recibos de ICA y los extractos. Tu contador los va a pedir.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "recibos"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Sabes cuánto paga tu negocio de ICA al año?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre de 2026, permite a las empresas restar de su impuesto de renta el 50 % del impuesto de industria y comercio (ICA) y el 50 % del gravamen a los movimientos financieros (4x1000) pagados en el año. El sector financiero no accede a estos descuentos (El Colombiano, Brigard Urrutia). Infobae también reporta el descuento del 50 % del GMF.\n\nUn descuento tributario se resta directamente del impuesto, a diferencia de un gasto deducible, que reduce la base. Cómo se combina con la deducción depende del texto final: revísalo con tu contador.\n\nLa ley está pendiente de sanción presidencial (Canal Trece).\n\nFuentes: El Colombiano (21 dic. 2026), Brigard Urrutia (dic. 2026), Infobae (21 dic. 2026), La República (4 dic. 2026), Canal Trece (21 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#ICA",
+    "#4x1000",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Las empresas podrán restar de su impuesto de renta el 50 % del ICA y el 50 % del 4x1000 pagados en el año; el sector financiero no accede",
+      "url": "https://www.elcolombiano.com/negocios/punto-a-punto-los-impuestos-de-la-ley-de-rescate-que-golpean-el-bolsillo-de-hogares-y-las-cajas-de-las-empresas-OA45100680"
+    },
+    {
+      "afirmacion": "Descuento del 50 % del ICA y del GMF contra el impuesto de renta; sector financiero excluido",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    },
+    {
+      "afirmacion": "Se permite descontar del impuesto de renta el 50 % del GMF efectivamente pagado",
+      "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-que-quedo-aprobado-que-cambio-y-que-medidas-se-eliminaron/"
+    },
+    {
+      "afirmacion": "Primer debate: descuento tributario de 50 % del ICA y 50 % del GMF",
+      "url": "https://www.larepublica.co/economia/renta-empresarial-se-quedaria-en-35-y-se-suma-una-sobretasa-de-cinco-puntos-porcentuales-4540558"
+    },
+    {
+      "afirmacion": "Pendiente de sanción presidencial",
+      "url": "https://canaltrece.com.co/noticias/ley-de-rescate-economico/"
+    }
+  ]
+}

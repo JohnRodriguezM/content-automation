@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-24-retencion-salarios-9",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Retención desde [[$3,6 millones]]",
+    "dato": "Nuevo tramo de 9 %",
+    "foto": "1.1",
+    "serie": "Impuestos 2027 · 3/7"
+  },
+  "tema": "La Ley de Rescate Económico aprobada el 21 de diciembre de 2026 crea en la tabla de retención en la fuente de salarios un tramo de 9 % para el ingreso laboral gravable mensual entre 65 y 95 UVT (unos $3,6 a $5,3 millones con la UVT de 2027); hoy la retención empieza por encima de 95 UVT; la renta exenta de 25 % baja de 790 a 630 UVT al año; pendiente de sanción presidencial",
+  "pregunta_principal": "¿Desde cuánto se le hará retención en la fuente a un salario con la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La retención a salarios bajaría de $5,3 a $3,6 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$3,6 millones"
+      ],
+      "titulo": "Retención: [[9 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Si tienes empleados, tú les haces la retención en la fuente cada mes.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "retención"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate crea un tramo de 9 % entre 65 y 95 UVT.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "9 %"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "9 %",
+          "etiqueta": "nuevo tramo, entre 65 y 95 UVT",
+          "icono": "documentos",
+          "progreso": 0.09
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Con la UVT de 2027: de $3,6 a $5,3 millones al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$3,6"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$5,3 M",
+            "texto": "retención desde, hoy",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$3,6 M",
+            "texto": "retención desde, con la ley",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Ojo: no es el salario bruto, sino el ingreso gravable.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ingreso gravable"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y la renta exenta de 25 % baja de 790 a 630 UVT al año.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "630 UVT"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Falta la sanción presidencial. Pide a tu contador ajustar la nómina cuando rija.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "nómina"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu programa de nómina ya tiene la tabla nueva?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre de 2026, cambia la tabla de retención en la fuente sobre salarios: aplica 9 % al ingreso laboral gravable mensual entre 65 y 95 UVT, unos $3,6 a $5,3 millones con la UVT de 2027 (El Colombiano). Según Brigard Urrutia, se retendría desde $3,6 millones mensuales, frente a $5,3 millones hoy.\n\nNo se mide sobre el salario bruto, sino sobre el ingreso gravable que queda después de las restas y exenciones de ley. Además, la renta exenta de 25 % sobre pagos laborales baja de 790 a 630 UVT anuales (El Colombiano).\n\nLa ley está pendiente de sanción presidencial (Canal Trece). Si tienes empleados, pide a tu contador ajustar la nómina cuando rija.\n\nFuentes: El Colombiano (21 y 22 dic. 2026), Brigard Urrutia (dic. 2026), Canal Trece (21 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#RetencionEnLaFuente",
+    "#Nomina",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "La nueva tabla aplica 9 % al ingreso laboral gravable mensual entre 65 y 95 UVT (unos $3,6 a $5,3 millones)",
+      "url": "https://www.elcolombiano.com/negocios/punto-a-punto-los-impuestos-de-la-ley-de-rescate-que-golpean-el-bolsillo-de-hogares-y-las-cajas-de-las-empresas-OA45100680"
+    },
+    {
+      "afirmacion": "Tramo 9 % entre 65 y 95 UVT; la renta exenta de 25 % sobre pagos laborales baja de 790 a 630 UVT anuales",
+      "url": "https://es-us.noticias.yahoo.com/golpe-ley-rescate-arranca-enero-000251567.html"
+    },
+    {
+      "afirmacion": "Se retiene desde $3,6 M mensuales (hoy $5,3 M); incorpora un tramo del 9 %; valores con UVT 2027 propuesta",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    },
+    {
+      "afirmacion": "Pendiente de sanción presidencial",
+      "url": "https://canaltrece.com.co/noticias/ley-de-rescate-economico/"
+    }
+  ]
+}

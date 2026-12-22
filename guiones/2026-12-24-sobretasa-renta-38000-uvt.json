@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-24-sobretasa-renta-38000-uvt",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Renta de 40 %: solo desde [[$2.116 millones]]",
+    "dato": "Por debajo, sigue en 35 %",
+    "foto": "1.1",
+    "serie": "Impuestos 2027 · 5/7"
+  },
+  "tema": "La Ley de Rescate Económico aprobada el 21 de diciembre de 2026 mantiene la tarifa general de renta de empresas en 35 % y suma una sobretasa de 5 puntos (40 %) entre 2027 y 2030 solo para renta líquida gravable desde 38.000 UVT (unos $2.116 millones con la UVT de 2027); en 2029 y 2030 baja o desaparece según el crecimiento del PIB; pendiente de sanción presidencial",
+  "pregunta_principal": "¿Mi empresa pagará 40 % de renta con la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Tu empresa pagará 40 % de renta? Depende de $2.116 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 %"
+      ],
+      "titulo": "Renta: [[35 % o 40 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy la tarifa general de renta para empresas es 35 %.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "35 %"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate suma cinco puntos, pero solo desde 38.000 UVT de renta líquida.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "38.000 UVT"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "35 %",
+            "texto": "renta líquida bajo 38.000 UVT",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "40 %",
+            "texto": "desde 38.000 UVT",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Renta líquida es la utilidad que paga impuesto. Ese tope son unos $2.116 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$2.116 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$2.116 M",
+          "etiqueta": "renta líquida desde la que hay sobretasa",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Rige de 2027 a 2030. Los dos últimos años puede bajar o desaparecer, según el PIB.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2027 a 2030"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si tu empresa queda por debajo, la tarifa sigue en 35 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sigue en 35 %"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Falta la sanción presidencial. Pide a tu contador tu renta líquida estimada.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "renta líquida"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu empresa quedaría en 35 o en 40?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre de 2026, mantiene la tarifa general de renta de las empresas en 35 %. Las compañías con renta líquida gravable de al menos 38.000 UVT, unos $2.116 millones con la UVT de 2027, suman 5 puntos entre 2027 y 2030 y quedan en 40 % (El Colombiano, Brigard Urrutia).\n\nEn 2029 y 2030, la sobretasa baja o desaparece según el crecimiento del PIB del año anterior (El Colombiano). La República ya había reportado el umbral de 38.000 UVT en el texto aprobado en primer debate.\n\nLa ley está pendiente de sanción presidencial (Canal Trece). Revisa tu caso con tu contador.\n\nFuentes: El Colombiano (21 y 22 dic. 2026), Brigard Urrutia (dic. 2026), La República (4 dic. 2026), Canal Trece (21 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#ImpuestoDeRenta",
+    "#Empresas",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Tarifa general 35 %; con renta líquida gravable desde 38.000 UVT (unos $2.115 millones) suman 5 puntos entre 2027 y 2030 (40 %); en 2029 y 2030 baja o desaparece según el PIB",
+      "url": "https://www.elcolombiano.com/negocios/punto-a-punto-los-impuestos-de-la-ley-de-rescate-que-golpean-el-bolsillo-de-hogares-y-las-cajas-de-las-empresas-OA45100680"
+    },
+    {
+      "afirmacion": "Sobretasa de 5 puntos desde $2.116 millones de renta líquida (35 % a 40 %); en 2029-2030 baja con crecimiento >3,5 % y desaparece con >4,5 %",
+      "url": "https://www.elcolombiano.com/negocios/ley-rescate-reforma-tributaria-2027-impuestos-fechas-cuanto-pagar-AF45154589"
+    },
+    {
+      "afirmacion": "Tarifa 40 % en 2027 y 2028 para renta líquida gravable desde 38.000 UVT ($2.116 M)",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    },
+    {
+      "afirmacion": "Primer debate: tarifa 35 % y sobretasa de 5 puntos desde 38.000 UVT, 2027-2030",
+      "url": "https://www.larepublica.co/economia/renta-empresarial-se-quedaria-en-35-y-se-suma-una-sobretasa-de-cinco-puntos-porcentuales-4540558"
+    },
+    {
+      "afirmacion": "Pendiente de sanción presidencial",
+      "url": "https://canaltrece.com.co/noticias/ley-de-rescate-economico/"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "2026-12-24-declarar-renta-1040-uvt",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Declarar renta desde [[$57,9 millones]]",
+    "dato": "Hoy el tope es 1.400 UVT",
+    "foto": "1.1",
+    "serie": "Impuestos 2027 · 2/7"
+  },
+  "tema": "La Ley de Rescate Económico aprobada el 21 de diciembre de 2026 baja el tope de ingresos brutos para que una persona natural declare renta de 1.400 a 1.040 UVT (unos $57,9 millones con la UVT de 2027); aplica a los ingresos de 2027, que se declaran en 2028; la declaración de 2027 sigue con las reglas actuales; pendiente de sanción presidencial",
+  "pregunta_principal": "¿Desde cuántos ingresos tendré que declarar renta con la Ley de Rescate y desde cuándo?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Con $57,9 millones de ingresos ya tendrías que declarar renta.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$57,9 millones"
+      ],
+      "titulo": "Renta: [[1.040 UVT]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy declara la persona natural con ingresos brutos desde 1.400 UVT.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.400 UVT"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate lo baja a 1.040 UVT. Con la UVT de 2027, unos $57,9 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.040 UVT"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1.400",
+            "texto": "UVT hoy",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "1.040",
+            "texto": "UVT con la ley",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero no toca la declaración de 2027. Esa sigue con las reglas de hoy.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "reglas de hoy"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Aplica a los ingresos de 2027, que se declaran en 2028.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2028"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Ingresos de 2027"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Se declaran en 2028"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Declarar no siempre significa pagar. Pero conviene guardar facturas y soportes desde enero.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no siempre"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Falta la sanción presidencial. Revisa tu caso con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sanción presidencial"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tus ingresos de 2027 pasarán ese tope?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre de 2026, baja el tope de ingresos brutos anuales para que una persona natural deba declarar renta: de 1.400 UVT a 1.040 UVT, unos $57,9 millones con la UVT de 2027 (El Colombiano) o unos $54 millones con el valor de 2026 (Infobae). También declara quien supere 720 UVT de renta líquida gravable o 4.500 UVT de patrimonio bruto (El Colombiano).\n\nSegún El Colombiano, los ingresos de 2027 se declaran en 2028 con las nuevas reglas; la declaración que se presenta en 2027, sobre ingresos de 2026, conserva las actuales. Declarar no implica necesariamente pagar (Infobae).\n\nLa ley está pendiente de sanción presidencial: el presidente tiene 20 días hábiles para sancionarla u objetarla (Canal Trece). Revisa tu caso con tu contador.\n\nFuentes: El Colombiano (21 y 22 dic. 2026), Infobae (21 dic. 2026), Brigard Urrutia (dic. 2026), Canal Trece (21 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#DeclaracionDeRenta",
+    "#DIAN",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Obligados a declarar desde 1.040 UVT de ingresos brutos (unos $57,9 millones) frente a 1.400 UVT hoy; también 720 UVT de renta líquida o 4.500 UVT de patrimonio",
+      "url": "https://www.elcolombiano.com/negocios/punto-a-punto-los-impuestos-de-la-ley-de-rescate-que-golpean-el-bolsillo-de-hogares-y-las-cajas-de-las-empresas-OA45100680"
+    },
+    {
+      "afirmacion": "Umbral baja de 1.400 a 1.040 UVT, unos $54 millones con valor de referencia 2026; declarar no implica necesariamente pagar; pendiente de sanción",
+      "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-y-ahora-pasa-a-sancion-presidencial-estos-son-los-cambios-que-contempla/"
+    },
+    {
+      "afirmacion": "Los ingresos de 2027 se declaran en 2028 con las nuevas reglas; la declaración de 2027 (ingresos de 2026) conserva las actuales",
+      "url": "https://www.elcolombiano.com/negocios/ley-rescate-reforma-tributaria-2027-impuestos-fechas-cuanto-pagar-AF45154589"
+    },
+    {
+      "afirmacion": "Declaran quienes tengan ingresos brutos desde $57,9 M (hoy $77,9 M), con UVT 2027 propuesta",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    },
+    {
+      "afirmacion": "Pendiente de sanción; el presidente tiene 20 días hábiles para sancionar u objetar (art. 166 Constitución)",
+      "url": "https://canaltrece.com.co/noticias/ley-de-rescate-economico/"
+    }
+  ]
+}

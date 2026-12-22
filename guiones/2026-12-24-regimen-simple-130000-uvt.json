@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-24-regimen-simple-130000-uvt",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Régimen Simple hasta [[$7.237 millones]]",
+    "dato": "Antes: 100.000 UVT",
+    "foto": "1.1",
+    "serie": "Impuestos 2027 · 4/7"
+  },
+  "tema": "La Ley de Rescate Económico aprobada el 21 de diciembre de 2026 sube el tope de ingresos para entrar al Régimen Simple de 100.000 a 130.000 UVT (unos $7.237 millones con la UVT de 2027), con reglas desde el 1 de enero de 2027 y tarifas propias para el tramo nuevo (7 % en comercio e industria); la inscripción va hasta el último día hábil de febrero; pendiente de sanción presidencial",
+  "pregunta_principal": "¿Mi negocio podrá entrar al Régimen Simple con el nuevo tope de la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Facturas $7.000 millones al año? Podrías caber en el Simple.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$7.000 millones"
+      ],
+      "titulo": "Simple: [[130.000 UVT]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy el Régimen Simple solo recibe negocios con ingresos por debajo de 100.000 UVT.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100.000 UVT"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate sube el techo a 130.000 UVT. Unos $7.237 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "130.000 UVT"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "100.000",
+            "texto": "UVT, tope de hoy",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "130.000",
+            "texto": "UVT, con la ley",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ese tramo nuevo tiene tarifas propias: 7 % en comercio e industria, por ejemplo.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7 %",
+          "etiqueta": "comercio e industria, tramo nuevo",
+          "icono": "documentos",
+          "progreso": 0.07
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Las reglas arrancan el 1 de enero de 2027, si la ley se sanciona.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 de enero"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "La inscripción para cada año va hasta el último día hábil de febrero.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "febrero"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] No siempre conviene. Pide a tu contador la cuenta con y sin Simple.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "con y sin"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio cabe ahora en el Simple?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre de 2026, sube el techo de ingresos para entrar al Régimen Simple de Tributación de 100.000 a 130.000 UVT, unos $7.237 millones con la UVT de 2027, con reglas desde el 1 de enero de 2027 (El Colombiano, Brigard Urrutia).\n\nPara el tramo entre 100.000 y 130.000 UVT hay tarifas consolidadas propias: 7 % en comercio e industria, 8,1 % en tiendas y peluquerías, 8,5 % en restaurantes y transporte y 16 % en servicios profesionales, según El Colombiano.\n\nLa inscripción en el Simple se hace hasta el último día hábil de febrero (DIAN). La ley está pendiente de sanción presidencial (Canal Trece). No conviene a todos los negocios: haz la cuenta con tu contador.\n\nFuentes: El Colombiano (21 dic. 2026), Brigard Urrutia (dic. 2026), DIAN, Canal Trece (21 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#RegimenSimple",
+    "#DIAN",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Techo del Régimen Simple sube a 130.000 UVT (unos $7.237 millones), reglas desde el 1 de enero de 2027; tarifas del tramo 100.000-130.000 UVT: 8,1 %, 7 %, 16 %, 8,5 %",
+      "url": "https://www.elcolombiano.com/negocios/punto-a-punto-los-impuestos-de-la-ley-de-rescate-que-golpean-el-bolsillo-de-hogares-y-las-cajas-de-las-empresas-OA45100680"
+    },
+    {
+      "afirmacion": "Régimen SIMPLE: tope sube de 100.000 UVT a 130.000 UVT desde 2027",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    },
+    {
+      "afirmacion": "Inscripción al Régimen Simple hasta el último día hábil de febrero",
+      "url": "https://micrositios.dian.gov.co/regimen-simple-tributacion/inscripcion-al-rst-si-tienes-rut/"
+    },
+    {
+      "afirmacion": "Pendiente de sanción presidencial",
+      "url": "https://canaltrece.com.co/noticias/ley-de-rescate-economico/"
+    }
+  ]
+}
