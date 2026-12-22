@@ -132,10 +132,17 @@ function revisarImpacto(g: Guion, errores: string[], avisos: string[]) {
   if (!g.copy?.gancho || !g.copy?.cuerpo) avisos.push("sin `copy` (gancho y cuerpo): el texto se arma solo con el caption y queda más plano");
   else if (!g.dia) {
     const n = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-    const dicho = (g.respuesta ?? []).find((r) => n(`${g.copy!.gancho} ${g.copy!.cuerpo} ${g.copy!.envio ?? ""}`).includes(n(r)));
+    const dicho = (g.respuesta ?? []).find((r) => n(`${g.copy!.gancho} ${g.copy!.cuerpo} ${g.copy!.envio ?? ""} ${g.copy!.pregunta ?? ""} ${g.copy!.busqueda ?? ""}`).includes(n(r)));
     if (dicho) errores.push(`copy ya dice la respuesta (${dicho}): va solo en el video`);
   }
-  if (!g.fijado) avisos.push("sin `fijado`: pon la pregunta que la cuenta fija en TikTok (que se conteste en una palabra)");
+  if (!g.fijado) avisos.push("sin `fijado`: pon el comentario que la cuenta deja en TikTok e Instagram (que se conteste en una palabra)");
+  // Textos de John (22-dic, GUIA-GUIONES.md "Texto para publicar"): lo que trae comentarios y búsquedas
+  const rival = g.portada?.serie === "Guerra de marcas" || /-contra-/.test(g.id);
+  if (g.copy?.pregunta && (!/\?/.test(g.copy.pregunta) || /sab[ií]as/i.test(g.copy.pregunta))) errores.push("copy.pregunta: tiene que ser una pregunta de escoger, y nunca \"¿lo sabías?\" (1,6 comentarios por 1.000 vistas contra 5,7)");
+  if (g.copy?.busqueda && !/^¿.+\?$/.test(g.copy.busqueda.trim())) errores.push("copy.busqueda: es la frase que alguien escribe en el buscador, entre signos de pregunta (\"¿Quién es el dueño de D1?\")");
+  if (g.copy && !g.dia && !rival && g.plantilla !== "ia" && !g.copy.pregunta) avisos.push("sin `copy.pregunta`: pon una de escoger sobre la vida de la gente (\"¿Con leche fría, caliente o a cucharadas?\")");
+  if (g.copy && !g.dia && !g.copy.busqueda && !/due[ñn]o|de qui[eé]n/i.test(g.portada?.texto ?? "")) avisos.push("sin `copy.busqueda`: si el video contesta algo que la gente busca (\"¿Quién es el dueño de D1 y quién el de Oxxo?\"), ponlo");
+  if (rival && !/-parte-\d/.test(g.id) && g.fijado && !/1\uFE0F?\u20E3[^]*2\uFE0F?\u20E3/u.test(g.fijado)) avisos.push("`fijado` de una rivalidad: que sea votación (\"Voto abierto: 1️⃣ D1 o 2️⃣ Oxxo. Escribe tu número y te digo cómo va 👇\")");
 }
 
 async function main() {

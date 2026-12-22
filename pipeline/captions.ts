@@ -3,8 +3,9 @@
  *
  * 22-dic, con los datos de 633 publicaciones de John (45 días) y los estudios de GUIA-GUIONES.md ("Texto para publicar"):
  * - El largo de la descripción no mueve las vistas (rho +0,10): se escribe para que la persona haga algo, no para llenar.
- * - Los videos cuyo texto lleva la frase que la gente busca ("¿Quién es el dueño de X?") reciben el triple de su tráfico desde
- *   la búsqueda de TikTok (2,3 % contra 0,7 %, y hasta 32 %): va siempre, en `copy.busqueda` o la de la portada.
+ * - Entre los de "¿de quién es?" que no pegaron, los que llevan la frase que la gente busca ("¿Quién es el dueño de X?") reciben
+ *   el 2,9 % de sus vistas desde la búsqueda de TikTok y los que no, el 0,3 % (n=69 y 14): va siempre, en `copy.busqueda` o la de
+ *   la portada.
  * - La pregunta de escoger trae 5,7 comentarios por 1.000 vistas; "¿Tú lo sabías?", 1,6: `copy.pregunta`, nunca "¿lo sabías?".
  * - TikTok: 5 hashtags siempre (9,5 millones de posts, Buffer: +18 % de alcance con 5; aquí, la semana que hubo con y sin, 745
  *   contra 203 vistas) y uno es #Colombia (dos semanas, 2.164 y 986 contra 560 y 216). Instagram y YouTube: 3 y específicos.

@@ -99,7 +99,10 @@ mensaje a John: así se agrega a la plantilla.
 
 `caption`: mini-artículo de 2-4 párrafos con cada dato y su medio, la frase "Las imágenes son una recreación en 3D." y al
 final "Fuentes: medio (fecha), …" (es el respaldo). **Lo que se publica es `copy`** (mismas reglas de "Texto para publicar" en
-GUIA-GUIONES.md): `gancho` ≤125 caracteres con el nombre de la empresa y el momento raro; `cuerpo` ≤360, 1 a 3 frases sin contar el
-giro; `envio`, a quién mandárselo ("a quien le dice «por favor» a ChatGPT"). Y **`fijado`** ≤145: una pregunta para la gente
-("¿Te dio risa o te dio miedo? 👇"). Hashtags 4-6: #InteligenciaArtificial, la empresa, el tema (#AgentesDeIA,
-#ChatGPT…). En el historial: `"categoria": "ia"`, `"experimento": "IA2"` (explicado; "IA1" eran los cortos), franja "16:30" o "21:00".
+GUIA-GUIONES.md): `gancho` ≤125 caracteres con el nombre de la empresa y el momento raro, que termine en tensión; `cuerpo` ≤360, 1 a 3
+frases sin contar el giro; **`busqueda`** ≤90, la frase que alguien escribiría en el buscador y que el video explica de verdad ("¿Qué
+es un agente de IA?", "¿Cómo aprende ChatGPT?"): los explicados son los que mejor pueden ganar búsqueda; si no la contesta, no va;
+`envio`, a quién mandárselo ("a quien le dice «por favor» a ChatGPT"). La pregunta que cierra es la del guion, de escoger. Y
+**`fijado`** ≤145: otra pregunta que se conteste en una palabra ("¿Te dio risa o te dio miedo? 👇"). Hashtags 4-6, la empresa y el tema
+primero (#OpenAI, #AgentesDeIA, #ChatGPT…): el pipeline agrega #InteligenciaArtificial, #IA y #Tecnologia y deja 5 en TikTok y 3 en
+Instagram y YouTube. Los textos se arman al publicar: cambiarlos no necesita volver a renderizar. En el historial: `"categoria": "ia"`, `"experimento": "IA2"` (explicado; "IA1" eran los cortos), franja "16:30" o "21:00".

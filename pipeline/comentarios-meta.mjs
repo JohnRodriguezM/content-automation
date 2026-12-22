@@ -269,7 +269,7 @@ async function main() {
     const borrar = process.env.BORRAR === "1";
     const pt = await tokenPagina();
     const norm = (t) => String(t || "").toLowerCase().replace(/\s+/g, " ").trim();
-    let sobran = 0, borrados = 0, fallas = 0;
+    let sobran = 0, borrados = 0, fallas = 0, paro = false;
     const limpiar = async (red, post, mios, token) => {
       const grupos = new Map();
       for (const c of mios) if (norm(c.texto).length > 5) grupos.set(norm(c.texto), [...(grupos.get(norm(c.texto)) || []), c]);
@@ -281,10 +281,11 @@ async function main() {
         console.log(`DUPLICADO ${red} ${post}: ${g.length} veces "${g[0].texto.slice(0, 80)}" → sobran ${extra.length}`);
         if (!borrar) continue;
         for (const c of extra) {
-          if (fallas >= 10) { console.log("✘ demasiados errores seguidos: paro"); return; }
-          try { await api("DELETE", c.id, {}, token); borrados++; fallas = 0; }
-          catch (e) { fallas++; console.log(`✘ borrar ${red} ${c.id}: ${e.message}`); }
-          await pausa(1, 2.5);
+          // Máximo 60 por corrida: el 22-dic 238 seguidos agotaron el cupo por hora de la app de Meta (#4), el mismo que usa el publicador.
+          if (borrados >= 60 || paro) return;
+          try { await api("DELETE", c.id, {}, token); borrados++; }
+          catch (e) { console.log(`✘ borrar ${red} ${c.id}: ${e.message}`); if (/request limit|\(#(4|17|32|613)\)/i.test(e.message) || ++fallas >= 5) { paro = true; console.log("✘ paro aquí: se retoma en otra corrida"); return; } }
+          await pausa(4, 8);
         }
       }
     };
