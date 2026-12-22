@@ -4,6 +4,7 @@
   "categorias": ["marcas-colombia", "ia"],
   "drive": { "carpeta": "JOHN", "carpetasViejas": [] },
   "franjas": null,
+  "etiquetaIA": "todas",
   "meta": {
     "secreto": "META_TOKEN",
     "pagina": "1410419578829120",
@@ -21,6 +22,7 @@
   "notas": {
     "franjas": "null = las franjas de John siguen en publicar-meta.mjs (FRANJAS_JOHN, con fechas desde/hasta) y en el calendario del Radar",
     "cuentas": "Página John - Marcas de Colombia, IG @johnjrodriguez09, TikTok @johnjrodriguez_, YouTube johnrodriguez1433",
+    "etiquetaIA": "John la aprobó el 22-dic-2026: su voz es un clon, así que TikTok, Instagram y Facebook llevan la etiqueta de contenido hecho con IA. Vacío = apagada; también acepta redes sueltas (ig,fb,tiktok). La variable del repo ETIQUETA_IA, si tiene algo, manda sobre esto (no = apagada)",
     "estado": "sus archivos de estado siguen en la raíz de publicar/ hasta la migración de John"
   }
 }

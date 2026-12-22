@@ -36,7 +36,7 @@ import { readFile, writeFile, mkdir, appendFile, rm, readdir } from "node:fs/pro
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
-import { D, DUENO, carpetasDe, esDelDia, vaEn } from "./duenos.mjs";
+import { D, DUENO, carpetasDe, esDelDia, etiquetaIA, vaEn } from "./duenos.mjs";
 
 const V = "v24.0";
 const G = `https://graph.facebook.com/${V}`;
@@ -52,10 +52,6 @@ const HISTORIAL = "temas/historial.json";
 const ARCHIVO = DUENO === "john" ? "ig-john/1-marcas-colombia" : null; // solo John tiene archivo
 const TMP = "tmp-publicar";
 const INICIO = new Date(D.meta.inicio); // las franjas anteriores no se publican
-// Etiqueta "Información de IA" (22-dic). Desde el 2-dic-2026 Instagram y Facebook no recomiendan a gente nueva el video o audio
-// realista hecho con IA que no la lleve, y si se repite, a toda la cuenta; la voz de los videos es un clon. Es visible para
-// todos, así que la enciende John con la variable del repo ETIQUETA_IA: "todas", o las redes ("ig,fb,tiktok"). Vacía = apagada.
-const etiquetaIA = (red) => { const v = (process.env.ETIQUETA_IA || "").toLowerCase().split(/[\s,]+/); return v.includes("todas") || v.includes("1") || v.includes(red); };
 const MAX_INTENTOS = 3;
 const ATRASO_MAX = 40; // minutos: una franja con más atraso que esto se publica en la misma corrida (ponerse al día)
 const FRANJAS_JOHN = [
@@ -402,8 +398,15 @@ async function publicarIG(v, ensayo) {
   try {
     params.video_url = tmp.url;
     let c;
-    try { c = await api("POST", `${IG_ID}/media`, params); }
-    catch (e) {
+    try {
+      try { c = await api("POST", `${IG_ID}/media`, params); }
+      catch (e) {
+        if (!params.is_ai_generated || !/is_ai_generated/i.test(e.message)) throw e;
+        log(`  ✘ IG no aceptó la etiqueta de IA (${e.message.split("\n")[0]}): sale sin ella`);
+        delete params.is_ai_generated;
+        c = await api("POST", `${IG_ID}/media`, params);
+      }
+    } catch (e) {
       if (!params.collaborators) throw e;
       log(`  ⚠ IG no aceptó el Collab (${e.message.split("\n")[0]}): sale sin coautores`);
       delete params.collaborators;
@@ -419,6 +422,7 @@ async function publicarIG(v, ensayo) {
     if (ensayo) return { ensayo: true, contenedor: c.id };
     const m = await api("POST", `${IG_ID}/media_publish`, { creation_id: c.id });
     const info = await api("GET", m.id, { fields: "permalink" }).catch(() => ({}));
+    if (params.is_ai_generated) log("  IG: con etiqueta de IA");
     return { id: m.id, permalink: info.permalink || "" };
   } finally {
     borrarTemporal(tmp);
@@ -440,7 +444,14 @@ async function publicarFB(v, ensayo) {
 async function reelFB(v, pt, ensayo) {
   const s = await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "start" }, pt);
   await subirBinario(s.upload_url || `https://rupload.facebook.com/video-upload/${V}/${s.video_id}`, v.mp4, pt);
-  await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "finish", video_id: s.video_id, video_state: ensayo ? "DRAFT" : "PUBLISHED", description: v.caption, ...(etiquetaIA("fb") ? { is_ai_generated: "true" } : {}) }, pt);
+  const fin = { upload_phase: "finish", video_id: s.video_id, video_state: ensayo ? "DRAFT" : "PUBLISHED", description: v.caption, ...(etiquetaIA("fb") ? { is_ai_generated: "true" } : {}) };
+  try { await api("POST", `${PAGE_ID}/video_reels`, fin, pt); }
+  catch (e) {
+    if (!fin.is_ai_generated || !/is_ai_generated/i.test(e.message)) throw e;
+    log(`  ✘ FB no aceptó la etiqueta de IA (${e.message.split("\n")[0]}): sale sin ella`);
+    delete fin.is_ai_generated;
+    await api("POST", `${PAGE_ID}/video_reels`, fin, pt);
+  }
   if (v.portada) {
     for (let i = 0; i < 3; i++) {
       try { await multipart(`${G}/${s.video_id}/thumbnails`, { is_preferred: "true", access_token: pt }, v.portada, "source", "image/jpeg"); break; }

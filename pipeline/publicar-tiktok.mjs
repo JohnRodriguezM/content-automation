@@ -31,7 +31,7 @@ import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
 import path from "node:path";
-import { D, DUENO, esDelDueno, esDelDia, vaEn, carpetasDe } from "./duenos.mjs";
+import { D, DUENO, esDelDueno, esDelDia, etiquetaIA, vaEn, carpetasDe } from "./duenos.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -47,9 +47,6 @@ const INICIO = D.zernio.inicio; // John: antes del 6-dic subía TikTok a mano y 
 const VENTANA = 2.5; // horas hacia adelante que se programan en cada corrida
 const TARDE = 3; // horas de atraso después de las cuales una franja ya no se publica sola
 const PORTADA_MS = 1200; // cuadro del video que TikTok usa de portada (el título ya está sobre la foto)
-
-// Etiqueta "generado con IA" en TikTok: la enciende John con la variable del repo ETIQUETA_IA ("todas" o "tiktok"). Ver publicar-meta.mjs.
-const ETIQUETA_IA = /(^|[\s,])(todas|1|tiktok)([\s,]|$)/i.test(process.env.ETIQUETA_IA || "");
 
 const log = (...a) => console.log(...a);
 const resumen = async (t) => process.env.GITHUB_STEP_SUMMARY && appendFile(process.env.GITHUB_STEP_SUMMARY, t + "\n");
@@ -150,7 +147,7 @@ async function crear(v, cuando, red) {
     allow_comment: true, allow_duet: true, allow_stitch: true,
     content_preview_confirmed: true, express_consent_given: true,
     video_cover_timestamp_ms: v.portadaMs ?? PORTADA_MS,
-    ...(ETIQUETA_IA ? { video_made_with_ai: true } : {}),
+    ...(etiquetaIA("tiktok") ? { video_made_with_ai: true } : {}),
   };
   // Vertical y de menos de 3 min: YouTube lo clasifica como Short solo. La voz clonada de John no requiere la
   // etiqueta de contenido sintético (YouTube exime "clonar tu propia voz para voz en off").

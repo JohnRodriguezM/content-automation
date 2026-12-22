@@ -35,6 +35,7 @@ function leer(dueno) {
     carpetasViejas: c.drive.carpetasViejas || [],
     franjas: c.franjas || null,
     carruseles: c.carruseles || null,
+    etiquetaIA: c.etiquetaIA || "",
     meta: {
       secreto: c.meta.secreto,
       pagina: env("META_PAGE_ID") || c.meta.pagina || "",
@@ -68,6 +69,17 @@ export const esDelDia = (x, fecha) => (x.publicarEl || x.id.slice(0, 10)) === fe
 
 /** ¿Esta entrada va a esa red? "soloEn" (["tiktok","youtube"]) sirve para sacar en unas redes lo que ya salió en las otras. */
 export const vaEn = (x, red) => !Array.isArray(x.soloEn) || x.soloEn.includes(red);
+
+/**
+ * ¿El video de esa red lleva la etiqueta de contenido hecho con IA? (22-dic) Desde el 2-dic-2026 Instagram y Facebook no
+ * recomiendan a gente nueva el video o audio realista hecho con IA que no la lleve, y si se repite, a toda la cuenta; TikTok
+ * también la exige. La voz de los videos es un clon. Se enciende por dueño en duenos/<dueño>/config.json ("etiquetaIA": "todas",
+ * o las redes: "ig,fb,tiktok"); la variable del repo ETIQUETA_IA, si trae algo, manda ("no" = apagada).
+ */
+export const etiquetaIA = (red) => {
+  const v = (env("ETIQUETA_IA") || D.etiquetaIA || "").toLowerCase().split(/[\s,]+/);
+  return v.includes("todas") || v.includes("1") || v.includes(red);
+};
 
 /** Carpetas de Drive donde buscar los archivos de una fecha, en orden. */
 export const carpetasDe = (fecha) => [`${D.carpeta}/${fecha}`, ...D.carpetasViejas.map((c) => `${c}/${fecha}`), fecha];
