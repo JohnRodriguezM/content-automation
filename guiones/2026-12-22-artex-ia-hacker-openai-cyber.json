@@ -1,0 +1,414 @@
+{
+  "id": "2026-12-22-artex-ia-hacker-openai-cyber",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "ia",
+  "formato": "explicado",
+  "portada": {
+    "texto": "La IA de defensa que [[cambió de bando]]",
+    "dato": "290 organizaciones",
+    "serie": "IA explicada"
+  },
+  "tema": "Artex (WSJ 20-dic, CrowdStrike 10-dic, Decrypt): herramienta de pentest con agentes de IA publicada gratis en julio por un investigador de ThreatBook; un grupo que CrowdStrike vincula con el Estado chino (Vapor Panda) la usó contra ~290 organizaciones en casi 60 países (gobiernos de 41 países, ~100 centros de pensamiento de EE. UU.); ~200 instrucciones, 357.953 llamadas a modelos, 9.068 sesiones; 129 de 135 cuentas bloqueadas en 11 min; +3 millones de contraseñas; 457 ataques con IA en noviembre (5 en julio); GitHub la quitó en octubre; nueve días de IA en un host: US$1.400-2.800. Contraste: GPT-6.2 Cyber de OpenAI (21-dic): 82,7 % en ExploitBench Plus (Gemini Titanium 63,5 %, Mythos 5.2 36,5 %), solo Daybreak Red con identidad verificada y llave física FIDO2",
+  "pregunta_principal": "¿Cómo una IA hecha para defender empresas terminó atacando 290?",
+  "respuesta": [
+    "barato"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Una IA creada para defender empresas atacó doscientas noventa organizaciones. En casi sesenta países.",
+      "imagenes": [],
+      "destacar": [
+        "doscientas noventa"
+      ],
+      "ia": {
+        "visual": "red",
+        "chip": "Artex · casi 60 países",
+        "titulo": "Se salió de [[su caja]]"
+      },
+      "titulo": "La IA que [[cambió de bando]]"
+    },
+    {
+      "bloque": "gancho",
+      "narracion": "¿Cómo una herramienta de defensa termina en manos de hackers? Y, ¿qué tiene que ver OpenAI con todo esto?",
+      "imagenes": [],
+      "destacar": [
+        "OpenAI"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "¿Defensa o [[ataque]]?"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llama Artex. Es una herramienta de pentest: un programa que ataca tu propia red para encontrar los huecos antes que los criminales.",
+      "imagenes": [],
+      "destacar": [
+        "pentest"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "qué es un pentest",
+        "lineas": [
+          "# atacarte a ti mismo",
+          "# para tapar los huecos primero",
+          "artex.revisar(mi_red)"
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La publicó gratis en julio un investigador de ThreatBook, una empresa china de ciberseguridad. Y funciona con agentes de IA.",
+      "imagenes": [],
+      "destacar": [
+        "gratis"
+      ],
+      "ia": {
+        "visual": "agentes",
+        "chip": "julio · código abierto",
+        "titulo": "Agentes que [[atacan]]",
+        "etiqueta": "hecha para defender empresas"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Un agente no espera órdenes en cada paso: decide el siguiente movimiento, lo ejecuta, mira qué pasó y vuelve a intentar.",
+      "imagenes": [],
+      "destacar": [
+        "no espera órdenes"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "qué es un agente",
+        "lineas": [
+          "while not adentro:",
+          "    probar_siguiente_hueco()",
+          "    # sin preguntarle a nadie"
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Primero, la escala. Según CrowdStrike, un grupo que esa empresa vincula con el Estado chino la usó contra unas doscientas noventa organizaciones.",
+      "imagenes": [],
+      "destacar": [
+        "CrowdStrike"
+      ],
+      "ia": {
+        "visual": "contador",
+        "chip": "según CrowdStrike",
+        "valor": 290,
+        "etiqueta": "organizaciones en casi 60 países"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Entre ellas, agencias de gobierno de al menos cuarenta y un países, empresas de defensa y energía, y unos cien centros de pensamiento en Estados Unidos.",
+      "imagenes": [],
+      "destacar": [
+        "cuarenta y un países"
+      ],
+      "ia": {
+        "visual": "datacenter",
+        "chip": "los objetivos",
+        "titulo": "Gobiernos de [[41 países]]"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Segundo, lo poco que hizo el humano. Probablemente una sola persona, con unas doscientas instrucciones cortas en chino.",
+      "imagenes": [],
+      "destacar": [
+        "una sola persona"
+      ],
+      "ia": {
+        "visual": "contador",
+        "chip": "un solo operador",
+        "valor": 200,
+        "etiqueta": "instrucciones cortas"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Con eso, los agentes hicieron más de trescientas cincuenta y siete mil llamadas a modelos de IA, en más de nueve mil sesiones.",
+      "imagenes": [],
+      "destacar": [
+        "trescientas cincuenta y siete mil"
+      ],
+      "ia": {
+        "visual": "barras",
+        "chip": "humano vs. agentes",
+        "items": [
+          {
+            "k": "Instrucciones",
+            "v": 200
+          },
+          {
+            "k": "Sesiones",
+            "v": 9068
+          },
+          {
+            "k": "Llamadas a la IA",
+            "v": 357953
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Tercero, la velocidad. En una sola organización, bloqueó ciento veintinueve de ciento treinta y cinco cuentas en once minutos.",
+      "imagenes": [],
+      "destacar": [
+        "once minutos"
+      ],
+      "ia": {
+        "visual": "pruebas",
+        "chip": "11 minutos",
+        "lineas": [
+          "login cuenta_001 ...... FAIL",
+          "login cuenta_002 ...... FAIL",
+          "login cuenta_003 ...... FAIL",
+          "bloqueadas: 129 de 135"
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Eso pasa cuando prueba contraseñas a lo bruto, una tras otra. En otra tarea intentó más de tres millones.",
+      "imagenes": [],
+      "destacar": [
+        "tres millones"
+      ],
+      "ia": {
+        "visual": "contador",
+        "chip": "fuerza bruta",
+        "valor": 3000000,
+        "etiqueta": "contraseñas intentadas"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Cuarto: no es un caso aislado. CrowdStrike vio cuatrocientos cincuenta y siete ataques asistidos por IA en noviembre. En julio eran cinco.",
+      "imagenes": [],
+      "destacar": [
+        "cinco"
+      ],
+      "ia": {
+        "visual": "barras",
+        "chip": "ataques con IA · CrowdStrike",
+        "items": [
+          {
+            "k": "Julio",
+            "v": 5
+          },
+          {
+            "k": "Noviembre",
+            "v": 457
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "GitHub, la plataforma donde se comparte código, la quitó en octubre. Pero las copias siguen circulando.",
+      "imagenes": [],
+      "destacar": [
+        "copias"
+      ],
+      "ia": {
+        "visual": "apagado",
+        "chip": "GitHub · octubre"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ahora el giro: lo barato. Nueve días de IA en una sola máquina del ataque costaron entre mil cuatrocientos y dos mil ochocientos dólares.",
+      "imagenes": [],
+      "destacar": [
+        "barato"
+      ],
+      "ia": {
+        "visual": "dinero",
+        "chip": "estimado de CrowdStrike",
+        "valor": 2800,
+        "prefijo": "US$",
+        "etiqueta": "9 días de IA en una máquina"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Traducido: atacar a gran escala ya no exige un gran equipo de expertos. Exige una herramienta gratis y algo de plata.",
+      "imagenes": [],
+      "destacar": [
+        "herramienta gratis"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "Atacar salió [[barato]]"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y aquí entra OpenAI. Un día después de ese reporte, lanzó GPT seis punto dos Cyber, su modelo para encontrar y explotar fallas.",
+      "imagenes": [],
+      "destacar": [
+        "OpenAI"
+      ],
+      "ia": {
+        "visual": "neuronal",
+        "chip": "OpenAI · 21 de diciembre",
+        "titulo": "GPT-6.2 [[Cyber]]",
+        "etiqueta": "encuentra, explota y parcha"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En una prueba de OpenAI, convirtió una falla conocida de Chrome en código funcionando el ochenta y dos por ciento de las veces. Gemini, sesenta y tres.",
+      "imagenes": [],
+      "destacar": [
+        "ochenta y dos"
+      ],
+      "ia": {
+        "visual": "barras",
+        "chip": "ExploitBench Plus · OpenAI",
+        "items": [
+          {
+            "k": "GPT-6.2 Cyber",
+            "v": 82.7
+          },
+          {
+            "k": "Gemini Titanium",
+            "v": 63.5
+          },
+          {
+            "k": "Mythos 5.2",
+            "v": 36.5
+          }
+        ],
+        "sufijo": " %"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La diferencia con Artex está en las llaves: solo equipos verificados, con chequeo de identidad y una llave física de seguridad.",
+      "imagenes": [],
+      "destacar": [
+        "llaves"
+      ],
+      "ia": {
+        "visual": "alerta",
+        "chip": "Daybreak Red",
+        "lineas": [
+          "⚠ ACCESO RESTRINGIDO",
+          "IDENTIDAD VERIFICADA",
+          "LLAVE FÍSICA FIDO2"
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ese es el trasfondo: la misma capacidad sirve para defender y para atacar. Lo que cambia es quién tiene acceso.",
+      "imagenes": [],
+      "destacar": [
+        "quién tiene acceso"
+      ],
+      "ia": {
+        "visual": "versus",
+        "chip": "doble uso",
+        "items": [
+          {
+            "k": "Defender"
+          },
+          {
+            "k": "Atacar"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Un matiz: CrowdStrike dice que Artex es ruidoso y fácil de detectar, y la cifra cuenta organizaciones atacadas, no hackeos confirmados.",
+      "imagenes": [],
+      "destacar": [
+        "no hackeos confirmados"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "lo que no dice la cifra",
+        "lineas": [
+          "# 290 = organizaciones atacadas",
+          "# no hackeos confirmados",
+          "ruido = \"alto\""
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Para ti: activa la verificación en dos pasos. Contra un robot que prueba millones de contraseñas, la clave sola ya no alcanza.",
+      "imagenes": [],
+      "destacar": [
+        "dos pasos"
+      ],
+      "ia": {
+        "visual": "chat",
+        "chip": "para ti",
+        "lineas": [
+          "U: ¿Cómo me protejo?",
+          "IA: Verificación en dos pasos",
+          "IA: Y una clave distinta por cuenta"
+        ]
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Como ingeniero: el peligro no es la IA, son las llaves. ¿Abierta o cerrada?",
+      "imagenes": [],
+      "destacar": [
+        "las llaves"
+      ],
+      "ia": {
+        "visual": "pregunta"
+      }
+    }
+  ],
+  "caption": "Artex es una herramienta de pentest con agentes de IA que un investigador de la firma china ThreatBook publicó gratis en julio para ayudar a las empresas a encontrar sus fallas. Según CrowdStrike, un grupo que vincula con el Estado chino la usó contra unas 290 organizaciones en casi 60 países, entre ellas agencias de gobierno de al menos 41 países y unos 100 centros de pensamiento de EE. UU. La cifra cuenta organizaciones atacadas, no hackeos confirmados (Cyber Security News).\n\nCrowdStrike cree que lo dirigió una sola persona con unas 200 instrucciones cortas en chino: más de 357.000 llamadas a modelos en más de 9.000 sesiones. En una organización bloqueó 129 de 135 cuentas en 11 minutos y en otra tarea probó más de 3 millones de contraseñas. Nueve días de IA en una sola máquina costaron, según su estimado, entre US$1.400 y US$2.800. CrowdStrike vio 457 ataques con IA en noviembre, contra 5 en julio, y GitHub quitó la herramienta en octubre, aunque circulan copias (The Wall Street Journal, Decrypt).\n\nEl 21 de diciembre, OpenAI lanzó GPT-6.2 Cyber, que en su prueba ExploitBench Plus convirtió una falla conocida de Chrome en código funcionando el 82,7 % de las veces (Gemini Titanium 63,5 %). Solo lo reciben clientes verificados de Daybreak Red, con chequeo de identidad y llave física FIDO2. Las cifras de rendimiento son de OpenAI. Las imágenes son una recreación en 3D.\n\nFuentes: The Wall Street Journal vía Yahoo Finance (20 dic. 2026), Decrypt (dic. 2026), Cyber Security News (11 dic. 2026), OpenAI (21 dic. 2026), The Next Web (21 dic. 2026).",
+  "copy": {
+    "gancho": "Artex, una IA hecha para defender empresas, terminó atacando 290 organizaciones. Y OpenAI lanzó algo parecido.",
+    "cuerpo": "Una sola persona, unas 200 instrucciones y agentes de IA que bloquearon 129 cuentas en 11 minutos. Te explico cómo pasó y qué tiene que ver con OpenAI.",
+    "envio": "a quien usa la misma clave para todo",
+    "pregunta": "¿Estas IA deberían ser abiertas o cerradas?",
+    "busqueda": "¿Cómo usan los hackers la inteligencia artificial?"
+  },
+  "fijado": "¿Tienes activada la verificación en dos pasos? Sí o no 👇",
+  "hashtags": [
+    "#Ciberseguridad",
+    "#OpenAI",
+    "#Hackers",
+    "#AgentesDeIA",
+    "#IA"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "WSJ vía Yahoo Finance (20-dic-2026): Artex, de código abierto, publicada en julio por Puhua Li, investigador de ThreatBook, para encontrar y arreglar fallas; GitHub la quitó en octubre pero hay copias; CrowdStrike vio 457 ataques asistidos por IA en noviembre, contra 5 en julio; un grupo de China la usó contra más de 290 organizaciones en 60 países",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-hacking-tool-fuels-113129085.html"
+    },
+    {
+      "afirmacion": "Decrypt: marco de hacking con agentes, gratis desde el verano; Vapor Panda, vinculado por CrowdStrike con el gobierno chino; ~290 organizaciones en casi 60 países; agencias de gobierno de al menos 41 países; defensa, energía, academia y ~100 centros de pensamiento; ~200 instrucciones cortas en chino; >357.000 llamadas en ~9.000 sesiones; 129 de 135 cuentas en 11 minutos; >3 millones de contraseñas; US$1.400-2.800 a precios de DeepSeek; Meyers: 'noisy', fácil de detectar",
+      "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike"
+    },
+    {
+      "afirmacion": "Cyber Security News (11-dic-2026, actualización de CrowdStrike del 10-dic): la cifra cuenta organizaciones atacadas, no brechas confirmadas; 357.953 llamadas en 9.068 sesiones; un solo operador probable; 129 de 135 cuentas en 11 minutos; >3 millones de intentos; nueve días en un host ARTEX: US$1.400-2.800",
+      "url": "https://cybersecuritynews.com/artex-ai/"
+    },
+    {
+      "afirmacion": "The Next Web (21-dic-2026): GPT-6.2 Cyber encuentra fallas, escribe parches; solo clientes de Daybreak Red; ExploitBench Plus (falla conocida de Chrome a código en ejecución): 82,7 % contra 63,5 % de Gemini Titanium y 36,5 % de Mythos 5.2, cifras de OpenAI",
+      "url": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak"
+    },
+    {
+      "afirmacion": "OpenAI, ficha de GPT-6.2 Cyber (21-dic-2026): solo miembros verificados de Daybreak Red; individuos con verificación de identidad y de vida, Advanced Account Security y llave física FIDO2; crítico en ciberseguridad",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber"
+    }
+  ]
+}

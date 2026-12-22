@@ -5531,5 +5531,37 @@
     "franja": "19:30",
     "cierre": "bando",
     "experimento": "E11"
+  },
+  {
+    "id": "2026-12-22-claude-constitucion-denunciar",
+    "tema": "Constitución v2 de Claude (Anthropic): prohíbe denunciar por su cuenta (prueba de 2025: Opus 4 escribió a la FDA), agentes que avisan a un humano, pasivo si le roban los pesos; bloqueo del preentrenamiento y #DeClaude",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "Anthropic",
+      "Claude"
+    ],
+    "categoria": "ia",
+    "franja": "16:30",
+    "cierre": "bando",
+    "experimento": "IA2",
+    "formato": "explicado"
+  },
+  {
+    "id": "2026-12-22-artex-ia-hacker-openai-cyber",
+    "tema": "Artex: herramienta de pentest con agentes de IA usada contra ~290 organizaciones en ~60 países (CrowdStrike), 9 días de IA por US$1.400-2.800; contraste con GPT-6.2 Cyber de OpenAI (82,7 %, acceso con llave física)",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "OpenAI",
+      "CrowdStrike",
+      "ThreatBook",
+      "Google"
+    ],
+    "categoria": "ia",
+    "franja": "21:00",
+    "cierre": "bando",
+    "experimento": "IA2",
+    "formato": "explicado"
   }
 ]
