@@ -17,6 +17,7 @@
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
+import { indiceGuiones } from "./contexto.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -72,16 +73,9 @@ const limpio = (s) => String(s || "").replace(/\[\[|\]\]/g, "").replace(/\[[a-z 
 const norm = (s) => limpio(s).toLowerCase();
 const videoId = (url = "") => (String(url).match(/\/video\/(\d+)/) || String(url).match(/[?&]v=([\w-]{6,})/) || String(url).match(/shorts\/([\w-]{6,})/) || [])[1] || "";
 
-// Texto del post → guion (para lo que John subió a mano, que no está en el estado del publicador).
-const claves = [];
-for (const [id, g] of guiones) {
-  if (g.narrador !== "john") continue;
-  for (const c of [g.portada?.texto, g.escenas?.[0]?.narracion, (g.caption || "").slice(0, 80)]) {
-    const k = norm(c).slice(0, 50);
-    if (k.length >= 20) claves.push([k, id]);
-  }
-}
-const guionPorTexto = (t) => { const n = norm(t); let m = ""; for (const [k, id] of claves) if (n.includes(k) && id > m) m = id; return m; };
+// Texto del post → guion (para lo que John subió a mano, que no está en el estado del publicador). El mismo índice de los comentarios:
+// desde el 22-dic el texto publicado empieza por el gancho (`copy.gancho`), no por el título.
+const guionPorTexto = indiceGuiones();
 
 let archivo = null;
 function archivoIg() {
@@ -94,6 +88,35 @@ function archivoIg() {
   return archivo;
 }
 const idDeItem = (item = "") => (item.startsWith("corto:") ? item.slice(6) : item.startsWith("archivo:") ? archivoIg()[item.slice(8)] || "" : "");
+
+/**
+ * Lo recién publicado (22-dic). El estado guardado solo cambia cuando corre el publicador, hasta 2 horas después de que sale un video, y
+ * mientras tanto el video no tenía su pregunta fijada: justo en las primeras horas, que son las que deciden. Aquí se le pregunta a Zernio
+ * por cada post programado cuya hora ya pasó. Si Zernio todavía dice "publishing" (con DeTodito pasó: ya estaba en TikTok y no lo sabía),
+ * se busca en la lista de la cuenta el post de ese guion que salió a esa hora. Solo cambia la copia en memoria: el estado lo guarda el publicador.
+ */
+const horaDe = (p) => Date.parse(/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(p.cuando || "") ? `${p.cuando}:00-05:00` : p.en || "");
+async function ponerAlDia() {
+  let vivos = null;
+  for (const red of ["tiktok", "youtube"]) for (const [id, p] of Object.entries(estTT.posts?.[red] || {})) {
+    if (!p?.postId || ["published", "failed", "partial", "cancelled", "omitido"].includes(p.estado)) continue;
+    const t = horaDe(p), hace = Date.now() - t;
+    if (!(hace > 0 && hace < HORAS_PREGUNTA * 3600e3)) continue;
+    try {
+      const { post } = await z("GET", `/posts/${p.postId}`);
+      let url = (post?.platforms?.find((x) => x.platform === red) || {}).platformPostUrl || "";
+      if (post?.status !== "published" || !url) {
+        if (red !== "tiktok" || hace < 4 * 60e3 || ["failed", "partial", "cancelled"].includes(post?.status)) continue;
+        vivos ||= (await z("GET", `/inbox/comments?accountId=${CUENTAS.tiktok}&platform=tiktok&limit=20&sortBy=date&sortOrder=desc`)).data || [];
+        const v = vivos.find((x) => guionPorTexto(x.content) === id.replace(/^carrusel:/, "") && Math.abs(Date.parse(x.createdTime) - t) < 20 * 60e3);
+        if (!v) continue;
+        url = v.permalink || `https://www.tiktok.com/@johnjrodriguez_/video/${v.id}`;
+      }
+      Object.assign(p, { estado: "published", url, en: new Date(t).toISOString() });
+      console.log(`· ${red}: ${id} ya salió`);
+    } catch (e) { console.log(`· ${red} ${id}: no se pudo revisar (${e.message})`); }
+  }
+}
 
 /** ¿Ya salió la parte 2? Devuelve la fecha de publicación más temprana en cualquier red, o null. */
 function salio(id) {
@@ -288,6 +311,7 @@ async function preguntasInstagram() {
 
 async function main() {
   if (!KEY) throw new Error("Falta ZERNIO_API_KEY");
+  await ponerAlDia();
   await preguntasTikTok();
   await preguntasInstagram();
   const limite = new Date(Date.now() - DIAS * 864e5).toISOString();

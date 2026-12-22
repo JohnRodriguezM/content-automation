@@ -18,6 +18,7 @@
  */
 import { readFile, readdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
+import { indiceGuiones } from "./contexto.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -70,21 +71,8 @@ for (const f of await readdir("guiones")) {
   try { guiones.set(f.replace(/\.json$/, ""), JSON.parse(await readFile(`guiones/${f}`, "utf8"))); } catch {}
 }
 const norm = (s) => String(s || "").replace(/\[\[|\]\]/g, "").replace(/\[[a-z ]+\]\s*/g, "").toLowerCase().replace(/\s+/g, " ").trim();
-const claves = [];
-for (const [id, g] of guiones) {
-  if (g.narrador !== "john") continue;
-  for (const c of [g.portada?.texto, g.escenas?.[0]?.narracion, (g.caption || "").slice(0, 80)]) {
-    const k = norm(c).slice(0, 50);
-    if (k.length >= 20) claves.push([k, id]);
-  }
-}
-/** Texto del post → id del guion (para lo que John subió a mano, que no está en el estado del publicador). */
-function guionPorTexto(texto) {
-  const t = norm(texto);
-  let mejor = "";
-  for (const [k, id] of claves) if (t.includes(k) && id > mejor) mejor = id;
-  return mejor;
-}
+/** Texto del post → id del guion (para lo que John subió a mano, que no está en el estado del publicador). El mismo índice de los comentarios. */
+const guionPorTexto = indiceGuiones();
 // Lo que publicó el publicador de TikTok y YouTube: id del video en la red → id del guion.
 const porVideo = new Map();
 if (existsSync("publicar/estado-tiktok.json")) {
