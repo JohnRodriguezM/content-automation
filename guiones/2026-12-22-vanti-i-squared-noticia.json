@@ -1,0 +1,222 @@
+{
+  "id": "2026-12-22-vanti-i-squared-noticia",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién compró [[Vanti]]?",
+    "dato": "El gas de tu casa se vendió",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Noticia (20-21 dic. 2026): Brookfield (Canadá) firmó la venta de su 74,95 % de Vanti, la mayor distribuidora de gas natural de Colombia (3,8 millones de hogares, comercios e industrias en Bogotá, Cundinamarca, Boyacá, Santander y Cesar; ~27.000 km de red), a I Squared Capital, gestora de infraestructura con sede en Miami que administra más de US$60.000 millones y ya es socia de Ecopetrol en Ocensa; falta el cierre; Vanti mantiene nombre, equipo y canales de atención",
+  "pregunta_principal": "¿Te importa de dónde es el dueño de tu gas?",
+  "respuesta": [
+    "I Squared Capital"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Vanti, la del gas de tu casa, acaba de venderse. ¿Sabes a quién?",
+      "titulo": "El gas [[se vendió]]",
+      "destacar": [
+        "acaba de venderse"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Sede Vanti Gasoriente Bucaramanga 02.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "llama de estufa de gas #2257"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Le lleva gas a 3,8 millones de hogares, comercios e industrias.",
+      "destacar": [
+        "3,8 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "contador de gas #972191"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "3,8 M",
+          "etiqueta": "hogares, comercios e industrias",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El 75 % era de Brookfield, un fondo de Canadá.",
+      "destacar": [
+        "75 %",
+        "Canadá"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Brookfield Place, Toronto, Canada (Unsplash).jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "toronto",
+          "etiqueta": "Brookfield · Canadá"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] El 20 de diciembre firmó la venta.",
+      "destacar": [
+        "20 de diciembre"
+      ],
+      "fecha": "20 DIC. 2026",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tubería de gas con contador #2852047"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Se firmó la [[venta]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El comprador ya es socio de Ecopetrol en un oleoducto.",
+      "destacar": [
+        "Ecopetrol"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "válvula de gasoducto #7276242"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ya tiene un pie [[aquí]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es I Squared Capital, un fondo de Miami.",
+      "destacar": [
+        "I Squared Capital",
+        "Miami"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Brickell skyline 2012.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "Miami",
+          "etiqueta": "sede de I Squared Capital",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Maneja más de 60.000 millones de dólares.",
+      "destacar": [
+        "60.000 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tubería amarilla #8899206"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$60.000M",
+          "etiqueta": "en activos que administra",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Falta el cierre. Vanti dice que su nombre y su atención no cambian.",
+      "destacar": [
+        "no cambian"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Mismo tubo, [[otro dueño]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Te importa de dónde es el dueño de tu gas?",
+      "destacar": [
+        "sí o no"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "llama azul de estufa #5580691"
+        }
+      ]
+    }
+  ],
+  "caption": "Vanti, la mayor distribuidora de gas natural de Colombia, cambia de socio mayoritario. El 20 de diciembre, I Squared Capital acordó comprarle a Brookfield, de Canadá, la sociedad que tiene el 74,95 % de Vanti; el cierre depende de las condiciones pactadas (Valora Analitik, 21 dic. 2026; El Tiempo, 21 dic. 2026).\n\nVanti atiende a unos 3,8 millones de hogares, comercios e industrias en Bogotá, Cundinamarca, Boyacá, Santander y Cesar, con una red de cerca de 27.000 km. Mantendrá su nombre, su equipo directivo y sus canales de atención (El Tiempo; La República, 21 dic. 2026).\n\nI Squared Capital es una gestora de infraestructura con sede en Miami, Estados Unidos, que administra más de US$60.000 millones y es socia de Ecopetrol en el oleoducto Ocensa desde 2020 (Valora Analitik; La República). Brookfield tenía a Vanti desde 2018, cuando dejó de llamarse Gas Natural Fenosa (La República).\n\nFuentes: Valora Analitik (21 dic. 2026), El Tiempo (21 dic. 2026), La República (21 dic. 2026; 2018).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Vanti",
+    "#GasNatural",
+    "#Bogota",
+    "#ServiciosPublicos"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "ISQ Sabana Holdings (I Squared Capital) acordó comprar todas las acciones de Gamper AcquireCo II, dueña del 74,95 % de Vanti, a Brookfield; firmado el 20 dic. 2026; cierre sujeto a condiciones; I Squared tiene sede en Miami, administra más de US$60.000 millones y es socia de Ecopetrol en Ocensa desde 2020",
+      "url": "https://www.valoraanalitik.com/nuevo-accionista-mayoritario-vanti/"
+    },
+    {
+      "afirmacion": "I Squared Capital acordó con Brookfield (Canadá) comprar el 75 % de Vanti; 3,8 millones de hogares, comercios e industrias en Bogotá, Cundinamarca, Boyacá, Santander y Cesar; red de cerca de 27.000 km; Vanti mantiene marca, equipo directivo y canales de atención",
+      "url": "https://www.eltiempo.com/economia/empresas/vanti-cambia-de-dueno-brookfield-vendera-a-i-squared-capital-el-75-de-la-mayor-distribuidora-de-gas-en-colombia-3610888"
+    },
+    {
+      "afirmacion": "I Squared Capital, gestora estadounidense, compró el 75 % de Vanti que Brookfield tuvo ocho años; 3,8 millones de clientes; socia de Ecopetrol en Ocensa desde 2020; Vanti mantiene nombre y canales",
+      "url": "https://www.larepublica.co/empresas/quien-es-i-squared-capital-la-sociedad-que-compro-la-parte-de-brookfield-en-vanti-4551426"
+    },
+    {
+      "afirmacion": "Gas Natural Fenosa cambió de nombre a Vanti tras el cambio de dueño a Brookfield (2018)",
+      "url": "https://www.larepublica.co/empresas/los-retos-de-la-empresa-de-gas-que-nace-de-la-mano-de-la-canadiense-brookfield-2796491"
+    }
+  ],
+  "copy": {
+    "gancho": "Vanti, la empresa del gas de tu casa, acaba de venderse 🔥 ¿Sabes quién la compró?",
+    "cuerpo": "Le lleva gas a 3,8 millones de hogares, comercios e industrias. El 20 de diciembre, el fondo canadiense que tenía el 75 % firmó la venta. El comprador ya tiene un pie en Colombia.",
+    "envio": "al que siempre se queja de la factura del gas"
+  },
+  "fijado": "¿Tu estufa es de gas natural, de pipeta o eléctrica? 👇"
+}

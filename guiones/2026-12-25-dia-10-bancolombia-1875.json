@@ -1,0 +1,241 @@
+{
+  "id": "2026-12-25-dia-10-bancolombia-1875",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué banco nació en [[1875]]?",
+    "dato": "Ha visto 40 presidentes",
+    "foto": "1.1",
+    "serie": "Día 10"
+  },
+  "dia": {
+    "n": 10,
+    "marca": "Bancolombia"
+  },
+  "tema": "Día 10 de la serie 'hasta que una marca colombiana me dé una entrevista': Bancolombia. Su historia arranca en 1875 con el Banco de Colombia; el Banco Industrial Colombiano nació en 1945; en 1998 el BIC y el Banco de Colombia se fusionaron y nació Bancolombia; en 2016 creó Nequi; dice tener más de 30 millones de clientes y su presidente, Juan Carlos Mora, dijo al cumplir 150 años que el banco ha visto más de 40 presidentes de Colombia",
+  "pregunta_principal": "¿Conoces a alguien en Bancolombia? Etiquétalo: quiero que me cuenten 150 años.",
+  "respuesta": [
+    "Bancolombia"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Este banco nació en 1875. Ha visto más de 40 presidentes de Colombia. ¿Sabes cuál es?",
+      "titulo": "Nació en [[1875]]",
+      "destacar": [
+        "1875",
+        "40 presidentes"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "monedas colombianas #4910733"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "puerta de bóveda #3407061"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su presidente dice que también ha visto 22 mundiales y 14 recesiones.",
+      "destacar": [
+        "22 mundiales",
+        "14 recesiones"
+      ],
+      "segun": "según La República",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "libro y monedas antiguas #7431063"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "40 presidentes"
+            },
+            {
+              "icono": "tv",
+              "texto": "22 mundiales"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "14 recesiones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Arrancó como Banco de Colombia, en 1875.",
+      "destacar": [
+        "Banco de Colombia"
+      ],
+      "fecha": "1875",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2019 Medellín - Antiguo Edificio Banco de Colombia.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1875",
+          "etiqueta": "nace el Banco de Colombia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 1945 apareció otro: el Banco Industrial Colombiano.",
+      "destacar": [
+        "1945"
+      ],
+      "fecha": "1945",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "puerta de bóveda de banco #2383965"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1945",
+          "etiqueta": "nace el Banco Industrial Colombiano",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 1998, los dos se juntaron en uno solo.",
+      "destacar": [
+        "1998"
+      ],
+      "fecha": "1998",
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2",
+            "texto": "bancos: 1875 y 1945",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "1",
+            "texto": "banco desde 1998",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Así nació Bancolombia. Y en 2016 creó Nequi.",
+      "destacar": [
+        "Bancolombia",
+        "Nequi"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2018 Fachada edificio Bancolombia Medellín - Ciudad del Río.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2016",
+          "etiqueta": "nace Nequi",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy dice tener más de 30 millones de clientes.",
+      "destacar": [
+        "30 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Bancolombia Cúcuta centro.jpeg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+30 M",
+          "etiqueta": "de clientes, según el banco",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] 150 años de historia. Quiero que me la cuenten ellos.",
+      "destacar": [
+        "150 años"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "150 años: [[que me los cuenten]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a alguien en Bancolombia? Etiquétalo: quiero que me cuenten 150 años.",
+      "destacar": [
+        "Bancolombia"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Edificio Bancolombia - luces.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "Día 10 del reto. Hoy, Bancolombia.\n\nSu historia arranca en 1875 con el Banco de Colombia. En 1945 nació el Banco Industrial Colombiano, y en 1998 los dos se fusionaron para formar Bancolombia (Bancolombia, 29 ene. 2025; La República, 30 ene. 2025). En 2016 creó Nequi (Bancolombia; Wikipedia).\n\nAl cumplir 150 años, su presidente, Juan Carlos Mora, dijo que el banco ha sido testigo de más de 40 presidentes de Colombia, 22 mundiales de fútbol y al menos 14 recesiones; hoy atiende a más de 30 millones de clientes en Colombia, Panamá, El Salvador y Guatemala (La República, 30 ene. 2025).\n\nFuentes: Bancolombia (29 ene. 2025), La República (30 ene. 2025), Wikipedia (Bancolombia).",
+  "hashtags": [
+    "#Bancolombia",
+    "#MarcasColombianas",
+    "#DeQuienEs",
+    "#Nequi",
+    "#Historia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Banco de Colombia fundado el 29 de enero de 1875; BIC creado en 1945; en 1998 se fusionaron y formaron Bancolombia; Nequi en 2016; más de 30 millones de clientes; Instagram instagram.com/bancolombia en el pie de página",
+      "url": "https://prensa.bancolombia.com/noticias/resultados-corporativos/historia-de-bancolombia"
+    },
+    {
+      "afirmacion": "Bancolombia cumple 150 años; su historia comenzó en 1875 como Banco de Colombia; fusión con el BIC en 1998; Juan Carlos Mora: 'más de 40 presidentes de Colombia, 22 mundiales de fútbol y al menos 14 recesiones'; más de 30 millones de clientes",
+      "url": "https://www.larepublica.co/finanzas/bancolombia-cumple-150-anos-de-trayectoria-4049387"
+    },
+    {
+      "afirmacion": "Banco de Colombia fundado en 1875; Banco Industrial Colombiano abierto el 24 de enero de 1945; la adquisición del Banco de Colombia por el BIC creó Bancolombia en 1998; Nequi creado en 2016",
+      "url": "https://es.wikipedia.org/wiki/Banco_de_Colombia"
+    }
+  ],
+  "copy": {
+    "gancho": "Este banco nació en 1875 y ha visto más de 40 presidentes de Colombia 🏦 ¿Sabes cuál es?",
+    "cuerpo": "Ha pasado por 22 mundiales y 14 recesiones. Nació de juntar dos bancos, y de ahí salió también una app que seguro tienes en el celular."
+  },
+  "fijado": "¿Quién conoce a alguien en Bancolombia? Etiquétenlo: quiero esa entrevista 👇"
+}

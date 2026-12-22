@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-25-cristal-contra-brisa",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Cristal]] o [[Brisa]]?",
+    "dato": "Una es de Coca-Cola",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Cristal contra Brisa, el agua en botella: un litro de Cristal cuesta $2.650 y uno de Brisa $2.750 en Farmatodo (dic. 2026). Cristal es de Postobón; Brisa nació en 1993 en Bavaria, que en 2008 la vendió por unos US$92 millones a Coca-Cola y su embotellador Coca-Cola FEMSA; en 2016, Cristal tenía 29,2 % del mercado y Brisa cerca de 25 % (La República)",
+  "pregunta_principal": "¿Tú pides Cristal o Brisa?",
+  "respuesta": [
+    "Brisa es de Coca-Cola"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un litro de agua Cristal: 2.650 pesos. Uno de Brisa: 2.750. Pero una es de Coca-Cola. ¿Cuál?",
+      "titulo": "Una es de [[Coca-Cola]]",
+      "destacar": [
+        "2.650",
+        "2.750",
+        "Coca-Cola"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "botella de agua plástica #2821977"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "botella de agua azul #60475"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$2.650",
+            "texto": "Cristal, 1 litro",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$2.750",
+            "texto": "Brisa, 1 litro",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Las dos se pelean el agua en botella de Colombia.",
+      "destacar": [
+        "las dos que más"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "agua cayendo en vaso #4230596"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Agua en botella · 2016",
+          "items": [
+            {
+              "texto": "Cristal",
+              "valor": 29.2,
+              "etiqueta": "29,2 %"
+            },
+            {
+              "texto": "Brisa",
+              "valor": 25,
+              "etiqueta": "~25 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según La República, en 2016 Cristal tenía el 29 %. Brisa, cerca del 25 %.",
+      "segun": "según La República",
+      "destacar": [
+        "29 %",
+        "25 %"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "gota de agua #1004250"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Lo curioso: Brisa nació en 1993 en Bavaria.",
+      "destacar": [
+        "1993",
+        "Bavaria"
+      ],
+      "fecha": "1993",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "agua vertida en botella #2032980"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Nació donde [[no esperas]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2008, Bavaria la vendió por 92 millones de dólares.",
+      "destacar": [
+        "92 millones"
+      ],
+      "fecha": "2008",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "salpicadura de agua #578897"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$92M",
+          "etiqueta": "precio de la venta, 2008",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Brisa es de Coca-Cola: la compró con su embotellador, FEMSA.",
+      "destacar": [
+        "Coca-Cola",
+        "FEMSA"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Coca Cola FEMSA Colombia.png"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "monterrey",
+          "etiqueta": "Coca-Cola FEMSA · México"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y Cristal es de Postobón.",
+      "destacar": [
+        "Postobón"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "Postobón",
+          "etiqueta": "dueña de Cristal",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Cien pesos de diferencia. Y la misma pelea de las gaseosas.",
+      "destacar": [
+        "Cien pesos"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La guerra de la gaseosa, [[con agua]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú pides Cristal o Brisa?",
+      "destacar": [
+        "Cristal",
+        "Brisa"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "botella de agua plástica #2821977"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Cristal o Brisa? En la tienda en línea de Farmatodo, un litro de agua Cristal cuesta $2.650 y uno de Brisa, $2.750 (consultado en diciembre de 2026).\n\nBrisa salió al mercado en 1993 de la mano de Bavaria. En agosto de 2008, Bavaria y Cervecería Unión se la vendieron por unos US$92 millones a Coca-Cola y a su embotellador Coca-Cola FEMSA, que ya tenía Manantial; desde entonces Brisa le compite directo a Cristal, de Postobón (El Tiempo, 8 ago. 2008; Portafolio, 8 ago. 2008).\n\nEn 2016, Cristal tenía el 29,2 % del agua en botella y Brisa cerca del 25 %; sumando marcas, FEMSA llegaba al 47,5 % y Postobón al 43,1 % (La República, 16 jun. 2016).\n\nFuentes: Farmatodo (dic. 2026), El Tiempo (8 ago. 2008), Portafolio (8 ago. 2008), La República (16 jun. 2016).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#AguaCristal",
+    "#AguaBrisa",
+    "#Postobon",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Agua Cristal EcoPack 1 litro: $2.650 en Farmatodo",
+      "url": "https://www.farmatodo.com.co/producto/211000027-agua-cristal-ecopack-x-1-lt"
+    },
+    {
+      "afirmacion": "Agua Brisa sin gas 1 litro: $2.750 en Farmatodo",
+      "url": "https://www.farmatodo.com.co/producto/1039453-agua-brisa-sin-gas-pet-1l"
+    },
+    {
+      "afirmacion": "Coca-Cola de Chile y Coca-Cola FEMSA compran Brisa a Bavaria y Cervecería Unión por unos US$92 millones; Brisa lanzada en 1993, más del 30 % del mercado de agua en botella; Coca-Cola queda como competidor directo de Cristal de Postobón",
+      "url": "https://www.eltiempo.com/archivo/documento/MAM-3046068"
+    },
+    {
+      "afirmacion": "Coca-Cola le compra Agua Brisa a Bavaria por cerca de US$92 millones (ago. 2008)",
+      "url": "https://www.portafolio.co/economia/finanzas/coca-cola-le-compra-agua-brisa-bavaria-220024"
+    },
+    {
+      "afirmacion": "2016: Cristal (Postobón) 29,2 % del agua en botella; Brisa ~25 % y Manantial ~22,4 % (FEMSA 47,5 %); Postobón 43,1 %",
+      "url": "https://www.larepublica.co/empresas/cristal-brisa-y-manantial-las-marcas-que-dominan-el-mercado-del-agua-en-botella-2390206"
+    }
+  ],
+  "copy": {
+    "gancho": "Cristal contra Brisa: cien pesos de diferencia y una de las dos es de Coca-Cola 💧 ¿Cuál?",
+    "cuerpo": "Se pelean el agua en botella de Colombia. Una de ellas nació en 1993 donde menos te imaginas, y en 2008 la vendieron por 92 millones de dólares.",
+    "envio": "al que hoy amaneció pidiendo agua"
+  },
+  "fijado": "¿Agua con gas o sin gas? 👇"
+}
