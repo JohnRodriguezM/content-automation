@@ -89,6 +89,9 @@ const FRANJAS_JOHN = [
   { hora: "21:30", desde: "2026-12-20" }, // archivo
   { hora: "14:30", corto: "14:30", soloCorto: true, desde: "2026-12-20" }, // parte 2 (solo si hubo hit)
   { hora: "22:30", corto: "21:45", soloCorto: true, desde: "2026-12-20" }, // parte 2 (solo si hubo hit)
+  // Prueba de IA (John, 21-dic: 16:30 y 21:00 hasta el 4-ene, se decide por seguidores por video en cada red). El de 16:30 ya
+  // salía a las 17:30; el de las 21:00 no tenía franja aquí y Instagram, la red que más convierte, se quedaba sin la mitad de la prueba.
+  { hora: "20:30", corto: "21:00", soloCorto: true, desde: "2026-12-22", hasta: "2027-01-04" },
 ];
 
 // Sebas: cada franja publica su corto de esa misma hora; si ese día no hay, la franja se salta (no tiene archivo).

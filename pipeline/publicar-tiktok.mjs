@@ -105,7 +105,11 @@ async function preparar(id) {
   // Con apertura de cara (E3) el video arranca con John: la portada de TikTok se corre esos milisegundos.
   let portadaMs = PORTADA_MS;
   const ap = rutas.find((x) => x.endsWith(".apertura.json"));
-  if (ap) try { portadaMs += Number(JSON.parse(await readFile(await bajar(ap), "utf8")).ms) || 0; } catch {}
+  // Desde el 22-dic (plantillas Impacto e IA v2) el cuadro 0 ya es la portada, con cara o sin ella: producir.ts deja su portadaMs.
+  if (ap) try {
+    const a = JSON.parse(await readFile(await bajar(ap), "utf8"));
+    portadaMs = Number.isFinite(a.portadaMs) ? a.portadaMs : portadaMs + (Number(a.ms) || 0);
+  } catch {}
   const yt = mp4Yt ? { video: await bajar(mp4Yt), nombre: path.basename(mp4Yt) } : null;
   return { id, video: await bajar(mp4), nombre: path.basename(mp4), texto, titulo: titulo.slice(0, 100), portadaMs, yt };
 }
@@ -184,21 +188,23 @@ async function revisar(e) {
 // hits, 14:30 y 21:45) y 2 en YouTube, sin archivo de YouTube. Los carruseles de TikTok siguen (son lo más visto del día
 // y reusan el guion de su video: no cuestan producción). guardar.mjs ya no acepta guiones de John en las otras franjas.
 const LIMITE = DUENO === "john" ? { desde: "2026-12-20", tiktok: ["07:30", "10:30", "12:30", "14:30", "16:30", "19:30", "21:00", "21:45"], youtube: ["12:30", "19:30"] } : null;
-const permitido = (red, franja, hoy) => !LIMITE || hoy < LIMITE.desde || LIMITE[red]?.includes(franja);
+// Los de IA (prueba hasta el 4-ene, 16:30 y 21:00) van también a YouTube: allá el 82 % del público no es de Colombia y el
+// primero (GPT-Ada, 21-dic) fue lo más visto del canal desde el 14-dic.
+const permitido = (red, x, hoy) => !LIMITE || hoy < LIMITE.desde || LIMITE[red]?.includes(x.franja) || (red === "youtube" && x.categoria === "ia");
 async function cortosDeHoy(e, ahora) {
   const hoy = fechaBogota(ahora);
   if (hoy < INICIO) return [];
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
   return h
     .filter((x) => esDelDueno(x) && esDelDia(x, hoy) && /^\d\d:\d\d$/.test(x.franja || "") && x.publicado !== true)
-    .map((x) => ({ id: x.id, franja: x.franja, t: horaFranja(hoy, x.franja), cuando: `${hoy}T${x.franja}`, faltan: REDES.filter((r) => !hecho(e, r, x.id) && permitido(r, x.franja, hoy)) }))
+    .map((x) => ({ id: x.id, franja: x.franja, t: horaFranja(hoy, x.franja), cuando: `${hoy}T${x.franja}`, faltan: REDES.filter((r) => !hecho(e, r, x.id) && permitido(r, x, hoy)) }))
     .filter((x) => x.faltan.length)
     .sort((a, b) => a.t - b.t);
 }
 
-// Las 7 franjas mínimas del día (John, 11-dic: mínimo 7 piezas por red). Si a una le faltan menos de VENTANA horas y no
-// tiene corto en el historial, se avisa una vez ("⚠ sin video"). (12:30 puede ser la noticia, y su corto pasa a 14:30.)
-const FRANJAS = D.franjas || ["07:30", "10:30", "12:30", "13:30", "16:30", "19:30", "21:00"];
+// Las franjas fijas del día (John: las 6 de calendario desde el 20-dic). Si a una le faltan menos de VENTANA horas y no
+// tiene corto en el historial, se avisa una vez ("⚠ sin video").
+const FRANJAS = D.franjas || ["07:30", "10:30", "12:30", "16:30", "19:30", "21:00"];
 async function avisarHuecos(e, ahora) {
   const hoy = fechaBogota(ahora);
   if (hoy < INICIO) return;
@@ -250,12 +256,19 @@ async function prepararCarrusel(id) {
 // 20-dic: TikTok rechaza los carruseles de fotos sin una canción de la Commercial Music Library ("rejecting photo posts
 // that omit a Commercial Music track"; auto_add_music ya no basta). Se le pone una canción en tendencia en Colombia
 // (clip.id, como recomienda Zernio). Si no se puede leer la lista, el carrusel sale como antes.
+// 22-dic: la lista de tendencias trae efectos de sonido de 1 a 3 segundos ("Error (message, notification…)", "Alert sound…")
+// y a un carrusel le podía tocar uno: solo canciones de 30 s o más y sin nombre de efecto.
+const EFECTO = /sound effect|\bsfx\b|\berror\b|notification|alert|alarm|beep|\bclick\b|applause|laugh|\bding\b|buzzer|countdown|whoosh|jump ?scare/i;
+const duracionPista = (t) => { const d = Number(t.durationSec ?? t.duration_sec ?? t.duration ?? t.clip?.durationSec ?? t.clip?.duration); return Number.isFinite(d) ? (d > 1000 ? d / 1000 : d) : null; };
 let _musica;
 async function musicaCarrusel(semilla) {
   if (_musica === undefined) {
     try {
       const r = await z("GET", `/accounts/${CUENTAS.tiktok}/tiktok/commercial-music?countryCode=CO`);
-      _musica = (r.tracks || []).map((t) => t.clip?.id || t.id).filter(Boolean).slice(0, 20);
+      const pistas = (r.tracks || []).filter((t) => !EFECTO.test(`${t.title ?? t.name ?? ""} ${t.album ?? ""}`));
+      const largas = pistas.filter((t) => (duracionPista(t) ?? 0) >= 30);
+      _musica = (largas.length ? largas : pistas).map((t) => t.clip?.id || t.id).filter(Boolean).slice(0, 20);
+      log(`  música comercial: ${_musica.length} canciones de ${(r.tracks || []).length} pistas en tendencia`);
     } catch (err) { log(`  música comercial: ${err.message}`); _musica = []; }
   }
   if (!_musica.length) return null;

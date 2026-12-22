@@ -4,7 +4,9 @@
  * publicar-tiktok.mjs) leen el dueño de la variable DUENO ("john" por defecto) y toman de ahí todo lo suyo. Así el
  * mismo código publica para John y para Sebas sin que uno toque lo del otro.
  *
- * Cada dueño publica solo los guiones de temas/historial.json con su `narrador` (y su `categoria`, si la tiene fija).
+ * Cada dueño publica solo los guiones de temas/historial.json con su `narrador` (y de sus `categorias`, si las tiene fijas:
+ * John publica "marcas-colombia" e "ia"; antes del 22-dic solo estaba la primera y los videos de IA nunca se programaban en
+ * TikTok ni en YouTube, aunque sí salían en Instagram).
  * Los archivos en Drive llevan el narrador en el nombre (<id>-<narrador>-<estilo>.mp4) y van en <carpeta>/<fecha>/.
  *
  * Variables de entorno que mandan sobre el JSON (las pone el workflow desde las variables de GitHub):
@@ -28,7 +30,7 @@ function leer(dueno) {
   return {
     nombre: c.nombre,
     narrador: c.narrador,
-    categoria: c.categoria ?? null,
+    categorias: c.categorias ?? (c.categoria ? [c.categoria] : null),
     carpeta: c.drive.carpeta,
     carpetasViejas: c.drive.carpetasViejas || [],
     franjas: c.franjas || null,
@@ -58,7 +60,7 @@ if (!D) {
 }
 
 /** ¿Esta entrada del historial es de este dueño? */
-export const esDelDueno = (x) => x.narrador === D.narrador && (!D.categoria || x.categoria === D.categoria);
+export const esDelDueno = (x) => x.narrador === D.narrador && (!D.categorias || D.categorias.includes(x.categoria));
 
 /** ¿Esta entrada del historial sale ese día? Normalmente el día de su id; "publicarEl" (AAAA-MM-DD) la pasa a otro día
  * (p. ej. un video ya renderizado que se reprograma). */
