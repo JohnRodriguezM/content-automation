@@ -4,16 +4,21 @@
  *
  * Modos (variable MODO):
  *   leer       imprime los comentarios que todavía no tienen respuesta de la cuenta, uno por línea:
- *              COMENTARIO {"red":"ig"|"fb","id":…,"guion":<id del guion o "">,"video":<primera línea del texto>,"texto":…,"fecha":…}
- *              y los SEGUIMIENTOS (John, 15-dic): hilos donde ya respondimos una vez y la misma persona volvió a contestar
- *              después de nuestra respuesta (máximo MAX_NUESTRAS respuestas de la cuenta por hilo):
- *              COMENTARIO {…,"seguimiento":true,"id":<id del comentario de primer nivel>,"texto":<lo que contestó ahora>,
- *                          "original":<su primer comentario>,"nuestra":<nuestra última respuesta>}
+ *              COMENTARIO {"red":"ig"|"fb","post":…,"id":…,"guion":<id del guion o "">,"video":<primera línea del texto>,"texto":…,"fecha":…}
+ *              y los SEGUIMIENTOS (John, 15-dic): hilos donde ya respondimos y la misma persona volvió a contestar después de
+ *              nuestra última respuesta (máximo MAX_NUESTRAS respuestas de la cuenta por hilo):
+ *              COMENTARIO {…,"seguimiento":true,"numero":<2, 3 o 4>,"id":<id del comentario de primer nivel>,"texto":<lo que contestó
+ *                          ahora>,"original":<su primer comentario>,"nuestra":<nuestra última respuesta>,"conversacion":[…]}
+ *              desde el 22-dic, también quien contesta debajo de un comentario de la cuenta ("en_pregunta") y otras personas que se
+ *              meten en un hilo donde ya contestamos ("en_hilo"), con "hilo" = id del comentario que abre el hilo.
+ *              Antes van las líneas de contexto: AGENDA, VIDEO y CUMPLIDO; y cada COMENTARIO puede traer "conocido" y "menciona"
+ *              (qué es cada una: pipeline/contexto.mjs). Cómo se contesta: GUIA-COMENTARIOS.md.
  *              (sin nombres de usuario: el log de un repo público lo ve cualquiera)
  *   responder  publica las respuestas de RESPUESTAS (JSON: [{"red":"ig"|"fb","id":"<id del comentario>","texto":"…"}]).
  *              Antes de cada una vuelve a mirar que no tenga ya respuesta de la cuenta, para no contestar dos veces.
  *              En Facebook, además, la Página le da like al comentario. Con "seguimiento": true responde en el mismo hilo solo si
- *              la persona sigue teniendo la última palabra y la cuenta lleva menos de MAX_NUESTRAS respuestas ahí.
+ *              la persona sigue teniendo la última palabra y la cuenta lleva menos de MAX_NUESTRAS respuestas ahí. Con "en_pregunta" o
+ *              "en_hilo" (y "hilo"), a esa persona. Con "cumplido": true, avisa una vez que la marca que pidió ya salió.
  *   ocultar    oculta los comentarios de OCULTAR (JSON: [{"red":"ig"|"fb","id":"…","motivo":"spam|estafa|enlace|odio"}]): solo spam,
  *              estafas, enlaces y odio o amenazas; nunca críticas, quejas ni groserías (esas se responden con respeto).
  *              El comentario oculto lo sigue viendo su autor; nadie más.
@@ -30,6 +35,7 @@
 import { readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
+import { YA_SALIO, contexto, salidosEn } from "./contexto.mjs";
 
 const G = "https://graph.facebook.com/v24.0";
 const PAGE_ID = "1410419578829120";
@@ -40,7 +46,7 @@ const MODO = process.env.MODO || "leer";
 const MEDIOS = Number(process.env.MEDIOS || 60); // cuántas publicaciones recientes revisar en cada red
 const MAX_RESPUESTAS = 20; // por corrida: más seguidas parecen un bot
 const MAX_LIKES = 60;
-const MAX_NUESTRAS = 2; // respuestas de la cuenta por hilo (John, 15-dic: contestar una vez más si la persona responde)
+const MAX_NUESTRAS = 4; // respuestas de la cuenta por hilo (15-dic: 2; 22-dic: 4, ver comentarios-zernio.mjs)
 const MAX_OCULTAR = 20;
 const DIAS_SEGUIMIENTO = 7; // seguimientos: solo de la última semana
 // Sin nombres de usuario en el log público: la cuenta queda como "@cuenta" y cualquier otra como "@otra_persona".
@@ -120,46 +126,70 @@ function seguimientoDe(hilo) {
   return suyas.length ? { suya: suyas.at(-1), nuestra: nuestras.at(-1) } : null;
 }
 const hiloIG = (c) => ({ autor: c.username, texto: c.text || "",
-  respuestas: (c.replies?.data || []).map((r) => ({ nuestra: r.username === IG_USUARIO, autor: r.username, texto: r.text || "", fecha: r.timestamp })) });
+  respuestas: (c.replies?.data || []).map((r) => ({ id: r.id, nuestra: r.username === IG_USUARIO, autor: r.username, texto: r.text || "", fecha: r.timestamp })) });
 const hiloFB = (c) => ({ autor: c.from?.id, texto: c.message || "",
-  respuestas: (c.comments?.data || []).map((r) => ({ nuestra: r.from?.id === PAGE_ID, autor: r.from?.id, texto: r.message || "", fecha: r.created_time })) });
+  respuestas: (c.comments?.data || []).map((r) => ({ id: r.id, nuestra: r.from?.id === PAGE_ID, autor: r.from?.id, texto: r.message || "", fecha: r.created_time })) });
+/** El hilo completo (últimos 8 mensajes), para que la respuesta siga la conversación y no la repita. */
+const conversacion = (hilo) => [{ autor: hilo.autor, texto: hilo.texto }, ...hilo.respuestas.slice().sort(porFecha)].slice(-8)
+  .map((r) => `${r.nuestra ? "nosotros" : r.autor === hilo.autor ? "la persona" : "otra persona"}: ${sinUsuarios(r.texto || "").replace(/\s+/g, " ").slice(0, 160)}`);
+const dias = (f) => (Date.now() - Date.parse(f || 0)) / 864e5;
+/**
+ * Mensajes de un hilo a los que les falta respuesta y no son de quien lo abrió: otra persona que se metió después de nuestra última
+ * respuesta (3 días), o quien contestó debajo de un comentario de la cuenta (7 días).
+ */
+function deOtros(hilo, propio) {
+  const ultima = String(hilo.respuestas.filter((r) => r.nuestra).sort(porFecha).at(-1)?.fecha || "");
+  if (!propio && !ultima) return [];
+  return hilo.respuestas.filter((r) => !r.nuestra && (propio || r.autor !== hilo.autor) && String(r.fecha) > ultima && dias(r.fecha) <= (propio ? DIAS_SEGUIMIENTO : 3) && String(r.texto || "").trim().length > 2);
+}
 
-async function sinResponderIG(guiones) {
+/** Clasifica un hilo de IG o FB: comentario nuevo, seguimiento, respuesta a nuestra pregunta u otra persona en el hilo. */
+function pendientesDe(hilo, base, fecha, propio) {
+  if (propio) return deOtros(hilo, true).map((r) => ({ ...base, id: r.id, hilo: base.id, en_pregunta: true, texto: r.texto, original: hilo.texto, fecha: r.fecha, _p: r.autor }));
+  const nuestras = hilo.respuestas.filter((r) => r.nuestra);
+  if (!nuestras.length) return [{ ...base, texto: hilo.texto, fecha, _p: hilo.autor }];
+  const s = seguimientoDe(hilo);
+  if (s && reciente(s.suya.fecha)) return [{ ...base, seguimiento: true, numero: nuestras.length + 1, texto: s.suya.texto, original: hilo.texto, nuestra: s.nuestra.texto, conversacion: conversacion(hilo), fecha: s.suya.fecha, _p: hilo.autor }];
+  return deOtros(hilo, false).map((r) => ({ ...base, id: r.id, hilo: base.id, en_hilo: true, texto: r.texto, original: hilo.texto, conversacion: conversacion(hilo), fecha: r.fecha, _p: r.autor }));
+}
+const nuestrasDe = (hilo) => hilo.respuestas.filter((r) => r.nuestra).sort(porFecha).map((r) => ({ texto: r.texto, fecha: r.fecha }));
+
+async function sinResponderIG(guiones, cx, hilos) {
   const out = [];
   const medios = await todas(`${IG_ID}/media`, { fields: "id,caption,comments_count", limit: "50" }, TOKEN, MEDIOS);
   for (const md of medios) {
     if (!md.comments_count) continue;
-    const cs = await todas(`${md.id}/comments`, { fields: "id,text,timestamp,username,replies.limit(50){text,timestamp,username}", limit: "50" });
+    const guion = guiones.get(String(md.id)) || "";
+    const cs = await todas(`${md.id}/comments`, { fields: "id,text,timestamp,username,like_count,replies.limit(50){id,text,timestamp,username}", limit: "50" });
     for (const c of cs) {
-      if (c.username === IG_USUARIO) continue;
-      const hilo = hiloIG(c);
-      const base = { red: "ig", id: c.id, guion: guiones.get(String(md.id)) || "", video: primera(md.caption) };
-      for (const x of [{ autor: c.username, texto: c.text, fecha: c.timestamp }, ...hilo.respuestas]) {
+      const hilo = hiloIG(c), propio = c.username === IG_USUARIO;
+      const base = { red: "ig", post: String(md.id), id: c.id, guion, video: primera(md.caption), likes: c.like_count || 0 };
+      cx.anotar({ post: base.post, guion, persona: c.username, propio, texto: c.text || "", fecha: c.timestamp, likes: c.like_count || 0, nuestras: nuestrasDe(hilo) });
+      for (const x of [...(propio ? [] : [{ autor: c.username, texto: c.text, fecha: c.timestamp }]), ...hilo.respuestas]) {
         const m = marcaIG(x.autor);
-        if (m) console.log(`MARCA ${JSON.stringify({ red: "ig", marca: m, segura: true, id: c.id, guion: base.guion, texto: sinUsuarios(x.texto || ""), fecha: x.fecha, respondido: hilo.respuestas.some((r) => r.nuestra) })}`);
+        if (m) console.log(`MARCA ${JSON.stringify({ red: "ig", marca: m, segura: true, id: c.id, guion, texto: sinUsuarios(x.texto || ""), fecha: x.fecha, respondido: hilo.respuestas.some((r) => r.nuestra) })}`);
       }
       if (marcaIG(c.username)) continue; // la contesta John
-      if (!hilo.respuestas.some((r) => r.nuestra)) { out.push({ ...base, texto: c.text || "", fecha: c.timestamp }); continue; }
-      const s = seguimientoDe(hilo);
-      if (s && reciente(s.suya.fecha)) out.push({ ...base, seguimiento: true, texto: s.suya.texto, original: hilo.texto, nuestra: s.nuestra.texto, fecha: s.suya.fecha });
+      if (!propio) hilos.push({ post: base.post, id: c.id, texto: c.text || "", fecha: c.timestamp, nuestras: nuestrasDe(hilo) });
+      out.push(...pendientesDe(hilo, base, c.timestamp, propio).filter((x) => !marcaIG(x._p)));
     }
   }
   return out;
 }
 
-async function sinResponderFB(guiones) {
+async function sinResponderFB(guiones, cx, hilos) {
   const out = [];
   const pt = await tokenPagina();
   const videos = await todas(`${PAGE_ID}/videos`, { fields: "id,description", limit: "50" }, pt, MEDIOS);
   for (const v of videos) {
-    const cs = await todas(`${v.id}/comments`, { fields: "id,message,created_time,from{id},comments.limit(50){message,created_time,from{id}}", limit: "50", filter: "toplevel" }, pt);
+    const guion = guiones.get(String(v.id)) || "";
+    const cs = await todas(`${v.id}/comments`, { fields: "id,message,created_time,like_count,from{id},comments.limit(50){id,message,created_time,from{id}}", limit: "50", filter: "toplevel" }, pt);
     for (const c of cs) {
-      if (c.from?.id === PAGE_ID) continue;
-      const hilo = hiloFB(c);
-      const base = { red: "fb", id: c.id, guion: guiones.get(String(v.id)) || "", video: primera(v.description) };
-      if (!hilo.respuestas.some((r) => r.nuestra)) { out.push({ ...base, texto: c.message || "", fecha: c.created_time }); continue; }
-      const s = seguimientoDe(hilo);
-      if (s && reciente(s.suya.fecha)) out.push({ ...base, seguimiento: true, texto: s.suya.texto, original: hilo.texto, nuestra: s.nuestra.texto, fecha: s.suya.fecha });
+      const hilo = hiloFB(c), propio = c.from?.id === PAGE_ID;
+      const base = { red: "fb", post: String(v.id), id: c.id, guion, video: primera(v.description), likes: c.like_count || 0 };
+      cx.anotar({ post: base.post, guion, persona: c.from?.id, propio, texto: c.message || "", fecha: c.created_time, likes: c.like_count || 0, nuestras: nuestrasDe(hilo) });
+      if (!propio) hilos.push({ post: base.post, id: c.id, texto: c.message || "", fecha: c.created_time, nuestras: nuestrasDe(hilo) });
+      out.push(...pendientesDe(hilo, base, c.created_time, propio));
     }
   }
   return out;
@@ -167,8 +197,8 @@ async function sinResponderFB(guiones) {
 
 /** Hilo actual de un comentario de primer nivel (para no contestar dos veces lo mismo). */
 async function hiloActual(red, id) {
-  if (red === "ig") return hiloIG(await api("GET", id, { fields: "text,username,replies.limit(50){text,timestamp,username}" }));
-  return hiloFB(await api("GET", id, { fields: "message,from{id},comments.limit(50){message,created_time,from{id}}" }, await tokenPagina()));
+  if (red === "ig") return hiloIG(await api("GET", id, { fields: "text,username,replies.limit(50){id,text,timestamp,username}" }));
+  return hiloFB(await api("GET", id, { fields: "message,from{id},comments.limit(50){id,message,created_time,from{id}}" }, await tokenPagina()));
 }
 
 async function main() {
@@ -177,10 +207,19 @@ async function main() {
     const guiones = await mapaGuiones();
     for (const [red, f] of [["ig", sinResponderIG], ["fb", sinResponderFB]]) {
       try {
-        const lista = await f(guiones);
-        const nSeg = lista.filter((x) => x.seguimiento).length;
-        console.log(`== ${red}: ${lista.length - nSeg} comentario(s) sin respuesta y ${nSeg} seguimiento(s)`);
-        for (const c of lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)))) {
+        const hilos = [], cx = contexto(red, sinUsuarios, salidosEn(red)); // quién es la persona, qué dice el video, qué sigue (contexto.mjs)
+        const lista = await f(guiones, cx, hilos);
+        const n = (g) => lista.filter(g).length;
+        console.log(`== ${red}: ${n((x) => !x.seguimiento && !x.en_pregunta && !x.en_hilo)} comentario(s) sin respuesta, ${n((x) => x.seguimiento)} seguimiento(s), ${n((x) => x.en_pregunta)} respuesta(s) a nuestra pregunta y ${n((x) => x.en_hilo)} de otras personas en hilos nuestros`);
+        const frescos = lista.filter((c) => dias(c.fecha) <= 14), cumplidos = cx.cumplidos(hilos);
+        if (frescos.length || cumplidos.length) console.log(`AGENDA ${JSON.stringify(cx.agenda())}`);
+        for (const post of new Set([...frescos, ...cumplidos].map((c) => c.post))) {
+          const v = cx.video(post, frescos.filter((c) => c.post === post).map((c) => c.texto));
+          if (v) console.log(`VIDEO ${JSON.stringify(v)}`);
+        }
+        for (const c of cumplidos) console.log(`CUMPLIDO ${JSON.stringify(c)}`);
+        for (const { _p, ...c } of lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)))) {
+          Object.assign(c, cx.deComentario({ post: c.post, guion: c.guion, persona: _p, texto: c.texto }));
           for (const k of ["texto", "original", "nuestra", "video"]) if (c[k]) c[k] = sinUsuarios(c[k]);
           console.log(`COMENTARIO ${JSON.stringify(c)}`);
         }
@@ -268,16 +307,34 @@ async function main() {
       if (!["ig", "fb"].includes(r.red) || !r.id || !texto) { console.log(`✘ respuesta inválida: ${JSON.stringify(r).slice(0, 120)}`); continue; }
       if (texto.length > 500 || /https?:\/\//i.test(texto)) { console.log(`✘ ${r.red} ${r.id}: texto muy largo o con enlace; no se publica`); continue; }
       try {
-        const seg = r.seguimiento === true;
+        const seg = r.seguimiento === true, cumplido = r.cumplido === true;
+        if ((r.en_pregunta === true || r.en_hilo === true) && r.hilo) {
+          // Alguien contestó debajo de un comentario nuestro, u otra persona se metió en un hilo nuestro. Estas redes solo dejan
+          // responder al comentario que abre el hilo: en Instagram se le menciona para que le llegue el aviso.
+          const h = await hiloActual(r.red, r.hilo);
+          const suya = deOtros(h, r.en_pregunta === true).find((x) => x.id === r.id);
+          if (!suya) { console.log(`= ${r.red} ${r.id}: ya no está o ya le contestamos`); continue; }
+          if (r.red === "ig" && marcaIG(suya.autor)) { console.log(`= ig ${r.id}: es de la marca ${marcaIG(suya.autor)}; la contesta John`); continue; }
+          const j = r.red === "ig"
+            ? await api("POST", `${r.hilo}/replies`, { message: `${/^[A-Za-z0-9._]{1,30}$/.test(suya.autor || "") ? `@${suya.autor} ` : ""}${texto}` })
+            : await api("POST", `${r.hilo}/comments`, { message: texto }, await tokenPagina());
+          console.log(`✔ ${r.red} ${r.id} (${r.en_pregunta ? "respuesta a nuestra pregunta" : "otra persona en el hilo"}) → ${j.id}`);
+          await pausa(20, 30);
+          continue;
+        }
         const hilo = await hiloActual(r.red, r.id);
-        if (seg && !seguimientoDe(hilo)) { console.log(`= ${r.red} ${r.id}: el seguimiento ya no aplica (ya le contestamos o no hay respuesta nueva)`); continue; }
-        if (!seg && hilo.respuestas.some((x) => x.nuestra)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
+        if (cumplido) {
+          // Pidió una marca y su video ya salió: se le avisa una sola vez, en su mismo comentario.
+          if (!YA_SALIO.test(texto)) { console.log(`✘ ${r.red} ${r.id}: el aviso de un pedido cumplido tiene que decir "ya salió"; no se publica`); continue; }
+          if (hilo.respuestas.some((x) => x.nuestra && YA_SALIO.test(x.texto))) { console.log(`= ${r.red} ${r.id}: ya le avisamos`); continue; }
+        } else if (seg && !seguimientoDe(hilo)) { console.log(`= ${r.red} ${r.id}: el seguimiento ya no aplica (ya le contestamos o no hay respuesta nueva)`); continue; }
+        if (!seg && !cumplido && hilo.respuestas.some((x) => x.nuestra)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
         if (r.red === "ig" && marcaIG(hilo.autor)) { console.log(`= ig ${r.id}: es de la marca ${marcaIG(hilo.autor)}; la contesta John`); continue; }
         const j = r.red === "ig"
           ? await api("POST", `${r.id}/replies`, { message: texto })
           : await api("POST", `${r.id}/comments`, { message: texto }, await tokenPagina());
-        console.log(`✔ ${r.red} ${r.id}${seg ? " (seguimiento)" : ""} → ${j.id}`);
-        if (r.red === "fb" && !seg) await api("POST", `${r.id}/likes`, {}, await tokenPagina()).then(() => console.log(`♥ fb ${r.id}`)).catch((e) => console.log(`  (sin like: ${e.message})`));
+        console.log(`✔ ${r.red} ${r.id}${cumplido ? " (pedido cumplido)" : seg ? " (seguimiento)" : ""} → ${j.id}`);
+        if (r.red === "fb" && !seg && !cumplido) await api("POST", `${r.id}/likes`, {}, await tokenPagina()).then(() => console.log(`♥ fb ${r.id}`)).catch((e) => console.log(`  (sin like: ${e.message})`));
       } catch (e) { console.log(`✘ ${r.red} ${r.id}: ${e.message}`); }
       await pausa(20, 30);
     }

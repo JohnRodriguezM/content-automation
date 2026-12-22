@@ -6,17 +6,23 @@
  *   leer       imprime los comentarios de primer nivel que todavía no tienen respuesta de la cuenta, del más nuevo al más viejo:
  *              COMENTARIO {"red":"tiktok"|"youtube","post":<id del video>,"id":<id del comentario>,"guion":<id del guion o "">,
  *                          "video":<inicio del texto del video>,"texto":…,"fecha":…,"likes":…}
- *              y los SEGUIMIENTOS (John, 15-dic): hilos donde ya respondimos una vez y la misma persona volvió a contestar
- *              después de nuestra respuesta. Se les responde una vez más (máximo MAX_NUESTRAS respuestas por hilo):
- *              COMENTARIO {…,"seguimiento":true,"id":<id del comentario de primer nivel>,"texto":<lo que contestó ahora>,
- *                          "original":<su primer comentario>,"nuestra":<nuestra última respuesta>}
- *              y las respuestas que la gente deja debajo de un comentario de la cuenta (la pregunta que se fija en TikTok):
+ *              y los SEGUIMIENTOS (John, 15-dic): hilos donde ya respondimos y la misma persona volvió a contestar después de
+ *              nuestra última respuesta (máximo MAX_NUESTRAS respuestas de la cuenta por hilo):
+ *              COMENTARIO {…,"seguimiento":true,"numero":<2, 3 o 4: cuál sería la nuestra>,"id":<id del comentario de primer nivel>,
+ *                          "texto":<lo que contestó ahora>,"original":<su primer comentario>,"nuestra":<nuestra última respuesta>,
+ *                          "conversacion":[<el hilo completo, en orden>]}
+ *              las respuestas que la gente deja debajo de un comentario de la cuenta (la pregunta que se fija en TikTok):
  *              COMENTARIO {…,"en_pregunta":true,"hilo":<id de nuestro comentario>,"id":<id de su respuesta>,"original":<nuestra pregunta>}
+ *              y otras personas que se meten en un hilo donde ya contestamos (22-dic):
+ *              COMENTARIO {…,"en_hilo":true,"hilo":<id del comentario de primer nivel>,"id":<id de su mensaje>,"conversacion":[…]}
+ *              Antes van las líneas de contexto: AGENDA, VIDEO y CUMPLIDO; y cada COMENTARIO puede traer "conocido" y "menciona"
+ *              (qué es cada una: pipeline/contexto.mjs). Cómo se contesta: GUIA-COMENTARIOS.md.
  *              (sin nombres de usuario: el log de un repo público lo ve cualquiera)
  *   responder  publica RESPUESTAS (JSON: [{"red":"tiktok"|"youtube","post":"…","id":"<id del comentario>","texto":"…"}]).
  *              Antes de cada una vuelve a mirar que el comentario no tenga ya respuesta de la cuenta. En TikTok, además, le da like.
  *              Con "seguimiento": true, responde en el mismo hilo solo si la persona sigue teniendo la última palabra y la cuenta
- *              lleva menos de MAX_NUESTRAS respuestas ahí.
+ *              lleva menos de MAX_NUESTRAS respuestas ahí. Con "en_pregunta" o "en_hilo" (y "hilo"), a esa respuesta. Con
+ *              "cumplido": true, avisa una sola vez que la marca que pidió ya salió (el texto tiene que decir "ya salió").
  *   ocultar    oculta los comentarios de OCULTAR (JSON: [{"red":"tiktok","post":"…","id":"…","motivo":"spam|estafa|enlace|odio"}]):
  *              solo spam, estafas, enlaces y odio o amenazas; nunca críticas, quejas ni groserías (esas se responden con respeto).
  *              Ocultar en TikTok: lo sigue viendo su autor, nadie más. YouTube no deja ocultar por la API: se salta.
@@ -30,6 +36,7 @@
  * Sin dependencias: Node 20.
  */
 import { readFile, readdir, writeFile, mkdir } from "node:fs/promises";
+import { YA_SALIO, contexto, salidosEn } from "./contexto.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -38,7 +45,9 @@ const MODO = process.env.MODO || "leer";
 const MAX_RESPUESTAS = 20; // por corrida: más seguidas parecen un bot (6-dic, TikTok ocultó una respuesta)
 const MAX_TEXTO = 150; // TikTok no deja respuestas más largas
 const MAX_LIKES = Number(process.env.MAX_LIKES || 20); // 7-dic: 60 por corrida daba ráfagas de 90 likes en una hora
-const MAX_NUESTRAS = 2; // respuestas de la cuenta por hilo (John, 15-dic: contestar una vez más si la persona responde)
+// Respuestas de la cuenta por hilo. 15-dic: 2 (John: contestar una vez más si la persona responde). 22-dic: 4, porque en 30 días 27
+// personas volvieron 2 o más veces al mismo hilo y se quedaron hablando solas: son las que más quieren conversar.
+const MAX_NUESTRAS = 4;
 const MAX_OCULTAR = 20;
 const DIAS_SEGUIMIENTO = 7; // seguimientos y respuestas a nuestra pregunta: solo de la última semana
 // Sin nombres de usuario en el log público: la cuenta queda como "@cuenta" y cualquier otra como "@otra_persona".
@@ -160,6 +169,17 @@ async function comentariosDe(p, cuenta) {
   }
 }
 const respondido = (c) => (c.replies || []).some((r) => r.from?.isOwner);
+const porHora = (a, b) => String(a.createdTime).localeCompare(String(b.createdTime));
+/** El hilo completo (últimos 8 mensajes), para que la respuesta siga la conversación y no la repita. */
+const conversacion = (c, reps) => [c, ...reps.slice().sort(porHora)].slice(-8)
+  .map((r) => `${r.from?.isOwner ? "nosotros" : r === c || (c.from?.id && r.from?.id === c.from.id) ? "la persona" : "otra persona"}: ${sinUsuarios(r.message || "").replace(/\s+/g, " ").slice(0, 160)}`);
+/** Otras personas (ni la cuenta ni quien abrió el hilo) que escribieron después de nuestra última respuesta, en los últimos 3 días. */
+function tercerosDe(c, reps) {
+  const ultima = reps.filter((r) => r.from?.isOwner).map((r) => String(r.createdTime || "")).sort().pop();
+  if (!ultima || !c.from?.id) return [];
+  return reps.filter((r) => !r.from?.isOwner && !r.isHidden && r.from?.id && r.from.id !== c.from.id && String(r.createdTime || "") > ultima
+    && Date.now() - Date.parse(r.createdTime || 0) <= 3 * 864e5 && String(r.message || "").trim().length > 2);
+}
 
 /** Todas las respuestas de un comentario (la lista trae hasta 3; si hay más, se piden). */
 async function respuestas(post, cuenta, c) {
@@ -189,10 +209,13 @@ async function main() {
     const guionDe = await indiceGuiones();
     for (const [red, cuenta] of Object.entries(CUENTAS)) {
       try {
-        const lista = [];
+        const lista = [], hilos = [];
+        const cx = contexto(red, sinUsuarios, salidosEn(red)); // quién es la persona, qué dice el video, qué sigue (contexto.mjs)
         for (const p of await postsConComentarios(cuenta)) {
           const guion = guionDe(p.content);
           for (const c of await comentariosDe(p, cuenta)) {
+            cx.anotar({ post: p.id, guion, persona: c.from?.id || c.from?.username, propio: !!c.from?.isOwner, texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0,
+              nuestras: (c.replies || []).filter((r) => r.from?.isOwner).sort(porHora).map((r) => ({ texto: r.message || "", fecha: r.createdTime })) });
             if (c.isHidden) continue;
             if (c.from?.isOwner) {
               // Respuestas a nuestro propio comentario (la pregunta fijada): cada una se contesta una vez.
@@ -203,30 +226,47 @@ async function main() {
                 const mr = marcaDe(r.from);
                 if (mr) { console.log(`MARCA ${JSON.stringify({ red, marca: mr.marca, segura: mr.segura, post: p.id, id: r.id, hilo: c.id, guion, texto: sinUsuarios(r.message || ""), fecha: r.createdTime })}`); continue; }
                 lista.push({ red, post: p.id, id: r.id, en_pregunta: true, hilo: c.id, guion, video: String(p.content || "").slice(0, 120),
-                  texto: r.message || "", original: c.message || "", fecha: r.createdTime, likes: r.likeCount || 0 });
+                  texto: r.message || "", original: c.message || "", fecha: r.createdTime, likes: r.likeCount || 0, _p: r.from?.id || r.from?.username });
               }
               continue;
             }
             const mc = marcaDe(c.from);
             if (mc) console.log(`MARCA ${JSON.stringify({ red, marca: mc.marca, segura: mc.segura, post: p.id, id: c.id, guion, texto: sinUsuarios(c.message || ""), fecha: c.createdTime, respondido: respondido(c) })}`);
+            const _p = c.from?.id || c.from?.username;
             if (!respondido(c)) {
               if (respondidos.has(c.id)) continue;
-              lista.push({ red, post: p.id, id: c.id, guion, video: String(p.content || "").slice(0, 120), texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0, ...(mc ? { marca: mc.marca, no_responder: true } : {}) });
+              lista.push({ red, post: p.id, id: c.id, guion, video: String(p.content || "").slice(0, 120), texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0, ...(mc ? { marca: mc.marca, no_responder: true } : {}), _p });
               continue;
             }
-            if (respondidos.has(`${c.id}#2`)) continue;
             const reps = await respuestas(p.id, cuenta, c);
+            const nuestras = reps.filter((r) => r.from?.isOwner).sort(porHora);
+            hilos.push({ post: p.id, id: c.id, texto: c.message || "", fecha: c.createdTime, nuestras: nuestras.map((r) => ({ texto: r.message || "", fecha: r.createdTime })) });
             const s = seguimientoDe(c, reps);
-            if (!s || !reciente(s.createdTime)) continue;
-            const nuestra = reps.filter((r) => r.from?.isOwner).sort((a, b) => String(a.createdTime).localeCompare(String(b.createdTime))).pop();
-            lista.push({ red, post: p.id, id: c.id, seguimiento: true, guion, video: String(p.content || "").slice(0, 120), texto: s.message || "",
-              original: c.message || "", nuestra: nuestra?.message || "", fecha: s.createdTime, likes: s.likeCount || 0 });
+            if (s && reciente(s.createdTime) && !respondidos.has(`${c.id}#${nuestras.length + 1}`)) {
+              lista.push({ red, post: p.id, id: c.id, seguimiento: true, numero: nuestras.length + 1, guion, video: String(p.content || "").slice(0, 120), texto: s.message || "",
+                original: c.message || "", nuestra: nuestras.at(-1)?.message || "", conversacion: conversacion(c, reps), fecha: s.createdTime, likes: s.likeCount || 0, _p });
+              continue;
+            }
+            // Otra persona se metió en un hilo donde ya contestamos (22-dic: 189 en 30 días y nadie les respondía).
+            for (const t of tercerosDe(c, reps)) {
+              if (respondidos.has(t.id) || marcaDe(t.from)) continue;
+              lista.push({ red, post: p.id, id: t.id, en_hilo: true, hilo: c.id, guion, video: String(p.content || "").slice(0, 120), texto: t.message || "", original: c.message || "",
+                conversacion: conversacion(c, reps), fecha: t.createdTime, likes: t.likeCount || 0, _p: t.from?.id || t.from?.username });
+            }
           }
         }
-        const nSeg = lista.filter((x) => x.seguimiento).length;
-        const nPre = lista.filter((x) => x.en_pregunta).length;
-        console.log(`== ${red}: ${lista.length - nSeg - nPre} comentario(s) sin respuesta, ${nSeg} seguimiento(s) y ${nPre} respuesta(s) a nuestra pregunta`);
-        for (const c of lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)))) {
+        const n = (f) => lista.filter(f).length;
+        console.log(`== ${red}: ${n((x) => !x.seguimiento && !x.en_pregunta && !x.en_hilo)} comentario(s) sin respuesta, ${n((x) => x.seguimiento)} seguimiento(s), ${n((x) => x.en_pregunta)} respuesta(s) a nuestra pregunta y ${n((x) => x.en_hilo)} de otras personas en hilos nuestros`);
+        const frescos = lista.filter((c) => Date.now() - Date.parse(c.fecha || 0) <= 14 * 864e5);
+        const cumplidos = cx.cumplidos(hilos);
+        if (frescos.length || cumplidos.length) console.log(`AGENDA ${JSON.stringify(cx.agenda())}`);
+        for (const post of new Set([...frescos, ...cumplidos].map((c) => c.post))) {
+          const v = cx.video(post, frescos.filter((c) => c.post === post).map((c) => c.texto));
+          if (v) console.log(`VIDEO ${JSON.stringify(v)}`);
+        }
+        for (const c of cumplidos) console.log(`CUMPLIDO ${JSON.stringify(c)}`);
+        for (const { _p, ...c } of lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)))) {
+          Object.assign(c, cx.deComentario({ post: c.post, guion: c.guion, persona: _p, texto: c.texto }));
           for (const k of ["texto", "original", "nuestra", "video"]) if (c[k]) c[k] = sinUsuarios(c[k]);
           console.log(`COMENTARIO ${JSON.stringify(c)}`);
         }
@@ -249,7 +289,6 @@ async function main() {
           for (const c of await comentariosDe(p, cuenta)) {
             if (String(c.createdTime || "") < desde) continue;
             const reps = (c.replyCount || 0) ? await respuestas(p.id, cuenta, c) : c.replies || [];
-            const porHora = (a, b) => String(a.createdTime).localeCompare(String(b.createdTime));
             const nuestras = reps.filter((r) => r.from?.isOwner).sort(porHora);
             const n1 = nuestras[0];
             const vuelta = n1 ? reps.filter((r) => !r.from?.isOwner && String(r.createdTime) > String(n1.createdTime) && (!c.from?.id || !r.from?.id || r.from.id === c.from.id)).sort(porHora) : [];
@@ -325,16 +364,40 @@ async function main() {
           await pausa(20, 30);
           continue;
         }
+        if (r.en_hilo === true) {
+          // Otra persona dentro de un hilo donde ya contestamos: se le responde a ella, una vez.
+          const abre = cache.get(r.post).find((c) => c.id === r.hilo);
+          const reps = abre ? await respuestas(r.post, cuenta, abre) : [];
+          const suya = reps.find((x) => x.id === r.id && !x.from?.isOwner);
+          if (!suya || respondidos.has(r.id)) { console.log(`= ${r.red} ${r.id}: ya no está o ya le contestamos`); continue; }
+          if (marcaDe(suya.from)) { console.log(`= ${r.red} ${r.id}: es de la marca ${marcaDe(suya.from).marca}; la contesta John`); continue; }
+          let j;
+          try { j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto }); }
+          catch (e) {
+            if (!/Idempotency-Key was already used/i.test(e.message)) throw e;
+            respondidos.add(r.id); console.log(`= ${r.red} ${r.id}: ya le habíamos respondido`); continue;
+          }
+          respondidos.add(r.id);
+          console.log(`✔ ${r.red} ${r.id} (otra persona en el hilo) → ${j.data?.commentId || "ok"}`);
+          await pausa(20, 30);
+          continue;
+        }
         const actual = cache.get(r.post).find((c) => c.id === r.id);
         if (!actual) { console.log(`= ${r.red} ${r.id}: el comentario ya no está`); continue; }
         if (marcaDe(actual.from)) { console.log(`= ${r.red} ${r.id}: es de la marca ${marcaDe(actual.from).marca}; la contesta John`); continue; }
-        const seg = r.seguimiento === true;
-        const clave = seg ? `${r.id}#2` : r.id;
-        if (seg) {
-          if (respondidos.has(clave) || !seguimientoDe(actual, await respuestas(r.post, cuenta, actual))) { console.log(`= ${r.red} ${r.id}: el seguimiento ya no aplica (ya le contestamos o no hay respuesta nueva)`); continue; }
+        const seg = r.seguimiento === true, cumplido = r.cumplido === true;
+        const reps = seg || cumplido ? await respuestas(r.post, cuenta, actual) : [];
+        const num = reps.filter((x) => x.from?.isOwner).length + 1; // 2.ª, 3.ª o 4.ª respuesta nuestra en el hilo
+        const clave = cumplido ? `${r.id}#cumplido` : seg ? `${r.id}#${num}` : r.id;
+        if (cumplido) {
+          // Pidió una marca y su video ya salió: se le avisa una sola vez, en su mismo comentario.
+          if (!YA_SALIO.test(texto)) { console.log(`✘ ${r.red} ${r.id}: el aviso de un pedido cumplido tiene que decir "ya salió"; no se publica`); continue; }
+          if (respondidos.has(clave) || reps.some((x) => x.from?.isOwner && YA_SALIO.test(x.message || ""))) { console.log(`= ${r.red} ${r.id}: ya le avisamos`); continue; }
+        } else if (seg) {
+          if (respondidos.has(clave) || !seguimientoDe(actual, reps)) { console.log(`= ${r.red} ${r.id}: el seguimiento ya no aplica (ya le contestamos o no hay respuesta nueva)`); continue; }
         } else if (respondido(actual) || respondidos.has(r.id)) { console.log(`= ${r.red} ${r.id}: ya tenía respuesta`); continue; }
         let j;
-        try { j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto, ...(seg ? { __clave: `resp-${r.id}-2` } : {}) }); }
+        try { j = await z("POST", `/inbox/comments/${r.post}`, { accountId: cuenta, commentId: r.id, message: texto, ...(cumplido ? { __clave: `resp-${r.id}-cumplido` } : seg ? { __clave: `resp-${r.id}-${num}` } : {}) }); }
         catch (e) {
           if (!/Idempotency-Key was already used/i.test(e.message)) throw e;
           respondidos.add(clave);
@@ -343,8 +406,8 @@ async function main() {
         }
         respondidos.add(clave);
         (actual.replies ||= []).push({ from: { isOwner: true }, createdTime: new Date().toISOString() });
-        console.log(`✔ ${r.red} ${r.id}${seg ? " (seguimiento)" : ""} → ${j.data?.commentId || "ok"}`);
-        if (!seg && r.red === "tiktok" && !actual.isLiked && !NO_LIKE.test(actual.message || "")) {
+        console.log(`✔ ${r.red} ${r.id}${cumplido ? " (pedido cumplido)" : seg ? ` (seguimiento, ${num}.ª nuestra)` : ""} → ${j.data?.commentId || "ok"}`);
+        if (!seg && !cumplido && r.red === "tiktok" && !actual.isLiked && !NO_LIKE.test(actual.message || "")) {
           try { await z("POST", `/inbox/comments/${r.post}/${r.id}/like`, { accountId: cuenta }); actual.isLiked = true; console.log(`♥ ${r.red} ${r.id}`); }
           catch (e) { console.log(`  (sin like: ${e.message})`); }
         }
