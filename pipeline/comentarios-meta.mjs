@@ -19,6 +19,8 @@
  *              El comentario oculto lo sigue viendo su autor; nadie más.
  *   megusta    la Página le da like a los comentarios de Facebook que todavía no lo tienen, menos enlaces, spam o insultos.
  *              (Instagram no deja dar like a comentarios por la API: eso solo se puede en la app.)
+ *   auditar    (22-dic) una línea HILO {...} por comentario de los últimos AUDITAR_DIAS (30) días: lo que contestamos y si la persona
+ *              volvió a escribir. `p` es un número que solo sirve dentro de esa corrida (nunca el usuario).
  * Ritmo (6-dic): máximo 20 respuestas por corrida, una cada 20-30 s; likes cada 8-12 s, máximo 60.
  * Sin dependencias: Node 20 + (opcional) rclone para saber el guion de los videos del archivo.
  */
@@ -181,6 +183,42 @@ async function main() {
         }
       } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
     }
+    return;
+  }
+  if (MODO === "auditar") {
+    const guiones = await mapaGuiones();
+    const desde = Date.now() - Number(process.env.AUDITAR_DIAS || 30) * 864e5;
+    const personas = new Map();
+    const numero = (k) => { if (!k) return 0; if (!personas.has(k)) personas.set(k, personas.size + 1); return personas.get(k); };
+    const txt = (t) => sinUsuarios(t || "").replace(/\s+/g, " ").slice(0, 220);
+    const fila = (red, md, base, hilo) => {
+      if (Date.parse(base.f) < desde) return 0;
+      const rs = hilo.respuestas.slice().sort(porFecha), nuestras = rs.filter((r) => r.nuestra), n1 = nuestras[0];
+      const vuelta = n1 ? rs.filter((r) => !r.nuestra && String(r.fecha) > String(n1.fecha) && (!hilo.autor || !r.autor || r.autor === hilo.autor)) : [];
+      console.log(`HILO ${JSON.stringify({ red, post: String(md.id), guion: guiones.get(String(md.id)) || "", p: numero(hilo.autor), mia: base.mia, t: txt(hilo.texto), f: base.f, l: base.l, n: n1 ? txt(n1.texto) : "", fn: n1?.fecha || "",
+        ln: n1?.likes || 0, nn: nuestras.length, n2: nuestras[1] ? txt(nuestras[1].texto) : "", v: vuelta.length, vt: vuelta[0] ? txt(vuelta[0].texto) : "", otros: rs.filter((r) => !r.nuestra).length })}`);
+      return 1;
+    };
+    try {
+      let n = 0;
+      for (const md of await todas(`${IG_ID}/media`, { fields: "id,comments_count", limit: "50" }, TOKEN, 200)) {
+        if (!md.comments_count) continue;
+        for (const c of await todas(`${md.id}/comments`, { fields: "id,text,timestamp,username,like_count,replies.limit(50){text,timestamp,username,like_count}", limit: "50" })) {
+          const hilo = { autor: c.username, texto: c.text || "", respuestas: (c.replies?.data || []).map((r) => ({ nuestra: r.username === IG_USUARIO, autor: r.username, texto: r.text || "", fecha: r.timestamp, likes: r.like_count || 0 })) };
+          n += fila("ig", md, { f: c.timestamp, l: c.like_count || 0, mia: c.username === IG_USUARIO }, hilo);
+        }
+      }
+      console.log(`== ig: ${n} hilos`);
+    } catch (e) { console.log(`== ig: ✘ ${e.message}`); }
+    try {
+      let n = 0; const pt = await tokenPagina();
+      for (const v of await todas(`${PAGE_ID}/videos`, { fields: "id", limit: "50" }, pt, 200))
+        for (const c of await todas(`${v.id}/comments`, { fields: "id,message,created_time,like_count,from{id},comments.limit(50){message,created_time,like_count,from{id}}", limit: "50", filter: "toplevel" }, pt)) {
+          const hilo = { autor: c.from?.id, texto: c.message || "", respuestas: (c.comments?.data || []).map((r) => ({ nuestra: r.from?.id === PAGE_ID, autor: r.from?.id, texto: r.message || "", fecha: r.created_time, likes: r.like_count || 0 })) };
+          n += fila("fb", v, { f: c.created_time, l: c.like_count || 0, mia: c.from?.id === PAGE_ID }, hilo);
+        }
+      console.log(`== fb: ${n} hilos`);
+    } catch (e) { console.log(`== fb: ✘ ${e.message}`); }
     return;
   }
   if (MODO === "responder") {

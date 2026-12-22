@@ -12,6 +12,8 @@
  * Desde el 22-dic las filas de TikTok traen lo que decide si un video pega: `seg2` y `seg3` (% de la gente que sigue en los segundos 2 y
  * 3), `nuevos` (% de quienes lo vieron que nunca habían visto la cuenta), `parati` (% que llegó por el feed Para ti), `co` (% de
  * Colombia) y `quitado` (TikTok o alguien lo quitó). Lo que Zernio da por publicado y nunca quedó público sale como  ALERTA {...}.
+ *   textos  (22-dic) lo mismo que semana, pero cada fila de TikTok, YouTube e Instagram trae `texto` (la descripción completa que se
+ *           publicó) y en TikTok `busqueda` (% que llegó por el buscador): para saber qué descripciones y hashtags rinden.
  * Nunca imprime claves ni nombres de usuario. Sin dependencias: Node 20.
  */
 import { readFile, readdir } from "node:fs/promises";
@@ -163,9 +165,11 @@ function filaZernio(red, p, ahora) {
     ...(red === "tiktok" ? {
       seg2: pct(a.retentionCurve?.["2"]), seg3: pct(a.retentionCurve?.["3"]), nuevos: pct(a.audienceTypes?.newViewer), parati: pct(a.impressionSources?.forYou),
       co: pct(a.audienceCountries?.CO), perfil: a.profileViews ?? null,
+      busqueda: pct(a.impressionSources?.search),
       ...(["unavailable", "not_found", "removed"].includes(p.platforms?.[0]?.syncStatus) || p.platforms?.[0]?.errorCode === "post_not_found" ? { quitado: true } : {}),
     } : {}),
     ...(id ? datosGuion(id) : { guion: "", texto: String(p.content || "").slice(0, 80) }),
+    ...(MODO === "textos" ? { texto: String(p.content || ""), foto: p.mediaType ? /image|photo|carousel/i.test(p.mediaType) : null } : {}),
   };
 }
 
@@ -210,9 +214,10 @@ async function filasMeta(desde, ahora) {
         red: "ig", publicado: bogota(r.ig.en), franja_publicacion: fp, origen, horas: Math.round(((ahora - new Date(r.ig.en)) / 3600e3) * 10) / 10,
         vistas: m.views, alcance: m.reach, likes: m.likes, comentarios: m.comments, compartidos: m.shares, guardados: m.saved, seguidores: null,
         promedio_s: m.ig_reels_avg_watch_time != null ? Math.round(m.ig_reels_avg_watch_time / 100) / 10 : null, url: r.ig.permalink || "", ...base,
+        ...(MODO === "textos" ? { texto: (await meta(r.ig.id, { fields: "caption" }).catch(() => ({}))).caption || "" } : {}),
       });
     }
-    if (r.fb?.ok && r.fb.en && new Date(r.fb.en) >= desde) {
+    if (MODO !== "textos" && r.fb?.ok && r.fb.en && new Date(r.fb.en) >= desde) {
       const m = await metricasMeta(`${r.fb.id}/video_insights`, ["blue_reels_play_count", "post_impressions_unique", "post_video_avg_time_watched"], pt, { period: "lifetime" });
       filas.push({
         red: "fb", publicado: bogota(r.fb.en), franja_publicacion: fp, origen, horas: Math.round(((ahora - new Date(r.fb.en)) / 3600e3) * 10) / 10,
@@ -268,7 +273,7 @@ async function main() {
     console.log(`== hits (${UMBRAL}+ vistas en menos de ${HORAS} h): ${n}`);
     return;
   }
-  if (MODO === "semana") {
+  if (MODO === "semana" || MODO === "textos") {
     const desde = new Date(ahora.getTime() - DIAS * 24 * 3600e3);
     for (const red of Object.keys(CUENTAS)) {
       try { for (const p of await postsZernio(red, desde)) console.log(`VIDEO ${JSON.stringify(filaZernio(red, p, ahora))}`); }

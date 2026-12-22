@@ -22,6 +22,9 @@
  *              Ocultar en TikTok: lo sigue viendo su autor, nadie más. YouTube no deja ocultar por la API: se salta.
  *   megusta    le da like a los comentarios de TikTok que todavía no lo tienen (YouTube no deja dar like a comentarios por
  *              la API), menos los que tienen enlaces, spam o insultos. Máximo MAX_LIKES (20) por corrida, uno cada 15-30 s.
+ *   auditar    (22-dic) para medir qué respuestas traen a la gente de vuelta: una línea HILO {...} por comentario de los últimos
+ *              AUDITAR_DIAS (30) días, con lo que contestamos y si la persona volvió a escribir. `p` es un número que solo sirve dentro
+ *              de esa corrida para saber si es la misma persona (nunca su usuario).
  * Sin dependencias: Node 20.
  */
 import { readFile, readdir, writeFile, mkdir } from "node:fs/promises";
@@ -225,6 +228,36 @@ async function main() {
           for (const k of ["texto", "original", "nuestra", "video"]) if (c[k]) c[k] = sinUsuarios(c[k]);
           console.log(`COMENTARIO ${JSON.stringify(c)}`);
         }
+      } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
+    }
+    return;
+  }
+  if (MODO === "auditar") {
+    const guionDe = await indiceGuiones();
+    const desde = new Date(Date.now() - Number(process.env.AUDITAR_DIAS || 30) * 864e5).toISOString();
+    const personas = new Map();
+    const numero = (f) => { const k = String(f?.id || f?.username || f?.name || ""); if (!k) return 0; if (!personas.has(k)) personas.set(k, personas.size + 1); return personas.get(k); };
+    const txt = (t) => sinUsuarios(t || "").replace(/\s+/g, " ").slice(0, 220);
+    for (const [red, cuenta] of Object.entries(CUENTAS)) {
+      try {
+        let n = 0;
+        for (const p of await postsConComentarios(cuenta)) {
+          if (String(p.createdTime || "") && String(p.createdTime) < new Date(Date.now() - 60 * 864e5).toISOString()) continue;
+          const guion = guionDe(p.content);
+          for (const c of await comentariosDe(p, cuenta)) {
+            if (String(c.createdTime || "") < desde) continue;
+            const reps = (c.replyCount || 0) ? await respuestas(p.id, cuenta, c) : c.replies || [];
+            const porHora = (a, b) => String(a.createdTime).localeCompare(String(b.createdTime));
+            const nuestras = reps.filter((r) => r.from?.isOwner).sort(porHora);
+            const n1 = nuestras[0];
+            const vuelta = n1 ? reps.filter((r) => !r.from?.isOwner && String(r.createdTime) > String(n1.createdTime) && (!c.from?.id || !r.from?.id || r.from.id === c.from.id)).sort(porHora) : [];
+            console.log(`HILO ${JSON.stringify({ red, post: p.id, guion, p: numero(c.from), mia: !!c.from?.isOwner, fijado: !!c.isPinned, t: txt(c.message), f: c.createdTime, l: c.likeCount || 0,
+              n: n1 ? txt(n1.message) : "", fn: n1?.createdTime || "", ln: n1?.likeCount || 0, nn: nuestras.length, n2: nuestras[1] ? txt(nuestras[1].message) : "",
+              v: vuelta.length, vt: vuelta[0] ? txt(vuelta[0].message) : "", otros: reps.filter((r) => !r.from?.isOwner).length })}`);
+            n++;
+          }
+        }
+        console.log(`== ${red}: ${n} hilos`);
       } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
     }
     return;

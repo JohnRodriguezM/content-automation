@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "hits | semana"
+        description: "hits | semana | textos (semana + la descripción publicada de cada video)"
         required: false
         default: hits
       umbral:
@@ -19,7 +19,7 @@ on:
         required: false
         default: "36"
       dias:
-        description: "Días hacia atrás (modo semana)"
+        description: "Días hacia atrás (modos semana y textos)"
         required: false
         default: "14"
 
