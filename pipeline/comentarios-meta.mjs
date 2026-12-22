@@ -71,14 +71,19 @@ async function api(method, ruta, params = {}, token = TOKEN) {
   if (method === "GET") { for (const [k, v] of body) url.searchParams.set(k, v); res = await fetch(url); }
   else res = await fetch(url, { method, body });
   llamadas++;
-  try { const u = JSON.parse(res.headers.get("x-app-usage") || "null"); if (u) cupo = u; } catch {}
+  // Meta solo manda estos encabezados cuando el uso ya cuenta para el límite: sin ellos, hay cupo de sobra.
+  for (const h of ["x-app-usage", "x-page-usage", "x-business-use-case-usage"]) try {
+    const u = JSON.parse(res.headers.get(h) || "null");
+    if (u) for (const x of h.startsWith("x-b") ? Object.values(u).flat() : [u]) cupo[x.type || h.slice(2, -6)] = Math.max(x.call_count || 0, x.total_cputime || 0, x.total_time || 0);
+  } catch {}
   const j = await res.json().catch(() => ({}));
   if (!res.ok || j.error) throw new Error(`${method} ${ruta.split("?")[0]}: ${j.error?.message || res.status}`);
   return j;
 }
 // El cupo por hora de la app de Meta es uno solo y lo comparten el publicador, las métricas y los comentarios: hay que saber cuánto queda.
-let llamadas = 0, cupo = null;
-const verCupo = () => console.log(`== llamadas a Meta: ${llamadas}${cupo ? ` (cupo de la app: ${cupo.call_count ?? "?"} % de llamadas, ${cupo.total_cputime ?? "?"} % de CPU, ${cupo.total_time ?? "?"} % de tiempo)` : ""}`);
+let llamadas = 0;
+const cupo = {};
+const verCupo = () => console.log(`== llamadas a Meta: ${llamadas}${Object.keys(cupo).length ? ` (cupo por hora gastado: ${Object.entries(cupo).map(([k, v]) => `${k} ${v} %`).join(", ")})` : ""}`);
 const RESP_IG = "replies.limit(50){id,text,timestamp,username,like_count}", RESP_FB = "comments.limit(50){id,message,created_time,like_count,from{id}}";
 /**
  * Las publicaciones más nuevas de una red, cada una con sus comentarios y las respuestas ya adentro (`comentarios`). Hasta el 22-dic era una
