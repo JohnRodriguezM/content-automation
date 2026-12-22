@@ -807,7 +807,7 @@ export const Subtitulos: React.FC<{ palabras: Palabra[]; destacar: Set<string>; 
     <div style={{ position: "absolute", left: 50, right: 50, top, display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: tam * 0.2, transform: `scale(${pop})` }}>
       {g.map((p, k) => {
         const activa = t >= p.inicio - 0.03 && (k === g.length - 1 || t < g[k + 1].inicio - 0.03);
-        const texto = p.texto.replace(/[.,;:]$/, "");
+        const texto = /^\p{Lu}\.[,;:]?$/u.test(p.texto) ? p.texto.slice(0, 2) : p.texto.replace(/[.,;:]$/, ""); // "S. A." conserva sus puntos
         const cifra = CIFRA.test(norm(p.texto)) || /\d/.test(p.texto);
         const clave = destacar.has(norm(p.texto));
         return (
