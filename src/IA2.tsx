@@ -16,7 +16,7 @@ import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { Bloque, Bola, Estudio, Robot, Sombra, type Gesto, type RobotProps, type V3 } from "./Robot";
-import { BotonSeguir, CaraPartida, Fondo, PANEL, Pegatina, Sfx, Subtitulos, ajusta, limpio, useResorte, type Color } from "./Impacto";
+import { BotonSeguir, CaraPartida, Entero, Fondo, PANEL, Pegatina, Sfx, Subtitulos, ajusta, limpio, useResorte, type Color } from "./Impacto";
 import { norm } from "./Video";
 import { volumenMusica } from "./Efectos";
 import { GANANCIA } from "./plantillas";
@@ -601,7 +601,7 @@ const CierreIA: React.FC<{ g: Guion; dur: number; usuario: string | null; efecto
     <AbsoluteFill>
       <Fondo c={VIOLETA} seed={`fin${g.id}`} rayos />
       <div style={{ position: "absolute", left: 60, right: 60, top: 226, height: 470, display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <div style={{ fontFamily: GRANDE, fontSize: ajusta(pregunta, 920, 460, 150, 0.48, 1.14), lineHeight: 1.12, color: "#fff", textTransform: "uppercase", textAlign: "center", textShadow: "0 9px 0 rgba(20,18,31,0.6)", transform: `scale(${0.7 + 0.3 * e}) rotate(-1.4deg)` }}>{pregunta}</div>
+        <div style={{ fontFamily: GRANDE, fontSize: ajusta(pregunta, 920, 460, 150, 0.48, 1.14), lineHeight: 1.12, color: "#fff", textTransform: "uppercase", textAlign: "center", textShadow: "0 9px 0 rgba(20,18,31,0.6)", transform: `scale(${0.7 + 0.3 * e}) rotate(-1.4deg)` }}><Entero t={pregunta} /></div>
       </div>
       <Piso y={1080} />
       <Escenario cam={{ pos: [0, 1.6, 4.7], mira: [0, 1.22, 0] }} dur={dur} top={650} alto={600} vaiven={0.5}>

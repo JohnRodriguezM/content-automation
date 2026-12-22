@@ -79,8 +79,13 @@ export const ajusta = (texto: string, ancho: number, alto: number, max: number, 
   return 40;
 };
 
+/** "GPT-Ada" o "Coca-Cola" no se parten en el guion: cada palabra va entera en su línea (ajusta() ya las mide así). */
+export const Entero: React.FC<{ t: string }> = ({ t }) => (
+  <>{t.split(/(\s+)/).map((w, i) => (/\S-\S/.test(w) ? <span key={i} style={{ whiteSpace: "nowrap" }}>{w}</span> : <React.Fragment key={i}>{w}</React.Fragment>))}</>
+);
+
 const Partes: React.FC<{ texto: string; marcado: (t: string, i: number) => React.ReactNode }> = ({ texto, marcado }) => (
-  <>{texto.split(/(\[\[[^\]]+\]\])/).filter(Boolean).map((t, i) => (t.startsWith("[[") ? marcado(t.slice(2, -2), i) : <React.Fragment key={i}>{t}</React.Fragment>))}</>
+  <>{texto.split(/(\[\[[^\]]+\]\])/).filter(Boolean).map((t, i) => (t.startsWith("[[") ? marcado(t.slice(2, -2), i) : <Entero key={i} t={t} />))}</>
 );
 
 /* ───────────────────────────── Piezas básicas ───────────────────────────── */
@@ -540,7 +545,7 @@ const Arranque: React.FC<{ g: Guion; dur: number; caja?: number }> = ({ g, dur, 
       <div style={{ position: "absolute", left: 66, right: 66, bottom: partida ? 78 : 440, transform: `scale(${golpe})`, transformOrigin: "0% 100%" }}>
         <div style={{ fontFamily: GRANDE, fontSize: tam, lineHeight: 1.17, color: "#fff", textTransform: "uppercase", textShadow: "0 8px 30px rgba(0,0,0,0.6)" }}>
           <Partes texto={texto} marcado={(t, i) => (
-            <span key={i} style={{ color: "#101014", textShadow: "none", backgroundImage: "linear-gradient(to bottom, transparent 0 12%, #FFD21F 12% 97%, transparent 97%)", padding: "0 18px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>{t}</span>
+            <span key={i} style={{ color: "#101014", textShadow: "none", backgroundImage: "linear-gradient(to bottom, transparent 0 12%, #FFD21F 12% 97%, transparent 97%)", padding: "0 18px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}><Entero t={t} /></span>
           )} />
         </div>
         {dato && <div style={{ marginTop: partida ? 22 : 34 }}><Pegatina fondo="#E5372B" tinta="#fff" tam={partida ? 52 : 64} rot={-2} desde={6} quieta={f === 0}>{dato}</Pegatina></div>}
@@ -687,7 +692,7 @@ const Cierre: React.FC<{ g: Guion; dur: number; img?: Imagen; usuario: string | 
     </div>
   ) : (
     <div style={{ position: "absolute", left: 60, right: 60, top: 350, height: 760, display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <div style={{ fontFamily: GRANDE, fontSize: ajusta(voz, 900, 720, 190, 0.48, 1.12), lineHeight: 1.1, color: "#fff", textTransform: "uppercase", textAlign: "center", textShadow: "0 10px 0 rgba(10,10,14,0.7)", transform: `scale(${0.7 + 0.3 * e0}) rotate(-1.5deg)` }}>{voz}</div>
+      <div style={{ fontFamily: GRANDE, fontSize: ajusta(voz, 900, 720, 190, 0.48, 1.12), lineHeight: 1.1, color: "#fff", textTransform: "uppercase", textAlign: "center", textShadow: "0 10px 0 rgba(10,10,14,0.7)", transform: `scale(${0.7 + 0.3 * e0}) rotate(-1.5deg)` }}><Entero t={voz} /></div>
     </div>
   );
   return (

@@ -10,6 +10,7 @@ import "@fontsource/inter/800.css";
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { Fondo, Pegatina, ajusta, limpio, type Color } from "./Impacto";
+import { leerNumero } from "./Documental";
 import { escenasCarrusel, laminasDe } from "./carrusel-laminas";
 import type { Escena, Guion, Imagen, Motion } from "./schema";
 
@@ -57,17 +58,25 @@ const Pieza: React.FC<{ m: Motion; c: Color; img?: Imagen }> = ({ m, c, img }) =
         </div>
       );
     }
-    case "contraste":
+    case "contraste": {
+      // Si son dos cifras, cada barra mide lo que vale (7 contra 16,9 se ve de una)
+      const na = leerNumero(m.antes.valor), nb = leerNumero(m.despues.valor);
+      const compara = na && nb && !na.anio && !nb.anio && na.n >= 0 && nb.n >= 0;
+      const max = compara ? Math.max(na.n, nb.n) || 1 : 1;
       return (
         <div style={{ display: "flex", flexDirection: "column", gap: 34 }}>
-          {[m.antes, m.despues].map((d, i) => (
-            <div key={i}>
-              <div style={{ fontFamily: "Oswald, sans-serif", fontWeight: 700, fontSize: 42, color: c.tinta, textTransform: "uppercase", marginBottom: 10 }}>{d.texto}</div>
-              <div style={{ background: i ? c.acento : c.tinta, color: i ? c.sobre : c.fondo, fontFamily: GRANDE, textTransform: "uppercase", fontSize: ajusta(d.valor, 820, 170, 170, 0.5, 1.1), lineHeight: 1.1, padding: "8px 34px 20px", boxShadow: "12px 14px 0 rgba(10,10,14,0.3)" }}>{d.valor}</div>
-            </div>
-          ))}
+          {[m.antes, m.despues].map((d, i) => {
+            const frac = compara ? Math.max(0.44, (i ? nb! : na!).n / max) : 1;
+            return (
+              <div key={i}>
+                <div style={{ fontFamily: "Oswald, sans-serif", fontWeight: 700, fontSize: 42, color: c.tinta, textTransform: "uppercase", marginBottom: 10 }}>{d.texto}</div>
+                <div style={{ width: `${frac * 100}%`, height: 206, display: "flex", alignItems: "center", background: i ? c.acento : c.tinta, color: i ? c.sobre : c.fondo, fontFamily: GRANDE, textTransform: "uppercase", whiteSpace: "nowrap", fontSize: ajusta(d.valor.replace(/\s/g, ""), 960 * frac - 80, 180, 170, 0.5, 1.05), lineHeight: 1.1, padding: "0 34px 10px", boxShadow: "12px 14px 0 rgba(10,10,14,0.3)" }}>{d.valor}</div>
+              </div>
+            );
+          })}
         </div>
       );
+    }
     case "barras3d": {
       const max = Math.max(...m.items.map((x) => x.valor), 1);
       return (
@@ -93,12 +102,17 @@ const Pieza: React.FC<{ m: Motion; c: Color; img?: Imagen }> = ({ m, c, img }) =
           ))}
         </div>
       );
-    case "titulo":
+    case "titulo": {
+      const conFoto = Boolean(fotoDe(img));
       return (
-        <div style={{ fontFamily: GRANDE, fontSize: ajusta(m.texto, 900, 520, 190, 0.5, 1.16), lineHeight: 1.16, color: c.tinta, textTransform: "uppercase", textAlign: "center" }}>
-          {m.texto.split(/(\[\[[^\]]+\]\])/).filter(Boolean).map((t, i) => (t.startsWith("[[") ? <span key={i} style={{ display: "inline-block", lineHeight: 1.06, background: c.acento, color: c.sobre, padding: "0 20px 14px", margin: "4px 0" }}>{t.slice(2, -2)}</span> : <React.Fragment key={i}>{t}</React.Fragment>))}
+        <div>
+          {conFoto && <div style={{ display: "flex", justifyContent: "center", marginBottom: 40 }}><Foto img={img} w={800} h={390} rot={-2} /></div>}
+          <div style={{ fontFamily: GRANDE, fontSize: ajusta(m.texto, 900, conFoto ? 250 : 520, conFoto ? 150 : 190, 0.5, 1.16), lineHeight: 1.16, color: c.tinta, textTransform: "uppercase", textAlign: "center" }}>
+            {m.texto.split(/(\[\[[^\]]+\]\])/).filter(Boolean).map((t, i) => (t.startsWith("[[") ? <span key={i} style={{ display: "inline-block", lineHeight: 1.06, background: c.acento, color: c.sobre, padding: "0 20px 14px", margin: "4px 0" }}>{t.slice(2, -2)}</span> : <React.Fragment key={i}>{t}</React.Fragment>))}
+          </div>
         </div>
       );
+    }
     case "cita":
       return (
         <div style={{ background: "#fff", padding: "40px 48px 50px", boxShadow: "16px 18px 0 rgba(10,10,14,0.5)", transform: "rotate(-1.2deg)" }}>
@@ -177,7 +191,7 @@ export const LaminaImpacto: React.FC<{ g: Guion; lamina: number; usuario: string
   const antes = idxR < 0 || i < idxR;
   const tam = frase.length <= 60 ? 60 : frase.length <= 100 ? 52 : 45;
   return (
-    <Marco g={g} c={c} clase={antes ? `Pista ${i + 1}` : "Y ojo"} claseColor={c} lamina={lamina} total={total} credito={e.imagenes[0]?.credito} sigue={i === idxR - 1 ? "La respuesta" : "Sigue"}>
+    <Marco g={g} c={c} clase={antes ? `Pista ${i + 1}` : "Y ojo"} claseColor={c} lamina={lamina} total={total} credito={!m || m.tipo === "dato" || m.tipo === "titulo" ? e.imagenes[0]?.credito : undefined} sigue={i === idxR - 1 ? "La respuesta" : "Sigue"}>
       <div style={{ position: "absolute", left: 60, right: 60, top: 200, height: 700, display: "flex", flexDirection: "column", justifyContent: "center" }}>
         {m ? <Pieza m={m} c={c} img={e.imagenes[0]} /> : <div style={{ display: "flex", justifyContent: "center" }}><Foto img={img} w={880} h={620} rot={i % 2 ? 1.8 : -1.8} /></div>}
       </div>
