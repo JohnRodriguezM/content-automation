@@ -320,7 +320,7 @@ async function main() {
       e.imagenes.filter((im) => !im.archivo).forEach((im) => sinImagen.push(`${i + 1}: "${im.busqueda}"`));
       e.imagenes = buenas;
     });
-    const editorialSinFoto = (e: Guion["escenas"][number]) => (guion.plantilla === "editorial" && Boolean(e.editorial)) || (guion.plantilla === "pro" && Boolean(e.pro?.clips?.length || e.pro?.capa)) || (guion.plantilla === "ia" && Boolean(e.ia));
+    const editorialSinFoto = (e: Guion["escenas"][number]) => (guion.plantilla === "editorial" && Boolean(e.editorial)) || (guion.plantilla === "pro" && Boolean(e.pro?.clips?.length || e.pro?.capa)) || (guion.plantilla === "ia" && Boolean(e.ia)) || (esImpacto(guion) && Boolean(e.motion?.length));
     guion.escenas.forEach((e, i) => {
       if (e.imagenes.length || editorialSinFoto(e)) return;
       const vecina = [...guion.escenas.slice(0, i)].reverse().find((x) => x.imagenes.length) ?? guion.escenas.slice(i + 1).find((x) => x.imagenes.length);

@@ -7,6 +7,11 @@
  * llamado a comentar, "enlace en el perfil" (los enlaces del texto no se pueden tocar) y máximo 5 hashtags,
  * que es el límite de Instagram desde diciembre de 2025.
  *
+ * Desde el 22-dic, los de John son cortos y no cuentan la respuesta: antes el texto traía la historia completa (1.000 a 1.700
+ * caracteres) y hasta el hashtag decía quién era el dueño. Ahora: gancho con la marca → 1 a 3 frases que dan ganas de ver →
+ * la pregunta → una sola invitación (TikTok: seguir; Instagram: mandárselo a alguien, que es la señal que más pesa para
+ * llegar a gente nueva) → fuentes con el nombre del medio. El campo `copy` del guion manda; si no viene, se arma solo.
+ *
  * Sirve también para guiones viejos: quita del caption la pregunta final y el "Síguenos…" que antes se pegaban adentro.
  *
  * Uso: npx tsx pipeline/captions.ts guiones/<id>.json [...]   → imprime los dos textos
@@ -94,7 +99,10 @@ function partes(g: Guion) {
   }
   if (g.dia && !tags.some((t) => t.toLowerCase() === SERIE_DIA.toLowerCase())) tags.splice(Math.min(1, tags.length), 0, SERIE_DIA);
   if (m.relleno && tags.length < 5 && !tags.some((t) => t.toLowerCase() === m.relleno.toLowerCase())) tags.push(m.relleno);
-  return { pregunta, titulo, gancho, parrafos, fuentes, tags: tags.slice(0, 5) };
+  // Los de John: primero se quitan los hashtags que dicen la respuesta y después se cortan a 5
+  const pegado = (t: string) => norm(t).replace(/ /g, "");
+  const utiles = esJohn(g) ? tags.filter((t) => !secretos(g).some((x) => pegado(t).includes(pegado(x)))) : tags;
+  return { pregunta, titulo, gancho, parrafos, fuentes, tags: utiles.slice(0, 5) };
 }
 
 /** De dónde salen las fotos que no son propias (desde el 15-dic también Pixabay). */
@@ -110,40 +118,109 @@ const fotosPropias = (g: Guion) => g.escenas.every((e) => e.imagenes.every((i) =
 function corto(t: string, max: number) {
   if (t.length <= max) return t;
   const cut = t.slice(0, max);
-  const i = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(".)"));
+  const i = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(".)"), cut.lastIndexOf("? "));
   return i > max * 0.4 ? cut.slice(0, i + 1) : cut.slice(0, cut.lastIndexOf(" ")) + "…";
+}
+
+const esJohn = (g: Guion) => (g.narrador ?? "john").toLowerCase() === "john";
+/** Nombres de la respuesta: no salen en el texto ni en los hashtags (el video es el que la cuenta). */
+const secretos = (g: Guion) => (g.dia ? [] : g.respuesta ?? []).map(norm).filter((x) => x.length > 2);
+const revela = (g: Guion, t: string) => { const n = ` ${norm(t)} `; return secretos(g).some((x) => n.includes(` ${x} `)); };
+
+/** Frases de un texto, sin los paréntesis de fuentes y sin partir abreviaturas ("EE. UU.", "S. A."). */
+const frases = (t: string) =>
+  t.replace(/\s*\([^()]*\)/g, "").replace(/\b(EE|S|A|UU|Sr|Dr|No|Av|may|ene|feb|mar|abr|jun|jul|ago|sep|oct|nov|dic)\.(?=\s*[A-Z0-9])/g, "$1\u2024")
+    .split(/(?<=[.!?…])\s+(?=[A-ZÁÉÍÓÚÑ¿¡«“"0-9])/).map((x) => x.replace(/\u2024/g, ".").trim()).filter(Boolean);
+
+/** Cuerpo corto: las primeras frases del caption que no revelan la respuesta. */
+function cuerpoCorto(g: Guion, parrafos: string[], max: number) {
+  if (g.copy?.cuerpo) return g.copy.cuerpo.trim();
+  const out: string[] = [];
+  for (const f of parrafos.flatMap(frases)) {
+    if (revela(g, f)) continue;
+    if (f.length < 14 || (g.dia && /^d[ií]a \d+/i.test(f))) continue;
+    if (out.join(" ").length + f.length > max) { if (!out.length) out.push(corto(f, max)); break; }
+    out.push(f);
+    if (out.length === 3) break;
+  }
+  return out.join(" ");
+}
+
+/** Primera línea: lo que se ve antes del "más". La frase que la gente busca y el gancho, sin repetir la pregunta. */
+function primeraLinea(g: Guion, titulo: string, gancho: string) {
+  if (g.copy?.gancho) return g.copy.gancho.trim();
+  const fs = frases(gancho).filter((f) => !(g.dia && /^d[ií]a \d+\.?$/i.test(f)));
+  if (titulo && fs.length > 1 && /^¿(sabes|adivinas?|cu[aá]l|qui[eé]n|de qui[eé]n)/i.test(fs[fs.length - 1])) fs.pop();
+  return [titulo, fs.join(" ")].filter(Boolean).join(" ");
+}
+
+/** "Fuentes: La República (2 y 3 may. 2025), Xataka (5 may. 2025)" → "Fuentes: La República y Xataka." */
+function fuentesCortas(fuentes: string) {
+  const xs = [...new Set(fuentes.replace(/^fuentes?:\s*/i, "").replace(/\s*\([^()]*\)/g, "").replace(/\.\s*$/, "").split(/[,;]\s*/).map((x) => x.trim()).filter(Boolean))].slice(0, 5);
+  return xs.length ? `Fuentes: ${xs.join(", ").replace(/, ([^,]*)$/, " y $1")}.` : "";
 }
 
 export function captionTikTok(g: Guion) {
   const p = partes(g);
-  const cabeza = [p.titulo, p.gancho].filter(Boolean).join(" ");
+  if (!esJohn(g)) {
+    const cabeza = [p.titulo, p.gancho].filter(Boolean).join(" ");
+    return [
+      lineaDia(g),
+      cabeza,
+      p.parrafos.join("\n\n"),
+      `${p.pregunta} 👇`,
+      llamadoMarca(g, "tiktok"),
+      [p.fuentes, [marcaDe(g).lema, "Sígueme para la próxima."].filter(Boolean).join(" "), hayCanal(g) ? INVITACION_CANAL : ""].filter(Boolean).join("\n"),
+      p.tags.join(" "),
+    ].filter(Boolean).join("\n\n");
+  }
+  const ia = g.plantilla === "ia";
   return [
     lineaDia(g),
-    cabeza,
-    p.parrafos.join("\n\n"),
-    `${p.pregunta} 👇`,
+    primeraLinea(g, p.titulo, p.gancho),
+    cuerpoCorto(g, p.parrafos, ia ? 420 : 300),
+    preguntaFinal(g, p.titulo, p.pregunta),
     llamadoMarca(g, "tiktok"),
-    [p.fuentes, [marcaDe(g).lema, "Sígueme para la próxima."].filter(Boolean).join(" "), hayCanal(g) ? INVITACION_CANAL : ""].filter(Boolean).join("\n"),
+    ia ? "➕ Sígueme: te explico la IA como ingeniero, sin humo." : hayCanal(g) ? "➕ Sígueme y entra al canal de WhatsApp (enlace en el perfil): un dueño nuevo cada día." : `➕ Sígueme: ${LEMA.toLowerCase()}`,
+    [fuentesCortas(p.fuentes), ia ? "Las imágenes son una recreación en 3D." : ""].filter(Boolean).join(" "),
     p.tags.join(" "),
   ].filter(Boolean).join("\n\n");
 }
 
+/** La pregunta que cierra el texto. Si es la misma de la primera línea, no se repite. */
+const preguntaFinal = (g: Guion, titulo: string, pregunta: string) => (titulo && norm(titulo) === norm(pregunta) ? "¿Tú lo sabías? Cuéntame 👇" : `${pregunta} 👇`);
+
 export function captionInstagram(g: Guion) {
   const p = partes(g);
   const m = marcaDe(g);
-  const cuerpo = corto(p.parrafos[0] ?? "", 480);
+  if (!esJohn(g)) {
+    const cuerpo = corto(p.parrafos[0] ?? "", 480);
+    return [
+      lineaDia(g),
+      p.gancho || p.titulo,
+      [p.titulo && p.gancho ? p.titulo : "", cuerpo].filter(Boolean).join(" "),
+      g.dia ? `${p.pregunta} 👇` : `${p.pregunta} Te leo en los comentarios 👇`,
+      llamadoMarca(g, "instagram"),
+      [
+        m.buscador ? "🔎 Busca el dueño de cualquier marca: enlace en el perfil." : "",
+        hayCanal(g) ? INVITACION_CANAL : "",
+        m.lema,
+      ].filter(Boolean).join("\n"),
+      [p.fuentes, fotosPropias(g) ? `Fotos: ${m.fotografo}.` : `Fotos: ${bancos(g)} (créditos en el video).`].filter(Boolean).join("\n"),
+      p.tags.join(" "),
+    ].filter(Boolean).join("\n\n");
+  }
+  const ia = g.plantilla === "ia";
+  const envio = g.copy?.envio?.trim() || (ia ? "a quien usa ChatGPT todos los días" : "a quien no te lo va a creer");
   return [
     lineaDia(g),
-    p.gancho || p.titulo,
-    [p.titulo && p.gancho ? p.titulo : "", cuerpo].filter(Boolean).join(" "),
-    g.dia ? `${p.pregunta} 👇` : `${p.pregunta} Te leo en los comentarios 👇`,
+    primeraLinea(g, p.titulo, p.gancho),
+    cuerpoCorto(g, p.parrafos, ia ? 420 : 300),
+    preguntaFinal(g, p.titulo, p.pregunta),
     llamadoMarca(g, "instagram"),
-    [
-      m.buscador ? "🔎 Busca el dueño de cualquier marca: enlace en el perfil." : "",
-      hayCanal(g) ? INVITACION_CANAL : "",
-      m.lema,
-    ].filter(Boolean).join("\n"),
-    [p.fuentes, g.plantilla === "ia" ? "Animación: recreación en 3D." : fotosPropias(g) ? `Fotos: ${m.fotografo}.` : `Fotos: ${bancos(g)} (créditos en el video).`].filter(Boolean).join("\n"),
+    g.dia ? "" : `📤 Mándaselo ${envio}.`,
+    m.buscador ? `🔎 Busca el dueño de cualquier marca${hayCanal(g) ? " y entra al canal de WhatsApp" : ""}: enlace en el perfil.` : "",
+    [fuentesCortas(p.fuentes), ia ? "Las imágenes son una recreación en 3D." : fotosPropias(g) ? `Fotos: ${m.fotografo}.` : `Fotos: ${bancos(g)} (créditos en el video).`].filter(Boolean).join(" "),
     p.tags.join(" "),
   ].filter(Boolean).join("\n\n");
 }

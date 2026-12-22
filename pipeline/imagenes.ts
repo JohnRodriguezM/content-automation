@@ -67,22 +67,52 @@ const hash = (s: string) => {
 const elegir = <T,>(xs: T[], semilla: string): T | null => (xs.length ? xs[hash(semilla) % Math.min(xs.length, 4)] : null);
 
 /**
- * Commons. Si la búsqueda no trae nada, se intenta una vez más con intitle:"…": el 15-dic, títulos exactos que existen
- * ("Interior de una Tienda D1 en Ábrego") no salieron con la búsqueda normal y sí con otra palabra.
+ * Una consulta a la API de Commons, completa. Dos fallas silenciosas que llenaban los videos de fotos equivocadas (22-dic):
+ *   - "cirrussearch-too-busy-error" llega con código 200: la mitad de las búsquedas fallaba y se tomaba como "no hay foto".
+ *     Ahora se espera y se reintenta.
+ *   - imageinfo llega por partes (los metadatos pesan): sin seguir su `continue`, casi todos los resultados llegaban sin datos.
  */
-async function buscarCommons(q: string, usadas: Set<string>, esLogo = false, exacta = false): Promise<Candidato | null> {
-  const u = new URL("https://commons.wikimedia.org/w/api.php");
-  Object.entries({
-    action: "query", format: "json", generator: "search", gsrnamespace: "6",
-    gsrsearch: esLogo ? q : exacta ? `intitle:"${q.replace(/"/g, "")}" filetype:bitmap` : `${q} filetype:bitmap`, gsrlimit: "15",
-    prop: "imageinfo", iiprop: "url|extmetadata|mime|size", // Anchos estándar de Wikimedia (960, 1280…): ya están en caché. Un ancho no estándar como 1600 obliga a generar la
-    // miniatura en el momento, y a los bots les responden 429 con mucha más frecuencia.
-    iiurlwidth: esLogo ? "960" : "1280",
-  }).forEach(([k, v]) => u.searchParams.set(k, v));
-  const r = await pedir(u);
-  if (!r.ok) throw new Error(`Commons ${r.status}`);
-  const pages = Object.values((await r.json()).query?.pages ?? {}) as any[];
-  pages.sort((a, b) => a.index - b.index);
+async function consultarCommons(params: Record<string, string>): Promise<any[]> {
+  const juntas = new Map<string, any>();
+  let sigue: Record<string, string> = {};
+  let ocupado = 0;
+  for (let vuelta = 0; vuelta < 8; vuelta++) {
+    const u = new URL("https://commons.wikimedia.org/w/api.php");
+    Object.entries({
+      action: "query", format: "json", prop: "imageinfo", iiprop: "url|extmetadata|mime|size", iiextmetadatafilter: "LicenseShortName|Artist",
+      ...params, ...sigue,
+    }).forEach(([k, v]) => u.searchParams.set(k, v));
+    const r = await pedir(u);
+    if (!r.ok) throw new Error(`Commons ${r.status}`);
+    const j = await r.json();
+    if (j.error) {
+      if (!/busy|ratelimit|maxlag|readonly|timeout/i.test(`${j.error.code} ${j.error.info}`) || ++ocupado > 7) throw new Error(`Commons: ${j.error.code}`);
+      await esperar(Math.min(15_000, 1500 * 1.7 ** ocupado) + Math.random() * 1200);
+      vuelta--;
+      continue;
+    }
+    for (const p of Object.values(j.query?.pages ?? {}) as any[]) juntas.set(p.title, { ...juntas.get(p.title), ...p });
+    if (!j.continue) break;
+    sigue = j.continue;
+  }
+  return [...juntas.values()].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
+}
+
+/**
+ * Commons. Primero, si la búsqueda es el título de un archivo, se pide ese archivo directo (sin pasar por el buscador). Si no,
+ * se busca; y si no trae nada, una vez más con intitle:"…".
+ */
+async function buscarCommons(q: string, usadas: Set<string>, esLogo = false, paso: "titulo" | "busqueda" | "intitle" = "titulo"): Promise<Candidato | null> {
+  // Anchos estándar de Wikimedia (960, 1280…): ya están en caché. Un ancho no estándar como 1600 obliga a generar la
+  // miniatura en el momento, y a los bots les responden 429 con mucha más frecuencia.
+  const iiurlwidth = esLogo ? "960" : "1280";
+  const base = q.replace(/^File:/i, "").trim();
+  const conExt = /\.(jpe?g|png|svg|tiff?|webp)$/i.test(base);
+  const limpia = base.replace(/[#<>[\]{}|]/g, " ").trim();
+  const params: Record<string, string> = paso === "titulo"
+    ? { titles: (conExt ? [limpia] : ["jpg", "JPG", "jpeg", "png", "JPEG", "PNG"].map((x) => `${limpia}.${x}`)).map((t) => `File:${t}`).join("|"), redirects: "1", iiurlwidth }
+    : { generator: "search", gsrnamespace: "6", gsrlimit: "15", iiurlwidth, gsrsearch: esLogo ? q : paso === "intitle" ? `intitle:"${base.replace(/"/g, "").replace(/\.(jpe?g|png|tiff?|webp)$/i, "")}" filetype:bitmap` : `${q} filetype:bitmap` };
+  const pages = paso === "titulo" && (limpia.length < 6 || limpia.length > 200) ? [] : await consultarCommons(params);
   for (const p of pages) {
     const ii = p.imageinfo?.[0];
     if (VETADOS.test(p.title ?? "")) continue;
@@ -102,9 +132,10 @@ async function buscarCommons(q: string, usadas: Set<string>, esLogo = false, exa
       alto: ii.thumbheight ?? ii.height,
     };
   }
-  if (!esLogo && !exacta) {
+  if (paso === "titulo") return buscarCommons(q, usadas, esLogo, "busqueda");
+  if (paso === "busqueda" && !esLogo) {
     await esperar(900);
-    return buscarCommons(q, usadas, esLogo, true);
+    return buscarCommons(q, usadas, esLogo, "intitle");
   }
   return null;
 }
@@ -195,7 +226,7 @@ async function pedirPixabay(ruta: "" | "videos/", q: string, extra: Record<strin
   const key = process.env.PIXABAY_API_KEY;
   if (!key) return null;
   const u = new URL(`https://pixabay.com/api/${ruta}`);
-  Object.entries({ key, q: q.slice(0, 100), safesearch: "true", per_page: "30", ...extra }).forEach(([k, v]) => u.searchParams.set(k, v));
+  Object.entries({ key, ...(q ? { q: q.slice(0, 100) } : {}), safesearch: "true", per_page: "30", ...extra }).forEach(([k, v]) => u.searchParams.set(k, v));
   const r = await pedir(u, {}, 3);
   if (!r.ok) throw new Error(`Pixabay ${r.status}`);
   return r.json();
@@ -229,6 +260,14 @@ const relevantes = <T,>(xs: T[], q: string, tags: (x: T) => string): T[] => {
 
 /** Foto de Pixabay: primero vertical (pantalla completa); si no hay, cualquiera (la horizontal se recorre con paneo). */
 async function buscarPixabay(q: string, usadas: Set<string>, semilla: string): Promise<Candidato | null> {
+  // "chicharrón de paquete #4756831": esa foto exacta, escogida viéndola con el buscador visual (pipeline/fotos.ts)
+  const id = q.match(/#(\d{4,})\s*$/)?.[1];
+  if (id) {
+    const h = (await pedirPixabay("", "", { id }))?.hits?.[0];
+    if (!h) return null;
+    const k = Math.min(1, 1280 / Math.max(h.imageWidth, h.imageHeight));
+    return { url: h.largeImageURL, credito: `Foto: ${h.user} / Pixabay`, licencia: "Pixabay Content License", pagina: h.pageURL, ancho: Math.round(h.imageWidth * k), alto: Math.round(h.imageHeight * k) };
+  }
   for (const orientation of ["vertical", "all"]) {
     const datos = await pedirPixabay("", q, { image_type: "photo", orientation, min_width: "960" });
     const buenas = relevantes(

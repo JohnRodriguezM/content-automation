@@ -141,6 +141,19 @@ async function comentarios(post, cuenta) {
   }
   return out;
 }
+/**
+ * Lo mismo, pero un video que falla no tumba a los demás. El 21-dic se borró a mano un video de TikTok y su 400 cortaba la
+ * lectura de toda la red: desde las 4:19 p. m. casi ninguna corrida contestó comentarios de TikTok.
+ */
+let fallos = 0;
+async function comentariosDe(p, cuenta) {
+  try { const c = await comentarios(p.id, cuenta); fallos = 0; return c; }
+  catch (e) {
+    if (/: (401|403|429)\b/.test(e.message) || ++fallos >= 5) throw e; // esto sí es de toda la cuenta
+    console.log(`· video ${p.id}: sus comentarios no se pudieron leer (${e.message.split(": ").slice(-1)[0]}); sigo con los demás`);
+    return [];
+  }
+}
 const respondido = (c) => (c.replies || []).some((r) => r.from?.isOwner);
 
 /** Todas las respuestas de un comentario (la lista trae hasta 3; si hay más, se piden). */
@@ -174,7 +187,7 @@ async function main() {
         const lista = [];
         for (const p of await postsConComentarios(cuenta)) {
           const guion = guionDe(p.content);
-          for (const c of await comentarios(p.id, cuenta)) {
+          for (const c of await comentariosDe(p, cuenta)) {
             if (c.isHidden) continue;
             if (c.from?.isOwner) {
               // Respuestas a nuestro propio comentario (la pregunta fijada): cada una se contesta una vez.
@@ -303,7 +316,7 @@ async function main() {
     let n = 0, fallas = 0;
     const cuenta = CUENTAS.tiktok;
     for (const p of await postsConComentarios(cuenta)) {
-      for (const c of await comentarios(p.id, cuenta)) {
+      for (const c of await comentariosDe(p, cuenta)) {
         if (n >= MAX_LIKES || fallas >= 5) break;
         if (c.from?.isOwner || c.isLiked || c.isHidden || NO_LIKE.test(c.message || "")) continue;
         try { await z("POST", `/inbox/comments/${p.id}/${c.id}/like`, { accountId: cuenta }); n++; console.log(`♥ tiktok ${c.id}`); }

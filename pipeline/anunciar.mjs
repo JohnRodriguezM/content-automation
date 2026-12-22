@@ -5,7 +5,9 @@
  * Lo lanza la tarea "Responder comentarios · John" cada 30 minutos (workflow anunciar.yml).
  *
  * Además (John, 15-dic), en cada video de TikTok publicado en las últimas HORAS_PREGUNTA (48) horas deja un comentario de la
- * cuenta con la pregunta del video (pregunta_principal del guion) y lo fija, para que la conversación arranque ahí. Si el
+ * cuenta y lo fija, para que la conversación arranque ahí: el campo `fijado` del guion (un dato que no cabía en el video o la
+ * opinión de John, con una pregunta) o, si no viene, la pregunta del video. Desde el 22-dic también en los carruseles, que son lo
+ * que más gente nueva ve, y ya no se fija "¿Quién es el dueño de X?" en un video que acaba de contestarla. Si el
  * video ya tiene un comentario fijado (por ejemplo, el anuncio de una parte 2 o uno que fijó John), no lo toca.
  *
  * Idempotente: antes de comentar mira si la cuenta ya dejó en ese video un comentario con "parte 2" (o "parte 3"), o la pregunta.
@@ -175,19 +177,26 @@ async function comentar({ red, post }, texto) {
   return (await meta("POST", `${post}/comments`, { message: texto }, await tokenPagina())).id;
 }
 
+/** Lo que se fija: `fijado` del guion; si no, la pregunta del video, salvo que el video ya la conteste. */
+const textoFijado = (g) => {
+  if (limpio(g?.fijado)) return limpio(g.fijado).slice(0, 150);
+  const pregunta = limpio(g?.pregunta_principal);
+  if (!pregunta) return "";
+  if (!g.dia && /^¿(qui[eé]n(es)?|de qui[eé]n(es)?|de d[oó]nde)\s+(es|son)\b/i.test(pregunta)) return "¿Qué marca investigo después? La más pedida va primero 👇";
+  return `${pregunta} 👇`.slice(0, 150);
+};
+
 /** Pregunta del video fijada en TikTok (John, 15-dic). */
 async function preguntasTikTok() {
   const desde = new Date(Date.now() - HORAS_PREGUNTA * 3600e3).toISOString();
   let n = 0;
   const recientes = Object.entries(estTT.posts?.tiktok || {})
-    .filter(([id, p]) => !id.startsWith("carrusel:") && p?.estado === "published" && p.url && String(p.en || "") >= desde)
+    .filter(([, p]) => p?.estado === "published" && p.url && String(p.en || "") >= desde)
     .sort((a, b) => String(b[1].en).localeCompare(String(a[1].en))); // del más nuevo al más viejo
   for (const [id, p] of recientes) {
     if (n >= MAX_PREGUNTAS) { console.log(`· tope de ${MAX_PREGUNTAS} preguntas por corrida: el resto en la próxima`); break; }
-    const g = guiones.get(id);
-    const pregunta = limpio(g?.pregunta_principal);
-    if (!pregunta) continue;
-    const texto = `${pregunta} 👇`.slice(0, 150);
+    const texto = textoFijado(guiones.get(id.replace(/^carrusel:/, "")));
+    if (!texto) continue;
     const post = videoId(p.url);
     if (!post) continue;
     try {

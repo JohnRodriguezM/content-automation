@@ -6,7 +6,8 @@
  *
  * Cada búsqueda (separadas por ";" o salto de línea) va a Wikimedia Commons, o a Pixabay con el prefijo "pixabay:". Deja una
  * hoja numerada por búsqueda en out/fotos/<NN>-<búsqueda>.jpg y en el log el título exacto de cada una: ese título, tal
- * cual, es el que va en `busqueda` (con "fuente": "commons"). Solo licencias libres y de 900 px o más, como imagenes.ts.
+ * cual, es el que va en `busqueda` (con "fuente": "commons"). En Pixabay, el número: `busqueda` "chicharrón de paquete #4756831" con
+ * "fuente": "pixabay" trae esa foto exacta. Solo licencias libres y de 900 px o más, como imagenes.ts.
  */
 import { execFileSync } from "node:child_process";
 import { mkdir, rm, writeFile } from "node:fs/promises";
@@ -26,7 +27,7 @@ type Foto = { titulo: string; mini: string; datos: string };
 async function pedir(u: URL | string): Promise<Response> {
   for (let i = 0; ; i++) {
     const r = await fetch(u, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30_000) });
-    if ((r.status === 429 || r.status >= 500) && i < 4) { await esperar(2500 * 2 ** i); continue; }
+    if ((r.status === 429 || r.status >= 500) && i < 6) { await esperar(Math.min(20_000, 2500 * 2 ** i)); continue; }
     return r;
   }
 }
@@ -35,6 +36,7 @@ async function commons(q: string): Promise<Foto[]> {
   // La API entrega imageinfo por partes cuando se piden los metadatos: hay que seguir su `continue` o casi todo llega vacío
   const todas = new Map<number, any>();
   let sigue: Record<string, string> = {};
+  let ocupado = 0;
   for (let i = 0; i < 6; i++) {
     const u = new URL("https://commons.wikimedia.org/w/api.php");
     Object.entries({ action: "query", format: "json", generator: "search", gsrnamespace: "6", gsrsearch: `${q} filetype:bitmap`, gsrlimit: "30", prop: "imageinfo", iiprop: "url|extmetadata|mime|size", iiextmetadatafilter: "LicenseShortName|DateTimeOriginal", iiurlwidth: "330", ...sigue })
@@ -42,7 +44,13 @@ async function commons(q: string): Promise<Foto[]> {
     const r = await pedir(u);
     if (!r.ok) throw new Error(`Commons ${r.status}`);
     const j = await r.json();
-    if (j.error) throw new Error(`Commons: ${j.error.code} ${String(j.error.info).slice(0, 120)}`);
+    // "Search is currently too busy" llega con código 200 en casi la mitad de las consultas: se espera y se reintenta
+    if (j.error) {
+      if (!/busy|ratelimit|maxlag|timeout/i.test(`${j.error.code} ${j.error.info}`) || ++ocupado > 9) throw new Error(`Commons: ${j.error.code} ${String(j.error.info).slice(0, 120)}`);
+      await esperar(Math.min(15_000, 1500 * 1.6 ** ocupado) + Math.random() * 1000);
+      i--;
+      continue;
+    }
     for (const p of Object.values(j.query?.pages ?? {}) as any[]) todas.set(p.pageid, { ...todas.get(p.pageid), ...p });
     if (!j.continue) break;
     sigue = j.continue;
@@ -66,7 +74,7 @@ async function pixabay(q: string): Promise<Foto[]> {
   Object.entries({ key, q: q.slice(0, 100), safesearch: "true", per_page: "30", image_type: "photo", min_width: "960" }).forEach(([k, v]) => u.searchParams.set(k, v));
   const r = await pedir(u);
   if (!r.ok) throw new Error(`Pixabay ${r.status}`);
-  return ((await r.json()).hits ?? []).map((h: any) => ({ titulo: `${h.tags} (${h.id})`, mini: h.webformatURL, datos: `${h.imageWidth}x${h.imageHeight}` }));
+  return ((await r.json()).hits ?? []).map((h: any) => ({ titulo: `${String(h.tags).split(",").slice(0, 5).join(",")} #${h.id}`, mini: h.webformatURL, datos: `${h.imageWidth}x${h.imageHeight}` }));
 }
 
 async function hoja(n: number, q: string) {

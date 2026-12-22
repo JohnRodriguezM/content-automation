@@ -244,11 +244,20 @@ export const guionSchema = z.object({
   formato: z.enum(["explicado"]).optional(),
   escenas: z.array(escenaSchema).min(5).max(28), // John (videos de más de 1 min): 12-16 escenas; "explicado": hasta 28
   caption: z.string().max(1800), // + crédito + hashtags debe quedar bajo 2.200 (Instagram)
+  // Comentario que la cuenta fija en TikTok (anunciar.mjs): un dato que no cabía en el video o la opinión de John, y una pregunta
+  fijado: z.string().max(145).optional(),
+  // Texto para publicar, escrito a mano (22-dic): sin la respuesta, que está en el video. Sin `copy`, captions.ts lo arma
+  // con el caption quitando las frases que la revelan.
+  //   gancho: lo único que se ve antes del "más" (con el nombre de la marca) · cuerpo: 1-3 frases que dan ganas de ver
+  //   envio: a quién mandárselo ("al que mercó hoy en el D1"): Instagram reparte por envíos
+  copy: z.object({ gancho: z.string().max(125).optional(), cuerpo: z.string().max(360).optional(), envio: z.string().max(90).optional() }).optional(),
   hashtags: z.array(z.string().regex(/^#\S+$/)).min(3).max(10),
   fuentes: z.array(z.object({ afirmacion: z.string(), url: z.string().url() })),
 }).superRefine((g, ctx) => {
   g.escenas.forEach((e, i) => {
-    if (!e.imagenes.length && !(g.plantilla === "editorial" && e.editorial) && !(g.plantilla === "pro" && (e.pro?.clips?.length || e.pro?.capa)) && !(g.plantilla === "ia" && e.ia))
+    if (!e.imagenes.length && !(g.plantilla === "editorial" && e.editorial) && !(g.plantilla === "pro" && (e.pro?.clips?.length || e.pro?.capa)) && !(g.plantilla === "ia" && e.ia) &&
+      // Impacto (marcas de John desde el 22-dic): mejor un gráfico a pantalla completa que una foto que no tiene que ver
+      !(g.narrador === "john" && !g.plantilla && !g.marca && g.id >= "2026-12-22" && e.motion?.length && e.bloque !== "gancho"))
       ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["escenas", i, "imagenes"], message: "cada escena necesita al menos 1 imagen" });
   });
 });
