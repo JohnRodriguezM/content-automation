@@ -49,7 +49,7 @@ const MUNDO = mundo as unknown as { objects: { countries: never } };
 const PAISES = feature(MUNDO as never, MUNDO.objects.countries) as unknown as FeatureCollection;
 
 /** Número dentro de un texto ("US$6.400M", "87 %", "0,90") para contarlo desde cero. */
-const leerNumero = (v: string) => {
+export const leerNumero = (v: string) => {
   const m = v.match(/-?\d[\d.,]*/);
   if (!m) return null;
   const crudo = m[0];
@@ -255,7 +255,7 @@ const borde = (seed: string) => {
   return `polygon(${[...arriba, ...abajo].join(",")})`;
 };
 
-const Recorte: React.FC<{ v: PiezaRecorte; dur: number; seed: string }> = ({ v, dur, seed }) => {
+export const Recorte: React.FC<{ v: PiezaRecorte; dur: number; seed: string }> = ({ v, dur, seed }) => {
   const f = useCurrentFrame();
   const e = salida(f / 10);
   const rot = interpolate(e, [0, 1], [-7, -1.6]);

@@ -45,7 +45,7 @@ async function video(p: Props, i: number, n: number) {
   console.log(`tramo ${i + 1}/${n}: cuadros ${a}-${b} de ${total} (${((b - a + 1) / composition.fps).toFixed(1)} s)`);
   const inicio = Date.now();
   await renderMedia({
-    composition, serveUrl, codec: "h264-ts", crf: p.comp === "Documental" || p.comp === "Tablero" ? 24 : 20,
+    composition, serveUrl, codec: "h264-ts", crf: p.comp === "Documental" || p.comp === "Tablero" ? 24 : p.comp === "IA" ? 21 : 20,
     frameRange: [a, b], outputLocation: path.join(TRAMOS, `${nombre(i)}.ts`),
     separateAudioTo: path.join(TRAMOS, `${nombre(i)}.aac`), forSeamlessAacConcatenation: true, compositionStart: 0,
     audioCodec: "aac", audioBitrate: "192k",

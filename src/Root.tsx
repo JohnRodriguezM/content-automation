@@ -8,6 +8,9 @@ import { DocumentalVideo } from "./Documental";
 import { EditorialVideo } from "./Editorial";
 import { ProVideo } from "./Pro";
 import { conApertura } from "./Apertura";
+import { ImpactoVideo } from "./Impacto";
+import { COLA_IMPACTO } from "./plantillas";
+import { IAVideo } from "./IA2";
 import { Portada } from "./Portada";
 import { Carrusel, type CarruselProps } from "./Carrusel";
 import { Demo, DURACION_DEMO, FPS_DEMO, type DemoProps } from "./Demo";
@@ -43,6 +46,24 @@ const Root: React.FC = () => {
       <Composition id="Tablero" component={TableroVideo} {...comun} />
       {/* Documental premium: mapas, recortes de prensa, cifras y fotos de archivo con sonido */}
       <Composition id="Documental" component={DocumentalConApertura} {...comun} />
+      {/* Impacto (22-dic): videos de marcas de John; el cuadro 0 es la portada, pistas y respuesta, sin tarjeta final */}
+      <Composition
+        id="Impacto"
+        component={ImpactoVideo}
+        {...comun}
+        calculateMetadata={({ props }: { props: VideoProps }) => ({
+          durationInFrames: Math.round((props.apertura?.duracion ?? 0) * FPS) + Math.ceil((props.timing.duracion + COLA_IMPACTO) * FPS) + Math.round((props.cierre?.duracion ?? 0) * FPS),
+        })}
+      />
+      {/* IA v2 (22-dic): videos de IA de John con el elenco de robots (src/Robot.tsx) */}
+      <Composition
+        id="IA"
+        component={IAVideo}
+        {...comun}
+        calculateMetadata={({ props }: { props: VideoProps }) => ({
+          durationInFrames: Math.round((props.apertura?.duracion ?? 0) * FPS) + Math.ceil((props.timing.duracion + COLA_IMPACTO) * FPS) + Math.round((props.cierre?.duracion ?? 0) * FPS),
+        })}
+      />
       {/* Editorial: fondo blanco y diseño de revista, para clientes (plantilla "editorial" en el guion) */}
       <Composition id="Editorial" component={EditorialVideo} {...comun} />
       {/* Pro: video real o 3D a pantalla completa con datos, precio, versus y cierre (plantilla "pro", clientes) */}

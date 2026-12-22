@@ -26,6 +26,7 @@ import { rename } from "node:fs/promises";
 import { bundle } from "@remotion/bundler";
 import { renderMedia, renderStill, selectComposition } from "@remotion/renderer";
 import { COLA_TARJETA, guionSchema, type Guion, type Timing, type VideoProps } from "../src/schema";
+import { COLA_IMPACTO, esImpacto, esIA2, musicaDe, musicaIA } from "../src/plantillas";
 import { resolverImagenes } from "./imagenes";
 import { captionInstagram, captionTikTok } from "./captions";
 import { estimarTiming, sinEtiquetas, textoNarracion, timingDesdeAlineacion, timingSinVoz, type Alineacion } from "../src/timing";
@@ -175,7 +176,7 @@ function acelerar(audio: string | null, timing: Timing): { audio: string | null;
   };
 }
 
-async function render(props: VideoProps, salida: string, id: "Video" | "Motion" | "Mixto" | "Tablero" | "Documental" | "Editorial" | "Pro") {
+async function render(props: VideoProps, salida: string, id: "Video" | "Motion" | "Mixto" | "Tablero" | "Documental" | "Editorial" | "Pro" | "Impacto" | "IA") {
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: PUBLIC });
   const browserExecutable = process.env.REMOTION_BROWSER || null;
   // WebGL por software (SwiftShader vía ANGLE) para las piezas 3D de src/Tres.tsx: funciona sin GPU en el runner
@@ -184,7 +185,7 @@ async function render(props: VideoProps, salida: string, id: "Video" | "Motion" 
   const chromiumOptions = {};
   const composition = await selectComposition({ serveUrl, id, inputProps: props, browserExecutable, chromiumOptions });
   await renderMedia({
-    composition, serveUrl, codec: "h264", crf: id === "Tablero" || id === "Documental" ? 24 : 20, outputLocation: salida, inputProps: props,
+    composition, serveUrl, codec: "h264", crf: id === "Tablero" || id === "Documental" ? 24 : id === "Impacto" || id === "IA" ? 21 : 20, outputLocation: salida, inputProps: props,
     browserExecutable, chromiumOptions, audioBitrate: "192k",
     onProgress: ({ progress }) => process.stdout.write(`\rRender ${Math.round(progress * 100)}%`),
   });
@@ -213,6 +214,15 @@ function normalizarVolumen(video: string) {
 async function portada(guion: Guion, salida: string) {
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: PUBLIC });
   const browserExecutable = process.env.REMOTION_BROWSER || null;
+  // Plantillas nuevas de John (22-dic): la portada es el cuadro 0 del propio video, sin cara, así el perfil, el primer cuadro y
+  // la portada de TikTok dicen lo mismo
+  if (esImpacto(guion) || esIA2(guion)) {
+    const props: VideoProps = { guion, timing: { ...estimarTiming(guion), palabras: [] }, audio: null, musica: null, usuario: null, apertura: null, cierre: null };
+    const comp = await selectComposition({ serveUrl, id: esIA2(guion) ? "IA" : "Impacto", inputProps: props, browserExecutable });
+    await renderStill({ composition: comp, serveUrl, frame: 8, output: salida, inputProps: props, browserExecutable, imageFormat: "jpeg", jpegQuality: 92 });
+    console.log(`✓ portada: ${salida}`);
+    return;
+  }
   // Plantilla editorial: la portada es un cuadro del propio video (la primera escena ya armada), no la del canal
   const editorial = guion.plantilla === "editorial";
   // Plantilla pro: la portada es el primer segundo del video (fondo real + la capa de la primera escena)
@@ -343,7 +353,10 @@ async function main() {
   // El estilo documental trae su propia música de tensión y efectos (public/sonidos/, ver pipeline/sonidos.ts)
   const doc = estilo === "documental";
   const musicaDoc = doc && (await existe(path.join(PUBLIC, "sonidos", "musica-tension.mp3"))) ? "sonidos/musica-tension.mp3" : null;
-  const musica = musicaDoc ?? ((await existe(path.join(PUBLIC, "musica.mp3"))) ? "musica.mp3" : null);
+  // Diseño nuevo de John (22-dic): cada video con su música (rivalidades con energía, las demás rotan)
+  const impacto = doc && esImpacto(guion), ia2 = doc && esIA2(guion);
+  const propia = impacto ? musicaDe(guion) : ia2 ? musicaIA(guion) : null;
+  const musica = (propia && (await existe(path.join(PUBLIC, propia))) ? propia : null) ?? musicaDoc ?? ((await existe(path.join(PUBLIC, "musica.mp3"))) ? "musica.mp3" : null);
   const efectos = doc && (await existe(path.join(PUBLIC, "sonidos", "whoosh.mp3")));
   if (doc) console.log(`  música: ${musica ?? "ninguna"} · efectos: ${efectos ? "sí" : "no"}`);
   // Tarjeta final de "sígueme" (solo estilo documental): foto en public/marca/<narrador>.jpg + su @
@@ -352,14 +365,14 @@ async function main() {
   // Video para un cliente (`marca`): su tarjeta final, no la del narrador
   const usuario = doc ? (guion.marca ? guion.marca.contacto ?? guion.marca.cierre ?? "marca" : PERFILES[guion.narrador ?? ""] ?? null) : null;
   const perfil = !guion.marca && usuario && (await existe(path.join(PUBLIC, fotoPerfil))) ? fotoPerfil : null;
-  if (doc) console.log(`  tarjeta final: ${process.env.VIDEO_CLIENTE === "1" ? "la de la marca" : usuario ? usuario + (guion.narrador === "john" ? " con el sello 3D (public/marca/sello-john.mp4)" : perfil ? " con foto" : " sin foto (botón Seguir animado)") : "no"}`);
-  const total = timing.duracion + (usuario ? COLA_TARJETA : 0.6); // mismo cálculo que src/Root.tsx
+  if (doc) console.log(`  tarjeta final: ${process.env.VIDEO_CLIENTE === "1" ? "la de la marca" : usuario ? usuario + (impacto || ia2 ? " en el cierre del video (sin sello aparte)" : guion.narrador === "john" ? " con el sello 3D (public/marca/sello-john.mp4)" : perfil ? " con foto" : " sin foto (botón Seguir animado)") : "no"}`);
+  const total = timing.duracion + (impacto || ia2 ? COLA_IMPACTO : usuario ? COLA_TARJETA : 0.6); // mismo cálculo que src/Root.tsx
   if (!explicado && total > 90) console.log(`  ⚠ dura ${total.toFixed(1)} s con la tarjeta final: pasa de 1:30`);
   if (explicado && total > 176) console.log(`  ⚠ dura ${total.toFixed(1)} s con la tarjeta final: con la apertura puede pasar de 3:00 (deja de ser Reel/Short)`);
   const tandaLarga = !explicado && guion.narrador === "john" && guion.id >= "2026-11-30" && guion.escenas.length >= 12;
   if (tandaLarga && total < 61) console.log(`  ⚠ dura ${total.toFixed(1)} s: la tanda larga de John pasa de 1:00 (alarga el guion)`);
   if (!tandaLarga && !explicado && guion.narrador === "john" && guion.id >= "2026-12-02" && total > 55) console.log(`  ⚠ dura ${total.toFixed(1)} s: desde el 2-dic John publica de 35 a 50 s (recorta el guion)`);
-  const comp = guion.plantilla === "pro" ? "Pro" as const : guion.plantilla === "editorial" ? "Editorial" as const : ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
+  const comp = impacto ? "Impacto" as const : ia2 ? "IA" as const : guion.plantilla === "pro" ? "Pro" as const : guion.plantilla === "editorial" ? "Editorial" as const : ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
   // E3: clip real de John al inicio, si el guion lo pide y pipeline/caras.mjs (paso anterior del workflow) dejó uno listo.
   // Video del Día (E9, John 16-dic): siempre con cara, al inicio y al final (después de la tarjeta), si hay clips.
   let apertura: VideoProps["apertura"] = null;
@@ -372,7 +385,7 @@ async function main() {
       const elegida = JSON.parse(await readFile(path.join(PUBLIC, "caras", "elegida.json"), "utf8"));
       if (elegida.id === guion.id && elegida.src && (await existe(path.join(PUBLIC, elegida.src)))) {
         apertura = { src: elegida.src, duracion: elegida.duracion, texto: elegida.texto };
-        await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: Math.round(elegida.duracion * 1000), numero: elegida.numero, archivo: elegida.archivo }) + "\n");
+        await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: Math.round(elegida.duracion * 1000), ...(impacto || ia2 ? { portadaMs: 400 } : {}), numero: elegida.numero, archivo: elegida.archivo }) + "\n");
         console.log(`  apertura con cara: #${elegida.numero} "${elegida.texto}" (${elegida.duracion.toFixed(1)} s)`);
       }
       const c = elegida.id === guion.id ? elegida.cierre : null;
@@ -383,6 +396,8 @@ async function main() {
     } catch {}
     if (!apertura) console.log(`  ⚠ ${guion.dia ? "video del Día" : "el guion pide cara"} pero no hay clip de apertura listo: sale sin apertura`);
   }
+  // Diseño nuevo: el cuadro 0 ya es la portada (con cara o sin ella). El publicador usa este milisegundo en TikTok.
+  if ((impacto || ia2) && !apertura) await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: 0, portadaMs: 400 }) + "\n");
   // Videos largos (formato "explicado", hasta 3:00): el render de un solo job no alcanza (3D por software, ~45 s de
   // render por segundo de video). Con RENDER_EXTERNO=1 se guardan las props y producir-largo.yml lo renderiza por tramos
   // en paralelo (pipeline/tramo.ts) y los une.
@@ -406,7 +421,14 @@ async function main() {
 
   // Estrategia por red (11-dic): versión de YouTube con otro gancho (voz y título en pantalla) para su público, que es
   // sobre todo de fuera de Colombia. Mismo video desde la segunda escena; YouTube sube esta, las demás redes la normal.
-  if (comp === "Documental" && guion.youtube?.gancho && !guion.marca && !flag("sin-voz") && !flag("sin-youtube")) {
+  // Solo si ese video va a YouTube (desde el 20-dic: 12:30 y 19:30): la voz y el segundo render de los demás no los veía nadie.
+  const vaAYouTube = await (async () => {
+    try {
+      const x = (JSON.parse(await readFile(path.join(RAIZ, "temas/historial.json"), "utf8")) as { id: string; franja?: string }[]).find((v) => v.id === guion.id);
+      return !x?.franja || guion.narrador !== "john" || guion.id < "2026-12-20" || ["12:30", "19:30"].includes(x.franja);
+    } catch { return true; }
+  })();
+  if ((comp === "Documental" || comp === "Impacto") && vaAYouTube && guion.youtube?.gancho && !guion.marca && !flag("sin-voz") && !flag("sin-youtube")) {
     console.log("→ versión de YouTube (otro gancho)");
     const gy: Guion = JSON.parse(JSON.stringify(guion));
     gy.id = `${guion.id}-yt`; // caché de voz aparte
