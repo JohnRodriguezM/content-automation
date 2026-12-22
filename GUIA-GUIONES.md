@@ -73,7 +73,7 @@ John (21-dic): "quiero que nuestras animaciones, videos, respuestas a comentario
 3. **Mejor sin foto que con una que no tiene que ver.** Una escena con `motion` puede ir con `"imagenes": []`: el gráfico sale a pantalla completa. El gancho sí lleva fotos.
 4. **`portada.dato` es la intriga, no una ficha:** lo que hace que alguien se quede ("Le ganó a Red Bull", "Uno tiene un pedazo del otro", "Alerta en Estados Unidos"). Máximo 5 palabras. `portada.texto` lleva la marca entre [[ ]].
 5. **Un `motion` por escena, casi siempre**, y que se lea en un segundo: `dato` con `valor` de máximo 7 caracteres, `titulo` de 2 a 5 palabras. El `titulo` no repite la frase que se oye: la remata.
-6. **`respuesta`** es exactamente lo que se quiere ver en letras gigantes y tiene que estar igual en la narración ("PepsiCo", "Santo Domingo", "Uber tiene un pedazo de DiDi").
+6. **`respuesta`** es exactamente lo que se quiere ver en letras gigantes y tiene que estar igual en la narración ("PepsiCo", "Santo Domingo", "Uber tiene un pedazo de DiDi"). **Contesta la pregunta de la portada**, no un dato de al lado: "¿Cuál sigue siendo colombiano?" → "es Olímpica" (no "Char"); "¿Cuál perdió plata?" → "El que pierde: Cencosud".
 7. **`copy` y `fijado`** se escriben a mano (ver "Texto para publicar").
 8. **Nada de licores, cervezas, loterías, apuestas, tabaco ni vapeadores** en el calendario ni en noticias (22-dic): TikTok quitó o dejó sin publicar los tres que salieron en diciembre (Baloto, Gato Negro y el carrusel de Águila). El validador los rechaza.
 

@@ -11,8 +11,8 @@
   "tema": "Jumbo contra Alkosto en 2025 (Supersociedades): Colombiana de Comercio (Alkosto y Ktronix, Grupo Corbeta, familia Mejía, Medellín) facturó $14,5 billones y ganó $403.753 millones; Cencosud Colombia (Jumbo, Metro, Easy), de Chile, facturó $4,4 billones y perdió $138.038 millones",
   "pregunta_principal": "¿Esta Navidad compraste en Jumbo o en Alkosto?",
   "respuesta": [
-    "Mejía",
-    "Cencosud"
+    "El que gana es Alkosto",
+    "El que pierde: Cencosud"
   ],
   "escenas": [
     {
@@ -26,7 +26,7 @@
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "Tienda Jumbo Btá N"
+          "busqueda": "The Super Market 1.JPG"
         },
         {
           "fuente": "commons",
@@ -50,7 +50,7 @@
       "motion": [
         {
           "tipo": "dato",
-          "valor": "$14,5 B",
+          "valor": "$14,5 bill",
           "etiqueta": "ingresos 2025 de uno de los dos",
           "icono": "dinero"
         }
@@ -71,7 +71,7 @@
       "motion": [
         {
           "tipo": "dato",
-          "valor": "$4,4 B",
+          "valor": "$4,4 bill",
           "etiqueta": "ingresos 2025 del otro",
           "icono": "dinero"
         }
@@ -177,12 +177,7 @@
       "destacar": [
         "no garantiza"
       ],
-      "imagenes": [
-        {
-          "fuente": "commons",
-          "busqueda": "Jumbo Lo Castillo, Vitacura, Santiago 20231209.jpg"
-        }
-      ],
+      "imagenes": [],
       "motion": [
         {
           "tipo": "titulo",

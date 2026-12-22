@@ -510,11 +510,15 @@ export const rivales = (g: Guion): [string, string] | null => {
 };
 const esRivalidad = (g: Guion) => (esGuerra(g) ? rivales(g) : null);
 
-/** Foto real de una marca dentro del guion: la primera imagen cuya búsqueda la nombra. */
-const fotoDeMarca = (g: Guion, marca: string): Imagen | undefined => {
+/** Foto real de una marca dentro del guion: la primera imagen cuya búsqueda la nombra. Si ninguna la nombra (hay archivos de
+ *  Commons que se llaman "The Super Market 1"), la del gancho que no es de la otra marca. */
+const fotoDeMarca = (g: Guion, marca: string, otra?: string): Imagen | undefined => {
   const clave = primera(marca);
-  const todas = g.escenas.flatMap((e) => e.imagenes);
-  return todas.find((i) => (i.fuente ?? "commons") === "commons" && norm(i.busqueda).includes(clave) && (i.archivo || i.url)) ?? todas.find((i) => norm(i.busqueda).includes(clave) && (i.archivo || i.url));
+  const lista = g.escenas.flatMap((e) => e.imagenes).filter((i) => i.archivo || i.url);
+  const nombra = (i: Imagen, k: string) => norm(i.busqueda).includes(k);
+  return lista.find((i) => (i.fuente ?? "commons") === "commons" && nombra(i, clave))
+    ?? lista.find((i) => nombra(i, clave))
+    ?? g.escenas[0].imagenes.find((i) => (i.archivo || i.url) && !(otra && nombra(i, primera(otra))));
 };
 /** Foto de la portada: la que pide el guion, si no la primera foto real (Commons) y si no la primera que haya. */
 const fotoPortada = (g: Guion): Imagen | undefined => {
@@ -577,7 +581,7 @@ const ArranqueVersus: React.FC<{ g: Guion; dur: number; r: [string, string] }> =
   const franja = repite ? g.portada?.dato ?? limpio(g.escenas[0].titulo ?? "") : texto;
   const e = salida(f / 8); // en el cuadro 0 ya se ven las dos marcas completas: solo se acomodan
   const lado = (k: 0 | 1) => {
-    const img = fotoDeMarca(g, r[k]);
+    const img = fotoDeMarca(g, r[k], r[1 - k]);
     const c = k ? ROJO : AMARILLO;
     const x = (1 - e) * (k ? 46 : -46);
     return (
@@ -601,7 +605,7 @@ const ArranqueVersus: React.FC<{ g: Guion; dur: number; r: [string, string] }> =
       <div style={nombre(1)}>{r[1]}</div>
       {franja && (
         <div style={{ position: "absolute", left: -20, right: -20, top: 858, height: 190, background: "#fff", transform: "rotate(-5.2deg)", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 14px 0 rgba(10,10,14,0.55)", padding: "0 60px 0 260px" }}>
-          <div style={{ fontFamily: GRANDE, fontSize: ajusta(franja, 720, 165, 96, 0.48, 1.08), lineHeight: 1.06, color: "#101014", textTransform: "uppercase", textAlign: "center" }}>{franja}</div>
+          <div style={{ fontFamily: GRANDE, fontSize: ajusta(franja, 720, 165, 96, 0.48, 1.08), lineHeight: 1.06, color: "#101014", textTransform: "uppercase", textAlign: "center", textWrap: "balance" }}>{franja}</div>
         </div>
       )}
       <div style={{ position: "absolute", left: 46, top: 880, width: 214, height: 214, borderRadius: 120, background: "#101014", border: "14px solid #fff", display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${1.5 - 0.5 * vs}) rotate(${(1 - vs) * -28 - 8}deg)`, boxShadow: "10px 12px 0 rgba(10,10,14,0.5)" }}>
@@ -654,7 +658,7 @@ const Respuesta: React.FC<{ texto: string; etiqueta: string; seed: string; img?:
       <Recuerdo img={img} dur={dur} seed={seed} top={350} />
       <div style={{ position: "absolute", left: 40, right: 40, top: 760, textAlign: "center" }}>
         <div style={{ marginBottom: 20 }}><Pegatina fondo="#101014" tinta="#fff" tam={54} rot={-2} desde={3}>{etiqueta}</Pegatina></div>
-        <div style={{ display: "inline-block", background: "#FFD21F", color: "#101014", fontFamily: GRANDE, fontSize: ajusta(texto, 880, 330, 250, 0.5, 1.1), lineHeight: 1.08, textTransform: "uppercase", padding: "10px 46px 24px", boxShadow: "18px 20px 0 rgba(10,10,14,0.85)", transform: `scale(${0.3 + 0.7 * e}) rotate(${-2 + (1 - e) * 10}deg)` }}>{texto}</div>
+        <div style={{ display: "inline-block", background: "#FFD21F", color: "#101014", fontFamily: GRANDE, fontSize: ajusta(texto, 880, 330, 250, 0.5, 1.1), lineHeight: 1.08, textTransform: "uppercase", textWrap: "balance", padding: "10px 46px 24px", boxShadow: "18px 20px 0 rgba(10,10,14,0.85)", transform: `scale(${0.3 + 0.7 * e}) rotate(${-2 + (1 - e) * 10}deg)` }}>{texto}</div>
       </div>
       <Confeti seed={seed} />
       <AbsoluteFill style={{ background: "#fff", opacity: flash }} />
@@ -706,7 +710,7 @@ const Cierre: React.FC<{ g: Guion; dur: number; img?: Imagen; usuario: string | 
     </div>
   ) : (
     <div style={{ position: "absolute", left: 60, right: 60, top: 350, height: 760, display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <div style={{ fontFamily: GRANDE, fontSize: ajusta(voz, 900, 720, 190, 0.48, 1.12), lineHeight: 1.1, color: "#fff", textTransform: "uppercase", textAlign: "center", textShadow: "0 10px 0 rgba(10,10,14,0.7)", transform: `scale(${0.7 + 0.3 * e0}) rotate(-1.5deg)` }}><Entero t={voz} /></div>
+      <div style={{ fontFamily: GRANDE, fontSize: ajusta(voz, 900, 720, 190, 0.48, 1.12), lineHeight: 1.1, color: "#fff", textTransform: "uppercase", textAlign: "center", textWrap: "balance", textShadow: "0 10px 0 rgba(10,10,14,0.7)", transform: `scale(${0.7 + 0.3 * e0}) rotate(-1.5deg)` }}><Entero t={voz} /></div>
     </div>
   );
   return (
@@ -1005,7 +1009,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         // Ráfaga del gancho: un corte cada ~0,75 s (lo que se decide en los primeros 3 s). Primero lo suyo y después un
         // adelanto de las pistas (nunca de la escena de la respuesta en adelante); cierra con el "?" mientras se hace la pregunta.
         const p = versus ? undefined : fotoPortada(g);
-        const vistas = new Set([p?.busqueda, ...(versus ?? []).map((m) => fotoDeMarca(g, m)?.busqueda)]);
+        const vistas = new Set([p?.busqueda, ...(versus ?? []).map((m, k) => fotoDeMarca(g, m, versus![1 - k])?.busqueda)]);
         const hastaPista = rev[0]?.esc ?? Math.ceil(n / 2);
         const propias = e.imagenes.filter((x) => !vistas.has(x.busqueda));
         const adelanto = g.escenas.slice(1, hastaPista).flatMap((x) => x.imagenes.slice(0, 1)).filter((x) => !vistas.has(x.busqueda) && !propias.some((y) => y.busqueda === x.busqueda));

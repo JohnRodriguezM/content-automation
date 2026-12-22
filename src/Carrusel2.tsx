@@ -159,7 +159,7 @@ export const LaminaImpacto: React.FC<{ g: Guion; lamina: number; usuario: string
     return (
       <Marco g={g} c={AZUL} clase="Tu turno" claseColor={AZUL} lamina={total} total={total} rayos>
         <div style={{ position: "absolute", left: 56, right: 56, top: 250, height: 470, display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <div style={{ fontFamily: GRANDE, fontSize: ajusta(pregunta, 940, 460, 176, 0.5, 1.14), lineHeight: 1.14, color: "#fff", textTransform: "uppercase", textAlign: "center", textShadow: "0 9px 0 rgba(10,10,14,0.6)", transform: "rotate(-1.4deg)" }}>{pregunta}</div>
+          <div style={{ fontFamily: GRANDE, fontSize: ajusta(pregunta, 940, 460, 176, 0.5, 1.14), lineHeight: 1.14, color: "#fff", textTransform: "uppercase", textAlign: "center", textWrap: "balance", textShadow: "0 9px 0 rgba(10,10,14,0.6)", transform: "rotate(-1.4deg)" }}>{pregunta}</div>
         </div>
         <div style={{ position: "absolute", left: 0, right: 0, top: 790, textAlign: "center" }}><Pegatina fondo="#FFD21F" tinta={NEGRO} tam={56} rot={-1.5} quieta>Dímelo en los comentarios</Pegatina></div>
         <div style={{ position: "absolute", left: 56, right: 56, top: 960, textAlign: "center", fontFamily: "Inter, sans-serif", fontWeight: 800, fontSize: 40, lineHeight: 1.35, color: "#fff" }}>Cada día, el dueño de una marca que usas.<br />{usuario && <span style={{ color: "#FFD21F" }}>Sígueme: {usuario}</span>}</div>
@@ -180,7 +180,7 @@ export const LaminaImpacto: React.FC<{ g: Guion; lamina: number; usuario: string
       <Marco g={g} c={ROJO} clase={primera ? "La respuesta" : "Y el otro"} claseColor={ROJO} lamina={lamina} total={total} credito={e.imagenes[0]?.credito} rayos sigue={lamina < total - 1 ? "Sigue" : "Y tú"}>
         <div style={{ position: "absolute", left: 0, right: 0, top: 226, display: "flex", justifyContent: "center" }}><Foto img={img} w={740} h={400} rot={-2} /></div>
         <div style={{ position: "absolute", left: 40, right: 40, top: 668, textAlign: "center" }}>
-          <div style={{ display: "inline-block", background: "#FFD21F", color: NEGRO, fontFamily: GRANDE, fontSize: ajusta(r, 880, 230, 210, 0.5, 1.1), lineHeight: 1.1, textTransform: "uppercase", padding: "8px 42px 22px", boxShadow: "16px 18px 0 rgba(10,10,14,0.85)", transform: "rotate(-2deg)" }}>{r}</div>
+          <div style={{ display: "inline-block", background: "#FFD21F", color: NEGRO, fontFamily: GRANDE, fontSize: ajusta(r, 880, 230, 210, 0.5, 1.1), lineHeight: 1.1, textTransform: "uppercase", textWrap: "balance", padding: "8px 42px 22px", boxShadow: "16px 18px 0 rgba(10,10,14,0.85)", transform: "rotate(-2deg)" }}>{r}</div>
         </div>
         <div style={{ position: "absolute", left: 64, right: 64, top: 960, height: 270, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center" }}><Frase texto={frase} destacar={[]} c={ROJO} tam={frase.length > 90 ? 46 : 54} /></div>
       </Marco>
