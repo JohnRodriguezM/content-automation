@@ -43,7 +43,7 @@ const IG_ID = "17841400545777008";
 const IG_USUARIO = "johnjrodriguez09";
 const TOKEN = process.env.META_TOKEN || "";
 const MODO = process.env.MODO || "leer";
-const MEDIOS = Number(process.env.MEDIOS || 60); // cuántas publicaciones recientes revisar en cada red
+const MEDIOS = Number(process.env.MEDIOS || 150); // cuántas publicaciones recientes revisar en cada red (del 13 al 19-dic salían 13-15 al día: 150 cubre los 14 días que se contestan)
 const MAX_RESPUESTAS = 20; // por corrida: más seguidas parecen un bot
 const MAX_LIKES = 60;
 const MAX_NUESTRAS = 4; // respuestas de la cuenta por hilo (15-dic: 2; 22-dic: 4, ver comentarios-zernio.mjs)
@@ -70,19 +70,45 @@ async function api(method, ruta, params = {}, token = TOKEN) {
   let res;
   if (method === "GET") { for (const [k, v] of body) url.searchParams.set(k, v); res = await fetch(url); }
   else res = await fetch(url, { method, body });
+  llamadas++;
+  try { const u = JSON.parse(res.headers.get("x-app-usage") || "null"); if (u) cupo = u; } catch {}
   const j = await res.json().catch(() => ({}));
   if (!res.ok || j.error) throw new Error(`${method} ${ruta.split("?")[0]}: ${j.error?.message || res.status}`);
   return j;
 }
-async function todas(ruta, params, token, max = 500) {
-  const out = [];
-  let j = await api("GET", ruta, params, token);
-  for (;;) {
-    out.push(...(j.data || []));
-    if (out.length >= max || !j.paging?.next) break;
-    j = await api("GET", j.paging.next, {}, token);
-  }
-  return out;
+// El cupo por hora de la app de Meta es uno solo y lo comparten el publicador, las métricas y los comentarios: hay que saber cuánto queda.
+let llamadas = 0, cupo = null;
+const verCupo = () => console.log(`== llamadas a Meta: ${llamadas}${cupo ? ` (cupo de la app: ${cupo.call_count ?? "?"} % de llamadas, ${cupo.total_cputime ?? "?"} % de CPU, ${cupo.total_time ?? "?"} % de tiempo)` : ""}`);
+const RESP_IG = "replies.limit(50){id,text,timestamp,username,like_count}", RESP_FB = "comments.limit(50){id,message,created_time,like_count,from{id}}";
+/**
+ * Las publicaciones más nuevas de una red, cada una con sus comentarios y las respuestas ya adentro (`comentarios`). Hasta el 22-dic era una
+ * llamada por publicación: 60 videos de Facebook sin un solo comentario, cuatro veces por hora entre leer y dar likes, se comían el cupo por
+ * hora de la app (#4), el mismo del publicador. Así son 15 publicaciones por llamada; si Meta pide menos datos, 5.
+ */
+async function publicaciones(red, campos, max) {
+  const token = red === "ig" ? TOKEN : await tokenPagina();
+  const ruta = red === "ig" ? `${IG_ID}/media` : `${PAGE_ID}/videos`;
+  const cs = red === "ig" ? `comments.limit(50){id,text,timestamp,username,like_count,${RESP_IG}}`
+    : `comments.filter(toplevel).limit(50){id,message,created_time,like_count,comment_count,user_likes,from{id},${RESP_FB}}`;
+  const traer = async (porPagina) => {
+    const out = [];
+    let j = await api("GET", ruta, { fields: `${campos},${cs}`, limit: String(porPagina) }, token);
+    for (;;) {
+      for (const p of j.data || []) {
+        const comentarios = [...(p.comments?.data || [])];
+        for (let sig = p.comments?.paging?.next; sig && comentarios.length < 500;) {
+          const k = await api("GET", sig, {}, token);
+          comentarios.push(...(k.data || []));
+          sig = k.paging?.next;
+        }
+        out.push({ ...p, comments: undefined, comentarios });
+      }
+      if (out.length >= max || !j.paging?.next) return out.slice(0, max);
+      j = await api("GET", j.paging.next, {}, token);
+    }
+  };
+  try { return await traer(15); }
+  catch (e) { if (!/reduce the amount of data|unknown error|timeout/i.test(e.message)) throw e; return traer(5); }
 }
 let _pt = null;
 async function tokenPagina() {
@@ -157,12 +183,9 @@ const nuestrasDe = (hilo) => hilo.respuestas.filter((r) => r.nuestra).sort(porFe
 const porTexto = indiceGuiones();
 async function sinResponderIG(guiones, cx, hilos) {
   const out = [];
-  const medios = await todas(`${IG_ID}/media`, { fields: "id,caption,comments_count", limit: "50" }, TOKEN, MEDIOS);
-  for (const md of medios) {
-    if (!md.comments_count) continue;
+  for (const md of await publicaciones("ig", "id,caption", MEDIOS)) {
     const guion = guiones.get(String(md.id)) || porTexto(md.caption);
-    const cs = await todas(`${md.id}/comments`, { fields: "id,text,timestamp,username,like_count,replies.limit(50){id,text,timestamp,username}", limit: "50" });
-    for (const c of cs) {
+    for (const c of md.comentarios) {
       const hilo = hiloIG(c), propio = c.username === IG_USUARIO;
       const base = { red: "ig", post: String(md.id), id: c.id, guion, video: primera(md.caption), likes: c.like_count || 0 };
       cx.anotar({ post: base.post, guion, persona: c.username, propio, texto: c.text || "", fecha: c.timestamp, likes: c.like_count || 0, nuestras: nuestrasDe(hilo) });
@@ -181,12 +204,9 @@ async function sinResponderIG(guiones, cx, hilos) {
 
 async function sinResponderFB(guiones, cx, hilos) {
   const out = [];
-  const pt = await tokenPagina();
-  const videos = await todas(`${PAGE_ID}/videos`, { fields: "id,description", limit: "50" }, pt, MEDIOS);
-  for (const v of videos) {
+  for (const v of await publicaciones("fb", "id,description", MEDIOS)) {
     const guion = guiones.get(String(v.id)) || porTexto(v.description);
-    const cs = await todas(`${v.id}/comments`, { fields: "id,message,created_time,like_count,from{id},comments.limit(50){id,message,created_time,from{id}}", limit: "50", filter: "toplevel" }, pt);
-    for (const c of cs) {
+    for (const c of v.comentarios) {
       const hilo = hiloFB(c), propio = c.from?.id === PAGE_ID;
       const base = { red: "fb", post: String(v.id), id: c.id, guion, video: primera(v.description), likes: c.like_count || 0 };
       cx.anotar({ post: base.post, guion, persona: c.from?.id, propio, texto: c.message || "", fecha: c.created_time, likes: c.like_count || 0, nuestras: nuestrasDe(hilo) });
@@ -246,9 +266,8 @@ async function main() {
     };
     try {
       let n = 0;
-      for (const md of await todas(`${IG_ID}/media`, { fields: "id,comments_count", limit: "50" }, TOKEN, 200)) {
-        if (!md.comments_count) continue;
-        for (const c of await todas(`${md.id}/comments`, { fields: "id,text,timestamp,username,like_count,replies.limit(50){text,timestamp,username,like_count}", limit: "50" })) {
+      for (const md of await publicaciones("ig", "id", 400)) {
+        for (const c of md.comentarios) {
           const hilo = { autor: c.username, texto: c.text || "", respuestas: (c.replies?.data || []).map((r) => ({ nuestra: r.username === IG_USUARIO, autor: r.username, texto: r.text || "", fecha: r.timestamp, likes: r.like_count || 0 })) };
           n += fila("ig", md, { f: c.timestamp, l: c.like_count || 0, mia: c.username === IG_USUARIO }, hilo);
         }
@@ -256,9 +275,9 @@ async function main() {
       console.log(`== ig: ${n} hilos`);
     } catch (e) { console.log(`== ig: ✘ ${e.message}`); }
     try {
-      let n = 0; const pt = await tokenPagina();
-      for (const v of await todas(`${PAGE_ID}/videos`, { fields: "id", limit: "50" }, pt, 200))
-        for (const c of await todas(`${v.id}/comments`, { fields: "id,message,created_time,like_count,from{id},comments.limit(50){message,created_time,like_count,from{id}}", limit: "50", filter: "toplevel" }, pt)) {
+      let n = 0;
+      for (const v of await publicaciones("fb", "id", 400))
+        for (const c of v.comentarios) {
           const hilo = { autor: c.from?.id, texto: c.message || "", respuestas: (c.comments?.data || []).map((r) => ({ nuestra: r.from?.id === PAGE_ID, autor: r.from?.id, texto: r.message || "", fecha: r.created_time, likes: r.like_count || 0 })) };
           n += fila("fb", v, { f: c.created_time, l: c.like_count || 0, mia: c.from?.id === PAGE_ID }, hilo);
         }
@@ -290,13 +309,10 @@ async function main() {
         }
       }
     };
-    for (const md of await todas(`${IG_ID}/media`, { fields: "id,comments_count", limit: "50" }, TOKEN, 200)) {
-      if ((md.comments_count || 0) < 2) continue;
-      const cs = await todas(`${md.id}/comments`, { fields: "id,text,timestamp,username,like_count,replies.limit(1){id}", limit: "50" });
+    for (const { comentarios: cs, ...md } of await publicaciones("ig", "id", 200)) {
       await limpiar("ig", md.id, cs.filter((c) => c.username === IG_USUARIO).map((c) => ({ id: c.id, texto: c.text || "", fecha: c.timestamp, likes: c.like_count || 0, resp: c.replies?.data?.length || 0 })), TOKEN);
     }
-    for (const v of await todas(`${PAGE_ID}/videos`, { fields: "id", limit: "50" }, pt, 200)) {
-      const cs = await todas(`${v.id}/comments`, { fields: "id,message,created_time,from{id},like_count,comment_count", limit: "50", filter: "toplevel" }, pt);
+    for (const { comentarios: cs, ...v } of await publicaciones("fb", "id", 200)) {
       await limpiar("fb", v.id, cs.filter((c) => c.from?.id === PAGE_ID).map((c) => ({ id: c.id, texto: c.message || "", fecha: c.created_time, likes: c.like_count || 0, resp: c.comment_count || 0 })), pt);
     }
     console.log(`== duplicados: sobran ${sobran}, borrados ${borrados}`);
@@ -369,10 +385,8 @@ async function main() {
   if (MODO === "megusta") {
     const pt = await tokenPagina();
     let n = 0;
-    const videos = await todas(`${PAGE_ID}/videos`, { fields: "id", limit: "50" }, pt, MEDIOS);
-    for (const v of videos) {
-      const cs = await todas(`${v.id}/comments`, { fields: "id,message,from{id},user_likes", limit: "50", filter: "toplevel" }, pt);
-      for (const c of cs) {
+    for (const v of await publicaciones("fb", "id", MEDIOS)) {
+      for (const c of v.comentarios) {
         if (n >= MAX_LIKES) break;
         if (c.from?.id === PAGE_ID || c.user_likes || NO_LIKE.test(c.message || "")) continue;
         try { await api("POST", `${c.id}/likes`, {}, pt); n++; console.log(`♥ fb ${c.id}`); }
@@ -386,4 +400,4 @@ async function main() {
   throw new Error(`MODO desconocido: ${MODO}`);
 }
 
-main().catch((e) => { console.error(`✘ ${e.message}`); process.exitCode = 1; });
+main().catch((e) => { console.error(`✘ ${e.message}`); process.exitCode = 1; }).finally(verCupo);
