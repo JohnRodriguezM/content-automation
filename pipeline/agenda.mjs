@@ -79,10 +79,16 @@ export function agenda(red, ahora = new Date(), dias = 3) {
     .sort((a, b) => a.cuando - b.cuando);
 }
 
-/** El que sigue después de `id` en esa red (del mismo tema: marcas con marcas, IA con IA), si sale en las 36 h siguientes. */
-export function siguiente(id, red, ahora = new Date()) {
+// El carrusel de TikTok sale horas después de su video (las mismas horas de publicar-tiktok.mjs): lo próximo se cuenta desde ahí.
+const HORA_CARRUSEL = { "07:30": "12:00", "19:30": "20:45" };
+/**
+ * El que sigue después de `id` en esa red (del mismo tema: marcas con marcas, IA con IA), si sale en las 36 h siguientes.
+ * carrusel: cuenta desde la hora en que sale el carrusel de ese video, no el video.
+ */
+export function siguiente(id, red, ahora = new Date(), { carrusel = false } = {}) {
   const x = entrada(id);
-  const desde = (x && cuandoSale(x, red)) || (x && new Date(`${diaDe(x)}T${/^\d\d:\d\d$/.test(x.franja || "") ? x.franja : "12:00"}:00-05:00`)) || ahora;
+  const h = carrusel && HORA_CARRUSEL[x?.franja];
+  const desde = (h && new Date(`${diaDe(x)}T${h}:00-05:00`)) || (x && cuandoSale(x, red)) || (x && new Date(`${diaDe(x)}T${/^\d\d:\d\d$/.test(x.franja || "") ? x.franja : "12:00"}:00-05:00`)) || ahora;
   const base = desde > ahora ? desde : ahora;
   const ia = esIA(x);
   return agenda(red, base, 1.5).find((y) => y.id !== id && y.ia === ia) || null;

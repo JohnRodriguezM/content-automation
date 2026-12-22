@@ -10,5 +10,5 @@ export function esRivalidad(id: string): boolean;
 export function bandos(id: string): string[];
 export function titulo(id: string): string;
 export function agenda(red: Red, ahora?: Date, dias?: number): EnAgenda[];
-export function siguiente(id: string, red: Red, ahora?: Date): EnAgenda | null;
+export function siguiente(id: string, red: Red, ahora?: Date, opciones?: { carrusel?: boolean }): EnAgenda | null;
 export function cuandoEnPalabras(d: Date, ahora?: Date): string;

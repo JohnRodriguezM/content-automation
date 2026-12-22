@@ -212,7 +212,7 @@ export function captionCarrusel(g: Guion) {
     lineaDia(g),
     primeraLinea(g, p.titulo, p.gancho),
     "👉 Desliza hasta el final: ahí está la respuesta.",
-    seguirPor(g, "tiktok"),
+    seguirPor(g, "tiktok", true),
     preguntaFinal(g, p.titulo, p.pregunta),
     [cuerpoCorto(g, p.parrafos, 300), busquedaDe(g)].filter(Boolean).join(" "),
     llamadoMarca(g, "tiktok"),
@@ -255,13 +255,13 @@ function conBusqueda(g: Guion, cuerpo: string) {
 const REMATES = ["Está en el video 👀", "Lo digo en el video.", "La respuesta sale cerca del final 👀", "Te lo cuento en el video."];
 
 /** Por qué seguir: el próximo video de esa red, con su título (nunca su respuesta). Si no hay uno cerca, la promesa de siempre. */
-function seguirPor(g: Guion, red: Red) {
+function seguirPor(g: Guion, red: Red, carrusel = false) {
   const verbo = red === "youtube" ? "🔔 Suscríbete" : "➕ Sígueme";
   if (g.plantilla === "ia") return `${verbo}: te explico la IA como ingeniero, sin humo.`;
   if (g.dia) return `${verbo} para ver qué marca dice que sí primero.`;
-  const s = siguiente(g.id, red);
+  const s = siguiente(g.id, red, new Date(), { carrusel });
   if (!s) return `${verbo}: ${LEMA.toLowerCase()}`;
-  if (s.dia) return `${verbo}: lo próximo es ${s.titulo}.`;
+  if (s.dia) return `${verbo}: lo próximo es ${s.titulo.replace(/ del reto$/, "")} hasta que una marca me dé una entrevista.`;
   return / contra /.test(s.titulo) && !s.titulo.includes("?") ? `${verbo}: la próxima pelea es ${s.titulo}.` : `${verbo}, que lo próximo es: ${s.titulo}`;
 }
 

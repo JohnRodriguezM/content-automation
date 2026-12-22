@@ -11,6 +11,7 @@ import { renderStill, selectComposition } from "@remotion/renderer";
 import { guionSchema } from "../src/schema";
 import { laminasDe, USUARIOS } from "../src/carrusel-laminas";
 import { resolverImagenes } from "./imagenes";
+import { siguiente } from "./agenda.mjs";
 
 const RAIZ = path.resolve(__dirname, "..");
 try { process.loadEnvFile(path.join(RAIZ, ".env")); } catch { /* en Actions vienen del entorno */ }
@@ -34,8 +35,11 @@ async function main() {
     const narrador = (guion.narrador ?? "sebas").toLowerCase();
     const usuario = USUARIOS[narrador] ?? null;
     const total = laminasDe(guion);
+    // Última lámina de John: el próximo video de TikTok, según el calendario ("el Día 8 del reto", "D1 contra Oxxo")
+    const sigue = narrador === "john" ? siguiente(guion.id, "tiktok", new Date(), { carrusel: true }) : null;
+    const proximo = sigue?.dia ? `${sigue.titulo.replace(/^el | del reto$/g, "")} hasta que una marca me dé una entrevista` : sigue?.titulo;
     for (let lamina = 1; lamina <= total; lamina++) {
-      const inputProps = { guion, lamina, usuario };
+      const inputProps = { guion, lamina, usuario, proximo };
       const composition = await selectComposition({ serveUrl, id: "Carrusel", inputProps, browserExecutable });
       const output = path.join(OUT, `${guion.id}-${narrador}-carrusel-${String(lamina).padStart(2, "0")}.jpg`);
       await renderStill({ composition, serveUrl, frame: 0, output, inputProps, browserExecutable, imageFormat: "jpeg", jpegQuality: 92 });

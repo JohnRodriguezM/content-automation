@@ -149,24 +149,54 @@ const Marco: React.FC<{ g: Guion; c: Color; clase: string; claseColor: Color; la
   </AbsoluteFill>
 );
 
-export const LaminaImpacto: React.FC<{ g: Guion; lamina: number; usuario: string | null }> = ({ g, lamina, usuario }) => {
+/** Los dos nombres de una rivalidad, tal como los numera el comentario fijado ("Voto abierto: 1️⃣ D1 o 2️⃣ Oxxo. …"). */
+const papeletas = (g: Guion) => {
+  const m = (g.fijado ?? "").match(/1\uFE0F?\u20E3\s*(.+?)\s+o\s+2\uFE0F?\u20E3\s*(.+?)\s*[.?👇]/u);
+  return m ? [m[1], m[2]] : null;
+};
+
+/**
+ * Cierre (22-dic): el carrusel es lo que más gente nueva trae y lo que menos seguidores deja (0,4 por 1.000 vistas; el video, 1,7), y
+ * cerraba con "Cada día, el dueño de una marca que usas". Ahora: votar o contestar con una palabra, y seguir por algo concreto, el
+ * próximo video (`proximo` lo pone pipeline/carrusel.ts con el calendario).
+ */
+const Cierre: React.FC<{ g: Guion; total: number; usuario: string | null; proximo?: string }> = ({ g, total, usuario, proximo }) => {
+  const votan = papeletas(g);
+  const contestada = /^(s[ií]gue(me|nos)|m[aá]nda(selo|le))/i.test(g.pregunta_principal) || plano(limpio(g.portada?.texto ?? "")) === plano(g.pregunta_principal);
+  const pregunta = g.copy?.pregunta ?? (contestada ? "¿Qué marca investigo después?" : g.pregunta_principal);
+  const duelo = (n: number, nombre: string, fondo: string, tinta: string, rot: number) => (
+    <div style={{ width: 452, height: 400, background: fondo, border: `8px solid ${NEGRO}`, boxShadow: "14px 16px 0 rgba(10,10,14,0.6)", transform: `rotate(${rot}deg)`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 10, padding: "0 18px", boxSizing: "border-box" }}>
+      <div style={{ fontFamily: GRANDE, fontSize: 210, lineHeight: 1, color: tinta }}>{n}</div>
+      <div style={{ fontFamily: GRANDE, fontSize: ajusta(nombre, 400, 110, 84, 0.5, 1.05), lineHeight: 1.05, color: tinta, textTransform: "uppercase", textAlign: "center" }}>{nombre}</div>
+    </div>
+  );
+  return (
+    <Marco g={g} c={AZUL} clase={votan ? "Vota" : "Tu turno"} claseColor={AZUL} lamina={total} total={total} rayos>
+      {votan ? (
+        <div style={{ position: "absolute", left: 56, right: 56, top: 236, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+          {duelo(1, votan[0], "#FFD21F", NEGRO, -2.5)}
+          {duelo(2, votan[1], "#FFFFFF", NEGRO, 2.5)}
+        </div>
+      ) : (
+        <div style={{ position: "absolute", left: 56, right: 56, top: 210, height: 430, display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <div style={{ fontFamily: GRANDE, fontSize: ajusta(pregunta, 940, 420, 150, 0.5, 1.14), lineHeight: 1.14, color: "#fff", textTransform: "uppercase", textAlign: "center", textWrap: "balance", textShadow: "0 9px 0 rgba(10,10,14,0.6)", transform: "rotate(-1.2deg)" }}>{pregunta}</div>
+        </div>
+      )}
+      <div style={{ position: "absolute", left: 0, right: 0, top: 694, textAlign: "center" }}><Pegatina fondo={votan ? "#E5372B" : "#FFD21F"} tinta={votan ? "#fff" : NEGRO} tam={56} rot={-1.5} quieta>{votan ? "Escribe tu número en los comentarios" : "Dímelo en los comentarios"}</Pegatina></div>
+      <div style={{ position: "absolute", left: 56, right: 56, top: 846, height: 382, background: NEGRO, border: "8px solid #fff", boxSizing: "border-box", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 18, padding: "0 36px" }}>
+        <div style={{ fontFamily: "Inter, sans-serif", fontWeight: 800, fontSize: 38, color: "#fff", opacity: 0.85 }}>{proximo ? "Lo próximo en el perfil:" : "Cada día:"}</div>
+        <div style={{ fontFamily: GRANDE, fontSize: ajusta(proximo ?? "El dueño de una marca que usas", 900, 150, 92, 0.5, 1.1), lineHeight: 1.1, color: "#FFD21F", textTransform: "uppercase", textAlign: "center", textWrap: "balance" }}>{proximo ?? "El dueño de una marca que usas"}</div>
+        {usuario && <div style={{ fontFamily: "Inter, sans-serif", fontWeight: 800, fontSize: 42, color: "#fff", textAlign: "center" }}>Toca el <span style={{ background: "#E5372B", borderRadius: 40, padding: "0 16px" }}>+</span> y sigue a {usuario}</div>}
+      </div>
+      <div style={{ position: "absolute", left: 56, right: 56, bottom: 34, fontFamily: "Inter, sans-serif", fontWeight: 800, fontSize: 19, lineHeight: 1.4, color: "#fff", opacity: 0.6, textAlign: "center" }}>{(g.caption ?? "").split("\n").find((l) => l.startsWith("Fuentes:"))}</div>
+    </Marco>
+  );
+};
+
+export const LaminaImpacto: React.FC<{ g: Guion; lamina: number; usuario: string | null; proximo?: string }> = ({ g, lamina, usuario, proximo }) => {
   const total = laminasDe(g);
   const escenas = escenasCarrusel(g);
-  if (lamina >= total) {
-    // Si la pregunta es la de la portada (ya se contestó) o la promesa del Día, se cambia por una que sí invite a escribir
-    const contestada = /^s[ií]gue(me|nos)/i.test(g.pregunta_principal) || plano(limpio(g.portada?.texto ?? "")) === plano(g.pregunta_principal);
-    const pregunta = contestada ? "¿Qué marca investigo después?" : g.pregunta_principal;
-    return (
-      <Marco g={g} c={AZUL} clase="Tu turno" claseColor={AZUL} lamina={total} total={total} rayos>
-        <div style={{ position: "absolute", left: 56, right: 56, top: 250, height: 470, display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <div style={{ fontFamily: GRANDE, fontSize: ajusta(pregunta, 940, 460, 176, 0.5, 1.14), lineHeight: 1.14, color: "#fff", textTransform: "uppercase", textAlign: "center", textWrap: "balance", textShadow: "0 9px 0 rgba(10,10,14,0.6)", transform: "rotate(-1.4deg)" }}>{pregunta}</div>
-        </div>
-        <div style={{ position: "absolute", left: 0, right: 0, top: 790, textAlign: "center" }}><Pegatina fondo="#FFD21F" tinta={NEGRO} tam={56} rot={-1.5} quieta>Dímelo en los comentarios</Pegatina></div>
-        <div style={{ position: "absolute", left: 56, right: 56, top: 960, textAlign: "center", fontFamily: "Inter, sans-serif", fontWeight: 800, fontSize: 40, lineHeight: 1.35, color: "#fff" }}>Cada día, el dueño de una marca que usas.<br />{usuario && <span style={{ color: "#FFD21F" }}>Sígueme: {usuario}</span>}</div>
-        <div style={{ position: "absolute", left: 56, right: 56, bottom: 44, fontFamily: "Inter, sans-serif", fontWeight: 800, fontSize: 19, lineHeight: 1.4, color: "#fff", opacity: 0.6, textAlign: "center" }}>{(g.caption ?? "").split("\n").find((l) => l.startsWith("Fuentes:"))}</div>
-      </Marco>
-    );
-  }
+  if (lamina >= total) return <Cierre g={g} total={total} usuario={usuario} proximo={proximo} />;
   const i = lamina - 2;
   const e: Escena = escenas[i];
   const dice = (x: Escena) => (g.respuesta ?? []).find((r) => plano(x.narracion).includes(plano(r)));
