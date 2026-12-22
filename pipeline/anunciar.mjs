@@ -196,8 +196,20 @@ async function comentar({ red, post }, texto) {
     const cid = j.data?.commentId;
     if (red === "tiktok" && cid) {
       await espera(15000); // recién publicado, TikTok a veces no deja fijarlo enseguida
-      try { await z("POST", `/inbox/comments/${post}/${cid}/pin`, { accountId: CUENTAS.tiktok }); return `${cid} (fijado)`; }
-      catch (e) { return `${cid} (sin fijar: ${e.message})`; }
+      const fijar = (id) => z("POST", `/inbox/comments/${post}/${id}/pin`, { accountId: CUENTAS.tiktok });
+      try { await fijar(cid); return `${cid} (fijado)`; }
+      catch (e) {
+        // TikTok solo deja uno fijado y ahí ya está nuestra pregunta. En un hit manda el aviso de la parte siguiente: lleva a la gente al
+        // perfil; las preguntas fijadas (90 en 30 días) recibieron 3 respuestas. Solo se suelta un comentario de la cuenta.
+        try {
+          const f = ((await z("GET", `/inbox/comments/${post}?accountId=${CUENTAS.tiktok}&limit=100&view=summary`)).comments || []).find((c) => c.isPinned && c.from?.isOwner && c.id !== cid);
+          if (!f) return `${cid} (sin fijar: ${e.message})`;
+          await z("DELETE", `/inbox/comments/${post}/${f.id}/pin?accountId=${CUENTAS.tiktok}`);
+          await espera(4000);
+          try { await fijar(cid); return `${cid} (fijado, en lugar de la pregunta)`; }
+          catch (e2) { await espera(4000); await fijar(f.id).catch(() => {}); return `${cid} (sin fijar: ${e2.message}; vuelve la pregunta)`; }
+        } catch (e2) { return `${cid} (sin fijar: ${e2.message})`; }
+      }
     }
     return cid || "ok";
   }
@@ -247,9 +259,37 @@ async function preguntasTikTok() {
   console.log(`== preguntas fijadas en TikTok: ${n}`);
 }
 
+/**
+ * Instagram (22-dic): el mismo comentario con la pregunta en cada reel nuevo de las últimas 24 horas, una sola vez. Antes el recordatorio
+ * de la mañana le pedía a John dejarlo y fijarlo a mano, y en 30 días no hubo ninguno. La API no deja fijarlo: eso sigue siendo un toque
+ * de John en la app, si quiere. Facebook no: tiene 22 seguidores y ninguna conversación desde el 5-dic.
+ */
+async function preguntasInstagram() {
+  if (!META) return;
+  let n = 0;
+  const recientes = Object.values(estMeta.franjas || {}).filter((f) => String(f.item).startsWith("corto:") && f.ig?.ok && f.ig.id && Date.now() - Date.parse(f.ig.en || 0) <= 24 * 3600e3);
+  for (const f of recientes) {
+    const id = f.item.slice(6), post = String(f.ig.id), clave = `ig:${post}:pregunta`, texto = textoFijado(guiones.get(id));
+    if (!texto || hechos.has(clave)) continue;
+    if (n >= MAX_PREGUNTAS) break;
+    try {
+      if ((await propios({ red: "ig", post })).length) { hechos.add(clave); continue; } // ya hay un comentario de la cuenta (el nuestro o uno de John)
+      if (ENSAYO) { console.log(`(ensayo) ig ${post} ← "${texto}" (${id})`); continue; }
+      const cid = await comentar({ red: "ig", post }, texto);
+      hechos.add(clave);
+      console.log(`✔ ig ${post} ← pregunta de ${id}: ${cid}`);
+      n++;
+      await espera(8000);
+    } catch (e) { console.log(`✘ pregunta ig ${post} (${id}): ${e.message}`); }
+  }
+  await guardarHechos();
+  console.log(`== preguntas comentadas en Instagram: ${n}`);
+}
+
 async function main() {
   if (!KEY) throw new Error("Falta ZERNIO_API_KEY");
   await preguntasTikTok();
+  await preguntasInstagram();
   const limite = new Date(Date.now() - DIAS * 864e5).toISOString();
   const partes = h.filter((x) => x.parte_de && guiones.has(x.id));
   let n = 0;
