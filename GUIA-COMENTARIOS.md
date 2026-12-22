@@ -1,6 +1,14 @@
 # Cómo contesta John los comentarios
 
-John (22-dic): las respuestas "deben tener contexto, deben empujar a la persona a volver y mantener la interacción". Esta guía la sigue la tarea "Responder comentarios" cada 30 minutos en TikTok, YouTube, Instagram y Facebook. **Manda sobre cualquier ejemplo más viejo** (también los de `personalidad.md`). Léela completa antes de escribir la primera respuesta.
+John (22-dic): las respuestas "deben tener contexto, deben empujar a la persona a volver y mantener la interacción". Esta guía la sigue la tarea "Responder comentarios" cada 30 minutos en TikTok, YouTube, Instagram y Facebook. En estilo, manda sobre los ejemplos más viejos; en límites (cupos, cuántas respuestas por hilo, qué se oculta, qué va para John) manda siempre el mensaje de la tarea. Léela completa antes de escribir la primera respuesta.
+
+## El contexto que trae el modo `leer` (desde el 22-dic)
+
+Además de `COMENTARIO` y `MARCA`, el log trae estas líneas. Sácalas todas con `grep -oE '(AGENDA|VIDEO|CUMPLIDO|COMENTARIO|MARCA) \{.*'` y úsalas: ahí está lo que hace que una respuesta suene a que uno estaba ahí.
+- **`AGENDA`**: lo que sale en esa red en los próximos 3 días. Lo único que se puede prometer.
+- **`VIDEO`** (uno por video con pendientes, se cruza por `post`): qué cuenta, su `respuesta`, sus `datos` verificados, lo que ya contestamos ahí (`dicho`), qué más dice la gente (`otros`) y, en las rivalidades, los `votos` de los comentarios.
+- **`CUMPLIDO`**: alguien pidió una marca y su video ya salió. Se contesta en modo `responder` con sus mismos `red`, `post` e `id`, más `"cumplido": true`.
+- En cada `COMENTARIO`: `conocido` (esa persona ya comentó en otros videos), `menciona` (marcas que nombra y si ya tienen video), `conversacion` (el hilo completo) y `numero` (cuál sería nuestra respuesta en ese hilo). `en_hilo` es otra persona que se metió en un hilo nuestro: se contesta con `"en_hilo": true` y su `hilo`.
 
 ## Qué dicen los datos (1.273 respuestas de 30 días en TikTok e Instagram, medidas el 22-dic)
 
@@ -49,7 +57,7 @@ La 3 y la 4 juntas, máximo en 1 de cada 4 respuestas de la corrida y nunca dos 
 
 ## Los hilos: que no se muera por culpa nuestra
 
-Hasta 4 respuestas de la cuenta por hilo (`numero` dice cuál sería). Lee `conversacion` completa antes de escribir.
+El código deja hasta 4 respuestas de la cuenta por hilo; cuántas se usan lo dice la tarea (`numero` es cuál sería la próxima). Lee `conversacion` completa antes de escribir.
 - **2.ª:** es donde se morían ("Buena combinación, gracias por contarme"). Agarra el detalle que acaba de dar y tira de ahí con otra pregunta o un dato nuevo.
 - **3.ª y 4.ª:** solo si la persona escribió algo con sustancia. Un dato que no le hayas dado, o llévala a otro video o al que viene. En la 4.ª cierra con algo que se quede: no preguntes.
 - Si contestó "jaja", "gracias", 👍 o "ok": no respondas. El like ya lo dejó cerrado.
