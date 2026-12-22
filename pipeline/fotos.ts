@@ -32,19 +32,31 @@ async function pedir(u: URL | string): Promise<Response> {
 }
 
 async function commons(q: string): Promise<Foto[]> {
-  const u = new URL("https://commons.wikimedia.org/w/api.php");
-  Object.entries({ action: "query", format: "json", generator: "search", gsrnamespace: "6", gsrsearch: `${q} filetype:bitmap`, gsrlimit: "40", prop: "imageinfo", iiprop: "url|extmetadata|mime|size", iiurlwidth: "330" })
-    .forEach(([k, v]) => u.searchParams.set(k, v));
-  const r = await pedir(u);
-  if (!r.ok) throw new Error(`Commons ${r.status}`);
-  const paginas = (Object.values((await r.json()).query?.pages ?? {}) as any[]).sort((a, b) => a.index - b.index);
-  return paginas.flatMap((p) => {
+  // La API entrega imageinfo por partes cuando se piden los metadatos: hay que seguir su `continue` o casi todo llega vacío
+  const todas = new Map<number, any>();
+  let sigue: Record<string, string> = {};
+  for (let i = 0; i < 6; i++) {
+    const u = new URL("https://commons.wikimedia.org/w/api.php");
+    Object.entries({ action: "query", format: "json", generator: "search", gsrnamespace: "6", gsrsearch: `${q} filetype:bitmap`, gsrlimit: "30", prop: "imageinfo", iiprop: "url|extmetadata|mime|size", iiextmetadatafilter: "LicenseShortName|DateTimeOriginal", iiurlwidth: "330", ...sigue })
+      .forEach(([k, v]) => u.searchParams.set(k, v));
+    const r = await pedir(u);
+    if (!r.ok) throw new Error(`Commons ${r.status}`);
+    const j = await r.json();
+    if (j.error) throw new Error(`Commons: ${j.error.code} ${String(j.error.info).slice(0, 120)}`);
+    for (const p of Object.values(j.query?.pages ?? {}) as any[]) todas.set(p.pageid, { ...todas.get(p.pageid), ...p });
+    if (!j.continue) break;
+    sigue = j.continue;
+  }
+  const paginas = [...todas.values()].sort((a, b) => a.index - b.index);
+  const out = paginas.flatMap((p) => {
     const ii = p.imageinfo?.[0];
     const lic = limpio(ii?.extmetadata?.LicenseShortName?.value);
     if (!ii || !/jpeg|png/.test(ii.mime) || ii.width < 900 || !LIBRE.test(lic) || !ii.thumburl) return [];
     const fecha = limpio(ii.extmetadata?.DateTimeOriginal?.value).slice(0, 10);
     return [{ titulo: String(p.title).replace(/^File:/, ""), mini: ii.thumburl, datos: `${ii.width}x${ii.height} · ${lic} · ${fecha}` }];
   });
+  if (!out.length) console.log(`  (${paginas.length} resultados, ninguno sirve: ${paginas.slice(0, 4).map((p) => `${p.title}${p.imageinfo ? ` ${p.imageinfo[0].mime} ${p.imageinfo[0].width}` : " sin datos"}`).join(" | ")})`);
+  return out;
 }
 
 async function pixabay(q: string): Promise<Foto[]> {
