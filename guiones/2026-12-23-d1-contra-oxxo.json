@@ -3,9 +3,9 @@
   "pilar": "negocios",
   "narrador": "john",
   "portada": {
-    "texto": "¿[[D1]] o [[Oxxo]]?",
+    "texto": "¿[[D1]] u [[Oxxo]]?",
     "dato": "¿Quién está detrás?",
-    "foto": "2.1",
+    "foto": "1.1",
     "serie": "Guerra de marcas"
   },
   "tema": "D1 contra Oxxo: D1 pasa de 2.700 tiendas (2.745 en feb-2026; 2.850 en ago-2026) y vendió $21,6 billones en 2025; Oxxo llegó a su tienda 700 en nov-2026, espera más de $1,6 billones en 2026 y abre una tienda cada tres días. D1 la fundaron en Medellín en 2009 el chileno Michel Olmi y el venezolano Luis Abudei; hoy es de Valorem (familia Santo Domingo, 60,25 %). Oxxo es de FEMSA (México) y Colombia es su segundo mercado por tiendas",
@@ -24,13 +24,12 @@
       ],
       "imagenes": [
         {
-          "busqueda": "convenience store night",
-          "fuente": "pixabay-video"
+          "fuente": "commons",
+          "busqueda": "TiendasD1.jpg"
         },
         {
-          "busqueda": "Tiendas D1 Bog may 2018 - 2",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "commons",
+          "busqueda": "OXXO en Armenia, Quindío.jpg"
         }
       ]
     },
@@ -62,13 +61,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "OXXO store",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "shopping basket groceries",
-          "fuente": "pixabay"
+          "fuente": "commons",
+          "busqueda": "Tiendas D1 Bog may 2018 - 1"
         }
       ]
     },
@@ -90,13 +84,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "Interior de una Tienda D1 en Ábrego",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "colombia money",
-          "fuente": "pixabay"
+          "fuente": "commons",
+          "busqueda": "Interior de una Tienda D1 en Ábrego"
         }
       ]
     },
@@ -123,12 +112,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "coffee cup to go",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "shop opening sign",
-          "fuente": "pixabay"
+          "fuente": "commons",
+          "busqueda": "Oxxo Guadalajara.jpg"
         }
       ]
     },
@@ -153,12 +138,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "chile flag",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "venezuela flag",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "Medellín #2722716"
         }
       ]
     },
@@ -179,12 +160,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "supermarket shelves products",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "grocery cart aisle",
-          "fuente": "pixabay"
+          "fuente": "commons",
+          "busqueda": "Tiendas d1 Cll 80 Bogotá"
         }
       ]
     },
@@ -204,12 +181,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "monterrey mountain city",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "mexico flag",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "Monterrey al atardecer #555080"
         }
       ]
     },
@@ -222,8 +195,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "convenience store night",
-          "fuente": "pixabay-video"
+          "fuente": "commons",
+          "busqueda": "OXXO en Armenia, Quindío.jpg"
         }
       ]
     }

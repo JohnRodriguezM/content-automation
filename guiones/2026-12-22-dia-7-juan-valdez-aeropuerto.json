@@ -5,7 +5,7 @@
   "portada": {
     "texto": "¿Qué marca arrancó en un [[aeropuerto]]?",
     "dato": "6 historias, 0 entrevistas",
-    "foto": "1.2",
+    "foto": "1.1",
     "serie": "Día 7"
   },
   "dia": {
@@ -23,13 +23,12 @@
       "narracion": "[laughs softly] Día 7. Seis historias, cero entrevistas… todavía. Hoy voy por una cadena que arrancó en un aeropuerto. ¿Adivinas cuál?",
       "imagenes": [
         {
-          "busqueda": "airplane window clouds",
-          "fuente": "pixabay-video"
+          "fuente": "commons",
+          "busqueda": "Eldorado terminal nacional 1.JPG"
         },
         {
-          "busqueda": "El Dorado airport Bogotá terminal",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "commons",
+          "busqueda": "Terminal Puente Aereo - Bogotá (8413080126).jpg"
         }
       ],
       "destacar": [
@@ -43,13 +42,8 @@
       "narracion": "Frisby, Kokoriko y Crepes: escalón cero.",
       "imagenes": [
         {
-          "busqueda": "Tienda Frisby Suba, Bogotá",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "crepes stack plate",
-          "fuente": "pixabay"
+          "fuente": "commons",
+          "busqueda": "Tienda Frisby Suba, Bogotá"
         }
       ],
       "destacar": [
@@ -80,12 +74,8 @@
       "narracion": "Colombina, Silvia Tcherassi y Alpina: igual.",
       "imagenes": [
         {
-          "busqueda": "colorful lollipops",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "fresh milk bottle",
-          "fuente": "pixabay"
+          "fuente": "commons",
+          "busqueda": "Alpina Market Bogotá agst 2018.jpg"
         }
       ],
       "destacar": [
@@ -116,13 +106,8 @@
       "narracion": "[pause] Abrió el 14 de diciembre de 2002, en El Dorado, en Bogotá.",
       "imagenes": [
         {
-          "busqueda": "Servilleta Juan Valdez Cafe",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "airplane tail sunset",
-          "fuente": "pixabay"
+          "fuente": "commons",
+          "busqueda": "Un avión con escaleras para salir Btá.jpg"
         }
       ],
       "destacar": [
@@ -143,13 +128,8 @@
       "narracion": "Según La República, hoy son 702 tiendas en el mundo.",
       "imagenes": [
         {
-          "busqueda": "Juan Valdez Cafe in Santa Cruz de la Sierra.jpg",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "coffee shop counter espresso",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "granos de café tostado #1341259"
         }
       ],
       "destacar": [
@@ -171,13 +151,12 @@
       "narracion": "[excited] Es Juan Valdez. Sus dueños: la Federación y más de 18.000 caficultores.",
       "imagenes": [
         {
-          "busqueda": "Interior of a Juan Valdez café",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "commons",
+          "busqueda": "Local JV cc Centro Mayor .jpg"
         },
         {
-          "busqueda": "coffee beans roasting",
-          "fuente": "pixabay"
+          "fuente": "commons",
+          "busqueda": "Cafe Valdez 3362.JPG"
         }
       ],
       "destacar": [
@@ -198,12 +177,8 @@
       "narracion": "[thoughtful] Esa historia quiero que me la cuenten ellos.",
       "imagenes": [
         {
-          "busqueda": "coffee plantation hills",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "coffee cherries branch",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "cerezas de café en el Huila #6959629"
         }
       ],
       "destacar": [
@@ -222,8 +197,8 @@
       "narracion": "¿Conoces a alguien en Juan Valdez? Etiquétalo: van siete.",
       "imagenes": [
         {
-          "busqueda": "coffee pouring cup",
-          "fuente": "pixabay-video"
+          "fuente": "commons",
+          "busqueda": "Juan Valdez Cafe in Santa Cruz de la Sierra.jpg"
         }
       ],
       "destacar": []

@@ -5,7 +5,7 @@
   "portada": {
     "texto": "¿Quién es el dueño de [[DeTodito]]?",
     "dato": "Alerta en Estados Unidos",
-    "foto": "1.2",
+    "foto": "1.1",
     "serie": "¿De quién es?"
   },
   "tema": "DeTodito, el mecato con chicharrón: en mayo de 2025 el servicio de inspección de alimentos de EE. UU. (FSIS) emitió una alerta porque se vendían allá bolsas importadas entre agosto de 2024 y marzo de 2025, y Colombia no puede exportarle productos cárnicos; su dueña, PepsiCo (estadounidense, la misma de Margarita), dijo que lo hace en Funza y Guarne solo para Colombia y que nunca autorizó exportarlo",
@@ -20,13 +20,12 @@
       "narracion": "[curious] Estados Unidos lanzó una alerta por DeTodito. ¿Sabes de quién es la marca?",
       "imagenes": [
         {
-          "busqueda": "potato chips falling",
-          "fuente": "pixabay-video"
+          "fuente": "pixabay",
+          "busqueda": "papas fritas en el aire #2640743"
         },
         {
-          "busqueda": "Traditionelle kartoffelchips",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "pixabay",
+          "busqueda": "papas de paquete #8363208"
         }
       ],
       "destacar": [
@@ -39,12 +38,8 @@
       "narracion": "Fue en mayo de 2025, por bolsas que aparecieron allá.",
       "imagenes": [
         {
-          "busqueda": "warning sign yellow",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "warehouse cardboard boxes",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "bandera de Estados Unidos #1291945"
         }
       ],
       "destacar": [
@@ -72,12 +67,8 @@
       "narracion": "¿El problema? Traían chicharrón de cerdo.",
       "imagenes": [
         {
-          "busqueda": "pork crackling",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "crispy pork belly",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "chicharrón de paquete #4756831"
         }
       ],
       "destacar": [
@@ -96,12 +87,8 @@
       "narracion": "Y Colombia no puede exportarles productos cárnicos.",
       "imagenes": [
         {
-          "busqueda": "cargo containers port",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "sealed cardboard box tape",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "contenedores en un puerto #1845350"
         }
       ],
       "destacar": [
@@ -109,10 +96,9 @@
       ],
       "motion": [
         {
-          "tipo": "dato",
-          "valor": "AGO→MAR",
-          "etiqueta": "bolsas importadas, 2024-2025",
-          "icono": "reloj"
+          "tipo": "titulo",
+          "texto": "Colombia [[no puede]] exportarles carne",
+          "icono": "pregunta"
         }
       ]
     },
@@ -121,12 +107,8 @@
       "narracion": "[pause] Entraron entre agosto de 2024 y marzo de 2025. Pero su dueño dice que nunca las exportó.",
       "imagenes": [
         {
-          "busqueda": "magnifying glass document",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "empty grocery shelf",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "bodega con cajas #2714998"
         }
       ],
       "destacar": [
@@ -134,6 +116,12 @@
       ],
       "fecha": "2024-2025",
       "motion": [
+        {
+          "tipo": "dato",
+          "valor": "AGO→MAR",
+          "etiqueta": "bolsas importadas, 2024-2025",
+          "icono": "reloj"
+        },
         {
           "tipo": "contraste",
           "antes": {
@@ -154,13 +142,8 @@
       "narracion": "[serious] Es PepsiCo, la estadounidense. Lo hace en Funza y Guarne, solo para Colombia.",
       "imagenes": [
         {
-          "busqueda": "Guarne Antioquia",
-          "modo": "relleno",
-          "filtro": "ninguno"
-        },
-        {
-          "busqueda": "potato chips bowl",
-          "fuente": "pixabay"
+          "fuente": "commons",
+          "busqueda": "PepsiCo HQ Office.jpg"
         }
       ],
       "destacar": [
@@ -187,12 +170,8 @@
       "narracion": "La misma dueña de las papas Margarita.",
       "imagenes": [
         {
-          "busqueda": "potato field harvest",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "potato chips closeup",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "papas onduladas #1555519"
         }
       ],
       "destacar": [
@@ -211,8 +190,8 @@
       "narracion": "Sígueme: en el próximo, el Día 7 del reto.",
       "imagenes": [
         {
-          "busqueda": "potato chips falling",
-          "fuente": "pixabay-video"
+          "fuente": "pixabay",
+          "busqueda": "papas fritas en el aire #2640743"
         }
       ],
       "destacar": []

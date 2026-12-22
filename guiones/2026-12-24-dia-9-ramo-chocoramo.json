@@ -5,7 +5,7 @@
   "portada": {
     "texto": "¿Qué marca nació en una [[oficina]]?",
     "dato": "Una receta de casa, 1950",
-    "foto": "1.2",
+    "foto": "1.1",
     "serie": "Día 9"
   },
   "dia": {
@@ -28,13 +28,12 @@
       ],
       "imagenes": [
         {
-          "busqueda": "pound cake slices",
-          "fuente": "pixabay-video"
+          "fuente": "pixabay",
+          "busqueda": "tajada de ponqué #10391436"
         },
         {
-          "busqueda": "Chocoramo",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "pixabay",
+          "busqueda": "ponqué de vainilla #5251207"
         }
       ]
     },
@@ -47,12 +46,8 @@
       "fecha": "1950",
       "imagenes": [
         {
-          "busqueda": "baking pans oven",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "homemade loaf cake",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "ponqué entero #4695401"
         }
       ],
       "motion": [
@@ -73,12 +68,8 @@
       "fecha": "1972",
       "imagenes": [
         {
-          "busqueda": "chocolate melting pot",
-          "fuente": "pixabay-video"
-        },
-        {
-          "busqueda": "cake slice plate",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "chocolate en molde #499969"
         }
       ],
       "motion": [
@@ -105,12 +96,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "chocolate covered cake",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "dark chocolate glaze",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "ponqué cubierto de chocolate #1850011"
         }
       ],
       "motion": [
@@ -137,12 +124,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "pastry chef hands",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "bakery kitchen trays",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "ponqué recién horneado #8274419"
         }
       ],
       "motion": [
@@ -161,12 +144,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "snack cakes factory",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "chocolate cake bars",
-          "fuente": "pixabay"
+          "fuente": "pixabay",
+          "busqueda": "ponqué con chocolate #398966"
         }
       ],
       "motion": [
@@ -184,16 +163,7 @@
       "destacar": [
         "familia colombiana"
       ],
-      "imagenes": [
-        {
-          "busqueda": "colombia flag",
-          "fuente": "pixabay"
-        },
-        {
-          "busqueda": "kitchen table breakfast",
-          "fuente": "pixabay"
-        }
-      ],
+      "imagenes": [],
       "motion": [
         {
           "tipo": "titulo",
@@ -210,8 +180,8 @@
       ],
       "imagenes": [
         {
-          "busqueda": "pound cake slices",
-          "fuente": "pixabay-video"
+          "fuente": "pixabay",
+          "busqueda": "ponqué en canasta #5251204"
         }
       ]
     }
