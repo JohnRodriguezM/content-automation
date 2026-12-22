@@ -197,6 +197,15 @@ export function indiceGuiones() {
   };
 }
 
+/**
+ * El log de un repo público lo ve cualquiera: sin usuarios, correos, teléfonos ni enlaces completos (de un enlace queda solo a qué sitio va,
+ * que es lo que hace falta para saber si es spam). La cuenta de John queda como "@cuenta" y cualquier otra como "@otra_persona".
+ */
+export const sinUsuarios = (t = "") => String(t)
+  .replace(/https?:\/\/(?:www\.)?([\w-]+(?:\.[\w-]+)+)\S*/gi, "[enlace a $1]")
+  .replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, "[correo]").replace(/\+?\d[\d\s().-]{7,}\d/g, "[número]")
+  .replace(/@johnjrodriguez[_0-9a-z.]*/gi, "@cuenta").replace(/(^|[^\w.])@(?!cuenta\b)[A-Za-z0-9_.]{2,}/g, "$1@otra_persona");
+
 /** Toda respuesta de pedido cumplido lleva "ya salió" (así se sabe que ya se avisó, aunque la red no guarde nada más). */
 export const YA_SALIO = /ya sali[oó]/i;
 

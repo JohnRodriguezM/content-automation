@@ -37,7 +37,7 @@
  */
 import { createHmac } from "node:crypto";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { YA_SALIO, contestable, contexto, indiceGuiones, salidosEn } from "./contexto.mjs";
+import { YA_SALIO, contestable, contexto, indiceGuiones, salidosEn, sinUsuarios } from "./contexto.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -51,8 +51,6 @@ const MAX_LIKES = Number(process.env.MAX_LIKES || 20); // 7-dic: 60 por corrida 
 const MAX_NUESTRAS = 4;
 const MAX_OCULTAR = 20;
 const DIAS_SEGUIMIENTO = 7; // seguimientos y respuestas a nuestra pregunta: solo de la última semana
-// Sin nombres de usuario en el log público: la cuenta queda como "@cuenta" y cualquier otra como "@otra_persona".
-const sinUsuarios = (t = "") => String(t).replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, "[correo]").replace(/\+?\d[\d\s().-]{7,}\d/g, "[número]").replace(/@johnjrodriguez[_0-9a-z.]*/gi, "@cuenta").replace(/(^|[^\w.])@(?!cuenta\b)[A-Za-z0-9_.]{2,}/g, "$1@otra_persona");
 const reciente = (f) => Date.now() - Date.parse(f || 0) <= DIAS_SEGUIMIENTO * 864e5;
 
 // E9 (John, 15-dic: "Día N hasta que una marca colombiana me dé una entrevista"). Las cuentas oficiales de las marcas están en

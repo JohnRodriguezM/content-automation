@@ -35,7 +35,7 @@
 import { readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
-import { YA_SALIO, contestable, contexto, indiceGuiones, salidosEn } from "./contexto.mjs";
+import { YA_SALIO, contestable, contexto, indiceGuiones, salidosEn, sinUsuarios } from "./contexto.mjs";
 
 const G = "https://graph.facebook.com/v24.0";
 const PAGE_ID = "1410419578829120";
@@ -49,8 +49,6 @@ const MAX_LIKES = 60;
 const MAX_NUESTRAS = 4; // respuestas de la cuenta por hilo (15-dic: 2; 22-dic: 4, ver comentarios-zernio.mjs)
 const MAX_OCULTAR = 20;
 const DIAS_SEGUIMIENTO = 7; // seguimientos: solo de la última semana
-// Sin nombres de usuario en el log público: la cuenta queda como "@cuenta" y cualquier otra como "@otra_persona".
-const sinUsuarios = (t = "") => String(t).replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, "[correo]").replace(/\+?\d[\d\s().-]{7,}\d/g, "[número]").replace(/@johnjrodriguez[_0-9a-z.]*/gi, "@cuenta").replace(/(^|[^\w.])@(?!cuenta\b)[A-Za-z0-9_.]{2,}/g, "$1@otra_persona");
 const reciente = (f) => Date.now() - Date.parse(f || 0) <= DIAS_SEGUIMIENTO * 864e5;
 
 // E9 (John, 15-dic): si una marca de temas/cuentas-marcas.json comenta en Instagram, nunca se le responde ni se oculta
