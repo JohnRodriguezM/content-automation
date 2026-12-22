@@ -29,6 +29,7 @@
  *   duplicados (22-dic) busca comentarios de la propia cuenta repetidos (mismo texto, misma publicación) y dice cuántos sobran. Con
  *              BORRAR=1 borra los sobrantes y deja uno: el que tenga respuestas o likes; si no, el primero. Solo toca comentarios de la
  *              cuenta que nadie contestó. Nació para limpiar los 101 anuncios repetidos que dejó anunciar.mjs en cada video de una serie.
+ *              Corre cada día a las 4:10 (tarea "Limpieza de comentarios repetidos · John").
  * Ritmo (6-dic): máximo 20 respuestas por corrida, una cada 20-30 s; likes cada 8-12 s, máximo 60.
  * Sin dependencias: Node 20 + (opcional) rclone para saber el guion de los videos del archivo.
  */
@@ -48,6 +49,7 @@ const MAX_RESPUESTAS = 20; // por corrida: más seguidas parecen un bot
 const MAX_LIKES = 60;
 const MAX_NUESTRAS = 4; // respuestas de la cuenta por hilo (15-dic: 2; 22-dic: 4, ver comentarios-zernio.mjs)
 const MAX_OCULTAR = 20;
+const MAX_BORRAR = Math.min(150, Number(process.env.MAX_BORRAR) || 60); // modo duplicados; John aprobó hasta 150 por noche (22-dic)
 const DIAS_SEGUIMIENTO = 7; // seguimientos: solo de la última semana
 const reciente = (f) => Date.now() - Date.parse(f || 0) <= DIAS_SEGUIMIENTO * 864e5;
 
@@ -304,8 +306,8 @@ async function main() {
         console.log(`DUPLICADO ${red} ${post}: ${g.length} veces "${g[0].texto.slice(0, 80)}" → sobran ${extra.length}`);
         if (!borrar) continue;
         for (const c of extra) {
-          // Máximo 60 por corrida y nunca más de la mitad del cupo por hora: el 22-dic 238 seguidos lo agotaron (#4), y es el mismo del publicador.
-          if (borrados >= 60 || paro) return;
+          // Con tope por corrida y nunca más de la mitad del cupo por hora: el 22-dic 238 seguidos lo agotaron (#4), y es el mismo del publicador.
+          if (borrados >= MAX_BORRAR || paro) return;
           if (Math.max(0, ...Object.values(cupo)) >= 50) { paro = true; console.log("· paro aquí para dejarle cupo al publicador: se retoma en otra corrida"); return; }
           try { await api("DELETE", c.id, {}, token); borrados++; }
           catch (e) { console.log(`✘ borrar ${red} ${c.id}: ${e.message}`); if (/request limit|\(#(4|17|32|613)\)/i.test(e.message) || ++fallas >= 5) { paro = true; console.log("✘ paro aquí: se retoma en otra corrida"); return; } }

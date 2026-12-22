@@ -2,6 +2,8 @@ name: Comentarios de Instagram y Facebook
 
 # Lee los comentarios sin respuesta de Instagram y de la Página de Facebook, o publica respuestas
 # (pipeline/comentarios-meta.mjs). Lo dispara la tarea programada "Responder comentarios · John".
+# modo=duplicados con borrar=1 lo lanza cada día a las 4:10 la tarea "Limpieza de comentarios repetidos · John" (la aprobó John el 22-dic).
+# No va con el cron de GitHub porque en la noche llega hasta 7 horas tarde y caería en horas de publicación.
 on:
   workflow_dispatch:
     inputs:
@@ -17,11 +19,14 @@ on:
         description: 'Solo para ocultar: JSON [{"red":"ig|fb","id":"<id del comentario>","motivo":"spam|estafa|enlace|odio"}]'
         required: false
         default: "[]"
-
       borrar:
         description: "Solo para duplicados: 1 = borra los comentarios repetidos de la cuenta y deja uno; 0 = solo los cuenta"
         required: false
         default: "0"
+      maximo:
+        description: "Solo para duplicados: cuántos borra como máximo en la corrida (nunca más de 150)"
+        required: false
+        default: "60"
 
 concurrency:
   group: comentarios-meta-${{ inputs.modo || 'leer' }} # los likes van aparte: no frenan la lectura ni las respuestas
@@ -40,6 +45,7 @@ jobs:
       RESPUESTAS: ${{ inputs.respuestas }}
       OCULTAR: ${{ inputs.ocultar }}
       BORRAR: ${{ inputs.borrar || '0' }}
+      MAX_BORRAR: ${{ inputs.maximo || '60' }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
