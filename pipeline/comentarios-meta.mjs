@@ -306,8 +306,9 @@ async function main() {
         console.log(`DUPLICADO ${red} ${post}: ${g.length} veces "${g[0].texto.slice(0, 80)}" → sobran ${extra.length}`);
         if (!borrar) continue;
         for (const c of extra) {
-          // Máximo 60 por corrida: el 22-dic 238 seguidos agotaron el cupo por hora de la app de Meta (#4), el mismo que usa el publicador.
+          // Máximo 60 por corrida y nunca más de la mitad del cupo por hora: el 22-dic 238 seguidos lo agotaron (#4), y es el mismo del publicador.
           if (borrados >= 60 || paro) return;
+          if (Math.max(0, ...Object.values(cupo)) >= 50) { paro = true; console.log("· paro aquí para dejarle cupo al publicador: se retoma en otra corrida"); return; }
           try { await api("DELETE", c.id, {}, token); borrados++; }
           catch (e) { console.log(`✘ borrar ${red} ${c.id}: ${e.message}`); if (/request limit|\(#(4|17|32|613)\)/i.test(e.message) || ++fallas >= 5) { paro = true; console.log("✘ paro aquí: se retoma en otra corrida"); return; } }
           await pausa(4, 8);
