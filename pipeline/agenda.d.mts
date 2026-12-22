@@ -1,0 +1,14 @@
+export type EnAgenda = { id: string; cuando: Date; titulo: string; marcas: string[]; ia: boolean; dia: boolean };
+export type Red = "tiktok" | "youtube" | "ig" | "fb";
+export function limpio(s: unknown): string;
+export function norm(s: unknown): string;
+export function historial(): Record<string, unknown>[];
+export function guion(id: string): Record<string, unknown> | null;
+export function entrada(id: string): Record<string, unknown> | null;
+export function recargar(): void;
+export function esRivalidad(id: string): boolean;
+export function bandos(id: string): string[];
+export function titulo(id: string): string;
+export function agenda(red: Red, ahora?: Date, dias?: number): EnAgenda[];
+export function siguiente(id: string, red: Red, ahora?: Date): EnAgenda | null;
+export function cuandoEnPalabras(d: Date, ahora?: Date): string;

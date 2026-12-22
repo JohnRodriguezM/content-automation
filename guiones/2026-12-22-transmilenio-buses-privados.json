@@ -191,8 +191,8 @@
     "#DeQuienEs",
     "#TransMilenio",
     "#Bogota",
-    "#Pasaje",
-    "#TransportePublico"
+    "#TransportePublico",
+    "#Pasaje"
   ],
   "fuentes": [
     {
@@ -234,9 +234,11 @@
     "pantalla": "Pasaje: [[$3.550]]"
   },
   "copy": {
-    "gancho": "Pagas $3.550 por un pasaje de TransMilenio 🚍 ¿Sabes de quién son los buses rojos?",
-    "cuerpo": "El pasaje subió $350 en enero y aun así no alcanza: la ciudad pone más de $3 billones al año. Pero los buses no son de la ciudad.",
-    "envio": "al que hoy le tocó ir colgado en la puerta"
+    "gancho": "Pagas $3.550 por un pasaje de TransMilenio 🚍 Y la ciudad todavía pone más de $3 billones al año.",
+    "cuerpo": "El pasaje subió $350 en enero y aun así no alcanza. Bogotá planea y controla el sistema, pero los buses rojos no son de ella.",
+    "envio": "al que hoy le tocó ir colgado en la puerta",
+    "pregunta": "¿Cuánto es lo máximo que has esperado un bus: 10, 20 o más de 30 minutos?",
+    "busqueda": "¿De quién son los buses de TransMilenio?"
   },
   "fijado": "¿Pagarías más por ir sentado en TransMilenio o dejas el pasaje como está? 👇"
 }

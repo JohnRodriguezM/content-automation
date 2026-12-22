@@ -35,8 +35,8 @@
  *              sobrantes que nadie contestó y deja uno (el fijado, el que tenga respuestas o likes; si no, el primero).
  * Sin dependencias: Node 20.
  */
-import { readFile, readdir, writeFile, mkdir } from "node:fs/promises";
-import { YA_SALIO, contexto, salidosEn } from "./contexto.mjs";
+import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { YA_SALIO, contestable, contexto, indiceGuiones, salidosEn } from "./contexto.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -106,30 +106,6 @@ async function z(method, ruta, body, intento = 0) {
   }
   if (!res.ok) throw new Error(`${method} ${ruta.split("?")[0]}: ${res.status} ${j.error || j.message || t.slice(0, 200)}`);
   return j;
-}
-
-/** Inicio del texto de cada video → id del guion (para los que John subió a mano, que no están en el estado). */
-async function indiceGuiones() {
-  const norm = (s) => String(s || "").replace(/\[\[|\]\]/g, "").replace(/\[[a-z ]+\]\s*/g, "").toLowerCase().replace(/\s+/g, " ").trim();
-  const claves = [];
-  for (const f of await readdir("guiones")) {
-    if (!f.endsWith(".json")) continue;
-    try {
-      const g = JSON.parse(await readFile(`guiones/${f}`, "utf8"));
-      if (g.narrador !== "john") continue;
-      const id = f.replace(/\.json$/, "");
-      for (const c of [g.portada?.texto, g.escenas?.[0]?.narracion, (g.caption || "").slice(0, 80)]) {
-        const k = norm(c).slice(0, 50);
-        if (k.length >= 20) claves.push([k, id]);
-      }
-    } catch {}
-  }
-  return (texto) => {
-    const t = norm(texto);
-    let mejor = "";
-    for (const [k, id] of claves) if (t.includes(k) && id > mejor) mejor = id; // si hay varias, la versión más nueva
-    return mejor;
-  };
 }
 
 async function postsConComentarios(cuenta) {
@@ -206,7 +182,7 @@ function seguimientoDe(c, reps) {
 async function main() {
   if (!KEY) throw new Error("Falta ZERNIO_API_KEY");
   if (MODO === "leer") {
-    const guionDe = await indiceGuiones();
+    const guionDe = indiceGuiones();
     for (const [red, cuenta] of Object.entries(CUENTAS)) {
       try {
         const lista = [], hilos = [];
@@ -255,13 +231,13 @@ async function main() {
             }
           }
         }
+        lista.splice(0, lista.length, ...lista.filter((c) => c.marca || contestable(c.texto, c.fecha)));
         const n = (f) => lista.filter(f).length;
         console.log(`== ${red}: ${n((x) => !x.seguimiento && !x.en_pregunta && !x.en_hilo)} comentario(s) sin respuesta, ${n((x) => x.seguimiento)} seguimiento(s), ${n((x) => x.en_pregunta)} respuesta(s) a nuestra pregunta y ${n((x) => x.en_hilo)} de otras personas en hilos nuestros`);
-        const frescos = lista.filter((c) => Date.now() - Date.parse(c.fecha || 0) <= 14 * 864e5);
         const cumplidos = cx.cumplidos(hilos);
-        if (frescos.length || cumplidos.length) console.log(`AGENDA ${JSON.stringify(cx.agenda())}`);
-        for (const post of new Set([...frescos, ...cumplidos].map((c) => c.post))) {
-          const v = cx.video(post, frescos.filter((c) => c.post === post).map((c) => c.texto));
+        if (lista.length || cumplidos.length) console.log(`AGENDA ${JSON.stringify(cx.agenda())}`);
+        for (const post of new Set([...lista, ...cumplidos].map((c) => c.post))) {
+          const v = cx.video(post, lista.filter((c) => c.post === post).map((c) => c.texto));
           if (v) console.log(`VIDEO ${JSON.stringify(v)}`);
         }
         for (const c of cumplidos) console.log(`CUMPLIDO ${JSON.stringify(c)}`);
@@ -275,7 +251,7 @@ async function main() {
     return;
   }
   if (MODO === "auditar") {
-    const guionDe = await indiceGuiones();
+    const guionDe = indiceGuiones();
     const desde = new Date(Date.now() - Number(process.env.AUDITAR_DIAS || 30) * 864e5).toISOString();
     const personas = new Map();
     const numero = (f) => { const k = String(f?.id || f?.username || f?.name || ""); if (!k) return 0; if (!personas.has(k)) personas.set(k, personas.size + 1); return personas.get(k); };

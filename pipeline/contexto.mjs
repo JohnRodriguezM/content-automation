@@ -13,7 +13,7 @@
  *
  * Nada de nombres de usuario: el log es público. Sin dependencias: Node 20.
  */
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { agenda, bandos, cuandoEnPalabras, entrada, esIA, esRivalidad, guion, historial, limpio, norm, titulo } from "./agenda.mjs";
 
 const json = (f, si) => { try { return existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : si; } catch { return si; } };
@@ -167,6 +167,32 @@ export function contexto(red, sinUsuarios, salidos = new Map(), ahora = new Date
     },
   };
 }
+/**
+ * ¿Hay algo que contestar? Se saltan los vacíos, los que solo etiquetan a alguien y los de puro emoji o signos (nunca se responden y
+ * salían en todas las corridas), y todo lo que tenga más de 14 días.
+ */
+export const contestable = (texto, fecha) => /[\p{L}\p{N}]/u.test(String(texto || "").replace(/@[\w.]+/g, "")) && Date.now() - Date.parse(fecha || 0) <= 14 * 864e5;
+
+/** Texto de una publicación → id de su guion (para lo que John subió a mano o salió del archivo, que no está en los estados). */
+export function indiceGuiones() {
+  const plano = (s) => limpio(s).toLowerCase(), claves = [];
+  for (const f of readdirSync("guiones")) {
+    if (!f.endsWith(".json")) continue;
+    const g = json(`guiones/${f}`, null);
+    if (g?.narrador !== "john") continue;
+    for (const c of [g.copy?.gancho, g.portada?.texto, g.escenas?.[0]?.narracion, (g.caption || "").slice(0, 80)]) {
+      const k = plano(c).slice(0, 50);
+      if (k.length >= 20) claves.push([k, f.slice(0, -5)]);
+    }
+  }
+  return (texto) => {
+    const t = plano(texto);
+    let mejor = "";
+    for (const [k, id] of claves) if (t.includes(k) && id > mejor) mejor = id; // si hay varias, la versión más nueva
+    return mejor;
+  };
+}
+
 /** Toda respuesta de pedido cumplido lleva "ya salió" (así se sabe que ya se avisó, aunque la red no guarde nada más). */
 export const YA_SALIO = /ya sali[oó]/i;
 

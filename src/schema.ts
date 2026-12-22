@@ -250,7 +250,9 @@ export const guionSchema = z.object({
   // con el caption quitando las frases que la revelan.
   //   gancho: lo único que se ve antes del "más" (con el nombre de la marca) · cuerpo: 1-3 frases que dan ganas de ver
   //   envio: a quién mandárselo ("al que mercó hoy en el D1"): Instagram reparte por envíos
-  copy: z.object({ gancho: z.string().max(125).optional(), cuerpo: z.string().max(360).optional(), envio: z.string().max(90).optional() }).optional(),
+  //   pregunta: la que cierra el texto; se contesta en una palabra y sale de la vida de la gente ("¿Frío, caliente o del tarro?")
+  //   busqueda: la frase que alguien escribiría en el buscador y que el video contesta ("¿Quién es el dueño de D1?")
+  copy: z.object({ gancho: z.string().max(125).optional(), cuerpo: z.string().max(360).optional(), envio: z.string().max(90).optional(), pregunta: z.string().max(110).optional(), busqueda: z.string().max(90).optional() }).optional(),
   hashtags: z.array(z.string().regex(/^#\S+$/)).min(3).max(10),
   fuentes: z.array(z.object({ afirmacion: z.string(), url: z.string().url() })),
 }).superRefine((g, ctx) => {

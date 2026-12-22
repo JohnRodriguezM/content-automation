@@ -35,7 +35,7 @@
 import { readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
-import { YA_SALIO, contexto, salidosEn } from "./contexto.mjs";
+import { YA_SALIO, contestable, contexto, indiceGuiones, salidosEn } from "./contexto.mjs";
 
 const G = "https://graph.facebook.com/v24.0";
 const PAGE_ID = "1410419578829120";
@@ -154,12 +154,13 @@ function pendientesDe(hilo, base, fecha, propio) {
 }
 const nuestrasDe = (hilo) => hilo.respuestas.filter((r) => r.nuestra).sort(porFecha).map((r) => ({ texto: r.texto, fecha: r.fecha }));
 
+const porTexto = indiceGuiones();
 async function sinResponderIG(guiones, cx, hilos) {
   const out = [];
   const medios = await todas(`${IG_ID}/media`, { fields: "id,caption,comments_count", limit: "50" }, TOKEN, MEDIOS);
   for (const md of medios) {
     if (!md.comments_count) continue;
-    const guion = guiones.get(String(md.id)) || "";
+    const guion = guiones.get(String(md.id)) || porTexto(md.caption);
     const cs = await todas(`${md.id}/comments`, { fields: "id,text,timestamp,username,like_count,replies.limit(50){id,text,timestamp,username}", limit: "50" });
     for (const c of cs) {
       const hilo = hiloIG(c), propio = c.username === IG_USUARIO;
@@ -182,7 +183,7 @@ async function sinResponderFB(guiones, cx, hilos) {
   const pt = await tokenPagina();
   const videos = await todas(`${PAGE_ID}/videos`, { fields: "id,description", limit: "50" }, pt, MEDIOS);
   for (const v of videos) {
-    const guion = guiones.get(String(v.id)) || "";
+    const guion = guiones.get(String(v.id)) || porTexto(v.description);
     const cs = await todas(`${v.id}/comments`, { fields: "id,message,created_time,like_count,from{id},comments.limit(50){id,message,created_time,from{id}}", limit: "50", filter: "toplevel" }, pt);
     for (const c of cs) {
       const hilo = hiloFB(c), propio = c.from?.id === PAGE_ID;
@@ -209,12 +210,13 @@ async function main() {
       try {
         const hilos = [], cx = contexto(red, sinUsuarios, salidosEn(red)); // quién es la persona, qué dice el video, qué sigue (contexto.mjs)
         const lista = await f(guiones, cx, hilos);
+        lista.splice(0, lista.length, ...lista.filter((c) => contestable(c.texto, c.fecha)));
         const n = (g) => lista.filter(g).length;
         console.log(`== ${red}: ${n((x) => !x.seguimiento && !x.en_pregunta && !x.en_hilo)} comentario(s) sin respuesta, ${n((x) => x.seguimiento)} seguimiento(s), ${n((x) => x.en_pregunta)} respuesta(s) a nuestra pregunta y ${n((x) => x.en_hilo)} de otras personas en hilos nuestros`);
-        const frescos = lista.filter((c) => dias(c.fecha) <= 14), cumplidos = cx.cumplidos(hilos);
-        if (frescos.length || cumplidos.length) console.log(`AGENDA ${JSON.stringify(cx.agenda())}`);
-        for (const post of new Set([...frescos, ...cumplidos].map((c) => c.post))) {
-          const v = cx.video(post, frescos.filter((c) => c.post === post).map((c) => c.texto));
+        const cumplidos = cx.cumplidos(hilos);
+        if (lista.length || cumplidos.length) console.log(`AGENDA ${JSON.stringify(cx.agenda())}`);
+        for (const post of new Set([...lista, ...cumplidos].map((c) => c.post))) {
+          const v = cx.video(post, lista.filter((c) => c.post === post).map((c) => c.texto));
           if (v) console.log(`VIDEO ${JSON.stringify(v)}`);
         }
         for (const c of cumplidos) console.log(`CUMPLIDO ${JSON.stringify(c)}`);

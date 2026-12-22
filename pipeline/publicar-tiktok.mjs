@@ -32,6 +32,7 @@ import { execFileSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
 import path from "node:path";
 import { D, DUENO, esDelDueno, esDelDia, etiquetaIA, vaEn, carpetasDe } from "./duenos.mjs";
+import { textosAlDia } from "./textos.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -89,11 +90,16 @@ async function preparar(id) {
   const mp4 = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4") && !/\.(liviana|crudo)\.mp4$/.test(x));
   const mp4Yt = rutas.find((x) => x.endsWith("-yt.mp4"));
   const txt = rutas.find((x) => x.endsWith(".descripcion.txt"));
-  if (!mp4 || !txt) throw new Error(`no está en Drive (${id}-${D.narrador}*.mp4 y .descripcion.txt)`);
-  const desc = await readFile(await bajar(txt), "utf8");
-  const m = desc.match(/===== TIKTOK[^\n]*=====\n([\s\S]*?)\n\(\d[\d.]* caracteres de [^\n]*\)/);
-  if (!m) throw new Error(`${txt} no tiene la sección TIKTOK`);
-  const texto = m[1].trim();
+  // Los de John se arman al publicar (textos.mjs: dicen cuál es el próximo video); el de Drive queda de respaldo.
+  const fresco = D.narrador === "john" ? textosAlDia(id, log) : null;
+  if (!mp4 || (!txt && !fresco)) throw new Error(`no está en Drive (${id}-${D.narrador}*.mp4 y .descripcion.txt)`);
+  let texto = fresco?.tiktok;
+  if (!texto) {
+    const desc = await readFile(await bajar(txt), "utf8");
+    const m = desc.match(/===== TIKTOK[^\n]*=====\n([\s\S]*?)\n\(\d[\d.]* caracteres de [^\n]*\)/);
+    if (!m) throw new Error(`${txt} no tiene la sección TIKTOK`);
+    texto = m[1].trim();
+  }
   // Título de YouTube: la pregunta de la portada ("¿Quién es el dueño de X?"), que es lo que la gente busca.
   let titulo = "";
   try {
@@ -111,7 +117,7 @@ async function preparar(id) {
     portadaMs = Number.isFinite(a.portadaMs) ? a.portadaMs : portadaMs + (Number(a.ms) || 0);
   } catch {}
   const yt = mp4Yt ? { video: await bajar(mp4Yt), nombre: path.basename(mp4Yt) } : null;
-  return { id, video: await bajar(mp4), nombre: path.basename(mp4), texto, titulo: titulo.slice(0, 100), portadaMs, yt };
+  return { id, video: await bajar(mp4), nombre: path.basename(mp4), texto, textoYouTube: fresco?.youtube || texto, titulo: titulo.slice(0, 100), portadaMs, yt };
 }
 
 // ---------- Zernio ----------
@@ -141,7 +147,7 @@ async function subir(v) {
 async function crear(v, cuando, red) {
   const url = await subir(red === "youtube" && v.yt ? v.yt : v);
   if (red === "youtube" && v.yt) log(`  YT usa la versión de YouTube: ${v.yt.nombre}`);
-  const body = { content: v.texto, mediaItems: [{ type: "video", url }], platforms: [{ platform: red, accountId: CUENTAS[red] }] };
+  const body = { content: red === "youtube" ? v.textoYouTube || v.texto : v.texto, mediaItems: [{ type: "video", url }], platforms: [{ platform: red, accountId: CUENTAS[red] }] };
   if (red === "tiktok") body.tiktokSettings = {
     privacy_level: "PUBLIC_TO_EVERYONE",
     allow_comment: true, allow_duet: true, allow_stitch: true,
@@ -240,11 +246,15 @@ async function prepararCarrusel(id) {
     rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-${D.narrador}*`, "--filter", "- **").split("\n").filter(Boolean);
   const laminas = rutas.filter((x) => /-carrusel-\d+\.jpg$/.test(x)).sort();
   const txt = rutas.find((x) => x.endsWith(".descripcion.txt") && !x.includes("sin-voz")) ?? rutas.find((x) => x.endsWith(".descripcion.txt"));
-  if (laminas.length < 2 || !txt) throw new Error(`no está el carrusel en Drive (${id}-${D.narrador}-carrusel-*.jpg: ${laminas.length}, texto: ${txt ? "sí" : "no"})`);
-  const desc = await readFile(await bajar(txt), "utf8");
-  const m = desc.match(/===== TIKTOK[^\n]*=====\n([\s\S]*?)\n\(\d[\d.]* caracteres de [^\n]*\)/);
-  if (!m) throw new Error(`${txt} no tiene la sección TIKTOK`);
-  const texto = m[1].trim().replace(/créditos en el video/gi, "créditos en cada foto");
+  const fresco = D.narrador === "john" ? textosAlDia(id, log) : null; // el del carrusel no es una copia del texto del video
+  if (laminas.length < 2 || (!txt && !fresco)) throw new Error(`no está el carrusel en Drive (${id}-${D.narrador}-carrusel-*.jpg: ${laminas.length}, texto: ${txt ? "sí" : "no"})`);
+  let texto = fresco?.carrusel;
+  if (!texto) {
+    const desc = await readFile(await bajar(txt), "utf8");
+    const m = desc.match(/===== TIKTOK[^\n]*=====\n([\s\S]*?)\n\(\d[\d.]* caracteres de [^\n]*\)/);
+    if (!m) throw new Error(`${txt} no tiene la sección TIKTOK`);
+    texto = m[1].trim().replace(/créditos en el video/gi, "créditos en cada foto");
+  }
   // Título de la foto (90 caracteres, sin hashtags): la pregunta de la portada, como en YouTube.
   let titulo = "";
   try { titulo = (JSON.parse(await readFile(`guiones/${id}.json`, "utf8")).portada?.texto || "").replace(/\[\[|\]\]/g, "").trim(); } catch {}

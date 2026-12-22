@@ -37,6 +37,7 @@ import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { D, DUENO, carpetasDe, esDelDia, etiquetaIA, vaEn } from "./duenos.mjs";
+import { textosAlDia } from "./textos.mjs";
 
 const V = "v24.0";
 const G = `https://graph.facebook.com/${V}`;
@@ -252,16 +253,21 @@ async function preparar(item) {
     // Copias de revisión (.liviana.mp4 de hoja-video.yml, .crudo.mp4) nunca se publican: solo el render final.
     const n = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4") && !/\.(liviana|crudo)\.mp4$/.test(x));
     const d = rutas.find((x) => x.endsWith(".descripcion.txt") && path.dirname(x) === path.dirname(n || ""));
-    if (!n || !d) throw new Error(`no está en Drive (${ref}-${D.narrador}*)`);
+    // Los de John se arman al publicar (textos.mjs: dicen cuál es el próximo video); el de Drive queda de respaldo.
+    const fresco = D.narrador === "john" ? textosAlDia(ref, log) : null;
+    if (!n || (!d && !fresco)) throw new Error(`no está en Drive (${ref}-${D.narrador}*)`);
     dir = path.dirname(n);
     mp4 = await bajar(dir, path.basename(n));
     const p = rutas.find((x) => x.endsWith(`${ref}-${D.narrador}-portada.jpg`)) ?? rutas.find((x) => x.endsWith(`${ref}-portada.jpg`));
     if (p) portada = await bajar(path.dirname(p), path.basename(p));
-    const txt = await readFile(await bajar(dir, path.basename(d)), "utf8");
-    const m = txt.match(/===== INSTAGRAM[^\n]*=====\n([\s\S]*?)\n=====/);
-    if (!m) throw new Error(`${d} no tiene la sección INSTAGRAM`);
-    // Quita la línea de control "(685 caracteres de 2.200 · …)" que va debajo del texto.
-    caption = m[1].replace(/\n\(\d[\d.]* caracteres de [^\n]*\)\s*$/, "").trim();
+    caption = fresco?.instagram;
+    if (!caption) {
+      const txt = await readFile(await bajar(dir, path.basename(d)), "utf8");
+      const m = txt.match(/===== INSTAGRAM[^\n]*=====\n([\s\S]*?)\n=====/);
+      if (!m) throw new Error(`${d} no tiene la sección INSTAGRAM`);
+      // Quita la línea de control "(685 caracteres de 2.200 · …)" que va debajo del texto.
+      caption = m[1].replace(/\n\(\d[\d.]* caracteres de [^\n]*\)\s*$/, "").trim();
+    }
   } else {
     if (!ARCHIVO) throw new Error(`${DUENO} no tiene archivo`);
     dir = ARCHIVO;
@@ -279,7 +285,8 @@ async function preparar(item) {
         .split("\n").filter(Boolean)[0];
       if (otra) portada = await bajar(path.dirname(otra), path.basename(otra));
     }
-    caption = (await readFile(await bajar(dir, t), "utf8")).trim();
+    // El archivo también estrena texto: el que se arma hoy con su guion (sin contar la respuesta y con el próximo video).
+    caption = textosAlDia(n.replace(/^\d{3}-/, "").replace(/-john-[a-z]+\.mp4$/, ""), log)?.instagram || (await readFile(await bajar(dir, t), "utf8")).trim();
   }
   if (!portada) {
     log(`  ⚠ sin portada: ${item} sale con el primer cuadro del video`);
@@ -472,7 +479,7 @@ function conCanal(caption, red) {
   if (/recreaci[oó]n en 3D/i.test(caption)) return caption; // los de IA no van de dueños de marcas: sin invitación a ese canal
   const linea = red === "fb" ? `📲 Cada día un dueño nuevo en mi canal de WhatsApp: ${CANAL_WHATSAPP}` : "📲 Cada día un dueño nuevo en mi canal de WhatsApp (enlace en el perfil).";
   let t = caption;
-  if (red === "fb") t = t.replace(/📲[^\n]*WhatsApp[^\n]*/g, "").replace(/ y entra al canal de WhatsApp(?=: enlace en el perfil)/g, "").replace(/\n{3,}/g, "\n\n");
+  if (red === "fb") t = t.replace(/(📲|🔎)[^\n]*WhatsApp[^\n]*/g, "").replace(/ y entra al canal de WhatsApp(?=: enlace en el perfil)/g, "").replace(/\n{3,}/g, "\n\n");
   else if (/WhatsApp/i.test(t)) return t;
   const partes = t.trim().split(/\n\n/);
   const i = partes.length && /^#/.test(partes[partes.length - 1]) ? partes.length - 1 : partes.length;
