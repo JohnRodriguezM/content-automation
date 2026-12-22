@@ -166,6 +166,7 @@ async function sinResponderIG(guiones, cx, hilos) {
       const hilo = hiloIG(c), propio = c.username === IG_USUARIO;
       const base = { red: "ig", post: String(md.id), id: c.id, guion, video: primera(md.caption), likes: c.like_count || 0 };
       cx.anotar({ post: base.post, guion, persona: c.username, propio, texto: c.text || "", fecha: c.timestamp, likes: c.like_count || 0, nuestras: nuestrasDe(hilo) });
+      if (propio) for (const r of hilo.respuestas) if (!r.nuestra) cx.anotar({ post: base.post, guion, persona: r.autor, texto: r.texto, fecha: r.fecha }); // votos debajo de nuestra pregunta
       for (const x of [...(propio ? [] : [{ autor: c.username, texto: c.text, fecha: c.timestamp }]), ...hilo.respuestas]) {
         const m = marcaIG(x.autor);
         if (m) console.log(`MARCA ${JSON.stringify({ red: "ig", marca: m, segura: true, id: c.id, guion, texto: sinUsuarios(x.texto || ""), fecha: x.fecha, respondido: hilo.respuestas.some((r) => r.nuestra) })}`);

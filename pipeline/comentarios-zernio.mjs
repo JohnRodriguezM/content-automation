@@ -35,6 +35,7 @@
  *              sobrantes que nadie contestó y deja uno (el fijado, el que tenga respuestas o likes; si no, el primero).
  * Sin dependencias: Node 20.
  */
+import { createHmac } from "node:crypto";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { YA_SALIO, contestable, contexto, indiceGuiones, salidosEn } from "./contexto.mjs";
 
@@ -66,6 +67,7 @@ const NOMBRES_MARCA = new Map([...new Set(MARCAS.values())].map((m) => [m.toLowe
 /** { marca, segura }: segura si coincide el usuario; si solo coincide el nombre visible, puede ser cualquiera. */
 function marcaDe(from) {
   if (!from) return null;
+  if ("marca" in from) return from.marca; // comentario guardado entre corridas (ver "caché")
   for (const k of [from.username, from.handle, from.userName, from.uniqueId]) {
     const m = MARCAS.get(String(k || "").toLowerCase().replace(/^@/, ""));
     if (m) return { marca: m, segura: true };
@@ -135,16 +137,51 @@ async function comentarios(post, cuenta) {
  * Lo mismo, pero un video que falla no tumba a los demás. El 21-dic se borró a mano un video de TikTok y su 400 cortaba la
  * lectura de toda la red: desde las 4:19 p. m. casi ninguna corrida contestó comentarios de TikTok.
  */
-let fallos = 0;
+let fallos = 0, fallo = false; // fallo: si el último video no se pudo leer
 async function comentariosDe(p, cuenta) {
-  try { const c = await comentarios(p.id, cuenta); fallos = 0; return c; }
+  try { const c = await comentarios(p.id, cuenta); fallos = 0; fallo = false; return c; }
   catch (e) {
+    fallo = true;
     if (/: (401|403|429)\b/.test(e.message) || ++fallos >= 5) throw e; // esto sí es de toda la cuenta
     console.log(`· video ${p.id}: sus comentarios no se pudieron leer (${e.message.split(": ").slice(-1)[0]}); sigo con los demás`);
     return [];
   }
 }
 const respondido = (c) => (c.replies || []).some((r) => r.from?.isOwner);
+
+// ---------- caché ----------
+// Leer los comentarios de los ~250 videos tomaba de 3 a 8 minutos en cada corrida, y contestar rápido es lo que hace volver a la gente
+// (25 % en los primeros 30 minutos, 15 % después de 12 horas). Desde el 22-dic solo se vuelven a pedir los videos de los últimos 3 días y
+// los que cambiaron de número de comentarios (en TikTok y YouTube ese número incluye las respuestas); lo demás se guarda entre corridas
+// con actions/cache y se relee completo una vez al día. Se guarda sin usuarios: cada persona es un código que solo sirve para comparar.
+const CACHE = ".estado/comentarios-zernio.json";
+let guardado = { v: 2, desde: Date.now(), posts: {} };
+try { const c = JSON.parse(await readFile(CACHE, "utf8")); if (c.v === 2 && Date.now() - c.desde < 20 * 3600e3) guardado = c; } catch {}
+const persona = (f) => { const k = String(f?.id || f?.username || f?.name || ""); return k ? createHmac("sha256", KEY || "x").update(k).digest("hex").slice(0, 16) : ""; };
+const quien = (f) => ({ id: persona(f), isOwner: !!f?.isOwner, marca: f?.isOwner ? null : marcaDe(f) });
+const ligero = (c) => ({ id: c.id, from: quien(c.from), message: sinUsuarios(c.message || ""), createdTime: c.createdTime, likeCount: c.likeCount || 0, ...(c.isHidden ? { isHidden: true } : {}), ...(c.isPinned ? { isPinned: true } : {}),
+  ...(c.replyCount ? { replyCount: c.replyCount } : {}), ...(c.replies?.length ? { replies: c.replies.map(ligero) } : {}) });
+let pedidosApi = 0;
+async function comentariosGuardados(red, p, cuenta) {
+  const clave = `${red}:${p.id}`, g = guardado.posts[clave];
+  const nuevo = Date.now() - Date.parse(p.createdTime || 0) < 3 * 864e5;
+  if (g && !nuevo && g.n === p.commentCount) return g.c;
+  pedidosApi++;
+  const c = (await comentariosDe(p, cuenta)).map(ligero);
+  if (!fallo) guardado.posts[clave] = { n: p.commentCount, c }; // si falló, no se guarda vacío
+  return c;
+}
+async function respuestasGuardadas(post, cuenta, c) {
+  if (c.completo || (c.replyCount || 0) <= (c.replies || []).length) return c.replies || [];
+  pedidosApi++;
+  c.replies = (await respuestas(post, cuenta, c)).map((r) => ("marca" in (r.from || {}) ? r : ligero(r)));
+  c.completo = true;
+  return c.replies;
+}
+async function guardarCache() {
+  await mkdir(".estado", { recursive: true });
+  await writeFile(CACHE, JSON.stringify(guardado));
+}
 const porHora = (a, b) => String(a.createdTime).localeCompare(String(b.createdTime));
 /** El hilo completo (últimos 8 mensajes), para que la respuesta siga la conversación y no la repita. */
 const conversacion = (c, reps) => [c, ...reps.slice().sort(porHora)].slice(-8)
@@ -189,15 +226,17 @@ async function main() {
         const cx = contexto(red, sinUsuarios, salidosEn(red)); // quién es la persona, qué dice el video, qué sigue (contexto.mjs)
         for (const p of await postsConComentarios(cuenta)) {
           const guion = guionDe(p.content);
-          for (const c of await comentariosDe(p, cuenta)) {
+          for (const c of await comentariosGuardados(red, p, cuenta)) {
             cx.anotar({ post: p.id, guion, persona: c.from?.id || c.from?.username, propio: !!c.from?.isOwner, texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0,
               nuestras: (c.replies || []).filter((r) => r.from?.isOwner).sort(porHora).map((r) => ({ texto: r.message || "", fecha: r.createdTime })) });
             if (c.isHidden) continue;
             if (c.from?.isOwner) {
               // Respuestas a nuestro propio comentario (la pregunta fijada): cada una se contesta una vez.
               if (!c.replyCount) continue;
-              for (const r of await respuestas(p.id, cuenta, c)) {
-                if (r.from?.isOwner || r.isHidden || respondidos.has(r.id)) continue;
+              for (const r of await respuestasGuardadas(p.id, cuenta, c)) {
+                if (r.from?.isOwner || r.isHidden) continue;
+                cx.anotar({ post: p.id, guion, persona: r.from?.id || r.from?.username, texto: r.message || "", fecha: r.createdTime, likes: r.likeCount || 0 }); // cuenta como voto y como visita
+                if (respondidos.has(r.id)) continue;
                 if (!reciente(r.createdTime)) continue;
                 const mr = marcaDe(r.from);
                 if (mr) { console.log(`MARCA ${JSON.stringify({ red, marca: mr.marca, segura: mr.segura, post: p.id, id: r.id, hilo: c.id, guion, texto: sinUsuarios(r.message || ""), fecha: r.createdTime })}`); continue; }
@@ -214,7 +253,7 @@ async function main() {
               lista.push({ red, post: p.id, id: c.id, guion, video: String(p.content || "").slice(0, 120), texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0, ...(mc ? { marca: mc.marca, no_responder: true } : {}), _p });
               continue;
             }
-            const reps = await respuestas(p.id, cuenta, c);
+            const reps = await respuestasGuardadas(p.id, cuenta, c);
             const nuestras = reps.filter((r) => r.from?.isOwner).sort(porHora);
             hilos.push({ post: p.id, id: c.id, texto: c.message || "", fecha: c.createdTime, nuestras: nuestras.map((r) => ({ texto: r.message || "", fecha: r.createdTime })) });
             const s = seguimientoDe(c, reps);
@@ -248,6 +287,8 @@ async function main() {
         }
       } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
     }
+    await guardarCache();
+    console.log(`== lecturas a Zernio: ${pedidosApi} (guardados: ${Object.keys(guardado.posts).length} videos)`);
     return;
   }
   if (MODO === "auditar") {
@@ -416,7 +457,10 @@ async function main() {
   if (MODO === "megusta") {
     let n = 0, fallas = 0;
     const cuenta = CUENTAS.tiktok;
-    for (const p of await postsConComentarios(cuenta)) {
+    // Solo los videos de los últimos 10 días y los que tuvieron movimiento: antes releía los ~250 cada media hora
+    const movidos = (await postsConComentarios(cuenta)).filter((p) => Date.now() - Date.parse(p.createdTime || 0) < 10 * 864e5 || (guardado.posts[`tiktok:${p.id}`] && guardado.posts[`tiktok:${p.id}`].n !== p.commentCount));
+    for (const p of movidos) {
+      if (n >= MAX_LIKES || fallas >= 5) break;
       for (const c of await comentariosDe(p, cuenta)) {
         if (n >= MAX_LIKES || fallas >= 5) break;
         if (c.from?.isOwner || c.isLiked || c.isHidden || NO_LIKE.test(c.message || "")) continue;

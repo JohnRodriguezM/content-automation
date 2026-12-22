@@ -50,8 +50,20 @@ jobs:
           path: .estado/respondidos-zernio.json
           key: respondidos-zernio-${{ github.run_id }}
           restore-keys: respondidos-zernio-
+      # Comentarios ya leídos (sin usuarios), para no volver a pedir los videos que no cambiaron
+      - if: env.MODO == 'leer' || env.MODO == 'megusta'
+        uses: actions/cache/restore@v4
+        with:
+          path: .estado/comentarios-zernio.json
+          key: comentarios-zernio-v2-${{ github.run_id }}
+          restore-keys: comentarios-zernio-v2-
       - name: Comentarios
         run: node pipeline/comentarios-zernio.mjs
+      - if: always() && env.MODO == 'leer' && hashFiles('.estado/comentarios-zernio.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .estado/comentarios-zernio.json
+          key: comentarios-zernio-v2-${{ github.run_id }}
       - if: always() && env.MODO == 'responder' && hashFiles('.estado/respondidos-zernio.json') != ''
         uses: actions/cache/save@v4
         with:
