@@ -84,6 +84,13 @@ export const Entero: React.FC<{ t: string }> = ({ t }) => (
   <>{t.split(/(\s+)/).map((w, i) => (/\S-\S/.test(w) ? <span key={i} style={{ whiteSpace: "nowrap" }}>{w}</span> : <React.Fragment key={i}>{w}</React.Fragment>))}</>
 );
 
+/** "#1" o "N.º 2" es un puesto, no una cantidad: ni cuenta desde cero ni se compara por tamaño (el #1 saldría con la barra más corta). */
+export const esPuesto = (t: string) => /^\s*(#|n\s?[.º°])/i.test(t);
+const cantidad = (t: string) => (esPuesto(t) ? null : leerNumero(t));
+
+/** Ancho aproximado, en em de Anton, de una cifra o etiqueta corta en mayúsculas ("86,84 %", "AGO→MAR"). */
+export const anchoCifra = (t: string) => [...t].reduce((n, x) => n + (/\d/.test(x) ? 0.5 : x === "%" ? 0.78 : /[.,\s]/.test(x) ? 0.26 : /[→←]/.test(x) ? 1.15 : 0.54), 0);
+
 const Partes: React.FC<{ texto: string; marcado: (t: string, i: number) => React.ReactNode }> = ({ texto, marcado }) => (
   <>{texto.split(/(\[\[[^\]]+\]\])/).filter(Boolean).map((t, i) => (t.startsWith("[[") ? marcado(t.slice(2, -2), i) : <Entero key={i} t={t} />))}</>
 );
@@ -230,10 +237,10 @@ const Recuerdo: React.FC<{ img?: Imagen; dur: number; seed: string; top?: number
 /** Cifra enorme que cuenta. */
 const Cifra: React.FC<{ v: Extract<Motion, { tipo: "dato" }>; img?: Imagen; dur: number; seed: string; c: Color }> = ({ v, img, dur, seed, c }) => {
   const f = useCurrentFrame();
-  const num = leerNumero(v.valor);
+  const num = cantidad(v.valor);
   const p = salida((f - 2) / Math.min(24, dur * 0.55));
   const texto = num && !num.anio ? num.escribir(num.n * p) : v.valor;
-  const tam = Math.min(430, 900 / [...v.valor].reduce((n, x) => n + (/\d/.test(x) ? 0.5 : x === "%" ? 0.78 : /[.,\s]/.test(x) ? 0.26 : /[→←]/.test(x) ? 1.15 : 0.54), 0));
+  const tam = Math.min(430, 900 / anchoCifra(v.valor));
   const e = useResorte(0, 240, 12);
   const golpe = f > Math.min(24, dur * 0.55) ? 1 + 0.05 * Math.max(0, 1 - (f - Math.min(24, dur * 0.55)) / 6) : 1;
   return (
@@ -253,18 +260,18 @@ const Cifra: React.FC<{ v: Extract<Motion, { tipo: "dato" }>; img?: Imagen; dur:
 /** Dos bloques que crecen a su proporción (o dos fechas, si los valores son años). */
 const Contraste: React.FC<{ v: Extract<Motion, { tipo: "contraste" }>; seed: string; c: Color }> = ({ v, seed, c }) => {
   const f = useCurrentFrame();
-  const a = leerNumero(v.antes.valor), b = leerNumero(v.despues.valor);
+  const a = cantidad(v.antes.valor), b = cantidad(v.despues.valor);
   const compara = a && b && !a.anio && !b.anio && a.n >= 0 && b.n >= 0;
   const max = compara ? Math.max(a.n, b.n) || 1 : 1;
   const fila = (lado: typeof v.antes, num: typeof a, k: number) => {
     const p = salida((f - 2 - k * 9) / 18);
-    const frac = compara ? Math.max(0.3, num!.n / max) : 1;
+    const frac = compara ? Math.max(0.4, num!.n / max) : 1;
     const fondo = k ? c.acento : c.tinta, tinta = k ? c.sobre : c.fondo;
     return (
       <div key={k} style={{ height: 380, display: "flex", flexDirection: "column", justifyContent: "flex-end" }}>
         <div style={{ fontFamily: MEDIA, fontWeight: 700, fontSize: 46, color: c.tinta, textTransform: "uppercase", marginBottom: 12, opacity: p }}>{lado.texto}</div>
         <div style={{ width: `${frac * 100 * p}%`, minWidth: 40, height: 270, background: fondo, display: "flex", alignItems: "center", overflow: "hidden", boxShadow: "12px 14px 0 rgba(10,10,14,0.35)" }}>
-          <div style={{ fontFamily: GRANDE, fontSize: ajusta(lado.valor.replace(/\s/g, ""), Math.max(300, 900 * frac - 60), 240, 210, 0.5), color: tinta, whiteSpace: "nowrap", paddingLeft: 34, textTransform: "uppercase" }}>
+          <div style={{ fontFamily: GRANDE, fontSize: Math.min(210, (920 * frac - 62) / anchoCifra(lado.valor.toUpperCase())), color: tinta, whiteSpace: "nowrap", paddingLeft: 34, textTransform: "uppercase" }}>
             {num && !num.anio ? num.escribir(num.n * p) : lado.valor}
           </div>
         </div>
@@ -429,8 +436,15 @@ const Mapa: React.FC<{ v: Extract<Motion, { tipo: "mapa" }>; dur: number; efecto
       {d.xy.map(([x, y], i) => {
         const sx = 540 + (x - 540) * zoom, sy = 780 + (y - 780) * zoom;
         const izq = sx > 560;
+        const caja = (k: number) => {
+          const [kx, ky] = d.xy[k], largo = puntos[k].etiqueta.length * 21 + 44, der = kx > 560;
+          const x0 = der ? Math.min(W - 40, kx + 30) - largo : Math.max(40, kx - 30);
+          return { x0, x1: x0 + largo, y: ky - 112 };
+        };
+        const yo = caja(i);
+        const choca = d.xy.slice(0, i).some((_, k) => { const o = caja(k); return Math.abs(o.y - yo.y) < 74 && o.x0 < yo.x1 && yo.x0 < o.x1; });
         return f < llegada(i) ? null : (
-          <div key={i} style={{ position: "absolute", top: sy - 112 - (i % 2) * 0, ...(izq ? { right: Math.max(40, W - sx - 30) } : { left: Math.max(40, sx - 30) }) }}>
+          <div key={i} style={{ position: "absolute", top: choca ? sy + 40 : sy - 112, ...(izq ? { right: Math.max(40, W - sx - 30) } : { left: Math.max(40, sx - 30) }) }}>
             <Pegatina fondo="#101014" tinta="#fff" tam={44} rot={izq ? 1.5 : -1.5} desde={llegada(i)}>{puntos[i].etiqueta}</Pegatina>
           </div>
         );
@@ -737,7 +751,7 @@ const Encabezado: React.FC<{ g: Guion; caps: Capitulo[]; inicio: number; fin: nu
       </div>
       <div style={{ display: "flex", alignItems: "center", gap: 0, marginTop: 14 }}>
         {cap.texto && <div style={{ background: color, color: tinta, fontFamily: GRANDE, fontSize: 46, lineHeight: 1.1, padding: "5px 20px 9px", textTransform: "uppercase", border: "4px solid #101014", transform: `scale(${0.8 + 0.2 * e})`, transformOrigin: "0% 50%", whiteSpace: "nowrap" }}>{cap.texto}</div>}
-        <div style={{ background: "#101014", color: "#fff", fontFamily: MEDIA, fontWeight: 700, fontSize: pregunta.length > 34 ? 30 : 38, lineHeight: 1.1, padding: "14px 18px", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", maxWidth: cap.texto ? 640 : 940 }}>{pregunta}</div>
+        <div style={{ background: "#101014", color: "#fff", fontFamily: MEDIA, fontWeight: 700, fontSize: pregunta.length > 44 ? 27 : pregunta.length > 34 ? 30 : 38, lineHeight: 1.1, padding: pregunta.length > 44 ? "3px 18px" : "14px 18px", whiteSpace: pregunta.length > 44 ? "normal" : "nowrap", overflow: "hidden", textOverflow: "ellipsis", maxWidth: cap.texto ? 640 : 940 }}>{pregunta}</div>
       </div>
     </div>
   );

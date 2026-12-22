@@ -51,8 +51,8 @@ async function commons(q: string): Promise<Foto[]> {
       i--;
       continue;
     }
-    for (const p of Object.values(j.query?.pages ?? {}) as any[]) todas.set(p.pageid, { ...todas.get(p.pageid), ...p });
-    if (!j.continue) break;
+    for (const p of Object.values(j.query?.pages ?? {}) as any[]) todas.set(p.pageid, { ...todas.get(p.pageid), ...p, imageinfo: todas.get(p.pageid)?.imageinfo ?? p.imageinfo });
+    if (!j.continue || j.continue.iistart) break;
     sigue = j.continue;
   }
   const paginas = [...todas.values()].sort((a, b) => a.index - b.index);

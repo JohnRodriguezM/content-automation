@@ -9,7 +9,7 @@ import "@fontsource/oswald/700.css";
 import "@fontsource/inter/800.css";
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
-import { Fondo, Pegatina, ajusta, limpio, type Color } from "./Impacto";
+import { Fondo, Pegatina, ajusta, esPuesto, limpio, type Color } from "./Impacto";
 import { leerNumero } from "./Documental";
 import { escenasCarrusel, laminasDe } from "./carrusel-laminas";
 import type { Escena, Guion, Imagen, Motion } from "./schema";
@@ -60,7 +60,7 @@ const Pieza: React.FC<{ m: Motion; c: Color; img?: Imagen }> = ({ m, c, img }) =
     }
     case "contraste": {
       // Si son dos cifras, cada barra mide lo que vale (7 contra 16,9 se ve de una)
-      const na = leerNumero(m.antes.valor), nb = leerNumero(m.despues.valor);
+      const na = esPuesto(m.antes.valor) ? null : leerNumero(m.antes.valor), nb = esPuesto(m.despues.valor) ? null : leerNumero(m.despues.valor);
       const compara = na && nb && !na.anio && !nb.anio && na.n >= 0 && nb.n >= 0;
       const max = compara ? Math.max(na.n, nb.n) || 1 : 1;
       return (

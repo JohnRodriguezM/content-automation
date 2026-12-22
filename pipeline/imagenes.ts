@@ -91,8 +91,13 @@ async function consultarCommons(params: Record<string, string>): Promise<any[]> 
       vuelta--;
       continue;
     }
-    for (const p of Object.values(j.query?.pages ?? {}) as any[]) juntas.set(p.title, { ...juntas.get(p.title), ...p });
-    if (!j.continue) break;
+    for (const p of Object.values(j.query?.pages ?? {}) as any[]) {
+      const antes = juntas.get(p.title);
+      juntas.set(p.title, { ...antes, ...p, imageinfo: antes?.imageinfo ?? p.imageinfo });
+    }
+    // Con un solo título, `iistart` no trae lo que falta sino la versión anterior del archivo (sin licencia): seguirla hacía
+    // descartar cualquier foto que tuviera más de una versión subida.
+    if (!j.continue || j.continue.iistart) break;
     sigue = j.continue;
   }
   return [...juntas.values()].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
