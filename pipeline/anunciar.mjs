@@ -182,7 +182,7 @@ const textoFijado = (g) => {
   if (limpio(g?.fijado)) return limpio(g.fijado).slice(0, 150);
   const pregunta = limpio(g?.pregunta_principal);
   if (!pregunta) return "";
-  if (!g.dia && /^¿(qui[eé]n(es)?|de qui[eé]n(es)?|de d[oó]nde)\s+(es|son)\b/i.test(pregunta)) return "¿Qué marca investigo después? La más pedida va primero 👇";
+  if (!g.dia && /^(¿(qui[eé]n(es)?|de qui[eé]n(es)?|de d[oó]nde)\s+(es|son)\b|s[ií]gue(me|nos)\b)/i.test(pregunta)) return "¿Qué marca investigo después? La más pedida va primero 👇";
   return `${pregunta} 👇`.slice(0, 150);
 };
 

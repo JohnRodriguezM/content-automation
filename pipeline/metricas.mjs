@@ -9,6 +9,9 @@
  *           su continuación (historial con "parte_de" = ese guion), o "" si todavía no tiene.
  *   semana  todos los videos de los últimos DIAS (14) días en las 4 redes:  VIDEO {...}, y los seguidores de cada cuenta:
  *           CUENTA {...}. Las métricas que una red no da salen como null.
+ * Desde el 22-dic las filas de TikTok traen lo que decide si un video pega: `seg2` y `seg3` (% de la gente que sigue en los segundos 2 y
+ * 3), `nuevos` (% de quienes lo vieron que nunca habían visto la cuenta), `parati` (% que llegó por el feed Para ti), `co` (% de
+ * Colombia) y `quitado` (TikTok o alguien lo quitó). Lo que Zernio da por publicado y nunca quedó público sale como  ALERTA {...}.
  * Nunca imprime claves ni nombres de usuario. Sin dependencias: Node 20.
  */
 import { readFile, readdir } from "node:fs/promises";
@@ -109,15 +112,32 @@ function datosGuion(id) {
 
 // ---------- Zernio (TikTok y YouTube) ----------
 async function postsZernio(red, desde) {
-  const out = [];
-  for (let page = 1; page <= 10; page++) {
-    const j = await z(`/analytics?accountId=${CUENTAS[red]}&fromDate=${fechaUTC(desde)}&sortBy=date&order=desc&limit=40&page=${page}&view=summary`);
+  // view=full trae la curva de retención y la audiencia de TikTok; si la API devuelve páginas más cortas, se sigue hasta que no haya más
+  const vistos = new Map();
+  const limite = red === "tiktok" ? 20 : 40;
+  for (let page = 1; page <= 40; page++) {
+    const j = await z(`/analytics?accountId=${CUENTAS[red]}&fromDate=${fechaUTC(desde)}&sortBy=date&order=desc&limit=${limite}&page=${page}&view=${red === "tiktok" ? "full" : "summary"}`);
     const posts = j.posts || [];
     if (page === 1) console.log(`SYNC ${JSON.stringify({ red, ultima: j.overview?.lastSync || null, total: j.overview?.totalPosts ?? null })}`);
-    out.push(...posts);
+    for (const p of posts) vistos.set(p._id, p);
     if (!posts.length || page >= (j.pagination?.pages || 1)) break;
   }
+  const out = [...vistos.values()];
+  for (const p of out) if (p.publishedAt && videoId(p.platformPostUrl || p.platforms?.[0]?.platformPostUrl || "")) salidos.push({ red, t: Date.parse(p.publishedAt) });
   return out.filter((p) => p.publishedAt && new Date(p.publishedAt) >= desde && (p.status || "published") === "published");
+}
+const pct = (x) => (x == null ? null : Math.round(x * 1000) / 10);
+/** Lo que el publicador tiene como "published" pero sin enlace público: TikTok no lo dejó pasar (Baloto y Gato Negro, dic-2026). */
+const salidos = []; // { red, t }: hora de cada post que sí es público (a veces el estado se queda sin enlace aunque el post exista)
+async function alertas(desde) {
+  if (!existsSync("publicar/estado-tiktok.json")) return;
+  const e = JSON.parse(await readFile("publicar/estado-tiktok.json", "utf8"));
+  for (const [red, posts] of Object.entries(e.posts || {})) for (const [id, p] of Object.entries(posts)) {
+    if (p?.estado !== "published" || videoId(p.url) || !p.en || new Date(p.en) < desde || Date.now() - Date.parse(p.en) < 6 * 3600e3) continue;
+    const t = Date.parse(/^\d{4}-/.test(p.cuando || "") ? `${p.cuando}:00-05:00` : p.en);
+    if (salidos.some((x) => x.red === red && Math.abs(x.t - t) < 20 * 60e3)) continue;
+    console.log(`ALERTA ${JSON.stringify({ red, guion: id, problema: "Zernio lo da por publicado y no tiene enlace público: revisar en la app", programado: p.cuando || "" })}`);
+  }
 }
 function filaZernio(red, p, ahora) {
   const a = p.analytics || {};
@@ -127,7 +147,7 @@ function filaZernio(red, p, ahora) {
   return {
     red,
     post: p._id,
-    url: url.split("?")[0],
+    url: red === "youtube" ? (videoId(url) ? `https://www.youtube.com/watch?v=${videoId(url)}` : url) : url.split("?")[0],
     publicado: bogota(p.publishedAt),
     horas: Math.round(((ahora - new Date(p.publishedAt)) / 3600e3) * 10) / 10,
     vistas,
@@ -140,6 +160,11 @@ function filaZernio(red, p, ahora) {
     completado: a.completionRate != null ? Math.round(a.completionRate * 1000) / 10 : null,
     promedio_s: a.igReelsAvgWatchTime ? Math.round(a.igReelsAvgWatchTime / 100) / 10 : null,
     duracion_s: a.videoDurationSeconds ? Math.round(a.videoDurationSeconds * 10) / 10 : null,
+    ...(red === "tiktok" ? {
+      seg2: pct(a.retentionCurve?.["2"]), seg3: pct(a.retentionCurve?.["3"]), nuevos: pct(a.audienceTypes?.newViewer), parati: pct(a.impressionSources?.forYou),
+      co: pct(a.audienceCountries?.CO), perfil: a.profileViews ?? null,
+      ...(["unavailable", "not_found", "removed"].includes(p.platforms?.[0]?.syncStatus) || p.platforms?.[0]?.errorCode === "post_not_found" ? { quitado: true } : {}),
+    } : {}),
     ...(id ? datosGuion(id) : { guion: "", texto: String(p.content || "").slice(0, 80) }),
   };
 }
@@ -251,6 +276,7 @@ async function main() {
     }
     try { for (const f of await filasMeta(desde, ahora)) console.log(`VIDEO ${JSON.stringify(f)}`); }
     catch (e) { console.log(`== ig/fb: ✘ ${e.message}`); }
+    await alertas(desde);
     for (const c of await cuentas()) console.log(`CUENTA ${JSON.stringify(c)}`);
     console.log(`== semana: últimos ${DIAS} días (hasta ${bogota(ahora.toISOString())} de Bogotá)`);
     return;

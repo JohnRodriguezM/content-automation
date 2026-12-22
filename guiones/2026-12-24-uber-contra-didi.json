@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-24-uber-contra-didi",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Uber]] o [[DiDi]]?",
+    "dato": "Uno tiene un pedazo del otro",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Uber contra DiDi: en 2016 Uber le vendió su negocio en China a DiDi a cambio de acciones; en su reporte de 2024 a la SEC tenía el 11,8 % de DiDi y al 30-sep-2026 esa inversión valía US$2.061 millones; Uber salió de Colombia en 2020 y volvió unos 20 días después; DiDi llegó en 2019 y sumó más de 2 millones de usuarios nuevos en 2025",
+  "pregunta_principal": "¿Tú pides Uber o DiDi?",
+  "respuesta": [
+    "Uber tiene un pedazo de DiDi"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Uber y DiDi se pelean tu próxima carrera. Pero uno es dueño de un pedazo del otro. ¿Cuál?",
+      "titulo": "Uber contra [[DiDi]]",
+      "destacar": [
+        "pedazo"
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2020, tras una orden de la SIC, Uber se fue de Colombia. Volvió unos veinte días después.",
+      "destacar": [
+        "veinte días"
+      ],
+      "fecha": "2020",
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "20 días",
+          "etiqueta": "Uber por fuera de Colombia, 2020",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "DiDi, que es china, había llegado en 2019.",
+      "destacar": [
+        "china"
+      ],
+      "fecha": "2019",
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "pekin",
+          "etiqueta": "DiDi · Pekín, China"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y solo en 2025 sumó más de dos millones de usuarios nuevos aquí.",
+      "destacar": [
+        "dos millones"
+      ],
+      "fecha": "2025",
+      "segun": "según DiDi",
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+2 mill.",
+          "etiqueta": "usuarios nuevos en Colombia, 2025",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero la pelea venía de China. En 2016, Uber le vendió allá su negocio.",
+      "destacar": [
+        "2016",
+        "vendió"
+      ],
+      "fecha": "2016",
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Uber le [[vendió]] su negocio en China"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] ¿Cómo le pagaron? Con acciones. Por eso Uber tiene un pedazo de DiDi.",
+      "destacar": [
+        "acciones",
+        "pedazo"
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "En septiembre, ese pedazo valía más de 2.000 millones de dólares.",
+      "destacar": [
+        "2.000 millones"
+      ],
+      "fecha": "SEP. 2026",
+      "segun": "según Uber",
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$2.061M",
+          "etiqueta": "vale su parte de DiDi",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú qué pides: Uber o DiDi?",
+      "destacar": [
+        "Uber",
+        "DiDi"
+      ],
+      "imagenes": []
+    }
+  ],
+  "caption": "Uber contra DiDi. En 2020, Uber dejó de operar en Colombia después de una orden de la Superintendencia de Industria y Comercio en un caso de competencia desleal con Cotech (Taxis Libres), y volvió unos 20 días después con otro modelo de contrato (Portafolio y El Tiempo, 20 feb. 2020).\n\nDiDi, la empresa china, empezó en Bogotá a mediados de 2019 (La República y TechCrunch, 5 jun. 2019). Según sus resultados, en 2025 sumó más de 2 millones de usuarios nuevos en Colombia (Valora Analitik y ENTER.CO, 19 feb. 2026).\n\nLa pelea viene de China: en 2016, Uber le vendió su negocio allá a DiDi y recibió acciones. En su reporte de mayo de 2024 a la SEC, Uber tenía el 11,8 % de las acciones clase A de DiDi, y al 30 de septiembre de 2026 esa inversión valía US$2.061 millones (Uber, informe trimestral).\n\nFuentes: Portafolio (20 feb. 2020), El Tiempo (20 feb. 2020), La República (5 jun. 2019), Valora Analitik (19 feb. 2026), Uber (SEC, 2024 y 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Uber",
+    "#DiDi",
+    "#Colombia",
+    "#Transporte",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Uber dejó de operar en Colombia a comienzos de 2020 tras la orden de la SIC en el caso Cotech y volvió unos 20 días después",
+      "url": "https://www.portafolio.co/economia/el-retiro-de-uber-solo-le-duro-20-dias-volvio-con-nuevo-plan-538317"
+    },
+    {
+      "afirmacion": "Uber reanudó el servicio en Colombia el 20 de febrero de 2020",
+      "url": "https://www.eltiempo.com/tecnosfera/apps/las-razones-por-las-que-uber-pudo-volver-a-colombia-464208"
+    },
+    {
+      "afirmacion": "DiDi, multinacional china, inició operaciones en Bogotá en 2019",
+      "url": "https://www.larepublica.co/empresas/la-app-china-de-movilidad-sostenible-didi-inicio-operaciones-en-bogota-2870120"
+    },
+    {
+      "afirmacion": "DiDi llegó a Bogotá en junio de 2019 y en 2016 compró el negocio de Uber en China con inversión mutua",
+      "url": "https://techcrunch.com/2019/06/05/didi-chile-colombia-latin-america"
+    },
+    {
+      "afirmacion": "DiDi sumó más de 2 millones de usuarios nuevos en Colombia en 2025",
+      "url": "https://www.valoraanalitik.com/didi-fortalece-su-operacion-en-colombia-con-2-millones-de-nuevos-usuarios-y-mayor-adopcion-en-ciudades-intermedias/"
+    },
+    {
+      "afirmacion": "DiDi: más de 2 millones de cuentas nuevas en 2025",
+      "url": "https://www.enter.co/colombia/apps-movilidad-colombia-2025-didi-uber-yango/"
+    },
+    {
+      "afirmacion": "Uber tenía el 11,8 % de las acciones clase A de DiDi (reporte a la SEC del 8 de mayo de 2024)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000155278124000294/e24229_uberdidiy-sc13d.htm"
+    },
+    {
+      "afirmacion": "La inversión de Uber en DiDi valía US$2.061 millones al 30 de septiembre de 2026 (US$3.011 millones al cierre de 2025)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm"
+    },
+    {
+      "afirmacion": "En 2016 Uber China se fusionó con DiDi y Uber recibió acciones (interés económico de cerca del 17,7 %)",
+      "url": "https://www.stratrix.com/counterfactuals/why-uber-sold-its-china-business"
+    }
+  ],
+  "copy": {
+    "gancho": "Uber y DiDi se pelean tu próxima carrera 🚗 Pero uno es dueño de un pedazo del otro. ¿Cuál?",
+    "cuerpo": "Uber salió de Colombia en 2020 y volvió unos 20 días después. DiDi llegó en 2019 y solo en 2025 sumó más de 2 millones de usuarios nuevos. Lo raro es lo que pasó entre los dos en China.",
+    "envio": "a quien siempre compara las dos apps antes de pedir"
+  },
+  "fijado": "¿Cuál te sale más barata hoy: Uber, DiDi o inDrive? 👇"
+}

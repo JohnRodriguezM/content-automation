@@ -62,6 +62,8 @@ los primeros 2-3 explicados se mide el % que lo ve completo y los seguidores por
 
 ## Cómo se ve (plantilla "ia")
 
+**Diseño nuevo desde el 22-dic (`src/IA2.tsx`): un elenco de robots 3D propios sobre fondos de color.** El JSON no cambia: mismos visuales y campos. Cada escena se ve en 2 o 3 tomas (general, acercamiento con el dato, contraplano), así que `titulo` sale en la primera y `etiqueta` desde la segunda. El cuadro 0 es la portada: `portada.texto` gigante y la escena 3D del gancho; por eso **el visual de la primera escena tiene que ser el momento raro de la noticia** (boda, red, alerta, apagado, versus, hija…), no `neuronal` ni `chip`. `chip` funciona como nombre del capítulo: se queda arriba hasta que otra escena traiga uno nuevo. Con el rediseño el render tarda mucho menos.
+
 `"plantilla": "ia"`, `"pilar": "tecnologia"`, `"narrador": "john"`, y en cada escena `"imagenes": []` y un `"ia"`.
 Sin fotos ni video generado con IA (decisión de John, 21-dic): todo es motion 3D hecho con código (src/IA.tsx) y,
 cuando haya, escenas de Blender. Cada escena tiene UN visual que muestra lo que dice la frase, y nunca el mismo visual dos veces seguidas:
@@ -95,6 +97,9 @@ mensaje a John: así se agrega a la plantilla.
 
 ## Textos
 
-`caption`: mini-artículo de 2-4 párrafos con cada dato y su medio, la frase "Las imágenes son una recreación en 3D."
-y al final "Fuentes: medio (fecha), …". Hashtags 4-6: #InteligenciaArtificial, la empresa, el tema (#AgentesDeIA,
+`caption`: mini-artículo de 2-4 párrafos con cada dato y su medio, la frase "Las imágenes son una recreación en 3D." y al
+final "Fuentes: medio (fecha), …" (es el respaldo). **Lo que se publica es `copy`** (mismas reglas de "Texto para publicar" en
+GUIA-GUIONES.md): `gancho` ≤125 caracteres con el nombre de la empresa y el momento raro; `cuerpo` ≤360, 1 a 3 frases sin contar el
+giro; `envio`, a quién mandárselo ("a quien le dice «por favor» a ChatGPT"). Y **`fijado`** ≤145: una pregunta para la gente
+("¿Te dio risa o te dio miedo? 👇"). Hashtags 4-6: #InteligenciaArtificial, la empresa, el tema (#AgentesDeIA,
 #ChatGPT…). En el historial: `"categoria": "ia"`, `"experimento": "IA2"` (explicado; "IA1" eran los cortos), franja "16:30" o "21:00".

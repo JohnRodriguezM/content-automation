@@ -1,7 +1,7 @@
 /**
  * Hoja de cuadros de un guion sin gastar voz ni red: para revisar el diseño antes de lanzar el render de verdad.
  *   npx tsx scripts/cuadros.ts guiones/<id>.json <salida.jpg> [comp=Impacto] [cada=0.5] [desde=0] [hasta=fin] [cara=1]
- * Sin las fotos descargadas usa las de public/prueba/*.jpg como relleno. Necesita REMOTION_BROWSER (Chrome).
+ * Con comp=Carrusel saca las láminas del carrusel en vez de los cuadros. Sin las fotos descargadas usa las de public/prueba/*.jpg como relleno. Necesita REMOTION_BROWSER (Chrome).
  */
 import { mkdir, readFile, readdir, rm } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -11,6 +11,7 @@ import { bundle } from "@remotion/bundler";
 import { openBrowser, renderStill, selectComposition } from "@remotion/renderer";
 import { guionSchema } from "../src/schema";
 import { estimarTiming } from "../src/timing";
+import { laminasDe } from "../src/carrusel-laminas";
 
 const RAIZ = path.resolve(__dirname, "..");
 const [archivo, salida] = process.argv.slice(2);
@@ -38,19 +39,31 @@ const op = (n: string, d: string) => process.argv.find((a) => a.startsWith(`${n}
   const browserExecutable = process.env.REMOTION_BROWSER || null;
   const chromeMode = (process.env.REMOTION_CHROME_MODE || "headless-shell") as "headless-shell" | "chrome-for-testing";
   const puppeteerInstance = await openBrowser("chrome", { browserExecutable, chromeMode });
+  const dir = path.join(RAIZ, "out/cuadros");
+  await rm(dir, { recursive: true, force: true }); await mkdir(dir, { recursive: true });
+  const hoja = (n: number, col: number) => execFileSync("ffmpeg", ["-v", "error", "-y", "-framerate", "1", "-i", path.join(dir, "%03d.jpg"), "-vf", `tile=${col}x${Math.ceil(n / col)}:padding=6:color=white`, "-frames:v", "1", "-q:v", "3", salida]);
+  if (comp === "Carrusel") {
+    const n = laminasDe(guion);
+    for (let lamina = 1; lamina <= n; lamina++) {
+      const inputProps = { guion, lamina, usuario: "@johnjrodriguez_" };
+      const k = await selectComposition({ serveUrl, id: comp, inputProps, puppeteerInstance, browserExecutable, chromeMode });
+      await renderStill({ composition: k, serveUrl, frame: 0, output: path.join(dir, `${String(lamina - 1).padStart(3, "0")}.jpg`), inputProps, imageFormat: "jpeg", jpegQuality: 85, scale: Number(op("escala", "0.45")), puppeteerInstance, browserExecutable, chromeMode });
+    }
+    await puppeteerInstance.close({ silent: true });
+    hoja(n, Number(op("col", "4")));
+    console.log(`${guion.id}: ${n} láminas → ${salida}`);
+    return;
+  }
   const c = await selectComposition({ serveUrl, id: comp, inputProps: props, puppeteerInstance, browserExecutable, chromeMode });
   const total = c.durationInFrames;
   const cada = Math.max(1, Math.round(Number(op("cada", "0.5")) * c.fps));
   const a = Math.round(Number(op("desde", "0")) * c.fps), b = Math.min(total - 1, op("hasta", "") ? Math.round(Number(op("hasta", "")) * c.fps) : total - 1);
-  const dir = path.join(RAIZ, "out/cuadros");
-  await rm(dir, { recursive: true, force: true }); await mkdir(dir, { recursive: true });
   const t0 = Date.now();
   let n = 0;
   for (let f = a; f <= b; f += cada) {
     await renderStill({ composition: c, serveUrl, frame: f, output: path.join(dir, `${String(n++).padStart(3, "0")}.jpg`), inputProps: props, imageFormat: "jpeg", jpegQuality: 80, scale: Number(op("escala", "0.33")), puppeteerInstance, browserExecutable, chromeMode });
   }
   await puppeteerInstance.close({ silent: true });
-  const col = Number(op("col", "8"));
-  execFileSync("ffmpeg", ["-v", "error", "-y", "-framerate", "1", "-i", path.join(dir, "%03d.jpg"), "-vf", `tile=${col}x${Math.ceil(n / col)}:padding=6:color=white`, "-frames:v", "1", "-q:v", "3", salida]);
+  hoja(n, Number(op("col", "8")));
   console.log(`${guion.id}: ${(total / c.fps).toFixed(1)} s, ${n} cuadros en ${((Date.now() - t0) / 1000).toFixed(0)} s → ${salida}`);
 })().catch((e) => { console.error(e); process.exit(1); });

@@ -61,6 +61,7 @@ jobs:
       MODO: ${{ inputs.modo || 'programado' }}
       ITEM: ${{ inputs.item }}
       COLLAB: ${{ inputs.collab }}
+      ETIQUETA_IA: ${{ matrix.dueno == 'sebas' && (vars.ETIQUETA_IA_SEBAS || 'no') || vars.ETIQUETA_IA }}
       REDES: ${{ inputs.redes || (matrix.dueno == 'sebas' && vars.REDES_META_SEBAS) || 'ig,fb' }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive

@@ -188,7 +188,11 @@ export function captionTikTok(g: Guion) {
 }
 
 /** La pregunta que cierra el texto. Si es la misma de la primera línea, no se repite. */
-const preguntaFinal = (g: Guion, titulo: string, pregunta: string) => (titulo && norm(titulo) === norm(pregunta) ? "¿Tú lo sabías? Cuéntame 👇" : `${pregunta} 👇`);
+const preguntaFinal = (g: Guion, titulo: string, pregunta: string) => {
+  // Cierre de promesa ("Sígueme: en el próximo, el Día 8 del reto."): la invitación a seguir ya va en su línea
+  if (/^s[ií]gue(me|nos)\b/i.test(pregunta)) return g.promesa ? `🔜 Lo que sigue: ${/^d[ií]a \d/i.test(g.promesa) ? `el ${g.promesa} del reto` : `el dueño de ${g.promesa}`}.` : "";
+  return titulo && norm(titulo) === norm(pregunta) ? "¿Tú lo sabías? Cuéntame 👇" : `${pregunta} 👇`;
+};
 
 export function captionInstagram(g: Guion) {
   const p = partes(g);

@@ -7,6 +7,8 @@ import { AbsoluteFill, Img, staticFile } from "remotion";
 import { AMARILLO, ROJO, usarMarca } from "./colores";
 import type { Escena, Guion, Imagen, Motion } from "./schema";
 import { escenasCarrusel, laminasDe } from "./carrusel-laminas";
+import { LaminaImpacto } from "./Carrusel2";
+import { esImpacto } from "./plantillas";
 
 /**
  * Carrusel de Instagram (1080×1350, 4:5) sacado del mismo guion del video: portada, una lámina por idea (con su
@@ -235,6 +237,7 @@ export const Carrusel: React.FC<CarruselProps> = ({ guion, lamina, usuario }) =>
   usarMarca(guion.marca);
   const total = laminasDe(guion);
   if (lamina <= 1) return <Portada g={guion} />;
+  if (esImpacto(guion)) return <LaminaImpacto g={guion} lamina={lamina} usuario={usuario} />; // John, desde el 22-dic
   if (lamina >= total) return <Cierre g={guion} usuario={usuario} lamina={total} total={total} />;
   return <LaminaEscena g={guion} e={escenasCarrusel(guion)[lamina - 2]} lamina={lamina} total={total} />;
 };

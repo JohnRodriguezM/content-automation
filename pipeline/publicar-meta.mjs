@@ -52,6 +52,10 @@ const HISTORIAL = "temas/historial.json";
 const ARCHIVO = DUENO === "john" ? "ig-john/1-marcas-colombia" : null; // solo John tiene archivo
 const TMP = "tmp-publicar";
 const INICIO = new Date(D.meta.inicio); // las franjas anteriores no se publican
+// Etiqueta "Información de IA" (22-dic). Desde el 2-dic-2026 Instagram y Facebook no recomiendan a gente nueva el video o audio
+// realista hecho con IA que no la lleve, y si se repite, a toda la cuenta; la voz de los videos es un clon. Es visible para
+// todos, así que la enciende John con la variable del repo ETIQUETA_IA: "todas", o las redes ("ig,fb,tiktok"). Vacía = apagada.
+const etiquetaIA = (red) => { const v = (process.env.ETIQUETA_IA || "").toLowerCase().split(/[\s,]+/); return v.includes("todas") || v.includes("1") || v.includes(red); };
 const MAX_INTENTOS = 3;
 const ATRASO_MAX = 40; // minutos: una franja con más atraso que esto se publica en la misma corrida (ponerse al día)
 const FRANJAS_JOHN = [
@@ -387,6 +391,7 @@ function borrarTemporal(t) {
 
 async function publicarIG(v, ensayo) {
   const params = { media_type: "REELS", caption: v.caption, share_to_feed: "true" };
+  if (etiquetaIA("ig")) params.is_ai_generated = "true";
   if (v.collab?.length) { params.collaborators = JSON.stringify(v.collab); log(`  Collab con ${v.collab.length} cuenta(s)`); }
   const tmp = await subirTemporal(v.mp4, "mp4");
   let tmpPortada = null;
@@ -435,7 +440,7 @@ async function publicarFB(v, ensayo) {
 async function reelFB(v, pt, ensayo) {
   const s = await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "start" }, pt);
   await subirBinario(s.upload_url || `https://rupload.facebook.com/video-upload/${V}/${s.video_id}`, v.mp4, pt);
-  await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "finish", video_id: s.video_id, video_state: ensayo ? "DRAFT" : "PUBLISHED", description: v.caption }, pt);
+  await api("POST", `${PAGE_ID}/video_reels`, { upload_phase: "finish", video_id: s.video_id, video_state: ensayo ? "DRAFT" : "PUBLISHED", description: v.caption, ...(etiquetaIA("fb") ? { is_ai_generated: "true" } : {}) }, pt);
   if (v.portada) {
     for (let i = 0; i < 3; i++) {
       try { await multipart(`${G}/${s.video_id}/thumbnails`, { is_preferred: "true", access_token: pt }, v.portada, "source", "image/jpeg"); break; }
@@ -453,9 +458,10 @@ async function reelFB(v, pt, ensayo) {
 const CANAL_WHATSAPP = "https://whatsapp.com/channel/0029Vb9euuD7oQhZ81wa3J0y";
 function conCanal(caption, red) {
   if (process.env.CANAL_WHATSAPP === "0" || DUENO !== "john") return caption; // el canal es de John
+  if (/recreaci[oó]n en 3D/i.test(caption)) return caption; // los de IA no van de dueños de marcas: sin invitación a ese canal
   const linea = red === "fb" ? `📲 Cada día un dueño nuevo en mi canal de WhatsApp: ${CANAL_WHATSAPP}` : "📲 Cada día un dueño nuevo en mi canal de WhatsApp (enlace en el perfil).";
   let t = caption;
-  if (red === "fb") t = t.replace(/📲[^\n]*WhatsApp[^\n]*/g, "").replace(/\n{3,}/g, "\n\n");
+  if (red === "fb") t = t.replace(/📲[^\n]*WhatsApp[^\n]*/g, "").replace(/ y entra al canal de WhatsApp(?=: enlace en el perfil)/g, "").replace(/\n{3,}/g, "\n\n");
   else if (/WhatsApp/i.test(t)) return t;
   const partes = t.trim().split(/\n\n/);
   const i = partes.length && /^#/.test(partes[partes.length - 1]) ? partes.length - 1 : partes.length;

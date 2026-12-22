@@ -58,6 +58,27 @@ Un buen tema tiene: una **decisión concreta** de una persona o empresa real, un
 - Si un dato no se puede verificar: quítalo o generalízalo. Si las fuentes no coinciden, usa la cifra más conservadora o dilo.
 - Nada de citas textuales sin fuente primaria. Nada de atribuir pensamientos privados como hechos.
 
+## Diseño Impacto (John, desde el 22-dic) — manda sobre lo que diga distinto el resto de esta guía
+
+John (21-dic): "quiero que nuestras animaciones, videos, respuestas a comentarios y descripciones tengan un glow up total". Los videos de marcas de John salen con la plantilla Impacto (`src/Impacto.tsx`); el JSON es el mismo de siempre y la plantilla se escoge sola (narrador john, sin `plantilla` ni `marca`, id desde el 2026-12-22). El de Sebas y los de clientes no cambian.
+
+**Por qué.** El video se decide en 2 segundos: los hits conservan 67-73 % de la gente en el segundo 2 y los que no pegan, 43-60 %. Del 16 al 21-dic casi todos abrían con la misma frase, un clip genérico y cerraban con 3-4 s de sello.
+
+**Qué hace el render solo:** el cuadro 0 es la portada (foto de `portada.foto`, `portada.texto` gigante, `portada.dato` en rojo; en las rivalidades, las dos marcas partidas con VS) → ráfaga con un corte cada ~0,75 s usando las fotos del gancho y un adelanto de las pistas → "PISTA 1, 2, 3…" con barra de avance → la `respuesta` cae con golpe, confeti y rayos en la palabra exacta → cierre con la pregunta y el botón de seguir, sin tarjeta final. El carrusel usa las mismas pistas.
+
+**Qué cambia al escribir:**
+1. **Las fotos se escogen viéndolas.** Antes de escribir las búsquedas, lanza el buscador visual y mira las hojas:
+   `gh api -X POST repos/JohnRodriguezM/content-automation/actions/workflows/fotos.yml/dispatches -f ref=main -f "inputs[busquedas]=Tiendas D1; Oxxo Bogotá; pixabay:chocolate milk"` (separadas por `;`, máx. 40). Deja en Drive `fotos/<fecha>/<corrida>/NN-<búsqueda>.jpg` (hojas numeradas; se bajan con el conector de Drive) y en el log el nombre exacto de cada foto. En el guion va **ese nombre tal cual**: título exacto en `commons`, o la descripción con su número en `pixabay` ("chicharrón de paquete #4756831"). Con el título exacto el render pide el archivo directo; una búsqueda suelta en Commons falla la mitad de las veces.
+2. **La primera foto es la marca o su tienda real** (`portada.foto` apunta a ella). Nunca un clip genérico, una calle de otro país ni una góndola cualquiera: 45 de los 51 videos del 16 al 21-dic abrían así y ninguno pegó. En una rivalidad, una foto de cada marca en las escenas 1 y 2 (la `busqueda` tiene que llevar el nombre de la marca: así el render sabe cuál va en cada lado).
+3. **Mejor sin foto que con una que no tiene que ver.** Una escena con `motion` puede ir con `"imagenes": []`: el gráfico sale a pantalla completa. El gancho sí lleva fotos.
+4. **`portada.dato` es la intriga, no una ficha:** lo que hace que alguien se quede ("Le ganó a Red Bull", "Uno tiene un pedazo del otro", "Alerta en Estados Unidos"). Máximo 5 palabras. `portada.texto` lleva la marca entre [[ ]].
+5. **Un `motion` por escena, casi siempre**, y que se lea en un segundo: `dato` con `valor` de máximo 7 caracteres, `titulo` de 2 a 5 palabras. El `titulo` no repite la frase que se oye: la remata.
+6. **`respuesta`** es exactamente lo que se quiere ver en letras gigantes y tiene que estar igual en la narración ("PepsiCo", "Santo Domingo", "Uber tiene un pedazo de DiDi").
+7. **`copy` y `fijado`** se escriben a mano (ver "Texto para publicar").
+8. **Nada de licores, cervezas, loterías, apuestas, tabaco ni vapeadores** en el calendario ni en noticias (22-dic): TikTok quitó o dejó sin publicar los tres que salieron en diciembre (Baloto, Gato Negro y el carrusel de Águila). El validador los rechaza.
+
+**Lo que más pegó, para copiar el ángulo:** "¿Quién es el dueño de VIVE 100?" + "Le ganó a Red Bull" (carrusel, 113.000), "Carrefour contra Éxito" (69.000), "Éxito contra ARA, parte 2" (70.000), Arroz Diana. Fórmula: marca que todo el mundo tiene en la casa + un dato que no cuadra + una pregunta que se contesta en una palabra.
+
 ## Estructura y longitud
 
 - Escenas en orden: gancho → contexto → decisión → consecuencia → aprendizaje → cierre (puede haber 2 escenas del mismo bloque seguidas).
@@ -97,7 +118,7 @@ La voz usa Eleven v4 (con alta similitud a la voz clonada), que interpreta etiqu
 Tres fuentes, cada una para lo suyo (campo `fuente`):
 - **`commons` (por defecto): lo específico de la historia.** La tienda, la sede, el producto, el logo, el fundador, la ciudad: título exacto del archivo o búsqueda inequívoca. Reglas de siempre (abajo).
 - **`pixabay`: lo genérico, en foto de stock moderna.** Plata, góndolas, una caja registradora, un celular, una bodega, comida. Búsqueda en inglés, visual y concreta: "colombian peso bills", "empty supermarket aisle", "smartphone banking app", "coffee beans roasting". Nunca personas (el validador rechaza "man", "woman", "people"…; manos sí: "hands …"), nunca marcas que no son de la historia. La misma búsqueda en otro video trae otra toma.
-- **`pixabay-video`: un clip en movimiento.** 1-2 por video, en el gancho (la primera imagen) o en el giro: es lo que más impacto da. Mismas reglas que `pixabay` ("money counting machine", "cargo ship port aerial", "rain city street night", "supermarket checkout"). Si no hay clip, sale una foto de Pixabay.
+- **`pixabay-video`: un clip en movimiento.** Máximo 1 por video, en el giro y solo si muestra justo eso; nunca abre el video (22-dic). Mismas reglas que `pixabay` ("money counting machine", "cargo ship port aerial", "rain city street night", "supermarket checkout"). Si no hay clip, sale una foto de Pixabay.
 
 Pixabay es el banco por defecto (John, 15-dic; Pexels pausó las claves nuevas) y necesita `PIXABAY_API_KEY` en los secretos del repo. `pexels` y `pexels-video` siguen funcionando como sinónimos (Pixabay primero; Pexels solo si algún día hay `PEXELS_API_KEY`). Sin clave, esas imágenes quedan sin foto: nunca caen a Commons, que en inglés genérico trae cualquier cosa. Las fotos de Pixabay llegan a 1280 px: para lo que tiene que verse nítido a pantalla completa, mejor un clip.
 
@@ -132,13 +153,17 @@ En el formato mixto, cada escena abre con la foto y luego entra el gráfico sobr
 
 ## Texto para publicar
 
-- `caption`: ≤1.800 caracteres. **Mini-artículo**: 2-4 párrafos cortos con las cifras, fechas y citas del video, cada dato con su fuente ("según Forbes"), y una línea final `Fuentes: medio (fecha), …`. Desde el 2-dic **no** se pega la pregunta del cierre ni el "Síguenos…": los agrega el pipeline.
-- `hashtags`: 4-6 específicos del tema (#DeQuienEs, la marca, la categoría). Nada de #fyp, #viral ni genéricos; el pipeline deja máximo 5.
-- `destacar`: 1-3 palabras por escena que salen en serif dorada en los subtítulos (números, la palabra clave).
-- **Dos textos distintos** (`pipeline/captions.ts`, salen en el `.descripcion.txt`):
-  - **TikTok** (la búsqueda manda): 1.ª línea = `portada.texto` si es pregunta ("¿Quién es el dueño de X?") + el gancho; luego el mini-artículo, la pregunta con 👇, fuentes, el lema "Cada día, el dueño de una marca que usas en Colombia" y ≤5 hashtags.
-  - **Instagram** (se ven ~125 caracteres): arranca con el gancho; un solo párrafo de datos (~480 caracteres); pregunta + "Te leo en los comentarios"; "🔎 Busca el dueño de cualquier marca: enlace en el perfil"; fuentes; crédito de fotos; ≤5 hashtags (límite de Instagram desde dic. 2025).
-  - Desde el 2-dic los dos llevan la invitación al canal de WhatsApp "¿De quién es? · Marcas de Colombia" (https://whatsapp.com/channel/0029Vb9euuD7oQhZ81wa3J0y): "enlace en el perfil", porque en TikTok e Instagram los enlaces del texto no se pueden tocar. En Facebook el publicador pone el enlace directo. La variable del repo `CANAL_WHATSAPP=0` la apaga.
+- `caption`: ≤1.800 caracteres. **Es el respaldo, no lo que se publica en las cuentas de John**: 2-4 párrafos cortos con las cifras y fechas del video, cada dato con su medio, y una línea final `Fuentes: medio (fecha), …` (de ahí salen los nombres de las fuentes).
+- **`copy` (John, desde el 22-dic): el texto que se publica.** `{"gancho": "…", "cuerpo": "…", "envio": "…"}`.
+  - `gancho` (≤125 caracteres): lo único que se ve antes del "más". La marca + lo que no cuadra + la duda. Un emoji, máximo. Ej.: "Estados Unidos lanzó una alerta por DeTodito 🚨 ¿Sabes de quién es la marca?".
+  - `cuerpo` (≤360): 1 a 3 frases que dan ganas de ver. **Nunca la respuesta** (tampoco en un hashtag). Termina en una duda o en el dato más raro.
+  - `envio` (≤90): a quién mandárselo, completando "📤 Mándaselo …": una persona real y graciosa ("al que hoy le tocó ir colgado en la puerta", "a quien se come el Milo a cucharadas"). Instagram reparte por envíos. El Día no lleva.
+  - Prohibido: "¿Sabías que…?", "Descubre", "No vas a creer", "Te contamos", adjetivos de folleto y listas de emojis.
+- **`fijado` (≤145): el comentario que la cuenta fija en TikTok.** Una pregunta que se contesta en una palabra y sale de la vida de la gente, no del video: "¿Milo caliente, frío o directo del tarro? 👇", "¿Dónde te sale más barato el mercado? 👇". Nunca la pregunta que el video ya contestó. No pongas opiniones de John que él no haya dado.
+- `hashtags`: 4-6 específicos del tema (#DeQuienEs, la marca, la categoría). Nada de #fyp, #viral ni genéricos; el pipeline deja máximo 5 y quita el que diga la respuesta.
+- `destacar`: 1-3 palabras por escena que se resaltan en los subtítulos (números, la palabra clave).
+- **Cómo queda armado** (`pipeline/captions.ts`, sale en el `.descripcion.txt`): gancho → cuerpo → la pregunta del video 👇 → una sola invitación (TikTok: seguir y el canal de WhatsApp; Instagram: mandárselo a alguien, y el buscador en el perfil) → fuentes con el nombre del medio → ≤5 hashtags. El Día arranca con "Día N…" y etiqueta a la marca. Si el guion no trae `copy`, se arma con el `caption` quitando las frases que revelan la respuesta.
+  - Canal de WhatsApp "¿De quién es? · Marcas de Colombia": "enlace en el perfil", porque en TikTok e Instagram los enlaces del texto no se pueden tocar. En Facebook el publicador pone el enlace directo. La variable del repo `CANAL_WHATSAPP=0` la apaga.
 - Para rehacer solo los textos de videos ya renderizados: despachar `producir-video.yml` con `solo_portada=1` (regenera portada y `.descripcion.txt`, no toca el video).
 
 ## Antes de subir

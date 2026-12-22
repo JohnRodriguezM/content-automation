@@ -108,7 +108,34 @@ async function revisarImagenes(g: Guion, errores: string[], avisos: string[]) {
 
   const conGente = imgs.filter((im) => im.fuente !== "commons" && PIDE_PERSONAS.test(im.busqueda));
   if (conGente.length) errores.push(`búsquedas de Pixabay que piden personas: ${conGente.map((im) => `"${im.busqueda}"`).join(", ")} (sin fotos de personas; manos sí: "hands …")`);
-  if (!imgs.some((im) => im.fuente === "pixabay-video" || im.fuente === "pexels-video")) avisos.push('ningún clip en movimiento: pon 1-2 imágenes con "fuente": "pixabay-video" (gancho o giro)');
+  if (g.id.slice(0, 10) < "2026-12-22" && !imgs.some((im) => im.fuente === "pixabay-video" || im.fuente === "pexels-video")) avisos.push('ningún clip en movimiento: pon 1-2 imágenes con "fuente": "pixabay-video" (gancho o giro)');
+}
+
+/**
+ * John desde el 22-dic (rediseño): temas que TikTok quita, primera foto de la marca y textos escritos a mano.
+ * Regulados: en diciembre TikTok dejó sin publicar Baloto (12-dic) y Gato Negro (19-dic) y quitó el carrusel de Águila (21-dic).
+ */
+const REGULADOS = /\b(cervezas?|aguardientes?|ron|rones|whisk(y|ey)s?|vodka|tequila|vinos|vino (tinto|blanco)|licor(es|era)?|cigarrillos?|tabacos?|vapeador(es)?|apuestas|casinos|loterias?|baloto|betplay|wplay|rush\s?bet|poker|aguila|club colombia|old parr|gato negro|buchanan'?s?)\b/i; // sin tildes; "Casino" (el ex dueño del Éxito) y "vino" (de venir) no cuentan
+function revisarImpacto(g: Guion, errores: string[], avisos: string[]) {
+  const texto = [g.portada?.texto, g.portada?.dato, g.pregunta_principal, ...(g.respuesta ?? []), g.escenas[0]?.titulo, sinEtiquetas(g.escenas[0]?.narracion ?? "")].filter(Boolean).join(" ").replace(/\[\[|\]\]/g, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/aguila roja/gi, "");
+  const m = g.plantilla === "ia" ? null : texto.match(REGULADOS);
+  if (m && !g.dia) errores.push(`tema regulado ("${m[0]}"): TikTok quita o no publica licores, cervezas, apuestas, loterías y tabaco (regla 3 de estrategia.md). Escoge otra marca`);
+  if (g.plantilla !== "ia") {
+    const [e, i] = (g.portada?.foto ?? "1.1").split(".").map((n) => Number(n) - 1);
+    const foto = g.escenas[e]?.imagenes[i];
+    if (!foto) errores.push(`portada.foto "${g.portada?.foto ?? "1.1"}" no existe: apunta a la foto de la marca o su tienda`);
+    else if (foto.fuente === "pixabay-video" || foto.fuente === "pexels-video") errores.push("la portada es un clip genérico: portada.foto tiene que ser una foto real de la marca, su producto o su tienda (Diseño Impacto, punto 2)");
+    else if (foto.fuente !== "commons" && !/#\d{4,}\s*$/.test(foto.busqueda)) avisos.push(`la portada sale de una búsqueda suelta de Pixabay ("${foto.busqueda}"): escógela viéndola con fotos.yml y ponla con su número (#…)`);
+    const sueltas = g.escenas.flatMap((x) => x.imagenes).filter((x) => x.fuente !== "commons" && !/#\d{4,}\s*$/.test(x.busqueda));
+    if (sueltas.length > 2) avisos.push(`${sueltas.length} fotos de Pixabay sin número (${sueltas.slice(0, 3).map((x) => `"${x.busqueda}"`).join(", ")}…): míralas antes con fotos.yml`);
+  }
+  if (!g.copy?.gancho || !g.copy?.cuerpo) avisos.push("sin `copy` (gancho y cuerpo): el texto se arma solo con el caption y queda más plano");
+  else if (!g.dia) {
+    const n = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const dicho = (g.respuesta ?? []).find((r) => n(`${g.copy!.gancho} ${g.copy!.cuerpo} ${g.copy!.envio ?? ""}`).includes(n(r)));
+    if (dicho) errores.push(`copy ya dice la respuesta (${dicho}): va solo en el video`);
+  }
+  if (!g.fijado) avisos.push("sin `fijado`: pon la pregunta que la cuenta fija en TikTok (que se conteste en una palabra)");
 }
 
 async function main() {
@@ -237,6 +264,7 @@ async function main() {
         if (e.rotulo && !e.imagenes.some((im) => im.busqueda.toLowerCase().includes(e.rotulo!.toLowerCase().split(" ")[0])))
           avisos.push(`escena ${i + 1}: rótulo "${e.rotulo}" sin una imagen que lo busque por nombre`);
       if (g.narrador === "john" && g.id.slice(0, 10) >= DESDE_IMAGENES) await revisarImagenes(g, errores, avisos);
+      if (g.narrador === "john" && !g.marca && g.id.slice(0, 10) >= "2026-12-22") revisarImpacto(g, errores, avisos);
       if (g.dia) await revisarDia(g, errores, avisos);
     }
     if (errores.length) fallos++;

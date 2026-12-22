@@ -55,6 +55,7 @@ jobs:
       ZERNIO_YOUTUBE_ID: ${{ matrix.dueno == 'sebas' && vars.ZERNIO_YOUTUBE_ID_SEBAS || '' }}
       INICIO_SEBAS: ${{ vars.INICIO_SEBAS }}
       VERSION: ${{ inputs.version }}
+      ETIQUETA_IA: ${{ matrix.dueno == 'sebas' && (vars.ETIQUETA_IA_SEBAS || 'no') || vars.ETIQUETA_IA }}
       MODO: ${{ inputs.modo || 'programado' }}
       ITEM: ${{ inputs.item }}
       REDES: ${{ inputs.redes || 'tiktok,youtube' }}

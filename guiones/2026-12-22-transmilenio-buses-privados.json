@@ -264,5 +264,11 @@
     "titulo": "¿De quién son los buses de TransMilenio en Bogotá? El pasaje no alcanza",
     "gancho": "[sighs] En Bogotá, Colombia, el pasaje de TransMilenio cuesta 3.550 pesos. ¿Sabes de quién son los buses rojos?",
     "pantalla": "Pasaje: [[$3.550]]"
-  }
+  },
+  "copy": {
+    "gancho": "Pagas $3.550 por un pasaje de TransMilenio 🚍 ¿Sabes de quién son los buses rojos?",
+    "cuerpo": "El pasaje subió $350 en enero y aun así no alcanza: la ciudad pone más de $3 billones al año. Pero los buses no son de la ciudad.",
+    "envio": "al que hoy le tocó ir colgado en la puerta"
+  },
+  "fijado": "¿Pagarías más por ir sentado en TransMilenio o dejas el pasaje como está? 👇"
 }

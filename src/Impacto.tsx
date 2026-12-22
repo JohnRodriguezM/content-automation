@@ -829,11 +829,14 @@ const VACIAS = new Set("de del la las el los lo en y e o u a al un una unos unas
 export const revelaciones = (g: Guion, timing: Timing, fps: number) => {
   const out: { esc: number; f: number; texto: string }[] = [];
   const desde = Math.floor(g.escenas.length / 2) - 1;
+  const plano = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   for (const r of g.respuesta ?? []) {
     const clave = primera(r);
+    // La escena que dice la respuesta completa manda: "Uber tiene un pedazo de DiDi" no se confunde con otra mención de Uber
+    const suya = g.escenas.findIndex((e, i) => i >= desde && plano(e.narracion).includes(plano(r)));
     const p = timing.palabras.find((w) => {
       const esc = timing.escenas.findIndex((e) => w.inicio >= e.inicio - 0.02 && w.inicio < e.fin);
-      return esc >= desde && norm(w.texto).startsWith(clave);
+      return (suya >= 0 ? esc === suya : esc >= desde) && norm(w.texto).startsWith(clave);
     });
     if (!p) continue;
     const esc = timing.escenas.findIndex((e) => p.inicio >= e.inicio - 0.02 && p.inicio < e.fin);
