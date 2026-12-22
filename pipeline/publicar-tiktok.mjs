@@ -31,7 +31,7 @@ import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
 import path from "node:path";
-import { D, DUENO, esDelDueno, esDelDia, carpetasDe } from "./duenos.mjs";
+import { D, DUENO, esDelDueno, esDelDia, vaEn, carpetasDe } from "./duenos.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -201,7 +201,7 @@ async function cortosDeHoy(e, ahora) {
   const h = JSON.parse(await readFile(HISTORIAL, "utf8"));
   return h
     .filter((x) => esDelDueno(x) && esDelDia(x, hoy) && /^\d\d:\d\d$/.test(x.franja || "") && x.publicado !== true)
-    .map((x) => ({ id: x.id, franja: x.franja, t: horaFranja(hoy, x.franja), cuando: `${hoy}T${x.franja}`, faltan: REDES.filter((r) => !hecho(e, r, x.id) && permitido(r, x, hoy)) }))
+    .map((x) => ({ id: x.id, franja: x.franja, t: horaFranja(hoy, x.franja), cuando: `${hoy}T${x.franja}`, faltan: REDES.filter((r) => vaEn(x, r) && !hecho(e, r, x.id) && permitido(r, x, hoy)) }))
     .filter((x) => x.faltan.length)
     .sort((a, b) => a.t - b.t);
 }

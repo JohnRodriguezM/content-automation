@@ -5253,6 +5253,19 @@
       "Fábrica de Licores de Antioquia",
       "Industria Licorera de Caldas"
     ],
+    "franja": "pausado",
+    "cierre": "bando"
+  },
+  {
+    "id": "2026-12-24-uber-contra-didi",
+    "pilar": "negocios",
+    "narrador": "john",
+    "categoria": "marcas-colombia",
+    "tema": "Uber contra DiDi: Uber le vendió su negocio en China a DiDi en 2016 a cambio de acciones (11,8 % según su reporte de 2024 a la SEC; US$2.061 millones al 30-sep-2026)",
+    "protagonistas": [
+      "Uber",
+      "Didi"
+    ],
     "franja": "12:30",
     "cierre": "bando"
   },
@@ -5328,9 +5341,14 @@
       "EIM1"
     ],
     "categoria": "ia",
-    "franja": "12:30",
+    "franja": "14:30",
     "cierre": "bando",
-    "experimento": "IA1"
+    "experimento": "IA1",
+    "publicarEl": "2026-12-22",
+    "soloEn": [
+      "tiktok",
+      "youtube"
+    ]
   },
   {
     "id": "2026-12-23-ley-rescate-tres-fechas",

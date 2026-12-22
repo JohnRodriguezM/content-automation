@@ -66,5 +66,8 @@ export const esDelDueno = (x) => x.narrador === D.narrador && (!D.categorias || 
  * (p. ej. un video ya renderizado que se reprograma). */
 export const esDelDia = (x, fecha) => (x.publicarEl || x.id.slice(0, 10)) === fecha;
 
+/** ¿Esta entrada va a esa red? "soloEn" (["tiktok","youtube"]) sirve para sacar en unas redes lo que ya salió en las otras. */
+export const vaEn = (x, red) => !Array.isArray(x.soloEn) || x.soloEn.includes(red);
+
 /** Carpetas de Drive donde buscar los archivos de una fecha, en orden. */
 export const carpetasDe = (fecha) => [`${D.carpeta}/${fecha}`, ...D.carpetasViejas.map((c) => `${c}/${fecha}`), fecha];
