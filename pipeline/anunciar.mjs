@@ -10,11 +10,11 @@
  * que más gente nueva ve, y ya no se fija "¿Quién es el dueño de X?" en un video que acaba de contestarla. Si el
  * video ya tiene un comentario fijado (por ejemplo, el anuncio de una parte 2 o uno que fijó John), no lo toca.
  *
- * Idempotente: antes de comentar mira si la cuenta ya dejó en ese video un comentario con "parte 2" (o "parte 3"), o la pregunta.
+ * Idempotente: antes de comentar mira si la cuenta ya dejó en ese video un comentario con esa misma parte (su número), o la pregunta.
  * Solo partes 2 publicadas en los últimos DIAS (3) días. ENSAYO=1 imprime lo que haría sin publicar.
  * Sin dependencias: Node 20 + rclone (para saber qué video del archivo salió en Instagram y Facebook).
  */
-import { readFile, readdir } from "node:fs/promises";
+import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 
@@ -145,21 +145,49 @@ async function dondeEsta(id) {
   return out;
 }
 
-const YA = /parte\s*[23]/i;
+/**
+ * ¿Ese comentario de la cuenta ya anuncia ESTA parte? Con el número de la parte, no con "parte 2 o 3" (así era hasta el 22-dic): las
+ * partes 4 y 5 de Éxito contra Ara nunca daban por hecho su anuncio y cada corrida lo volvía a publicar, 102 veces en el mismo video.
+ */
+const anuncia = (num) => (t) => new RegExp(`\\bparte\\s*${num}\\b`, "i").test(t || "");
+const MAX_PROPIOS = 3; // con más comentarios de la cuenta que estos, no se deja otro anuncio en ese video
+// Segundo seguro: lo que ya se anunció queda guardado entre corridas (actions/cache en anunciar.yml), aunque la red no lo muestre.
+const HECHOS = ".estado/anunciados.json";
+let hechos = new Set();
+try { hechos = new Set(JSON.parse(await readFile(HECHOS, "utf8"))); } catch {}
+const guardarHechos = async () => { await mkdir(".estado", { recursive: true }); await writeFile(HECHOS, JSON.stringify([...hechos].slice(-2000))); };
 let _pt = null;
 const tokenPagina = async () => (_pt ||= (await meta("GET", PAGE_ID, { fields: "access_token" })).access_token);
 
-async function yaAnunciado({ red, post }) {
+/** Textos de los comentarios de primer nivel que la cuenta ya dejó en ese post (todas las páginas, no solo los 100 más nuevos). */
+async function propios({ red, post }) {
+  const out = [];
   if (red === "tiktok" || red === "youtube") {
-    const j = await z("GET", `/inbox/comments/${post}?accountId=${CUENTAS[red]}&limit=100&view=summary`);
-    return (j.comments || []).some((c) => c.from?.isOwner && YA.test(c.message || ""));
+    let cursor = "";
+    for (let i = 0; i < 10; i++) {
+      const j = await z("GET", `/inbox/comments/${post}?accountId=${CUENTAS[red]}&limit=100&view=summary${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ""}`);
+      out.push(...(j.comments || []).filter((c) => c.from?.isOwner).map((c) => c.message || ""));
+      cursor = j.pagination?.cursor || j.pagination?.nextCursor || "";
+      if (!j.pagination?.hasMore || !cursor) break;
+    }
+    return out;
   }
-  if (red === "ig") {
-    const j = await meta("GET", `${post}/comments`, { fields: "username,text", limit: "100" });
-    return (j.data || []).some((c) => c.username === IG_USUARIO && YA.test(c.text || ""));
+  const token = red === "ig" ? META : await tokenPagina();
+  const campos = red === "ig" ? { fields: "username,text", limit: "100" } : { fields: "from{id},message", limit: "100", filter: "toplevel" };
+  let after = "";
+  for (let i = 0; i < 10; i++) {
+    const j = await meta("GET", `${post}/comments`, { ...campos, ...(after ? { after } : {}) }, token);
+    for (const c of j.data || []) if (red === "ig" ? c.username === IG_USUARIO : c.from?.id === PAGE_ID) out.push(c.text || c.message || "");
+    after = j.paging?.next ? j.paging?.cursors?.after || "" : "";
+    if (!after) break;
   }
-  const j = await meta("GET", `${post}/comments`, { fields: "from{id},message", limit: "100", filter: "toplevel" }, await tokenPagina());
-  return (j.data || []).some((c) => c.from?.id === PAGE_ID && YA.test(c.message || ""));
+  return out;
+}
+
+async function yaAnunciado(d, num, texto) {
+  if (hechos.has(`${d.red}:${d.post}:${num}`)) return true;
+  const mios = await propios(d);
+  return mios.some(anuncia(num)) || mios.some((t) => norm(t) === norm(texto)) || mios.length > MAX_PROPIOS;
 }
 
 async function comentar({ red, post }, texto) {
@@ -229,7 +257,7 @@ async function main() {
     const fecha = salio(p.id);
     if (!fecha && !ENSAYO) { console.log(`· ${p.id}: todavía no sale`); continue; }
     if (fecha && fecha < limite) continue;
-    const num = (p.id.match(/parte-(\d)$/) || [])[1] || "2";
+    const num = (p.id.match(/parte-(\d+)$/) || [])[1] || "2";
     const tema = limpio(guiones.get(p.id).portada?.texto) || "otra capa de esta historia";
     const texto = `La parte ${num} ya salió: ${tema} 👀 Está en el perfil.`.slice(0, 150);
     const destinos = await dondeEsta(p.parte_de);
@@ -239,9 +267,11 @@ async function main() {
       if (d.red === "ig" && !META) continue;
       if (!ENSAYO && !salioEn(p.id, d.red)) { console.log(`· ${d.red}: la parte 2 todavía no sale en esta red`); continue; }
       try {
-        if (await yaAnunciado(d)) { console.log(`= ${d.red} ${d.post}: ya tiene el anuncio de ${p.id}`); continue; }
+        if (await yaAnunciado(d, num, texto)) { console.log(`= ${d.red} ${d.post}: ya tiene el anuncio de ${p.id}`); continue; }
         if (ENSAYO) { console.log(`(ensayo) ${d.red} ${d.post} ← "${texto}"`); continue; }
         console.log(`✔ ${d.red} ${d.post} ← ${p.id}: ${await comentar(d, texto)}`);
+        hechos.add(`${d.red}:${d.post}:${num}`);
+        await guardarHechos();
         n++;
         await espera(8000);
       } catch (e) { console.log(`✘ ${d.red} ${d.post}: ${e.message}`); }

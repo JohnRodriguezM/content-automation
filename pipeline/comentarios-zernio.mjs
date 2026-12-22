@@ -25,6 +25,8 @@
  *   auditar    (22-dic) para medir qué respuestas traen a la gente de vuelta: una línea HILO {...} por comentario de los últimos
  *              AUDITAR_DIAS (30) días, con lo que contestamos y si la persona volvió a escribir. `p` es un número que solo sirve dentro
  *              de esa corrida para saber si es la misma persona (nunca su usuario).
+ *   duplicados (22-dic) comentarios de la propia cuenta repetidos (mismo texto, mismo video): cuántos sobran. Con BORRAR=1 borra los
+ *              sobrantes que nadie contestó y deja uno (el fijado, el que tenga respuestas o likes; si no, el primero).
  * Sin dependencias: Node 20.
  */
 import { readFile, readdir, writeFile, mkdir } from "node:fs/promises";
@@ -260,6 +262,33 @@ async function main() {
         console.log(`== ${red}: ${n} hilos`);
       } catch (e) { console.log(`== ${red}: ✘ ${e.message}`); }
     }
+    return;
+  }
+  if (MODO === "duplicados") {
+    const borrar = process.env.BORRAR === "1";
+    const norm = (t) => String(t || "").toLowerCase().replace(/\s+/g, " ").trim();
+    let sobran = 0, borrados = 0, fallas = 0;
+    for (const [red, cuenta] of Object.entries(CUENTAS)) {
+      for (const p of await postsConComentarios(cuenta)) {
+        const grupos = new Map();
+        for (const c of await comentariosDe(p, cuenta)) if (c.from?.isOwner && norm(c.message).length > 5) grupos.set(norm(c.message), [...(grupos.get(norm(c.message)) || []), c]);
+        for (const g of grupos.values()) {
+          if (g.length < 2) continue;
+          g.sort((a, b) => Number(!!b.isPinned) - Number(!!a.isPinned) || (b.replyCount || 0) - (a.replyCount || 0) || (b.likeCount || 0) - (a.likeCount || 0) || String(a.createdTime).localeCompare(String(b.createdTime)));
+          const extra = g.slice(1).filter((c) => !c.replyCount && !c.isPinned);
+          sobran += extra.length;
+          console.log(`DUPLICADO ${red} ${p.id}: ${g.length} veces "${String(g[0].message).slice(0, 80)}" → sobran ${extra.length}`);
+          if (!borrar) continue;
+          for (const c of extra) {
+            if (fallas >= 10) { console.log("✘ demasiados errores seguidos: paro"); process.exitCode = 1; return; }
+            try { await z("DELETE", `/inbox/comments/${p.id}?accountId=${cuenta}&commentId=${encodeURIComponent(c.id)}`); borrados++; fallas = 0; }
+            catch (e) { fallas++; console.log(`✘ borrar ${red} ${c.id}: ${e.message}`); }
+            await pausa(2, 4);
+          }
+        }
+      }
+    }
+    console.log(`== duplicados: sobran ${sobran}, borrados ${borrados}`);
     return;
   }
   if (MODO === "responder") {

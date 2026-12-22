@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "leer | responder | megusta (likes a los comentarios que no lo tienen) | ocultar (solo spam, estafas, enlaces, odio)"
+        description: "leer | responder | megusta (likes a los comentarios que no lo tienen) | ocultar (solo spam, estafas, enlaces, odio) | auditar | duplicados"
         required: false
         default: leer
       respuestas:
@@ -17,6 +17,11 @@ on:
         description: 'Solo para ocultar: JSON [{"red":"tiktok","post":"<id del video>","id":"<id del comentario>","motivo":"spam|estafa|enlace|odio"}]'
         required: false
         default: "[]"
+
+      borrar:
+        description: "Solo para duplicados: 1 = borra los comentarios repetidos de la cuenta y deja uno; 0 = solo los cuenta"
+        required: false
+        default: "0"
 
 concurrency:
   group: comentarios-zernio-${{ inputs.modo || 'leer' }} # los likes van aparte: no frenan la lectura ni las respuestas
@@ -34,6 +39,7 @@ jobs:
       MODO: ${{ inputs.modo || 'leer' }}
       RESPUESTAS: ${{ inputs.respuestas }}
       OCULTAR: ${{ inputs.ocultar }}
+      BORRAR: ${{ inputs.borrar || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

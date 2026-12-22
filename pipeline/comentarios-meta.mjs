@@ -21,6 +21,9 @@
  *              (Instagram no deja dar like a comentarios por la API: eso solo se puede en la app.)
  *   auditar    (22-dic) una línea HILO {...} por comentario de los últimos AUDITAR_DIAS (30) días: lo que contestamos y si la persona
  *              volvió a escribir. `p` es un número que solo sirve dentro de esa corrida (nunca el usuario).
+ *   duplicados (22-dic) busca comentarios de la propia cuenta repetidos (mismo texto, misma publicación) y dice cuántos sobran. Con
+ *              BORRAR=1 borra los sobrantes y deja uno: el que tenga respuestas o likes; si no, el primero. Solo toca comentarios de la
+ *              cuenta que nadie contestó. Nació para limpiar los 101 anuncios repetidos que dejó anunciar.mjs en cada video de una serie.
  * Ritmo (6-dic): máximo 20 respuestas por corrida, una cada 20-30 s; likes cada 8-12 s, máximo 60.
  * Sin dependencias: Node 20 + (opcional) rclone para saber el guion de los videos del archivo.
  */
@@ -219,6 +222,41 @@ async function main() {
         }
       console.log(`== fb: ${n} hilos`);
     } catch (e) { console.log(`== fb: ✘ ${e.message}`); }
+    return;
+  }
+  if (MODO === "duplicados") {
+    const borrar = process.env.BORRAR === "1";
+    const pt = await tokenPagina();
+    const norm = (t) => String(t || "").toLowerCase().replace(/\s+/g, " ").trim();
+    let sobran = 0, borrados = 0, fallas = 0;
+    const limpiar = async (red, post, mios, token) => {
+      const grupos = new Map();
+      for (const c of mios) if (norm(c.texto).length > 5) grupos.set(norm(c.texto), [...(grupos.get(norm(c.texto)) || []), c]);
+      for (const g of grupos.values()) {
+        if (g.length < 2) continue;
+        g.sort((a, b) => b.resp - a.resp || b.likes - a.likes || String(a.fecha).localeCompare(String(b.fecha)));
+        const extra = g.slice(1).filter((c) => !c.resp);
+        sobran += extra.length;
+        console.log(`DUPLICADO ${red} ${post}: ${g.length} veces "${g[0].texto.slice(0, 80)}" → sobran ${extra.length}`);
+        if (!borrar) continue;
+        for (const c of extra) {
+          if (fallas >= 10) { console.log("✘ demasiados errores seguidos: paro"); return; }
+          try { await api("DELETE", c.id, {}, token); borrados++; fallas = 0; }
+          catch (e) { fallas++; console.log(`✘ borrar ${red} ${c.id}: ${e.message}`); }
+          await pausa(1, 2.5);
+        }
+      }
+    };
+    for (const md of await todas(`${IG_ID}/media`, { fields: "id,comments_count", limit: "50" }, TOKEN, 200)) {
+      if ((md.comments_count || 0) < 2) continue;
+      const cs = await todas(`${md.id}/comments`, { fields: "id,text,timestamp,username,like_count,replies.limit(1){id}", limit: "50" });
+      await limpiar("ig", md.id, cs.filter((c) => c.username === IG_USUARIO).map((c) => ({ id: c.id, texto: c.text || "", fecha: c.timestamp, likes: c.like_count || 0, resp: c.replies?.data?.length || 0 })), TOKEN);
+    }
+    for (const v of await todas(`${PAGE_ID}/videos`, { fields: "id", limit: "50" }, pt, 200)) {
+      const cs = await todas(`${v.id}/comments`, { fields: "id,message,created_time,from{id},like_count,comment_count", limit: "50", filter: "toplevel" }, pt);
+      await limpiar("fb", v.id, cs.filter((c) => c.from?.id === PAGE_ID).map((c) => ({ id: c.id, texto: c.message || "", fecha: c.created_time, likes: c.like_count || 0, resp: c.comment_count || 0 })), pt);
+    }
+    console.log(`== duplicados: sobran ${sobran}, borrados ${borrados}`);
     return;
   }
   if (MODO === "responder") {

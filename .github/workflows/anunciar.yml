@@ -35,5 +35,16 @@ jobs:
         with: { node-version: 20 }
       - name: Instalar rclone
         run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      # Anuncios ya hechos, para no repetirlos aunque la red no muestre el comentario (22-dic)
+      - uses: actions/cache/restore@v4
+        with:
+          path: .estado/anunciados.json
+          key: anunciados-${{ github.run_id }}
+          restore-keys: anunciados-
       - name: Anunciar
         run: node pipeline/anunciar.mjs
+      - if: always() && hashFiles('.estado/anunciados.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .estado/anunciados.json
+          key: anunciados-${{ github.run_id }}
