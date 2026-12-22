@@ -110,3 +110,5 @@ El código deja hasta 4 respuestas de la cuenta por hilo; cuántas se usan lo di
 ## Qué se mide
 
 `comentarios-zernio.yml` y `comentarios-meta.yml` con `modo=auditar` imprimen cada hilo de los últimos 30 días (línea `HILO`: `v` = veces que la persona volvió, `nn` = respuestas nuestras). Punto de partida: vuelve el 20 % en TikTok y el 22 % en Instagram. Meta para el 5-ene: 28 %.
+
+Dos cosas cambiaron el mismo 22-dic y hay que tenerlas en cuenta al comparar: la pregunta fijada de TikTok queda puesta en la primera media hora (antes, hasta 2 horas después de salir el video) y los seguimientos de Instagram se buscan en las últimas 150 publicaciones (antes, en 100: con 15 al día se perdían los de más de una semana).
