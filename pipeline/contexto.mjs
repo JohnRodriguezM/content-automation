@@ -81,7 +81,9 @@ export function votos(id, comentarios) {
     const crudo = String(c.texto || "").replace(/@\S+/g, " "), t = ` ${norm(crudo.replace(/1\uFE0F?\u20E3/g, " 1 ").replace(/2\uFE0F?\u20E3/g, " 2 "))} `;
     const a = t.includes(` ${norm(b[0])} `), z = t.includes(` ${norm(b[1])} `);
     let v = null;
-    if (a !== z && !NEGATIVO.test(t)) v = a ? 0 : 1;
+    const tecla = crudo.trim().match(/^([12])\uFE0F?\u20E3/u); // empieza con 1️⃣ o 2️⃣: es un voto, diga lo que diga después
+    if (tecla) v = tecla[1] === "1" ? 0 : 1;
+    else if (a !== z && !NEGATIVO.test(t)) v = a ? 0 : 1;
     else if (!a && !z && /^ (el |la |voto (por )?(el )?)?(1|2)( .*)?$/.test(t) && t.trim().split(" ").length <= 4) v = / 1( |$)/.test(t) ? 0 : 1;
     if (v !== null) voto.set(c.persona || `${c.fecha}${crudo}`, v);
   }
@@ -155,8 +157,10 @@ export function contexto(red, sinUsuarios, salidos = new Map(), ahora = new Date
       const out = [];
       for (const p of pedidos()) {
         if (p.red !== red || out.length >= max) continue;
-        const m = indice().get(norm(p.marca));
-        const id = m?.ids.filter((i) => salidos.has(i) && String(salidos.get(i)) > `${p.fecha}T00` && i !== p.video && tipoDe(i) !== "dia").sort((a, b) => String(salidos.get(a)).localeCompare(String(salidos.get(b))))[0];
+        // El video de esa marca: por protagonistas o, si la marca no está ahí ("Uva Postobón" va como Postobón), por la portada o el id
+        const k = norm(p.marca), ids = indice().get(k)?.ids.length ? indice().get(k).ids : [...salidos.keys()].filter((i) => k.length > 3 && (` ${norm(guion(i)?.portada?.texto)} `.includes(` ${k} `) || i.includes(k.replace(/ /g, "-"))));
+        const m = { nombre: limpio(p.marca), ids };
+        const id = m.ids.filter((i) => salidos.has(i) && String(salidos.get(i)) > `${p.fecha}T00` && i !== p.video && tipoDe(i) !== "dia").sort((a, b) => String(salidos.get(a)).localeCompare(String(salidos.get(b))))[0];
         if (!id || diasDesde(salidos.get(id), ahora) > 21) continue;
         const h = (p.id && hilos.find((x) => x.id === p.id)) || hilos.find((x) => norm(x.texto) === norm(p.comentario) && Math.abs(new Date(x.fecha) - new Date(`${p.fecha}T12:00:00-05:00`)) < 2 * 864e5);
         if (!h || !h.nuestras.length || out.some((o) => o.id === h.id)) continue;
