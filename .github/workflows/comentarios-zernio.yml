@@ -55,15 +55,16 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: .estado/comentarios-zernio.json
-          key: comentarios-zernio-v2-${{ github.run_id }}
-          restore-keys: comentarios-zernio-v2-
+          key: comentarios-zernio-v3-${{ github.run_id }}
+          restore-keys: comentarios-zernio-v3-
       - name: Comentarios
+        timeout-minutes: 25 # menos que el trabajo: si se pasa, lo leído hasta ahí se alcanza a guardar
         run: node pipeline/comentarios-zernio.mjs
       - if: always() && env.MODO == 'leer' && hashFiles('.estado/comentarios-zernio.json') != ''
         uses: actions/cache/save@v4
         with:
           path: .estado/comentarios-zernio.json
-          key: comentarios-zernio-v2-${{ github.run_id }}
+          key: comentarios-zernio-v3-${{ github.run_id }}
       - if: always() && env.MODO == 'responder' && hashFiles('.estado/respondidos-zernio.json') != ''
         uses: actions/cache/save@v4
         with:

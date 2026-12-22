@@ -150,26 +150,37 @@ async function comentariosDe(p, cuenta) {
 const respondido = (c) => (c.replies || []).some((r) => r.from?.isOwner);
 
 // ---------- caché ----------
-// Leer los comentarios de los ~250 videos tomaba de 3 a 8 minutos en cada corrida, y contestar rápido es lo que hace volver a la gente
-// (25 % en los primeros 30 minutos, 15 % después de 12 horas). Desde el 22-dic solo se vuelven a pedir los videos de los últimos 3 días y
-// los que cambiaron de número de comentarios (en TikTok y YouTube ese número incluye las respuestas); lo demás se guarda entre corridas
-// con actions/cache y se relee completo una vez al día. Se guarda sin usuarios: cada persona es un código que solo sirve para comparar.
+// Leer los comentarios de los ~250 videos tomaba 7 minutos en cada corrida (y más de 20 si Zernio frena), y contestar rápido es lo que hace
+// volver a la gente (25 % en los primeros 30 minutos, 15 % después de 12 horas). Desde el 22-dic se piden primero los videos de los últimos
+// 3 días, luego los que cambiaron de número de comentarios (en TikTok y YouTube ese número incluye las respuestas) y, con el tiempo que
+// quede, los que nunca se han leído y unos pocos viejos para repasar. Lo demás sale de lo guardado entre corridas (actions/cache). Se guarda
+// sin usuarios: cada persona es un código que solo sirve para comparar.
 const CACHE = ".estado/comentarios-zernio.json";
-let guardado = { v: 2, desde: Date.now(), posts: {} };
-try { const c = JSON.parse(await readFile(CACHE, "utf8")); if (c.v === 2 && Date.now() - c.desde < 20 * 3600e3) guardado = c; } catch {}
+const PRESUPUESTO = { tiktok: 240e3, youtube: 60e3 }; // cuánto tiempo se lee en cada red por corrida; lo que falte sigue en la próxima
+const REPASO = 8; // videos viejos que se releen por corrida, aunque no hayan cambiado
+let guardado = { v: 3, posts: {} };
+try { const c = JSON.parse(await readFile(CACHE, "utf8")); if (c.v === 3) guardado = c; } catch {}
 const persona = (f) => { const k = String(f?.id || f?.username || f?.name || ""); return k ? createHmac("sha256", KEY || "x").update(k).digest("hex").slice(0, 16) : ""; };
 const quien = (f) => ({ id: persona(f), isOwner: !!f?.isOwner, marca: f?.isOwner ? null : marcaDe(f) });
 const ligero = (c) => ({ id: c.id, from: quien(c.from), message: sinUsuarios(c.message || ""), createdTime: c.createdTime, likeCount: c.likeCount || 0, ...(c.isHidden ? { isHidden: true } : {}), ...(c.isPinned ? { isPinned: true } : {}),
   ...(c.replyCount ? { replyCount: c.replyCount } : {}), ...(c.replies?.length ? { replies: c.replies.map(ligero) } : {}) });
 let pedidosApi = 0;
-async function comentariosGuardados(red, p, cuenta) {
-  const clave = `${red}:${p.id}`, g = guardado.posts[clave];
-  const nuevo = Date.now() - Date.parse(p.createdTime || 0) < 3 * 864e5;
-  if (g && !nuevo && g.n === p.commentCount) return g.c;
-  pedidosApi++;
-  const c = (await comentariosDe(p, cuenta)).map(ligero);
-  if (!fallo) guardado.posts[clave] = { n: p.commentCount, c }; // si falló, no se guarda vacío
-  return c;
+/** Pone al día lo guardado de esos videos, en orden de importancia, sin pasarse del tiempo. Devuelve cuántos quedaron para la próxima. */
+async function ponerAlDia(red, posts, cuenta) {
+  const g = (p) => guardado.posts[`${red}:${p.id}`], nuevo = (p) => Date.now() - Date.parse(p.createdTime || 0) < 3 * 864e5;
+  const viejos = posts.filter((p) => !nuevo(p));
+  const orden = [...posts.filter(nuevo), ...viejos.filter((p) => g(p) && g(p).n !== p.commentCount), ...viejos.filter((p) => !g(p)),
+    ...viejos.filter((p) => g(p) && g(p).n === p.commentCount && Date.now() - g(p).t > 20 * 3600e3).sort((a, b) => g(a).t - g(b).t).slice(0, REPASO)];
+  const fin = Date.now() + PRESUPUESTO[red];
+  let faltan = 0;
+  for (const p of orden) {
+    if (Date.now() > fin) { faltan++; continue; }
+    pedidosApi++;
+    const c = (await comentariosDe(p, cuenta)).map(ligero);
+    if (!fallo) guardado.posts[`${red}:${p.id}`] = { n: p.commentCount, t: Date.now(), c }; // si falló, queda lo que había
+    if (pedidosApi % 20 === 0) await guardarCache();
+  }
+  return faltan;
 }
 async function respuestasGuardadas(post, cuenta, c) {
   if (c.completo || (c.replyCount || 0) <= (c.replies || []).length) return c.replies || [];
@@ -224,9 +235,11 @@ async function main() {
       try {
         const lista = [], hilos = [];
         const cx = contexto(red, sinUsuarios, salidosEn(red)); // quién es la persona, qué dice el video, qué sigue (contexto.mjs)
-        for (const p of await postsConComentarios(cuenta)) {
+        const posts = await postsConComentarios(cuenta), faltan = await ponerAlDia(red, posts, cuenta);
+        if (faltan) console.log(`· ${red}: ${faltan} videos viejos quedan para la próxima corrida`);
+        for (const p of posts) {
           const guion = guionDe(p.content);
-          for (const c of await comentariosGuardados(red, p, cuenta)) {
+          for (const c of guardado.posts[`${red}:${p.id}`]?.c || []) {
             cx.anotar({ post: p.id, guion, persona: c.from?.id || c.from?.username, propio: !!c.from?.isOwner, texto: c.message || "", fecha: c.createdTime, likes: c.likeCount || 0,
               nuestras: (c.replies || []).filter((r) => r.from?.isOwner).sort(porHora).map((r) => ({ texto: r.message || "", fecha: r.createdTime })) });
             if (c.isHidden) continue;
