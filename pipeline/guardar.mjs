@@ -18,7 +18,7 @@
  * TIPO=estrategia DATOS: { "fecha": "AAAA-MM-DD", "estrategia": "<markdown>", "bitacora": "<markdown>" }   (cualquiera de los dos)
  *                 → estrategia.md (la estrategia vigente, la reescribe completa la tarea "Aprendizaje diario")
  *                   y aprendizajes/<fecha>.md (lo que se aprendió ese día). Sin nombres de usuario.
- * TIPO=pedidos    DATOS: { "pedidos": [ { "marca": "Frisby", "fecha": "AAAA-MM-DD", "comentario": "<texto>", "video": "<id del guion o url>", "red": "tiktok" } ] }
+ * TIPO=pedidos    DATOS: { "pedidos": [ { "marca": "Frisby", "fecha": "AAAA-MM-DD", "comentario": "<texto>", "video": "<id del guion o url>", "red": "tiktok", "id": "<id del comentario>" } ] }
  *                 → se agregan a temas/pedidos.json (sin nombres de usuario; un mismo comentario no se repite).
  * TIPO=senales    DATOS: { "senales": [ { "id": "<id del comentario>", "fecha": "AAAA-MM-DD", "red": "tiktok",
  *                   "tipo": "negocio|problema|pregunta|marca", "tema": "<2-4 palabras: ventas, crédito, comisiones…>",
@@ -141,6 +141,8 @@ if (TIPO === "revision") {
       comentario: String(p.comentario || "").replace(/@\S+/g, "@…").slice(0, 300),
       video: String(p.video || "").slice(0, 120),
       red: String(p.red || "").slice(0, 10),
+      // Para avisarle en su mismo comentario cuando salga el video de esa marca (contexto.mjs, CUMPLIDO). Es el id público del comentario, no de la persona.
+      ...(/^[\w.-]{5,90}$/.test(String(p.id || "")) ? { id: String(p.id) } : {}),
     };
     if (ya.has(clave(e))) continue;
     ya.add(clave(e)); lista.push(e); n++;

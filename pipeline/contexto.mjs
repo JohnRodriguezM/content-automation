@@ -158,7 +158,7 @@ export function contexto(red, sinUsuarios, salidos = new Map(), ahora = new Date
         const m = indice().get(norm(p.marca));
         const id = m?.ids.filter((i) => salidos.has(i) && String(salidos.get(i)) > `${p.fecha}T00` && i !== p.video && tipoDe(i) !== "dia").sort((a, b) => String(salidos.get(a)).localeCompare(String(salidos.get(b))))[0];
         if (!id || diasDesde(salidos.get(id), ahora) > 21) continue;
-        const h = hilos.find((x) => norm(x.texto) === norm(p.comentario) && Math.abs(new Date(x.fecha) - new Date(`${p.fecha}T12:00:00-05:00`)) < 2 * 864e5);
+        const h = (p.id && hilos.find((x) => x.id === p.id)) || hilos.find((x) => norm(x.texto) === norm(p.comentario) && Math.abs(new Date(x.fecha) - new Date(`${p.fecha}T12:00:00-05:00`)) < 2 * 864e5);
         if (!h || !h.nuestras.length || out.some((o) => o.id === h.id)) continue;
         if (h.nuestras.some((n) => YA_SALIO.test(n.texto) || String(n.fecha) > String(salidos.get(id)))) continue;
         out.push({ red, post: h.post, id: h.id, marca: m.nombre, titulo: titulo(id), salio: `hace ${diasDesde(salidos.get(id), ahora)} días`, texto: tx(h.texto), nuestra: tx(h.nuestras.at(-1)?.texto) });
