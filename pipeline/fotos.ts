@@ -92,7 +92,7 @@ async function hoja(n: number, q: string) {
     await writeFile(crudo, Buffer.from(await r.arrayBuffer()));
     try {
       execFileSync("ffmpeg", ["-v", "error", "-y", "-i", crudo, "-frames:v", "1", "-vf",
-        `scale=320:320:force_original_aspect_ratio=decrease,pad=330:330:(ow-iw)/2:(oh-ih)/2:white,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='${k + 1}':x=6:y=6:fontsize=40:fontcolor=white:box=1:boxcolor=red@0.95:boxborderw=8`, "-q:v", "3", salida]);
+        `scale=320:320:force_original_aspect_ratio=decrease,pad=330:330:(ow-iw)/2:(oh-ih)/2:white,format=yuvj420p,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='${k + 1}':x=6:y=6:fontsize=40:fontcolor=white:box=1:boxcolor=red@0.95:boxborderw=8`, "-q:v", "3", salida]);
     } catch { console.log(`  (no se pudo leer: ${f.titulo})`); continue; }
     k++;
     console.log(`  ${k}. ${f.titulo}  [${f.datos}]`);
