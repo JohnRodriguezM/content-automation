@@ -323,7 +323,7 @@ const Capa: React.FC<{ e: Escena; dur: number; tema: Tema; logo?: string; contac
           <Pop d={4}><div style={{ width: 150, height: 150, borderRadius: 75, background: acento, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: POP, fontWeight: 900, fontSize: 64, color: "#111", boxShadow: "0 10px 40px rgba(0,0,0,0.5)" }}>VS</div></Pop>
         </div>
         <Sube d={2} style={{ position: "absolute", left: 60, top: 250 }}><div style={{ background: "rgba(0,0,0,0.7)", color: "#fff", fontFamily: POP, fontWeight: 900, fontSize: 58, padding: "10px 30px", borderRadius: 18, textTransform: "uppercase" }}>{a}</div></Sube>
-        <Sube d={6} style={{ position: "absolute", right: 60, top: 1600 }}><div style={{ background: "rgba(0,0,0,0.7)", color: "#fff", fontFamily: POP, fontWeight: 900, fontSize: 58, padding: "10px 30px", borderRadius: 18, textTransform: "uppercase" }}>{b}</div></Sube>
+        <Sube d={6} style={{ position: "absolute", right: 60, top: p.nota ? 1540 : 1600 }}><div style={{ background: "rgba(0,0,0,0.7)", color: "#fff", fontFamily: POP, fontWeight: 900, fontSize: 58, padding: "10px 30px", borderRadius: 18, textTransform: "uppercase" }}>{b}</div></Sube>
         {filas.length > 0 && (
           <div style={{ position: "absolute", left: 70, right: 70, top: 1080, display: "flex", flexDirection: "column", gap: 12 }}>
             {filas.map((fi, i) => (
