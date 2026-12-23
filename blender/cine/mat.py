@@ -62,10 +62,15 @@ def simple(nombre, color, rug=0.5, metal=0.0, **ent):
     for k, v in ent.items(): n.pon(b, k.replace("_", " "), v)
     return m
 
-def emisor(nombre, color, fuerza, camara=True):
+def sin_muestreo(m):
+    try: m.cycles.emission_sampling = "NONE"
+    except Exception: pass
+    return m
+
+def emisor(nombre, color, fuerza, camara=True, lampara=True):
     m = bpy.data.materials.new(nombre); m.use_nodes = True; m.node_tree.nodes.clear(); n = Nodos(m.node_tree)
     e = n("ShaderNodeEmission", {"Color": color, "Strength": fuerza}); o = n("ShaderNodeOutputMaterial", {"Surface": e})
-    return m
+    return m if lampara else sin_muestreo(m)
 
 # ---------- superficies del robot ----------
 def pintura(nombre="carcasa", color=None, capa=0.85, rug=0.30, polvo=0.5):
@@ -150,7 +155,7 @@ class Visor:
         n.pon(b, "Base Color", n.mezcla(n.m("MULTIPLY", n.m("MULTIPLY", punto, dentro), 0.35), (0.0025, 0.0026, 0.003), (0.030, 0.031, 0.034)))
         hue = n.rango(n.ruido(tc, 14, 6, 0.68, 1.4), 0.50, 0.72)
         n.pon(b, "Roughness", 0.35); n.pon(b, "Specular IOR Level", 0.0)
-        n.pon(b, "Coat Weight", 1.0); n.pon(b, "Coat IOR", 1.52); n.pon(b, "Coat Roughness", n.m("MULTIPLY", hue, 0.16))
+        n.pon(b, "Coat Weight", 1.0); n.pon(b, "Coat IOR", 1.52); n.pon(b, "Coat Roughness", n.m("MULTIPLY", hue, 0.16)); sin_muestreo(m)
     def pinta(s, forma, color=(0.16, 0.80, 1.0), abre=1.0, mira=(0, 0), nivel=1.0):
         yy, xx = np.mgrid[0:s.H, 0:s.W]
         X = (xx + 0.5 - s.W / 2) * s.PX - mira[0] * 0.012; Z = (yy + 0.5 - s.H / 2) * s.PX - mira[1] * 0.010
@@ -212,3 +217,10 @@ def malla_obj(nombre, V, C, N=None, attrs=None, mat=None, enlazar=True):
     if not enlazar: return me
     o = bpy.data.objects.new(nombre, me); bpy.context.scene.collection.objects.link(o)
     return o
+
+def excluye(luces, objs, nombre="sin"):
+    """Esas luces no tocan esos objetos (p. ej. los visores, para que un reflejo no tape los ojos)."""
+    c = bpy.data.collections.new(nombre)
+    for o in objs: c.objects.link(o)
+    for q in c.collection_objects: q.light_linking.link_state = "EXCLUDE"
+    for l in luces: l.light_linking.receiver_collection = c

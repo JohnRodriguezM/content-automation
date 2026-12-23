@@ -75,7 +75,7 @@ def leds(nombre, paleta, fuerza=7.0, ritmo=5.0, prende=0.55, celda=0.004):
     r = n("ShaderNodeValToRGB", {"Fac": W.outputs[1]}); r.color_ramp.interpolation = "CONSTANT"; r.color_ramp.elements[0].color = (*paleta[0][1], 1); r.color_ramp.elements[1].position = 0.999; r.color_ramp.elements[1].color = (*paleta[-1][1], 1)
     for p, c in paleta[1:]: e = r.color_ramp.elements.new(p); e.color = (*c, 1)
     y = n("ShaderNodeSeparateXYZ", {"Vector": pos}).outputs[1]; viva = n.m("LESS_THAN", y, corte.outputs[0])
-    e = n("ShaderNodeEmission", {"Color": r.outputs[0], "Strength": n.m("ADD", n.m("MULTIPLY", n.m("MULTIPLY", on, viva), fuerza), 0.02)}); n("ShaderNodeOutputMaterial", {"Surface": e})
+    e = n("ShaderNodeEmission", {"Color": r.outputs[0], "Strength": n.m("ADD", n.m("MULTIPLY", n.m("MULTIPLY", on, viva), fuerza), 0.02)}); n("ShaderNodeOutputMaterial", {"Surface": e}); M.sin_muestreo(m)
     return m, t.outputs[0], corte.outputs[0]
 def rejilla(nombre, celda=0.0052, color=(0.030, 0.031, 0.034), rug=0.42, llena=0.40, plano="YZ"):
     """Panal de ventilación: chapa pintada con huecos hexagonales negros."""

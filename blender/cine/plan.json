@@ -62,5 +62,109 @@
    "robot": "rosa",
    "camara": "alto"
   }
+ },
+ "neuronal": {
+  "toma": "neuronal",
+  "fotos": [
+   70
+  ],
+  "p": {
+   "robot": "cian"
+  }
+ },
+ "neuronal-dentro": {
+  "toma": "neuronal",
+  "fotos": [
+   70
+  ],
+  "p": {
+   "camara": "dentro"
+  }
+ },
+ "neuronal-aprende": {
+  "toma": "neuronal",
+  "fotos": [
+   40
+  ],
+  "p": {
+   "aprende": true,
+   "seed": 8
+  }
+ },
+ "ensamble-despierta": {
+  "toma": "ensamble",
+  "fotos": [
+   40,
+   150
+  ],
+  "p": {
+   "fin": "despierta"
+  }
+ },
+ "ensamble-alarma": {
+  "toma": "ensamble",
+  "fotos": [
+   105
+  ],
+  "p": {
+   "fin": "alarma"
+  }
+ },
+ "ensamble-manos": {
+  "toma": "ensamble",
+  "fotos": [
+   60
+  ],
+  "p": {
+   "fin": "sigue",
+   "camara": "manos"
+  }
+ },
+ "versus": {
+  "toma": "versus",
+  "fotos": [
+   90
+  ],
+  "p": {}
+ },
+ "tierra": {
+  "toma": "tierra",
+  "fotos": [
+   110
+  ],
+  "p": {}
+ },
+ "monitor-verde": {
+  "toma": "pantallas",
+  "fotos": [
+   90
+  ],
+  "p": {
+   "tipo": "monitor",
+   "tono": "verde",
+   "robot": "oro"
+  }
+ },
+ "muro-azul": {
+  "toma": "pantallas",
+  "fotos": [
+   90
+  ],
+  "p": {
+   "tipo": "muro",
+   "tono": "azul",
+   "robot": "cian"
+  }
+ },
+ "telefono": {
+  "toma": "pantallas",
+  "fotos": [
+   90
+  ],
+  "p": {
+   "tipo": "telefono",
+   "tono": "blanco",
+   "robot": "violeta"
+  }
  }
 }
