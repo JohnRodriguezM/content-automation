@@ -306,10 +306,10 @@ const agrupa = (ws: Palabra[]) => {
   return out.reduce<Palabra[][]>((a, x, i) => { const u = a[a.length - 1]; if (u && u.length === 1 && u[0].texto.length <= 2 && !/[.?!]$/.test(u[0].texto)) { a[a.length - 1] = [...u, ...x]; return a; } a.push(x); return a; }, []);
 };
 /** Subtítulo limpio: aparece palabra por palabra con la voz; las clave, en dorado. */
-const Subtitulos: React.FC<{ palabras: Palabra[]; destacar: Set<string> }> = ({ palabras, destacar }) => {
+const Subtitulos: React.FC<{ palabras: Palabra[]; destacar: Set<string>; negros: number[] }> = ({ palabras, destacar, negros }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig(), t = f / fps, gs = React.useMemo(() => agrupa(palabras), [palabras]);
   const i = gs.findIndex((g, k) => t >= g[0].inicio - 0.05 && t < Math.min(g[g.length - 1].fin + 0.5, (gs[k + 1]?.[0].inicio ?? 1e9) - 0.05));
-  if (i < 0) return null;
+  if (i < 0 || (negros.some((x) => f >= x - NEGRO && f < x) && t > gs[i][gs[i].length - 1].fin)) return null; // el negro va limpio
   const g = gs[i], n = g.reduce((a, p) => a + p.texto.length + 1, 0), tam = n <= 12 ? 100 : n <= 18 ? 90 : 80;
   return (
     <div style={{ position: "absolute", left: 80, right: 80, top: 1290, height: 230, display: "flex", flexWrap: "wrap", justifyContent: "center", alignContent: "center", columnGap: tam * 0.25, fontFamily: TEXTO, fontWeight: 800, fontSize: tam, lineHeight: 1.12, letterSpacing: -tam * 0.028, color: "#fff", textShadow: "0 2px 4px rgba(0,0,0,.85), 0 4px 26px rgba(0,0,0,.8), 0 0 60px rgba(0,0,0,.45)" }}>
@@ -343,20 +343,21 @@ export const CineVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, music
       {g.escenas.map((e, i) => {
         const x = e.cine; if (!x) return null;
         const ws = palabrasDe(timing, i), ini = timing.escenas[i].inicio, fin = i + 1 < g.escenas.length ? timing.escenas[i + 1].inicio : total / fps;
-        const a = x.dato ? Math.round(((x.dato.al ? cuando(ws, x.dato.al) : null) ?? ini) * fps) - 2 : 0, z = x.dato ? Math.round(((x.dato.hasta ? cuando(ws, x.dato.hasta) : null) ?? fin) * fps) - 3 : 0;
-        const suyas = segs.filter((q) => q.esc === i), ult = suyas[suyas.length - 1], fa = i === 0 ? corte : Math.max(Math.round(ini * fps), ult?.from ?? 0), pie = (de: number, dur: number, t: string, tam: number) => (
+        const a = x.dato ? Math.round(((x.dato.al ? cuando(ws, x.dato.al) : null) ?? ini) * fps) - 2 : 0, zf = x.dato ? Math.round(((x.dato.hasta ? cuando(ws, x.dato.hasta) : null) ?? fin) * fps) - 3 : 0;
+        const suyas = segs.filter((q) => q.esc === i), ult = suyas[suyas.length - 1], sig = segs[segs.indexOf(ult) + 1], tope = sig?.toma.entra === "negro" ? sig.from - NEGRO : 1e9, fa = i === 0 ? corte : Math.max(Math.round(ini * fps), ult?.from ?? 0), pie = (de: number, dur: number, t: string, tam: number) => (
           <Sequence key={t} from={de} durationInFrames={Math.max(1, dur)}><div style={{ position: "absolute", left: 70, right: 70, top: 156, textAlign: "center", fontFamily: TEXTO, fontWeight: 600, fontSize: tam, lineHeight: 1.35, color: "rgba(255,255,255,.80)", textShadow: SOMBRA }}>{t}</div></Sequence>
         );
+        const z = Math.min(zf, tope);
         return (
           <React.Fragment key={i}>
             {x.dato && z > a + 6 ? <Sequence from={a} durationInFrames={z - a}><Dato valor={x.dato.valor} etiqueta={x.dato.etiqueta} dur={z - a} /></Sequence> : null}
             {x.tacha?.length ? <Tachados xs={x.tacha.map((q) => ({ texto: q.texto, f: Math.round(((cuando(ws, q.al) ?? ini) - ANTES) * fps) }))} hasta={Math.round((x.tomas.find((q) => q.numeros)?.numeros ? cuando(ws, x.tomas.find((q) => q.numeros)!.numeros!) ?? fin : fin) * fps)} /> : null}
-            {x.fuente ? pie(fa, Math.round(fin * fps) - fa - 2, x.fuente, 27) : null}
+            {x.fuente ? pie(fa, Math.min(Math.round(fin * fps) - 2, tope) - fa, x.fuente, 27) : null}
             {suyas.map((q) => { const c = q.toma.vivo?.tipo === "foto" ? e.imagenes[q.toma.vivo.n - 1]?.credito : null; return c ? <React.Fragment key={q.from}><Sequence from={q.from} durationInFrames={q.dur}><div style={{ position: "absolute", left: 70, right: 70, top: x.fuente && q === ult ? 196 : 156, textAlign: "center", fontFamily: TEXTO, fontWeight: 500, fontSize: 22, color: "rgba(255,255,255,.66)", textShadow: SOMBRA }}>{c}</div></Sequence></React.Fragment> : null; })}
           </React.Fragment>
         );
       })}
-      <Subtitulos palabras={timing.palabras} destacar={destacar} />
+      <Subtitulos palabras={timing.palabras} destacar={destacar} negros={segs.filter((q) => q.toma.entra === "negro").map((q) => q.from)} />
       {audio ? <Audio src={staticFile(audio)} /> : null}
       {musica ? <Audio loop src={staticFile(musica)} startFrom={Math.round((MUSICA[musica]?.[0] ?? 0) * fps)} volume={volumen} /> : null}
       {efectos ? segs.map((s, i) => (
