@@ -35,7 +35,7 @@ def pendientes(ya):
     cola, plan, hechas, mias = leer(os.path.join(AQ, "cola.json"), {}), leer(os.path.join(AQ, "plan.json"), {}), leer(os.path.join(AQ, "hechas.json"), {}), leer(os.path.join(BASE, "enviadas.json"), {})
     falta = lambda n, x: hechas.get(n) != huella(x) and mias.get(n) != huella(x)
     out = [(n, x) for n, x in sorted(cola.items(), key=lambda k: k[1].get("para", "9")) if falta(n, x)]
-    if ya or not 8 <= datetime.now().hour < 19: out += [(n, x) for n, x in sorted(plan.items(), key=lambda k: k[1].get("orden", 99)) if x.get("biblioteca") and falta(n, x)]
+    if not os.environ.get("CINE_SOLO_COLA") and (ya or not 8 <= datetime.now().hour < 19): out += [(n, x) for n, x in sorted(plan.items(), key=lambda k: k[1].get("orden", 99)) if x.get("biblioteca") and falta(n, x)]
     return out
 def cuadros_de(x):
     if "dur" in x: return round(float(x["dur"]) * FPS)
