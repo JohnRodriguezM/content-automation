@@ -178,7 +178,8 @@ class Visor:
         h = gaussian_filter(a, 5.0) * 1.6
         for im, k in ((s.im, a), (s.ha, h)):
             p = np.ones((s.H, s.W, 4), np.float32); p[..., :3] = (k * nivel)[..., None] * np.asarray(color)
-            im.pixels.foreach_set(p.ravel()); im.update()
+            im.pixels.foreach_set(p.ravel()); im.update(); im.update_tag()
+        s.m.node_tree.update_tag(); s.m.update_tag()  # con datos persistentes, Cycles solo vuelve a leer la imagen si el material avisa que cambió
 
 def mirar(o, a, giro=0.0):
     q = (Vector(a) - Vector(o.location)).to_track_quat("-Z", "Y")
