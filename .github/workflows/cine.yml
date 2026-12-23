@@ -15,9 +15,11 @@ on:
       por_tramo: { description: "Cuadros por trabajo (video)", required: false, default: "11" }
       maquina: { description: "ubuntu-latest | macos-15", required: false, default: "ubuntu-latest" }
       paralelo: { description: "Trabajos a la vez (máx. 20 en toda la cuenta; dejar libres los que publican)", required: false, default: "14" }
+      corrida: { description: "Solo volver a unir los tramos que ya hizo otra corrida (su número)", required: false, default: "" }
 
 permissions:
   contents: read
+  actions: read
 
 env:
   RCLONE_CONFIG_DRIVE_TYPE: drive
@@ -44,6 +46,7 @@ jobs:
 
   render:
     needs: plan
+    if: inputs.corrida == ''
     runs-on: ${{ inputs.maquina }}
     timeout-minutes: 150
     strategy:
@@ -68,7 +71,7 @@ jobs:
         run: python blender/cine/correr.py
       - if: inputs.modo == 'video'
         uses: actions/upload-artifact@v5
-        with: { name: "cine-${{ matrix.t.nombre }}-${{ matrix.t.ini }}", path: tramos/, retention-days: 1 }
+        with: { name: "cine-${{ matrix.t.nombre }}--${{ matrix.t.ini }}", path: tramos/, retention-days: 1 } # dos guiones: "valla" no puede traerse los tramos de "valla-parpadea"
 
   unir:
     needs: [plan, render]
@@ -79,12 +82,20 @@ jobs:
       matrix:
         v: ${{ fromJson(needs.plan.outputs.videos) }}
     steps:
-      - uses: actions/download-artifact@v5
-        with: { pattern: "cine-${{ matrix.v }}-*", merge-multiple: true, path: t }
+      - if: inputs.corrida == ''
+        uses: actions/download-artifact@v5
+        with: { pattern: "cine-${{ matrix.v }}--*", merge-multiple: true, path: t }
+      - if: inputs.corrida != ''
+        env: { GH_TOKEN: "${{ github.token }}", CORRIDA: "${{ inputs.corrida }}" }
+        run: |
+          mkdir -p t tt; gh run download "$CORRIDA" -R "$GITHUB_REPOSITORY" -p "cine-${{ matrix.v }}--*" -D tt || gh run download "$CORRIDA" -R "$GITHUB_REPOSITORY" -p "cine-${{ matrix.v }}-[0-9]*" -D tt
+          ls tt; find tt -type f -exec mv {} t/ \;
       - run: |
+          set -o pipefail
           curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq >/dev/null
-          V="${{ matrix.v }}"; ls t | grep mp4 | sort | sed "s/^/file 't\//; s/$/'/" > lista.txt; cat lista.txt | wc -l
+          V="${{ matrix.v }}"; for f in t/*.mp4; do ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 "$f"; done | paste -sd+ | bc
+          ls t | grep mp4 | sort | sed "s/^/file 't\//; s/$/'/" > lista.txt; cat lista.txt | wc -l
           ffmpeg -v error -y -f concat -safe 0 -i lista.txt -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:0.45:3:3:0" -c:v libx264 -preset slow -crf 13 -g 15 -pix_fmt yuv420p -movflags +faststart "$V.mp4"
           ffmpeg -v error -y -i "$V.mp4" -vf "scale=540:-2" -c:v libx264 -crf 24 -movflags +faststart "$V.ver.mp4"
           d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V.mp4"); ffmpeg -v error -y -i "$V.mp4" -vf "fps=8/$d,scale=270:-1,tile=8x1" -frames:v 1 -q:v 3 "$V.hoja.jpg"

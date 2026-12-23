@@ -38,7 +38,8 @@ jobs:
           # Los videos de IA "explicados" (hasta 3:00) van por producir-largo.yml, que los renderiza por tramos
           cortos=""
           for f in $archivos; do
-            if [ -f "$f" ] && [ "$(jq -r '.formato // ""' "$f")" = "explicado" ]; then echo "$f: explicado → producir-largo.yml"; else cortos="$cortos $f"; fi
+            if [ -f "$f" ] && [ "$(jq -r '.plantilla // ""' "$f")" = "cine" ]; then echo "$f: cine → producir-cine.yml"
+            elif [ -f "$f" ] && [ "$(jq -r '.formato // ""' "$f")" = "explicado" ]; then echo "$f: explicado → producir-largo.yml"; else cortos="$cortos $f"; fi
           done
           echo "matriz=$(printf '%s\n' $cortos | jq -R . | jq -sc 'map(select(length>0))')" >> "$GITHUB_OUTPUT"
 

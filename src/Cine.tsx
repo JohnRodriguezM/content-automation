@@ -19,12 +19,11 @@ import "@fontsource/ibm-plex-mono/600.css";
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { volumenMusica } from "./Efectos";
-import type { Guion, Palabra, Timing, TomaCine, VideoProps, Vivo } from "./schema";
+import { ANTES, COLA_CINE, FPS_CINE, cuando, llave, palabrasDe, segmentos, type Seg } from "./cineTiempos";
+import type { Guion, Palabra, Timing, VideoProps, Vivo } from "./schema";
 
+export { COLA_CINE, FPS_CINE };
 const W = 1080, H = 1920;
-export const FPS_CINE = 24;
-export const COLA_CINE = 0.55; // segundos después de la última palabra: termina seco y empalma con el comienzo
-const ANTES = 0.08; // la imagen cambia un pelo antes que la palabra
 const ORO = "#FFC247", ROJO = "#FF5B47";
 const GRANDE = "Anton, Oswald, sans-serif", TEXTO = "Inter, sans-serif", MONO = "'IBM Plex Mono', monospace";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -33,40 +32,12 @@ const MUSICA: Record<string, [number, number]> = { "sonidos/musica-cine.mp3": [3
 const lim = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const sale = (p: number) => Easing.out(Easing.cubic)(lim(p));
 const suave = (p: number) => Easing.inOut(Easing.cubic)(lim(p));
-const llave = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 
 /* ───────────────────────────── Línea de tiempo ───────────────────────────── */
 
 type Punto = [number, number];
 type Cuadro = { e?: Punto[]; p?: [number, number, number][] };
 type Datos = { dur: Record<string, number>; pts: Record<string, Record<string, Cuadro>> };
-type Seg = { toma: TomaCine; esc: number; from: number; dur: number; sigue?: boolean };
-
-/** Segundo en que se dice `al` dentro de unas palabras ("sigue#2" = la segunda vez). */
-const cuando = (ws: Palabra[], al: string) => {
-  const [w, n] = al.split("#");
-  return ws.filter((p) => llave(p.texto) === llave(w))[Number(n ?? 1) - 1]?.inicio ?? null;
-};
-const palabrasDe = (t: Timing, i: number) => t.palabras.filter((p) => p.inicio >= t.escenas[i].inicio - 0.01 && p.inicio < t.escenas[i].fin - 0.001);
-
-export const segmentos = (g: Guion, timing: Timing, fps: number, total: number): Seg[] => {
-  const out: Seg[] = [];
-  g.escenas.forEach((e, i) => {
-    const ws = palabrasDe(timing, i);
-    (e.cine?.tomas ?? []).forEach((t, k) => {
-      const dicho = t.al ? cuando(ws, t.al) : null;
-      if (t.al && dicho === null) console.warn(`cine: escena ${i + 1}, no encuentro la palabra "${t.al}"`);
-      const t0 = !out.length ? 0 : (dicho ?? ws[0]?.inicio ?? timing.escenas[i].inicio) - ANTES;
-      const u = out[out.length - 1];
-      const sigue = Boolean(u && u.toma.id === t.id && t.desde === undefined && !t.entra);
-      if (sigue && !t.zoom) return; // la misma toma sigue de una frase a la otra
-      out.push({ toma: sigue ? { ...u!.toma, sonidos: undefined, sello: undefined, ...t, entra: undefined } : t, esc: i, from: Math.max(0, Math.round(t0 * fps)), dur: 0, sigue });
-      if (k > 0 && dicho === null && out.length > 1) out[out.length - 1].from = Math.max(out[out.length - 2].from + 12, out[out.length - 1].from);
-    });
-  });
-  out.forEach((s, k) => { s.dur = (out[k + 1]?.from ?? total) - s.from; });
-  return out.filter((s) => s.dur > 0);
-};
 
 const useDatos = (ids: string[]) => {
   const [d, pon] = React.useState<Datos | null>(null);

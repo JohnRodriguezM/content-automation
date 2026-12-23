@@ -7,7 +7,7 @@
     "musica": "tension"
   },
   "portada": {
-    "texto": "[[Jumbo]] o [[Alkosto]]\nuno perdió\n$138.000 millones",
+    "texto": "[[Jumbo]] o [[Alkosto]]\n¿cuál perdió plata?",
     "serie": "Guerra de marcas"
   },
   "tema": "Jumbo contra Alkosto en 2025 (Supersociedades): Colombiana de Comercio (Alkosto, Ktronix) facturó $14,58 billones y ganó $403.753 millones; Cencosud Colombia (Jumbo, Metro, Easy) facturó $4,43 billones y perdió $138.038 millones; Cencosud vende US$17.445 millones en seis países, compró Carrefour Colombia en 2012 por US$2.600 millones y firmó en junio de 2026 la compra de Makro",
@@ -257,23 +257,15 @@
               {
                 "n": "cine-paletas",
                 "v": 0.7,
-                "en": 0.1
+                "en": 0
               },
               {
                 "n": "cine-paletas",
                 "v": 0.7,
-                "en": 2.3
+                "en": 2.0
               }
-            ]
-          },
-          {
-            "id": "tablero-alkosto-2",
-            "al": "y#2",
-            "zoom": 1.16,
-            "foco": [
-              0.5,
-              0.38
-            ]
+            ],
+            "desde": 0.3
           }
         ],
         "fuente": "Supersociedades, 2025 · Alkosto y Ktronix"
@@ -316,7 +308,7 @@
               },
               {
                 "n": "impacto",
-                "v": 0.8,
+                "v": 0.55,
                 "en": 2.1
               }
             ]
@@ -344,7 +336,7 @@
             "sonidos": [
               {
                 "n": "cine-persiana",
-                "v": 0.45,
+                "v": 0.35,
                 "en": 0
               }
             ]
@@ -356,12 +348,12 @@
             "sonidos": [
               {
                 "n": "cine-sello",
-                "v": 0.8,
+                "v": 0.6,
                 "en": 1.22
               },
               {
                 "n": "impacto",
-                "v": 0.8,
+                "v": 0.6,
                 "en": 1.22
               }
             ]

@@ -1,6 +1,6 @@
 """Reparte lo pedido en trabajos (lo usa cine.yml)."""
 import json, os, re, importlib.util, sys
-AQ = os.path.dirname(os.path.abspath(__file__)); P = json.load(open(os.path.join(AQ, "plan.json"))); e = os.environ
+AQ = os.path.dirname(os.path.abspath(__file__)); e = os.environ; P = json.load(open(e.get("CINE_PLAN") or os.path.join(AQ, "plan.json")))  # CINE_PLAN: las tomas de un solo guion (producir-cine.yml)
 pedidos = list(P) if e["NOMBRES"].strip() == "todas" else [x.strip() for x in e["NOMBRES"].split(",") if x.strip()]
 mal = [x for x in pedidos if x not in P]
 if mal: sys.exit(f"no están en plan.json: {mal}")

@@ -7,6 +7,9 @@ import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { guionSchema, type Guion } from "../src/schema";
 import { sinEtiquetas } from "../src/timing";
+import { cuando } from "../src/cineTiempos";
+import { biblioteca, existeToma } from "./cine";
+import { existsSync } from "node:fs";
 
 const RAIZ = path.resolve(__dirname, "..");
 
@@ -104,7 +107,7 @@ async function revisarImagenes(g: Guion, errores: string[], avisos: string[]) {
     .map((b) => [b, usos.get(b)?.size ?? 0] as const)
     .filter(([, n]) => n >= 2);
   if (gastadas.length)
-    errores.push(`fotos de Commons ya usadas en 2+ videos de los últimos 7 días: ${gastadas.map(([b, n]) => `"${b}" (${n})`).join(", ")}. Busca otra foto de esa marca o lugar, o usa Pixabay para lo genérico`);
+    (g.plantilla === "cine" ? avisos : errores).push(`fotos de Commons ya usadas en 2+ videos de los últimos 7 días: ${gastadas.map(([b, n]) => `"${b}" (${n})`).join(", ")}. Busca otra foto de esa marca o lugar, o usa Pixabay para lo genérico`);
 
   const conGente = imgs.filter((im) => im.fuente !== "commons" && PIDE_PERSONAS.test(im.busqueda));
   if (conGente.length) errores.push(`búsquedas de Pixabay que piden personas: ${conGente.map((im) => `"${im.busqueda}"`).join(", ")} (sin fotos de personas; manos sí: "hands …")`);
@@ -118,9 +121,9 @@ async function revisarImagenes(g: Guion, errores: string[], avisos: string[]) {
 const REGULADOS = /\b(cervezas?|aguardientes?|ron|rones|whisk(y|ey)s?|vodka|tequila|vinos|vino (tinto|blanco)|licor(es|era)?|cigarrillos?|tabacos?|vapeador(es)?|apuestas|casinos|loterias?|baloto|betplay|wplay|rush\s?bet|poker|aguila|club colombia|old parr|gato negro|buchanan'?s?)\b/i; // sin tildes; "Casino" (el ex dueño del Éxito) y "vino" (de venir) no cuentan
 function revisarImpacto(g: Guion, errores: string[], avisos: string[]) {
   const texto = [g.portada?.texto, g.portada?.dato, g.pregunta_principal, ...(g.respuesta ?? []), g.escenas[0]?.titulo, sinEtiquetas(g.escenas[0]?.narracion ?? "")].filter(Boolean).join(" ").replace(/\[\[|\]\]/g, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/aguila roja/gi, "");
-  const m = g.plantilla === "ia" ? null : texto.match(REGULADOS);
+  const m = g.plantilla === "ia" || (g.plantilla === "cine" && g.pilar === "tecnologia") ? null : texto.match(REGULADOS);
   if (m && !g.dia) errores.push(`tema regulado ("${m[0]}"): TikTok quita o no publica licores, cervezas, apuestas, loterías y tabaco (regla 3 de estrategia.md). Escoge otra marca`);
-  if (g.plantilla !== "ia") {
+  if (g.plantilla !== "ia" && g.plantilla !== "cine") {
     const [e, i] = (g.portada?.foto ?? "1.1").split(".").map((n) => Number(n) - 1);
     const foto = g.escenas[e]?.imagenes[i];
     if (!foto) errores.push(`portada.foto "${g.portada?.foto ?? "1.1"}" no existe: apunta a la foto de la marca o su tienda`);
@@ -143,6 +146,44 @@ function revisarImpacto(g: Guion, errores: string[], avisos: string[]) {
   if (g.copy && !g.dia && !rival && g.plantilla !== "ia" && !g.copy.pregunta) avisos.push("sin `copy.pregunta`: pon una de escoger sobre la vida de la gente (\"¿Con leche fría, caliente o a cucharadas?\")");
   if (g.copy && !g.dia && !g.copy.busqueda && !/due[ñn]o|de qui[eé]n/i.test(g.portada?.texto ?? "")) avisos.push("sin `copy.busqueda`: si el video contesta algo que la gente busca (\"¿Quién es el dueño de D1 y quién el de Oxxo?\"), ponlo");
   if (rival && !/-parte-\d/.test(g.id) && g.fijado && !/1\uFE0F?\u20E3[^]*2\uFE0F?\u20E3/u.test(g.fijado)) avisos.push("`fijado` de una rivalidad: que sea votación (\"Voto abierto: 1️⃣ D1 o 2️⃣ Oxxo. Escribe tu número y te digo cómo va 👇\")");
+}
+
+/**
+ * Plantilla cine (GUIA-CINE.md): que cada toma exista o se pueda hacer, que entre con una palabra que sí se dice y que la historia tenga
+ * con qué moverse. El ritmo real de John es de unas 2,8 palabras por segundo.
+ */
+function revisarCine(g: Guion, errores: string[], avisos: string[]) {
+  const B = biblioteca(), hechas = new Set<string>(), usos = new Map<string, number>(); let previa = "";
+  if (!g.portada?.texto) errores.push("cine: falta portada.texto (el título del primer cuadro; \\n parte las líneas)");
+  else { const ls = g.portada.texto.replace(/\[\[|\]\]/g, "").split("\n"); if (ls.length > 3) errores.push("cine: portada.texto de más de 3 líneas"); if (ls.some((l) => l.length > 24)) avisos.push("cine: línea del título de más de 24 letras: queda chiquita"); }
+  g.escenas.forEach((e, i) => {
+    const n = `escena ${i + 1}`;
+    if (!e.cine) { errores.push(`${n}: sin \`cine\` (sus tomas)`); return; }
+    const ws = sinEtiquetas(e.narracion).split(/\s+/).filter(Boolean).map((texto, k) => ({ texto, inicio: k, fin: k + 1 })), dice = (al: string) => cuando(ws, al) !== null;
+    const mal = (al: string | undefined, que: string) => { if (al && !dice(al)) errores.push(`${n}: ${que} "${al}" no se dice en la frase`); };
+    e.cine.tomas.forEach((t, k) => {
+      if (t.haz) {
+        if (B[t.id]) errores.push(`${n}: "${t.id}" ya es de la biblioteca; ponle otro nombre a la toma de este video`);
+        if (!existeToma(t.haz.toma)) errores.push(`${n}: no existe la toma "${t.haz.toma}" (blender/cine/tomas)`);
+        hechas.add(t.id);
+      } else if (!B[t.id] && !hechas.has(t.id)) errores.push(`${n}: la toma "${t.id}" no está en la biblioteca ni trae \`haz\``);
+      if (k > 0 && !t.al) errores.push(`${n}: la toma ${k + 1} (${t.id}) necesita \`al\`: la palabra en la que entra`);
+      mal(t.al, "al"); mal(t.sello?.al, "sello.al"); mal(t.numeros, "numeros");
+      if (t.vivo?.tipo === "foto" && !e.imagenes[t.vivo.n - 1]) errores.push(`${n}: la foto ${t.vivo.n} de "${t.id}" no está en \`imagenes\``);
+      if (t.vivo?.tipo === "palabras") t.vivo.pasos.forEach((p) => mal(p.al, "pasos.al"));
+      for (const x of t.sonidos ?? []) if (!existsSync(path.join(RAIZ, "public/sonidos", `${x.n}.mp3`))) errores.push(`${n}: no existe el sonido "${x.n}"`);
+      if (t.zoom && t.id !== previa) avisos.push(`${n}: \`zoom\` en "${t.id}" sin la misma toma antes: entra ya acercada`);
+      if (t.id !== previa) usos.set(t.id, (usos.get(t.id) ?? 0) + 1);
+      previa = t.id;
+    });
+    mal(e.cine.dato?.al, "dato.al"); e.cine.tacha?.forEach((x) => mal(x.al, "tacha.al"));
+    const seg = ws.length / 2.8 / e.cine.tomas.length;
+    if (seg > 5.5) avisos.push(`${n}: unos ${seg.toFixed(0)} s por toma: agrega otra o un acercamiento (\`zoom\`)`);
+  });
+  for (const [id, k] of usos) if (k > 2) avisos.push(`la toma "${id}" sale ${k} veces`);
+  const primera = g.escenas[0]?.cine?.tomas ?? [];
+  if (primera.length < 2) avisos.push("cine: la primera frase con una sola toma: ahí se va la mitad de la gente (van 2 o 3)");
+  if (!/\?/.test(g.escenas[g.escenas.length - 1]?.narracion ?? "")) avisos.push("cine: el cierre no es una pregunta");
 }
 
 async function main() {
@@ -174,7 +215,7 @@ async function main() {
       const explicado = g.plantilla === "ia" && g.formato === "explicado";
       if (g.formato === "explicado" && g.plantilla !== "ia") errores.push('formato "explicado" es solo para la plantilla ia');
       if (!explicado && g.escenas.length > 16) errores.push(`${g.escenas.length} escenas: máximo 16 (más solo en formato "explicado")`);
-      const john6dic = g.narrador === "john" && g.id >= "2026-12-06" && !tandaLarga && !explicado;
+      const cine = g.plantilla === "cine", john6dic = g.narrador === "john" && g.id >= "2026-12-06" && !tandaLarga && !explicado;
       if (explicado) {
         if (palabras < 380 || palabras > 500) errores.push(`${palabras} palabras de narración (explicado: 400-490 para quedar entre 2:15 y 2:50)`);
         else if (palabras > 490) avisos.push(`${palabras} palabras: puede pasar de 2:50 con la apertura y la tarjeta; apunta a 400-490`);
@@ -186,9 +227,12 @@ async function main() {
       }
       if (john6dic || explicado) {
         // 5-dic: los cortos que pegaron tenían 83-96 palabras (31-39 s) y los terminaba el 25-33 %; los de 44-55 s, el 2-8 %.
-        if (explicado) {} else if (palabras < 75 || palabras > 105) errores.push(`${palabras} palabras de narración (John: 78-100 para quedar en 30-38 s)`);
+        if (explicado) {} else if (cine) {
+          const [a, b] = g.pilar === "tecnologia" ? [100, 225] : [85, 125]; // IA: hasta 1:15; marcas: hasta 42 s
+          if (palabras < a || palabras > b) errores.push(`${palabras} palabras de narración (cine, ${g.pilar === "tecnologia" ? "IA" : "marcas"}: ${a}-${b})`);
+        } else if (palabras < 75 || palabras > 105) errores.push(`${palabras} palabras de narración (John: 78-100 para quedar en 30-38 s)`);
         else if (palabras > 100) avisos.push(`${palabras} palabras: puede pasar de 38 s; apunta a 78-100`);
-        if (!explicado && (g.escenas.length < 7 || g.escenas.length > 9)) avisos.push(`${g.escenas.length} escenas: para 30-38 s van 8 (7-9)`);
+        if (!explicado && !cine && (g.escenas.length < 7 || g.escenas.length > 9)) avisos.push(`${g.escenas.length} escenas: para 30-38 s van 8 (7-9)`);
       } else if (g.narrador === "john" && g.id >= "2026-12-02" && !tandaLarga) {
         if (palabras < 95 || palabras > 140) errores.push(`${palabras} palabras de narración (John: 100-135 para quedar en 35-50 s)`);
         else if (palabras > 135) avisos.push(`${palabras} palabras: puede pasar de 50 s; apunta a 100-135`);
@@ -222,7 +266,8 @@ async function main() {
           else if (escenaResp < g.escenas.length - 3) avisos.push(`la respuesta sale en la escena ${escenaResp + 1} de ${g.escenas.length}: los que pegaron la decían en la 7 de 8`);
         }
       }
-      if (!gancho?.titulo) errores.push("el gancho necesita `titulo`: sale arriba en el arranque (2-5 palabras, idealmente con el número)");
+      if (cine) revisarCine(g, errores, avisos);
+      else if (!gancho?.titulo) errores.push("el gancho necesita `titulo`: sale arriba en el arranque (2-5 palabras, idealmente con el número)");
       else if (gancho.titulo.length > 40) avisos.push(`título del gancho largo (${gancho.titulo.length} caracteres): mejor 2-5 palabras`);
       // Cierre corto con UNA sola llamada: pregunta con bando o "Mándaselo a alguien que…"
       const cierre = sinEtiquetas(g.escenas.filter((e) => e.bloque === "cierre").map((e) => e.narracion).join(" "));
@@ -263,7 +308,7 @@ async function main() {
       // Videos de clientes: sus precios, productos y condiciones salen de la empresa misma (una fuente basta).
       if (g.pilar !== "tecnologia" && g.fuentes.length < (g.marca ? 1 : 2)) errores.push("menos de 2 fuentes: cada dato sobre empresas o personas reales necesita fuente");
       const sinMotion = g.escenas.filter((e) => !e.motion).length;
-      if (sinMotion > 1) avisos.push(`${sinMotion} escenas sin gráficos (motion)`);
+      if (sinMotion > 1 && !cine) avisos.push(`${sinMotion} escenas sin gráficos (motion)`);
       if (!g.narrador) errores.push("falta narrador (sebas | john)");
       const repetido = historial.find((h) => h.id !== g.id && (h.id.slice(11) === g.id.slice(11) || h.tema.toLowerCase() === g.tema.toLowerCase()));
       if (repetido) errores.push(`tema ya hecho: ${repetido.id}`);

@@ -152,6 +152,9 @@ export const vivoSchema = z.discriminatedUnion("tipo", [
 ]);
 export const tomaCineSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/), // nombre en blender/cine/plan.json: el video llega a public/cine/<id>.mp4
+  // Toma hecha a la medida de este video: archivo de blender/cine/tomas y sus parámetros. Un parámetro "@firmó" (o "@firmó-0.1") es el
+  // segundo en que se dice esa palabra; lo que dura la toma sale de la voz. La hace producir-cine.yml y queda en Drive con este id.
+  haz: z.object({ toma: z.string().regex(/^[a-z_0-9]+$/), p: z.record(z.any()).default({}) }).optional(),
   al: z.string().optional(), // palabra de la narración en la que entra
   desde: z.number().min(0).optional(), // segundo de la toma donde arranca
   vel: z.number().min(0.4).max(2.5).optional(),

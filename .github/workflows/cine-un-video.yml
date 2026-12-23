@@ -1,0 +1,142 @@
+name: Un video de cine
+
+# Lo llama producir-cine.yml, una vez por guion.
+on:
+  workflow_call:
+    inputs:
+      guion: { type: string, required: true }
+      paralelo: { type: string, default: "12" }
+      por_tramo: { type: string, default: "12" }
+
+permissions:
+  contents: read
+
+env:
+  RCLONE_CONFIG_DRIVE_TYPE: drive
+  RCLONE_CONFIG_DRIVE_SCOPE: drive
+  RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+  RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+  GUION: ${{ inputs.guion }}
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      id: ${{ steps.c.outputs.id }}
+      matriz: ${{ steps.p.outputs.matriz }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq > /dev/null; curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+      - run: npx tsx pipeline/validar.ts "$GUION"
+      - id: c
+        run: |
+          id=$(basename "$GUION" .json); h=$(jq -c '[.narrador, .modelo_voz, [.escenas[].narracion]]' "$GUION" | sha256sum | cut -c1-16)
+          echo "id=$id" >> "$GITHUB_OUTPUT"; echo "hash=$h" >> "$GITHUB_OUTPUT"
+      # Misma clave que producir-video.yml: si el texto no cambia, la voz no se vuelve a pagar
+      - uses: actions/cache/restore@v4
+        id: voz
+        with: { path: "public/audio/${{ steps.c.outputs.id }}-*", key: "voz-${{ steps.c.outputs.id }}-${{ steps.c.outputs.hash }}" }
+      - name: Voz, fotos y tiempos
+        env:
+          ELEVENLABS_API_KEY_JOHN: ${{ secrets.ELEVENLABS_API_KEY_JOHN }}
+          ELEVENLABS_VOICE_ID_JOHN: ${{ secrets.ELEVENLABS_VOICE_ID_JOHN }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CANAL_WHATSAPP: ${{ vars.CANAL_WHATSAPP }}
+          ESTILO: documental
+          RENDER_EXTERNO: "1"
+          SIN_PORTADA: "1"
+        run: npx tsx pipeline/producir.ts "$GUION"
+      - uses: actions/cache/save@v4
+        if: always() && steps.voz.outputs.cache-hit != 'true' && hashFiles(format('public/audio/{0}-*', steps.c.outputs.id)) != ''
+        with: { path: "public/audio/${{ steps.c.outputs.id }}-*", key: "voz-${{ steps.c.outputs.id }}-${{ steps.c.outputs.hash }}" }
+      - name: Qué tomas faltan
+        id: p
+        env: { MODO: video, CUADROS: "", POR: "${{ inputs.por_tramo }}", CINE_PLAN: out/cine/plan.json }
+        run: |
+          id=${{ steps.c.outputs.id }}; mkdir -p hay; rclone lsf drive:JOHN/_cine/tomas/ --files-only > hay/lista.txt; rclone copy drive:JOHN/_cine/tomas/ hay/ --include "*.plan.json"
+          npx tsx pipeline/cine.ts plan "$GUION" "out/$id.timing.json" hay
+          if [ "$(jq length out/cine/plan.json)" = "0" ]; then echo "matriz=[]" >> "$GITHUB_OUTPUT"; else NOMBRES=todas python3 blender/cine/plan.py | grep '^matriz=' >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@v5
+        with:
+          name: base-${{ steps.c.outputs.id }}
+          path: |
+            public/audio/${{ steps.c.outputs.id }}-*
+            public/img/${{ steps.c.outputs.id }}/
+            out/
+          retention-days: 1
+
+  render:
+    needs: preparar
+    if: needs.preparar.outputs.matriz != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ fromJson(inputs.paralelo) }}
+      matrix: { t: "${{ fromJson(needs.preparar.outputs.matriz) }}" }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: blender/cine/requisitos.txt }
+      - run: pip install -q -r blender/cine/requisitos.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0 libegl1 >/dev/null
+      - uses: actions/cache@v4
+        with: { path: blender/cine/cache, key: "mallas-${{ hashFiles('blender/cine/robot.py', 'blender/cine/sdf.py') }}" }
+      - uses: actions/download-artifact@v5
+        with: { name: "base-${{ needs.preparar.outputs.id }}", path: base }
+      - name: ${{ matrix.t.nombre }} ${{ matrix.t.ini }}-${{ matrix.t.fin }}
+        env:
+          T: ${{ toJson(matrix.t) }}
+          CINE_PLAN: ${{ github.workspace }}/base/out/cine/plan.json
+          CINE_CACHE: ${{ github.workspace }}/blender/cine/cache
+          ANCHO: "720"
+          MUESTRAS: "28"
+        run: python blender/cine/correr.py
+      - uses: actions/upload-artifact@v5
+        with: { name: "toma-${{ needs.preparar.outputs.id }}--${{ matrix.t.nombre }}--${{ matrix.t.ini }}", path: tramos/, retention-days: 1 }
+
+  armar:
+    needs: [preparar, render]
+    if: always() && needs.preparar.result == 'success' && (needs.render.result == 'success' || needs.render.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq > /dev/null; curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+      - uses: actions/download-artifact@v5
+        with: { name: "base-${{ needs.preparar.outputs.id }}", path: . }
+      - uses: actions/download-artifact@v5
+        if: needs.preparar.outputs.matriz != '[]'
+        with: { pattern: "toma-${{ needs.preparar.outputs.id }}--*", path: t }
+      - name: Unir las tomas nuevas y guardarlas
+        run: |
+          id=${{ needs.preparar.outputs.id }}; mkdir -p public/cine
+          for v in $(jq -r 'keys[]' out/cine/plan.json); do
+            find t -path "*/toma-$id--$v--*/*.mp4" | awk -F/ '{print $NF" "$0}' | sort | cut -d' ' -f2 | sed "s/^/file '/; s/$/'/" > lista.txt
+            ffmpeg -v error -y -f concat -safe 0 -i lista.txt -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:0.45:3:3:0" -c:v libx264 -preset slow -crf 13 -g 15 -pix_fmt yuv420p -movflags +faststart "public/cine/$v.mp4"
+            j=$(find t -path "*/toma-$id--$v--*/esquinas-*.json"); [ -n "$j" ] && jq -s add $j > "public/cine/$v.json" || true
+            jq -c --arg v "$v" '.[$v]' out/cine/plan.json > "$v.plan.json"
+            rclone copyto "public/cine/$v.mp4" "drive:JOHN/_cine/tomas/$v.mp4"; rclone copyto "$v.plan.json" "drive:JOHN/_cine/tomas/$v.plan.json"; [ -f "public/cine/$v.json" ] && rclone copyto "public/cine/$v.json" "drive:JOHN/_cine/tomas/$v.json" || true
+            echo "toma nueva $v: $(wc -l < lista.txt) tramos, $(ffprobe -v error -show_entries format=duration -of csv=p=0 "public/cine/$v.mp4") s"
+          done
+      - name: Bajar las que ya estaban
+        run: |
+          while read -r t; do [ -n "$t" ] || continue; [ -f "public/cine/$t.mp4" ] || { rclone copyto "drive:JOHN/_cine/tomas/$t.mp4" "public/cine/$t.mp4"; rclone copyto "drive:JOHN/_cine/tomas/$t.json" "public/cine/$t.json" 2>/dev/null || true; }; done < out/cine/tomas.txt
+          for f in public/cine/*.mp4; do echo "{\"$(basename "$f" .mp4)\":$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")}"; done | jq -s add > public/cine/indice.json; cat public/cine/indice.json
+      - name: Armar el video
+        run: |
+          id=${{ needs.preparar.outputs.id }}; P=$(ls out/$id-*.props.json | head -1); npx tsx pipeline/tramo.ts video "$P" 0 1; npx tsx pipeline/tramo.ts unir "$P" 1
+          V=$(ls out/$id-john*.mp4 | head -1); d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"); echo "dura $d s, $(du -h "$V" | cut -f1)"
+          ffmpeg -v error -y -ss 0.4 -i "$V" -frames:v 1 -q:v 2 "out/$id-john-portada.jpg"
+          ffmpeg -v error -y -i "$V" -vf "fps=24/$d,scale=270:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x4" -frames:v 1 -q:v 4 "${V%.mp4}.hoja.jpg"
+          rclone copy out/ "drive:JOHN/${id:0:10}/" --include "$id-*.mp4" --include "$id-*.descripcion.txt" --include "$id-*.apertura.json" --include "$id-*portada.jpg" --include "$id-*.hoja.jpg" -v 2>&1 | grep -i "copied" || true

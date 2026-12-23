@@ -1,0 +1,53 @@
+name: Producir videos de cine
+
+# Guiones con "plantilla": "cine" (GUIA-CINE.md), de principio a fin:
+#   preparar → voz, tiempos y fotos; mira qué tomas ya están en Drive y qué falta (pipeline/cine.ts resuelve los "@palabra" con la voz)
+#   render   → las tomas que faltan, repartidas en trabajos (Blender Cycles sin tarjeta gráfica)
+#   armar    → une las tomas, las guarda en Drive (JOHN/_cine/tomas) para reutilizarlas, arma el video y lo deja en JOHN/<fecha>
+# producir-video.yml ignora estos guiones. En toda la cuenta corren 20 trabajos a la vez: `paralelo` deja libres los que publican.
+on:
+  push:
+    branches: [main]
+    paths: ["guiones/*.json"]
+  workflow_dispatch:
+    inputs:
+      guiones: { description: "Guiones de cine separados por espacio. Vacío = los del último commit", required: false, default: "" }
+      paralelo: { description: "Trabajos de render a la vez", required: false, default: "12" }
+      por_tramo: { description: "Cuadros por trabajo", required: false, default: "12" }
+
+permissions:
+  contents: read
+
+env:
+  RCLONE_CONFIG_DRIVE_TYPE: drive
+  RCLONE_CONFIG_DRIVE_SCOPE: drive
+  RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+  RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    outputs: { matriz: "${{ steps.l.outputs.matriz }}" }
+    steps:
+      - uses: actions/checkout@v5
+        with: { fetch-depth: 2 }
+      - id: l
+        env: { PEDIDOS: "${{ inputs.guiones }}" }
+        run: |
+          archivos="$PEDIDOS"; [ -n "$archivos" ] || archivos=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'guiones/*.json' 2>/dev/null | tr '\n' ' ' || true)
+          si=""; for f in $archivos; do [ -f "$f" ] && [ "$(jq -r '.plantilla // ""' "$f")" = "cine" ] && si="$si $f"; done
+          echo "De cine: ${si:-ninguno}"; echo "matriz=$(printf '%s\n' $si | jq -R . | jq -sc 'map(select(length>0))')" >> "$GITHUB_OUTPUT"
+
+  video:
+    needs: listar
+    if: needs.listar.outputs.matriz != '[]'
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix: { guion: "${{ fromJson(needs.listar.outputs.matriz) }}" }
+    uses: ./.github/workflows/cine-un-video.yml
+    with:
+      guion: ${{ matrix.guion }}
+      paralelo: ${{ inputs.paralelo || '12' }}
+      por_tramo: ${{ inputs.por_tramo || '12' }}
+    secrets: inherit

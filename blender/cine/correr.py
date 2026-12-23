@@ -1,6 +1,6 @@
 """Un trabajo de cine.yml: renderiza el tramo o la foto y la deja lista para subir."""
 import json, os, subprocess as sp, sys, glob
-AQ = os.path.dirname(os.path.abspath(__file__)); P = json.load(open(os.path.join(AQ, "plan.json"))); t = json.loads(os.environ["T"]); x = P[t["nombre"]]; an = int(os.environ["ANCHO"]); al = an * 16 // 9
+AQ = os.path.dirname(os.path.abspath(__file__)); P = json.load(open(os.environ.get("CINE_PLAN") or os.path.join(AQ, "plan.json"))); t = json.loads(os.environ["T"]); x = P[t["nombre"]]; an = int(os.environ["ANCHO"]); al = an * 16 // 9
 cmd = [sys.executable, os.path.join(AQ, "render.py"), "--toma", x["toma"], "--salida", "cuadros", "--ancho", str(an), "--alto", str(al // 2 * 2), "--muestras", os.environ["MUESTRAS"], "--dur", str(x.get("dur", 0)), "--p", json.dumps(x.get("p", {}))]
 foto = t["fin"] == 0
 cmd += ["--foto", str(t["ini"]), "--formato", "jpg"] if foto else ["--ini", str(t["ini"]), "--fin", str(t["fin"])]
