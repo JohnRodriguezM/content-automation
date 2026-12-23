@@ -1,0 +1,241 @@
+{
+  "id": "2026-12-25-ningun-permiso-adicional",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Ningún permiso [[extra]]",
+    "dato": "Parágrafo 2, art. 87",
+    "foto": "1.1",
+    "serie": "Negocio en regla · 7/7"
+  },
+  "tema": "El parágrafo 2 del artículo 87 de la Ley 1801 de 2016 prohíbe a cualquier autoridad exigir licencia, permiso o requisito adicional de funcionamiento salvo lo previsto en la ley; el parágrafo 1 permite a la Policía verificar los requisitos en cualquier momento mientras se desarrolla la actividad",
+  "pregunta_principal": "¿Una autoridad me puede exigir un permiso que no está en la ley para abrir mi negocio?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ninguna autoridad puede pedirte un permiso que la ley no exija.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ninguna autoridad"
+      ],
+      "titulo": "Ningún permiso [[extra]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo dice el parágrafo 2 del artículo 87 del Código de Policía.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "parágrafo 2"
+      ],
+      "segun": "según la Ley 1801",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Art. 87 · [[parágrafo 2]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ni licencia, ni permiso, ni requisito adicional para funcionar, salvo lo que diga la ley.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "adicional"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Sin licencia extra"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Sin permiso extra"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Solo lo que diga la ley"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Para abrir: uso del suelo, matrícula mercantil y aviso a la Policía.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "matrícula"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Uso del suelo"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Matrícula mercantil"
+            },
+            {
+              "icono": "celular",
+              "texto": "Aviso a la Policía"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Mientras operas: ruido, horarios, condiciones sanitarias y derechos de autor si pones música.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "horarios"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Ruido y horarios"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Seguridad y sanidad"
+            },
+            {
+              "icono": "tv",
+              "texto": "Derechos de autor"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Pero la Policía sí puede verificarlos en cualquier momento mientras tienes abierto.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cualquier momento"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Verificación en [[cualquier momento]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ten esos papeles a mano. Si te piden otro, pregunta qué norma lo exige.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "qué norma"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Pregunta: [[¿qué norma?]]",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Alguna vez te pidieron un papel que no existía?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 87 del Código Nacional de Policía (Ley 1801 de 2016) enumera los requisitos de las actividades económicas. Antes de abrir: uso del suelo, matrícula mercantil vigente y aviso de apertura a la Policía. Durante la actividad: niveles de ruido, horarios, condiciones de seguridad, sanitarias y ambientales, el objeto registrado y, si hay música en público, el comprobante de derechos de autor.\n\nSu parágrafo 2 dice que ninguna autoridad puede exigir licencia, permiso o requisito adicional de funcionamiento, salvo lo previsto en la ley. El parágrafo 1 permite a la Policía verificar esos requisitos en cualquier momento mientras se desarrolla la actividad, según el texto de la Secretaría del Senado y de Función Pública.\n\nSi te piden un documento que no reconoces, pregunta qué norma lo exige y revísalo con tu abogado o contador.\n\nFuentes: Ley 1801 de 2016, Secretaría del Senado; Ley 1801 de 2016, texto de Función Pública (Alcaldía de Bucaramanga); Alcaldía de Cali, actividades económicas.",
+  "hashtags": [
+    "#CodigoDePolicia",
+    "#Tramites",
+    "#LocalComercial",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 87: requisitos antes y durante la actividad; parágrafo 1: la Policía puede verificar en cualquier momento; parágrafo 2: ninguna autoridad puede exigir licencia, permiso o requisito adicional salvo lo previsto en la ley",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016_pr001.html"
+    },
+    {
+      "afirmacion": "Art. 87 completo con sus parágrafos 1 y 2 y los seis requisitos durante la actividad",
+      "url": "https://www.bucaramanga.gov.co/wp-content/uploads/2023/08/Ley_1801_de_2016.pdf"
+    },
+    {
+      "afirmacion": "La Alcaldía de Cali pide acreditar solo los requisitos del art. 87",
+      "url": "https://www.cali.gov.co/seguridad/publicaciones/173211/actividades-economicas/"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "2026-12-25-musica-local-derechos-de-autor",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "¿Música en tu local? [[Se paga]]",
+    "dato": "Multa tipo 3 y cierre temporal",
+    "foto": "1.1",
+    "serie": "Negocio en regla · 3/7"
+  },
+  "tema": "La Ley 1801 de 2016 (art. 87 y art. 92 num. 2) exige a los establecimientos que comunican públicamente obras musicales protegidas mantener y presentar al día el comprobante de pago de derechos de autor; si no, multa general tipo 3 y suspensión temporal; la Corte se inhibió en la C-088 de 2019; se paga ante la OSA (Sayco Acinpro)",
+  "pregunta_principal": "¿Tengo que pagar por poner música en mi tienda o restaurante?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Poner la radio en tu tienda puede terminar en un cierre temporal.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cierre temporal"
+      ],
+      "titulo": "Música: [[se paga]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Si la música suena para tus clientes, es comunicación pública de obras protegidas.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "comunicación pública"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Música para clientes = [[uso público]]",
+          "icono": "tv"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El Código de Policía exige tener al día el comprobante de derechos de autor.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "comprobante"
+      ],
+      "segun": "según la Ley 1801",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Comprobante de pago al día"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Aplica a tiendas, restaurantes, bares y hoteles. Tu casa queda por fuera.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Tiendas y restaurantes"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Bares y hoteles"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Casa: no aplica"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Sin comprobante: multa general tipo 3 y suspensión temporal de la actividad.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tipo 3"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "Tipo 3",
+          "etiqueta": "multa + suspensión temporal",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2019 la Corte Constitucional se inhibió de estudiar esa norma. Sigue vigente.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "vigente"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La norma [[sigue vigente]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "El pago se hace ante la Organización Sayco Acinpro, OSA, también en línea.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "OSA"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "celular",
+              "texto": "Pago en línea (PSE)"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Guarda el comprobante"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En tu negocio suena música todo el día?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 87 del Código Nacional de Policía (Ley 1801 de 2016) exige que, donde se ejecuten públicamente obras musicales protegidas, el establecimiento mantenga y presente al día el comprobante de pago de derechos de autor. No presentarlo (art. 92, numeral 2) se castiga con multa general tipo 3 y suspensión temporal de la actividad, según el texto de la ley en la Secretaría del Senado y Función Pública.\n\nEn la sentencia C-088 de 2019, la Corte Constitucional se declaró inhibida para pronunciarse de fondo sobre esas normas, por ineptitud de la demanda: siguen vigentes.\n\nSegún la Ventanilla Única Empresarial, pagan los establecimientos que comunican música al público, como tiendas, restaurantes, bares y alojamientos; quedan por fuera el uso en domicilios privados y en instituciones educativas con fines pedagógicos. El pago se hace ante la Organización Sayco Acinpro (OSA), en línea o en bancos.\n\nFuentes: Ley 1801 de 2016, Secretaría del Senado; Función Pública; Corte Constitucional, C-088 de 2019; Ventanilla Única Empresarial (VUE).",
+  "hashtags": [
+    "#DerechosDeAutor",
+    "#SaycoAcinpro",
+    "#CodigoDePolicia",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 87: comprobante de pago de derechos de autor al día donde se ejecuten públicamente obras musicales",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016_pr001.html"
+    },
+    {
+      "afirmacion": "Art. 92 num. 2: no presentar el comprobante → multa general tipo 3 y suspensión temporal de actividad",
+      "url": "https://www.bucaramanga.gov.co/wp-content/uploads/2023/08/Ley_1801_de_2016.pdf"
+    },
+    {
+      "afirmacion": "C-088 de 2019: la Corte se declaró inhibida sobre art. 87 num. 5 y art. 92 num. 2 por ineptitud sustantiva de la demanda",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2019/C-088-19.htm"
+    },
+    {
+      "afirmacion": "Pagan los establecimientos que comunican música al público (tiendas, restaurantes, bares, alojamientos); excepciones: domicilios privados e instituciones educativas; pago ante OSA en línea o bancos",
+      "url": "https://www.vue.gov.co/tramites-y-consultas/pago-derechos-de-autor-y-conexos-sociedad-de-gestion-colectiva"
+    }
+  ]
+}

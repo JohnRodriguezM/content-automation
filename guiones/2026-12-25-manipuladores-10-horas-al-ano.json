@@ -1,0 +1,230 @@
+{
+  "id": "2026-12-25-manipuladores-10-horas-al-ano",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Cocina: [[10 horas]] al año",
+    "dato": "Resolución 2674 de 2013",
+    "foto": "1.1",
+    "serie": "Negocio en regla · 6/7"
+  },
+  "tema": "La Resolución 2674 de 2013 del Ministerio de Salud (arts. 11-13) exige a quien manipula alimentos certificado médico de aptitud, con reconocimiento al menos una vez al año, y un plan de capacitación continuo desde la contratación de mínimo 10 horas anuales, con metodología, duración, docentes, cronograma y temas",
+  "pregunta_principal": "¿Qué capacitación y exámenes necesita el personal de cocina de mi restaurante?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Si tu equipo cocina, necesita 10 horas de capacitación al año.",
+      "imagenes": [
+        {
+          "busqueda": "restaurant kitchen stainless steel empty",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 horas"
+      ],
+      "titulo": "Cocina: [[10 horas]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo exige la Resolución 2674 de 2013 del Ministerio de Salud a quien manipula alimentos.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Resolución 2674"
+      ],
+      "segun": "según MinSalud",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Resolución [[2674]] de 2013",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La capacitación empieza desde la contratación y debe ser continua: higiene y buenas prácticas.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "contratación"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10 h",
+          "etiqueta": "mínimo de capacitación al año",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Además, cada manipulador necesita un certificado médico que diga si es apto.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "certificado médico"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Certificado médico de aptitud"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Y tu negocio debe garantizar ese examen al menos una vez al año.",
+      "imagenes": [
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "una vez al año"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "10 h",
+            "texto": "capacitación al año",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "1",
+            "texto": "examen médico al año, mínimo",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El plan va por escrito: temas, duración, docentes y cronograma.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Temas y duración"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Cronograma"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Docentes"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si contrataste personal de cocina para diciembre, también entra en ese plan.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "diciembre"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Temporada también [[se capacita]]",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu cocina tiene al día los certificados médicos?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Resolución 2674 de 2013 del Ministerio de Salud fija las condiciones para quien manipula alimentos. Según su artículo 11, cada manipulador debe tener una certificación médica que diga si es apto, y la empresa debe garantizar un reconocimiento médico al menos una vez al año (y cada vez que haya razones clínicas o epidemiológicas).\n\nEl artículo 12 exige un plan de capacitación continuo y permanente desde el momento de la contratación, en educación sanitaria, higiene y buenas prácticas, de mínimo 10 horas anuales. El artículo 13 pide que el plan tenga metodología, duración, docentes, cronograma y temas, según la compilación del Invima y la cartilla de la Secretaría de Salud de Cajicá.\n\nLas visitas de inspección las hace la autoridad sanitaria de tu municipio; revisa con ella los detalles de tu caso.\n\nFuentes: Resolución 2674 de 2013, normograma del Invima; Secretaría de Salud de Cajicá, cartilla de condiciones sanitarias (2025); Alcaldía de Cali, actividades económicas.",
+  "hashtags": [
+    "#ManipulacionDeAlimentos",
+    "#Restaurantes",
+    "#Invima",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Res. 2674 de 2013 art. 11: certificación médica de aptitud, reconocimiento al menos una vez al año; art. 12: plan de capacitación continuo desde la contratación, mínimo 10 horas anuales; art. 13: metodología, duración, docentes, cronograma y temas",
+      "url": "https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_2674_2013.htm"
+    },
+    {
+      "afirmacion": "Manipuladores: certificado médico 'apto para manipular alimentos' y capacitación continua de mínimo 10 horas renovada cada año (arts. 11-13)",
+      "url": "https://www.cajica.gov.co/docdown/archi/2026/Instructivo/CONDICIONES%20SANITARIAS%20PARA%20SERVICIOS%20DE%20ALIMENTACI%C3%93N.pdf"
+    },
+    {
+      "afirmacion": "La Secretaría de Salud hace visitas de inspección del concepto sanitario (vigencia anual en Cali)",
+      "url": "https://www.cali.gov.co/seguridad/publicaciones/173211/actividades-economicas/"
+    }
+  ]
+}

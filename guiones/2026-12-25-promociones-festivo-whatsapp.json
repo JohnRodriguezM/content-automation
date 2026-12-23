@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-25-promociones-festivo-whatsapp",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Promos en festivo: [[no se puede]]",
+    "dato": "Ley 2300 de 2023",
+    "foto": "1.1",
+    "serie": "Negocio en regla · 1/7"
+  },
+  "tema": "La Ley 2300 de 2023 (art. 5 y 3) aplica a los proveedores que envían publicidad por SMS, mensajería de aplicaciones, correo o llamadas: solo de lunes a viernes de 7 a. m. a 7 p. m. y sábados de 8 a. m. a 3 p. m., nunca domingos ni festivos, solo por canales autorizados y con forma de darse de baja; sanciona la SIC",
+  "pregunta_principal": "¿Puedo mandar promociones por WhatsApp a mis clientes hoy, 25 de diciembre?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Hoy es festivo. Y esa promo por WhatsApp tendrá que esperar.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "festivo"
+      ],
+      "titulo": "Hoy: [[sin promos]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La ley Dejen de fregar no es solo para cobradores.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Dejen de fregar"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "No es solo para [[cobradores]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "También cubre a los negocios que mandan publicidad por mensajes, apps, correos o llamadas.",
+      "imagenes": [
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "artículo 5"
+      ],
+      "segun": "según la Ley 2300",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "celular",
+              "texto": "Mensajes y apps"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Correos"
+            },
+            {
+              "icono": "celular",
+              "texto": "Llamadas comerciales"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El horario permitido: lunes a viernes, de 7 de la mañana a 7 de la noche.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7 de la mañana"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7 a 7",
+          "etiqueta": "lunes a viernes",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Sábados, de 8 a 3. Domingos y festivos, nada.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "nada"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "8 a 3",
+            "texto": "sábados",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "0",
+            "texto": "domingos y festivos",
+            "icono": "celular"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y solo por canales que tu cliente autorizó, con opción de darse de baja.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "autorizó"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Canal autorizado"
+            },
+            {
+              "icono": "celular",
+              "texto": "Opción para darse de baja"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Sanciona la Superintendencia de Industria y Comercio. Programa la promo para mañana, sábado.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sábado"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Tu promo: [[sábado 8 a 3]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya tenías lista la promo de Navidad para hoy?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 2300 de 2023, conocida como \"Dejen de fregar\", no solo limita a los cobradores. Su artículo 5 aplica a los productores y proveedores de bienes y servicios que envían mensajes publicitarios por SMS, mensajería de aplicaciones, correo electrónico o llamadas comerciales, según el texto de la ley en Función Pública y el análisis de Asuntos Legales.\n\nEsos mensajes solo pueden enviarse en el horario del artículo 3: lunes a viernes de 7:00 a. m. a 7:00 p. m. y sábados de 8:00 a. m. a 3:00 p. m. Los domingos y festivos no se permite el contacto. Además, solo por los canales que el cliente autorizó y con un mecanismo ágil para dejar de recibirlos.\n\nEl incumplimiento lo sancionan la Superintendencia de Industria y Comercio y la Superintendencia Financiera, según sus competencias (art. 9).\n\nFuentes: Ley 2300 de 2023, Función Pública; Asuntos Legales (29 sep. 2023); Camacol, circular sobre la Ley 2300 (2023).",
+  "hashtags": [
+    "#Ley2300",
+    "#DejenDeFregar",
+    "#WhatsAppBusiness",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 5: aplica a productores y proveedores que envían mensajes publicitarios por SMS, mensajería de aplicaciones web, correo y llamadas; parágrafo 3: solo en horarios del art. 3; parágrafo 2: aceptación explícita y mecanismo para cancelar; art. 9: sancionan SIC y SFC",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=213990"
+    },
+    {
+      "afirmacion": "Art. 3: lunes a viernes 7 a. m.-7 p. m., sábados 8 a. m.-3 p. m., no domingos ni festivos; contacto solo por canales autorizados",
+      "url": "https://normograma.dian.gov.co/DIAN/compilacion/docs/ley_2300_2023.htm"
+    },
+    {
+      "afirmacion": "La ley aplica también a proveedores en cuanto a mensajes publicitarios (art. 5); horarios; vigencia 10 de octubre de 2023",
+      "url": "https://www.asuntoslegales.com.co/consultorio/las-implicaciones-de-la-ley-2300-de-2023-ley-dejen-de-fregar-3715985"
+    },
+    {
+      "afirmacion": "Sujetos, canales (SMS, mensajería, correo, llamadas), horarios y mecanismo para cancelar",
+      "url": "https://camacol.co/sites/default/files/descargables/Ley%202300%20de%202023-Medidas%20para%20la%20Gesti%C3%B3n%20de%20Cobranza%20y%20Env%C3%ADo%20de%20Mensajes%20Publicitarios%20y%20Comerciales.pdf"
+    }
+  ]
+}

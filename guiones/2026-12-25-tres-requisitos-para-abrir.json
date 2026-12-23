@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-25-tres-requisitos-para-abrir",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Antes de abrir: [[3 requisitos]]",
+    "dato": "Art. 87, Código de Policía",
+    "foto": "1.1",
+    "serie": "Negocio en regla · 2/7"
+  },
+  "tema": "El artículo 87 de la Ley 1801 de 2016 (Código de Policía) fija tres requisitos antes de iniciar una actividad económica: cumplir el uso del suelo, matrícula mercantil vigente y comunicar la apertura al comandante de Policía; no comunicarla (art. 92 num. 3) tiene como medida una actividad pedagógica",
+  "pregunta_principal": "¿Qué me pide la ley antes de abrir un local en Colombia?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Antes de abrir tu local, la ley te pide tres cosas.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres cosas"
+      ],
+      "titulo": "Abrir: [[3 requisitos]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Están en el artículo 87 del Código de Policía.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "artículo 87"
+      ],
+      "segun": "según la Ley 1801",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Código de Policía · [[art. 87]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Uno: que el uso del suelo permita tu actividad en esa dirección.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "uso del suelo"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "1. Uso del suelo"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Dos: la matrícula mercantil vigente en la Cámara de Comercio.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "matrícula mercantil"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "1. Uso del suelo"
+            },
+            {
+              "icono": "documentos",
+              "texto": "2. Matrícula mercantil vigente"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Tres: avisar la apertura a la estación de Policía de tu zona.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "avisar"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "1. Uso del suelo"
+            },
+            {
+              "icono": "documentos",
+              "texto": "2. Matrícula mercantil vigente"
+            },
+            {
+              "icono": "celular",
+              "texto": "3. Aviso a la Policía"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Lo curioso: si no avisas, la medida es una actividad pedagógica, no una multa.",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pedagógica"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "No avisar: [[actividad pedagógica]]",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Por los demás, sí hay multas y hasta suspensión.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "multas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "Tipo 4",
+          "etiqueta": "multa por incumplir requisitos (art. 92)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Revisa los tres antes de firmar el arriendo y colgar el aviso.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "antes"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Primero [[los papeles]], luego el aviso",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio ya le avisó a la Policía?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 87 del Código Nacional de Policía (Ley 1801 de 2016) fija tres requisitos previos para cualquier actividad económica: cumplir las normas de uso del suelo, tener vigente la matrícula mercantil en la Cámara de Comercio y comunicar la apertura del establecimiento al comandante de estación o subestación de Policía, según el texto publicado por la Secretaría del Senado y la Alcaldía de Cali.\n\nPara quien no comunica la apertura, el artículo 92 (numeral 3) prevé participar en un programa comunitario o actividad pedagógica de convivencia. Para otros incumplimientos, el mismo artículo contempla multa general tipo 4 y suspensión de la actividad. Las reglas de tu municipio pueden tener trámites propios: revísalo con tu contador o abogado.\n\nFuentes: Ley 1801 de 2016, Secretaría del Senado; Ley 1801 de 2016, texto de Función Pública (Alcaldía de Bucaramanga); Alcaldía de Cali, actividades económicas.",
+  "hashtags": [
+    "#CodigoDePolicia",
+    "#AbrirUnNegocio",
+    "#Pymes",
+    "#NegociosColombia",
+    "#Emprendimiento"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 87: antes de iniciar, uso del suelo, matrícula mercantil vigente y comunicar la apertura al comandante de estación o subestación de Policía",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016_pr001.html"
+    },
+    {
+      "afirmacion": "Art. 92 num. 3: no comunicar la apertura → programa comunitario o actividad pedagógica; num. 16: incumplir requisitos del art. 87 → multa general tipo 4 y suspensión temporal",
+      "url": "https://www.bucaramanga.gov.co/wp-content/uploads/2023/08/Ley_1801_de_2016.pdf"
+    },
+    {
+      "afirmacion": "La Alcaldía de Cali exige acreditar los requisitos del art. 87: uso del suelo, matrícula mercantil, comunicación a la Policía",
+      "url": "https://www.cali.gov.co/seguridad/publicaciones/173211/actividades-economicas/"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "2026-12-25-bomberos-inspeccion-anual",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Bomberos: revisión [[cada año]]",
+    "dato": "Ley 1575 de 2012",
+    "foto": "1.1",
+    "serie": "Negocio en regla · 5/7"
+  },
+  "tema": "La Ley 1575 de 2012 (art. 42) da a los cuerpos de bomberos la competencia para inspeccionar establecimientos de comercio en prevención de incendios y seguridad humana, con inspección y prueba anual de los sistemas contra incendio, obligación ciudadana de facilitarlas y cobro según tarifas reglamentadas; en Cali el certificado de seguridad dura un año",
+  "pregunta_principal": "¿Mi negocio necesita revisión de los bomberos y cada cuánto?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Los bomberos pueden revisar tu local. Y esa visita se cobra.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se cobra"
+      ],
+      "titulo": "Bomberos: [[cada año]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La Ley 1575 de 2012 los faculta para inspeccionar establecimientos de comercio.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ley 1575"
+      ],
+      "segun": "según la Ley 1575",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ley General de [[Bomberos]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Revisan la prevención de incendios y la seguridad de las personas dentro del local.",
+      "imagenes": [
+        {
+          "busqueda": "fire extinguisher wall",
+          "fuente": "pixabay",
+          "modo": "completa",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "incendios"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "bombilla",
+              "texto": "Prevención de incendios"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Seguridad humana"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y hacen una inspección y prueba anual de los sistemas contra incendio.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "anual"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 vez",
+          "etiqueta": "al año: prueba de sistemas contra incendio",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Y tú tienes que facilitar esa visita.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "facilitar"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Facilitar la visita es [[obligatorio]]",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El cobro sigue tarifas que reglamenta cada año la Junta Nacional de Bomberos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tarifas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Tarifa reglamentada"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Junta Nacional de Bomberos"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "En Cali, el certificado de seguridad dura un año. Pide la revisión antes de que venza.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un año"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 año",
+          "etiqueta": "vigencia del certificado en Cali",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuándo fue la última revisión de bomberos en tu local?",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 42 de la Ley 1575 de 2012 (Ley General de Bomberos) establece que los cuerpos de bomberos son los competentes para hacer inspecciones y revisiones técnicas de prevención de incendios y seguridad humana en edificaciones y establecimientos de comercio. Incluye una inspección y prueba anual de los sistemas de protección contra incendio, y dice que todos los ciudadanos deben facilitarlas. Esas labores se cobran según las tarifas que reglamenta anualmente la Junta Nacional de Bomberos.\n\nEn Cali, según la Alcaldía, el certificado de seguridad se gestiona ante el Cuerpo de Bomberos Voluntarios y tiene vigencia anual. El trámite y el valor cambian según la ciudad: consúltalo con el cuerpo de bomberos de tu municipio.\n\nFuentes: Ley 1575 de 2012, texto de Función Pública (Bomberos de Montería); Alcaldía de Cali, actividades económicas; Legal SAS (2024).",
+  "hashtags": [
+    "#Bomberos",
+    "#SeguridadContraIncendios",
+    "#LocalComercial",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 42 Ley 1575 de 2012: bomberos competentes para inspecciones de prevención de incendios y seguridad humana en establecimientos de comercio; inspección y prueba anual de sistemas contra incendio; ciudadanos deben facilitarlas; cobro según tarifas que reglamenta anualmente la Junta Nacional de Bomberos",
+      "url": "https://www.bomberosmonteria.gov.co/assets/descargas/normatividad/LEY%201575%20DE%202012.pdf"
+    },
+    {
+      "afirmacion": "En Cali el certificado de seguridad se gestiona ante el Cuerpo de Bomberos Voluntarios y tiene vigencia anual",
+      "url": "https://www.cali.gov.co/seguridad/publicaciones/173211/actividades-economicas/"
+    },
+    {
+      "afirmacion": "Certificado de inspección con vigencia no mayor a un año; art. 42 modificado por Ley 1796 de 2016",
+      "url": "https://www.legalsas.com/post/qu%C3%A9-contiene-la-certificaci%C3%B3n-de-bomberos-sobre-las-inspecciones-de-seguridad"
+    }
+  ]
+}

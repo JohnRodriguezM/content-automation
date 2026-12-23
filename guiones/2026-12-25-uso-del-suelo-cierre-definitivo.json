@@ -1,0 +1,231 @@
+{
+  "id": "2026-12-25-uso-del-suelo-cierre-definitivo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Uso del suelo: cierre [[definitivo]]",
+    "dato": "Multa tipo 4, art. 92",
+    "foto": "1.1",
+    "serie": "Negocio en regla · 4/7"
+  },
+  "tema": "El artículo 92 de la Ley 1801 de 2016 castiga incumplir el uso del suelo (num. 12) con multa general tipo 4 y suspensión definitiva, con control exclusivo de inspectores de Policía y sin suspensión temporal (parágrafo 7); arrendar contra el uso del suelo (num. 14) tiene multa tipo 4 y suspensión temporal; en Cali el concepto lo da Planeación sin costo",
+  "pregunta_principal": "¿Qué pasa si abro un negocio donde el uso del suelo no lo permite?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Un local en la dirección equivocada puede cerrarse para siempre.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "para siempre"
+      ],
+      "titulo": "Uso del suelo: [[definitivo]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El uso del suelo dice qué actividades se permiten en cada dirección.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "uso del suelo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Cada dirección, [[sus actividades]]",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Según el Código de Policía, trae multa tipo 4 y suspensión definitiva.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "suspensión definitiva"
+      ],
+      "segun": "según la Ley 1801",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "Tipo 4",
+          "etiqueta": "multa + suspensión definitiva",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ese control es solo de los inspectores de Policía, y ahí no cabe la suspensión temporal.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "inspectores"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Lo decide el inspector de Policía"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] El arrendador tampoco se salva: arrendar contra el uso del suelo tiene multa tipo 4.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "arrendador"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Tipo 4",
+            "texto": "quien opera: cierre definitivo",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "Tipo 4",
+            "texto": "quien arrienda: cierre temporal",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Antes de firmar, pide a Planeación el concepto de uso del suelo de esa dirección.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Planeación"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Concepto de uso del suelo"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Luego, el contrato"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "En Cali, por ejemplo, ese concepto no tiene costo.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no tiene costo"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$0",
+          "etiqueta": "concepto de uso del suelo en Cali",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Revisaste el uso del suelo antes de firmar tu arriendo?",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 87 del Código Nacional de Policía (Ley 1801 de 2016) pone el cumplimiento de las normas de uso del suelo como requisito previo a cualquier actividad económica. Incumplirlas (art. 92, numeral 12) tiene como medidas multa general tipo 4 y suspensión definitiva de la actividad. Según el parágrafo 7, ese control corresponde exclusivamente a los inspectores de Policía y no procede la suspensión temporal.\n\nEl numeral 14 también sanciona a quien arrienda o facilita un inmueble contrariando esas normas: multa general tipo 4 y suspensión temporal.\n\nEn Cali, según la Alcaldía, el concepto de uso del suelo lo expide Planeación Municipal y no tiene costo. Cada ciudad tiene su trámite: revísalo antes de firmar el arriendo y, si tienes dudas, con tu abogado.\n\nFuentes: Ley 1801 de 2016, Secretaría del Senado; Ley 1801 de 2016, texto de Función Pública (Alcaldía de Bucaramanga); Alcaldía de Cali, actividades económicas.",
+  "hashtags": [
+    "#UsoDelSuelo",
+    "#CodigoDePolicia",
+    "#LocalComercial",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 87: cumplir normas de uso del suelo antes de iniciar la actividad",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016_pr001.html"
+    },
+    {
+      "afirmacion": "Art. 92 num. 12: multa general tipo 4 y suspensión definitiva; num. 14: arrendar contra uso del suelo, multa tipo 4 y suspensión temporal; parágrafo 7: control exclusivo de inspectores de Policía, no procede suspensión temporal",
+      "url": "https://www.bucaramanga.gov.co/wp-content/uploads/2023/08/Ley_1801_de_2016.pdf"
+    },
+    {
+      "afirmacion": "Tabla de medidas del art. 92 (num. 12 y 14)",
+      "url": "https://leyes.co/codigo_nacional_de_policia/92.htm"
+    },
+    {
+      "afirmacion": "En Cali el concepto de uso del suelo lo expide Planeación Municipal sin costo",
+      "url": "https://www.cali.gov.co/seguridad/publicaciones/173211/actividades-economicas/"
+    }
+  ]
+}
