@@ -1,5 +1,5 @@
 """
-Un local en la calle mojada, de noche. p.accion: "cierra" (baja la persiana y se apaga el aviso) | "abre" (sube y se enciende). p.letrero: texto genérico
+Un local en la calle mojada, de noche. p.accion: "cierra" (baja la persiana y se apaga el aviso) | "abre" (sube y se enciende). p.ini y p.tarda: cuándo arranca y cuánto se demora la persiana. p.letrero: texto genérico
 del aviso ("TIENDA", "MERCADO"…); nunca un logo.
 """
 import bpy, math, random, os
@@ -14,7 +14,7 @@ def ladrillo():
     t = n("ShaderNodeTexBrick", {"Vector": v, "Scale": 1.0, "Mortar Size": 0.006, "Mortar Smooth": 0.3, "Brick Width": 0.23, "Row Height": 0.075, "Color1": (0.060, 0.022, 0.014), "Color2": (0.105, 0.040, 0.024), "Mortar": (0.045, 0.042, 0.040)}); su = n.rango(n.ruido(P, 1.6, 6, 0.65), 0.35, 0.75)
     n.pon(b, "Base Color", n.mezcla(n.m("MULTIPLY", su, 0.6), t.outputs["Color"], (0.012, 0.010, 0.010))); n.pon(b, "Roughness", 0.78); n.pon(b, "Normal", n("ShaderNodeBump", {"Strength": 0.7, "Distance": 0.006, "Height": n.m("ADD", n.m("SUBTRACT", 1.0, t.outputs["Fac"]), n.m("MULTIPLY", n.ruido(P, 60, 4), 0.5))}).outputs[0]); return m
 def arma(p):
-    T = Toma(); rn = random.Random(5); cie = p.get("accion", "cierra") == "cierra"; W, H, Z0 = 2.5, 2.35, 0.12
+    T = Toma(); rn = random.Random(5); cie = p.get("accion", "cierra") == "cierra"; W, H, Z0 = 2.5, 2.35, 0.12; t0_, tm_ = float(p.get("ini", 0.5)), float(p.get("tarda", 2.7))
     sets.plano("calle", (0, -4, 0), (24, 16), asfalto()); la = ladrillo(); an = sets.caja("anden", (0, -0.75, 0.05), (12, 1.6, 0.10), sets.concreto("anden", (0.07, 0.07, 0.075), 0.30), 0.01)
     for s in (-1, 1): sets.caja("muro", (s * (W / 2 + 2.6), 0.15, 2.4), (5.2, 0.3, 4.8), la, 0)
     sets.caja("dintel", (0, 0.15, Z0 + H + 1.30), (W + 0.02, 0.3, 2.4), la, 0); ng = sets.acero_pintado("marco_p", (0.016, 0.017, 0.019), 0.36)
@@ -43,9 +43,9 @@ def arma(p):
     bs = Z.Junta(dict(v=M.simple("bolsa", (0.010, 0.010, 0.011), 0.30, Coat_Weight=0.4), c=M.simple("carton", (0.24, 0.14, 0.07), 0.8))); bs.caja((1.75, -0.42, 0.26), (0.42, 0.34, 0.30), "c", 0.004, 2, (0, 0, 0.2)); bs.caja((1.68, -0.40, 0.53), (0.34, 0.28, 0.22), "c", 0.004, 2, (0, 0, -0.15)); bs.objeto("cajas")
     cam = base.camara((0, -5, 1.2), (0, 0, 1.4), 35, 2.8); mv = T.camara(cam, [(0, (-0.95, -5.3, 0.62), (0.04, 0, 1.72), (0, 0, 1.6), 33), (1, (-0.30, -4.75, 0.92), (0.0, 0, 1.70), (0, 0, 1.6), 34)], DUR, temblor=0.006); T.props += [(li.data, "energy"), (eme, "default_value"), (nn, "default_value"), (ln.data, "energy")]
     def anima(t):
-        mv(t); k = lim((t - 0.5) / 2.7); k = k if cie else 1 - k; g = k + 0.006 * math.sin(t * 26) * (0 < k < 1); per.location.z = Z0 + 0.03 + (1 - g) * (H - 0.10)
-        if cie: q = 1.0 if t < 3.35 else (1.0 if (int(t * 17) * 7919) % 5 > 2 and t < 3.95 else 0.0); lu = 1.0 if t < 3.1 else 0.0
-        else: q = 0.0 if t < 2.2 else (0.0 if (int(t * 17) * 7919) % 5 > 2 and t < 2.9 else 1.0); lu = suave((t - 0.2) / 0.4)
+        mv(t); k = lim((t - t0_) / tm_); k = k if cie else 1 - k; g = k + 0.006 * math.sin(t * 26) * (0 < k < 1); per.location.z = Z0 + 0.03 + (1 - g) * (H - 0.10)
+        if cie: q = 1.0 if t < t0_ + tm_ + 0.15 else (1.0 if (int(t * 17) * 7919) % 5 > 2 and t < t0_ + tm_ + 0.75 else 0.0); lu = 1.0 if t < t0_ + tm_ - 0.1 else 0.0
+        else: q = 0.0 if t < t0_ + 1.7 else (0.0 if (int(t * 17) * 7919) % 5 > 2 and t < t0_ + 2.4 else 1.0); lu = suave((t - t0_ + 0.3) / 0.4)
         nn.default_value = 22 * q + 0.05; ln.data.energy = 26 * q; li.data.energy = 95 * lu; eme.default_value = 6 * lu + 0.02
     T.anima = anima
     return T

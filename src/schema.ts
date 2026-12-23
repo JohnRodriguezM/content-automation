@@ -156,6 +156,9 @@ export const tomaCineSchema = z.object({
   desde: z.number().min(0).optional(), // segundo de la toma donde arranca
   vel: z.number().min(0.4).max(2.5).optional(),
   entra: z.enum(["corte", "empuje", "fundido", "negro"]).optional(),
+  // acercamiento: con la misma toma de antes y sin `desde`, corta a un encuadre más cerrado sin devolver la escena
+  zoom: z.number().min(1).max(2).optional(),
+  foco: z.tuple([z.number(), z.number()]).optional(), // hacia dónde se acerca (0-1)
   vivo: vivoSchema.optional(),
   numeros: z.string().optional(), // red neuronal: palabra desde la que cada esfera muestra su número
   sello: z.object({ texto: z.string().max(14), al: z.string() }).optional(), // palabra grande que cae como un sello ("INVENTADO")
@@ -165,6 +168,8 @@ export const cineSchema = z.object({
   tomas: z.array(tomaCineSchema).min(1).max(4),
   // Cifra o nombre grande arriba, cuando se dice la palabra `al`
   dato: z.object({ valor: z.string().max(22), etiqueta: z.string().max(60).optional(), al: z.string().optional(), hasta: z.string().optional() }).optional(),
+  // Lista que se va tachando mientras se dice ("ni un libro, ni una página")
+  tacha: z.array(z.object({ texto: z.string().max(18), al: z.string() })).max(4).optional(),
   fuente: z.string().max(60).optional(), // letra pequeña arriba ("Supersociedades, 2025")
 });
 

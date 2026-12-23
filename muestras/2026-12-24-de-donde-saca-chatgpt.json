@@ -76,7 +76,12 @@
       "cine": {
         "tomas": [
           {
-            "id": "celular-chat"
+            "id": "celular-chat",
+            "zoom": 1.42,
+            "foco": [
+              0.4,
+              0.6
+            ]
           },
           {
             "id": "fondo-del-mar",
@@ -192,6 +197,20 @@
             ],
             "numeros": "solo"
           }
+        ],
+        "tacha": [
+          {
+            "texto": "libros",
+            "al": "libro"
+          },
+          {
+            "texto": "páginas",
+            "al": "página"
+          },
+          {
+            "texto": "respuestas",
+            "al": "respuesta"
+          }
         ]
       }
     },
@@ -286,6 +305,15 @@
                 "v": 0.45,
                 "en": 5.79
               }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "la",
+            "zoom": 1.2,
+            "foco": [
+              0.44,
+              0.36
             ]
           }
         ]

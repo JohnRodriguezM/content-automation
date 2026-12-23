@@ -1,6 +1,6 @@
 """
 Tablero de paletas (como los de los aeropuertos): las letras y los números giran hasta formar el dato. Sirve para años, cifras y nombres.
-p.lineas: ["1949"] o ["$14,5", "BILLONES"] (máx. 3 líneas, 9 caracteres c/u); p.lineas2 y p.t2: en el segundo t2 vuelve a girar y forma otro dato; p.color de las letras: "blanco" | "amarillo".
+p.lineas: ["1949"] o ["$14,5", "BILLONES"] (máx. 3 líneas, 9 caracteres c/u); p.lineas2 y p.t2: en el segundo t2 vuelve a girar y forma otro dato; p.paso = segundos por paleta (0.055 = rápido); p.color de las letras: "blanco" | "amarillo".
 """
 import bpy, math, random, numpy as np
 from PIL import Image, ImageDraw
@@ -36,12 +36,12 @@ def arma(p):
         for c in range(nc + 2):
             x = (c - (nc + 1) / 2) * PX; ch = t[c - ini] if 0 <= c - ini < len(t) else " "; ch2 = (u_[c - ini2] if 0 <= c - ini2 < len(u_) else " ") if lin2 else ch; dest, dest2 = max(0, CAR.find(ch)), max(0, CAR.find(ch2)); j.caja((x + PX / 2, -0.006, z), (PX - W - 0.003, 0.024, H + 0.03), "n", 0.002); [j.cil((x + s * (W / 2 + 0.0008), -0.0045, z), 0.0036, 0.006, "a", "X", 16, 0.0006) for s in (-1, 1)]
             if ch == " " and ch2 == " ": Z.copia("a0", alto[0], (x, 0.0005, z)); Z.copia("b0", bajo[0], (x, 0.0005, z)); continue
-            sec = ([rn.randrange(1, 37) for _ in range(5 + 2 * (c - ini) + rn.randrange(2))] if ch != " " else []) + [dest]; sec2 = [dest] + [rn.randrange(1, 37) for _ in range(3 + abs(c - ini2) + rn.randrange(2))] + [dest2]; q = [Z.copia(k_, me, (x, y, z)) for k_, me, y in (("a", alto[0], 0.0008), ("b", bajo[0], 0.0008), ("h", mover(0, 0), -0.0012))]; cel.append((q, [0] + sec, 0.25 + 0.05 * (c - ini) + 0.10 * f, sec2, t2 + 0.03 * max(0, c - ini2) + 0.06 * f)); T.mov.append(q[2])
+            sec = ([rn.randrange(1, 37) for _ in range(5 + 2 * (c - ini) + rn.randrange(2))] if ch != " " else []) + [dest]; sec2 = [dest] + [rn.randrange(1, 37) for _ in range(3 + abs(c - ini2) + rn.randrange(2))] + [dest2]; q = [Z.copia(k_, me, (x, y, z)) for k_, me, y in (("a", alto[0], 0.0008), ("b", bajo[0], 0.0008), ("h", mover(0, 0), -0.0012))]; cel.append((q, [0] + sec, (0.25 if "paso" not in p else 0.08) + 0.05 * (c - ini) + 0.10 * f, sec2, t2 + 0.03 * max(0, c - ini2) + 0.06 * f)); T.mov.append(q[2])
     j.caja((0, -0.006, z0 - nf * PZ / 2), (AN + 0.02, 0.024, PZ - H - 0.004), "n", 0.003); [j.caja((s * (AN / 2 + 0.03), 0.010, z0), (0.05, 0.10, nf * PZ + 0.10), "n", 0.006) for s in (-1, 1)]; [j.caja((0, 0.010, z0 + s * (nf * PZ / 2 + 0.03)), (AN + 0.11, 0.10, 0.05), "n", 0.006) for s in (-1, 1)]; j.objeto("tablero")
     sets.plano("pared", (0, 0.35, 1.3), (9, 6), sets.concreto("muro", (0.05, 0.05, 0.055), 0.5), (math.pi / 2, 0, 0)); sets.plano("piso", (0, -2, 0), (12, 9), sets.concreto("piso", (0.03, 0.03, 0.033), 0.12))
     an = AN * 0.5; M.luz("clave", (-0.9, -1.5, z0 + 1.2), (0, 0, z0), 62, (0.45, 0.45), M.temp(4000)); M.luz("rasante", (an + 0.7, -0.25, z0 + 0.4), (0, 0, z0), 26, (0.10, 0.9), (0.30, 0.58, 1.0)); M.luz("rasante2", (-an - 0.7, -0.20, z0 - 0.3), (0, 0, z0), 18, (0.10, 0.9), (1.0, 0.50, 0.20))
     d = max(1.05, (nc + 1.1) * PX * 2.52); cam = base.camara((0, -1.4, 1.3), (0, 0, 1.3), 50, 2.8); mv = T.camara(cam, [(0, (0.32 * d, -d * 1.06, z0 - 0.26 * d), (0.02, 0, z0 - 0.03), (0, 0, z0), 50), (1, (0.06 * d, -d * 0.96, z0 - 0.08 * d), (0, 0, z0 - 0.01), (0, 0, z0), 50)], DUR, temblor=0.0018)
-    PAS = 0.085
+    PAS = float(p.get("paso", 0.085))  # segundos por paleta
     def estado(sec, t0, t):
         k = (t - t0) / PAS; i = int(math.floor(k)); u = k - i
         if k < 0: return 0, 0, 0.0

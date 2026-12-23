@@ -40,7 +40,7 @@ const llave = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").
 type Punto = [number, number];
 type Cuadro = { e?: Punto[]; p?: [number, number, number][] };
 type Datos = { dur: Record<string, number>; pts: Record<string, Record<string, Cuadro>> };
-type Seg = { toma: TomaCine; esc: number; from: number; dur: number };
+type Seg = { toma: TomaCine; esc: number; from: number; dur: number; sigue?: boolean };
 
 /** Segundo en que se dice `al` dentro de unas palabras ("sigue#2" = la segunda vez). */
 const cuando = (ws: Palabra[], al: string) => {
@@ -58,8 +58,9 @@ export const segmentos = (g: Guion, timing: Timing, fps: number, total: number):
       if (t.al && dicho === null) console.warn(`cine: escena ${i + 1}, no encuentro la palabra "${t.al}"`);
       const t0 = !out.length ? 0 : (dicho ?? ws[0]?.inicio ?? timing.escenas[i].inicio) - ANTES;
       const u = out[out.length - 1];
-      if (u && u.toma.id === t.id && t.desde === undefined && !t.entra) return; // la misma toma sigue de una frase a la otra
-      out.push({ toma: t, esc: i, from: Math.max(0, Math.round(t0 * fps)), dur: 0 });
+      const sigue = Boolean(u && u.toma.id === t.id && t.desde === undefined && !t.entra);
+      if (sigue && !t.zoom) return; // la misma toma sigue de una frase a la otra
+      out.push({ toma: sigue ? { ...u!.toma, sonidos: undefined, sello: undefined, ...t, entra: undefined } : t, esc: i, from: Math.max(0, Math.round(t0 * fps)), dur: 0, sigue });
       if (k > 0 && dicho === null && out.length > 1) out[out.length - 1].from = Math.max(out[out.length - 2].from + 12, out[out.length - 1].from);
     });
   });
@@ -219,17 +220,25 @@ const Numeros: React.FC<{ pts: [number, number, number][]; t: number; desde: num
 /* ───────────────────────────── Una toma ───────────────────────────── */
 
 const NEGRO = 8, EMP = 6, FUN = 9; // cuadros
-const Plano: React.FC<{ s: Seg; sig?: Seg; d: Datos; g: Guion; timing: Timing }> = ({ s, sig, d, g, timing }) => {
+/** Segundo de la toma en que arranca cada segmento y su velocidad: un acercamiento continúa donde iba la toma. */
+const ritmo = (segs: Seg[], k: number, largo: number, fps: number): { off: number; vel: number; antes: number } => {
+  let a = k; while (a > 0 && segs[a].sigue) a--;
+  let b = k; while (segs[b + 1]?.sigue) b++;
+  const off = segs[a].toma.desde ?? 0, falta = (segs[b].from + segs[b].dur - segs[a].from) / fps, antes = (segs[k].from - segs[a].from) / fps;
+  const vel = Math.min(segs[a].toma.vel ?? 1, Math.max(0.4, (largo - off - 0.06) / falta)); // si la toma quedó corta para la frase, va un poco más lenta
+  return { off: off + antes * vel, vel, antes };
+};
+const Plano: React.FC<{ s: Seg; k: number; segs: Seg[]; sig?: Seg; d: Datos; g: Guion; timing: Timing }> = ({ s, k, segs, sig, d, g, timing }) => {
   const f = useCurrentFrame() - (s.toma.entra === "fundido" ? FUN : 0);
   const { fps } = useVideoConfig();
-  const { toma } = s, off = toma.desde ?? 0, largo = d.dur[toma.id] ?? 99, falta = s.dur / fps, pre = toma.entra === "fundido" ? FUN : 0;
-  // si la toma quedó corta para la frase, va un poco más lenta
-  const vel = Math.min(toma.vel ?? 1, Math.max(0.4, (largo - off - 0.06) / falta));
-  const tc = off + (Math.max(0, f) / fps) * vel, t = f / fps, T = (s.from + f) / fps;
+  const { toma } = s, pre = toma.entra === "fundido" ? FUN : 0, falta = s.dur / fps, { off, vel, antes } = ritmo(segs, k, d.dur[toma.id] ?? 99, fps);
+  const tc = off + (Math.max(0, f) / fps) * vel, t = f / fps + antes;
   if (sig?.toma.entra === "negro" && f >= s.dur - NEGRO) return null;
   const c = enCuadro(d.pts[toma.id], tc), e = g.escenas[s.esc], v = toma.vivo;
-  const ws = timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps);
-  const rel = (al: string) => { const x = cuando(ws, al); return x === null ? null : x - s.from / fps; };
+  const ini = s.from / fps - antes; // los tiempos de lo vivo se cuentan desde que empezó la toma, no desde el acercamiento
+  let fin = k; while (segs[fin + 1]?.sigue) fin++;
+  const ws = timing.palabras.filter((p) => p.inicio >= ini - 0.2 && p.inicio < (segs[fin].from + segs[fin].dur) / fps);
+  const rel = (al: string) => { const x = cuando(ws, al); return x === null ? null : x - ini; };
   let est: React.CSSProperties = {}, flash = 0;
   if (toma.entra === "empuje" && f < EMP) { const p = sale(f / EMP); est = { transform: `scale(${1.24 - 0.24 * p})`, filter: `blur(${(1 - p) * 12}px)` }; flash = 1 - p; }
   if (sig?.toma.entra === "empuje" && f >= s.dur - EMP) { const p = lim((f - (s.dur - EMP) + 1) / EMP) ** 2; est = { transform: `scale(${1 + 0.42 * p})`, filter: `blur(${p * 14}px)` }; flash = p; }
@@ -237,8 +246,10 @@ const Plano: React.FC<{ s: Seg; sig?: Seg; d: Datos; g: Guion; timing: Timing }>
   if (toma.entra === "negro") est = { ...est, opacity: lim((f + 1) / 5) };
   const sello = toma.sello ? rel(toma.sello.al) : null;
   const num = toma.numeros ? rel(toma.numeros) : null;
+  const z = toma.zoom ? toma.zoom * (1 + 0.035 * lim(f / s.dur)) : 1, [fx, fy] = toma.foco ?? [0.5, 0.42];
   return (
     <AbsoluteFill style={est}>
+      <AbsoluteFill style={z > 1 ? { transform: `scale(${z})`, transformOrigin: `${fx * 100}% ${fy * 100}%` } : undefined}>
       <OffthreadVideo src={staticFile(`cine/${toma.id}.mp4`)} startFrom={Math.max(0, Math.round(off * fps) - pre)} playbackRate={vel} muted style={{ position: "absolute", width: W, height: H, objectFit: "cover" }} />
       {c?.e && v?.tipo === "chat" ? <Pegado e={c.e} w={600} h={1200} radio={82}><Chat v={v} t={t} salePulso={rel("sale")} /><AbsoluteFill style={{ background: "linear-gradient(118deg, rgba(255,255,255,.10) 0%, rgba(255,255,255,.02) 32%, rgba(255,255,255,0) 60%)" }} /></Pegado> : null}
       {c?.e && v?.tipo === "palabras" ? <Pegado e={c.e} w={1000} h={1100} modo="screen" brillo><Palabras v={v} t={t} tiempos={v.pasos.map((p, i) => (p.al ? rel(p.al) : null) ?? falta * ((i + 1) / (v.pasos.length + 0.4)))} /></Pegado> : null}
@@ -249,6 +260,7 @@ const Plano: React.FC<{ s: Seg; sig?: Seg; d: Datos; g: Guion; timing: Timing }>
           <Img src={staticFile(e.imagenes[v.n - 1].archivo!)} style={{ width: 1200, height: 900, objectFit: "cover", transform: `scale(${v.zoom})`, transformOrigin: `${v.x * 100}% ${v.y * 100}%`, filter: "brightness(1.10) contrast(1.05) saturate(1.10)" }} />
         </Pegado>
       ) : null}
+      </AbsoluteFill>
       {toma.sello && sello !== null && t >= sello ? <Sello texto={toma.sello.texto} q={(t - sello) / 0.13} /> : null}
       {num !== null && c?.p ? <Numeros pts={c.p} t={t} desde={num} /> : null}
       {flash > 0 && (toma.entra === "empuje" || sig?.toma.entra === "empuje") ? <AbsoluteFill style={{ mixBlendMode: "screen", background: `radial-gradient(circle at 50% 46%, rgba(255,214,130,${0.85 * flash}) 0%, rgba(255,160,40,${0.42 * flash}) 38%, rgba(255,140,30,0) 78%)` }} /> : null}
@@ -289,6 +301,24 @@ const Dato: React.FC<{ valor: string; etiqueta?: string; dur: number }> = ({ val
       <div style={{ fontFamily: GRANDE, fontSize: tam, lineHeight: 1.06, color: neg ? ROJO : "#fff", textShadow: SOMBRA, letterSpacing: 0.5, whiteSpace: "nowrap" }}>{cuenta(valor, 1 - (1 - q) ** 3).toUpperCase()}</div>
       <div style={{ height: 5, width: 300 * sale((f - 3) / 12), background: neg ? ROJO : ORO, margin: "12px auto 14px", borderRadius: 3 }} />
       {etiqueta ? <div style={{ fontFamily: TEXTO, fontWeight: 700, fontSize: 38, lineHeight: 1.2, letterSpacing: -0.8, color: "#fff", textShadow: SOMBRA, opacity: lim((f - 5) / 6) }}>{etiqueta}</div> : null}
+    </div>
+  );
+};
+
+/** Lo que NO hay: cada cosa aparece cuando se dice y queda tachada. */
+const Tachados: React.FC<{ xs: { texto: string; f: number }[]; hasta: number }> = ({ xs, hasta }) => {
+  const f = useCurrentFrame(), fuera = interpolate(f, [hasta - 5, hasta], [1, 0], clamp);
+  if (f >= hasta) return null;
+  return (
+    <div style={{ position: "absolute", left: 60, right: 60, top: 210, display: "flex", flexDirection: "column", alignItems: "center", gap: 6, opacity: fuera }}>
+      {xs.map((x, i) => {
+        const p = sale((f - x.f) / 5), q = suave((f - x.f - 6) / 6);
+        return f < x.f ? null : (
+          <div key={i} style={{ position: "relative", fontFamily: GRANDE, fontSize: 124, lineHeight: 1.16, textTransform: "uppercase", color: `rgba(255,255,255,${1 - 0.42 * q})`, textShadow: SOMBRA, opacity: p, transform: `translateY(${(1 - p) * 26}px)` }}>
+            {x.texto}<span style={{ position: "absolute", left: -18, top: "52%", height: 13, borderRadius: 7, width: `calc(${100 * q}% + ${36 * q}px)`, background: ROJO, boxShadow: "0 2px 14px rgba(0,0,0,.55)" }} />
+          </div>
+        );
+      })}
     </div>
   );
 };
@@ -335,7 +365,7 @@ export const CineVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, music
   if (!d) return <AbsoluteFill style={{ background: "#000" }} />;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      {segs.map((s, i) => { const pre = s.toma.entra === "fundido" ? FUN : 0; return <Sequence key={i} from={s.from - pre} durationInFrames={s.dur + pre}><Plano s={s} sig={segs[i + 1]} d={d} g={g} timing={timing} /></Sequence>; })}
+      {segs.map((s, i) => { const pre = s.toma.entra === "fundido" ? FUN : 0; return <Sequence key={i} from={s.from - pre} durationInFrames={s.dur + pre}><Plano s={s} k={i} segs={segs} sig={segs[i + 1]} d={d} g={g} timing={timing} /></Sequence>; })}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.34) 0%, rgba(0,0,0,0) 24%, rgba(0,0,0,0) 56%, rgba(0,0,0,.42) 74%, rgba(0,0,0,.50) 100%)" }} />
       <Grano />
       {titulo ? <Titulo texto={titulo} hasta={Math.min(corte, Math.round(2.9 * fps))} /> : null}
@@ -349,6 +379,7 @@ export const CineVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, music
         return (
           <React.Fragment key={i}>
             {x.dato && z > a + 6 ? <Sequence from={a} durationInFrames={z - a}><Dato valor={x.dato.valor} etiqueta={x.dato.etiqueta} dur={z - a} /></Sequence> : null}
+            {x.tacha?.length ? <Tachados xs={x.tacha.map((q) => ({ texto: q.texto, f: Math.round(((cuando(ws, q.al) ?? ini) - ANTES) * fps) }))} hasta={Math.round((x.tomas.find((q) => q.numeros)?.numeros ? cuando(ws, x.tomas.find((q) => q.numeros)!.numeros!) ?? fin : fin) * fps)} /> : null}
             {x.fuente ? pie(fa, Math.round(fin * fps) - fa - 2, x.fuente, 27) : null}
             {suyas.map((q) => { const c = q.toma.vivo?.tipo === "foto" ? e.imagenes[q.toma.vivo.n - 1]?.credito : null; return c ? <React.Fragment key={q.from}><Sequence from={q.from} durationInFrames={q.dur}><div style={{ position: "absolute", left: 70, right: 70, top: x.fuente && q === ult ? 196 : 156, textAlign: "center", fontFamily: TEXTO, fontWeight: 500, fontSize: 22, color: "rgba(255,255,255,.66)", textShadow: SOMBRA }}>{c}</div></Sequence></React.Fragment> : null; })}
           </React.Fragment>

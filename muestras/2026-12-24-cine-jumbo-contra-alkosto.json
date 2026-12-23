@@ -48,13 +48,13 @@
             ]
           },
           {
-            "id": "monedas-caen",
+            "id": "monedas-caen-2",
             "al": "perdió",
             "sonidos": [
               {
                 "n": "cine-monedas",
                 "v": 0.6,
-                "en": 0.42
+                "en": 0.5
               }
             ]
           },
@@ -89,7 +89,8 @@
                 "v": 0.38,
                 "en": 0.3
               }
-            ]
+            ],
+            "desde": 0.3
           }
         ],
         "fuente": "Supersociedades, ingresos de 2025"
@@ -162,6 +163,15 @@
                 "en": 0.72
               }
             ]
+          },
+          {
+            "id": "contrato-carrefour",
+            "al": "tiendas",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.4
+            ]
           }
         ],
         "fuente": "Recreación · precio: Cooperativa y Semana, 2012"
@@ -178,18 +188,18 @@
       "cine": {
         "tomas": [
           {
-            "id": "persiana-1938",
+            "id": "persiana-1938-2",
             "entra": "negro",
             "sonidos": [
               {
                 "n": "cine-persiana",
                 "v": 0.5,
-                "en": 0.45
+                "en": 0.15
               },
               {
                 "n": "cine-neon",
                 "v": 0.35,
-                "en": 2.2
+                "en": 1.9
               }
             ]
           }
@@ -241,7 +251,7 @@
             ]
           },
           {
-            "id": "tablero-alkosto",
+            "id": "tablero-alkosto-2",
             "al": "14,5",
             "sonidos": [
               {
@@ -254,6 +264,15 @@
                 "v": 0.7,
                 "en": 2.3
               }
+            ]
+          },
+          {
+            "id": "tablero-alkosto-2",
+            "al": "y#2",
+            "zoom": 1.16,
+            "foco": [
+              0.5,
+              0.38
             ]
           }
         ],
@@ -321,22 +340,29 @@
       "cine": {
         "tomas": [
           {
-            "id": "contrato-makro",
+            "id": "persiana-se-va",
             "sonidos": [
               {
-                "n": "papel",
-                "v": 0.8,
+                "n": "cine-persiana",
+                "v": 0.45,
                 "en": 0
-              },
+              }
+            ]
+          },
+          {
+            "id": "contrato-makro",
+            "al": "no",
+            "desde": 0.95,
+            "sonidos": [
               {
                 "n": "cine-sello",
                 "v": 0.8,
-                "en": 2.17
+                "en": 1.22
               },
               {
                 "n": "impacto",
                 "v": 0.8,
-                "en": 2.17
+                "en": 1.22
               }
             ]
           }
