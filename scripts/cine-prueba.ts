@@ -2,6 +2,7 @@
  * Prueba local de la plantilla cine con la voz y los tiempos ya generados (sin gastar voz ni red).
  *   npx tsx scripts/cine-prueba.ts muestras/<id>.json cuadros 0,2.5,7 <carpeta>       → JPG de esos segundos
  *   npx tsx scripts/cine-prueba.ts muestras/<id>.json video <salida.mp4> [escala=0.4]  → video chiquito con sonido
+ *   npx tsx scripts/cine-prueba.ts muestras/<id>.json audio <salida.wav>               → solo la mezcla de sonido (rápido)
  * Usa out/muestras/<id>.timing.json, public/audio/<id>-john-x112.mp3, public/cine/*.mp4 y las fotos de public/img/<id>/<escena>-<n>.jpg.
  */
 import { existsSync, mkdirSync, readFileSync } from "node:fs";
@@ -24,6 +25,7 @@ const [archivo, modo, a, b] = process.argv.slice(2);
   if (modo === "cuadros") {
     mkdirSync(b, { recursive: true });
     for (const s of a.split(",").map(Number)) await renderStill({ composition, serveUrl, frame: Math.min(composition.durationInFrames - 1, Math.round(s * composition.fps)), output: path.join(b, `${s.toFixed(2).padStart(6, "0")}.jpg`), inputProps, imageFormat: "jpeg", jpegQuality: 88, scale: 0.5, puppeteerInstance, browserExecutable, chromeMode, onBrowserLog: (l) => { if (l.type === "error" || /cine:/.test(l.text)) console.log(l.text); } });
-  } else await renderMedia({ composition, serveUrl, codec: "h264", crf: 24, scale: Number(b?.split("=")[1] ?? 0.4), outputLocation: a, inputProps, puppeteerInstance, browserExecutable, chromeMode, concurrency: 2 });
+  } else if (modo === "audio") await renderMedia({ composition, serveUrl, codec: "wav", outputLocation: a, inputProps, puppeteerInstance, browserExecutable, chromeMode, concurrency: 1 });
+  else await renderMedia({ composition, serveUrl, codec: "h264", crf: 24, scale: Number(b?.split("=")[1] ?? 0.4), outputLocation: a, inputProps, puppeteerInstance, browserExecutable, chromeMode, concurrency: 1, offthreadVideoCacheSizeInBytes: 300_000_000 });
   await puppeteerInstance.close({ silent: true });
 })().catch((e) => { console.error(e); process.exit(1); });

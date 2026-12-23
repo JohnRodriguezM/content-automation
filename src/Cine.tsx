@@ -19,7 +19,6 @@ import "@fontsource/ibm-plex-mono/600.css";
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { volumenMusica } from "./Efectos";
-import { GANANCIA } from "./plantillas";
 import type { Guion, Palabra, Timing, TomaCine, VideoProps, Vivo } from "./schema";
 
 const W = 1080, H = 1920;
@@ -29,6 +28,8 @@ const ANTES = 0.08; // la imagen cambia un pelo antes que la palabra
 const ORO = "#FFC247", ROJO = "#FF5B47";
 const GRANDE = "Anton, Oswald, sans-serif", TEXTO = "Inter, sans-serif", MONO = "'IBM Plex Mono', monospace";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+/** Música: desde qué segundo suena (se salta la entrada, que casi no se oye) y con qué ganancia queda unos 13 dB por debajo de la voz. */
+const MUSICA: Record<string, [number, number]> = { "sonidos/musica-cine.mp3": [3, 0.17], "sonidos/musica-tension.mp3": [9, 0.36], "sonidos/musica-juego.mp3": [0, 0.20], "sonidos/musica-energia.mp3": [0, 0.15], "sonidos/musica-lujo.mp3": [0, 0.20] };
 const lim = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const sale = (p: number) => Easing.out(Easing.cubic)(lim(p));
 const suave = (p: number) => Easing.inOut(Easing.cubic)(lim(p));
@@ -282,12 +283,12 @@ const cuenta = (valor: string, p: number) => {
 };
 const Dato: React.FC<{ valor: string; etiqueta?: string; dur: number }> = ({ valor, etiqueta, dur }) => {
   const f = useCurrentFrame(), p = sale(f / 6), q = lim(f / 17), fuera = interpolate(f, [dur - 4, dur], [1, 0], clamp), neg = /^[−-]/.test(valor);
-  const n = [...valor].reduce((a, x) => a + (/[.,\s]/.test(x) ? 0.26 : 0.5), 0), tam = Math.min(208, 930 / n);
+  const n = [...valor].reduce((a, x) => a + (/[.,\s]/.test(x) ? 0.26 : 0.5), 0), tam = Math.min(188, 930 / n);
   return (
-    <div style={{ position: "absolute", left: 50, right: 50, top: 236, textAlign: "center", opacity: p * fuera, transform: `translateY(${(1 - p) * 30}px)` }}>
+    <div style={{ position: "absolute", left: 50, right: 50, top: 226, textAlign: "center", opacity: p * fuera, transform: `translateY(${(1 - p) * 30}px)` }}>
       <div style={{ fontFamily: GRANDE, fontSize: tam, lineHeight: 1.06, color: neg ? ROJO : "#fff", textShadow: SOMBRA, letterSpacing: 0.5, whiteSpace: "nowrap" }}>{cuenta(valor, 1 - (1 - q) ** 3).toUpperCase()}</div>
-      <div style={{ height: 5, width: 300 * sale((f - 3) / 12), background: neg ? ROJO : ORO, margin: "16px auto 20px", borderRadius: 3 }} />
-      {etiqueta ? <div style={{ fontFamily: TEXTO, fontWeight: 700, fontSize: 40, lineHeight: 1.2, letterSpacing: -0.8, color: "#fff", textShadow: SOMBRA, opacity: lim((f - 5) / 6) }}>{etiqueta}</div> : null}
+      <div style={{ height: 5, width: 300 * sale((f - 3) / 12), background: neg ? ROJO : ORO, margin: "12px auto 14px", borderRadius: 3 }} />
+      {etiqueta ? <div style={{ fontFamily: TEXTO, fontWeight: 700, fontSize: 38, lineHeight: 1.2, letterSpacing: -0.8, color: "#fff", textShadow: SOMBRA, opacity: lim((f - 5) / 6) }}>{etiqueta}</div> : null}
     </div>
   );
 };
@@ -329,7 +330,7 @@ export const CineVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, music
   const segs = React.useMemo(() => segmentos(g, timing, fps, total), [g, timing, fps, total]);
   const d = useDatos(segs.map((s) => s.toma.id));
   const destacar = React.useMemo(() => new Set(g.escenas.flatMap((e) => e.destacar.map(llave))), [g]);
-  const volumen = React.useMemo(() => volumenMusica(timing.palabras, fps, total, 0.24 * (GANANCIA[musica ?? ""] ?? 1)), [timing, fps, total, musica]);
+  const volumen = React.useMemo(() => volumenMusica(timing.palabras, fps, total, MUSICA[musica ?? ""]?.[1] ?? 0.2), [timing, fps, total, musica]);
   const titulo = g.portada?.texto, corte = segs[1]?.from ?? Math.round(2.4 * fps);
   if (!d) return <AbsoluteFill style={{ background: "#000" }} />;
   return (
@@ -355,10 +356,10 @@ export const CineVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, music
       })}
       <Subtitulos palabras={timing.palabras} destacar={destacar} />
       {audio ? <Audio src={staticFile(audio)} /> : null}
-      {musica ? <Audio loop src={staticFile(musica)} volume={volumen} /> : null}
+      {musica ? <Audio loop src={staticFile(musica)} startFrom={Math.round((MUSICA[musica]?.[0] ?? 0) * fps)} volume={volumen} /> : null}
       {efectos ? segs.map((s, i) => (
         <React.Fragment key={i}>
-          {s.toma.entra === "empuje" ? <Son n="whoosh" v={0.34} en={s.from - 7} /> : null}
+          {s.toma.entra === "empuje" ? <Son n="whoosh" v={0.22} en={s.from - 7} /> : null}
           {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} en={s.from + (x.en ?? 0) * fps} />)}
         </React.Fragment>
       )) : null}
