@@ -243,7 +243,7 @@ const Plano: React.FC<{ s: Seg; sig?: Seg; d: Datos; g: Guion; timing: Timing }>
       {c?.e && v?.tipo === "palabras" ? <Pegado e={c.e} w={1000} h={1100} modo="screen" brillo><Palabras v={v} t={t} tiempos={v.pasos.map((p, i) => (p.al ? rel(p.al) : null) ?? falta * ((i + 1) / (v.pasos.length + 0.4)))} /></Pegado> : null}
       {c?.e && v?.tipo === "lineas" ? <Pegado e={c.e} w={1200} h={1000} modo="screen" brillo><Lineas v={v} t={t} /></Pegado> : null}
       {c?.e && v?.tipo === "precio" ? <Pegado e={c.e} w={900} h={640} modo="multiply"><Precio v={v} /></Pegado> : null}
-      {c?.e && v?.tipo === "foto" && e.imagenes[v.n - 1]?.archivo ? (
+      {c?.e && v?.tipo === "foto" && tc >= (v.desde ?? 0) && e.imagenes[v.n - 1]?.archivo ? (
         <Pegado e={c.e} w={1200} h={900} modo="multiply">
           <Img src={staticFile(e.imagenes[v.n - 1].archivo!)} style={{ width: 1200, height: 900, objectFit: "cover", transform: `scale(${v.zoom})`, transformOrigin: `${v.x * 100}% ${v.y * 100}%`, filter: "brightness(1.10) contrast(1.05) saturate(1.10)" }} />
         </Pegado>
