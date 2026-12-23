@@ -155,12 +155,16 @@ const Palabras: React.FC<{ v: Extract<Vivo, { tipo: "palabras" }>; t: number; ti
     </AbsoluteFill>
   );
 };
-const Lineas: React.FC<{ v: Extract<Vivo, { tipo: "lineas" }>; t: number }> = ({ v, t }) => (
-  <AbsoluteFill style={{ padding: "60px 64px", fontFamily: MONO, color: "#fff", fontWeight: 500 }}>
-    {v.titulo ? <div style={{ fontSize: 40, color: ORO, fontWeight: 600, marginBottom: 34 }}>{v.titulo}</div> : null}
-    {v.lineas.map((l, i) => { const n = Math.floor(lim((t - 0.2 - i * 0.5) / 0.45) * l.length); return <div key={i} style={{ fontSize: 50, lineHeight: 1.5, minHeight: 75 }}>{l.slice(0, n)}{n > 0 && n < l.length ? "▌" : ""}</div>; })}
-  </AbsoluteFill>
-);
+/** Texto que se escribe en una pantalla: reglas, código, una lista. Entre más corto, más grande. */
+const Lineas: React.FC<{ v: Extract<Vivo, { tipo: "lineas" }>; t: number }> = ({ v, t }) => {
+  const tam = lim(1070 / (0.605 * Math.max(...v.lineas.map((l) => l.length))), 50, 128), alto = Math.min(1.5 * tam, 760 / v.lineas.length);
+  return (
+    <AbsoluteFill style={{ padding: "56px 64px", fontFamily: MONO, color: "#fff", fontWeight: 600 }}>
+      {v.titulo ? <div style={{ fontSize: Math.min(60, tam * 0.85), color: ORO, marginBottom: 30 }}>{v.titulo}</div> : null}
+      {v.lineas.map((l, i) => { const n = Math.floor(lim((t - 0.2 - i * 0.5) / 0.45) * l.length); return <div key={i} style={{ fontSize: tam, lineHeight: `${alto}px`, minHeight: alto, whiteSpace: "nowrap" }}>{l.slice(0, n)}{n > 0 && n < l.length ? "▌" : ""}</div>; })}
+    </AbsoluteFill>
+  );
+};
 const Precio: React.FC<{ v: Extract<Vivo, { tipo: "precio" }> }> = ({ v }) => (
   <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", color: "#16130E" }}>
     <div style={{ fontFamily: GRANDE, fontSize: 190, lineHeight: 1 }}>{v.valor}</div>
