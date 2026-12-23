@@ -98,13 +98,29 @@ escena `"imagenes": []` (o la foto real) y su `cine`:
 - `dato` = cifra grande arriba, cuando se dice; en rojo si empieza con "−".
 - `sonidos` = efecto, volumen (`v`) y segundo de la toma (`en`). Los golpes van en los silencios o justo después de la palabra clave; todo lo
   demás queda 8 a 12 dB por debajo de la voz (se mide con el paso `audio` de `scripts/cine-prueba.ts`).
-- `id` = nombre en `blender/cine/plan.json` (toma, `dur`, `p`). Una toma con texto propio (cifra, año, nombre) se agrega ahí y se renderiza.
+- `id` = nombre en la biblioteca (`blender/cine/plan.json`): sirve para cualquier video y ya está hecha.
+- `haz` = una toma a la medida de este video (una cifra, un año, un nombre en el contrato). El `id` lo pones tú, distinto a los de la
+  biblioteca. Los tiempos se escriben con la palabra: `"@firmó"` es el segundo en que se dice; `"@firmó-0.1"`, un pelo antes. Lo que dura
+  la toma lo calcula la voz.
+
+```json
+{"id": "jumbo-contrato", "al": "en", "haz": {"toma": "contrato", "p": {"sello": "COMPRADO", "tc": "@pagó+0.2",
+  "lineas": ["Vende: Carrefour Colombia", "Precio: US$ 2.600 millones"]}}}
+```
+
+- Por video, máximo 3 tomas a la medida: las demás, de la biblioteca. Lo que diga un contrato, un tablero o un letrero sale de las fuentes
+  del guion, igual que la narración. Cada toma nueva de 5 s son entre 40 minutos y 2 horas de una máquina (se reparten entre varias).
+- `npx tsx pipeline/validar.ts` revisa que las tomas existan, que las palabras se digan y que no falte nada.
 
 ## Cómo se produce
 
-1. `cine-muestra.yml` con `paso=voz`: la voz y el segundo exacto de cada palabra. Con eso se fija `dur` de cada toma (lo que dura en pantalla
-   + 0,1 s) y los tiempos de adentro (`tc`, `prende`, `t2`).
-2. `cine.yml` con `modo=video`: renderiza las tomas repartidas en trabajos (24 cuadros por segundo, 720 px, 28 muestras). Un segundo de video
-   son 24 cuadros de 15 a 60 s de máquina cada uno; con 17 trabajos a la vez, 40 s de tomas nuevas tardan entre 25 y 50 minutos. Las tomas
-   quedan en Drive y se reutilizan gratis.
-3. `cine-muestra.yml` con `paso=video`: arma todo. Para revisar antes: `scripts/cine-prueba.ts` (cuadros sueltos o video chiquito).
+`producir-cine.yml` hace todo: la voz, las tomas que falten, el video, la portada y la hoja de cuadros, y lo deja en Drive `JOHN/<fecha>/`
+como cualquier otro. Lo que ya está en Drive no se vuelve a hacer: cambiar el caption o un subtítulo cuesta 5 minutos; cambiar una frase
+rehace solo las tomas a la medida que dependan de ella.
+
+- Un segundo de video son 24 cuadros de 15 a 80 s de máquina cada uno. Con 12 trabajos a la vez, 10 s de tomas nuevas tardan unos 15 a 25
+  minutos. En toda la cuenta corren 20 trabajos a la vez: siempre quedan libres los que publican a su hora.
+- Para agregar algo a la biblioteca: se escribe en `blender/cine/plan.json`, se mira con `cine.yml modo=foto` y se renderiza con `modo=video`.
+- Muestras que John tiene que aprobar: `cine-muestra.yml` (`paso=voz`, luego `paso=video`). Quedan en `JOHN/_cine/muestras`, fuera del
+  calendario. `paso=calendario` pone una muestra aprobada en lugar del video de ese día, y `volver=1` lo deshace.
+- Para revisar en segundos: `scripts/cine-prueba.ts` (cuadros sueltos, video chiquito o solo la mezcla de sonido).
