@@ -36,7 +36,7 @@ def _cil(r, h, seg, bis):
     return _base[k]
 
 class Junta:
-    def __init__(s, mats): s.m = list(mats.values()); s.k = {n: i for i, n in enumerate(mats)}; s.V, s.C, s.N, s.I, s.n = [], [], [], [], 0
+    def __init__(s, mats): s.m = list(mats.values()); s.k = {n: i for i, n in enumerate(mats)}; s.V, s.C, s.N, s.I, s.n = [], [], [], [], 0; s.U = {}
     def _pon(s, V, C, LN, c, R, mat):
         if R is not None: V = V @ R.T; LN = LN @ R.T
         s.V.append(V + np.asarray(c, np.float32)); s.C.append(C + s.n); s.N.append(LN); s.I.append(np.full(len(C), s.k[mat], np.int32)); s.n += len(V)
@@ -45,12 +45,34 @@ class Junta:
     def cil(s, c, r, h, mat, eje="Z", seg=20, bis=0.0008, rot=None):
         V, C, LN = _cil(r, h, seg, min(bis, r * 0.4, h * 0.4)); R = {"Z": None, "X": np.array([[0, 0, 1], [0, 1, 0], [-1, 0, 0]], np.float32), "Y": np.array([[1, 0, 0], [0, 0, 1], [0, -1, 0]], np.float32)}[eje]
         q = _rot(rot); R = q if R is None else (R if q is None else q @ R); s._pon(V, C, LN, c, R, mat); return s
+    def foto(s, c, t, mat, uv=(0, 0, 1, 1), rot=None, arco=0.0, seg=14):
+        """Rectángulo con imagen que mira a -Y (t = ancho, alto). arco > 0: envuelve un cilindro de ese radio. uv = x0, y0, x1, y1."""
+        w, h = t; n = seg if arco else 1; k = np.linspace(-0.5, 0.5, n + 1)
+        if arco: a = k * w / arco; X, Y, NX, NY = np.sin(a) * arco, -np.cos(a) * arco, np.sin(a), -np.cos(a)
+        else: X, Y, NX, NY = k * w, np.zeros(n + 1), np.zeros(n + 1), -np.ones(n + 1)
+        V = np.concatenate([np.stack([X, Y, np.full(n + 1, z)], 1) for z in (-h / 2, h / 2)]).astype(np.float32); N = np.concatenate([np.stack([NX, NY, np.zeros(n + 1)], 1)] * 2).astype(np.float32); u = uv[0] + (k + 0.5) * (uv[2] - uv[0]); UV = np.concatenate([np.stack([u, np.full(n + 1, v)], 1) for v in (uv[1], uv[3])])
+        C = np.array([q for i in range(n) for q in ((i, i + 1, n + 2 + i), (i, n + 2 + i, n + 1 + i))], np.int32); s.U[len(s.V)] = UV[C].astype(np.float32); s._pon(V, C, N[C], c, _rot(rot), mat); return s
+    def barra(s, a, b, r, mat, seg=10):
+        """Varilla redonda entre dos puntos."""
+        a, b = Vector(a), Vector(b); d = b - a; V, C, LN = _cil(r, d.length, seg, 0.0); R = np.array(d.to_track_quat("Z", "Y").to_matrix(), np.float32); s._pon(V, C, LN, (a + b) / 2, R, mat); return s
+    def curva(s, pts, r, mat, seg=10):
+        for a, b in zip(pts, pts[1:]): s.barra(a, b, r, mat, seg)
+        return s
+    def torno(s, c, perfil, mat, seg=48, esc=1.0):
+        """Pieza de revolución: perfil = [(radio, altura), …] de abajo hacia arriba."""
+        per = np.array(perfil, np.float32) * esc; a = np.linspace(0, 2 * np.pi, seg, endpoint=False); n = len(per); co, si = np.cos(a), np.sin(a)
+        V = np.stack([per[:, 0][:, None] * co, per[:, 0][:, None] * si, np.repeat(per[:, 1][:, None], seg, 1)], -1).reshape(-1, 3)
+        t = np.gradient(per, axis=0); nr = np.stack([t[:, 1], -t[:, 0]], 1); nr /= np.maximum(np.linalg.norm(nr, axis=1, keepdims=True), 1e-9); N = np.stack([nr[:, 0][:, None] * co, nr[:, 0][:, None] * si, np.repeat(nr[:, 1][:, None], seg, 1)], -1).reshape(-1, 3)
+        i = np.arange(n - 1)[:, None] * seg; j = np.arange(seg)[None]; k = (j + 1) % seg; q = np.stack([i + j, i + k, i + seg + k, i + j, i + seg + k, i + seg + j], -1).reshape(-1, 3)
+        s._pon(V.astype(np.float32), q.astype(np.int32), N[q].astype(np.float32), c, None, mat); return s
     def malla(s, nombre):
         V, C, N, I = np.concatenate(s.V), np.concatenate(s.C), np.concatenate(s.N), np.concatenate(s.I)
         me = bpy.data.meshes.new(nombre); me.vertices.add(len(V)); me.vertices.foreach_set("co", V.ravel()); me.loops.add(C.size); me.loops.foreach_set("vertex_index", C.ravel())
         me.polygons.add(len(C)); me.polygons.foreach_set("loop_start", np.arange(0, C.size, 3, dtype=np.int32)); me.update(calc_edges=True)
         for m in s.m: me.materials.append(m)
         me.polygons.foreach_set("material_index", I); me.polygons.foreach_set("use_smooth", np.ones(len(C), bool)); me.normals_split_custom_set([tuple(x) for x in N.reshape(-1, 3)])
+        if s.U:
+            uv = np.concatenate([s.U.get(i, np.zeros((len(c), 3, 2), np.float32)) for i, c in enumerate(s.C)]); me.uv_layers.new(name="UVMap").data.foreach_set("uv", uv.ravel())
         return me
     def objeto(s, nombre, loc=(0, 0, 0), rot=(0, 0, 0)): return copia(nombre, s.malla(nombre), loc, rot)
 def _rot(r):

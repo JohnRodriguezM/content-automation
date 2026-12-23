@@ -53,7 +53,7 @@ class Robot:
             for lado in (1, -1):
                 k = s.vacio(f"cadera{lado}", s.raiz, (lado * 0.056, 0, 0.190)); s.pi[lado] = k
                 for p in ("cadera", "pierna", "tobillo", "pie"): s.pon(p, k)
-        s.cierra(1, 0.25); s.cierra(-1, 0.25); s.brazo(1, 0.12, 0.05, 0.25); s.brazo(-1, 0.12, 0.05, 0.25)
+        s.cierra(1, 0.42); s.cierra(-1, 0.42); s.brazo(1, 0.12, 0.05, 0.25); s.brazo(-1, 0.12, 0.05, 0.25)
     def vacio(s, nombre, padre, loc):
         o = bpy.data.objects.new(f"{s.n}.{nombre}", None); bpy.context.scene.collection.objects.link(o); o.parent = padre; o.location = loc; o.empty_display_size = 0.02
         return o
@@ -72,10 +72,11 @@ class Robot:
             q = k if i < 3 or pulgar is None else pulgar
             f = (0.25 + 1.15 * q, 0.20 + 1.25 * q, 0.15 + 0.85 * q) if i < 3 else (0.10 + 0.55 * q, 0.10 + 0.8 * q, 0.10 + 0.6 * q)
             for o, x in zip((a, b, c), f): o.rotation_euler = (-x, 0, 0)
-    def brazo(s, lado, adelante, abre, codo, gira=0.0, muneca=(0, 0, 0)):
+    def brazo(s, lado, adelante, abre, codo, gira=0.0, muneca=None):
+        muneca = muneca or (0.10, 0, -lado * 1.30)  # en reposo la palma mira al cuerpo
         d = s.br[lado]
         d["hombro"].rotation_mode = "XYZ"; d["hombro"].rotation_euler = (0, 0, 0)
-        d["brazo"].rotation_mode = "XYZ"; d["brazo"].rotation_euler = (-adelante, lado * -abre, lado * gira); d["codo"].rotation_euler = (-codo, 0, 0); d["mano"].rotation_euler = muneca
+        d["brazo"].rotation_mode = "XYZ"; d["brazo"].rotation_euler = (-adelante, lado * -abre, lado * gira); d["codo"].rotation_mode = "XYZ"; d["codo"].rotation_euler = (-codo, 0, 0); d["mano"].rotation_mode = "XYZ"; d["mano"].rotation_euler = muneca
     def alcanza(s, lado, p, polo=(0, 1.0, -0.6), mano=None):
         """Cinemática inversa: lleva la muñeca al punto p (mundo). `mano`: dirección (mundo) hacia donde apuntan los dedos, y opcional la palma."""
         bpy.context.view_layer.update()
@@ -94,6 +95,12 @@ class Robot:
             ap, pal = (mano if isinstance(mano[0], (tuple, list, Vector)) else (mano, None)); K = d["codo"].matrix_world.to_3x3().normalized().inverted()
             z = -(K @ Vector(ap)).normalized(); pv = K @ Vector(pal) if pal is not None else Vector((0, -1, 0)); y = -(pv - z * pv.dot(z)).normalized(); x = y.cross(z)
             d["mano"].rotation_mode = "QUATERNION"; d["mano"].rotation_quaternion = Matrix((x, y, z)).transposed().to_quaternion()
+    def lleva(s, lado, ob, punta, meta, polo=(0, 1.0, -0.6), mano=None, vueltas=3):
+        """Como alcanza, pero lo que llega a `meta` es el punto local `punta` del objeto `ob` (la punta del cautín, una yema)."""
+        meta = Vector(meta); w = meta + Vector((-0.05, 0, 0.12))
+        for _ in range(vueltas):
+            s.alcanza(lado, w, polo, mano); bpy.context.view_layer.update(); w = w + (meta - ob.matrix_world @ Vector(punta))
+        s.alcanza(lado, w, polo, mano)
     def cara(s, giro=0.0, sube=0.0, ladea=0.0):
         s.cabeza.rotation_euler = (sube, ladea, giro); s.cuello.rotation_euler = (sube * 0.25, ladea * 0.25, giro * 0.2)
     def huesos(s):

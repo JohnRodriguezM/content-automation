@@ -64,27 +64,28 @@ def arma(p):
     # lámpara de brazo
     lam = Z.Junta(dict(n=sets.acero_pintado("lamp", (0.03, 0.031, 0.034), 0.35), e=M.emisor("bomb", M.temp(3300), 16.0))); lam.cil((0, 0, 0), 0.062, 0.050, "n", "Z", 44, 0.004); lam.cil((0, 0, -0.027), 0.052, 0.004, "e", "Z", 40, 0.001); la = lam.objeto("lampara", (0.36, 0.06, 0.86), (0.10, 0.38, 0)); sets.cable("brazo_l", [(0.36, 0.06, 0.88), (0.60, 0.20, 0.80), (0.74, 0.26, 0.10)], 0.007, bpy.data.materials["lamp"])
     foco = M.luz("foco", (0.33, 0.04, 0.82), (0.12, -0.05, 0.38), 7.5, (0.09, 0.09), M.temp(3300), dispersion=math.radians(125)); M.luz("frente", (-0.55, -1.2, 1.2), (0, 0, 0.5), 7, (0.7, 0.9), M.temp(4600)); c1 = M.luz("contra1", (0.80, 0.85, 1.05), (0, 0, 0.5), 20, (0.18, 1.3), (0.30, 0.62, 1.0)); c2 = M.luz("contra2", (-0.95, 0.55, 0.9), (0, 0, 0.5), 11, (0.15, 1.2), (0.35, 0.55, 1.0))
-    roja = M.luz("alarma", (0.1, 1.0, 1.7), (0, 0, 0.5), 0.0, (0.5, 0.5), (1.0, 0.03, 0.02)); roja2 = M.luz("alarma2", (-0.8, -0.9, 1.3), (0, 0, 0.5), 0.0, (0.4, 0.4), (1.0, 0.03, 0.02)); chispa = M.luz("chispa", (0, 0, 0), (0, 0, -1), 0.0, (0.004,), (1.0, 0.62, 0.30), "POINT")
+    roja = M.luz("alarma", (0.1, 1.0, 1.7), (0, 0, 0.5), 0.0, (0.5, 0.5), (1.0, 0.03, 0.02)); roja2 = M.luz("alarma2", (0.9, -0.9, 1.3), (0, 0, 0.5), 0.0, (0.4, 0.4), (1.0, 0.03, 0.02)); chispa = M.luz("chispa", (0, 0, 0), (0, 0, -1), 0.0, (0.004,), (1.0, 0.62, 0.30), "POINT")
     if cerca: ruta = [(0, (0.46, -0.78, 0.50), (0.075, -0.05, 0.435), (0.075, -0.13, 0.42), 62), (1, (0.30, -0.70, 0.47), (0.075, -0.05, 0.430), (0.075, -0.13, 0.42), 66)]; f = 2.4
     else: ruta = [(0, (0.62, -1.42, 0.60), (0.005, 0, 0.475), (0.06, -0.10, 0.50), 52), (1, (0.34, -1.22, 0.60), (0.005, 0, 0.495), (0.05, -0.10, 0.52), 52)]; f = 2.2
     cam = base.camara((0, -1.3, 0.6), (0, 0, 0.5), 50, f); mv = T.camara(cam, ruta, DUR, temblor=0.0016)
     ta = DUR * 0.46
     # chispas: puntitos con caída libre
     ch = Z.Junta(dict(e=M.emisor("ch", (1.0, 0.55, 0.20), 60.0, lampara=False))); ch.caja((0, 0, 0), (0.0011,) * 3, "e", 0); mc = ch.malla("chispa"); sp = [(Z.copia("sp", mc), rn.uniform(0, 1), Vector((rn.gauss(0.05, .28), rn.gauss(-.22, .22), rn.uniform(.05, .55))), rn.uniform(.25, .55)) for _ in range(46)]
-    punto = Vector((0.108, -0.136, 0.418)); T.mov += r.huesos() + [N.cab] + [o for o, *_ in sp] + [chispa]; T.props += [(x.data, "energy") for x in (foco, c1, c2, roja, roja2, chispa)]
+    punto = Vector((0.030, -0.096, 0.412)); tubos = [m.node_tree.nodes["Emission"].inputs["Strength"] for m in bpy.data.materials if m.name.startswith("tubo") and "Emission" in m.node_tree.nodes]; tub0 = [x.default_value for x in tubos]; T.props += [(x, "default_value") for x in tubos]; T.mov += r.huesos() + [N.cab] + [o for o, *_ in sp] + [chispa]; T.props += [(x.data, "energy") for x in (foco, c1, c2, roja, roja2, chispa)]
     def anima(t):
         mv(t); al = suave((t - ta) / 0.10) if fin == "alarma" else 0.0; quieto = 1 - suave((t - ta) / 0.35) if fin != "sigue" else 1.0; n = pulso(t, 1.0, 5); w = quieto
         tr = 0.5 + 0.5 * math.sin(t * 2.4); des = Vector((0.010 * math.sin(t * 2.1), 0, 0.010 * math.sin(t * 1.7))) * w; atras = (1 - w) * (0.055 if fin == "alarma" else 0.05)
         r.torso.rotation_euler = (0.16 * w + 0.03, 0, 0.06 * math.sin(t * 0.8) * w); r.torso.location = (0, -0.018 * w, 0.325); r.raiz.location.z = 0.104
         r.cara(-0.02 + n[0] * 0.012 + (0.55 * suave((t - ta - 0.25) / 0.35) if fin == "alarma" else 0.0), 0.20 * w + 0.02 + n[1] * 0.01, 0.06 * w); r.cierra(-1, 0.62, 0.80); r.cierra(1, 0.30 + 0.1 * (1 - w))
-        r.alcanza(-1, punto + des + Vector((-0.060 - atras, -0.055 - atras * 0.5, 0.098 + atras * 0.9)), polo=(-0.5, 0.2, -0.9), mano=((0.42, 0.22, -0.86), (0.80, 0.30, 0.45)))
-        r.alcanza(1, Vector((0.088 - atras * 0.8, 0.075, 0.560 + atras * 0.6)), polo=(0.0, 1.0, 0.3), mano=((0.80, -0.30, -0.50), (0.35, -0.10, -0.92)))
-        ac = w > 0.5 and (math.sin(t * 7.3) + math.sin(t * 11.9 + 1)) > 0.35; chispa.location = punto + Vector((-0.004, -0.010, 0.004)); chispa.data.energy = (1.5 + 0.9 * math.sin(t * 61)) if ac else 0.0
+        r.lleva(-1, so, (0, 0, -0.094), punto + des + Vector((-0.4, -0.35, 0.55)) * atras, polo=(-0.6, 0.1, -0.8), mano=((0.52, 0.10, -0.84), (0.72, 0.30, 0.55)))
+        r.lleva(1, r.br[1]["dedos"][1][2], (0, 0, -0.016), Vector((0.120, 0.005, 0.474)) + Vector((-0.5, 0.2, 0.9)) * atras, polo=(0.0, 1.0, 0.3), mano=((0.62, -0.30, -0.72), (-0.70, 0.10, -0.70)))
+        ac = w > 0.5 and (math.sin(t * 7.3) + math.sin(t * 11.9 + 1)) > 0.35; chispa.location = punto + Vector((-0.004, -0.012, 0.006)); chispa.data.energy = (1.5 + 0.9 * math.sin(t * 61)) if ac else 0.0
         for o, fa, v, vi in sp:
             q = ((t / vi + fa) % 1.0) * vi; viva = (math.sin((t - q) * 7.3) + math.sin((t - q) * 11.9 + 1)) > 0.35 and (t - q) < ta + (99 if fin == "sigue" else 0) and t > q
             o.location = punto + v * q + Vector((0, 0, -4.9 * q * q)) if viva else (0, 0, -5); o.scale = (1.6 - q * 2,) * 3
         base_ = 1 - 0.93 * al; ap = 1.0
-        foco.data.energy = 7.5 * base_; c1.data.energy = 20 * base_; c2.data.energy = 11 * base_; pul = 0.35 + 0.65 * max(0, math.sin((t - ta) * 6.4)); roja.data.energy = 46 * al * pul; roja2.data.energy = 9 * al * pul
+        foco.data.energy = 7.5 * base_; c1.data.energy = 20 * base_; c2.data.energy = 11 * base_; pul = 0.35 + 0.65 * max(0, math.sin((t - ta) * 6.4)); roja.data.energy = 150 * al * pul; roja2.data.energy = 34 * al * pul
+        for x, v in zip(tubos, tub0): x.default_value = v * (1 - 0.985 * al)
         N.cab.rotation_euler = (-0.12 - (0.16 * suave((t - ta - 0.5) / 0.6) if fin == "despierta" else 0), 0.05 * math.sin(t * 0.9), 0.10 * suave((t - ta - 0.7) / 0.7) if fin == "despierta" else 0)
     def vivo(t):
         if fin == "alarma" and t > ta + 0.12: r.visor.pinta("sorpresa", color=(1.0, 0.55, 0.10) if t < ta + 1.3 else (1.0, 0.07, 0.04), abre=1, mira=(0.3, 0.2))

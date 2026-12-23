@@ -10,12 +10,15 @@ from robot_retrato import COL, parpadeo
 DUR = 6.0
 LENTE = dict(resplandor=0.40, umbral=1.0, tam=0.6, dispersion=0.010, niebla=((0.010, 0.013, 0.020), 2.5, 11.0, 0.7))
 TONO = dict(azul=(0.10, 0.36, 1.0), verde=(0.08, 0.85, 0.36), rojo=(1.0, 0.07, 0.04), oro=(1.0, 0.52, 0.10), violeta=(0.40, 0.16, 1.0), blanco=(0.75, 0.85, 1.0))
-def pantalla(nombre, w, h, col, fuerza, loc, rot, padre=None):
+def pantalla(nombre, w, h, col, fuerza, loc, rot, padre=None, radio=0.0):
     """Plano que mira a -Y: ilumina la escena con el tono del contenido y se ve oscuro (encima va lo vivo)."""
     m = bpy.data.materials.new(nombre); m.node_tree.nodes.clear(); n = M.Nodos(m.node_tree); lp = n("ShaderNodeLightPath")
     uv = n("ShaderNodeSeparateXYZ", {"Vector": n("ShaderNodeTexCoord").outputs["UV"]}); d = n.m("SUBTRACT", 1.0, n.m("MULTIPLY", n.m("ABSOLUTE", n.m("SUBTRACT", uv.outputs[1], 0.5)), 0.8))
     e = n("ShaderNodeEmission", {"Color": col, "Strength": n.m("MULTIPLY", d, n.m("ADD", n.m("MULTIPLY", lp.outputs["Is Camera Ray"], fuerza * 0.05 - fuerza), fuerza))}); n("ShaderNodeOutputMaterial", {"Surface": e})
     o = sets.plano(nombre, loc, (w, h), m, (math.radians(90) + rot[0], rot[1], rot[2])); o.parent = padre
+    if radio:  # recorta las esquinas con la misma curva del celular
+        me = bpy.data.meshes.new(nombre); pts = [(sx * (w / 2 - radio) + radio * math.cos(a), sy * (h / 2 - radio) + radio * math.sin(a), 0) for sx, sy, a0 in ((1, 1, 0), (-1, 1, 90), (-1, -1, 180), (1, -1, 270)) for a in [math.radians(a0 + k * 7.5) for k in range(13)]]
+        me.from_pydata(pts, [], [tuple(range(len(pts)))]); uv = me.uv_layers.new(name="UVMap"); [setattr(uv.data[i], "uv", (pts[l.vertex_index][0] / w + 0.5, pts[l.vertex_index][1] / h + 0.5)) for i, l in enumerate(me.loops)]; me.materials.append(m); o.data = me
     return o, [(-w / 2, h / 2, 0), (w / 2, h / 2, 0), (w / 2, -h / 2, 0), (-w / 2, -h / 2, 0)]
 def arma(p):
     T = Toma(); rn = random.Random(9); tipo = p.get("tipo", "monitor"); col = TONO[p.get("tono", "azul")]; r = None
@@ -57,7 +60,7 @@ def arma(p):
         import sdf as S
         V, C, N = S.malla(lambda P: S.cruza(_red(P, W / 2 + 0.006, H / 2 + 0.006, 0.026), abs_(P[:, 1]) - 0.0055, 0.003), (-.09, -.012, -.17), (.09, .012, .17), 0.0012); q = M.malla_obj("cuerpo", V, C, N, None, mt["m"]); q.parent = tel
         V, C, N = S.malla(lambda P: S.cruza(_red(P, W / 2 + 0.0035, H / 2 + 0.0035, 0.0235), abs_(P[:, 1] + 0.0052) - 0.0012, 0.0008), (-.09, -.012, -.17), (.09, .012, .17), 0.0011); q = M.malla_obj("vidrio", V, C, N, None, mt["v"]); q.parent = tel
-        o, pts = pantalla("pantalla", W, H, col, 2.0, (0, -0.0066, 0), (0, 0, 0), tel); T.esquinas = (o, pts)
+        o, pts = pantalla("pantalla", W, H, col, 2.0, (0, -0.0066, 0), (0, 0, 0), tel, 0.0205); T.esquinas = (o, pts)
         M.luz("clave", (-0.75, -1.15, 1.45), (0, 0, 0.58), 14, (0.5, 0.9), M.temp(4000)); M.luz("contra1", (0.75, 0.70, 1.05), (0, 0, 0.55), 24, (0.18, 1.3), (0.30, 0.62, 1.0)); M.luz("contra2", (-0.85, 0.75, 0.9), (0, 0, 0.5), 9, (0.15, 1.2), (1.0, 0.42, 0.20)); T.mov.append(tel)
         ruta = [(0, (0.16, -1.22, 0.60), (0.005, 0, 0.505), (0, -0.30, 0.42), 50), (1, (0.04, -1.10, 0.60), (0.005, 0, 0.500), (0, -0.30, 0.42), 50)]; f = 2.8
     cam = base.camara((0, -1.6, 0.6), (0, 0, 0.6), 45, f); mv = T.camara(cam, ruta, DUR, temblor=0.0014 if tipo != "muro" else 0.004); T.mov += r.huesos()

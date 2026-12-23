@@ -32,7 +32,7 @@ def main():
         for cb in curvas:
             for fc in cb.fcurves:
                 for kp in fc.keyframe_points: kp.interpolation = "LINEAR"
-    if not e.compositing_node_group: post.lente(**getattr(mod, "LENTE", {}))
+    if not e.compositing_node_group: post.lente(**(getattr(T, "lente", None) or getattr(mod, "LENTE", {})))
     os.makedirs(o.salida, exist_ok=True); print(f"armado {time.time() - t0:.0f} s", flush=True)
     if hasattr(T, "esquinas") and T.esquinas: json.dump(T.exporta(ini, fin, o.fps), open(os.path.join(o.salida, f"esquinas-{ini:04d}.json"), "w"))
     if o.formato == "jpg": e.render.image_settings.file_format = "JPEG"; e.render.image_settings.quality = 95

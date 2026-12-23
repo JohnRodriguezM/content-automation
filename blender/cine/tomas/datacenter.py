@@ -63,7 +63,7 @@ def piso_tecnico():
     return m
 
 def arma(p):
-    T = Toma(); rn = random.Random(2); al = bool(p.get("alerta")); ap = bool(p.get("apaga")); R, reloj, corte = racks(al); PAS = 0.66; NR = 17
+    T = Toma(); rn = random.Random(2); al = bool(p.get("alerta")); T.lente = dict(LENTE, niebla=((0.075, 0.012, 0.010), 2.0, 17.0, 0.85)) if al else None; ap = bool(p.get("apaga")); R, reloj, corte = racks(al); PAS = 0.66; NR = 17
     sets.plano("piso", (0, 5, 0), (9, 18), piso_tecnico())
     for i in range(NR):
         for s in (-1, 1): Z.copia("rack", R[rn.randrange(4)], (s * PAS, -1.6 + i * AN, 0), (0, 0, 0 if s < 0 else math.pi))
