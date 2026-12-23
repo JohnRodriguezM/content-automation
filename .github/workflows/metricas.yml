@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "hits | semana | textos (semana + la descripción publicada de cada video)"
+        description: "hits | semana | textos (semana + la descripción publicada de cada video) | retencion (en qué segundo se va la gente, TikTok)"
         required: false
         default: hits
       umbral:
@@ -52,4 +52,4 @@ jobs:
       - name: Instalar rclone (para saber qué video del archivo salió en IG y FB)
         run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
       - name: Métricas
-        run: node pipeline/metricas.mjs
+        run: node pipeline/${{ inputs.modo == 'retencion' && 'retencion' || 'metricas' }}.mjs
