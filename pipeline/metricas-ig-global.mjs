@@ -82,6 +82,14 @@ if (vs.length) L.push(`  vistas por publicación: mediana ${n(vs[Math.floor(vs.l
 const mes = {}; for (const f of filas) { const k = f.fecha.slice(0, 7); (mes[k] ??= { pub: 0, views: 0, likes: 0, follows: 0 }); mes[k].pub++; mes[k].views += f.views || 0; mes[k].likes += f.likes || 0; mes[k].follows += f.follows || 0; }
 L.push("\nPor mes (publicaciones · vistas · likes · seguidores ganados)");
 for (const k of Object.keys(mes).sort()) L.push(`  ${k}: ${mes[k].pub} · ${n(mes[k].views)} · ${n(mes[k].likes)} · ${n(mes[k].follows)}`);
+// Por día de Bogotá y por hora de publicación: publicaciones, mediana y suma de vistas
+const bog = (t) => new Date(new Date(t).getTime() - 5 * 3600e3).toISOString();
+const med = (a) => { const o = [...a].sort((x, y) => x - y), k = o.length >> 1; return o.length % 2 ? o[k] : (o[k - 1] + o[k]) / 2; };
+for (const [nombre, clave] of [["día", (f) => `${bog(f.fecha).slice(0, 10)} ${f.tipo}`], ["hora desde el 15-dic 13:00", (f) => (bog(f.fecha) >= "2026-12-15T13:00" ? `${bog(f.fecha).slice(11, 13)}h ${f.tipo}` : null)]]) {
+  const g = {}; for (const f of filas) { const k = clave(f); if (k) (g[k] ??= []).push(f); }
+  L.push(`\nPor ${nombre} (publicaciones · suma vistas · mediana vistas · guardados · compartidos · s vistos medios · horas)`);
+  for (const k of Object.keys(g).sort()) { const x = g[k]; L.push(`  ${k}: ${x.length} · ${x.reduce((a, f) => a + (f.views || 0), 0)} · ${med(x.map((f) => f.views || 0))} · ${x.reduce((a, f) => a + (f.saved || 0), 0)} · ${x.reduce((a, f) => a + (f.shares || 0), 0)} · ${(x.reduce((a, f) => a + (f.ig_reels_avg_watch_time || 0), 0) / x.length / 1000).toFixed(1)} · ${x.map((f) => bog(f.fecha).slice(11, 16)).sort().join(" ")}`); }
+}
 L.push("\nTop 15 por vistas");
 for (const f of [...filas].sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 15)) L.push(`  ${f.fecha.slice(0, 10)} ${f.tipo} vistas ${n(f.views)} alcance ${n(f.reach)} likes ${n(f.likes)} comp ${n(f.shares)} guard ${n(f.saved)} seg ${n(f.follows)} ${f.enlace}`);
 await mkdir("salida", { recursive: true });
