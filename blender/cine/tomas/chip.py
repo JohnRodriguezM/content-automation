@@ -118,10 +118,11 @@ def arma(p):
     bpy.context.scene.world.node_tree.nodes["Background"].inputs[0].default_value = (0.0015, 0.002, 0.003, 1)
     # luces: una caja grande que barre la tapa, contraluz frío rasante y un toque cálido
     lz = M.luz("barrido", (-6, 9, 8), (0, 0, 0), 520, (7, 2.2), (1.0, 0.97, 0.93)); fr = M.luz("frio", (9, 7, 2.2), (0, 0, 0), 300, (1.2, 6), (0.35, 0.62, 1.0)); ca = M.luz("calido", (-9, 2, 2.0), (0, 0, 0), 170, (1.0, 5), (1.0, 0.50, 0.22)); M.luz("alto", (0, -5, 11), (0, 0, 0), 60, (6, 6), (0.7, 0.82, 1.0))
+    ade = float(p.get("adelanto", 0.0))  # 0.35 = la luz ya va por la mitad cuando arranca (tomas cortas)
     cam = base.camara((3.6, -9.5, 3.0), (0, 0, 0.3), 60, 0.13)
-    mv = T.camara(cam, [(0, (8.2, -13.0, 3.0), (1.3, -1.4, -0.2), (2.6, -4.6, 0.05), 66), (0.5, (4.4, -14.8, 6.6), (0.3, -0.5, 0.0), (0.2, -1.4, 0.39), 60), (1, (1.0, -14.2, 11.2), (0, -0.25, 0.0), (0, 0.0, 0.39), 55)], DUR, temblor=0.014)
+    mv = T.camara(cam, [(0, (8.2, -13.0, 3.0), (1.3, -1.4, -0.2), (2.6, -4.6, 0.05), 66), (0.5, (4.4, -14.8, 6.6), (0.3, -0.5, 0.0), (0.2, -1.4, 0.39), 60), (1, (1.0, -14.2, 11.2), (0, -0.25, 0.0), (0, 0.0, 0.39), 55)], DUR, curva=lambda k: ade * 0.55 + (1 - ade * 0.55) * suave(k), temblor=0.014)
     T.mov.append(lz); T.props += [(reloj, "default_value")]
     def anima(t):
-        mv(t); reloj.default_value = t; k = suave(t / DUR); lz.location = (mix(-15, 3.4, k), 8.5, mix(6.0, 8.8, k)); M.mirar(lz, (0, 0, 0))
+        mv(t); reloj.default_value = t; k = suave(ade + (1 - ade) * t / DUR); lz.location = (mix(-15, 3.4, k), 8.5, mix(6.0, 8.8, k)); M.mirar(lz, (0, 0, 0))
     T.anima = anima
     return T

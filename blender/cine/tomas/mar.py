@@ -6,7 +6,7 @@ import bpy, math, random, numpy as np
 from mathutils import Vector, noise
 import mat as M, base, sets, piezas as Z
 from toma import Toma, suave, mix, pulso, lim
-DUR = 4.0; VEL = 5.2; CADA = 1.35  # el pulso avanza a VEL m/s y sale uno cada CADA segundos
+DUR = 4.0; VEL = 3.7; CADA = 1.5  # el pulso avanza a VEL m/s y sale uno cada CADA segundos
 LENTE = dict(resplandor=0.60, umbral=0.75, tam=0.62, dispersion=0.016, niebla=((0.006, 0.052, 0.082), 0.35, 6.6, 0.96))
 def fondo(x, y):
     """Altura de la arena: dunas suaves y las ondas que deja la corriente."""
@@ -34,7 +34,7 @@ def cable_mar(color):
     n.pon(b, "Base Color", n.mezcla(n.m("MULTIPLY", mu, 0.75), n.mezcla(fr, (0.012, 0.012, 0.013), (0.42, 0.26, 0.015)), (0.10, 0.095, 0.070))); n.pon(b, "Roughness", n.m("ADD", 0.42, n.m("MULTIPLY", mu, 0.4))); n.pon(b, "Coat Weight", 0.25)
     # cuánto hace que pasó el pulso por este punto: cabeza corta y cola larga
     x = n.m("SUBTRACT", n.m("MULTIPLY", t.outputs[0], VEL), n.m("ADD", y, 2.2)); x = n.m("FLOORED_MODULO", x, VEL * CADA); p_ = n.m("MULTIPLY", n.m("EXPONENT", n.m("MULTIPLY", x, -2.3)), n.rango(x, 0.0, 0.05)); hu = n.m("ADD", 0.25, n.m("MULTIPLY", at("hueco"), 0.75))
-    n.pon(b, "Emission Color", color); n.pon(b, "Emission Strength", n.m("MULTIPLY", n.m("MULTIPLY", p_, hu), 62.0))
+    n.pon(b, "Emission Color", color); n.pon(b, "Emission Strength", n.m("MULTIPLY", n.m("MULTIPLY", p_, hu), 42.0))
     k = np.repeat(np.arange(len(ys)), NA); A = np.tile(an, len(ys)); fase = (A * hi / 2 + S[k] * 40) / np.pi; M.malla_obj("cable", V, q, None, dict(s=S[k], y=C[k, 1], franja=((np.floor(fase) % hi) < 3).astype(np.float32), hueco=(1 - np.clip(f.reshape(-1), 0, 1)) ** 1.2), M.sin_muestreo(m)); return t.outputs[0]
 def roca(nombre, r, seed, mat):
     import bmesh
