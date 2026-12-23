@@ -7,7 +7,7 @@
     "musica": "tension"
   },
   "portada": {
-    "texto": "[[Jumbo]] o [[Alkosto]]: uno perdió $138.000 millones",
+    "texto": "[[Jumbo]] o [[Alkosto]]\nuno perdió\n$138.000 millones",
     "serie": "Guerra de marcas"
   },
   "tema": "Jumbo contra Alkosto en 2025 (Supersociedades): Colombiana de Comercio (Alkosto, Ktronix) facturó $14,58 billones y ganó $403.753 millones; Cencosud Colombia (Jumbo, Metro, Easy) facturó $4,43 billones y perdió $138.038 millones; Cencosud vende US$17.445 millones en seis países, compró Carrefour Colombia en 2012 por US$2.600 millones y firmó en junio de 2026 la compra de Makro",
@@ -28,18 +28,48 @@
       "cine": {
         "tomas": [
           {
-            "id": "duelo-jumbo-alkosto"
+            "id": "duelo-jumbo-alkosto",
+            "sonidos": [
+              {
+                "n": "cine-carrito",
+                "v": 0.95,
+                "en": 0
+              },
+              {
+                "n": "cine-metal",
+                "v": 0.7,
+                "en": 1.72
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 1.72
+              }
+            ]
           },
           {
             "id": "monedas-caen",
-            "al": "perdió"
+            "al": "perdió",
+            "sonidos": [
+              {
+                "n": "cine-monedas",
+                "v": 0.85,
+                "en": 0.42
+              }
+            ]
           },
           {
             "id": "duelo-jumbo-alkosto",
             "al": "cuál",
-            "desde": 2.2
+            "desde": 2.6
           }
-        ]
+        ],
+        "dato": {
+          "valor": "−$138.000 M",
+          "etiqueta": "perdió uno de los dos en 2025",
+          "al": "138.000",
+          "hasta": "cuál"
+        }
       }
     },
     {
@@ -52,7 +82,14 @@
       "cine": {
         "tomas": [
           {
-            "id": "monedas-triple"
+            "id": "monedas-triple",
+            "sonidos": [
+              {
+                "n": "cine-monedas",
+                "v": 0.75,
+                "en": 0.3
+              }
+            ]
           }
         ],
         "fuente": "Supersociedades, ingresos de 2025"
@@ -68,7 +105,19 @@
       "cine": {
         "tomas": [
           {
-            "id": "tierra-seis-paises"
+            "id": "tierra-seis-paises",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.55,
+                "en": 0
+              },
+              {
+                "n": "cine-datos",
+                "v": 0.35,
+                "en": 1.0
+              }
+            ]
           }
         ],
         "dato": {
@@ -91,9 +140,26 @@
       "cine": {
         "tomas": [
           {
-            "id": "contrato-carrefour"
+            "id": "tierra-seis-paises"
+          },
+          {
+            "id": "contrato-carrefour",
+            "al": "en",
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.35,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.6,
+                "en": 0.72
+              }
+            ]
           }
-        ]
+        ],
+        "fuente": "Recreación · precio: Cooperativa y Semana, 2012"
       }
     },
     {
@@ -108,7 +174,19 @@
         "tomas": [
           {
             "id": "persiana-1938",
-            "entra": "negro"
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-persiana",
+                "v": 0.95,
+                "en": 0.45
+              },
+              {
+                "n": "cine-neon",
+                "v": 0.75,
+                "en": 2.2
+              }
+            ]
           }
         ],
         "fuente": "El Colombiano"
@@ -133,20 +211,42 @@
             "id": "valla",
             "vivo": {
               "tipo": "foto",
-              "n": 1
-            }
+              "n": 1,
+              "x": 0.79,
+              "y": 0.42,
+              "zoom": 1.9
+            },
+            "sonidos": [
+              {
+                "n": "impacto",
+                "v": 0.5,
+                "en": 1.28
+              },
+              {
+                "n": "cine-neon",
+                "v": 0.5,
+                "en": 1.28
+              }
+            ]
           },
           {
             "id": "tablero-alkosto",
-            "al": "14,5"
+            "al": "14,5",
+            "sonidos": [
+              {
+                "n": "cine-paletas",
+                "v": 0.95,
+                "en": 0.1
+              },
+              {
+                "n": "cine-paletas",
+                "v": 0.95,
+                "en": 2.3
+              }
+            ]
           }
         ],
-        "dato": {
-          "valor": "+$403.753 M",
-          "etiqueta": "de ganancia en 2025",
-          "al": "403.000"
-        },
-        "fuente": "Supersociedades · Alkosto y Ktronix"
+        "fuente": "Supersociedades, 2025 · Alkosto y Ktronix"
       }
     },
     {
@@ -168,8 +268,28 @@
             "id": "valla-parpadea",
             "vivo": {
               "tipo": "foto",
-              "n": 1
-            }
+              "n": 1,
+              "x": 0.565,
+              "y": 0.3,
+              "zoom": 2.0
+            },
+            "sonidos": [
+              {
+                "n": "cine-neon",
+                "v": 0.85,
+                "en": 0
+              },
+              {
+                "n": "cine-neon",
+                "v": 0.85,
+                "en": 1.35
+              },
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": 2.1
+              }
+            ]
           }
         ],
         "dato": {
@@ -190,10 +310,22 @@
       "cine": {
         "tomas": [
           {
-            "id": "contrato-makro"
+            "id": "contrato-makro",
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.35,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.6,
+                "en": 2.17
+              }
+            ]
           }
         ],
-        "fuente": "Falta el permiso de la SIC"
+        "fuente": "Recreación · falta el permiso de la SIC"
       }
     },
     {
@@ -207,7 +339,14 @@
         "tomas": [
           {
             "id": "duelo-jumbo-alkosto",
-            "desde": 0.4
+            "desde": 2.3,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.2,
+                "en": 0
+              }
+            ]
           }
         ]
       }

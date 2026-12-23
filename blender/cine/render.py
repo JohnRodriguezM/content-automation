@@ -14,7 +14,7 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("--toma", required=True); a.add_argument("--salida", required=True); a.add_argument("--ini", type=int, default=1); a.add_argument("--fin", type=int, default=0)
     a.add_argument("--foto", type=int, default=0); a.add_argument("--ancho", type=int, default=1080); a.add_argument("--alto", type=int, default=1920); a.add_argument("--muestras", type=int, default=64)
-    a.add_argument("--umbral", type=float, default=0.04); a.add_argument("--p", default="{}"); a.add_argument("--fps", type=int, default=24); a.add_argument("--dur", type=float, default=0); a.add_argument("--formato", default="png")
+    a.add_argument("--umbral", type=float, default=0.04); a.add_argument("--p", default="{}"); a.add_argument("--fps", type=int, default=24); a.add_argument("--dur", type=float, default=0); a.add_argument("--formato", default="png"); a.add_argument("--paso", type=int, default=1)
     o = a.parse_args(); t0 = time.time()
     mod = importlib.import_module(o.toma); p = json.loads(o.p); foto = o.foto > 0; mod.DUR = o.dur or mod.DUR  # la toma dura lo que dura su frase
     e = base.escena(o.ancho, o.alto, o.muestras, o.umbral, o.fps, desenfoque=True)
@@ -36,7 +36,7 @@ def main():
     os.makedirs(o.salida, exist_ok=True); print(f"armado {time.time() - t0:.0f} s", flush=True)
     if T.esquinas or T.puntos: json.dump(T.exporta(ini, fin, o.fps), open(os.path.join(o.salida, f"esquinas-{ini:04d}.json"), "w"))
     if o.formato == "jpg": e.render.image_settings.file_format = "JPEG"; e.render.image_settings.quality = 95
-    for f in range(ini, fin + 1):
+    for f in range(ini, fin + 1, o.paso):
         t1 = time.time(); e.frame_set(f)
         if T.vivo: T.vivo((f - 1) / o.fps)
         e.render.filepath = os.path.abspath(os.path.join(o.salida, f"{f:04d}.{o.formato}"))

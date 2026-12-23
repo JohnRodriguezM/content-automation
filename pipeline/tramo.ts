@@ -13,7 +13,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { execFileSync, spawnSync } from "node:child_process";
 import { bundle } from "@remotion/bundler";
-import { combineChunks, renderMedia, selectComposition } from "@remotion/renderer";
+import { combineChunks, renderMedia, renderStill, selectComposition } from "@remotion/renderer";
 
 const RAIZ = path.resolve(__dirname, "..");
 const OUT = path.join(RAIZ, "out");
@@ -45,7 +45,7 @@ async function video(p: Props, i: number, n: number) {
   console.log(`tramo ${i + 1}/${n}: cuadros ${a}-${b} de ${total} (${((b - a + 1) / composition.fps).toFixed(1)} s)`);
   const inicio = Date.now();
   await renderMedia({
-    composition, serveUrl, codec: "h264-ts", crf: p.comp === "Documental" || p.comp === "Tablero" ? 24 : p.comp === "IA" ? 21 : 20,
+    composition, serveUrl, codec: "h264-ts", crf: p.comp === "Documental" || p.comp === "Tablero" ? 24 : p.comp === "IA" ? 21 : p.comp === "Cine" ? 17 : 20,
     frameRange: [a, b], outputLocation: path.join(TRAMOS, `${nombre(i)}.ts`),
     separateAudioTo: path.join(TRAMOS, `${nombre(i)}.aac`), forSeamlessAacConcatenation: true, compositionStart: 0,
     audioCodec: "aac", audioBitrate: "192k",
@@ -54,6 +54,14 @@ async function video(p: Props, i: number, n: number) {
   });
   process.stdout.write("\n");
   console.log(`✓ tramo ${nombre(i)} en ${((Date.now() - inicio) / 60000).toFixed(1)} min`);
+}
+
+/** Cuadros sueltos en JPG para revisar (muestras de cine): segundos separados por coma → out/cuadros/<segundo>.jpg */
+async function cuadros(p: Props, segundos: string) {
+  const { serveUrl, browserExecutable, chromiumOptions, composition } = await composicion(p);
+  for (const s of segundos.split(",").map(Number)) {
+    await renderStill({ composition, serveUrl, frame: Math.min(composition.durationInFrames - 1, Math.round(s * composition.fps)), output: path.join(OUT, "cuadros", `${s.toFixed(2).padStart(6, "0")}.jpg`), inputProps: p.props, imageFormat: "jpeg", jpegQuality: 92, browserExecutable, chromiumOptions });
+  }
 }
 
 async function unir(p: Props, n: number) {
@@ -92,6 +100,7 @@ async function main() {
   const p: Props = JSON.parse(await readFile(path.resolve(archivo), "utf8"));
   if (paso === "video") await video(p, Number(a), Number(b));
   else if (paso === "unir") await unir(p, Number(a));
+  else if (paso === "cuadros") await cuadros(p, a);
   else throw new Error(`paso desconocido: ${paso}`);
 }
 

@@ -11,6 +11,7 @@ import { conApertura } from "./Apertura";
 import { ImpactoVideo } from "./Impacto";
 import { COLA_IMPACTO } from "./plantillas";
 import { IAVideo } from "./IA2";
+import { CineVideo, COLA_CINE, FPS_CINE } from "./Cine";
 import { Portada } from "./Portada";
 import { Carrusel, type CarruselProps } from "./Carrusel";
 import { Demo, DURACION_DEMO, FPS_DEMO, type DemoProps } from "./Demo";
@@ -63,6 +64,14 @@ const Root: React.FC = () => {
         calculateMetadata={({ props }: { props: VideoProps }) => ({
           durationInFrames: Math.round((props.apertura?.duracion ?? 0) * FPS) + Math.ceil((props.timing.duracion + COLA_IMPACTO) * FPS) + Math.round((props.cierre?.duracion ?? 0) * FPS),
         })}
+      />
+      {/* Cine (23-dic): escenas realistas de blender/cine a 24 cuadros por segundo; termina seco en la última frase */}
+      <Composition
+        id="Cine"
+        component={CineVideo}
+        {...comun}
+        fps={FPS_CINE}
+        calculateMetadata={({ props }: { props: VideoProps }) => ({ durationInFrames: Math.ceil((props.timing.duracion + COLA_CINE) * FPS_CINE) })}
       />
       {/* Editorial: fondo blanco y diseño de revista, para clientes (plantilla "editorial" en el guion) */}
       <Composition id="Editorial" component={EditorialVideo} {...comun} />

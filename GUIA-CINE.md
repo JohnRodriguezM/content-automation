@@ -1,0 +1,103 @@
+# Guía de cine: la historia y las tomas
+
+John, 23-dic: "que todo se sienta muy real y que el storytelling vaya relacionado con animaciones realistas, cinematográficas, y todo
+bien estructurado en contar una historia que sea atrapante, y se queden ahí escuchando hasta el final, tanto en los videos de IA como en
+los videos de marcas".
+
+**Estado: en muestras.** Nada de esto entra al calendario hasta que John apruebe las dos muestras (`muestras/`). Mientras tanto, los
+guiones diarios siguen con GUIA-GUIONES.md y GUIA-IA.md.
+
+## En qué segundo se va la gente (TikTok, 234 videos con curva, 9-nov a 23-dic)
+
+| Tramo | Pierde por segundo (de los que quedan) | Qué hay ahí hoy |
+|---|---|---|
+| Escena 1 (0-5 s) | 15,3 % | el gancho |
+| Escena 2 (5-9 s) | 6,1 % | el contexto: "Según…", "Nació en…" |
+| Escenas 3 a 7 | 1,9-2,9 % | las pistas |
+| La última | 5,0 % | la pregunta y el "sígueme" |
+
+- De cada 100 que se van, 53 lo hacen antes del segundo 3 y 79 antes del 12. **La historia se gana en 12 segundos.**
+- Los que más retienen a los 12 s (45-50 %): *algo que la gente usa + algo que no cuadra + una pregunta corta*. "La Coca-Cola que tomas en
+  Colombia no la hace Coca-Cola. ¿Sabes quién?", "Avianca es colombiana. Pero su dueño está registrado en otro país. ¿Cuál?".
+- Los que menos (9-13 %): el dato cerrado, que no deja nada por saber. "El logo de Nike costó 35 dólares."
+- En la mitad del video, las frases que empiezan con "Pero" o "Y" (un giro) son las que menos gente pierden.
+
+## La historia, segundo a segundo
+
+1. **0-3 s · El choque.** La escena más fuerte del video, ya en movimiento, y una frase que no cuadra con lo que la gente cree.
+2. **3-5 s · La pregunta.** Corta, y se contesta solo al final.
+3. **5-12 s · Nada de contexto.** La primera pista o el primer paso del viaje, con otra escena fuerte. Aquí van las dos mejores tomas.
+4. **12-24 s · Pero… por eso… pero…** Cada frase existe por la anterior. Prueba: si dos frases se pueden cambiar de orden, no es historia,
+   es lista. Un "pero" cada 8-10 segundos.
+5. **24-30 s (al 65-75 %) · La respuesta**, con su escena propia y la palabra exacta golpeando con la imagen.
+6. **30-36 s · Lo que no esperaban.** Un último hecho después de la respuesta ("¿Y se va? No…"): es la razón para quedarse.
+7. **Cierre de 3 a 9 palabras.** Una pregunta que se contesta con algo propio. Sin "sígueme", sin tarjeta: corta seco y empalma con el
+   comienzo.
+
+**Un hilo que se ve.** Algo atraviesa el video de principio a fin: en el de IA, la pregunta es dorada y la seguimos del celular al cable,
+al edificio, al chip y a la red; en el de marcas, los dos carritos que se estrellan abren y cierran.
+
+**Cada video tiene alguien.** Una familia contra un gigante, una pregunta que viaja, un robot que no sabe. Si no hay a quién seguir, falta
+la historia.
+
+## La imagen cuenta, no decora
+
+- La toma muestra **lo que dice la frase**, no el tema: "perdió" es una torre de monedas que se cae; "vende desde 1938" es un local que
+  abre; "acaba de comprar" es un sello que cae.
+- **Lo que pasa en la imagen pasa en la palabra.** El sello cae en "firmó", las lámparas prenden en "Alkosto".
+- 2 a 5 segundos por toma. Si dura más, adentro tiene que pasar algo nuevo.
+- Un "Pero" o un giro grande entra desde negro (`"entra": "negro"`); un viaje sigue de largo (`"entra": "empuje"`); lo demás, corte seco.
+- **Logos, productos y tiendas: siempre foto real** (en la valla o impresa). En 3D no se recrean marcas, personajes ni billetes de verdad;
+  un nombre en letra neutra sí.
+- Los documentos y escenas que representan un hecho real llevan "Recreación" en `fuente`.
+
+## Las tomas (blender/cine/tomas; se ven en Drive JOHN/_cine)
+
+| Toma | Para decir | Cambia con `p` |
+|---|---|---|
+| duelo (`vista: "lado"`) | dos marcas que chocan | choque, colores |
+| monedas | cuánto vende cada uno; una pérdida que se derrumba | valores, cae, armada, tc, lento |
+| balanza | quién pesa más | gana, pesos |
+| tablero | un año o una cifra que gira hasta quedar (y puede cambiar a otra) | lineas, lineas2, t2, color |
+| letras | un nombre: la respuesta | lineas, metal, tono |
+| contrato | compró, vendió, firmó, le negaron | sello, titulo, lineas, tc |
+| persiana | abrió, cerró, desde qué año | accion, letrero, neon |
+| fabrica | lo produce, cuánto se fabrica | color, tapa, producto |
+| gondola | el supermercado, el precio (etiqueta en blanco para el precio real) | modo, carrito |
+| valla | la foto real de la marca; las lámparas prenden en la palabra | prende, falla |
+| tierra | de qué país es, a cuántos llega | centro, pares, sale |
+| robot_retrato | la IA: mira, duda, sonríe | color, ojos, gesto |
+| pantallas (telefono, monitor, muro) | un chat, código, la IA escogiendo palabras | tipo, tono, robot |
+| mar, cables | internet, por dónde viaja | — |
+| datacenter | el edificio, el cómputo; un apagón; una alarma | pulso, apaga, alerta |
+| chip | el procesador (con nombre grabado o destapado) | texto, die, color |
+| neuronal | por dentro del modelo; aprende | camara, color, aprende |
+| entrena, ensamble, agentes, caja, versus | entrenar, una IA que hace otra, miles de agentes, encerrarla, dos modelos | ver cada archivo |
+
+## Cómo se escribe
+
+`"plantilla": "cine"`, `"cine": {"musica": "cine" | "tension" | …}`, `portada.texto` con `\n` entre líneas (cada una llena el ancho) y en cada
+escena `"imagenes": []` (o la foto real) y su `cine`:
+
+```json
+{"narracion": "Y la familia ganó: Alkosto vendió 14,5 billones…",
+ "destacar": ["alkosto"],
+ "cine": {"tomas": [
+    {"id": "valla", "vivo": {"tipo": "foto", "n": 1, "x": 0.79, "y": 0.42, "zoom": 1.9}, "sonidos": [{"n": "impacto", "v": 0.5, "en": 1.28}]},
+    {"id": "tablero-alkosto", "al": "14,5"}],
+  "fuente": "Supersociedades, 2025"}}
+```
+
+- `al` = la palabra en la que entra la toma ("sigue#2" = la segunda vez que se dice). La misma toma en dos frases seguidas continúa.
+- `vivo` = lo que se pega con la perspectiva exacta: `chat`, `palabras`, `lineas`, `foto`, `precio`.
+- `dato` = cifra grande arriba, cuando se dice; en rojo si empieza con "−".
+- `id` = nombre en `blender/cine/plan.json` (toma, `dur`, `p`). Una toma con texto propio (cifra, año, nombre) se agrega ahí y se renderiza.
+
+## Cómo se produce
+
+1. `cine-muestra.yml` con `paso=voz`: la voz y el segundo exacto de cada palabra. Con eso se fija `dur` de cada toma (lo que dura en pantalla
+   + 0,1 s) y los tiempos de adentro (`tc`, `prende`, `t2`).
+2. `cine.yml` con `modo=video`: renderiza las tomas repartidas en trabajos (24 cuadros por segundo, 720 px, 28 muestras). Un segundo de video
+   son 24 cuadros de 15 a 60 s de máquina cada uno; con 17 trabajos a la vez, 40 s de tomas nuevas tardan entre 25 y 50 minutos. Las tomas
+   quedan en Drive y se reutilizan gratis.
+3. `cine-muestra.yml` con `paso=video`: arma todo. Para revisar antes: `scripts/cine-prueba.ts` (cuadros sueltos o video chiquito).

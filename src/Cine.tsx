@@ -1,0 +1,367 @@
+/**
+ * Plantilla "cine" (John, 23-dic): escenas realistas hechas en Blender (blender/cine) a pantalla completa, a 24 cuadros por
+ * segundo. La historia manda: cada toma entra con la palabra que la nombra y lo que cambia en pantalla es lo que se está contando.
+ *
+ * Lo vivo se pega sobre la escena con la perspectiva exacta (esquinas exportadas por Blender en public/cine/<id>.json):
+ *   chat en el celular · la IA escogiendo palabras en el muro · la foto REAL de la marca en una valla (los logos nunca se recrean)
+ *
+ * De dónde sale el orden (234 videos con curva de retención, 23-dic): la mitad se va en los primeros 3 s y otra cuarta parte antes
+ * del 12, así que el cuadro 0 ya es la escena más fuerte con el título encima; el cierre pierde 5 % por segundo, así que no hay
+ * tarjeta final ni "sígueme": termina en la pregunta y empalma con el comienzo.
+ */
+import "@fontsource/anton/400.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/inter/700.css";
+import "@fontsource/inter/800.css";
+import "@fontsource/ibm-plex-mono/500.css";
+import "@fontsource/ibm-plex-mono/600.css";
+import React from "react";
+import { AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { volumenMusica } from "./Efectos";
+import { GANANCIA } from "./plantillas";
+import type { Guion, Palabra, Timing, TomaCine, VideoProps, Vivo } from "./schema";
+
+const W = 1080, H = 1920;
+export const FPS_CINE = 24;
+export const COLA_CINE = 0.55; // segundos después de la última palabra: termina seco y empalma con el comienzo
+const ANTES = 0.08; // la imagen cambia un pelo antes que la palabra
+const ORO = "#FFC247", ROJO = "#FF5B47";
+const GRANDE = "Anton, Oswald, sans-serif", TEXTO = "Inter, sans-serif", MONO = "'IBM Plex Mono', monospace";
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+const lim = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const sale = (p: number) => Easing.out(Easing.cubic)(lim(p));
+const suave = (p: number) => Easing.inOut(Easing.cubic)(lim(p));
+const llave = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+
+/* ───────────────────────────── Línea de tiempo ───────────────────────────── */
+
+type Punto = [number, number];
+type Cuadro = { e?: Punto[]; p?: [number, number, number][] };
+type Datos = { dur: Record<string, number>; pts: Record<string, Record<string, Cuadro>> };
+type Seg = { toma: TomaCine; esc: number; from: number; dur: number };
+
+/** Segundo en que se dice `al` dentro de unas palabras ("sigue#2" = la segunda vez). */
+const cuando = (ws: Palabra[], al: string) => {
+  const [w, n] = al.split("#");
+  return ws.filter((p) => llave(p.texto) === llave(w))[Number(n ?? 1) - 1]?.inicio ?? null;
+};
+const palabrasDe = (t: Timing, i: number) => t.palabras.filter((p) => p.inicio >= t.escenas[i].inicio - 0.01 && p.inicio < t.escenas[i].fin - 0.001);
+
+export const segmentos = (g: Guion, timing: Timing, fps: number, total: number): Seg[] => {
+  const out: Seg[] = [];
+  g.escenas.forEach((e, i) => {
+    const ws = palabrasDe(timing, i);
+    (e.cine?.tomas ?? []).forEach((t, k) => {
+      const dicho = t.al ? cuando(ws, t.al) : null;
+      if (t.al && dicho === null) console.warn(`cine: escena ${i + 1}, no encuentro la palabra "${t.al}"`);
+      const t0 = !out.length ? 0 : (dicho ?? ws[0]?.inicio ?? timing.escenas[i].inicio) - ANTES;
+      const u = out[out.length - 1];
+      if (u && u.toma.id === t.id && t.desde === undefined && !t.entra) return; // la misma toma sigue de una frase a la otra
+      out.push({ toma: t, esc: i, from: Math.max(0, Math.round(t0 * fps)), dur: 0 });
+      if (k > 0 && dicho === null && out.length > 1) out[out.length - 1].from = Math.max(out[out.length - 2].from + 12, out[out.length - 1].from);
+    });
+  });
+  out.forEach((s, k) => { s.dur = (out[k + 1]?.from ?? total) - s.from; });
+  return out.filter((s) => s.dur > 0);
+};
+
+const useDatos = (ids: string[]) => {
+  const [d, pon] = React.useState<Datos | null>(null);
+  const [h] = React.useState(() => delayRender("tomas de cine"));
+  React.useEffect(() => {
+    const trae = async (f: string) => { try { const r = await fetch(staticFile(f)); return r.ok ? await r.json() : null; } catch { return null; } };
+    (async () => {
+      const dur = (await trae("cine/indice.json")) ?? {};
+      const pts: Datos["pts"] = {};
+      await Promise.all([...new Set(ids)].map(async (id) => { const j = await trae(`cine/${id}.json`); if (j) pts[id] = j; }));
+      pon({ dur, pts });
+      continueRender(h);
+    })();
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  return d;
+};
+
+/* ───────────────────────────── Pegar contenido en perspectiva ───────────────────────────── */
+
+/** matrix3d que lleva un rectángulo w×h a cuatro puntos (arriba-izq., arriba-der., abajo-der., abajo-izq.) en píxeles. */
+const matriz = (w: number, h: number, [[x0, y0], [x1, y1], [x2, y2], [x3, y3]]: Punto[]) => {
+  const dx1 = x1 - x2, dx2 = x3 - x2, dx3 = x0 - x1 + x2 - x3, dy1 = y1 - y2, dy2 = y3 - y2, dy3 = y0 - y1 + y2 - y3;
+  const det = dx1 * dy2 - dx2 * dy1 || 1e-9;
+  const g = (dx3 * dy2 - dx2 * dy3) / det, k = (dx1 * dy3 - dx3 * dy1) / det;
+  const m = [(x1 - x0 + g * x1) / w, (y1 - y0 + g * y1) / w, 0, g / w, (x3 - x0 + k * x3) / h, (y3 - y0 + k * y3) / h, 0, k / h, 0, 0, 1, 0, x0, y0, 0, 1];
+  return `matrix3d(${m.map((x) => x.toFixed(10)).join(",")})`;
+};
+/** Cuadro exportado por Blender en el segundo `t` de la toma, interpolado (la toma puede ir más lenta). */
+const enCuadro = (pts: Record<string, Cuadro> | undefined, t: number): Cuadro | null => {
+  if (!pts) return null;
+  const n = Object.keys(pts).length, q = lim(t * FPS_CINE + 1, 1, n), a = Math.floor(q), b = Math.min(n, a + 1), k = q - a;
+  const A = pts[String(a)], B = pts[String(b)] ?? A;
+  if (!A) return null;
+  const mix = <T extends number[]>(x?: T[], y?: T[]) => x?.map((p, i) => p.map((v, j) => v + ((y?.[i]?.[j] ?? v) - v) * k) as T);
+  return { e: mix(A.e, B.e), p: mix(A.p, B.p) };
+};
+const Pegado: React.FC<{ e: Punto[]; w: number; h: number; modo?: "multiply" | "screen"; radio?: number; brillo?: boolean; children: React.ReactNode }> = ({ e, w, h, modo, radio, brillo, children }) => {
+  const est: React.CSSProperties = { position: "absolute", left: 0, top: 0, width: w, height: h, transformOrigin: "0 0", transform: matriz(w, h, e.map(([x, y]) => [x * W, y * H] as Punto)), overflow: "hidden", borderRadius: radio };
+  return (
+    <>
+      <div style={{ ...est, mixBlendMode: modo }}>{children}</div>
+      {brillo ? <div style={{ ...est, mixBlendMode: "screen", filter: "blur(16px)", opacity: 0.55, overflow: "visible" }}>{children}</div> : null}
+    </>
+  );
+};
+
+/* ───────────────────────────── Lo vivo ───────────────────────────── */
+
+const Ojitos: React.FC<{ t: number }> = ({ t }) => {
+  const abre = Math.abs((t % 2.7) - 1.3) < 0.07 ? 0.15 : 1;
+  return (
+    <div style={{ width: 74, height: 62, borderRadius: 20, background: "#05070A", border: "6px solid #1D6F94", display: "flex", alignItems: "center", justifyContent: "center", gap: 11 }}>
+      {[0, 1].map((i) => <div key={i} style={{ width: 11, height: 19 * abre, borderRadius: 6, background: "#7FEBFF", boxShadow: "0 0 12px #39C9F0" }} />)}
+    </div>
+  );
+};
+/** Chat genérico (nunca la interfaz de una marca). La pregunta es dorada: es lo que el video va siguiendo. */
+const Chat: React.FC<{ v: Extract<Vivo, { tipo: "chat" }>; t: number; salePulso: number | null }> = ({ v, t, salePulso }) => {
+  const listo = Boolean(v.respuesta), escrito = listo ? v.pregunta.length : Math.floor(interpolate(t, [0.25, 1.35], [0, v.pregunta.length], clamp)), env = listo ? -1 : 1.5;
+  const sube = listo ? 1 : sale((t - env) / 0.28), glow = salePulso === null ? 0 : lim((t - salePulso) / 0.35);
+  const resp = v.respuesta ? v.respuesta.slice(0, Math.floor(interpolate(t, [0.45, 1.0], [0, v.respuesta.length], clamp))) : "";
+  return (
+    <AbsoluteFill style={{ background: "linear-gradient(180deg,#12161D 0%,#0A0C11 100%)", fontFamily: TEXTO, color: "#fff" }}>
+      <div style={{ display: "flex", justifyContent: "space-between", padding: "26px 44px 0", fontSize: 25, fontWeight: 600, opacity: 0.85 }}><span>12:07</span><span style={{ width: 46, height: 22, borderRadius: 6, border: "3px solid #fff", display: "inline-block", position: "relative" }}><span style={{ position: "absolute", inset: 3, right: 12, background: "#fff", borderRadius: 2 }} /></span></div>
+      <div style={{ display: "flex", alignItems: "center", gap: 20, padding: "18px 36px 16px", borderBottom: "2px solid rgba(255,255,255,.08)" }}>
+        <Ojitos t={t} />
+        <div><div style={{ fontSize: 36, fontWeight: 700, letterSpacing: -0.6 }}>Asistente de IA</div><div style={{ fontSize: 24, color: "#6EE7A8", fontWeight: 500 }}>en línea</div></div>
+      </div>
+      <div style={{ padding: "26px 32px", display: "flex", flexDirection: "column", gap: 20 }}>
+        {t > env ? (
+          <div style={{ alignSelf: "flex-end", maxWidth: 500, background: glow > 0.3 ? "linear-gradient(180deg,#FFF0CC,#FFD98A)" : `linear-gradient(180deg,#FFD27A,${ORO})`, color: "#1A1205", padding: "26px 32px", borderRadius: "38px 38px 10px 38px", fontSize: 48, lineHeight: 1.16, fontWeight: 700, letterSpacing: -1, transform: `translateY(${(1 - sube) * 560}px) scale(${1 + 0.05 * glow})`, boxShadow: `0 0 ${20 + 90 * glow}px rgba(255,190,70,${0.25 + 0.75 * glow})` }}>{v.pregunta}</div>
+        ) : null}
+        {!listo && t > env + 0.4 ? (
+          <div style={{ alignSelf: "flex-start", background: "#1E2632", padding: "30px 34px", borderRadius: "38px 38px 38px 10px", display: "flex", gap: 14 }}>
+            {[0, 1, 2].map((i) => <span key={i} style={{ width: 17, height: 17, borderRadius: 9, background: "#9FB0C3", opacity: 0.35 + 0.65 * Math.max(0, Math.sin(t * 9 - i * 0.9)) }} />)}
+          </div>
+        ) : null}
+        {resp ? (
+          <div style={{ alignSelf: "flex-start", maxWidth: 520, background: "#1E2632", padding: "28px 34px", borderRadius: "38px 38px 38px 10px", fontSize: 52, lineHeight: 1.18, fontWeight: 700, letterSpacing: -1 }}>{resp}</div>
+        ) : null}
+      </div>
+      <div style={{ position: "absolute", left: 28, right: 28, bottom: 46, height: 104, borderRadius: 52, background: "#1A202A", border: "2px solid rgba(255,255,255,.08)", display: "flex", alignItems: "center", padding: "0 16px 0 38px", justifyContent: "space-between" }}>
+        <span style={{ fontSize: 35, fontWeight: 500, letterSpacing: -0.6, color: t < env && escrito ? "#fff" : "#7C8796", whiteSpace: "nowrap", overflow: "hidden", maxWidth: 420, direction: "ltr" }}>{t < env ? (escrito ? v.pregunta.slice(Math.max(0, escrito - 22), escrito) : "Escribe aquí") + (Math.floor(t * 3) % 2 ? "|" : "") : "Escribe aquí"}</span>
+        <span style={{ width: 74, height: 74, borderRadius: 37, background: ORO, display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${1 - 0.16 * Math.max(0, 1 - Math.abs(t - env) / 0.10)})` }}><svg width={34} height={34} viewBox="0 0 24 24"><path d="M12 20V5M5 12l7-7 7 7" stroke="#1A1205" strokeWidth={3.4} fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+      </div>
+    </AbsoluteFill>
+  );
+};
+/** La IA calculando qué palabra sigue: candidatas con su probabilidad; la ganadora sube a la frase. */
+const Palabras: React.FC<{ v: Extract<Vivo, { tipo: "palabras" }>; t: number; tiempos: number[] }> = ({ v, t, tiempos }) => {
+  const paso = tiempos.findIndex((x) => t < x + 0.16), k = paso < 0 ? v.pasos.length - 1 : paso, ini = k === 0 ? 0.15 : tiempos[k - 1] + 0.16, fin = tiempos[k], q = lim((t - ini) / Math.max(0.3, Math.min(1.3, (fin - ini) * 0.75)));
+  const hechas = v.pasos.slice(0, paso < 0 ? v.pasos.length : k).map((p) => p.op[0][0]), gana = t >= fin - 0.02, acabo = paso < 0;
+  return (
+    <AbsoluteFill style={{ color: "#fff", fontFamily: TEXTO, padding: "58px 60px" }}>
+      <div style={{ fontFamily: MONO, fontWeight: 600, fontSize: 34, color: ORO, letterSpacing: 1 }}>LA RESPUESTA, PALABRA POR PALABRA</div>
+      <div style={{ fontSize: 90, fontWeight: 800, letterSpacing: -3, lineHeight: 1.1, marginTop: 24, minHeight: 300 }}>
+        {v.inicio} {hechas.map((w, i) => { const p = sale((t - tiempos[i] - 0.16) / 0.2); return <span key={i} style={{ color: ORO, display: "inline-block", marginRight: 22, transform: `translateY(${(1 - p) * 90}px)`, opacity: p }}>{w}</span>; })}
+        {!acabo ? <span style={{ display: "inline-block", width: 190, height: 12, background: ORO, opacity: Math.floor(t * 4) % 2 ? 1 : 0.35, verticalAlign: "baseline" }} /> : null}
+      </div>
+      {!acabo ? (
+        <div style={{ marginTop: 26, display: "flex", flexDirection: "column", gap: 24 }}>
+          {v.pasos[k].op.map(([w, pr], i) => {
+            const ruido = (1 - q) * (random(`${k}-${i}-${Math.floor(t * 12)}`) - 0.5) * 46, val = lim(pr * sale(q * 1.15) + ruido, 1, 99), on = gana && i === 0;
+            return (
+              <div key={`${k}-${i}`} style={{ display: "flex", alignItems: "center", gap: 26, opacity: gana && i > 0 ? 0.22 : lim((t - ini) * 7 - i * 0.5), transform: `scale(${on ? 1.035 : 1})`, transformOrigin: "0 50%" }}>
+                <span style={{ width: 335, fontSize: 66, fontWeight: 800, letterSpacing: -2, color: on ? ORO : "#fff" }}>{w}</span>
+                <span style={{ flex: 1, height: 30, borderRadius: 15, background: "rgba(255,255,255,.13)", overflow: "hidden" }}><span style={{ display: "block", height: "100%", width: `${val}%`, borderRadius: 15, background: on || i === 0 ? ORO : "#B98A3A" }} /></span>
+                <span style={{ width: 150, textAlign: "right", fontFamily: MONO, fontWeight: 600, fontSize: 56, color: on ? ORO : "#fff" }}>{Math.round(val)}%</span>
+              </div>
+            );
+          })}
+        </div>
+      ) : null}
+      {v.nota ? <div style={{ position: "absolute", left: 60, top: 800, fontSize: 28, fontWeight: 500, opacity: 0.55 }}>{v.nota}</div> : null}
+    </AbsoluteFill>
+  );
+};
+const Lineas: React.FC<{ v: Extract<Vivo, { tipo: "lineas" }>; t: number }> = ({ v, t }) => (
+  <AbsoluteFill style={{ padding: "60px 64px", fontFamily: MONO, color: "#fff", fontWeight: 500 }}>
+    {v.titulo ? <div style={{ fontSize: 40, color: ORO, fontWeight: 600, marginBottom: 34 }}>{v.titulo}</div> : null}
+    {v.lineas.map((l, i) => { const n = Math.floor(lim((t - 0.2 - i * 0.5) / 0.45) * l.length); return <div key={i} style={{ fontSize: 50, lineHeight: 1.5, minHeight: 75 }}>{l.slice(0, n)}{n > 0 && n < l.length ? "▌" : ""}</div>; })}
+  </AbsoluteFill>
+);
+const Precio: React.FC<{ v: Extract<Vivo, { tipo: "precio" }> }> = ({ v }) => (
+  <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", color: "#16130E" }}>
+    <div style={{ fontFamily: GRANDE, fontSize: 190, lineHeight: 1 }}>{v.valor}</div>
+    {v.detalle ? <div style={{ fontFamily: TEXTO, fontWeight: 700, fontSize: 48 }}>{v.detalle}</div> : null}
+  </AbsoluteFill>
+);
+
+/** Sello grande arriba ("INVENTADO"), que cae cuando se dice la palabra. */
+const Sello: React.FC<{ texto: string; q: number }> = ({ texto, q }) => (
+  <div style={{ position: "absolute", left: 0, right: 0, top: 232, textAlign: "center", transform: `rotate(-6deg) scale(${1.9 - 0.9 * sale(q)})`, opacity: lim(q * 1.6) }}>
+    <span style={{ fontFamily: GRANDE, fontSize: 150, lineHeight: 1.15, color: ROJO, border: `13px solid ${ROJO}`, borderRadius: 22, padding: "6px 44px 14px", letterSpacing: 3, background: "rgba(8,9,12,.62)", boxShadow: "0 10px 60px rgba(0,0,0,.5)", display: "inline-block" }}>{texto}</span>
+  </div>
+);
+
+/** Red neuronal: desde la palabra `numeros` de la toma, cada esfera muestra el suyo (menos donde van los subtítulos). */
+const Numeros: React.FC<{ pts: [number, number, number][]; t: number; desde: number }> = ({ pts, t, desde }) => (
+  <>
+    {pts.map(([x, y, z], i) => {
+      if (z < 0.45 || z > 2.3 || x < -0.1 || x > 1.1 || y < -0.05 || y > 1.05) return null;
+      const q = t - desde - random(`n${i}`) * 0.4;
+      if (q < 0 || (y * H + 80 / z > 1240 && y * H + 80 / z < 1500)) return null;
+      const fijo = q > 0.35, r = random(`v${i}-${fijo ? 0 : Math.floor(t * 16)}`) * 3.2 - 1.6, tam = lim(50 / z, 24, 72);
+      return <div key={i} style={{ position: "absolute", left: x * W - 200, width: 400, top: y * H + 80 / z, textAlign: "center", fontFamily: MONO, fontWeight: 600, fontSize: tam, color: "#FFE9BF", opacity: lim(q / 0.08) * lim((2.4 - z) / 0.8, 0.40), textShadow: `0 0 ${14 / z}px rgba(255,170,50,.95), 0 0 ${40 / z}px rgba(255,150,40,.7), 0 2px 6px rgba(0,0,0,.9)`, letterSpacing: -1 }}>{(r < 0 ? "−" : "") + Math.abs(r).toFixed(4).replace(".", ",")}</div>;
+    })}
+  </>
+);
+
+/* ───────────────────────────── Una toma ───────────────────────────── */
+
+const NEGRO = 8, EMP = 6, FUN = 9; // cuadros
+const Plano: React.FC<{ s: Seg; sig?: Seg; d: Datos; g: Guion; timing: Timing }> = ({ s, sig, d, g, timing }) => {
+  const f = useCurrentFrame() - (s.toma.entra === "fundido" ? FUN : 0);
+  const { fps } = useVideoConfig();
+  const { toma } = s, off = toma.desde ?? 0, largo = d.dur[toma.id] ?? 99, falta = s.dur / fps, pre = toma.entra === "fundido" ? FUN : 0;
+  // si la toma quedó corta para la frase, va un poco más lenta
+  const vel = Math.min(toma.vel ?? 1, Math.max(0.4, (largo - off - 0.06) / falta));
+  const tc = off + (Math.max(0, f) / fps) * vel, t = f / fps, T = (s.from + f) / fps;
+  if (sig?.toma.entra === "negro" && f >= s.dur - NEGRO) return null;
+  const c = enCuadro(d.pts[toma.id], tc), e = g.escenas[s.esc], v = toma.vivo;
+  const ws = timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps);
+  const rel = (al: string) => { const x = cuando(ws, al); return x === null ? null : x - s.from / fps; };
+  let est: React.CSSProperties = {}, flash = 0;
+  if (toma.entra === "empuje" && f < EMP) { const p = sale(f / EMP); est = { transform: `scale(${1.24 - 0.24 * p})`, filter: `blur(${(1 - p) * 12}px)` }; flash = 1 - p; }
+  if (sig?.toma.entra === "empuje" && f >= s.dur - EMP) { const p = lim((f - (s.dur - EMP) + 1) / EMP) ** 2; est = { transform: `scale(${1 + 0.42 * p})`, filter: `blur(${p * 14}px)` }; flash = p; }
+  if (toma.entra === "fundido") est = { ...est, opacity: lim((f + FUN) / FUN) };
+  if (toma.entra === "negro") est = { ...est, opacity: lim((f + 1) / 5) };
+  const sello = toma.sello ? rel(toma.sello.al) : null;
+  const num = toma.numeros ? rel(toma.numeros) : null;
+  return (
+    <AbsoluteFill style={est}>
+      <OffthreadVideo src={staticFile(`cine/${toma.id}.mp4`)} startFrom={Math.max(0, Math.round(off * fps) - pre)} playbackRate={vel} muted style={{ position: "absolute", width: W, height: H, objectFit: "cover" }} />
+      {c?.e && v?.tipo === "chat" ? <Pegado e={c.e} w={600} h={1200} radio={82}><Chat v={v} t={t} salePulso={rel("sale")} /><AbsoluteFill style={{ background: "linear-gradient(118deg, rgba(255,255,255,.10) 0%, rgba(255,255,255,.02) 32%, rgba(255,255,255,0) 60%)" }} /></Pegado> : null}
+      {c?.e && v?.tipo === "palabras" ? <Pegado e={c.e} w={1000} h={1100} modo="screen" brillo><Palabras v={v} t={t} tiempos={v.pasos.map((p, i) => (p.al ? rel(p.al) : null) ?? falta * ((i + 1) / (v.pasos.length + 0.4)))} /></Pegado> : null}
+      {c?.e && v?.tipo === "lineas" ? <Pegado e={c.e} w={1200} h={1000} modo="screen" brillo><Lineas v={v} t={t} /></Pegado> : null}
+      {c?.e && v?.tipo === "precio" ? <Pegado e={c.e} w={900} h={640} modo="multiply"><Precio v={v} /></Pegado> : null}
+      {c?.e && v?.tipo === "foto" && e.imagenes[v.n - 1]?.archivo ? (
+        <Pegado e={c.e} w={1200} h={900} modo="multiply">
+          <Img src={staticFile(e.imagenes[v.n - 1].archivo!)} style={{ width: 1200, height: 900, objectFit: "cover", transform: `scale(${v.zoom})`, transformOrigin: `${v.x * 100}% ${v.y * 100}%`, filter: "brightness(1.10) contrast(1.05) saturate(1.10)" }} />
+        </Pegado>
+      ) : null}
+      {toma.sello && sello !== null && t >= sello ? <Sello texto={toma.sello.texto} q={(t - sello) / 0.13} /> : null}
+      {num !== null && c?.p ? <Numeros pts={c.p} t={t} desde={num} /> : null}
+      {flash > 0 && (toma.entra === "empuje" || sig?.toma.entra === "empuje") ? <AbsoluteFill style={{ mixBlendMode: "screen", background: `radial-gradient(circle at 50% 46%, rgba(255,214,130,${0.85 * flash}) 0%, rgba(255,160,40,${0.42 * flash}) 38%, rgba(255,140,30,0) 78%)` }} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+/* ───────────────────────────── Texto en pantalla ───────────────────────────── */
+
+const SOMBRA = "0 2px 5px rgba(0,0,0,.75), 0 6px 34px rgba(0,0,0,.65)";
+const Marcado: React.FC<{ t: string }> = ({ t }) => <>{t.split(/(\[\[[^\]]+\]\])/).filter(Boolean).map((x, i) => (x.startsWith("[[") ? <span key={i} style={{ color: ORO }}>{x.slice(2, -2)}</span> : <React.Fragment key={i}>{x}</React.Fragment>))}</>;
+
+/** Ancho aproximado de un texto en Anton mayúscula, en em. */
+const anchoAnton = (t: string) => [...t.toUpperCase()].reduce((n, x) => n + (/[.,:;'!¡|I1]/.test(x) ? 0.27 : /\s/.test(x) ? 0.23 : /[MW]/.test(x) ? 0.62 : 0.475), 0);
+/** El cuadro 0 es la portada: el título va sobre la escena más fuerte y se va antes del primer cambio de toma. Cada línea (\n) llena el ancho. */
+const Titulo: React.FC<{ texto: string; hasta: number }> = ({ texto, hasta }) => {
+  const f = useCurrentFrame();
+  if (f >= hasta) return null;
+  const p = interpolate(f, [hasta - 6, hasta], [0, 1], clamp);
+  return (
+    <div style={{ position: "absolute", left: 60, right: 60, top: 148, textAlign: "center", fontFamily: GRANDE, textTransform: "uppercase", color: "#fff", textShadow: SOMBRA, letterSpacing: 0.5, opacity: 1 - p, transform: `translateY(${-24 * p}px)` }}>
+      {texto.split("\n").map((l, i) => <div key={i} style={{ fontSize: Math.min(168, 930 / anchoAnton(l.replace(/\[\[|\]\]/g, ""))), lineHeight: 1.13, whiteSpace: "nowrap" }}><Marcado t={l} /></div>)}
+    </div>
+  );
+};
+
+const cuenta = (valor: string, p: number) => {
+  const m = valor.match(/^([^\d]*)([\d.]+)(,\d+)?(.*)$/);
+  if (!m || p >= 1 || /^(1|2)\d{3}$/.test(m[2])) return valor;
+  const n = Math.round(Number(m[2].replace(/\./g, "")) * p);
+  return m[1] + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (m[3] ?? "") + m[4];
+};
+const Dato: React.FC<{ valor: string; etiqueta?: string; dur: number }> = ({ valor, etiqueta, dur }) => {
+  const f = useCurrentFrame(), p = sale(f / 6), q = lim(f / 17), fuera = interpolate(f, [dur - 4, dur], [1, 0], clamp), neg = /^[−-]/.test(valor);
+  const n = [...valor].reduce((a, x) => a + (/[.,\s]/.test(x) ? 0.26 : 0.5), 0), tam = Math.min(208, 930 / n);
+  return (
+    <div style={{ position: "absolute", left: 50, right: 50, top: 236, textAlign: "center", opacity: p * fuera, transform: `translateY(${(1 - p) * 30}px)` }}>
+      <div style={{ fontFamily: GRANDE, fontSize: tam, lineHeight: 1.06, color: neg ? ROJO : "#fff", textShadow: SOMBRA, letterSpacing: 0.5, whiteSpace: "nowrap" }}>{cuenta(valor, 1 - (1 - q) ** 3).toUpperCase()}</div>
+      <div style={{ height: 5, width: 300 * sale((f - 3) / 12), background: neg ? ROJO : ORO, margin: "16px auto 20px", borderRadius: 3 }} />
+      {etiqueta ? <div style={{ fontFamily: TEXTO, fontWeight: 700, fontSize: 40, lineHeight: 1.2, letterSpacing: -0.8, color: "#fff", textShadow: SOMBRA, opacity: lim((f - 5) / 6) }}>{etiqueta}</div> : null}
+    </div>
+  );
+};
+
+const agrupa = (ws: Palabra[]) => {
+  const out: Palabra[][] = []; let g: Palabra[] = [], n = 0;
+  for (const p of ws) {
+    if (g.length && (n + p.texto.length > 19 || g.length >= 4)) { out.push(g); g = []; n = 0; }
+    g.push(p); n += p.texto.length + 1;
+    if (/[.,;:?!…]$/.test(p.texto)) { out.push(g); g = []; n = 0; }
+  }
+  if (g.length) out.push(g);
+  // una palabrita suelta ("Y", "a") se pega al grupo siguiente
+  return out.reduce<Palabra[][]>((a, x, i) => { const u = a[a.length - 1]; if (u && u.length === 1 && u[0].texto.length <= 2 && !/[.?!]$/.test(u[0].texto)) { a[a.length - 1] = [...u, ...x]; return a; } a.push(x); return a; }, []);
+};
+/** Subtítulo limpio: aparece palabra por palabra con la voz; las clave, en dorado. */
+const Subtitulos: React.FC<{ palabras: Palabra[]; destacar: Set<string> }> = ({ palabras, destacar }) => {
+  const f = useCurrentFrame(), { fps } = useVideoConfig(), t = f / fps, gs = React.useMemo(() => agrupa(palabras), [palabras]);
+  const i = gs.findIndex((g, k) => t >= g[0].inicio - 0.05 && t < Math.min(g[g.length - 1].fin + 0.5, (gs[k + 1]?.[0].inicio ?? 1e9) - 0.05));
+  if (i < 0) return null;
+  const g = gs[i], n = g.reduce((a, p) => a + p.texto.length + 1, 0), tam = n <= 12 ? 100 : n <= 18 ? 90 : 80;
+  return (
+    <div style={{ position: "absolute", left: 80, right: 80, top: 1290, height: 230, display: "flex", flexWrap: "wrap", justifyContent: "center", alignContent: "center", columnGap: tam * 0.25, fontFamily: TEXTO, fontWeight: 800, fontSize: tam, lineHeight: 1.12, letterSpacing: -tam * 0.028, color: "#fff", textShadow: "0 2px 4px rgba(0,0,0,.85), 0 4px 26px rgba(0,0,0,.8), 0 0 60px rgba(0,0,0,.45)" }}>
+      {g.map((p, k) => { const q = lim((t - p.inicio + 0.05) / 0.09); return <span key={k} style={{ opacity: q, transform: `translateY(${(1 - q) * 14}px)`, color: destacar.has(llave(p.texto)) ? ORO : "#fff" }}>{p.texto.replace(/[.,;:]$/, "")}</span>; })}
+    </div>
+  );
+};
+
+/* ───────────────────────────── Montaje ───────────────────────────── */
+
+const Grano: React.FC = () => {
+  const f = useCurrentFrame();
+  return <AbsoluteFill style={{ backgroundImage: `url(${staticFile("cine-grano.png")})`, backgroundPosition: `${Math.floor(random(`x${f}`) * 512)}px ${Math.floor(random(`y${f}`) * 512)}px`, mixBlendMode: "overlay", opacity: 0.20 }} />;
+};
+const Son: React.FC<{ n: string; v?: number; en: number }> = ({ n, v = 0.35, en }) => <Sequence from={Math.max(0, Math.round(en))} layout="none"><Audio src={staticFile(`sonidos/${n}.mp3`)} volume={v} /></Sequence>;
+
+export const CineVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica, efectos }) => {
+  const { fps, durationInFrames: total } = useVideoConfig();
+  const segs = React.useMemo(() => segmentos(g, timing, fps, total), [g, timing, fps, total]);
+  const d = useDatos(segs.map((s) => s.toma.id));
+  const destacar = React.useMemo(() => new Set(g.escenas.flatMap((e) => e.destacar.map(llave))), [g]);
+  const volumen = React.useMemo(() => volumenMusica(timing.palabras, fps, total, 0.24 * (GANANCIA[musica ?? ""] ?? 1)), [timing, fps, total, musica]);
+  const titulo = g.portada?.texto, corte = segs[1]?.from ?? Math.round(2.4 * fps);
+  if (!d) return <AbsoluteFill style={{ background: "#000" }} />;
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      {segs.map((s, i) => { const pre = s.toma.entra === "fundido" ? FUN : 0; return <Sequence key={i} from={s.from - pre} durationInFrames={s.dur + pre}><Plano s={s} sig={segs[i + 1]} d={d} g={g} timing={timing} /></Sequence>; })}
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.34) 0%, rgba(0,0,0,0) 24%, rgba(0,0,0,0) 56%, rgba(0,0,0,.42) 74%, rgba(0,0,0,.50) 100%)" }} />
+      <Grano />
+      {titulo ? <Titulo texto={titulo} hasta={Math.min(corte, Math.round(2.9 * fps))} /> : null}
+      {g.escenas.map((e, i) => {
+        const x = e.cine; if (!x) return null;
+        const ws = palabrasDe(timing, i), ini = timing.escenas[i].inicio, fin = i + 1 < g.escenas.length ? timing.escenas[i + 1].inicio : total / fps;
+        const a = x.dato ? Math.round(((x.dato.al ? cuando(ws, x.dato.al) : null) ?? ini) * fps) - 2 : 0, z = x.dato ? Math.round(((x.dato.hasta ? cuando(ws, x.dato.hasta) : null) ?? fin) * fps) - 3 : 0;
+        const suyas = segs.filter((q) => q.esc === i), ult = suyas[suyas.length - 1], fa = i === 0 ? corte : Math.max(Math.round(ini * fps), ult?.from ?? 0), pie = (de: number, dur: number, t: string, tam: number) => (
+          <Sequence key={t} from={de} durationInFrames={Math.max(1, dur)}><div style={{ position: "absolute", left: 70, right: 70, top: 156, textAlign: "center", fontFamily: TEXTO, fontWeight: 600, fontSize: tam, lineHeight: 1.35, color: "rgba(255,255,255,.80)", textShadow: SOMBRA }}>{t}</div></Sequence>
+        );
+        return (
+          <React.Fragment key={i}>
+            {x.dato && z > a + 6 ? <Sequence from={a} durationInFrames={z - a}><Dato valor={x.dato.valor} etiqueta={x.dato.etiqueta} dur={z - a} /></Sequence> : null}
+            {x.fuente ? pie(fa, Math.round(fin * fps) - fa - 2, x.fuente, 27) : null}
+            {suyas.map((q) => { const c = q.toma.vivo?.tipo === "foto" ? e.imagenes[q.toma.vivo.n - 1]?.credito : null; return c ? <React.Fragment key={q.from}><Sequence from={q.from} durationInFrames={q.dur}><div style={{ position: "absolute", left: 70, right: 70, top: x.fuente && q === ult ? 196 : 156, textAlign: "center", fontFamily: TEXTO, fontWeight: 500, fontSize: 22, color: "rgba(255,255,255,.66)", textShadow: SOMBRA }}>{c}</div></Sequence></React.Fragment> : null; })}
+          </React.Fragment>
+        );
+      })}
+      <Subtitulos palabras={timing.palabras} destacar={destacar} />
+      {audio ? <Audio src={staticFile(audio)} /> : null}
+      {musica ? <Audio loop src={staticFile(musica)} volume={volumen} /> : null}
+      {efectos ? segs.map((s, i) => (
+        <React.Fragment key={i}>
+          {s.toma.entra === "empuje" ? <Son n="whoosh" v={0.34} en={s.from - 7} /> : null}
+          {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} en={s.from + (x.en ?? 0) * fps} />)}
+        </React.Fragment>
+      )) : null}
+    </AbsoluteFill>
+  );
+};

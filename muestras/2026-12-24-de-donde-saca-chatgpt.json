@@ -7,7 +7,7 @@
     "musica": "cine"
   },
   "portada": {
-    "texto": "¿De dónde saca [[ChatGPT]] lo que te dice?",
+    "texto": "¿De dónde saca [[ChatGPT]]\nlo que te dice?",
     "serie": "IA por dentro"
   },
   "tema": "Qué pasa entre que le preguntas algo a una IA y te contesta: el viaje de la pregunta (cable submarino, centro de datos, chip, red neuronal) y cómo arma la respuesta calculando la palabra que sigue",
@@ -27,7 +27,19 @@
       "cine": {
         "tomas": [
           {
-            "id": "retrato"
+            "id": "robot-retrato",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.32,
+                "en": 0
+              },
+              {
+                "n": "cine-servo",
+                "v": 0.45,
+                "en": 0.42
+              }
+            ]
           },
           {
             "id": "celular-chat",
@@ -35,7 +47,19 @@
             "vivo": {
               "tipo": "chat",
               "pregunta": "¿Qué hago de almuerzo hoy?"
-            }
+            },
+            "sonidos": [
+              {
+                "n": "cine-encendido",
+                "v": 0.22,
+                "en": 0.1
+              },
+              {
+                "n": "ping",
+                "v": 0.32,
+                "en": 1.5
+              }
+            ]
           }
         ]
       }
@@ -52,16 +76,24 @@
       "cine": {
         "tomas": [
           {
-            "id": "celular-chat",
-            "vivo": {
-              "tipo": "chat",
-              "pregunta": "¿Qué hago de almuerzo hoy?"
-            }
+            "id": "celular-chat"
           },
           {
             "id": "fondo-del-mar",
-            "al": "cruza",
-            "entra": "empuje"
+            "al": "y",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.55,
+                "en": 0
+              },
+              {
+                "n": "cine-datos",
+                "v": 0.35,
+                "en": 0
+              }
+            ]
           }
         ],
         "fuente": "99 % del internet internacional va por cables así (UIT)"
@@ -78,7 +110,19 @@
         "tomas": [
           {
             "id": "datacenter-pulso",
-            "entra": "empuje"
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "cine-datos",
+                "v": 0.28,
+                "en": 0.3
+              }
+            ]
           }
         ]
       }
@@ -94,7 +138,19 @@
         "tomas": [
           {
             "id": "chip-oro",
-            "entra": "empuje"
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": 1.95
+              }
+            ]
           }
         ],
         "dato": {
@@ -116,7 +172,25 @@
         "tomas": [
           {
             "id": "red-dentro",
-            "entra": "negro"
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "cine-espacio",
+                "v": 0.4,
+                "en": 0.2
+              },
+              {
+                "n": "cine-encendido",
+                "v": 0.4,
+                "en": 5.0
+              }
+            ],
+            "numeros": "solo"
           }
         ]
       }
@@ -190,7 +264,29 @@
                 }
               ],
               "nota": "ejemplo ilustrativo"
-            }
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.24,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": 3.43
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": 4.79
+              },
+              {
+                "n": "tic",
+                "v": 0.6,
+                "en": 5.79
+              }
+            ]
           }
         ]
       }
@@ -206,15 +302,44 @@
       "cine": {
         "tomas": [
           {
-            "id": "retrato-duda"
+            "id": "retrato-duda",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.45,
+                "en": 0.1
+              },
+              {
+                "n": "cine-servo",
+                "v": 0.4,
+                "en": 0.95
+              }
+            ]
           },
           {
-            "id": "celular-inventa",
+            "id": "celular-chat",
             "al": "inventa",
+            "desde": 1.7,
             "vivo": {
               "tipo": "chat",
               "pregunta": "¿Quién inventó el celular?",
               "respuesta": "Simón Bolívar, en 1819."
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.32,
+                "en": 0.45
+              },
+              {
+                "n": "impacto",
+                "v": 0.45,
+                "en": 1.15
+              }
+            ],
+            "sello": {
+              "texto": "INVENTADO",
+              "al": "perfecto"
             }
           }
         ],
@@ -231,8 +356,15 @@
       "cine": {
         "tomas": [
           {
-            "id": "retrato",
-            "desde": 1.6
+            "id": "robot-retrato",
+            "desde": 2.3,
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.35,
+                "en": 0.3
+              }
+            ]
           }
         ]
       }

@@ -146,7 +146,8 @@ export const vivoSchema = z.discriminatedUnion("tipo", [
   // La IA escogiendo palabra por palabra: cada paso tiene sus candidatas y su probabilidad (la primera es la que gana)
   z.object({ tipo: z.literal("palabras"), inicio: z.string().max(40), pasos: z.array(z.object({ al: z.string().optional(), op: z.array(z.tuple([z.string().max(14), z.number()])).min(2).max(4) })).min(1).max(6), nota: z.string().max(40).optional() }),
   z.object({ tipo: z.literal("lineas"), titulo: z.string().max(30).optional(), lineas: z.array(z.string().max(34)).min(1).max(7) }), // reglas, código, lista
-  z.object({ tipo: z.literal("foto"), n: z.number().int().min(1).default(1) }), // foto real de la escena (imagenes[n-1]) en una valla o impresa
+  // foto real de la escena (imagenes[n-1]) en una valla o impresa; x, y = centro del encuadre (0-1) y zoom, para que se lea el logo
+  z.object({ tipo: z.literal("foto"), n: z.number().int().min(1).default(1), x: z.number().min(0).max(1).default(0.5), y: z.number().min(0).max(1).default(0.5), zoom: z.number().min(1).max(4).default(1) }),
   z.object({ tipo: z.literal("precio"), valor: z.string().max(12), detalle: z.string().max(24).optional() }), // etiqueta de la góndola
 ]);
 export const tomaCineSchema = z.object({
@@ -156,6 +157,8 @@ export const tomaCineSchema = z.object({
   vel: z.number().min(0.4).max(2.5).optional(),
   entra: z.enum(["corte", "empuje", "fundido", "negro"]).optional(),
   vivo: vivoSchema.optional(),
+  numeros: z.string().optional(), // red neuronal: palabra desde la que cada esfera muestra su número
+  sello: z.object({ texto: z.string().max(14), al: z.string() }).optional(), // palabra grande que cae como un sello ("INVENTADO")
   sonidos: z.array(z.object({ n: z.string(), v: z.number().min(0).max(1).optional(), en: z.number().optional() })).max(4).optional(), // en = segundos desde que entra la toma
 });
 export const cineSchema = z.object({
