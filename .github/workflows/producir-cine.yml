@@ -14,6 +14,7 @@ on:
       guiones: { description: "Guiones de cine separados por espacio. Vacío = los del último commit", required: false, default: "" }
       paralelo: { description: "Trabajos de render a la vez", required: false, default: "12" }
       por_tramo: { description: "Cuadros por trabajo", required: false, default: "12" }
+      carpeta: { description: "Carpeta de Drive (vacío = JOHN/<fecha>, la del calendario). Para pruebas: JOHN/_cine/muestras/<id>", required: false, default: "" }
 
 permissions:
   contents: read
@@ -50,4 +51,5 @@ jobs:
       guion: ${{ matrix.guion }}
       paralelo: ${{ inputs.paralelo || '12' }}
       por_tramo: ${{ inputs.por_tramo || '12' }}
+      carpeta: ${{ inputs.carpeta || '' }}
     secrets: inherit

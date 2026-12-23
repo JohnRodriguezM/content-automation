@@ -7,6 +7,7 @@ on:
       guion: { type: string, required: true }
       paralelo: { type: string, default: "12" }
       por_tramo: { type: string, default: "12" }
+      carpeta: { type: string, default: "" }
 
 permissions:
   contents: read
@@ -134,9 +135,10 @@ jobs:
           while read -r t; do [ -n "$t" ] || continue; [ -f "public/cine/$t.mp4" ] || { rclone copyto "drive:JOHN/_cine/tomas/$t.mp4" "public/cine/$t.mp4"; rclone copyto "drive:JOHN/_cine/tomas/$t.json" "public/cine/$t.json" 2>/dev/null || true; }; done < out/cine/tomas.txt
           for f in public/cine/*.mp4; do echo "{\"$(basename "$f" .mp4)\":$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")}"; done | jq -s add > public/cine/indice.json; cat public/cine/indice.json
       - name: Armar el video
+        env: { CARPETA: "${{ inputs.carpeta }}" }
         run: |
           id=${{ needs.preparar.outputs.id }}; P=$(ls out/$id-*.props.json | head -1); npx tsx pipeline/tramo.ts video "$P" 0 1; npx tsx pipeline/tramo.ts unir "$P" 1
           V=$(ls out/$id-john*.mp4 | head -1); d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"); echo "dura $d s, $(du -h "$V" | cut -f1)"
           ffmpeg -v error -y -ss 0.4 -i "$V" -frames:v 1 -q:v 2 "out/$id-john-portada.jpg"
           ffmpeg -v error -y -i "$V" -vf "fps=24/$d,scale=270:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x4" -frames:v 1 -q:v 4 "${V%.mp4}.hoja.jpg"
-          rclone copy out/ "drive:JOHN/${id:0:10}/" --include "$id-*.mp4" --include "$id-*.descripcion.txt" --include "$id-*.apertura.json" --include "$id-*portada.jpg" --include "$id-*.hoja.jpg" -v 2>&1 | grep -i "copied" || true
+          rclone copy out/ "drive:${CARPETA:-JOHN/${id:0:10}}/" --include "$id-*.mp4" --include "$id-*.descripcion.txt" --include "$id-*.apertura.json" --include "$id-*portada.jpg" --include "$id-*.hoja.jpg" -v 2>&1 | grep -i "copied" || true
