@@ -14,3 +14,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - run: node pipeline/metricas-meta-30d.mjs
+      - run: node pipeline/metricas-ig-cuenta.mjs
