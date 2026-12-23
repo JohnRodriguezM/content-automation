@@ -1,5 +1,66 @@
 {
-  "robot-retrato": {"toma": "robot_retrato", "fotos": [75], "p": {}},
-  "chip-model8": {"toma": "chip", "fotos": [135], "p": {"texto": "MODEL 8"}},
-  "chip-die": {"toma": "chip", "fotos": [135], "p": {"die": true}}
+ "robot-retrato": {
+  "toma": "robot_retrato",
+  "fotos": [
+   75
+  ],
+  "p": {}
+ },
+ "chip-model8": {
+  "toma": "chip",
+  "fotos": [
+   135
+  ],
+  "p": {
+   "texto": "MODEL 8"
+  }
+ },
+ "chip-die": {
+  "toma": "chip",
+  "fotos": [
+   135
+  ],
+  "p": {
+   "die": true
+  }
+ },
+ "datacenter": {
+  "toma": "datacenter",
+  "fotos": [
+   95
+  ],
+  "p": {
+   "robot": "oro"
+  }
+ },
+ "datacenter-apagon": {
+  "toma": "datacenter",
+  "fotos": [
+   66
+  ],
+  "p": {
+   "robot": "cian",
+   "apaga": true
+  }
+ },
+ "datacenter-alerta": {
+  "toma": "datacenter",
+  "fotos": [
+   68
+  ],
+  "p": {
+   "robot": "blanco",
+   "alerta": true
+  }
+ },
+ "datacenter-alto": {
+  "toma": "datacenter",
+  "fotos": [
+   80
+  ],
+  "p": {
+   "robot": "rosa",
+   "camara": "alto"
+  }
+ }
 }
