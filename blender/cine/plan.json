@@ -2,14 +2,14 @@
  "robot-retrato": {
   "toma": "robot_retrato",
   "fotos": [
-   75
+   60
   ],
   "p": {}
  },
  "chip-model8": {
   "toma": "chip",
   "fotos": [
-   135
+   108
   ],
   "p": {
    "texto": "MODEL 8"
@@ -18,7 +18,7 @@
  "chip-die": {
   "toma": "chip",
   "fotos": [
-   135
+   108
   ],
   "p": {
    "die": true
@@ -27,7 +27,7 @@
  "datacenter": {
   "toma": "datacenter",
   "fotos": [
-   95
+   76
   ],
   "p": {
    "robot": "oro"
@@ -36,7 +36,7 @@
  "datacenter-apagon": {
   "toma": "datacenter",
   "fotos": [
-   66
+   53
   ],
   "p": {
    "robot": "cian",
@@ -46,7 +46,7 @@
  "datacenter-alerta": {
   "toma": "datacenter",
   "fotos": [
-   68
+   54
   ],
   "p": {
    "robot": "blanco",
@@ -56,7 +56,7 @@
  "datacenter-alto": {
   "toma": "datacenter",
   "fotos": [
-   80
+   64
   ],
   "p": {
    "robot": "rosa",
@@ -66,7 +66,7 @@
  "neuronal": {
   "toma": "neuronal",
   "fotos": [
-   70
+   56
   ],
   "p": {
    "robot": "cian"
@@ -75,7 +75,7 @@
  "neuronal-dentro": {
   "toma": "neuronal",
   "fotos": [
-   70
+   56
   ],
   "p": {
    "camara": "dentro"
@@ -84,7 +84,7 @@
  "neuronal-aprende": {
   "toma": "neuronal",
   "fotos": [
-   40
+   32
   ],
   "p": {
    "aprende": true,
@@ -94,8 +94,8 @@
  "ensamble-despierta": {
   "toma": "ensamble",
   "fotos": [
-   40,
-   150
+   32,
+   120
   ],
   "p": {
    "fin": "despierta"
@@ -104,7 +104,7 @@
  "ensamble-alarma": {
   "toma": "ensamble",
   "fotos": [
-   105
+   84
   ],
   "p": {
    "fin": "alarma"
@@ -113,7 +113,7 @@
  "ensamble-manos": {
   "toma": "ensamble",
   "fotos": [
-   60
+   48
   ],
   "p": {
    "fin": "sigue",
@@ -123,21 +123,21 @@
  "versus": {
   "toma": "versus",
   "fotos": [
-   90
+   72
   ],
   "p": {}
  },
  "tierra": {
   "toma": "tierra",
   "fotos": [
-   110
+   88
   ],
   "p": {}
  },
  "monitor-verde": {
   "toma": "pantallas",
   "fotos": [
-   90
+   72
   ],
   "p": {
    "tipo": "monitor",
@@ -148,7 +148,7 @@
  "muro-azul": {
   "toma": "pantallas",
   "fotos": [
-   90
+   72
   ],
   "p": {
    "tipo": "muro",
@@ -159,7 +159,7 @@
  "telefono": {
   "toma": "pantallas",
   "fotos": [
-   90
+   72
   ],
   "p": {
    "tipo": "telefono",
@@ -170,7 +170,7 @@
  "entrena": {
   "toma": "entrena",
   "fotos": [
-   70
+   56
   ],
   "p": {
    "color": "blanco"
@@ -179,21 +179,21 @@
  "cables": {
   "toma": "cables",
   "fotos": [
-   95
+   76
   ],
   "p": {}
  },
  "agentes": {
   "toma": "agentes",
   "fotos": [
-   125
+   100
   ],
   "p": {}
  },
  "agentes-fila": {
   "toma": "agentes",
   "fotos": [
-   60
+   48
   ],
   "p": {
    "camara": "fila"
@@ -202,7 +202,7 @@
  "caja-abre": {
   "toma": "caja",
   "fotos": [
-   110
+   88
   ],
   "p": {
    "fin": "abre"
@@ -211,7 +211,7 @@
  "caja-encerrado": {
   "toma": "caja",
   "fotos": [
-   90
+   72
   ],
   "p": {
    "fin": "encerrado",
@@ -221,7 +221,7 @@
  "gondola-precio": {
   "toma": "gondola",
   "fotos": [
-   90
+   72
   ],
   "p": {
    "modo": "etiqueta"
@@ -230,7 +230,7 @@
  "gondola-pasillo": {
   "toma": "gondola",
   "fotos": [
-   60
+   48
   ],
   "p": {
    "modo": "pasillo"
@@ -239,14 +239,14 @@
  "duelo-carritos": {
   "toma": "duelo",
   "fotos": [
-   110
+   88
   ],
   "p": {}
  },
  "tablero-anio": {
   "toma": "tablero",
   "fotos": [
-   22
+   18
   ],
   "p": {
    "lineas": [
@@ -257,7 +257,7 @@
  "tablero-cifra": {
   "toma": "tablero",
   "fotos": [
-   110
+   88
   ],
   "p": {
    "lineas": [
@@ -270,7 +270,7 @@
  "letras-prueba": {
   "toma": "letras",
   "fotos": [
-   75
+   60
   ],
   "p": {
    "lineas": [
@@ -281,7 +281,7 @@
  "letras-oro": {
   "toma": "letras",
   "fotos": [
-   75
+   60
   ],
   "p": {
    "lineas": [
@@ -295,7 +295,7 @@
  "monedas-dos": {
   "toma": "monedas",
   "fotos": [
-   115
+   92
   ],
   "p": {
    "valores": [
@@ -307,7 +307,7 @@
  "contrato-vendido": {
   "toma": "contrato",
   "fotos": [
-   100
+   80
   ],
   "p": {
    "sello": "VENDIDO"
@@ -316,8 +316,8 @@
  "persiana-cierra": {
   "toma": "persiana",
   "fotos": [
-   34,
-   85
+   27,
+   68
   ],
   "p": {
    "accion": "cierra"
@@ -326,14 +326,14 @@
  "fabrica": {
   "toma": "fabrica",
   "fotos": [
-   60
+   48
   ],
   "p": {}
  },
  "balanza": {
   "toma": "balanza",
   "fotos": [
-   100
+   80
   ],
   "p": {
    "gana": "der"

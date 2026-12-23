@@ -1,7 +1,7 @@
 """
 Render de una toma de cine (blender/cine/tomas/<toma>.py) en Cycles.
 
-  python blender/cine/render.py --toma chip --salida cuadros --ini 1 --fin 150 [--foto 60] [--ancho 1080 --alto 1920] [--muestras 64] [--p '{"texto":"MODEL 8"}']
+  python blender/cine/render.py --toma chip --salida cuadros --ini 1 --fin 120 [--foto 60] [--dur 4.2] [--ancho 1080 --alto 1920] [--muestras 64] [--p '{"texto":"MODEL 8"}']
 
 Cada toma define DUR (segundos) y arma(p) -> Toma, con anima(t) que mueve todo según el segundo t. Aquí se fijan claves cuadro a
 cuadro para que el desenfoque de movimiento salga de la cámara y no de un truco.
@@ -14,9 +14,9 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("--toma", required=True); a.add_argument("--salida", required=True); a.add_argument("--ini", type=int, default=1); a.add_argument("--fin", type=int, default=0)
     a.add_argument("--foto", type=int, default=0); a.add_argument("--ancho", type=int, default=1080); a.add_argument("--alto", type=int, default=1920); a.add_argument("--muestras", type=int, default=64)
-    a.add_argument("--umbral", type=float, default=0.04); a.add_argument("--p", default="{}"); a.add_argument("--fps", type=int, default=30); a.add_argument("--formato", default="png")
+    a.add_argument("--umbral", type=float, default=0.04); a.add_argument("--p", default="{}"); a.add_argument("--fps", type=int, default=24); a.add_argument("--dur", type=float, default=0); a.add_argument("--formato", default="png")
     o = a.parse_args(); t0 = time.time()
-    mod = importlib.import_module(o.toma); p = json.loads(o.p); foto = o.foto > 0
+    mod = importlib.import_module(o.toma); p = json.loads(o.p); foto = o.foto > 0; mod.DUR = o.dur or mod.DUR  # la toma dura lo que dura su frase
     e = base.escena(o.ancho, o.alto, o.muestras, o.umbral, o.fps, desenfoque=True)
     T = mod.arma(p); fin = o.fin or int(mod.DUR * o.fps)
     ini, fin = (o.foto, o.foto) if foto else (o.ini, fin)

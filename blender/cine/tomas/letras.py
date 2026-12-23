@@ -20,7 +20,7 @@ def arma(p):
     for s in (-1, 1):
         for k in range(5): v.caja((s * 3.3, k * 2.3 - 0.5, 3.0), (0.20, 0.20, 6.0), "n", 0.006); v.caja((0, k * 2.3 - 0.5, 5.4), (6.8, 0.16, 0.28), "n", 0.006)
     v.objeto("vigas"); cc = (1.0, 0.62, 0.30) if ca else (0.40, 0.66, 1.0)
-    for k, x in enumerate((-1.9, -0.65, 0.65, 1.9)): sets.caja("foco", (x, 8.9, 3.4), (0.42, 0.10, 0.42), M.emisor(f"foco{k}", cc, 24.0), 0.03)
+    for k, x in enumerate((-1.9, -0.65, 0.65, 1.9)): sets.cil("foco", (x, 8.9, 3.4), 0.24, 0.10, M.emisor(f"foco{k}", cc, 24.0), "Y")
     M.luz("contra", (0, 7.5, 3.6), (0, 0, alt * 0.5), 1500, (4.5, 1.2), cc); bpy.data.objects["contra"].visible_glossy = False; bar = M.luz("barrido", (-5, -3.2, 2.6), (0, 0, alt * 0.5), 900, (0.45, 3.2), (1.0, 0.97, 0.92)); fr = M.luz("frente", (0.8, -6, 2.8), (0, 0, alt * 0.5), 160, (3, 1), (0.7, 0.82, 1.0)); M.luz("lado", (3.0, -0.6, 1.4), (0, 0, alt * 0.4), 70, (0.3, 2.0), (0.30, 0.55, 1.0) if ca else (1.0, 0.5, 0.2))
     pol = Z.Junta(dict(p=M.emisor("mota", cc, 1.3, lampara=False))); [pol.caja((rn.uniform(-2.2, 2.2), rn.uniform(-2.0, 4), rn.uniform(0.05, 3.2)), (0.0045,) * 3, "p", 0) for _ in range(210)]; mo = pol.objeto("motas"); T.mov += [bar, mo]; T.props += [(bar.data, "energy"), (fr.data, "energy")]
     d = 5.6 if alt < 1.6 else 5.6 * max(1, alt / 2.0); cam = base.camara((0, -5, 1), (0, 0, 1), 40, 2.8); mv = T.camara(cam, [(0, (-0.75, -d * 1.12, 0.32), (0, 0, alt * 0.50 + 0.10), (0, -0.1, alt * 0.5), 40), (1, (0.12, -d * 0.93, 0.62), (0, 0, alt * 0.50 + 0.06), (0, -0.1, alt * 0.5), 40)], DUR, curva=lambda k: 1 - (1 - lim(k)) ** 2.6, temblor=0.005)

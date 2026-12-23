@@ -10,7 +10,7 @@ def dur(x):
 out = []
 for n in pedidos:
     if e["MODO"] == "video":
-        T, k = round(dur(P[n]) * 30), int(e["POR"])
+        T, k = round(dur(P[n]) * 24), int(e["POR"])  # 24 cuadros por segundo, como el cine
         out += [dict(nombre=n, ini=i, fin=min(T, i + k - 1)) for i in range(1, T + 1, k)]
     else: out += [dict(nombre=n, ini=int(f), fin=0) for f in (e["CUADROS"].split(",") if e["CUADROS"] else P[n].get("fotos", [60]))]
 print("matriz=" + json.dumps(out)); print("videos=" + json.dumps(pedidos))
