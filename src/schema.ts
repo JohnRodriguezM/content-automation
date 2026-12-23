@@ -137,6 +137,34 @@ export const iaSchema = z.object({
   cita: z.string().max(140).optional(), // "cita": la frase (la persona va en `etiqueta`)
 });
 
+/**
+ * Plantilla "cine" (John, 23-dic): escenas realistas hechas en Blender (blender/cine) a pantalla completa, que cuentan la historia
+ * paso a paso. Cada escena trae sus tomas; la primera entra con la frase y las demás cuando se dice la palabra `al`.
+ */
+export const vivoSchema = z.discriminatedUnion("tipo", [
+  z.object({ tipo: z.literal("chat"), pregunta: z.string().max(60), respuesta: z.string().max(120).optional() }), // en el celular
+  // La IA escogiendo palabra por palabra: cada paso tiene sus candidatas y su probabilidad (la primera es la que gana)
+  z.object({ tipo: z.literal("palabras"), inicio: z.string().max(40), pasos: z.array(z.object({ al: z.string().optional(), op: z.array(z.tuple([z.string().max(14), z.number()])).min(2).max(4) })).min(1).max(6), nota: z.string().max(40).optional() }),
+  z.object({ tipo: z.literal("lineas"), titulo: z.string().max(30).optional(), lineas: z.array(z.string().max(34)).min(1).max(7) }), // reglas, código, lista
+  z.object({ tipo: z.literal("foto"), n: z.number().int().min(1).default(1) }), // foto real de la escena (imagenes[n-1]) en una valla o impresa
+  z.object({ tipo: z.literal("precio"), valor: z.string().max(12), detalle: z.string().max(24).optional() }), // etiqueta de la góndola
+]);
+export const tomaCineSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/), // nombre en blender/cine/plan.json: el video llega a public/cine/<id>.mp4
+  al: z.string().optional(), // palabra de la narración en la que entra
+  desde: z.number().min(0).optional(), // segundo de la toma donde arranca
+  vel: z.number().min(0.4).max(2.5).optional(),
+  entra: z.enum(["corte", "empuje", "fundido", "negro"]).optional(),
+  vivo: vivoSchema.optional(),
+  sonidos: z.array(z.object({ n: z.string(), v: z.number().min(0).max(1).optional(), en: z.number().optional() })).max(4).optional(), // en = segundos desde que entra la toma
+});
+export const cineSchema = z.object({
+  tomas: z.array(tomaCineSchema).min(1).max(4),
+  // Cifra o nombre grande arriba, cuando se dice la palabra `al`
+  dato: z.object({ valor: z.string().max(22), etiqueta: z.string().max(60).optional(), al: z.string().optional(), hasta: z.string().optional() }).optional(),
+  fuente: z.string().max(60).optional(), // letra pequeña arriba ("Supersociedades, 2025")
+});
+
 export const escenaSchema = z.object({
   bloque: z.enum(["gancho", "contexto", "decision", "consecuencia", "aprendizaje", "cierre"]),
   narracion: z.string().min(1),
@@ -164,6 +192,7 @@ export const escenaSchema = z.object({
   editorial: editorialSchema.optional(),
   pro: proSchema.optional(),
   ia: iaSchema.optional(),
+  cine: cineSchema.optional(),
 });
 
 export const guionSchema = z.object({
@@ -196,7 +225,8 @@ export const guionSchema = z.object({
     codigo: z.string().regex(/^[A-Z0-9-]{3,12}$/).optional(),
   }).optional(),
   // Plantilla del video. "editorial": fondo blanco y diseño de revista (clientes como JJ Autos). Sin plantilla: la del estilo.
-  plantilla: z.enum(["editorial", "pro", "ia"]).optional(),
+  plantilla: z.enum(["editorial", "pro", "ia", "cine"]).optional(),
+  cine: z.object({ musica: z.enum(["lujo", "cine", "juego", "energia", "tension"]).optional() }).optional(),
   pro: z.object({
     tema: z.enum(["recorrido", "cine", "juego", "noche"]).default("recorrido"),
     musica: z.enum(["lujo", "cine", "juego", "energia", "tension"]).optional(),
@@ -257,7 +287,7 @@ export const guionSchema = z.object({
   fuentes: z.array(z.object({ afirmacion: z.string(), url: z.string().url() })),
 }).superRefine((g, ctx) => {
   g.escenas.forEach((e, i) => {
-    if (!e.imagenes.length && !(g.plantilla === "editorial" && e.editorial) && !(g.plantilla === "pro" && (e.pro?.clips?.length || e.pro?.capa)) && !(g.plantilla === "ia" && e.ia) &&
+    if (!e.imagenes.length && !(g.plantilla === "editorial" && e.editorial) && !(g.plantilla === "pro" && (e.pro?.clips?.length || e.pro?.capa)) && !(g.plantilla === "ia" && e.ia) && !(g.plantilla === "cine" && e.cine) &&
       // Impacto (marcas de John desde el 22-dic): mejor un gráfico a pantalla completa que una foto que no tiene que ver
       !(g.narrador === "john" && !g.plantilla && !g.marca && g.id >= "2026-12-22" && e.motion?.length && e.bloque !== "gancho"))
       ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["escenas", i, "imagenes"], message: "cada escena necesita al menos 1 imagen" });
@@ -267,6 +297,8 @@ export const guionSchema = z.object({
 export type Imagen = z.infer<typeof imagenSchema>;
 export type Motion = z.infer<typeof motionSchema>;
 export type IAVisual = z.infer<typeof iaSchema>;
+export type TomaCine = z.infer<typeof tomaCineSchema>;
+export type Vivo = z.infer<typeof vivoSchema>;
 export type Escena = z.infer<typeof escenaSchema>;
 export type Guion = z.infer<typeof guionSchema>;
 export type GuionEntrada = z.input<typeof guionSchema>;

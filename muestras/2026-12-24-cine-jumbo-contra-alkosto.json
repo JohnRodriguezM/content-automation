@@ -1,0 +1,250 @@
+{
+  "id": "2026-12-24-cine-jumbo-contra-alkosto",
+  "pilar": "negocios",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "tension"
+  },
+  "portada": {
+    "texto": "[[Jumbo]] o [[Alkosto]]: uno perdió $138.000 millones",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Jumbo contra Alkosto en 2025 (Supersociedades): Colombiana de Comercio (Alkosto, Ktronix) facturó $14,58 billones y ganó $403.753 millones; Cencosud Colombia (Jumbo, Metro, Easy) facturó $4,43 billones y perdió $138.038 millones; Cencosud vende US$17.445 millones en seis países, compró Carrefour Colombia en 2012 por US$2.600 millones y firmó en junio de 2026 la compra de Makro",
+  "pregunta_principal": "¿Cuál de los dos perdió plata en 2025, Jumbo o Alkosto?",
+  "respuesta": [
+    "el dueño de Jumbo",
+    "Alkosto vendió"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Jumbo o Alkosto: uno de los dos perdió 138.000 millones de pesos en un año. ¿Cuál?",
+      "imagenes": [],
+      "destacar": [
+        "perdió",
+        "138.000"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "duelo-jumbo-alkosto"
+          },
+          {
+            "id": "monedas-caen",
+            "al": "perdió"
+          },
+          {
+            "id": "duelo-jumbo-alkosto",
+            "al": "cuál",
+            "desde": 2.2
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Primera pista: uno vende más del triple que el otro.",
+      "imagenes": [],
+      "destacar": [
+        "triple"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monedas-triple"
+          }
+        ],
+        "fuente": "Supersociedades, ingresos de 2025"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero el que vende menos aquí, afuera es un gigante.",
+      "imagenes": [],
+      "destacar": [
+        "gigante"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "tierra-seis-paises"
+          }
+        ],
+        "dato": {
+          "valor": "US$17.445 M",
+          "etiqueta": "vendió en seis países en 2025",
+          "al": "afuera"
+        },
+        "fuente": "Resultados de 2025 de la empresa"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Es chileno, y en 2012 pagó 2.600 millones de dólares por las tiendas de Carrefour.",
+      "imagenes": [],
+      "destacar": [
+        "chileno",
+        "2.600",
+        "carrefour"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "contrato-carrefour"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Al frente tenía a una familia de Medellín que vende desde 1938.",
+      "imagenes": [],
+      "destacar": [
+        "familia",
+        "1938"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "persiana-1938",
+            "entra": "negro"
+          }
+        ],
+        "fuente": "El Colombiano"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Y la familia ganó: Alkosto vendió 14,5 billones y le quedaron 403.000 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Tienda Alkosto Suba Btá",
+          "modo": "completa"
+        }
+      ],
+      "destacar": [
+        "alkosto",
+        "403.000"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "valla",
+            "vivo": {
+              "tipo": "foto",
+              "n": 1
+            }
+          },
+          {
+            "id": "tablero-alkosto",
+            "al": "14,5"
+          }
+        ],
+        "dato": {
+          "valor": "+$403.753 M",
+          "etiqueta": "de ganancia en 2025",
+          "al": "403.000"
+        },
+        "fuente": "Supersociedades · Alkosto y Ktronix"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] El que perdió fue el gigante: el dueño de Jumbo.",
+      "imagenes": [
+        {
+          "busqueda": "The Super Market 1.JPG",
+          "modo": "completa"
+        }
+      ],
+      "destacar": [
+        "gigante",
+        "jumbo"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "valla-parpadea",
+            "vivo": {
+              "tipo": "foto",
+              "n": 1
+            }
+          }
+        ],
+        "dato": {
+          "valor": "−$138.038 M",
+          "etiqueta": "Cencosud Colombia: Jumbo, Metro y Easy",
+          "al": "dueño"
+        },
+        "fuente": "Supersociedades, 2025"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "¿Y se va? No. En junio firmó la compra de Makro.",
+      "imagenes": [],
+      "destacar": [
+        "makro"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "contrato-makro"
+          }
+        ],
+        "fuente": "Falta el permiso de la SIC"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú dónde mercas?",
+      "imagenes": [],
+      "destacar": [
+        "mercas"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "duelo-jumbo-alkosto",
+            "desde": 0.4
+          }
+        ]
+      }
+    }
+  ],
+  "caption": "¿Jumbo o Alkosto? En 2025, Colombiana de Comercio, la empresa de Alkosto y Ktronix, facturó $14,58 billones y ganó $403.753 millones, según datos de la Superintendencia de Sociedades. Cencosud Colombia, la dueña de Jumbo, Metro y Easy, facturó unos $4,4 billones y perdió $138.038 millones (Valora Analitik; La República).\n\nAfuera la historia es otra: Cencosud, de Chile, vendió US$17.445 millones en seis países en 2025 y ganó US$419 millones (Forbes). Llegó a Colombia en 2008 con Easy, compró las tiendas de Carrefour en 2012 por US$2.600 millones y el 26 de junio de 2026 firmó la compra de Makro por US$158 millones, sujeta al permiso de la SIC. Colombiana de Comercio es el Grupo Corbeta, fundado en Medellín en 1938 por Santiago Mejía Olarte (El Colombiano). Las escenas son una recreación en 3D; las fotos de las tiendas son reales.",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Alkosto",
+    "#Jumbo",
+    "#Supermercados",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Colombiana de Comercio (Alkosto y Ktronix): ingresos 2025 $14,58 billones, utilidad $403.753 millones; Cencosud Colombia: $4,43 billones y pérdida de $138.037 millones (Supersociedades)",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "Las mismas cifras, y la historia de cada empresa",
+      "url": "https://www.larepublica.co/empresas/quien-es-quien-entre-los-retails-que-tienen-mayor-facturacion-en-el-mercado-4443616"
+    },
+    {
+      "afirmacion": "Colombiana de Comercio (Grupo Corbeta), fundada en 1938 en Medellín por Santiago Mejía Olarte",
+      "url": "https://www.elcolombiano.com/forjadores/historia-grupo-corbeta-empresas-medellin-FJ19670252"
+    },
+    {
+      "afirmacion": "Cencosud 2025: ingresos de US$17.445 millones en seis países y utilidad de US$419 millones",
+      "url": "https://forbes.co/2026/02/06/negocios/la-chilena-cencosud-cerro-2025-con-aumento-en-utilidades-de-704-tras-alcanzar-los-us419-millones/"
+    },
+    {
+      "afirmacion": "Cencosud compró Carrefour Colombia en octubre de 2012 por unos US$2.600 millones (72 hipermercados); ya estaba en Colombia con Easy",
+      "url": "https://cooperativa.cl/noticias/economia/retail/supermercados/cencosud-oficializo-compra-de-hipermercados-carrefour-en-colombia/2012-10-18/210943.html"
+    },
+    {
+      "afirmacion": "El 26 de junio de 2026 firmó la compra del 100 % de Makro Colombia por US$158 millones; el cierre depende del permiso de la SIC",
+      "url": "https://lexlatin.com/noticias/cencosud-adquiere-makro-colombia-expandir-formato-mayorista"
+    }
+  ]
+}

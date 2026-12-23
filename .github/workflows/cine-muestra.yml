@@ -1,0 +1,83 @@
+name: Muestra de cine
+
+# Muestras de la plantilla "cine" (escenas realistas de blender/cine) para que John las apruebe. No publica nada.
+#   paso=voz   → voz, tiempos y fotos del guion; los deja en Drive JOHN/_cine/muestras/<id>/ y escribe los tiempos en el registro
+#   paso=video → baja la voz y las tomas de Drive (JOHN/_cine/tomas/), arma el video y lo sube a la misma carpeta
+on:
+  workflow_dispatch:
+    inputs:
+      guion: { description: "muestras/<id>.json", required: true }
+      paso: { description: "voz | video | cuadros", required: true, default: "voz" }
+      cuadros: { description: "Solo paso=cuadros: segundos separados por coma", required: false, default: "" }
+
+permissions:
+  contents: read
+
+env:
+  RCLONE_CONFIG_DRIVE_TYPE: drive
+  RCLONE_CONFIG_DRIVE_SCOPE: drive
+  RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+  RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+  GUION: ${{ inputs.guion }}
+
+jobs:
+  muestra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq > /dev/null; curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+      - id: c
+        run: |
+          id=$(basename "$GUION" .json); h=$(jq -c '[.narrador, .modelo_voz, [.escenas[].narracion]]' "$GUION" | sha256sum | cut -c1-16)
+          echo "id=$id" >> "$GITHUB_OUTPUT"; echo "hash=$h" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4
+        id: voz
+        with: { path: "public/audio/${{ steps.c.outputs.id }}-*", key: "voz-${{ steps.c.outputs.id }}-${{ steps.c.outputs.hash }}" }
+      - name: Voz, fotos y tiempos
+        env:
+          ELEVENLABS_API_KEY_JOHN: ${{ secrets.ELEVENLABS_API_KEY_JOHN }}
+          ELEVENLABS_VOICE_ID_JOHN: ${{ secrets.ELEVENLABS_VOICE_ID_JOHN }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          ESTILO: documental
+          RENDER_EXTERNO: "1"
+          SIN_PORTADA: "1"
+        run: npx tsx pipeline/producir.ts "$GUION"
+      - uses: actions/cache/save@v4
+        if: steps.voz.outputs.cache-hit != 'true'
+        with: { path: "public/audio/${{ steps.c.outputs.id }}-*", key: "voz-${{ steps.c.outputs.id }}-${{ steps.c.outputs.hash }}" }
+      - name: Tiempos y fotos a Drive
+        run: |
+          id=${{ steps.c.outputs.id }}; D="drive:JOHN/_cine/muestras/$id"
+          jq -c '.escenas | to_entries[] | [.key+1, (.value.inicio*100|round/100), (.value.fin*100|round/100)]' out/$id.timing.json
+          echo "PALABRAS $(jq -c '[.palabras[] | [.texto, (.inicio*100|round/100), (.fin*100|round/100)]]' out/$id.timing.json)"
+          rclone copyto out/$id.timing.json "$D/timing.json"; for f in public/audio/$id-*.mp3; do rclone copyto "$f" "$D/$(basename "$f")"; done
+          jq -r '.props.guion.escenas[].imagenes[]? | [.archivo,.ancho,.alto,.credito,.licencia] | @tsv' out/$id-john.props.json
+          for f in $(jq -r '.props.guion.escenas[].imagenes[]?.archivo // empty' out/$id-john.props.json); do rclone copyto "public/$f" "$D/fotos/$(basename "$f")"; done
+
+      - name: Bajar las tomas
+        if: inputs.paso != 'voz'
+        run: |
+          mkdir -p public/cine; node -e '
+            const g=JSON.parse(require("fs").readFileSync(process.env.GUION,"utf8")); console.log([...new Set(g.escenas.flatMap(e=>(e.cine?.tomas??[]).map(t=>t.id)))].join("\n"))' > ids.txt
+          while read t; do rclone copyto "drive:JOHN/_cine/tomas/$t.mp4" "public/cine/$t.mp4" && echo "toma $t" || echo "::warning::falta la toma $t"; rclone copyto "drive:JOHN/_cine/tomas/$t.json" "public/cine/$t.json" 2>/dev/null || true; done < ids.txt
+          for f in public/cine/*.mp4; do echo "{\"$(basename "$f" .mp4)\":$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")}"; done | jq -s 'add' > public/cine/indice.json; cat public/cine/indice.json
+      - name: Armar
+        if: inputs.paso == 'video'
+        run: |
+          id=${{ steps.c.outputs.id }}; npx tsx pipeline/tramo.ts video out/$id-john.props.json 0 1 && npx tsx pipeline/tramo.ts unir out/$id-john.props.json 1
+          V=$(ls out/$id-john*.mp4 | head -1); d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"); echo "dura $d s, $(du -h "$V" | cut -f1)"
+          k=$(python3 -c "print(int(9.2*8*1024/$d-140))"); ffmpeg -v error -y -i "$V" -vf scale=720:-2 -c:v libx264 -preset slow -b:v ${k}k -maxrate $((k*2))k -bufsize $((k*3))k -c:a aac -b:a 128k -movflags +faststart out/ver.mp4
+          ffmpeg -v error -y -i "$V" -vf "fps=2,scale=216:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=14:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=12x8" -frames:v 1 -q:v 3 out/hoja.jpg
+          D="drive:JOHN/_cine/muestras/$id"; rclone copyto "$V" "$D/$id.mp4"; rclone copyto out/ver.mp4 "$D/$id-ver.mp4"; rclone copyto out/hoja.jpg "$D/$id-hoja.jpg"; echo listo
+      - name: Cuadros sueltos
+        if: inputs.paso == 'cuadros'
+        env: { CUADROS: "${{ inputs.cuadros }}" }
+        run: |
+          id=${{ steps.c.outputs.id }}; npx tsx pipeline/tramo.ts cuadros out/$id-john.props.json "$CUADROS"
+          for f in out/cuadros/*.jpg; do rclone copyto "$f" "drive:JOHN/_cine/muestras/$id/cuadros/$(basename "$f")"; done; echo listo

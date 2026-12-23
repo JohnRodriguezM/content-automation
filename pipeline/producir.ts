@@ -176,7 +176,7 @@ function acelerar(audio: string | null, timing: Timing): { audio: string | null;
   };
 }
 
-async function render(props: VideoProps, salida: string, id: "Video" | "Motion" | "Mixto" | "Tablero" | "Documental" | "Editorial" | "Pro" | "Impacto" | "IA") {
+async function render(props: VideoProps, salida: string, id: "Video" | "Motion" | "Mixto" | "Tablero" | "Documental" | "Editorial" | "Pro" | "Impacto" | "IA" | "Cine") {
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: PUBLIC });
   const browserExecutable = process.env.REMOTION_BROWSER || null;
   // WebGL por software (SwiftShader vía ANGLE) para las piezas 3D de src/Tres.tsx: funciona sin GPU en el runner
@@ -320,7 +320,7 @@ async function main() {
       e.imagenes.filter((im) => !im.archivo).forEach((im) => sinImagen.push(`${i + 1}: "${im.busqueda}"`));
       e.imagenes = buenas;
     });
-    const editorialSinFoto = (e: Guion["escenas"][number]) => (guion.plantilla === "editorial" && Boolean(e.editorial)) || (guion.plantilla === "pro" && Boolean(e.pro?.clips?.length || e.pro?.capa)) || (guion.plantilla === "ia" && Boolean(e.ia)) || (esImpacto(guion) && Boolean(e.motion?.length));
+    const editorialSinFoto = (e: Guion["escenas"][number]) => (guion.plantilla === "editorial" && Boolean(e.editorial)) || (guion.plantilla === "pro" && Boolean(e.pro?.clips?.length || e.pro?.capa)) || (guion.plantilla === "ia" && Boolean(e.ia)) || (guion.plantilla === "cine" && Boolean(e.cine)) || (esImpacto(guion) && Boolean(e.motion?.length));
     guion.escenas.forEach((e, i) => {
       if (e.imagenes.length || editorialSinFoto(e)) return;
       const vecina = [...guion.escenas.slice(0, i)].reverse().find((x) => x.imagenes.length) ?? guion.escenas.slice(i + 1).find((x) => x.imagenes.length);
@@ -331,7 +331,7 @@ async function main() {
   }
 
   await mkdir(OUT, { recursive: true });
-  await portada(guion, path.join(OUT, `${guion.id}-${narradorDe(guion)}-portada.jpg`));
+  if (process.env.SIN_PORTADA !== "1") await portada(guion, path.join(OUT, `${guion.id}-${narradorDe(guion)}-portada.jpg`));
   // La descripción se escribe también en modo solo-portada: así se pueden rehacer los textos sin volver a renderizar.
   // El dueño (john/sebas) va siempre en el nombre: video, portada y descripción; con eso cada archivo cae en su carpeta de Drive.
   const sufijo = flag("sin-voz") ? `${narradorDe(guion)}-sin-voz` : narradorDe(guion);
@@ -355,7 +355,8 @@ async function main() {
   const musicaDoc = doc && (await existe(path.join(PUBLIC, "sonidos", "musica-tension.mp3"))) ? "sonidos/musica-tension.mp3" : null;
   // Diseño nuevo de John (22-dic): cada video con su música (rivalidades con energía, las demás rotan)
   const impacto = doc && esImpacto(guion), ia2 = doc && esIA2(guion);
-  const propia = impacto ? musicaDe(guion) : ia2 ? musicaIA(guion) : null;
+  const cine = guion.plantilla === "cine";
+  const propia = cine ? `sonidos/musica-${guion.cine?.musica ?? "cine"}.mp3` : impacto ? musicaDe(guion) : ia2 ? musicaIA(guion) : null;
   const musica = (propia && (await existe(path.join(PUBLIC, propia))) ? propia : null) ?? musicaDoc ?? ((await existe(path.join(PUBLIC, "musica.mp3"))) ? "musica.mp3" : null);
   const efectos = doc && (await existe(path.join(PUBLIC, "sonidos", "whoosh.mp3")));
   if (doc) console.log(`  música: ${musica ?? "ninguna"} · efectos: ${efectos ? "sí" : "no"}`);
@@ -372,7 +373,7 @@ async function main() {
   const tandaLarga = !explicado && guion.narrador === "john" && guion.id >= "2026-11-30" && guion.escenas.length >= 12;
   if (tandaLarga && total < 61) console.log(`  ⚠ dura ${total.toFixed(1)} s: la tanda larga de John pasa de 1:00 (alarga el guion)`);
   if (!tandaLarga && !explicado && guion.narrador === "john" && guion.id >= "2026-12-02" && total > 55) console.log(`  ⚠ dura ${total.toFixed(1)} s: desde el 2-dic John publica de 35 a 50 s (recorta el guion)`);
-  const comp = impacto ? "Impacto" as const : ia2 ? "IA" as const : guion.plantilla === "pro" ? "Pro" as const : guion.plantilla === "editorial" ? "Editorial" as const : ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
+  const comp = cine ? "Cine" as const : impacto ? "Impacto" as const : ia2 ? "IA" as const : guion.plantilla === "pro" ? "Pro" as const : guion.plantilla === "editorial" ? "Editorial" as const : ({ mixto: "Mixto", documental: "Documental", clasico: "Video", motion: "Motion", tablero: "Tablero" } as const)[estilo];
   // E3: clip real de John al inicio, si el guion lo pide y pipeline/caras.mjs (paso anterior del workflow) dejó uno listo.
   // Video del Día (E9, John 16-dic): siempre con cara, al inicio y al final (después de la tarjeta), si hay clips.
   let apertura: VideoProps["apertura"] = null;

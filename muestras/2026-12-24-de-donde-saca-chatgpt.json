@@ -1,0 +1,271 @@
+{
+  "id": "2026-12-24-de-donde-saca-chatgpt",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "cine"
+  },
+  "portada": {
+    "texto": "¿De dónde saca [[ChatGPT]] lo que te dice?",
+    "serie": "IA por dentro"
+  },
+  "tema": "Qué pasa entre que le preguntas algo a una IA y te contesta: el viaje de la pregunta (cable submarino, centro de datos, chip, red neuronal) y cómo arma la respuesta calculando la palabra que sigue",
+  "pregunta_principal": "¿De dónde saca ChatGPT lo que contesta?",
+  "respuesta": [
+    "palabra sigue"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ChatGPT no tiene tu respuesta guardada en ningún lado. ¿Entonces de dónde la saca?",
+      "imagenes": [],
+      "destacar": [
+        "guardada",
+        "saca"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "retrato"
+          },
+          {
+            "id": "celular-chat",
+            "al": "entonces",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Qué hago de almuerzo hoy?"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sigue el rastro de tu pregunta: sale del celular y cruza el mar por un cable en el fondo.",
+      "imagenes": [],
+      "destacar": [
+        "celular",
+        "mar",
+        "cable"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Qué hago de almuerzo hoy?"
+            }
+          },
+          {
+            "id": "fondo-del-mar",
+            "al": "cruza",
+            "entra": "empuje"
+          }
+        ],
+        "fuente": "UIT (ONU): los cables submarinos llevan cerca del 99 % del tráfico internacional"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Llega a un edificio con miles de computadores prendidos día y noche.",
+      "imagenes": [],
+      "destacar": [
+        "computadores"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-pulso",
+            "entra": "empuje"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y entra a un chip que cabe en tu mano, con 208.000 millones de interruptores.",
+      "imagenes": [],
+      "destacar": [
+        "chip"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "chip-oro",
+            "entra": "empuje"
+          }
+        ],
+        "dato": {
+          "valor": "208.000 millones",
+          "etiqueta": "de interruptores en un solo chip",
+          "al": "208.000"
+        },
+        "fuente": "NVIDIA, chip Blackwell"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero ahí adentro no hay un libro. Ni una página. Ni una respuesta. Solo números.",
+      "imagenes": [],
+      "destacar": [
+        "números"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "red-dentro",
+            "entra": "negro"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y con esos números hace una sola cosa: calcular qué palabra sigue. Y la que sigue. Y la que sigue.",
+      "imagenes": [],
+      "destacar": [
+        "palabra",
+        "sigue"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "vivo": {
+              "tipo": "palabras",
+              "inicio": "Hoy te queda fácil un",
+              "pasos": [
+                {
+                  "al": "palabra",
+                  "op": [
+                    [
+                      "arroz",
+                      61
+                    ],
+                    [
+                      "pollo",
+                      22
+                    ],
+                    [
+                      "sancocho",
+                      9
+                    ]
+                  ]
+                },
+                {
+                  "al": "sigue#2",
+                  "op": [
+                    [
+                      "con",
+                      74
+                    ],
+                    [
+                      "chino",
+                      15
+                    ],
+                    [
+                      "blanco",
+                      6
+                    ]
+                  ]
+                },
+                {
+                  "al": "sigue#3",
+                  "op": [
+                    [
+                      "pollo",
+                      58
+                    ],
+                    [
+                      "huevo",
+                      27
+                    ],
+                    [
+                      "atún",
+                      8
+                    ]
+                  ]
+                }
+              ],
+              "nota": "ejemplo ilustrativo"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Por eso, cuando no sabe, a veces no se calla: te inventa algo que suena perfecto.",
+      "imagenes": [],
+      "destacar": [
+        "inventa",
+        "perfecto"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "retrato-duda"
+          },
+          {
+            "id": "celular-inventa",
+            "al": "inventa",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Quién inventó el celular?",
+              "respuesta": "Simón Bolívar, en 1819."
+            }
+          }
+        ],
+        "fuente": "OpenAI, «Why language models hallucinate»"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué es lo más raro que te ha inventado?",
+      "imagenes": [],
+      "destacar": [
+        "raro"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "retrato",
+            "desde": 1.6
+          }
+        ]
+      }
+    }
+  ],
+  "caption": "¿De dónde saca ChatGPT lo que te contesta? Tu pregunta sale del celular, viaja por fibra óptica (según la UIT, los cables submarinos llevan cerca del 99 % del tráfico internacional de internet) y llega a centros de datos llenos de chips como el Blackwell de NVIDIA, de 208.000 millones de transistores. Adentro no hay un archivo con respuestas: el modelo son miles de millones de números con los que calcula, una por una, la palabra que más probablemente sigue. Los chats de hoy también pueden buscar en internet, pero la respuesta se escribe igual: palabra por palabra. Y como en su entrenamiento adivinar daba más puntos que decir «no sé», a veces inventa con toda seguridad (OpenAI, 2025). Las imágenes son una recreación en 3D y el ejemplo del celular es inventado a propósito.\n\nFuentes: UIT (2026), NVIDIA, IBM Think, CSET de Georgetown, OpenAI (5 sep. 2025).",
+  "hashtags": [
+    "#InteligenciaArtificial",
+    "#ChatGPT",
+    "#IA",
+    "#Tecnologia",
+    "#ComoFunciona"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Los cables submarinos llevan cerca del 99 % del tráfico internacional de internet (UIT)",
+      "url": "https://www.itu.int/en/mediacentre/backgrounders/pages/submarine-cable-resilience.aspx"
+    },
+    {
+      "afirmacion": "Las GPU Blackwell tienen 208.000 millones de transistores (NVIDIA)",
+      "url": "https://nvidia.com/blackwell"
+    },
+    {
+      "afirmacion": "GPT-3 es un conjunto de 175.000 millones de números (parámetros), unos 350 GB (IBM Think)",
+      "url": "https://www.ibm.com/think/news/what-does-ai-look-like"
+    },
+    {
+      "afirmacion": "Un modelo de lenguaje recibe un texto y predice qué palabra sigue, y repite el proceso (CSET, Georgetown)",
+      "url": "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/"
+    },
+    {
+      "afirmacion": "Los modelos inventan con seguridad porque el entrenamiento y las evaluaciones premian adivinar por encima de reconocer que no saben (OpenAI, 5-sep-2025)",
+      "url": "https://openai.com/index/why-language-models-hallucinate/"
+    }
+  ]
+}
