@@ -237,7 +237,8 @@ export const guionSchema = z.object({
   }).optional(),
   // Plantilla del video. "editorial": fondo blanco y diseño de revista (clientes como JJ Autos). Sin plantilla: la del estilo.
   plantilla: z.enum(["editorial", "pro", "ia", "cine"]).optional(),
-  cine: z.object({ musica: z.enum(["lujo", "cine", "juego", "energia", "tension"]).optional() }).optional(),
+  // portada = segundo del video que queda de portada (con el título encima, antes del primer corte)
+  cine: z.object({ musica: z.enum(["lujo", "cine", "juego", "energia", "tension"]).optional(), portada: z.number().min(0).max(2.4).optional() }).optional(),
   pro: z.object({
     tema: z.enum(["recorrido", "cine", "juego", "noche"]).default("recorrido"),
     musica: z.enum(["lujo", "cine", "juego", "energia", "tension"]).optional(),

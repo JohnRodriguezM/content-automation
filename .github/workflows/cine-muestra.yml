@@ -40,7 +40,7 @@ jobs:
             rclone moveto "$F/$POR-john-cine.mp4" "$F/$POR-john-cine.mp4.fuera"
             rclone lsf "$F/" --files-only --include "$POR-john*.bak" | while read -r n; do rclone moveto "$F/$n" "$F/${n%.bak}"; echo "vuelve ${n%.bak}"; done; exit 0
           fi
-          rclone copyto "$M/$id.mp4" nuevo.mp4; ffmpeg -v error -y -i nuevo.mp4 -frames:v 1 -q:v 2 portada.jpg; ffprobe -v error -show_entries format=duration:stream=width,height,r_frame_rate -of compact nuevo.mp4
+          rclone copyto "$M/$id.mp4" nuevo.mp4; rclone copyto "$M/$id-portada.jpg" portada.jpg; ffprobe -v error -show_entries format=duration:stream=width,height,r_frame_rate -of compact nuevo.mp4
           rclone lsf "$F/" --files-only --include "$POR-john*.mp4" --include "$POR-john-portada.jpg" | while read -r n; do rclone moveto "$F/$n" "$F/$n.bak"; echo "guardado $n.bak"; done
           rclone copyto nuevo.mp4 "$F/$POR-john-cine.mp4"; rclone copyto portada.jpg "$F/$POR-john-portada.jpg"; rclone lsf "$F/" --files-only --include "$POR-john*"
   muestra:
@@ -97,7 +97,8 @@ jobs:
           V=$(ls out/$id-john*.mp4 | head -1); d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"); echo "dura $d s, $(du -h "$V" | cut -f1)"
           k=$(python3 -c "print(int(9.2*8*1024/$d-140))"); ffmpeg -v error -y -i "$V" -vf scale=720:-2 -c:v libx264 -preset slow -b:v ${k}k -maxrate $((k*2))k -bufsize $((k*3))k -c:a aac -b:a 128k -movflags +faststart out/ver.mp4
           ffmpeg -v error -y -i "$V" -vf "fps=2,scale=216:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=14:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=12x8" -frames:v 1 -q:v 3 out/hoja.jpg
-          D="drive:JOHN/_cine/muestras/$id"; rclone copyto "$V" "$D/$id.mp4"; rclone copyto out/ver.mp4 "$D/$id-ver.mp4"; rclone copyto out/hoja.jpg "$D/$id-hoja.jpg"; echo listo
+          ffmpeg -v error -y -ss "$(jq -r '.cine.portada // 0.4' "$GUION")" -i "$V" -frames:v 1 -q:v 2 out/portada.jpg
+          D="drive:JOHN/_cine/muestras/$id"; rclone copyto "$V" "$D/$id.mp4"; rclone copyto out/ver.mp4 "$D/$id-ver.mp4"; rclone copyto out/hoja.jpg "$D/$id-hoja.jpg"; rclone copyto out/portada.jpg "$D/$id-portada.jpg"; echo listo
       - name: Cuadros sueltos
         if: inputs.paso == 'cuadros'
         env: { CUADROS: "${{ inputs.cuadros }}" }

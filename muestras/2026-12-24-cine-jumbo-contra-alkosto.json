@@ -4,7 +4,8 @@
   "narrador": "john",
   "plantilla": "cine",
   "cine": {
-    "musica": "tension"
+    "musica": "tension",
+    "portada": 1.6
   },
   "portada": {
     "texto": "[[Jumbo]] o [[Alkosto]]\n¿cuál perdió plata?",
@@ -45,6 +46,11 @@
                 "v": 0.5,
                 "en": 1.72
               }
+            ],
+            "zoom": 1.08,
+            "foco": [
+              0.5,
+              0
             ]
           },
           {

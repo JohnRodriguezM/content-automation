@@ -139,6 +139,6 @@ jobs:
         run: |
           id=${{ needs.preparar.outputs.id }}; P=$(ls out/$id-*.props.json | head -1); npx tsx pipeline/tramo.ts video "$P" 0 1; npx tsx pipeline/tramo.ts unir "$P" 1
           V=$(ls out/$id-john*.mp4 | head -1); d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"); echo "dura $d s, $(du -h "$V" | cut -f1)"
-          ffmpeg -v error -y -ss 0.4 -i "$V" -frames:v 1 -q:v 2 "out/$id-john-portada.jpg"
+          ffmpeg -v error -y -ss "$(jq -r '.cine.portada // 0.4' "$GUION")" -i "$V" -frames:v 1 -q:v 2 "out/$id-john-portada.jpg"
           ffmpeg -v error -y -i "$V" -vf "fps=24/$d,scale=270:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x4" -frames:v 1 -q:v 4 "${V%.mp4}.hoja.jpg"
           rclone copy out/ "drive:${CARPETA:-JOHN/${id:0:10}}/" --include "$id-*.mp4" --include "$id-*.descripcion.txt" --include "$id-*.apertura.json" --include "$id-*portada.jpg" --include "$id-*.hoja.jpg" -v 2>&1 | grep -i "copied" || true

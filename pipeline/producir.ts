@@ -398,7 +398,7 @@ async function main() {
     if (!apertura) console.log(`  ⚠ ${guion.dia ? "video del Día" : "el guion pide cara"} pero no hay clip de apertura listo: sale sin apertura`);
   }
   // Diseño nuevo: el cuadro 0 ya es la portada (con cara o sin ella). El publicador usa este milisegundo en TikTok.
-  if ((impacto || ia2 || cine) && !apertura) await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: 0, portadaMs: 400 }) + "\n");
+  if ((impacto || ia2 || cine) && !apertura) await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: 0, portadaMs: cine ? Math.round((guion.cine?.portada ?? 0.4) * 1000) : 400 }) + "\n");
   // Videos largos (formato "explicado", hasta 3:00): el render de un solo job no alcanza (3D por software, ~45 s de
   // render por segundo de video). Con RENDER_EXTERNO=1 se guardan las props y producir-largo.yml lo renderiza por tramos
   // en paralelo (pipeline/tramo.ts) y los une.

@@ -77,8 +77,8 @@ la historia.
 
 ## Cómo se escribe
 
-`"plantilla": "cine"`, `"cine": {"musica": "cine" | "tension" | …}`, `portada.texto` con `\n` entre líneas (cada una llena el ancho) y en cada
-escena `"imagenes": []` (o la foto real) y su `cine`:
+`"plantilla": "cine"`, `"cine": {"musica": "cine" | "tension" | …, "portada": 1.6}` (`portada` = segundo del video que queda en el perfil),
+`portada.texto` con `\n` entre líneas (dos líneas; cada una llena el ancho) y en cada escena `"imagenes": []` (o la foto real) y su `cine`:
 
 ```json
 {"narracion": "Y la familia ganó: Alkosto vendió 14,5 billones…",

@@ -246,13 +246,14 @@ const Marcado: React.FC<{ t: string }> = ({ t }) => <>{t.split(/(\[\[[^\]]+\]\])
 
 /** Ancho aproximado de un texto en Anton mayúscula, en em. */
 const anchoAnton = (t: string) => [...t.toUpperCase()].reduce((n, x) => n + (/[.,:;'!¡|I1]/.test(x) ? 0.27 : /\s/.test(x) ? 0.23 : /[MW]/.test(x) ? 0.62 : 0.475), 0);
-/** El cuadro 0 es la portada: el título va sobre la escena más fuerte y se va antes del primer cambio de toma. Cada línea (\n) llena el ancho. */
+/** El cuadro 0 es la portada: el título va sobre la escena más fuerte y se va antes del primer cambio de toma. Cada línea (\n) llena el ancho.
+ *  Va debajo de y=240 porque el perfil de Instagram y el de TikTok recortan a 3:4 (de y=240 a y=1680). */
 const Titulo: React.FC<{ texto: string; hasta: number }> = ({ texto, hasta }) => {
   const f = useCurrentFrame();
   if (f >= hasta) return null;
   const p = interpolate(f, [hasta - 6, hasta], [0, 1], clamp);
   return (
-    <div style={{ position: "absolute", left: 60, right: 60, top: 148, textAlign: "center", fontFamily: GRANDE, textTransform: "uppercase", color: "#fff", textShadow: SOMBRA, letterSpacing: 0.5, opacity: 1 - p, transform: `translateY(${-24 * p}px)` }}>
+    <div style={{ position: "absolute", left: 60, right: 60, top: 254, textAlign: "center", fontFamily: GRANDE, textTransform: "uppercase", color: "#fff", textShadow: SOMBRA, letterSpacing: 0.5, opacity: 1 - p, transform: `translateY(${-24 * p}px)` }}>
       {texto.split("\n").map((l, i) => <div key={i} style={{ fontSize: Math.min(168, 930 / anchoAnton(l.replace(/\[\[|\]\]/g, ""))), lineHeight: 1.13, whiteSpace: "nowrap" }}><Marcado t={l} /></div>)}
     </div>
   );
