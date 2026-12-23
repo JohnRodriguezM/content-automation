@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-23-detodito-pepsico-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Dónde nació [[Margarita]]?",
+    "dato": "Antes de ser de PepsiCo",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Cómo PepsiCo se quedó con Margarita, la marca de DeTodito: Productos Alimenticios Margarita, empresa bogotana de una familia (fundador Félix Asencio, según Semana) que empezó vendiendo papas fritas en una cigarrería del centro de Bogotá con dos empleados y unos veinte paquetes al día; Frito Lay (PepsiCo) llegó a Colombia en 1996 comprando Cronch y JackSnacks, no pudo quitarle el mercado y la compró en 2000 (aprobación a finales de agosto de 2000); en 1999 Margarita vendía unos US$34 millones y las marcas de Frito Lay en Colombia, US$11 millones",
+  "pregunta_principal": "¿Dónde nació Margarita?",
+  "respuesta": [
+    "cigarrería"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que DeTodito es de PepsiCo. Pero Margarita nació aquí. ¿Sabes dónde?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "papas onduladas en su bolsa #1555512"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "papas de paquete de cerca #3738001"
+        }
+      ],
+      "destacar": [
+        "Margarita"
+      ],
+      "titulo": "¿Dónde [[nació]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fue de una familia colombiana durante medio siglo.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tienda antigua con balanza #1517586"
+        }
+      ],
+      "destacar": [
+        "familia colombiana"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "50 años",
+          "etiqueta": "en manos de una familia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Frito Lay, la de PepsiCo, llegó en 1996.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Frito Lay.JPG"
+        }
+      ],
+      "destacar": [
+        "1996"
+      ],
+      "fecha": "1996",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Llega [[Frito Lay]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] No pudo quitarle el mercado. Así que la compró.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "apretón de manos de negocio #3100563"
+        }
+      ],
+      "destacar": [
+        "la compró"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Si no puedes ganarle, [[cómprala]]",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 1999 Margarita vendía 34 millones de dólares. Frito Lay aquí, 11.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "billete de dólar #84594"
+        }
+      ],
+      "destacar": [
+        "34 millones"
+      ],
+      "fecha": "1999",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "US$11 M",
+            "texto": "Frito Lay en Colombia",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "US$34 M",
+            "texto": "Margarita",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] La familia vendió en 2000. Todo empezó en una cigarrería del centro de Bogotá.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Avenida carrera Séptima, casa con columnas, centro de Bogotá.JPG"
+        }
+      ],
+      "destacar": [
+        "cigarrería"
+      ],
+      "fecha": "2000",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Centro de Bogotá · Margarita"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Dos empleados y unos veinte paquetes al día.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "caja registradora antigua #3527225"
+        }
+      ],
+      "destacar": [
+        "veinte paquetes"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "2 empleados"
+            },
+            {
+              "icono": "reloj",
+              "texto": "~20 paquetes al día"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "papas volando fondo amarillo #2640743"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Dónde nació Margarita, la marca de DeTodito? Antes de ser de PepsiCo, Productos Alimenticios Margarita era una empresa bogotana de una familia: según El Tiempo (19 sep. 2000), arrancó vendiendo papas fritas en una cigarrería del centro de Bogotá, con dos empleados y unos veinte paquetes al día, y creció durante medio siglo. Semana (ago. 2001) cuenta que la fundó Félix Asencio.\n\nFrito Lay, la filial de snacks de PepsiCo, entró a Colombia en 1996 comprando las marcas Cronch y JackSnacks. Según Semana, no logró quitarle el mercado a Margarita y decidió comprarla; la familia vendió en 2000. El regulador colombiano aprobó el negocio a finales de agosto de 2000. En 1999, los pasabocas de Margarita vendieron unos US$34 millones y las marcas de Frito Lay en Colombia, US$11 millones (Just Food, 8 sep. 2000).\n\nFuentes: El Tiempo (19 sep. 2000), Semana (16 ago. 2001), Just Food (8 sep. 2000).",
+  "hashtags": [
+    "#PapasMargarita",
+    "#DeTodito",
+    "#PepsiCo",
+    "#Mecato",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Productos Alimenticios Margarita, empresa bogotana, empezó en una cigarrería del centro de Bogotá con dos empleados y unos veinte paquetes al día; creció durante medio siglo; adquirida por Frito Lay, filial de PepsiCo",
+      "url": "https://www.eltiempo.com/archivo/documento/MAM-1249757"
+    },
+    {
+      "afirmacion": "Margarita, empresa familiar fundada por Félix Asencio hace unos 50 años (2001); Frito Lay no pudo quitarle el mercado y decidió comprarla; la familia la vendió en 2000",
+      "url": "https://www.semana.com/productos-margarita/7772/"
+    },
+    {
+      "afirmacion": "Frito Lay entró a Colombia en 1996 (Cronch y JackSnacks); compró las empresas de pasabocas del grupo Margarita, aprobación a finales de agosto de 2000; en 1999 Margarita vendió unos US$34 millones y las marcas de Frito Lay en Colombia US$11 millones",
+      "url": "https://www.just-food.com/news/usa-frito-lay-gets-aggressive-in-latin-american-snack-sector"
+    },
+    {
+      "afirmacion": "DeTodito es una marca de PepsiCo (como Margarita)",
+      "url": "https://www.portafolio.co/negocios/empresas/las-papas-que-se-utilizan-para-fabricar-la-marca-margarita-y-de-todito-519460"
+    }
+  ],
+  "copy": {
+    "gancho": "Margarita no nació gringa 🥔 PepsiCo trató de ganarle en Colombia y no pudo.",
+    "cuerpo": "Era de una familia colombiana y en 1999 vendía el triple que Frito Lay aquí. Así terminó siendo de PepsiCo.",
+    "envio": "a quien jura que el mejor paquete es el de pollo",
+    "pregunta": "¿Margarita de limón, de pollo o natural?",
+    "busqueda": "¿Cómo empezaron las papas Margarita?"
+  },
+  "fijado": "¿DeTodito o paquete de Margarita solo? Escoge uno 👇"
+}
