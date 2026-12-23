@@ -1,5 +1,5 @@
 """
-El negocio se cierra: un sello cae sobre el contrato. p.sello: "VENDIDO" | "COMPRADO" | "APROBADO" | "NEGADO"…; p.titulo del documento; p.lineas (partes).
+El negocio se cierra: un sello cae sobre el contrato. p.sello: "VENDIDO" | "COMPRADO" | "APROBADO" | "NEGADO"…; p.titulo del documento; p.lineas (partes); p.tc = segundo en que cae.
 """
 import bpy, math, random, numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -10,8 +10,8 @@ LENTE = dict(resplandor=0.35, umbral=1.0, tam=0.5, dispersion=0.012)
 def hoja(p, W=1536, H=2048):
     rn = random.Random(2); im = Image.new("RGB", (W, H), (236, 230, 214)); d = ImageDraw.Draw(im); t = p.get("titulo", "CONTRATO DE COMPRAVENTA"); f = placa.fuente(84, "sans")
     while d.textlength(t, font=f) > W - 240: f = placa.fuente(f.size - 4, "sans")
-    d.text((W / 2 - d.textlength(t, font=f) / 2, 170), t, font=f, fill=(28, 26, 24)); d.line([(180, 300), (W - 180, 300)], fill=(40, 36, 32), width=5); y = 370; f2 = placa.fuente(46, "sans")
-    for q in p.get("lineas", ["Vendedor: la compañía", "Comprador: el grupo"]): d.text((180, y), q, font=f2, fill=(30, 28, 26)); y += 84
+    d.text((W / 2 - d.textlength(t, font=f) / 2, 170), t, font=f, fill=(28, 26, 24)); d.line([(180, 300), (W - 180, 300)], fill=(40, 36, 32), width=5); y = 370; f2 = placa.fuente(58, "sans")
+    for q in p.get("lineas", ["Vendedor: la compañía", "Comprador: el grupo"]): d.text((180, y), q, font=f2, fill=(30, 28, 26)); y += 96
     y += 40
     while y < H - 480:
         x = 180; fin = W - 180 - (rn.randint(200, 700) if rn.random() < 0.16 else 0)
@@ -26,7 +26,8 @@ def tinta(txt, W=1536, H=2048, col=(176, 18, 22)):
     a = np.asarray(S, np.float32) / 255; g = np.random.default_rng(4); n = Image.fromarray((g.random((106, 326)) * 255).astype(np.uint8)).resize((1300, 424), Image.BICUBIC).crop((0, 0, 1300, 420)); n2 = Image.fromarray((g.random((420, 1300)) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2)); a = a * np.clip(1.55 - 1.0 * np.asarray(n, np.float32) / 255, 0.35, 1) * np.clip(2.1 - 2.2 * np.asarray(n2, np.float32) / 255, 0.35, 1)
     r = Image.fromarray((np.clip(a, 0, 1) * 235).astype(np.uint8)).rotate(11, expand=True, resample=Image.BICUBIC); m = Image.new("L", (W, H), 0); m.paste(r, (int(W / 2 - r.size[0] / 2), int(H * 0.52 - r.size[1] / 2))); return m
 def arma(p):
-    T = Toma(); rn = random.Random(3); W, H = 0.216, 0.288; A = hoja(p); K = tinta(str(p.get("sello", "VENDIDO")).upper())
+    global TC
+    TC = float(p.get("tc", 1.30)); T = Toma(); rn = random.Random(3); W, H = 0.216, 0.288; A = hoja(p); K = tinta(str(p.get("sello", "VENDIDO")).upper())
     def im(n, q, nc=False): q = q.convert("RGB"); w, h = q.size; a = np.ones((h, w, 4), np.float32); a[..., :3] = np.flipud(np.asarray(q, np.float32) / 255); i = bpy.data.images.new(n, w, h); i.colorspace_settings.name = "Non-Color" if nc else "sRGB"; i.pixels.foreach_set(a.ravel()); i.update(); i.pack(); return i
     m, n, b, _ = M.nuevo("papel"); uv = n("ShaderNodeTexCoord").outputs["UV"]; co = n("ShaderNodeTexCoord").outputs["Object"]; pa = n("ShaderNodeTexImage", {"Vector": uv}, image=im("hoja", A)).outputs[0]; ti = n("ShaderNodeSeparateColor", {"Color": n("ShaderNodeTexImage", {"Vector": uv}, image=im("tinta", K, True)).outputs[0]}).outputs[0]; pu = n("ShaderNodeValue"); on = n.m("MULTIPLY", ti, pu.outputs[0]); fi = n.ruido(co, 1500, 3, 0.7)
     n.pon(b, "Base Color", n.mezcla(n.m("MULTIPLY", on, 0.93), n.mezcla(n.rango(n.ruido(co, 18, 5), 0.4, 0.75, 0, 0.12), pa, (0.42, 0.33, 0.20)), (0.36, 0.006, 0.010))); n.pon(b, "Roughness", n.m("SUBTRACT", 0.72, n.m("MULTIPLY", on, 0.30))); n.pon(b, "Specular IOR Level", 0.35); n.pon(b, "Normal", n("ShaderNodeBump", {"Strength": 0.22, "Distance": 0.0002, "Height": n.m("ADD", fi, n.m("MULTIPLY", n.ruido(co, 60, 2), 1.4))}).outputs[0])

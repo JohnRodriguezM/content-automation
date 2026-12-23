@@ -1,6 +1,6 @@
 """
 Pasillo de un centro de datos: racks llenos, luces de estado, bandejas de cable y un robot chiquito mirando hacia arriba.
-p: robot (color o null), camara ("avanza" | "alto"), apaga (true = se va apagando desde el fondo), alerta (true = luces rojas).
+p: robot (color o null), camara ("avanza" | "alto"), apaga (true = se va apagando desde el fondo), alerta (true = luces rojas), pulso (true = un pulso dorado entra por el cable del techo y alumbra los racks a su paso).
 """
 import bpy, math, random
 import mat as M, base, sets, piezas as Z, arma as A, post
@@ -77,6 +77,13 @@ def arma(p):
     j.objeto("techo"); luzm, c3 = Z.tubo("lineal", (1.0, 0.10, 0.06) if al else (0.62, 0.80, 1.0), 7.0 if al else 13.0); jl = Z.Junta(dict(l=luzm, b=ng)); jl.caja((0, 0, 0), (0.055, 1.02, 0.020), "l", 0.004).caja((0, 0, 0.022), (0.075, 1.06, 0.024), "b", 0.003); ml = jl.malla("lineal")
     for k in range(9): Z.copia("lineal", ml, (0, -0.9 + k * 1.2, 2.66))
     corte.append(c3)
+    # el cable por donde llega la pregunta
+    pu = None
+    if p.get("pulso"):
+        oro = (1.0, 0.50, 0.10); mp_, np_, bp_, _ = M.nuevo("cable_pulso"); Y_ = np_("ShaderNodeSeparateXYZ", {"Vector": np_("ShaderNodeNewGeometry").outputs["Position"]}).outputs[1]; tp = np_("ShaderNodeValue"); x_ = np_.m("FLOORED_MODULO", np_.m("SUBTRACT", Y_, np_.m("SUBTRACT", 9.0, np_.m("MULTIPLY", tp.outputs[0], 6.0))), 8.4)
+        np_.pon(bp_, "Base Color", (0.05, 0.035, 0.02)); np_.pon(bp_, "Roughness", 0.35); np_.pon(bp_, "Emission Color", oro); np_.pon(bp_, "Emission Strength", np_.m("ADD", 0.25, np_.m("MULTIPLY", np_.m("EXPONENT", np_.m("MULTIPLY", x_, -1.7)), 60.0))); jp = Z.Junta(dict(p=M.sin_muestreo(mp_)))
+        for s in (-1, 1): jp.cil((s * 0.455, 4.5, 2.375), 0.016, 13, "p", "Y", 16, 0)
+        jp.objeto("cable_pulso"); pu = [M.luz(f"pulso{k}", (s * 0.40, 0, 2.28), (0, 0, 0), 0.0, (0.1, 0.1), oro, tipo="POINT") for k, s in enumerate((-1, 1, -1, 1))]; [setattr(q.data, "shadow_soft_size", 0.12) for q in pu]; T.mov += pu; T.props += [(q.data, "energy") for q in pu] + [(tp.outputs[0], "default_value")]
     # al fondo, una puerta de vidrio con luz
     pz = M.emisor("puerta", (1.0, 0.20, 0.10) if al else (0.22, 0.50, 1.0), 0.0 if ap else 0.55); sets.plano("puerta", (0, 8.55, 1.10), (0.94, 2.0), pz, (math.pi / 2, 0, 0)); mc = Z.Junta(dict(b=ng))
     for x in (-0.5, 0, 0.5): mc.caja((x, 8.50, 1.1), (0.035, 0.05, 2.2), "b", 0.004)
@@ -92,6 +99,9 @@ def arma(p):
     T.props += [(x, "default_value") for x in reloj + corte] + [(lk.data, "energy"), (lc.data, "energy")]
     def anima(t):
         mv(t)
+        if pu:
+            tp.outputs[0].default_value = t
+            for k, q in enumerate(pu): y = (9.0 - t * 6.0 + (8.4 if k > 1 else 0)); y = y if y > -2.4 else y + 16.8; q.location.y = y; q.data.energy = 95.0 * lim((y + 2.4) / 1.2) * lim((9.0 - y) / 0.6)
         for x in reloj: x.default_value = t
         y = 1e6
         if ap: y = [8.4, 7.2, 6.0, 4.8, 3.6, 2.4, 1.2, -0.3, -5][min(8, max(0, int((t - 0.7) / 0.36)))] if t > 0.7 else 1e6

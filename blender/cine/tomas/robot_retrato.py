@@ -1,4 +1,4 @@
-"""Retrato del robot en la bodega: mira, parpadea y vuelve a mirar a la cámara. p: color, ojos, texto."""
+"""Retrato del robot en la bodega: mira, parpadea y vuelve a mirar a la cámara. p: color, ojos; gesto "duda" = no sabe: mira a los lados, ladea la cabeza y al final sonríe."""
 import bpy, math
 import mat as M, base, sets, arma as A
 from toma import Toma, suave, mix, pulso
@@ -15,6 +15,15 @@ def arma(p):
     M.luz("contra2", (-0.85, 0.75, 0.9), (0, 0, 0.5), 9, (0.15, 1.2), (1.0, 0.42, 0.20)); M.luz("tira", (-0.55, -1.5, 1.25), (0, 0, 0.6), 5.0, (0.10, 1.1), (0.85, 0.93, 1.0))
     cam = base.camara((0.2, -1.3, 0.6), (0, 0, 0.515), 66, 2.0); mv = T.camara(cam, [(0, (0.42, -1.42, 0.52), (0, 0, 0.50), (0, -0.1, 0.60), 62), (1, (0.02, -1.12, 0.62), (0, 0, 0.545), (0, -0.1, 0.60), 66)], DUR)
     T.mov += r.huesos()
+    if p.get("gesto") == "duda":
+        M.excluye([bpy.data.objects[k] for k in ("clave", "tira")], [o for o in r.ob if "visor" in o.name])
+        ruta = [(0, (-0.36, -1.30, 0.60), (0, 0, 0.545), (0, -0.1, 0.60), 64), (1, (-0.10, -1.06, 0.60), (0, 0, 0.565), (0, -0.1, 0.60), 66)]; mv = T.camara(cam, ruta, DUR); fin_ = float(p.get("sonrie", DUR * 0.80))
+        def an2(t):
+            mv(t); n = pulso(t, 1.0, 3); a = suave((t - 0.10) / 0.40); b = suave((t - 0.95) / 0.45); c = suave((t - fin_ + 0.12) / 0.35)
+            r.cara(0.05 + 0.34 * a - 0.62 * b + 0.30 * c + n[0] * 0.012, -0.10 * a - 0.06 * b + 0.10 * c, 0.10 * a - 0.26 * b + 0.18 * c); r.torso.rotation_euler = (n[1] * 0.006, 0, 0.05 * a - 0.10 * b + 0.05 * c); r.torso.location.z = 0.325 + 0.0016 * math.sin(t * 2.1) + 0.006 * c; r.brazo(1, 0.35 + n[0] * 0.02, 0.10, 0.9 + 0.35 * b * (1 - c)); r.brazo(-1, 0.15 + n[2] * 0.02, 0.10, 0.5)
+        def vi2(t):
+            a = suave((t - 0.10) / 0.22); b = suave((t - 0.95) / 0.22); f = "feliz" if t > fin_ else ("duda" if t > 0.95 else "normal"); r.visor.pinta(f, abre=parpadeo(t, (0.88, fin_ - 0.06)), mira=(1.0 * a - 1.9 * b, 0.75 * a) if t <= fin_ else (0, 0))
+        T.anima = an2; T.vivo = vi2; return T
     def anima(t):
         mv(t); k = suave((t - 0.5) / 0.7) - suave((t - 2.6) / 0.8); n = pulso(t, 1.0, 3)
         r.cara(0.12 + 0.42 * k + n[0] * 0.012, 0.02 - 0.05 * k + n[1] * 0.010, 0.05 * k + n[2] * 0.01); r.torso.rotation_euler = (n[1] * 0.006, 0, 0.05 * k + n[0] * 0.008); r.torso.location.z = 0.325 + 0.0016 * math.sin(t * 2.1)

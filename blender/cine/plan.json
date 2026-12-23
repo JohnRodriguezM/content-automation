@@ -338,5 +338,258 @@
   "p": {
    "gana": "der"
   }
+ },
+ "duelo-jumbo-alkosto": {
+  "toma": "duelo",
+  "dur": 5.0,
+  "fotos": [
+   46
+  ],
+  "p": {
+   "vista": "lado",
+   "choque": 1.75
+  }
+ },
+ "monedas-caen": {
+  "toma": "monedas",
+  "dur": 3.6,
+  "fotos": [
+   24
+  ],
+  "p": {
+   "valores": [
+    1
+   ],
+   "cae": true,
+   "armada": true,
+   "tc": 0.4,
+   "lento": 0.13
+  }
+ },
+ "monedas-triple": {
+  "toma": "monedas",
+  "dur": 3.8,
+  "fotos": [
+   46
+  ],
+  "p": {
+   "valores": [
+    14.5,
+    4.4
+   ]
+  }
+ },
+ "tierra-seis-paises": {
+  "toma": "tierra",
+  "dur": 4.5,
+  "fotos": [
+   90
+  ],
+  "p": {
+   "centro": [
+    -14,
+    -68
+   ],
+   "pares": [
+    [
+     "santiago",
+     "baires"
+    ],
+    [
+     "santiago",
+     "lima"
+    ],
+    [
+     "santiago",
+     "sao"
+    ],
+    [
+     "santiago",
+     "bogota"
+    ],
+    [
+     "santiago",
+     "miami"
+    ]
+   ],
+   "color": [
+    1.0,
+    0.55,
+    0.12
+   ],
+   "sale": 1.0
+  }
+ },
+ "contrato-carrefour": {
+  "toma": "contrato",
+  "dur": 4.9,
+  "fotos": [
+   59
+  ],
+  "p": {
+   "sello": "COMPRADO",
+   "tc": 0.75,
+   "lineas": [
+    "Vende: Carrefour Colombia",
+    "Compra: ████████",
+    "Precio: US$ 2.600 millones"
+   ]
+  }
+ },
+ "persiana-1938": {
+  "toma": "persiana",
+  "dur": 4.9,
+  "fotos": [
+   84
+  ],
+  "p": {
+   "accion": "abre",
+   "letrero": "DESDE 1938",
+   "neon": [
+    1.0,
+    0.42,
+    0.08
+   ]
+  }
+ },
+ "valla": {
+  "toma": "valla",
+  "dur": 2.3,
+  "fotos": [
+   45
+  ],
+  "p": {
+   "prende": 1.28
+  }
+ },
+ "tablero-alkosto": {
+  "toma": "tablero",
+  "dur": 5.4,
+  "fotos": [
+   40
+  ],
+  "p": {
+   "lineas": [
+    "$14,5",
+    "BILLONES"
+   ],
+   "lineas2": [
+    "+$403.753",
+    "MILLONES"
+   ],
+   "t2": 2.3,
+   "color": "amarillo"
+  }
+ },
+ "valla-parpadea": {
+  "toma": "valla",
+  "dur": 3.1,
+  "fotos": [
+   62
+  ],
+  "p": {
+   "prende": 2.1,
+   "falla": true
+  }
+ },
+ "contrato-makro": {
+  "toma": "contrato",
+  "dur": 3.7,
+  "fotos": [
+   70
+  ],
+  "p": {
+   "sello": "FIRMADO",
+   "tc": 2.2,
+   "lineas": [
+    "Vende: Makro Colombia",
+    "Compra: el gigante chileno",
+    "Precio: US$ 158 millones"
+   ]
+  }
+ },
+ "celular-chat": {
+  "toma": "pantallas",
+  "dur": 5.2,
+  "fotos": [
+   62
+  ],
+  "p": {
+   "tipo": "telefono",
+   "tono": "blanco",
+   "robot": "cian"
+  }
+ },
+ "fondo-del-mar": {
+  "toma": "mar",
+  "dur": 2.7,
+  "fotos": [
+   32
+  ],
+  "p": {}
+ },
+ "datacenter-pulso": {
+  "toma": "datacenter",
+  "dur": 4.1,
+  "fotos": [
+   49
+  ],
+  "p": {
+   "robot": "cian",
+   "pulso": true
+  }
+ },
+ "chip-oro": {
+  "toma": "chip",
+  "dur": 5.1,
+  "fotos": [
+   61
+  ],
+  "p": {
+   "die": true,
+   "color": [
+    1.0,
+    0.5,
+    0.1
+   ]
+  }
+ },
+ "red-dentro": {
+  "toma": "neuronal",
+  "dur": 6.5,
+  "fotos": [
+   78
+  ],
+  "p": {
+   "camara": "dentro",
+   "color": [
+    1.0,
+    0.5,
+    0.12
+   ]
+  }
+ },
+ "muro-palabras": {
+  "toma": "pantallas",
+  "dur": 6.8,
+  "fotos": [
+   82
+  ],
+  "p": {
+   "tipo": "muro",
+   "tono": "oro",
+   "robot": "cian"
+  }
+ },
+ "retrato-duda": {
+  "toma": "robot_retrato",
+  "dur": 3.2,
+  "fotos": [
+   34
+  ],
+  "p": {
+   "gesto": "duda",
+   "sonrie": 2.55
+  }
  }
 }

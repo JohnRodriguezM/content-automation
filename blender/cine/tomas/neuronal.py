@@ -85,5 +85,5 @@ def arma(p):
             if apr: cc.default_value = (*[mix(x, y, k) for x, y in zip((1.0, 0.07, 0.03), (0.12, 1.0, 0.38))], 1)
         if r:
             u = pulso(q, 1.0, 4); r.cara(-0.10 + 0.25 * suave(q / 4) + u[0] * 0.012, -0.34 - 0.10 * suave(q / 3) + u[1] * 0.01, 0.05); r.brazo(1, 0.15, 0.10, 0.3 + u[2] * 0.03); r.brazo(-1, 0.18, 0.10, 0.35)
-    T.anima = anima
+    T.anima = anima; T.puntos = [tuple(a) for c in nodos for a in c]
     return T

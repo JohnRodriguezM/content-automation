@@ -1,6 +1,6 @@
 """
 La Tierra de noche desde el espacio, con las luces de las ciudades (imágenes públicas de la NASA) y la red de internet como hilos de luz.
-p: centro [lat, lon], arcos (cuántos), color.
+p: centro [lat, lon], arcos (cuántos), color; pares [["santiago","bogota"], …] = solo esas rutas, más gruesas.
 """
 import bpy, math, random, os, numpy as np
 from mathutils import Vector, Euler
@@ -30,15 +30,15 @@ def arma(p):
     ge = na("ShaderNodeNewGeometry"); c = na.m("ABSOLUTE", na.v("DOT_PRODUCT", ge.outputs["Normal"], ge.outputs["Incoming"])); sol = Vector((0.80, 0.62, 0.42)).normalized(); so = na("ShaderNodeValue"); dv = na("ShaderNodeCombineXYZ", {"X": sol.x, "Y": sol.y, "Z": sol.z}); lu2 = na.rango(na.v("DOT_PRODUCT", ge.outputs["Normal"], dv.outputs[0]), -0.55, 0.65, 0.05, 1.0)
     f = na.m("MULTIPLY", na.rango(c, 0.0, 0.16), na.rango(c, 0.62, 0.14)); em = na("ShaderNodeEmission", {"Color": (0.16, 0.42, 1.0), "Strength": na.m("MULTIPLY", na.m("MULTIPLY", f, lu2), 1.7)}); tr = na("ShaderNodeBsdfTransparent"); su = na("ShaderNodeAddShader", {0: em, 1: tr}); na("ShaderNodeOutputMaterial", {"Surface": su}); at.data.materials.append(M.sin_muestreo(ma)); at.visible_shadow = False
     # arcos de la red
-    K = list(CIU); pares = [("bogota", x) for x in ("miami", "madrid", "sao", "cdmx", "virginia", "lima", "medellin", "sf")] + [tuple(rn.sample(K, 2)) for _ in range(int(p.get("arcos", 24)))]; cam_ = []
+    K = list(CIU); solo = p.get("pares"); pares = [tuple(q) for q in solo] if solo else [("bogota", x) for x in ("miami", "madrid", "sao", "cdmx", "virginia", "lima", "medellin", "sf")] + [tuple(rn.sample(K, 2)) for _ in range(int(p.get("arcos", 24)))]; cam_ = []
     for a, d in pares:
         A0, B0 = xyz(*CIU[a]), xyz(*CIU[d]); an = A0.angle(B0)
         if an > 1.9 or an < 0.02: continue
-        k = np.linspace(0, 1, 60); pts = [A0.slerp(B0, float(q)) * (1.003 + math.sin(math.pi * q) * (0.035 + 0.16 * an / 1.6)) for q in k]; cam_.append((np.array([tuple(q) for q in pts]), rn.uniform(0, 2.6), rn.uniform(.55, 1.0)))
-    V, C, at_ = tubos(cam_, 0.0010); mf = bpy.data.materials.new("arco"); mf.node_tree.nodes.clear(); nf = M.Nodos(mf.node_tree); t = nf("ShaderNodeValue"); s, i, z = [nf("ShaderNodeAttribute", attribute_name=x).outputs["Fac"] for x in ("s", "ini", "fz")]
-    x = nf.m("SUBTRACT", nf.m("FLOORED_MODULO", nf.m("SUBTRACT", t.outputs[0], i), 2.6), nf.m("MULTIPLY", s, 1.05)); pu = nf.m("MULTIPLY", nf.m("GREATER_THAN", x, 0.0), nf.m("EXPONENT", nf.m("MULTIPLY", x, -5.5))); em = nf("ShaderNodeEmission", {"Color": col, "Strength": nf.m("MULTIPLY", z, nf.m("ADD", nf.m("MULTIPLY", pu, 13.0), 0.30))}); nf("ShaderNodeOutputMaterial", {"Surface": em}); ar = M.malla_obj("arcos", V, C, None, at_, M.sin_muestreo(mf))
+        k = np.linspace(0, 1, 60); pts = [A0.slerp(B0, float(q)) * (1.003 + math.sin(math.pi * q) * (0.035 + 0.16 * an / 1.6)) for q in k]; cam_.append((np.array([tuple(q) for q in pts]), (float(p.get("sale", 0.6)) + 0.14 * len(cam_)) if solo else rn.uniform(0, 2.6), 1.0 if solo else rn.uniform(.55, 1.0)))
+    V, C, at_ = tubos(cam_, 0.0024 if solo else 0.0010); mf = bpy.data.materials.new("arco"); mf.node_tree.nodes.clear(); nf = M.Nodos(mf.node_tree); t = nf("ShaderNodeValue"); s, i, z = [nf("ShaderNodeAttribute", attribute_name=x).outputs["Fac"] for x in ("s", "ini", "fz")]
+    x = nf.m("SUBTRACT", (nf.m("SUBTRACT", t.outputs[0], i) if solo else nf.m("FLOORED_MODULO", nf.m("SUBTRACT", t.outputs[0], i), 2.6)), nf.m("MULTIPLY", s, 1.05)); pu = nf.m("MULTIPLY", nf.m("GREATER_THAN", x, 0.0), nf.m("EXPONENT", nf.m("MULTIPLY", x, -5.5))); em = nf("ShaderNodeEmission", {"Color": col, "Strength": nf.m("MULTIPLY", z, nf.m("ADD", nf.m("MULTIPLY", pu, 13.0), nf.m("MULTIPLY", 0.9, nf.m("GREATER_THAN", nf.m("SUBTRACT", nf.m("SUBTRACT", t.outputs[0], i), nf.m("MULTIPLY", s, 1.05)), 0.0)) if solo else 0.30))}); nf("ShaderNodeOutputMaterial", {"Surface": em}); ar = M.malla_obj("arcos", V, C, None, at_, M.sin_muestreo(mf))
     import piezas as Z
-    pt = Z.Junta(dict(e=M.emisor("nodo", tuple(mix(q, 1, 0.35) for q in col), 7.0, lampara=False))); [pt.cil(tuple(xyz(*q, 1.002)), 0.0050, 0.003, "e", "Z", 12, 0.0) for q in CIU.values()]; no = pt.objeto("nodos")
+    pt = Z.Junta(dict(e=M.emisor("nodo", tuple(mix(q, 1, 0.35) for q in col), 7.0, lampara=False))); [pt.cil(tuple(xyz(*q, 1.002)), 0.0110 if solo else 0.0050, 0.003, "e", "Z", 12, 0.0) for q in ([CIU[k] for k in {x for y in pares for x in y}] if solo else CIU.values())]; no = pt.objeto("nodos")
     # estrellas
     es = Z.Junta(dict(e=M.emisor("est", (0.8, 0.88, 1.0), 2.4, lampara=False)))
     for _ in range(1300): d = Vector((rn.gauss(0, 1), rn.gauss(0, 1), rn.gauss(0, 1))).normalized() * 60; es.caja(tuple(d), (rn.choice([0.03, 0.04, 0.07]),) * 3, "e", 0)
@@ -49,7 +49,7 @@ def arma(p):
     la, lo = p.get("centro", (9, -74)); cam = base.camara((0, -3.4, 0), (0, 0, 0), 50, 200.0); cam.data.dof.use_dof = False; mv = T.camara(cam, [(0, (0.10, -4.6, 0.30), (0.02, 0, 0.06), (0, -1, 0), 50), (1, (0, -3.30, 0.10), (0, 0, 0.02), (0, -1, 0), 50)], DUR, temblor=0.0015)
     T.mov.append(piv); T.props.append((t.outputs[0], "default_value"))
     def anima(q):
-        mv(q); t.outputs[0].default_value = q + 1.2; k = suave(q / DUR); lon = lo + mix(26, -4, k); piv.rotation_euler = (math.radians(la * -1.0) * -1.0, 0, math.radians(-90 - lon)); piv.rotation_euler = _ori(la * mix(0.5, 1.0, k), lon)
+        mv(q); t.outputs[0].default_value = q + (0.0 if solo else 1.2); k = suave(q / DUR); lon = lo + mix(26, -4, k); piv.rotation_euler = (math.radians(la * -1.0) * -1.0, 0, math.radians(-90 - lon)); piv.rotation_euler = _ori(la * mix(0.5, 1.0, k), lon)
     T.anima = anima
     return T
 def _ori(la, lo):

@@ -10,11 +10,11 @@ from robot_retrato import COL, parpadeo
 DUR = 6.0
 LENTE = dict(resplandor=0.40, umbral=1.0, tam=0.6, dispersion=0.010, niebla=((0.010, 0.013, 0.020), 2.5, 11.0, 0.7))
 TONO = dict(azul=(0.10, 0.36, 1.0), verde=(0.08, 0.85, 0.36), rojo=(1.0, 0.07, 0.04), oro=(1.0, 0.52, 0.10), violeta=(0.40, 0.16, 1.0), blanco=(0.75, 0.85, 1.0))
-def pantalla(nombre, w, h, col, fuerza, loc, rot, padre=None, radio=0.0):
+def pantalla(nombre, w, h, col, fuerza, loc, rot, padre=None, radio=0.0, ve=0.05):
     """Plano que mira a -Y: ilumina la escena con el tono del contenido y se ve oscuro (encima va lo vivo)."""
     m = bpy.data.materials.new(nombre); m.node_tree.nodes.clear(); n = M.Nodos(m.node_tree); lp = n("ShaderNodeLightPath")
     uv = n("ShaderNodeSeparateXYZ", {"Vector": n("ShaderNodeTexCoord").outputs["UV"]}); d = n.m("SUBTRACT", 1.0, n.m("MULTIPLY", n.m("ABSOLUTE", n.m("SUBTRACT", uv.outputs[1], 0.5)), 0.8))
-    e = n("ShaderNodeEmission", {"Color": col, "Strength": n.m("MULTIPLY", d, n.m("ADD", n.m("MULTIPLY", lp.outputs["Is Camera Ray"], fuerza * 0.05 - fuerza), fuerza))}); n("ShaderNodeOutputMaterial", {"Surface": e})
+    e = n("ShaderNodeEmission", {"Color": col, "Strength": n.m("MULTIPLY", d, n.m("ADD", n.m("MULTIPLY", lp.outputs["Is Camera Ray"], fuerza * ve - fuerza), fuerza))}); n("ShaderNodeOutputMaterial", {"Surface": e})
     o = sets.plano(nombre, loc, (w, h), m, (math.radians(90) + rot[0], rot[1], rot[2])); o.parent = padre
     if radio:  # recorta las esquinas con la misma curva del celular
         me = bpy.data.meshes.new(nombre); pts = [(sx * (w / 2 - radio) + radio * math.cos(a), sy * (h / 2 - radio) + radio * math.sin(a), 0) for sx, sy, a0 in ((1, 1, 0), (-1, 1, 90), (-1, -1, 180), (1, -1, 270)) for a in [math.radians(a0 + k * 7.5) for k in range(13)]]
@@ -47,7 +47,7 @@ def arma(p):
         for s in (-1, 1):
             j.caja((s * (W / 2 + 0.24), 3.12, 2.6), (0.12, 0.12, 5.2), "n", 0.006)
             for k in range(17): j.caja((s * (W / 2 + 0.24), 3.05, 0.2 + k * 0.30), (0.20, 0.016, 0.016), "a", 0.002, 2, (0, 0.7 * (1 if k % 2 else -1), 0))
-        j.objeto("estructura"); o, pts = pantalla("pantalla", W, H, col, 2.6, (0, 3.035, cz), (0, 0, 0)); T.esquinas = (o, pts)
+        j.objeto("estructura"); o, pts = pantalla("pantalla", W, H, col, 2.6, (0, 3.035, cz), (0, 0, 0), ve=0.012); T.esquinas = (o, pts)
         for s in (-1, 1): sets.tubo_led((s * 2.15, 4.9, 1.8), 3.4, tuple(col), 2.0, 0.014)
         r = A.Robot("a", COL[p.get("robot", "cian")], cal=1.0, pos=(p.get("rx", 0.34), 1.42, 0), giro=math.pi + 0.25)
         if p.get("grupo"):

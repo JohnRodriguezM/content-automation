@@ -34,7 +34,7 @@ def main():
                 for kp in fc.keyframe_points: kp.interpolation = "LINEAR"
     if not e.compositing_node_group: post.lente(**(getattr(T, "lente", None) or getattr(mod, "LENTE", {})))
     os.makedirs(o.salida, exist_ok=True); print(f"armado {time.time() - t0:.0f} s", flush=True)
-    if hasattr(T, "esquinas") and T.esquinas: json.dump(T.exporta(ini, fin, o.fps), open(os.path.join(o.salida, f"esquinas-{ini:04d}.json"), "w"))
+    if T.esquinas or T.puntos: json.dump(T.exporta(ini, fin, o.fps), open(os.path.join(o.salida, f"esquinas-{ini:04d}.json"), "w"))
     if o.formato == "jpg": e.render.image_settings.file_format = "JPEG"; e.render.image_settings.quality = 95
     for f in range(ini, fin + 1):
         t1 = time.time(); e.frame_set(f)

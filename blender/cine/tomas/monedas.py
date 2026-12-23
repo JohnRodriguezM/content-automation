@@ -1,6 +1,6 @@
 """
 Comparación con monedas de verdad: caen y arman una torre por cada cifra; la altura es proporcional al valor. Moneda genérica, no copia ninguna real.
-p.valores: [14.5, 4.4] (2 a 4). p.cae: true = la última torre se derrumba (pérdidas).
+p.valores: [14.5, 4.4] (2 a 4). p.cae: true = la última torre se derrumba (pérdidas), en el segundo p.tc y a velocidad p.lento; p.armada: true = las torres ya están hechas.
 """
 import bpy, math, random, numpy as np
 from PIL import Image, ImageDraw
@@ -36,15 +36,20 @@ def arma(p):
     al = nn and max(nn) * E; M.luz("clave", (-0.28, -0.22, 0.34), (0, 0, 0.03), 1.5, (0.10, 0.16), M.temp(3300)); M.luz("contra", (0.26, 0.34, 0.20), (0, 0, 0.04), 2.2, (0.05, 0.26), (0.35, 0.62, 1.0)); M.luz("contra2", (-0.24, 0.30, 0.12), (0, 0, 0.03), 1.3, (0.05, 0.22), (1.0, 0.55, 0.22)); M.luz("alto", (0.05, -0.10, 0.46), (0, 0, 0), 0.5, (0.2, 0.2), (1, 0.95, 0.9))
     for x, y, c in ((-0.32, 0.9, (1.0, 0.55, 0.2)), (-0.10, 1.05, (0.4, 0.6, 1.0)), (0.16, 0.95, (1.0, 0.6, 0.25)), (0.36, 1.1, (0.35, 0.6, 1.0)), (0.02, 1.25, (1.0, 0.7, 0.4))): sets.caja("bk", (x, y, 0.16 + 0.05 * math.sin(x * 9)), (0.018, 0.004, 0.018), M.emisor("bk", c, 14.0, lampara=False), 0.004)
     cam = base.camara((0, -0.3, 0.05), (0, 0, 0.04), 70, 5.6); D = 0.205 + 0.030 * (n - 2); mv = T.camara(cam, [(0, (0.055, -D * 1.10, 0.020), (0, 0, al * 0.40), (0, -R, al * 0.4), 48), (1, (-0.030, -D * 1.02, 0.062), (0, 0, al * 0.47), (0, -R, al * 0.5), 48)], DUR, temblor=0.0004)
-    tc = DUR * 0.62
+    tc = float(p.get("tc", DUR * 0.62)); arm_, le = bool(p.get("armada")), float(p.get("lento", 1.0))
+    rc = random.Random(21); Random_ = [(rc.uniform(0.75, 1.2) * (1 if rc.random() < 0.86 else -0.7), rc.uniform(-1.15, 0.75), rc.choice([0, 0, 0, 1, 1, 2]), rc.uniform(-26, 26), rc.uniform(-26, 26), rc.uniform(-.05, .05), rc.uniform(-.05, .05)) for _ in range(MAXN + 2)]
     def anima(t):
         mv(t)
         for o, fin, i, h, t0, g, dv, u in ob:
-            q = t - t0; cd = 0.20
+            q = (t - t0) if not arm_ else 9.0; cd = 0.20
             if q < 0: o.location = fin + Vector((0, 0, 0.30)); o.rotation_euler = (0, 0, g * 0.1); o.hide_render = False
             elif q < cd: k = q / cd; o.location = fin + Vector((0, 0, 0.30 * (1 - k * k))); o.rotation_euler = (0.35 * (1 - k), 0.2 * (1 - k), g * 0.1 * k)
             else: r = 0.0022 * math.exp(-(q - cd) * 22) * abs(math.sin((q - cd) * 60)); o.location = fin + Vector((0, 0, r)); o.rotation_euler = (0, 0, g * 0.1)
-            if cae and i == n - 1 and t > tc + 0.012 * h * 0.3:
-                w = t - tc; s = min(w, 0.55 * u + 0.12 * h / MAXN); z = max(E / 2, fin.z - 4.9 * w * w); o.location = Vector((fin.x + dv.x * s * (0.4 + 1.2 * h / 12), fin.y + dv.y * s * (0.4 + 1.2 * h / 12), z)); o.rotation_euler = (g * 0.35 * s if z > E else 0.0, g * 0.2 * s if z > E else 0.0, g * 0.1)
+            if cae and i == n - 1 and t > tc:  # la torre se ladea y cada moneda sale volando según su altura
+                w = (t - tc) * le; f = h / MAXN; a_ = Random_[h]
+                if h < 4: o.location = fin + Vector((0.0016 * h * suave(w * 14), 0, 0)); continue
+                w = max(0.0, w - 0.020 * (1 - f)); vx, vy = (0.10 + 0.46 * f) * a_[0], (0.02 + 0.30 * f) * a_[1]; pi_ = E * (0.5 + a_[2]) + 0.0002; tl = math.sqrt(max(1e-5, fin.z - pi_) / 4.9)
+                if w < tl: o.location = Vector((fin.x + vx * w, fin.y + vy * w, fin.z - 4.9 * w * w)); o.rotation_euler = (a_[3] * w, a_[4] * w, g * 0.1)
+                else: d = w - tl; r = (1 - math.exp(-d * 16)) / 16; b = 0.006 * abs(math.sin(d * 44)) * math.exp(-d * 24); q = math.exp(-d * 30); o.location = Vector((fin.x + vx * (tl + r), fin.y + vy * (tl + r), pi_ + b)); o.rotation_euler = (math.sin(a_[3] * tl) * q * 0.6 + a_[5], math.sin(a_[4] * tl) * q * 0.6 + a_[6], g * 0.1 + a_[3] * r)
     T.anima = anima
     return T

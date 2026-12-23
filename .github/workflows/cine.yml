@@ -3,7 +3,7 @@ name: Cine 3D
 # Escenas realistas de los videos (blender/cine): Blender Cycles sin tarjeta gráfica, repartido en trabajos en paralelo.
 # modo=foto  → un cuadro por toma, para aprobar el estilo.   modo=video → la toma completa, por tramos, y la une.
 # Lo que se puede renderizar está en blender/cine/plan.json (nombre → toma, parámetros). Queda en Drive JOHN/_cine/.
-# max-parallel 14: deja libres los trabajos que publican a su hora.
+# paralelo 14: deja libres los trabajos que publican a su hora.
 on:
   workflow_dispatch:
     inputs:
@@ -14,6 +14,7 @@ on:
       muestras: { description: "Muestras por píxel", required: false, default: "56" }
       por_tramo: { description: "Cuadros por trabajo (video)", required: false, default: "11" }
       maquina: { description: "ubuntu-latest | macos-15", required: false, default: "ubuntu-latest" }
+      paralelo: { description: "Trabajos a la vez (máx. 20 en toda la cuenta; dejar libres los que publican)", required: false, default: "14" }
 
 permissions:
   contents: read
@@ -47,7 +48,7 @@ jobs:
     timeout-minutes: 150
     strategy:
       fail-fast: false
-      max-parallel: 14
+      max-parallel: ${{ fromJson(inputs.paralelo) }}
       matrix:
         t: ${{ fromJson(needs.plan.outputs.matriz) }}
     steps:
@@ -88,4 +89,4 @@ jobs:
           ffmpeg -v error -y -i "$V.mp4" -vf "scale=540:-2" -c:v libx264 -crf 24 -movflags +faststart "$V.ver.mp4"
           d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V.mp4"); ffmpeg -v error -y -i "$V.mp4" -vf "fps=8/$d,scale=270:-1,tile=8x1" -frames:v 1 -q:v 3 "$V.hoja.jpg"
           ls t/*.json >/dev/null 2>&1 && jq -s 'add' t/esquinas-*.json > "$V.json" || true
-          for f in "$V.mp4" "$V.ver.mp4" "$V.hoja.jpg" "$V.json"; do [ -f "$f" ] && rclone copyto "$f" "drive:JOHN/_cine/tomas/$f" && echo "subido $f ($d s)"; done
+          for f in "$V.mp4" "$V.ver.mp4" "$V.hoja.jpg" "$V.json"; do [ -f "$f" ] && rclone copyto "$f" "drive:JOHN/_cine/tomas/$f" && echo "subido $f ($d s)" || true; done
