@@ -1,0 +1,55 @@
+name: Recibir toma de cine
+
+# El Mac de John (blender/cine/mac/cola.py) sube cada escena terminada a su propia rama toma/<nombre>. Aquí se agranda a 1080p, se guarda en
+# Drive (JOHN/_cine/tomas), se anota en blender/cine/hechas.json, se saca de la cola y se borra la rama. Si con esa toma un video ya tiene
+# todo, se lanza producir-cine.yml para armarlo.
+on:
+  push:
+    branches: ["toma/**"]
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  RCLONE_CONFIG_DRIVE_TYPE: drive
+  RCLONE_CONFIG_DRIVE_SCOPE: drive
+  RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+  RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+
+jobs:
+  recibir:
+    if: github.event.deleted != true && github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { RAMA: "${{ github.ref_name }}" }
+    steps:
+      - uses: actions/checkout@v5
+        with: { path: t }
+      - uses: actions/checkout@v5
+        with: { ref: main, path: m }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq > /dev/null; curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+      - name: Guardar en Drive
+        run: |
+          set -euo pipefail; V="${RAMA#toma/}"; [[ "$V" =~ ^[a-z0-9-]+$ ]]; cd t; [ -f "$V.mp4" ]; cat "$V.datos.json"; echo
+          T=$(jq .cuadros "$V.datos.json"); n=$(ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 "$V.mp4"); [ "$T" = "$n" ] || { echo "::error::llegaron $n cuadros de $T"; exit 1; }
+          ffmpeg -v error -y -i "$V.mp4" -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:0.45:3:3:0" -c:v libx264 -preset slow -crf 13 -g 15 -pix_fmt yuv420p -movflags +faststart grande.mp4
+          ffmpeg -v error -y -i grande.mp4 -vf "scale=540:-2" -c:v libx264 -crf 24 -movflags +faststart ver.mp4
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 grande.mp4); ffmpeg -v error -y -i grande.mp4 -vf "fps=8/$d,scale=270:-1,tile=8x1" -frames:v 1 -q:v 3 hoja.jpg
+          D=drive:JOHN/_cine/tomas; rclone copyto grande.mp4 "$D/$V.mp4"; rclone copyto ver.mp4 "$D/$V.ver.mp4"; rclone copyto hoja.jpg "$D/$V.hoja.jpg"; rclone copyto "$V.plan.json" "$D/$V.plan.json"; [ -f "$V.json" ] && rclone copyto "$V.json" "$D/$V.json" || true
+          echo "guardada $V: $d s"
+      - name: Anotar y sacar de la cola
+        id: a
+        run: |
+          set -euo pipefail; V="${RAMA#toma/}"; cd m; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            listos=$(V="$V" DATOS=../t/$V.datos.json node pipeline/cola-cine.mjs recibida); git add -A blender/cine; git diff --cached --quiet || git commit -qm "Toma de cine lista: $V [skip ci]"
+            git push -q origin HEAD:main && break; sleep $((i * 3)); git fetch -q origin main; git reset -q --hard origin/main
+          done
+          echo "listos=$listos" >> "$GITHUB_OUTPUT"; echo "videos con todo: ${listos:-ninguno}"
+      - name: Armar los videos que ya tienen todo
+        if: steps.a.outputs.listos != ''
+        env: { GH_TOKEN: "${{ github.token }}", LISTOS: "${{ steps.a.outputs.listos }}" }
+        run: gh workflow run producir-cine.yml -R "$GITHUB_REPOSITORY" -f guiones="$LISTOS"
+      - name: Borrar la rama
+        run: cd t && git push -q origin --delete "$RAMA" || true

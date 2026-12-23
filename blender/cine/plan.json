@@ -22,7 +22,9 @@
   ],
   "p": {
    "die": true
-  }
+  },
+  "biblioteca": true,
+  "orden": 20
  },
  "datacenter": {
   "toma": "datacenter",
@@ -31,7 +33,9 @@
   ],
   "p": {
    "robot": "oro"
-  }
+  },
+  "biblioteca": true,
+  "orden": 22
  },
  "datacenter-apagon": {
   "toma": "datacenter",
@@ -41,7 +45,9 @@
   "p": {
    "robot": "cian",
    "apaga": true
-  }
+  },
+  "biblioteca": true,
+  "orden": 9
  },
  "datacenter-alerta": {
   "toma": "datacenter",
@@ -51,7 +57,9 @@
   "p": {
    "robot": "blanco",
    "alerta": true
-  }
+  },
+  "biblioteca": true,
+  "orden": 8
  },
  "datacenter-alto": {
   "toma": "datacenter",
@@ -61,7 +69,9 @@
   "p": {
    "robot": "rosa",
    "camara": "alto"
-  }
+  },
+  "biblioteca": true,
+  "orden": 28
  },
  "neuronal": {
   "toma": "neuronal",
@@ -70,7 +80,9 @@
   ],
   "p": {
    "robot": "cian"
-  }
+  },
+  "biblioteca": true,
+  "orden": 21
  },
  "neuronal-dentro": {
   "toma": "neuronal",
@@ -79,7 +91,9 @@
   ],
   "p": {
    "camara": "dentro"
-  }
+  },
+  "biblioteca": true,
+  "orden": 30
  },
  "neuronal-aprende": {
   "toma": "neuronal",
@@ -89,7 +103,9 @@
   "p": {
    "aprende": true,
    "seed": 8
-  }
+  },
+  "biblioteca": true,
+  "orden": 4
  },
  "ensamble-despierta": {
   "toma": "ensamble",
@@ -99,7 +115,9 @@
   ],
   "p": {
    "fin": "despierta"
-  }
+  },
+  "biblioteca": true,
+  "orden": 1
  },
  "ensamble-alarma": {
   "toma": "ensamble",
@@ -108,7 +126,9 @@
   ],
   "p": {
    "fin": "alarma"
-  }
+  },
+  "biblioteca": true,
+  "orden": 25
  },
  "ensamble-manos": {
   "toma": "ensamble",
@@ -118,21 +138,27 @@
   "p": {
    "fin": "sigue",
    "camara": "manos"
-  }
+  },
+  "biblioteca": true,
+  "orden": 29
  },
  "versus": {
   "toma": "versus",
   "fotos": [
    72
   ],
-  "p": {}
+  "p": {},
+  "biblioteca": true,
+  "orden": 6
  },
  "tierra": {
   "toma": "tierra",
   "fotos": [
    88
   ],
-  "p": {}
+  "p": {},
+  "biblioteca": true,
+  "orden": 10
  },
  "monitor-verde": {
   "toma": "pantallas",
@@ -143,7 +169,9 @@
    "tipo": "monitor",
    "tono": "verde",
    "robot": "oro"
-  }
+  },
+  "biblioteca": true,
+  "orden": 23
  },
  "muro-azul": {
   "toma": "pantallas",
@@ -154,7 +182,9 @@
    "tipo": "muro",
    "tono": "azul",
    "robot": "cian"
-  }
+  },
+  "biblioteca": true,
+  "orden": 24
  },
  "telefono": {
   "toma": "pantallas",
@@ -165,7 +195,9 @@
    "tipo": "telefono",
    "tono": "blanco",
    "robot": "violeta"
-  }
+  },
+  "biblioteca": true,
+  "orden": 31
  },
  "entrena": {
   "toma": "entrena",
@@ -174,21 +206,27 @@
   ],
   "p": {
    "color": "blanco"
-  }
+  },
+  "biblioteca": true,
+  "orden": 3
  },
  "cables": {
   "toma": "cables",
   "fotos": [
    76
   ],
-  "p": {}
+  "p": {},
+  "biblioteca": true,
+  "orden": 5
  },
  "agentes": {
   "toma": "agentes",
   "fotos": [
    100
   ],
-  "p": {}
+  "p": {},
+  "biblioteca": true,
+  "orden": 2
  },
  "agentes-fila": {
   "toma": "agentes",
@@ -197,7 +235,9 @@
   ],
   "p": {
    "camara": "fila"
-  }
+  },
+  "biblioteca": true,
+  "orden": 26
  },
  "caja-abre": {
   "toma": "caja",
@@ -206,7 +246,9 @@
   ],
   "p": {
    "fin": "abre"
-  }
+  },
+  "biblioteca": true,
+  "orden": 7
  },
  "caja-encerrado": {
   "toma": "caja",
@@ -216,7 +258,9 @@
   "p": {
    "fin": "encerrado",
    "color": "coral"
-  }
+  },
+  "biblioteca": true,
+  "orden": 27
  },
  "gondola-precio": {
   "toma": "gondola",
@@ -225,7 +269,9 @@
   ],
   "p": {
    "modo": "etiqueta"
-  }
+  },
+  "biblioteca": true,
+  "orden": 19
  },
  "gondola-pasillo": {
   "toma": "gondola",
@@ -234,14 +280,18 @@
   ],
   "p": {
    "modo": "pasillo"
-  }
+  },
+  "biblioteca": true,
+  "orden": 11
  },
  "duelo-carritos": {
   "toma": "duelo",
   "fotos": [
    88
   ],
-  "p": {}
+  "p": {},
+  "biblioteca": true,
+  "orden": 18
  },
  "tablero-anio": {
   "toma": "tablero",
@@ -302,7 +352,9 @@
     14.5,
     4.4
    ]
-  }
+  },
+  "biblioteca": true,
+  "orden": 14
  },
  "contrato-vendido": {
   "toma": "contrato",
@@ -311,7 +363,9 @@
   ],
   "p": {
    "sello": "VENDIDO"
-  }
+  },
+  "biblioteca": true,
+  "orden": 15
  },
  "persiana-cierra": {
   "toma": "persiana",
@@ -321,14 +375,18 @@
   ],
   "p": {
    "accion": "cierra"
-  }
+  },
+  "biblioteca": true,
+  "orden": 17
  },
  "fabrica": {
   "toma": "fabrica",
   "fotos": [
    48
   ],
-  "p": {}
+  "p": {},
+  "biblioteca": true,
+  "orden": 12
  },
  "balanza": {
   "toma": "balanza",
@@ -337,7 +395,9 @@
   ],
   "p": {
    "gana": "der"
-  }
+  },
+  "biblioteca": true,
+  "orden": 13
  },
  "duelo-jumbo-alkosto": {
   "toma": "duelo",
@@ -607,5 +667,16 @@
    "ini": 0.2,
    "tarda": 2.3
   }
+ },
+ "persiana-abre": {
+  "toma": "persiana",
+  "p": {
+   "accion": "abre"
+  },
+  "fotos": [
+   84
+  ],
+  "biblioteca": true,
+  "orden": 16
  }
 }
