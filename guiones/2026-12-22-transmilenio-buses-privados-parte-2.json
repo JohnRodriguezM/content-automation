@@ -1,0 +1,230 @@
+{
+  "id": "2026-12-22-transmilenio-buses-privados-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué marca hace los buses eléctricos de [[TransMilenio]]?",
+    "dato": "Casi todos de una marca",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Quién fabrica los buses eléctricos de TransMilenio: el sistema tiene 1.767 buses 100 % eléctricos (Alcaldía, nov. 2026); en julio de 2026 se adjudicaron 269 más (157 articulados y 112 biarticulados) para la Fase VI, que llegan en 2027 y suben 12 % la capacidad troncal; son de BYD, con chasis de China y ensamble en Colombia con Hino y Superpolo; entre el 97 y el 98 % de los ~1.500 buses eléctricos de Bogotá son BYD (Valora Analitik, jul. 2026)",
+  "pregunta_principal": "¿Qué marca hace los buses eléctricos de TransMilenio?",
+  "respuesta": [
+    "BYD"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que los buses de TransMilenio son privados. Pero casi todos los eléctricos los hace una marca. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Bus Rojo 3 PelD feb Bogotá 2019.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Bogotá buses Transmilenio Portal del Norte.JPG"
+        }
+      ],
+      "destacar": [
+        "eléctricos"
+      ],
+      "titulo": "¿Quién los [[fabrica]]?"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El sistema ya tiene 1.767 buses eléctricos.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Transmilenio Portal de las Américas BOG 03 2018 8128.jpg"
+        }
+      ],
+      "destacar": [
+        "1.767"
+      ],
+      "fecha": "NOV. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1.767",
+          "etiqueta": "buses 100 % eléctricos",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En julio adjudicó 269 más, articulados y biarticulados.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2019 Bogotá - Transmilenio, estación Calle 72 en la avenida Caracas.jpg"
+        }
+      ],
+      "destacar": [
+        "269"
+      ],
+      "fecha": "JUL. 2026",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "157 articulados"
+            },
+            {
+              "icono": "documentos",
+              "texto": "112 biarticulados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Llegan en 2027 y suben la capacidad troncal un 12 %.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Autopista Norte - Portal del Norte - Transmilenio.JPG"
+        }
+      ],
+      "destacar": [
+        "12 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2.203",
+            "texto": "buses troncales hoy",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "2.472",
+            "texto": "con la Fase VI",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Los chasis vienen de China y se arman en Colombia.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "china flag #1752046"
+        }
+      ],
+      "destacar": [
+        "China"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Hecho en [[China]], armado aquí",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] La marca es la misma de casi todos: BYD.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Autobuses eléctricos BYD en Bogotá.jpg"
+        }
+      ],
+      "destacar": [
+        "BYD"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Son [[BYD]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Según Valora Analitik, el 97 % de los eléctricos de Bogotá son suyos.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "BYD Auto vehicles showcased at BYD HQ, Shenzhen, China 03.png"
+        }
+      ],
+      "destacar": [
+        "97 %"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "97 %",
+          "etiqueta": "de los buses eléctricos de Bogotá",
+          "progreso": 0.97
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2017 Bogotá Transmilenio estación Rionegro.jpg"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "¿Qué marca hace los buses eléctricos de TransMilenio? El sistema ya tiene 1.767 buses 100 % eléctricos (Alcaldía de Bogotá, 6 nov. 2026).\n\nEn julio de 2026 TransMilenio adjudicó la provisión de 269 buses eléctricos más para la Fase VI: 157 articulados y 112 biarticulados. La flota troncal pasa de 2.203 a 2.472 buses, con 12 % más de capacidad; las primeras 30 unidades llegarían a mediados de 2027 y el resto antes de terminar ese año (Alcaldía de Bogotá, 2 jul. 2026; La República, 23 jul. 2026).\n\nLos 269 son de BYD: los chasis se fabrican en China y la terminación y el ensamble se hacen en Colombia con Hino y Superpolo (La República, 10 sep. 2026; Autocosmos, 15 sep. 2026). Según Valora Analitik (17 jul. 2026), de los cerca de 1.500 buses eléctricos de Bogotá, entre el 97 % y el 98 % son BYD.\n\nFuentes: Alcaldía de Bogotá (2 jul. y 6 nov. 2026), La República (23 jul. y 10 sep. 2026), Valora Analitik (17 jul. 2026), Autocosmos (15 sep. 2026).",
+  "hashtags": [
+    "#TransMilenio",
+    "#BusesElectricos",
+    "#Bogota",
+    "#TransportePublico",
+    "#MovilidadElectrica"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "TransMilenio tiene 1.767 buses 100 % eléctricos (6 nov. 2026)",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-11/transmilenio-incorpora-primeros-buses-articulados-electricos-en-bogota"
+    },
+    {
+      "afirmacion": "Adjudicación (2 jul. 2026) de la provisión de 269 buses 100 % eléctricos: 157 articulados y 112 biarticulados",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/transmilenio-contrato-concesion-de-provision-de-flota-electrica-bogota"
+    },
+    {
+      "afirmacion": "Los 269 son BYD; flota troncal de 2.203 a 2.472 buses, 12 % más de capacidad; primeras 30 a mediados de 2027 y el resto antes de terminar 2027",
+      "url": "https://www.larepublica.co/empresas/buses-electricos-de-transmilenio-4442137"
+    },
+    {
+      "afirmacion": "Chasis fabricados en China; terminación y ensamble en Colombia con Hino Motors Manufacturing Colombia y Superpolo; entregas en 2027; +12 % de capacidad",
+      "url": "https://www.larepublica.co/empresas/apuesta-de-byd-por-transmilenio-4479218"
+    },
+    {
+      "afirmacion": "269 buses BYD para la Fase VI; chasis de China, ensamble en Colombia con Hino y Superpolo",
+      "url": "https://noticias.autocosmos.com.co/2026/09/15/byd-superara-los-2000-buses-electricos-en-bogota-con-269-nuevas-unidades-para-transmilenio"
+    },
+    {
+      "afirmacion": "Unos 1.500 buses eléctricos en Bogotá, entre el 97 % y el 98 % de BYD; 269 adjudicados a BYD para la Fase VI",
+      "url": "https://www.valoraanalitik.com/transmilenio-bogota-byd-nuevos-buses/"
+    }
+  ],
+  "copy": {
+    "gancho": "TransMilenio ya tiene 1.767 buses eléctricos ⚡ Y casi todos salieron de la misma fábrica.",
+    "cuerpo": "En julio se adjudicaron 269 más para las troncales. Los chasis cruzan el Pacífico y se terminan de armar en Colombia.",
+    "busqueda": "¿Qué marca son los buses eléctricos de TransMilenio?",
+    "pregunta": "¿Cuál prefieres: el articulado rojo de siempre, el biarticulado o el eléctrico nuevo?",
+    "envio": "a quien jura que el eléctrico frena más suave"
+  },
+  "fijado": "¿Ya te subiste a un TransMilenio eléctrico? Sí o todavía no 👇"
+}
