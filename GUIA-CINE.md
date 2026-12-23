@@ -45,7 +45,8 @@ la historia.
 - La toma muestra **lo que dice la frase**, no el tema: "perdió" es una torre de monedas que se cae; "vende desde 1938" es un local que
   abre; "acaba de comprar" es un sello que cae.
 - **Lo que pasa en la imagen pasa en la palabra.** El sello cae en "firmó", las lámparas prenden en "Alkosto".
-- 2 a 5 segundos por toma. Si dura más, adentro tiene que pasar algo nuevo.
+- 2 a 5 segundos por toma. Si dura más, adentro tiene que pasar algo nuevo, o se corta a un encuadre más cerrado de la misma toma
+  (`zoom`) en la palabra que importa. Nada se queda quieto más de 2 segundos.
 - Un "Pero" o un giro grande entra desde negro (`"entra": "negro"`); un viaje sigue de largo (`"entra": "empuje"`); lo demás, corte seco.
 - **Logos, productos y tiendas: siempre foto real** (en la valla o impresa). En 3D no se recrean marcas, personajes ni billetes de verdad;
   un nombre en letra neutra sí.
@@ -56,12 +57,12 @@ la historia.
 | Toma | Para decir | Cambia con `p` |
 |---|---|---|
 | duelo (`vista: "lado"`) | dos marcas que chocan | choque, colores |
-| monedas | cuánto vende cada uno; una pérdida que se derrumba | valores, cae, armada, tc, lento |
+| monedas | cuánto vende cada uno; una pérdida que se derrumba | valores, cae, armada, tc, lento (0,055 = cámara lenta) |
 | balanza | quién pesa más | gana, pesos |
-| tablero | un año o una cifra que gira hasta quedar (y puede cambiar a otra) | lineas, lineas2, t2, color |
+| tablero | un año o una cifra que gira hasta quedar (y puede cambiar a otra) | lineas, lineas2, t2, paso (0,055 = rápido), color |
 | letras | un nombre: la respuesta | lineas, metal, tono |
 | contrato | compró, vendió, firmó, le negaron | sello, titulo, lineas, tc |
-| persiana | abrió, cerró, desde qué año | accion, letrero, neon |
+| persiana | abrió, cerró, desde qué año | accion, ini, tarda, letrero, neon |
 | fabrica | lo produce, cuánto se fabrica | color, tapa, producto |
 | gondola | el supermercado, el precio (etiqueta en blanco para el precio real) | modo, carrito |
 | valla | la foto real de la marca; las lámparas prenden en la palabra | prende, falla |
@@ -89,8 +90,14 @@ escena `"imagenes": []` (o la foto real) y su `cine`:
 ```
 
 - `al` = la palabra en la que entra la toma ("sigue#2" = la segunda vez que se dice). La misma toma en dos frases seguidas continúa.
+- `zoom` (1,15 a 1,45) y `foco` = la misma toma de antes, cortada a un encuadre más cerrado. Va con la palabra (`al`) y no reinicia la escena.
+- `desde` = segundo de la toma en que arranca, para saltarse la entrada.
 - `vivo` = lo que se pega con la perspectiva exacta: `chat`, `palabras`, `lineas`, `foto`, `precio`.
+- `sello` = una palabra que cae grande. Con `tras` cae un pelo después de la palabra, para no taparla: `{"texto": "INVENTADO", "al": "perfecto", "tras": 0.34}`.
+- `tacha` (en `cine`, no en la toma) = lo que NO hay, tachado mientras se dice: `[{"texto": "libros", "al": "libro"}]`.
 - `dato` = cifra grande arriba, cuando se dice; en rojo si empieza con "−".
+- `sonidos` = efecto, volumen (`v`) y segundo de la toma (`en`). Los golpes van en los silencios o justo después de la palabra clave; todo lo
+  demás queda 8 a 12 dB por debajo de la voz (se mide con el paso `audio` de `scripts/cine-prueba.ts`).
 - `id` = nombre en `blender/cine/plan.json` (toma, `dur`, `p`). Una toma con texto propio (cifra, año, nombre) se agrega ahí y se renderiza.
 
 ## Cómo se produce

@@ -161,7 +161,7 @@ export const tomaCineSchema = z.object({
   foco: z.tuple([z.number(), z.number()]).optional(), // hacia dónde se acerca (0-1)
   vivo: vivoSchema.optional(),
   numeros: z.string().optional(), // red neuronal: palabra desde la que cada esfera muestra su número
-  sello: z.object({ texto: z.string().max(14), al: z.string() }).optional(), // palabra grande que cae como un sello ("INVENTADO")
+  sello: z.object({ texto: z.string().max(14), al: z.string(), tras: z.number().min(0).max(1.5).optional() }).optional(), // palabra grande que cae como un sello ("INVENTADO"), `tras` segundos después de decir `al`
   sonidos: z.array(z.object({ n: z.string(), v: z.number().min(0).max(1).optional(), en: z.number().optional() })).max(4).optional(), // en = segundos desde que entra la toma
 });
 export const cineSchema = z.object({

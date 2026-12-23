@@ -244,7 +244,7 @@ const Plano: React.FC<{ s: Seg; k: number; segs: Seg[]; sig?: Seg; d: Datos; g: 
   if (sig?.toma.entra === "empuje" && f >= s.dur - EMP) { const p = lim((f - (s.dur - EMP) + 1) / EMP) ** 2; est = { transform: `scale(${1 + 0.42 * p})`, filter: `blur(${p * 14}px)` }; flash = p; }
   if (toma.entra === "fundido") est = { ...est, opacity: lim((f + FUN) / FUN) };
   if (toma.entra === "negro") est = { ...est, opacity: lim((f + 1) / 5) };
-  const sello = toma.sello ? rel(toma.sello.al) : null;
+  const dichoSello = toma.sello ? rel(toma.sello.al) : null, sello = dichoSello === null ? null : dichoSello + (toma.sello?.tras ?? 0);
   const num = toma.numeros ? rel(toma.numeros) : null;
   const z = toma.zoom ? toma.zoom * (1 + 0.035 * lim(f / s.dur)) : 1, [fx, fy] = toma.foco ?? [0.5, 0.42];
   return (

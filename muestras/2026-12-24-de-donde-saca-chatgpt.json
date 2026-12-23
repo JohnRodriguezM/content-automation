@@ -31,7 +31,7 @@
             "sonidos": [
               {
                 "n": "cine-golpe",
-                "v": 0.55,
+                "v": 0.42,
                 "en": 0
               },
               {
@@ -361,18 +361,19 @@
               },
               {
                 "n": "impacto",
-                "v": 0.95,
-                "en": 1.15
+                "v": 0.85,
+                "en": 1.49
               },
               {
                 "n": "cine-sello",
                 "v": 0.5,
-                "en": 1.15
+                "en": 1.49
               }
             ],
             "sello": {
               "texto": "INVENTADO",
-              "al": "perfecto"
+              "al": "perfecto",
+              "tras": 0.34
             }
           }
         ],
