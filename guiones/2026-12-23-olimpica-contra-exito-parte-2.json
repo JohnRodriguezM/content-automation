@@ -1,0 +1,219 @@
+{
+  "id": "2026-12-23-olimpica-contra-exito-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Cuál es la otra [[Olímpica]]?",
+    "dato": "No se vende en tiendas",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "La otra Olímpica de la familia Char: en 1968 la familia compró la emisora Radio Regalos, base de la Organización Radial Olímpica, que llegó a 30 emisoras en 17 ciudades capitales (Forbes, 2020); Olímpica Stereo fue la emisora más escuchada de Colombia en el Ecar 1-2024, con 5.185.944 oyentes (El Tiempo); el mismo conglomerado tiene el Banco Serfinanza y el Junior de Barranquilla (Portafolio, 2023)",
+  "pregunta_principal": "¿Cuál es la otra Olímpica?",
+  "respuesta": [
+    "Olímpica Stereo"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Olímpica sigue siendo colombiana. Pero tiene otra Olímpica que seguro conoces. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Olímpica Chía sep 2018.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Olímpica Av 7 Bog 2018.jpg"
+        }
+      ],
+      "destacar": [
+        "otra Olímpica"
+      ],
+      "titulo": "La otra [[Olímpica]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 1968, la familia Char compró algo que no era un almacén.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "radio de tubos de madera #1954856"
+        }
+      ],
+      "destacar": [
+        "1968"
+      ],
+      "fecha": "1968",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "No era un [[almacén]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegaron a tener 30, en 17 capitales.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "torre de transmisión de radio #6504538"
+        }
+      ],
+      "destacar": [
+        "30",
+        "17 capitales"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30",
+          "etiqueta": "en 17 ciudades capitales",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] No se vende en sus tiendas. Y es gratis.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "dial de frecuencias de un radio #949236"
+        }
+      ],
+      "destacar": [
+        "gratis"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Y es [[gratis]]",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2024 la escucharon más de 5 millones de personas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "micrófono de estudio al aire #3153963"
+        }
+      ],
+      "destacar": [
+        "5 millones"
+      ],
+      "fecha": "2024",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "5,2 M",
+          "etiqueta": "oyentes en el Ecar de 2024",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Olímpica Stereo: la emisora más escuchada del país.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Logo olimpica stereo.png"
+        }
+      ],
+      "destacar": [
+        "Olímpica Stereo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La más [[escuchada]]",
+          "icono": "tv"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Y el mismo grupo tiene el Banco Serfinanza y el Junior.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Estadio Metropolitano Roberto Meléndez Panorámica.jpg"
+        }
+      ],
+      "destacar": [
+        "Serfinanza",
+        "Junior"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Supertiendas Olímpica"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Banco Serfinanza"
+            },
+            {
+              "icono": "tv",
+              "texto": "Olímpica Stereo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien pone Olímpica Stereo todas las mañanas.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Olímpica Chía sep 2018.jpg"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La otra Olímpica de la familia Char no es una tienda: es una emisora. En 1968 la familia compró Radio Regalos, que sirvió de base para la Organización Radial Olímpica, con 30 emisoras en 17 ciudades capitales (Forbes Colombia, abr. 2020).\n\nSu emisora insignia, Olímpica Stereo, fue la más escuchada de Colombia en el Ecar 1-2024: 5.185.944 oyentes en los últimos 30 días, y la primera también en Bogotá, con 1.308.649 (El Tiempo, abr. 2024).\n\nEl conglomerado de los Char, de Barranquilla, va más allá del mercado: además de las Supertiendas y Droguerías Olímpica, tiene el Banco Serfinanza, el Junior de Barranquilla y Olímpica Stereo (Portafolio, mar. 2023).\n\nFuentes: Forbes Colombia (10 abr. 2020), El Tiempo (9 abr. 2024), Portafolio (26 mar. 2023).",
+  "hashtags": [
+    "#Olimpica",
+    "#OlimpicaStereo",
+    "#RadioColombia",
+    "#Barranquilla",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "En 1968 la familia Char compró la emisora Radio Regalos, base de la Organización Radial Olímpica; 30 emisoras en 17 ciudades capitales",
+      "url": "https://forbes.co/2020/04/10/actualidad/hermanos-char-abdala-e-hijos-millonarios-en-colombia-2020/"
+    },
+    {
+      "afirmacion": "Ecar 1-2024: Olímpica Stéreo, primera del país con 5.185.944 oyentes y primera en Bogotá con 1.308.649",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/blu-radio-se-posiciona-como-la-emisora-hablada-mas-escuchada-en-el-pais-segun-ecar-3332257"
+    },
+    {
+      "afirmacion": "Dentro del conglomerado Olímpica están el banco Serfinanza, el Junior de Barranquilla y Olímpica Stereo",
+      "url": "https://www.portafolio.co/negocios/empresas/el-origen-de-los-duenos-de-almacenes-olimpica-quienes-son-580460"
+    },
+    {
+      "afirmacion": "Olímpica Stereo, la más escuchada en Bogotá, Cali, Medellín y Barranquilla en el primer Ecar de 2025",
+      "url": "https://www.pulzo.com/nacion/cuales-emisoras-escuchadas-colombia-olimpica-blu-radio-lideran-PP4544441"
+    }
+  ],
+  "copy": {
+    "gancho": "Olímpica no es solo el supermercado 🛒 Los Char tienen otra Olímpica que oyes aunque no compres nada.",
+    "cuerpo": "En 1968 compraron algo que no era un almacén. Hoy llega a millones de personas cada mes, y es gratis.",
+    "busqueda": "¿Quién es el dueño de Olímpica?",
+    "pregunta": "¿Tú mercas en Olímpica cada semana, cada quincena o casi nunca?",
+    "envio": "a quien pone la emisora a todo volumen el domingo"
+  },
+  "fijado": "¿Quién ponía la emisora en tu casa: mamá, papá o el vecino? 👇"
+}
