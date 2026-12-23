@@ -242,5 +242,101 @@
    110
   ],
   "p": {}
+ },
+ "tablero-anio": {
+  "toma": "tablero",
+  "fotos": [
+   22
+  ],
+  "p": {
+   "lineas": [
+    "1949"
+   ]
+  }
+ },
+ "tablero-cifra": {
+  "toma": "tablero",
+  "fotos": [
+   110
+  ],
+  "p": {
+   "lineas": [
+    "$14,5",
+    "BILLONES"
+   ],
+   "color": "amarillo"
+  }
+ },
+ "letras-prueba": {
+  "toma": "letras",
+  "fotos": [
+   75
+  ],
+  "p": {
+   "lineas": [
+    "ALKOSTO"
+   ]
+  }
+ },
+ "letras-oro": {
+  "toma": "letras",
+  "fotos": [
+   75
+  ],
+  "p": {
+   "lineas": [
+    "FAMILIA",
+    "MEJÍA"
+   ],
+   "metal": "oro",
+   "tono": "frio"
+  }
+ },
+ "monedas-dos": {
+  "toma": "monedas",
+  "fotos": [
+   115
+  ],
+  "p": {
+   "valores": [
+    14.5,
+    4.4
+   ]
+  }
+ },
+ "contrato-vendido": {
+  "toma": "contrato",
+  "fotos": [
+   100
+  ],
+  "p": {
+   "sello": "VENDIDO"
+  }
+ },
+ "persiana-cierra": {
+  "toma": "persiana",
+  "fotos": [
+   34,
+   85
+  ],
+  "p": {
+   "accion": "cierra"
+  }
+ },
+ "fabrica": {
+  "toma": "fabrica",
+  "fotos": [
+   60
+  ],
+  "p": {}
+ },
+ "balanza": {
+  "toma": "balanza",
+  "fotos": [
+   100
+  ],
+  "p": {
+   "gana": "der"
+  }
  }
 }
