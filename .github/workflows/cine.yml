@@ -1,0 +1,91 @@
+name: Cine 3D
+
+# Escenas realistas de los videos (blender/cine): Blender Cycles sin tarjeta gráfica, repartido en trabajos en paralelo.
+# modo=foto  → un cuadro por toma, para aprobar el estilo.   modo=video → la toma completa, por tramos, y la une.
+# Lo que se puede renderizar está en blender/cine/plan.json (nombre → toma, parámetros). Queda en Drive JOHN/_cine/.
+# max-parallel 14: deja libres los trabajos que publican a su hora.
+on:
+  workflow_dispatch:
+    inputs:
+      nombres: { description: "Nombres del plan separados por coma, o todas", required: true }
+      modo: { description: "foto | video", required: false, default: "foto" }
+      cuadros: { description: "Solo foto: cuadros separados por coma (vacío = los del plan)", required: false, default: "" }
+      ancho: { description: "Ancho del render", required: false, default: "810" }
+      muestras: { description: "Muestras por píxel", required: false, default: "56" }
+      por_tramo: { description: "Cuadros por trabajo (video)", required: false, default: "11" }
+      maquina: { description: "ubuntu-latest | macos-15", required: false, default: "ubuntu-latest" }
+
+permissions:
+  contents: read
+
+env:
+  RCLONE_CONFIG_DRIVE_TYPE: drive
+  RCLONE_CONFIG_DRIVE_SCOPE: drive
+  RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+  RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+  NOMBRES: ${{ inputs.nombres }}
+  MODO: ${{ inputs.modo }}
+  CUADROS: ${{ inputs.cuadros }}
+  ANCHO: ${{ inputs.ancho }}
+  MUESTRAS: ${{ inputs.muestras }}
+  POR: ${{ inputs.por_tramo }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.p.outputs.matriz }}
+      videos: ${{ steps.p.outputs.videos }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: p
+        run: python3 blender/cine/plan.py >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ${{ inputs.maquina }}
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        t: ${{ fromJson(needs.plan.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: blender/cine/requisitos.txt }
+      - run: pip install -q -r blender/cine/requisitos.txt
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0 libegl1 >/dev/null
+      - run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null 2>&1 || brew install -q rclone
+      - uses: actions/cache@v4
+        with: { path: blender/cine/cache, key: "mallas-${{ hashFiles('blender/cine/robot.py', 'blender/cine/sdf.py') }}" }
+      - name: Render ${{ matrix.t.nombre }} ${{ matrix.t.ini }}-${{ matrix.t.fin }}
+        env:
+          T: ${{ toJson(matrix.t) }}
+          CINE_CACHE: ${{ github.workspace }}/blender/cine/cache
+        run: python blender/cine/correr.py
+      - if: inputs.modo == 'video'
+        uses: actions/upload-artifact@v5
+        with: { name: "cine-${{ matrix.t.nombre }}-${{ matrix.t.ini }}", path: tramos/, retention-days: 1 }
+
+  unir:
+    needs: [plan, render]
+    if: always() && inputs.modo == 'video' && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        v: ${{ fromJson(needs.plan.outputs.videos) }}
+    steps:
+      - uses: actions/download-artifact@v5
+        with: { pattern: "cine-${{ matrix.v }}-*", merge-multiple: true, path: t }
+      - run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq >/dev/null
+          V="${{ matrix.v }}"; ls t | grep mp4 | sort | sed "s/^/file 't\//; s/$/'/" > lista.txt; cat lista.txt | wc -l
+          ffmpeg -v error -y -f concat -safe 0 -i lista.txt -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:0.45:3:3:0" -c:v libx264 -preset slow -crf 13 -g 15 -pix_fmt yuv420p -movflags +faststart "$V.mp4"
+          ffmpeg -v error -y -i "$V.mp4" -vf "scale=540:-2" -c:v libx264 -crf 24 -movflags +faststart "$V.ver.mp4"
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V.mp4"); ffmpeg -v error -y -i "$V.mp4" -vf "fps=8/$d,scale=270:-1,tile=8x1" -frames:v 1 -q:v 3 "$V.hoja.jpg"
+          ls t/*.json >/dev/null 2>&1 && jq -s 'add' t/esquinas-*.json > "$V.json" || true
+          for f in "$V.mp4" "$V.ver.mp4" "$V.hoja.jpg" "$V.json"; do [ -f "$f" ] && rclone copyto "$f" "drive:JOHN/_cine/tomas/$f" && echo "subido $f ($d s)"; done

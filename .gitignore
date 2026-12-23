@@ -10,3 +10,7 @@ public/clientes/
 
 # Fotos y clips de relleno para scripts/cuadros.ts (nunca se suben)
 public/prueba/
+
+# Mallas del robot (se regeneran solas)
+blender/cine/cache/
+__pycache__/
