@@ -33,6 +33,27 @@ const EFECTOS: { archivo: string; texto: string; segundos: number }[] = [
   { archivo: "tic.mp3", texto: "Single bright game show countdown tick, short and clean", segundos: 0.5 },
   { archivo: "revelar.mp3", texto: "Bright game show reveal sting, winning chime with a short sparkle, clean", segundos: 1.5 },
   { archivo: "redoble.mp3", texto: "Short snare drum roll building up quickly, ends abruptly", segundos: 2.0 },
+  // Plantilla Cine (23-dic): lo que suena en cada escena realista (blender/cine)
+  { archivo: "cine-golpe.mp3", texto: "Deep cinematic trailer braam hit, low brass and sub bass, dark, short decay, no music after", segundos: 2.5 },
+  { archivo: "cine-chispas.mp3", texto: "Electric soldering sparks crackling very close up, small irregular bursts, workshop", segundos: 2.5 },
+  { archivo: "cine-alarma.mp3", texto: "Distant industrial alarm klaxon, two slow pulses, large concrete room reverb", segundos: 3.0 },
+  { archivo: "cine-apagon.mp3", texto: "Huge power shutdown, breakers clunking off one after another, electrical hum dropping in pitch to silence", segundos: 3.0 },
+  { archivo: "cine-servidores.mp3", texto: "Data center server room ambience, steady fans and low electrical hum, seamless", segundos: 6.0 },
+  { archivo: "cine-datos.mp3", texto: "Pulses of energy traveling through optical fiber, soft electronic shimmer sweeps, elegant, no melody", segundos: 3.0 },
+  { archivo: "cine-servo.mp3", texto: "Small robot servo motors turning its head, two short precise whirrs, close mic", segundos: 1.5 },
+  { archivo: "cine-encendido.mp3", texto: "Small robot powering on, soft rising electronic hum ending in a gentle warm chime", segundos: 2.0 },
+  { archivo: "cine-vidrio.mp3", texto: "Heavy glass laboratory door latch click and slow smooth movement, quiet room", segundos: 2.5 },
+  { archivo: "cine-oficina.mp3", texto: "Enormous hall with hundreds of keyboards typing softly at the same time, long reverb", segundos: 5.0 },
+  { archivo: "cine-monedas.mp3", texto: "Metal coins dropping fast one by one onto a stack on a wooden table, close mic", segundos: 3.0 },
+  { archivo: "cine-persiana.mp3", texto: "Metal store roller shutter rolling down and slamming shut at the end, quiet street at night", segundos: 3.5 },
+  { archivo: "cine-neon.mp3", texto: "Neon sign electrical buzz flickering twice and switching off with a click", segundos: 1.5 },
+  { archivo: "cine-carrito.mp3", texto: "Shopping cart wheels rattling slowly on wet asphalt, approaching and stopping", segundos: 3.0 },
+  { archivo: "cine-paletas.mp3", texto: "Airport split-flap board flipping rapidly and settling with a final clack", segundos: 2.2 },
+  { archivo: "cine-sello.mp3", texto: "Heavy wooden rubber stamp slamming onto paper on a desk, single hit", segundos: 0.8 },
+  { archivo: "cine-balanza.mp3", texto: "Antique brass balance scale tipping, light chain jingle and soft metal creak", segundos: 2.0 },
+  { archivo: "cine-espacio.mp3", texto: "Deep space ambience, low warm drone with a faint airy shimmer, no melody", segundos: 5.0 },
+  { archivo: "cine-metal.mp3", texto: "Massive steel object landing on wet concrete in a warehouse, deep metallic impact with long reverb", segundos: 2.5 },
+  { archivo: "cine-enchufe.mp3", texto: "Network cable clicking firmly into a port followed by a soft electronic power surge", segundos: 1.5 },
 ];
 
 const MUSICAS = [{
