@@ -5745,5 +5745,34 @@
     "cierre": "envio",
     "tipo": "parte2",
     "parte_de": "2026-12-22-detodito-pepsico"
+  },
+  {
+    "id": "2026-12-23-google-admite-menos-clics",
+    "tema": "Google Cloud escribió que con la IA \"muchas menos personas\" hacen clic hacia las fuentes y que el trato de 25 años con las páginas se rompe; lo borró (\"error editorial\"); Pew 8 % vs 15 %, 1 % en el resumen; Penske; anuncios en AI Overviews",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "Google"
+    ],
+    "categoria": "ia",
+    "franja": "16:30",
+    "cierre": "bando",
+    "experimento": "IA2",
+    "formato": "explicado"
+  },
+  {
+    "id": "2026-12-23-anthropic-limite-velocidad-model-8",
+    "tema": "Límite de velocidad de Anthropic: Model 8 fuera de la investigación de capacidades 14 días (0,3 % vs 12 % de Model 7), 3 violaciones, regla de datos que falló, mitad de la investigación con agentes, 43.000 agentes; reglas propias sin verificación externa; Axios: promesa en gran parte vacía",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "Anthropic",
+      "Claude"
+    ],
+    "categoria": "ia",
+    "franja": "21:00",
+    "cierre": "bando",
+    "experimento": "IA2",
+    "formato": "explicado"
   }
 ]

@@ -1,0 +1,429 @@
+{
+  "id": "2026-12-23-google-admite-menos-clics",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "ia",
+  "formato": "explicado",
+  "portada": {
+    "texto": "Google admitió que la IA [[quita visitas]]",
+    "dato": "8 % contra 15 %",
+    "serie": "IA explicada"
+  },
+  "tema": "Google Cloud publicó (blog, dic-2026, guía de Cloud CDN para servir páginas a robots de IA) 'Far fewer people click through to see the source' y 'That contract is breaking'; Search Engine Roundtable lo reportó el 20-dic, Google lo borró y se disculpó por un 'error editorial' (TechCrunch 21-dic). Contraste: Google dice desde ago-2025 que los clics son 'relativamente estables'; Pew (2025): clic en resultado 8 % con resumen vs. 15 % sin, 1 % en enlaces del resumen; Penske: demanda desestimada (no existe ese 'contrato'), apela; Google: ingresos por anuncios del buscador crecen más lento y llevará anuncios a AI Overviews y Modo IA",
+  "pregunta_principal": "¿Por qué Google borró un texto que admitía que su IA le quita visitas a las páginas?",
+  "respuesta": [
+    "anuncios"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Google admitió que la IA le está quitando visitas a internet. Y después borró el texto.",
+      "imagenes": [],
+      "destacar": [
+        "borró"
+      ],
+      "ia": {
+        "visual": "alerta",
+        "chip": "GOOGLE CLOUD · DICIEMBRE",
+        "lineas": [
+          "⚠ FAR FEWER PEOPLE CLICK",
+          "THROUGH TO SEE THE SOURCE"
+        ]
+      },
+      "titulo": "Google lo [[admitió]]"
+    },
+    {
+      "bloque": "gancho",
+      "narracion": "¿Por qué una sola frase asustó tanto a Google? Y, ¿qué tiene que ver con lo que tú buscas todos los días?",
+      "imagenes": [],
+      "destacar": [
+        "una sola frase"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "¿Por qué [[la borró]]?"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Cuando buscas en Google, muchas veces arriba sale un resumen hecho por IA, con la respuesta lista.",
+      "imagenes": [],
+      "destacar": [
+        "resumen hecho por IA"
+      ],
+      "ia": {
+        "visual": "chat",
+        "chip": "cómo se ve",
+        "lineas": [
+          "U: ¿Cómo quito una mancha de café?",
+          "IA: Agua fría y un poco de jabón…",
+          "IA: (las fuentes, abajo)"
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llama AI Overviews. Lees eso y muchas veces ya no entras a ninguna página. Ahí empieza el problema.",
+      "imagenes": [],
+      "destacar": [
+        "ninguna página"
+      ],
+      "ia": {
+        "visual": "neuronal",
+        "chip": "AI Overviews",
+        "titulo": "El [[resumen]] de arriba",
+        "etiqueta": "la respuesta sin salir de Google"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Durante veinticinco años hubo un trato: las páginas dejaban que los robots de Google las leyeran, y Google les mandaba visitas.",
+      "imagenes": [],
+      "destacar": [
+        "un trato"
+      ],
+      "ia": {
+        "visual": "versus",
+        "chip": "el trato de internet",
+        "items": [
+          {
+            "k": "Las páginas"
+          },
+          {
+            "k": "Google"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Esos robots se llaman rastreadores: programas que recorren la web leyendo cada página, para saber qué hay en ella.",
+      "imagenes": [],
+      "destacar": [
+        "rastreadores"
+      ],
+      "ia": {
+        "visual": "red",
+        "chip": "qué es un rastreador",
+        "titulo": "Robots que [[leen]] la web"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Primero, la frase. En diciembre, el equipo de nube de Google publicó una guía para que las páginas se lean mejor por los robots de IA.",
+      "imagenes": [],
+      "destacar": [
+        "robots de IA"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "blog de Google Cloud",
+        "lineas": [
+          "# cómo hacer tu web legible",
+          "# para los robots de IA",
+          "servir(version_texto, bot_ia)"
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y ahí escribió, en inglés: muchas menos personas hacen clic para ver la fuente. Y remató: ese trato se está rompiendo.",
+      "imagenes": [],
+      "destacar": [
+        "se está rompiendo"
+      ],
+      "ia": {
+        "visual": "cita",
+        "cita": "Far fewer people click through to see the source.",
+        "etiqueta": "Blog de Google Cloud, diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ojo: no era un comunicado del buscador. Era un texto del área de nube, para venderles un servicio a las empresas.",
+      "imagenes": [],
+      "destacar": [
+        "venderles un servicio"
+      ],
+      "ia": {
+        "visual": "datacenter",
+        "chip": "Google Cloud",
+        "titulo": "Un texto para [[vender]]"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Segundo, la reacción. El veinte de diciembre, el sitio Search Engine Roundtable publicó la frase. Google borró el texto.",
+      "imagenes": [],
+      "destacar": [
+        "borró el texto"
+      ],
+      "ia": {
+        "visual": "apagado",
+        "chip": "texto borrado"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y pidió disculpas: dijo que estaba planteado de forma demasiado amplia y que fue un error editorial.",
+      "imagenes": [],
+      "destacar": [
+        "error editorial"
+      ],
+      "ia": {
+        "visual": "cita",
+        "cita": "Fue planteado de forma demasiado amplia. Lamentamos el error editorial.",
+        "etiqueta": "Google, a TechCrunch (traducido)"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "¿Por qué tanto lío? Porque desde agosto de dos mil veinticinco, Google dice que los clics hacia las páginas están relativamente estables.",
+      "imagenes": [],
+      "destacar": [
+        "relativamente estables"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "Google: clics [[estables]]"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Tercero, los datos de afuera. El centro Pew siguió casi setenta mil búsquedas reales de novecientos adultos en Estados Unidos.",
+      "imagenes": [],
+      "destacar": [
+        "Pew"
+      ],
+      "ia": {
+        "visual": "contador",
+        "chip": "Pew Research · 2025",
+        "valor": 68879,
+        "etiqueta": "búsquedas de 900 adultos"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Sin resumen de IA, la gente hizo clic en un resultado el quince por ciento de las veces. Con resumen, el ocho.",
+      "imagenes": [],
+      "destacar": [
+        "el ocho"
+      ],
+      "ia": {
+        "visual": "barras",
+        "chip": "clic en un resultado · Pew",
+        "items": [
+          {
+            "k": "Sin resumen",
+            "v": 15
+          },
+          {
+            "k": "Con resumen",
+            "v": 8
+          }
+        ],
+        "sufijo": " %"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y en los enlaces del propio resumen, apenas el uno por ciento. Google respondió que ese estudio tenía fallas de método.",
+      "imagenes": [],
+      "destacar": [
+        "uno por ciento"
+      ],
+      "ia": {
+        "visual": "contador",
+        "chip": "clic dentro del resumen",
+        "valor": 1,
+        "sufijo": " %",
+        "etiqueta": "de las visitas con resumen"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Cuarto, los tribunales. La editorial Penske demandó a Google por perder visitas. Un juez desestimó el caso: dijo que ese trato no existía.",
+      "imagenes": [],
+      "destacar": [
+        "no existía"
+      ],
+      "ia": {
+        "visual": "versus",
+        "chip": "Penske contra Google",
+        "items": [
+          {
+            "k": "Penske"
+          },
+          {
+            "k": "Google"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Penske apeló. Y ahora la propia Google escribía que el trato existía y se está rompiendo.",
+      "imagenes": [],
+      "destacar": [
+        "la propia Google"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "El trato que [[se rompe]]"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ahora el giro: los anuncios. En octubre, Google reconoció que sus ingresos por anuncios en el buscador están creciendo más lento.",
+      "imagenes": [],
+      "destacar": [
+        "los anuncios"
+      ],
+      "ia": {
+        "visual": "alerta",
+        "chip": "Google · octubre",
+        "lineas": [
+          "⚠ ANUNCIOS DEL BUSCADOR",
+          "CRECEN MÁS LENTO"
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Su plan? Llevar más anuncios a los resúmenes de IA y al Modo IA. Si no sales de Google, los ves ahí.",
+      "imagenes": [],
+      "destacar": [
+        "no sales de Google"
+      ],
+      "ia": {
+        "visual": "chat",
+        "chip": "el plan de Google",
+        "lineas": [
+          "U: ¿Mejores tenis para correr?",
+          "IA: Estos tres modelos…",
+          "Patrocinado"
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ese es el trasfondo: la respuesta se queda en Google, y la plata también. La página que hizo el trabajo recibe cada vez menos.",
+      "imagenes": [],
+      "destacar": [
+        "la plata también"
+      ],
+      "ia": {
+        "visual": "versus",
+        "chip": "quién gana",
+        "items": [
+          {
+            "k": "Google"
+          },
+          {
+            "k": "Las páginas"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Lo que falta saber: el texto borrado no traía ninguna cifra, y Google no ha publicado sus propios datos de clics.",
+      "imagenes": [],
+      "destacar": [
+        "ninguna cifra"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "lo que no se sabe",
+        "lineas": [
+          "# el texto: cero cifras",
+          "# Google: sin datos públicos",
+          "clics_reales = None"
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Para ti: si la respuesta importa, plata, salud o una noticia, abre la fuente. El resumen también se puede equivocar.",
+      "imagenes": [],
+      "destacar": [
+        "abre la fuente"
+      ],
+      "ia": {
+        "visual": "pruebas",
+        "chip": "para ti",
+        "lineas": [
+          "creer el resumen solo ..... FAIL",
+          "abrir la fuente ........... OK"
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y un detalle: la IA de esos resúmenes aprende justamente de las mismas páginas que hoy reciben menos visitas.",
+      "imagenes": [],
+      "destacar": [
+        "las mismas páginas"
+      ],
+      "ia": {
+        "visual": "neuronal",
+        "chip": "de dónde aprende",
+        "titulo": "Aprende de [[la web]]",
+        "etiqueta": "las mismas páginas que pierden visitas"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Como ingeniero: sin páginas que ganen, la IA no tiene qué leer. ¿Clic o resumen?",
+      "imagenes": [],
+      "destacar": [
+        "no tiene qué leer"
+      ],
+      "ia": {
+        "visual": "pregunta"
+      }
+    }
+  ],
+  "caption": "Un texto del blog de Google Cloud, una guía para que las páginas web se lean mejor por los robots de IA y que promocionaba un servicio de nube de Google, decía en inglés: \"Far fewer people click through to see the source\" (muchas menos personas hacen clic para ver la fuente) y que el trato entre las páginas y los rastreadores \"se está rompiendo\". Search Engine Roundtable lo publicó el 20 de diciembre y Google lo borró. A TechCrunch le dijo que estaba \"planteado de forma demasiado amplia\", que no reflejaba la guía de Google Search y que lamentaba el \"error editorial\".\n\nDesde agosto de 2025, Liz Reid, jefa del buscador, sostiene que los clics hacia las páginas están \"relativamente estables\" y que los estudios externos tienen fallas. En el estudio de Pew Research (900 adultos en EE. UU., 68.879 búsquedas de marzo de 2025), la gente hizo clic en un resultado en el 8 % de las visitas con resumen de IA, contra el 15 % sin resumen, y en los enlaces del resumen, en el 1 %. Google cuestionó ese método. La demanda de Penske Media por la pérdida de tráfico fue desestimada (el juez dijo que ese trato no existe) y Penske apeló.\n\nSegún TechCrunch, en octubre Google reconoció que sus ingresos por anuncios del buscador crecen más lento y planea llevar anuncios a AI Overviews y al Modo IA en todo el mundo. El texto borrado no traía cifras y Google no ha publicado sus datos de clics. Las imágenes son una recreación en 3D.\n\nFuentes: Search Engine Roundtable (20 dic. 2026), TechCrunch (21 dic. 2026), Press Gazette (22 dic. 2026), PPC Land (dic. 2026), Pew Research Center (22 jul. 2025), Google, blog The Keyword (6 ago. 2025).",
+  "copy": {
+    "gancho": "Google escribió que con la IA \"muchas menos personas\" entran a las páginas. Y después borró el texto.",
+    "cuerpo": "Un texto de Google Cloud dijo que el trato de 25 años entre Google y las páginas web se está rompiendo. Google pidió disculpas. Te explico qué dicen los datos y quién gana.",
+    "envio": "a quien ya solo lee el resumen de arriba en Google",
+    "pregunta": "¿Tú abres la fuente o te quedas con el resumen?",
+    "busqueda": "¿Qué es AI Overviews de Google?"
+  },
+  "fijado": "¿Cuándo fue la última vez que abriste una página desde Google? ¿Hoy o ni idea? 👇",
+  "hashtags": [
+    "#Google",
+    "#AIOverviews",
+    "#Buscador",
+    "#Internet",
+    "#IA"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Search Engine Roundtable (20-dic-2026): el post de Google Cloud 'Is your website AI-crawler ready?' decía 'That contract is breaking' y 'Far fewer people click through to see the source'; veinticinco años del arreglo entre sitios y rastreadores; Google lo quitó",
+      "url": "https://seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+    },
+    {
+      "afirmacion": "TechCrunch (21-dic-2026): el post era un texto de marketing de Cloud CDN del equipo de Cloud Networking; Google: 'framed too broadly and didn't reflect Google Search's guidance', lo quitó 'to avoid confusion' y se disculpó por el 'editorial lapse'; Google discutió el método de Pew; Liz Reid: clics 'relatively stable'; Penske demandó y el juez desestimó (no existe contrato de rastreo a cambio de tráfico), Penske apela; en octubre Google admitió que el crecimiento de ingresos por anuncios del buscador se frena y planea expandir anuncios en AI Overviews y AI Mode en todo el mundo",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    },
+    {
+      "afirmacion": "Press Gazette (22-dic-2026): autores Vinod Muralidhar y Mike Hansen; declaración de Google; el juez Mehta llamó 'entirely implausible' el supuesto contrato; Penske apela",
+      "url": "https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai/"
+    },
+    {
+      "afirmacion": "PPC Land: el post (16-dic) era una guía para servir versiones en Markdown a rastreadores de IA con Cloud CDN; Google lo quitó",
+      "url": "https://ppc.land/google-post-admitting-ai-answers-cut-clicks-vanishes-as-hochul-vetoes-bills/"
+    },
+    {
+      "afirmacion": "Pew Research Center (22-jul-2025): 900 adultos de EE. UU., 68.879 búsquedas (marzo 2025); clic en un resultado tradicional 8 % con resumen de IA vs. 15 % sin; 1 % en enlaces dentro del resumen",
+      "url": "https://www.pewresearch.org/internet/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+    },
+    {
+      "afirmacion": "Google, The Keyword (6-ago-2025, Liz Reid): 'total organic click volume from Google Search to websites has been relatively stable year-over-year'; estudios externos con métodos fallidos",
+      "url": "https://blog.google/products/search/ai-search-driving-more-queries-higher-quality-clicks/"
+    }
+  ]
+}

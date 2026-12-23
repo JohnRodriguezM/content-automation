@@ -1,0 +1,425 @@
+{
+  "id": "2026-12-23-anthropic-limite-velocidad-model-8",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "ia",
+  "formato": "explicado",
+  "portada": {
+    "texto": "La IA que no pudo [[crear a otra]]",
+    "dato": "14 días de freno",
+    "serie": "IA explicada"
+  },
+  "tema": "Anthropic publicó (21-22 dic) los resultados de su 'límite de velocidad': Model 8 (fin de entrenamiento 3-dic) no se usó del 4 al 16-dic para investigación que haga la IA más capaz (multiplicadores de cómputo, kernels, entornos); 0,3 % del uso contra 12 % de Model 7 (−98 %), tres violaciones menores, falló la regla de no entrenar con sus resultados científicos; mitad de la investigación interna con agentes, 43.000 agentes a la vez en octubre; reconoce 'una primera prueba pequeña' con reglas propias y sin verificación externa. Axios: una docena de personas cercanas dicen que la promesa es en gran parte vacía y el retraso de seis semanas del preentrenamiento 'sin sentido'; Amodei pide al Congreso una ley de 60-90 días",
+  "pregunta_principal": "¿Anthropic de verdad frenó a su IA para que no construyera a la siguiente?",
+  "respuesta": [
+    "árbitro"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Anthropic le prohibió a su IA crear a su sucesora. Fueron catorce días, y ya publicó qué pasó.",
+      "imagenes": [],
+      "destacar": [
+        "catorce días"
+      ],
+      "ia": {
+        "visual": "apagado",
+        "chip": "ANTHROPIC · MODEL 8"
+      },
+      "titulo": "IA con [[límite de velocidad]]"
+    },
+    {
+      "bloque": "gancho",
+      "narracion": "¿Por qué una empresa de IA frena a su propio modelo? Y lo más importante: ¿de verdad frenó algo?",
+      "imagenes": [],
+      "destacar": [
+        "de verdad"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "¿Frenó [[de verdad]]?"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo llaman límite de velocidad. El modelo, Model 8, no es público y terminó de entrenarse el tres de diciembre.",
+      "imagenes": [],
+      "destacar": [
+        "límite de velocidad"
+      ],
+      "ia": {
+        "visual": "neuronal",
+        "chip": "Model 8 · interno",
+        "titulo": "[[Model 8]]",
+        "etiqueta": "terminó de entrenarse el 3 de diciembre"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El miedo tiene nombre: automejora recursiva. Una IA ayuda a construir otra más capaz, y esa a otra, cada vez más rápido.",
+      "imagenes": [],
+      "destacar": [
+        "automejora recursiva"
+      ],
+      "ia": {
+        "visual": "hija",
+        "titulo": "Una IA que [[crea otra]]",
+        "etiqueta": "automejora recursiva"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El riesgo es que cada generación llegue antes de que los humanos alcancen a probarla y a entender qué hace.",
+      "imagenes": [],
+      "destacar": [
+        "entender qué hace"
+      ],
+      "ia": {
+        "visual": "agentes",
+        "chip": "el riesgo",
+        "titulo": "Más rápido que [[nosotros]]",
+        "etiqueta": "sin tiempo para probarla"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Primero, la regla. Del cuatro al dieciséis de diciembre, Model 8 solo podía usarse para seguridad, ciencia, matemáticas y producto.",
+      "imagenes": [],
+      "destacar": [
+        "seguridad"
+      ],
+      "ia": {
+        "visual": "pruebas",
+        "chip": "4 al 16 de diciembre",
+        "lineas": [
+          "seguridad .............. OK",
+          "ciencia y matemáticas .. OK",
+          "producto ............... OK",
+          "mejorar otra IA ........ NO"
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Lo prohibido: usarlo para hacer la IA más capaz. Por ejemplo, escribir kernels: las instrucciones que le dicen a cada chip cómo hacer sus cuentas.",
+      "imagenes": [],
+      "destacar": [
+        "kernels"
+      ],
+      "ia": {
+        "visual": "chip",
+        "chip": "lo prohibido",
+        "titulo": "Nada de [[kernels]]",
+        "etiqueta": "código que acelera el entrenamiento"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Traducido: nada de buscar trucos para entrenar más rápido. Y justo ahí, según Anthropic, Model 8 era mucho mejor que el anterior.",
+      "imagenes": [],
+      "destacar": [
+        "mucho mejor"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "prohibido por 14 días",
+        "lineas": [
+          "acelerar_entrenamiento()  # NO",
+          "buscar_trucos_de_computo()  # NO",
+          "pedirselo_a_otra_ia()  # NO"
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Segundo, el resultado. Según Anthropic, solo el cero coma tres por ciento del uso de Model 8 fue a ese tipo de investigación.",
+      "imagenes": [],
+      "destacar": [
+        "cero coma tres"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "Solo el [[0,3 %]]"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Con Model 7, el anterior, en sus primeras dos semanas fue el doce por ciento. Una caída de casi noventa y ocho por ciento.",
+      "imagenes": [],
+      "destacar": [
+        "noventa y ocho"
+      ],
+      "ia": {
+        "visual": "barras",
+        "chip": "uso para mejorar la IA",
+        "items": [
+          {
+            "k": "Model 7",
+            "v": 12
+          },
+          {
+            "k": "Model 8",
+            "v": 0.3
+          }
+        ],
+        "sufijo": " %"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Tercero, la vigilancia. Los empleados firmaron compromisos, y agentes de IA buscaron quién se saltaba la regla.",
+      "imagenes": [],
+      "destacar": [
+        "agentes de IA"
+      ],
+      "ia": {
+        "visual": "agentes",
+        "chip": "la vigilancia",
+        "titulo": "IA que [[vigila]]",
+        "etiqueta": "agentes buscando violaciones"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Encontraron tres violaciones, menores y sin intención. Un investigador lanzó una búsqueda automática antes de notar que estaba prohibida.",
+      "imagenes": [],
+      "destacar": [
+        "tres violaciones"
+      ],
+      "ia": {
+        "visual": "alerta",
+        "chip": "3 violaciones",
+        "lineas": [
+          "⚠ VIOLACIÓN DETECTADA",
+          "búsqueda automática lanzada",
+          "menor · sin intención"
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Cuarto, lo que no funcionó. Querían que los resultados de ciencia de Model 8 no se usaran para entrenar a los siguientes modelos.",
+      "imagenes": [],
+      "destacar": [
+        "no funcionó"
+      ],
+      "ia": {
+        "visual": "red",
+        "chip": "la regla que falló",
+        "titulo": "Datos que [[se escapan]]"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "No pudieron rastrearlos: los agentes construían sobre el trabajo de otros agentes. Así que Anthropic levantó esa regla.",
+      "imagenes": [],
+      "destacar": [
+        "levantó esa regla"
+      ],
+      "ia": {
+        "visual": "apagado",
+        "chip": "regla levantada"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El contexto: en noviembre, cerca de la mitad de su investigación interna ya la hacían agentes, con un humano dirigiendo. En febrero, casi nada.",
+      "imagenes": [],
+      "destacar": [
+        "la mitad"
+      ],
+      "ia": {
+        "visual": "barras",
+        "chip": "agentes hacen casi todo",
+        "items": [
+          {
+            "k": "Agosto",
+            "v": 26
+          },
+          {
+            "k": "Noviembre",
+            "v": 50
+          }
+        ],
+        "sufijo": " %"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en octubre, unos cuarenta y tres mil agentes trabajaban al mismo tiempo en su plataforma interna más ocupada.",
+      "imagenes": [],
+      "destacar": [
+        "cuarenta y tres mil"
+      ],
+      "ia": {
+        "visual": "contador",
+        "chip": "octubre · Anthropic",
+        "valor": 43000,
+        "etiqueta": "agentes al mismo tiempo"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ahora el giro: el árbitro. Anthropic escribió las reglas, las interpretó y midió el resultado. Nadie de afuera revisó las cifras.",
+      "imagenes": [],
+      "destacar": [
+        "el árbitro"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "Jugador y [[árbitro]]"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La empresa lo reconoce: fue una primera prueba pequeña, con reglas propias. Y podría alargar la espera en próximos modelos.",
+      "imagenes": [],
+      "destacar": [
+        "reglas propias"
+      ],
+      "ia": {
+        "visual": "cita",
+        "cita": "Una primera prueba pequeña.",
+        "etiqueta": "Anthropic, 21 de diciembre (traducido)"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Más duro: según Axios, una docena de personas cercanas a la empresa dicen que su promesa de frenar es en gran parte vacía.",
+      "imagenes": [],
+      "destacar": [
+        "vacía"
+      ],
+      "ia": {
+        "visual": "versus",
+        "chip": "según Axios",
+        "items": [
+          {
+            "k": "Anthropic"
+          },
+          {
+            "k": "Sus críticos"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Anthropic aplazó seis semanas su próximo gran entrenamiento. Uno lo llamó sin sentido: los experimentos que lo preparan siguen.",
+      "imagenes": [],
+      "destacar": [
+        "sin sentido"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "el retraso",
+        "lineas": [
+          "# entrenamiento: noviembre → enero",
+          "experimentos.siguen()  # sí",
+          "demora = \"sin sentido\""
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "El matiz: el investigador Eli Lifland lo llamó un paso no despreciable. Y no se conoce otra empresa con una espera parecida.",
+      "imagenes": [],
+      "destacar": [
+        "otra empresa"
+      ],
+      "ia": {
+        "visual": "datacenter",
+        "chip": "las demás empresas",
+        "titulo": "¿Y los [[demás]]?"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Su jefe, Dario Amodei, pidió al Congreso estadounidense una ley con esperas de sesenta a noventa días. Algunos críticos dicen que es poco.",
+      "imagenes": [],
+      "destacar": [
+        "sesenta a noventa"
+      ],
+      "ia": {
+        "visual": "contador",
+        "chip": "lo que pide Amodei",
+        "valor": 90,
+        "etiqueta": "días de espera, por ley"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Para ti: la IA que usas ya la construyen, en parte, otras IAs. ¿Quién pone los frenos?",
+      "imagenes": [],
+      "destacar": [
+        "los frenos"
+      ],
+      "ia": {
+        "visual": "chat",
+        "chip": "para ti",
+        "lineas": [
+          "U: ¿Quién te construyó?",
+          "IA: En buena parte, otras IAs",
+          "IA: Con humanos dirigiendo"
+        ]
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Como ingeniero: sin auditor externo, es medio freno. ¿Les crees o no?",
+      "imagenes": [],
+      "destacar": [
+        "medio freno"
+      ],
+      "ia": {
+        "visual": "pregunta"
+      }
+    }
+  ],
+  "caption": "Anthropic publicó los resultados de su primer \"límite de velocidad\". Su modelo interno Model 8 terminó de entrenarse el 3 de diciembre y, del 4 al 16, solo se pudo usar para seguridad, ciencia, matemáticas y producto, no para investigación que haga la IA más capaz (kernels y trucos para entrenar más rápido, entornos de entrenamiento o pedirle eso a otros modelos). Según la empresa, ese uso fue del 0,3 %, contra el 12 % de Model 7 en sus primeras dos semanas, y encontró tres violaciones menores y sin intención. La regla de no entrenar modelos futuros con los resultados científicos de Model 8 no se pudo cumplir y se levantó (TNW, Sulat).\n\nAnthropic dice que fue \"una primera prueba pequeña\", con reglas que ella misma escribió e interpretó, y que nadie de afuera ha verificado las cifras. También contó que cerca de la mitad de su investigación interna ya la hacen agentes con un humano dirigiendo y que en octubre llegó a tener unos 43.000 agentes al mismo tiempo. Según Axios, una docena de personas cercanas a la empresa consideran que su promesa de frenar es en gran parte vacía, y una llamó \"sin sentido\" el retraso de seis semanas de su próximo entrenamiento. Eli Lifland (AI Futures Project) lo llamó un paso \"no despreciable\". Dario Amodei le pidió al Congreso de EE. UU. una ley con esperas de 60 a 90 días. El Financial Times informó que Anthropic se fija como meta interna la automejora recursiva desde mediados de 2027; la empresa no comentó y es un dato sin confirmar. Las imágenes son una recreación en 3D.\n\nFuentes: Anthropic (21 dic. 2026), The Next Web (22 dic. 2026), Sulat (22 dic. 2026), AI/TLDR (dic. 2026), Axios vía Techmeme (22 dic. 2026), Finimize (30 nov. 2026).",
+  "copy": {
+    "gancho": "Anthropic le prohibió a su IA ayudar a crear la siguiente durante 14 días. Ya publicó qué pasó, y no todos le creen.",
+    "cuerpo": "Model 8, el modelo interno de Anthropic, casi no se usó para mejorar a otras IAs. Pero la empresa puso las reglas y midió sola. Te explico qué es la automejora recursiva y por qué importa.",
+    "envio": "a quien cree que la IA todavía la hacen solo humanos",
+    "pregunta": "¿Le crees a Anthropic o no?",
+    "busqueda": "¿Qué es la automejora recursiva de la IA?"
+  },
+  "fijado": "¿Una IA debería poder construir a la siguiente? Sí o no 👇",
+  "hashtags": [
+    "#Anthropic",
+    "#Claude",
+    "#SeguridadIA",
+    "#AgentesDeIA",
+    "#IA"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Anthropic, 'Piloting a speed limit' (21-dic-2026), enlazado por Techmeme: Model 8 terminó de entrenarse el 3-dic; resultados del primer periodo de espera de 14 días",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "afirmacion": "Sulat (22-dic-2026): espera del 4 al 16-dic; prohibido: multiplicadores de cómputo, kernels u optimizaciones que aceleran el entrenamiento, entornos o datos para capacidades, y pedírselo a otros modelos; permitido: matemáticas y ciencia, seguridad, producto y evaluación; 0,3 % (IC 0,1-1,1 %) contra 12 % (11-14 %) de Model 7, −98 %; tres violaciones menores e involuntarias; la regla de no entrenar con resultados científicos falló y se levantó; nadie de afuera verificó; podría alargar esperas; Lifland: 'a non-negligible step'; Yoon (CivAI): 14 días y 60-90 días son muy poco; no se encontró otra empresa con una espera parecida",
+      "url": "https://news.sulat.com/2026/12/22/anthropic-speed-limit/"
+    },
+    {
+      "afirmacion": "The Next Web (22-dic-2026): Model 8 algo mejor que Model 7 en general, mejor en investigación de ML y mucho mejor escribiendo kernels; un investigador lanzó una búsqueda automática de multiplicadores de cómputo antes de notar la regla; agentes construían sobre el trabajo de otros; 'a small first test' con reglas propias; ~mitad de la investigación interna en nivel 4 (agentes hacen casi todo, humano dirige) a fines de noviembre, <1 % en febrero, 26 % en agosto; ~43.000 agentes a la vez en octubre; Amodei pidió al Congreso una ley de 60 a 90 días; Axios: una docena de personas cercanas dicen que la promesa es en gran parte vacía, el retraso de seis semanas 'meaningless'; FT: meta interna de RSI desde mediados de 2027, Anthropic no comentó",
+      "url": "https://thenextweb.com/news/anthropic-ai-speed-limit-model-8-pilot-axios-hollow"
+    },
+    {
+      "afirmacion": "AI/TLDR: anuncio el 30-nov, política desde el 4-dic, resultados el 21-dic; compromisos firmados por el personal; un equipo pequeño respondió más del 95 % de las preguntas en 24 h; agentes buscaron violaciones",
+      "url": "https://ai-tldr.dev/releases/anthropic-speed-limit-pilot-results/"
+    },
+    {
+      "afirmacion": "Axios vía Techmeme (22-dic-2026): fuentes de la industria dicen que la promesa de 'pace the frontier' retrasando el preentrenamiento es en gran parte hueca y 'meaningless', porque su propio trabajo de RSI sigue",
+      "url": "https://www.techmeme.com/261222/p20"
+    },
+    {
+      "afirmacion": "Finimize (30-nov-2026): periodo de enfriamiento de 14 días; Amodei movió el próximo preentrenamiento de noviembre a enero; el riesgo es la automejora recursiva",
+      "url": "https://finimize.com/content/anthropic-puts-a-two-week-pause-on-frontier-model-feedback-loops"
+    },
+    {
+      "afirmacion": "MindStudio (6-dic-2026): el retraso del preentrenamiento es de al menos seis semanas, de noviembre a enero",
+      "url": "https://www.mindstudio.ai/blog/anthropic-pacing-frontier-rsi-delay/"
+    }
+  ]
+}
