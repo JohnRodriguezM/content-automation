@@ -1,0 +1,265 @@
+{
+  "id": "2026-12-26-transmilenio-contra-metro-de-medellin",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[TransMilenio]] o [[Metro]]?",
+    "dato": "Solo uno es dueño",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "TransMilenio contra Metro de Medellín (exprimir el hit de TransMilenio, Límite 10 y regla 10 de estrategia.md): pasaje de TransMilenio $3.550 desde el 14-ene-2026; Metro de Medellín $3.820 perfil frecuente (Cívica) y $4.400 al portador desde el 10-ene-2026. Las dos empresas son públicas: TransMilenio S. A. es 73,38 % del Distrito y los buses son de concesionarios privados; el Metro es 50 % Medellín y 50 % Antioquia, y tiene flota propia de 80 trenes (MAN y CAF)",
+  "pregunta_principal": "¿Tú te quedas con TransMilenio o con el Metro?",
+  "respuesta": [
+    "El Metro sí tiene sus trenes"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] TransMilenio y el Metro de Medellín cobran casi lo mismo. Pero solo uno es dueño de sus vehículos. ¿Cuál?",
+      "titulo": "Solo uno es [[dueño]]",
+      "destacar": [
+        "casi lo mismo",
+        "dueño"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Autobús de TransMilenio en la estación Marsella.JPG"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "01-26-2026 - Tren CAF Metro de Medellín (segunda orden).jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$3.550",
+            "texto": "TransMilenio",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$3.820",
+            "texto": "Metro, con Cívica",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En Bogotá pagas 3.550 pesos por pasaje.",
+      "fecha": "ENE. 2026",
+      "destacar": [
+        "3.550"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Estación TransMilenio Calle 26 con Articulado.JPG"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$3.550",
+          "etiqueta": "pasaje de TransMilenio",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En Medellín, 3.820 con la Cívica. Al portador, 4.400.",
+      "destacar": [
+        "3.820",
+        "4.400"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Estación San Antonio, Metro de Medellín - 01.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$3.820",
+            "texto": "con Cívica",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$4.400",
+            "texto": "al portador",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Las dos empresas son públicas. TransMilenio es casi todo de Bogotá.",
+      "destacar": [
+        "públicas",
+        "Bogotá"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Bogotá - TransMilenio, estación Ciudad Universitaria.JPG"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "73,38 %",
+          "etiqueta": "de TransMilenio S. A. es del Distrito",
+          "progreso": 0.7338
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El Metro es mitad de Medellín y mitad de Antioquia.",
+      "destacar": [
+        "mitad"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Línea K (Medellín Metrocable) 01.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Dueños del Metro",
+          "items": [
+            {
+              "texto": "Medellín",
+              "valor": 50,
+              "etiqueta": "50 %"
+            },
+            {
+              "texto": "Antioquia",
+              "valor": 50,
+              "etiqueta": "50 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero los buses rojos son de concesionarios privados.",
+      "destacar": [
+        "privados"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2019 Bogotá - Estación Parque Tercer Milenio - Buses de Transmilenio en la avenida Caracas.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Los buses son [[de privados]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] El Metro sí tiene sus trenes: ochenta, de la propia empresa.",
+      "destacar": [
+        "sus trenes",
+        "ochenta"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tren CAF del Metro de Medellín en la estación Hospital.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "80",
+          "etiqueta": "trenes propios del Metro",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú te quedas con TransMilenio o con el Metro?",
+      "destacar": [
+        "TransMilenio",
+        "Metro"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Autobús de TransMilenio en la estación Marsella.JPG"
+        }
+      ]
+    }
+  ],
+  "caption": "¿TransMilenio o el Metro de Medellín? En Bogotá, el pasaje troncal cuesta $3.550 desde el 14 de enero de 2026 (Alcaldía de Bogotá; Portafolio, 14 ene. 2026). En el Metro de Medellín, desde el 10 de enero de 2026, el perfil frecuente con Cívica paga $3.820 y el pasaje al portador, $4.400 (El Tiempo, 9 ene. 2026; El Colombiano, ene. 2026).\n\nLas dos son empresas públicas. TransMilenio S. A. planea y controla el sistema, y el Distrito tiene el 73,38 % de sus acciones; los buses son de concesionarios privados que ganaron por licitación la provisión de la flota y la operación (Alcaldía de Bogotá).\n\nLa Empresa de Transporte Masivo del Valle de Aburrá (Metro de Medellín) es 50 % del Municipio de Medellín y 50 % del Departamento de Antioquia (Metro de Medellín; El Tiempo, 4 ago. 2026) y tiene una flota de 80 trenes: 42 MAN iniciales y 38 CAF comprados en 2009 y 2017 (Metro de Medellín; Wikipedia).\n\nFuentes: Alcaldía de Bogotá (2018, 2026), Portafolio (14 ene. 2026), El Tiempo (9 ene. y 4 ago. 2026), El Colombiano (ene. 2026), Metro de Medellín, Wikipedia.",
+  "hashtags": [
+    "#TransMilenio",
+    "#MetroDeMedellin",
+    "#TransportePublico",
+    "#GuerraDeMarcas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Tarifa de TransMilenio desde el 14 de enero de 2026: $3.550",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/tarifa-transmilenio-transmicable-y-transmizonal-2026-bogota"
+    },
+    {
+      "afirmacion": "El pasaje de TransMilenio queda en 3.550 pesos desde el 14 de enero de 2026",
+      "url": "https://www.portafolio.co/economia/finanzas/asi-quedan-los-precios-de-transmilenio-y-del-sitp-en-bogota-a-partir-de-este-14-de-enero-486242"
+    },
+    {
+      "afirmacion": "Metro de Medellín desde el 10 de enero de 2026: frecuente $3.820 (antes $3.430), al portador $4.400",
+      "url": "https://www.eltiempo.com/colombia/medellin/asi-quedaron-las-tarifas-del-metro-de-medellin-y-de-los-buses-de-transporte-publico-colectivo-en-medellin-y-su-area-metropolitana-3523145"
+    },
+    {
+      "afirmacion": "Metro de Medellín 2026: frecuente $3.820, al portador $4.400, desde el 10 de enero",
+      "url": "https://www.elcolombiano.com/antioquia/pasajes-de-buses-y-sistema-metro-en-medellin-y-valle-de-aburra-DK32384564"
+    },
+    {
+      "afirmacion": "TransMilenio S. A. es el ente gestor; el Distrito tiene el 73,38 % de las acciones; los buses son de sus propietarios (concesionarios)",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/transmilenio/transmilenio-propiedad-de-los-bogotanos"
+    },
+    {
+      "afirmacion": "La renovación de flota de 2018 adjudicó por licitación a privados la provisión de flota y la operación",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/licitacion-buses-de-transmilenio-adudicada"
+    },
+    {
+      "afirmacion": "Metro de Medellín: empresa industrial y comercial del Estado; socios Municipio de Medellín y Departamento de Antioquia, 50 % cada uno; flota de 42 trenes iniciales más 38 adicionales (80)",
+      "url": "https://www.metrodemedellin.gov.co/memoria-informe-sostenibilidad/estructura-de-gobierno"
+    },
+    {
+      "afirmacion": "La Alcaldía de Medellín y la Gobernación de Antioquia son los únicos socios del Metro (ago. 2026)",
+      "url": "https://www.eltiempo.com/amp/colombia/medellin/tendra-el-metro-de-medellin-nuevos-propietarios-la-empresa-aclara-las-dudas-ante-su-ingreso-al-mercado-de-valores-3576214"
+    },
+    {
+      "afirmacion": "80 trenes de tres vagones: 42 MAN iniciales; contrato con CAF en 2009 por 12 trenes y compra de 26 más en 2017",
+      "url": "https://en.wikipedia.org/wiki/Medell%C3%ADn_Metro"
+    }
+  ],
+  "copy": {
+    "gancho": "TransMilenio contra el Metro de Medellín: cobran casi lo mismo, pero solo uno es dueño de lo que te mueve 🚇",
+    "cuerpo": "Las dos son empresas públicas. La diferencia está en quién compró los vehículos que usas todos los días.",
+    "envio": "al que siempre dice que en Medellín todo es mejor",
+    "busqueda": "¿De quién son los buses de TransMilenio y los trenes del Metro?"
+  },
+  "fijado": "Voto abierto: 1️⃣ TransMilenio o 2️⃣ Metro de Medellín. Escribe tu número y te digo cómo va 👇"
+}

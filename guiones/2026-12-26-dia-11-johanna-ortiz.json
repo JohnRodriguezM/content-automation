@@ -1,0 +1,220 @@
+{
+  "id": "2026-12-26-dia-11-johanna-ortiz",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es la primera latina que diseñó para [[H&M]]?",
+    "dato": "Es de Cali",
+    "foto": "1.1",
+    "serie": "Día 11"
+  },
+  "dia": {
+    "n": 11,
+    "marca": "Johanna Ortiz",
+    "tipo": "persona"
+  },
+  "tema": "Día 11 (persona) de la serie 'hasta que una marca colombiana me dé una entrevista': Johanna Ortiz, diseñadora caleña que volvió su nombre una casa de moda. Empezó con trajes de baño; estudió en el Art Institute of Fort Lauderdale y volvió a Colombia; en 2014 Moda Operandi empezó a vender sus diseños; en 2019 fue la primera diseñadora latina en hacer una colección para H&M (adelanto el 3-dic-2019, completa en marzo de 2020); hoy lidera a unas 460 personas en Cali, el 78 % mujeres",
+  "pregunta_principal": "¿Conoces a Johanna Ortiz? Etiquétala: quiero entrevistarla.",
+  "respuesta": [
+    "Johanna Ortiz"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] H&M escogió a su primera diseñadora latina. Es de Cali. ¿Sabes quién es?",
+      "titulo": "La primera latina en [[H&M]]",
+      "destacar": [
+        "primera",
+        "H&M",
+        "Cali"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "vestido floral en maniquí #7146336"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "vestidos de colores en boutique #8792691"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su colección salió entre diciembre de 2019 y marzo de 2020.",
+      "fecha": "DIC. 2019",
+      "destacar": [
+        "2019",
+        "2020"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "ropa colgada en boutique #1839935"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1.ª",
+          "etiqueta": "latina con colección en H&M",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pero arrancó mucho antes, con trajes de baño.",
+      "destacar": [
+        "trajes de baño"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "ave del paraíso #183693"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Empezó con [[trajes de baño]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Estudió diseño en Estados Unidos y volvió a Colombia a crear.",
+      "destacar": [
+        "volvió"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Panorámica nocturna de Cali 2023.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Volvió a [[Cali]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2014, la tienda en línea Moda Operandi empezó a venderla.",
+      "fecha": "2014",
+      "destacar": [
+        "2014",
+        "Moda Operandi"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "maniquí de costura #2566559"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2014",
+          "etiqueta": "llega a Moda Operandi",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Johanna Ortiz. Su nombre ya es una casa de moda.",
+      "destacar": [
+        "Johanna Ortiz"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tela con estampado floral #7740715"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Su nombre es [[la marca]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Hoy lidera a unas 460 personas en Cali. El 78 %, mujeres.",
+      "destacar": [
+        "460",
+        "78 %"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "máquina de coser y aguja #8353303"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "78 %",
+          "etiqueta": "de su equipo son mujeres",
+          "progreso": 0.78
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a Johanna Ortiz? Etiquétala: quiero entrevistarla.",
+      "destacar": [
+        "Etiquétala"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "hilos de colores #10316020"
+        }
+      ]
+    }
+  ],
+  "caption": "La caleña Johanna Ortiz fue la primera diseñadora latina en crear una colección para H&M: un adelanto salió el 3 de diciembre de 2019 y la colección completa llegó en marzo de 2020 (La República, 27 nov. 2019; El Espectador, Cromos, 2019).\n\nSu historia empezó con trajes de baño (johannaortiz.com; Semana, 6 feb. 2026). Estudió diseño en el Art Institute of Fort Lauderdale y volvió a Colombia (johannaortiz.com; El Espectador). En 2014, Moda Operandi empezó a vender sus diseños y la proyectó afuera (Semana; El Espectador).\n\nHoy lidera a unas 460 personas, el 78 % mujeres, con planta y atelier en Cali (johannaortiz.com; Modaes, 16 mar. 2026).\n\nFuentes: johannaortiz.com, Semana (6 feb. 2026), Modaes (16 mar. 2026), La República (27 nov. 2019), El Espectador (2019).",
+  "hashtags": [
+    "#JohannaOrtiz",
+    "#ModaColombiana",
+    "#Cali",
+    "#HechoEnColombia",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Johanna Ortiz, primera diseñadora colombiana y latinoamericana en colaborar con H&M; adelanto el 3 de diciembre de 2019 y línea completa desde marzo de 2020",
+      "url": "https://www.larepublica.co/ocio/johanna-ortiz-realizo-coleccion-para-h-m-2937619"
+    },
+    {
+      "afirmacion": "La caleña Johanna Ortiz, primera diseñadora latina en crear una colección cápsula para H&M; precolección el 3 de diciembre de 2019, colección completa en marzo de 2020; estudió en el Art Institute of Fort Lauderdale; en 2014 Moda Operandi empezó a vender sus diseños",
+      "url": "https://www.elespectador.com/cromos/moda/johanna-ortiz-la-primera-colombiana-y-latina-en-crear-una-coleccion-para-hm/"
+    },
+    {
+      "afirmacion": "Página oficial: originaria de Cali; estudió en el Art Institute of Fort Lauderdale y volvió a Colombia; empezó con una colección de trajes de baño; lidera a más de 460 personas, 78 % mujeres; Instagram y TikTok @johannaortizofficial",
+      "url": "https://www.johannaortiz.com/pages/the-woman"
+    },
+    {
+      "afirmacion": "Marca fundada en Cali; comenzó con una boutique de trajes de baño; debutó internacionalmente en 2014 en Moda Operandi",
+      "url": "https://www.semana.com/cultura/arte/articulo/la-disenadora-colombiana-johanna-ortiz-sera-la-encargada-de-inaugurar-la-semana-de-la-moda-de-madrid-2026/202659/"
+    },
+    {
+      "afirmacion": "Unas 460 personas, 78 % mujeres; dos plantas en Cali (producción y atelier); Moda Operandi fue clave en su entrada internacional",
+      "url": "https://www.modaes.com/global/back-stage/from-cali-to-madrid-johanna-ortiz-and-the-ambition-of-a-latin-american-luxury-brand"
+    }
+  ],
+  "copy": {
+    "gancho": "H&M ha trabajado con diseñadores de todo el mundo. La primera latina que escogió es de Cali ✂️",
+    "cuerpo": "Empezó con trajes de baño, estudió afuera y volvió a Colombia. Hoy su nombre es una casa de moda con cientos de personas en Cali.",
+    "busqueda": "¿Quién fue la primera diseñadora latina en H&M?"
+  },
+  "fijado": "Día 11 del reto. ¿Qué marca colombiana quieres que entreviste después? Escríbela 👇"
+}

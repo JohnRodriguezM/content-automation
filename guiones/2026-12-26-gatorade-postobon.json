@@ -1,0 +1,236 @@
+{
+  "id": "2026-12-26-gatorade-postobon",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién reparte el [[Gatorade]] en Colombia?",
+    "dato": "No es PepsiCo",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Gatorade es de PepsiCo, pero en Colombia lo distribuye Postobón: Gatorade nació en 1965 en la Universidad de Florida (equipo del Dr. Robert Cade; el nombre viene de los Gators); pasó a PepsiCo en 2001 con Quaker Oats; Postobón (Medellín, 1904) es socia de PepsiCo desde 1947 y distribuye Pepsi, 7 Up y Gatorade; PepsiCo la eligió mejor embotelladora del mundo de 2018",
+  "pregunta_principal": "¿Gatorade para el ejercicio o para el guayabo?",
+  "respuesta": [
+    "Es Postobón"
+  ],
+  "promesa": "Día 11",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Gatorade es de PepsiCo. Pero el que compras en Colombia lo reparte una empresa de aquí. ¿Sabes cuál?",
+      "titulo": "Lo reparte [[una de aquí]]",
+      "destacar": [
+        "PepsiCo",
+        "de aquí"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "HK Soft drink pre-packed plastic bottles Watsons Water Gatorade July 2017 IX1.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "vaso con hielo y agua #1206584"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en 1965, en la Universidad de Florida.",
+      "fecha": "1965",
+      "destacar": [
+        "1965",
+        "Florida"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "University of Florida bell tower at night.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "miami",
+          "etiqueta": "U. de Florida · 1965"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Unos médicos buscaban por qué el equipo rendía mal con el calor.",
+      "destacar": [
+        "calor"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Ben Hill Griffin Stadium empty.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Nació por [[el calor]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El nombre viene de la mascota: los Gators.",
+      "destacar": [
+        "Gators"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Ben Hill Griffin Stadium - Florida Gators.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Gators + [[ade]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2001 pasó a PepsiCo, cuando se quedó con Quaker Oats.",
+      "fecha": "2001",
+      "destacar": [
+        "2001",
+        "PepsiCo"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1965",
+            "texto": "Universidad de Florida",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "2001",
+            "texto": "PepsiCo",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En Colombia, PepsiCo tiene socio desde 1947.",
+      "fecha": "1947",
+      "destacar": [
+        "1947"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "agua salpicando en vaso #2374311"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1947",
+          "etiqueta": "el socio de PepsiCo en Colombia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Postobón, la de Medellín. Reparte Gatorade, Pepsi y 7 Up.",
+      "segun": "según Postobón",
+      "destacar": [
+        "Postobón",
+        "Gatorade"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Carro repartidor postobon en N de Btá.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Gatorade"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Pepsi"
+            },
+            {
+              "icono": "edificio",
+              "texto": "7 Up"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 11 del reto.",
+      "destacar": [
+        "Día 11"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "HK Soft drink pre-packed plastic bottles Watsons Water Gatorade July 2017 IX1.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Quién reparte el Gatorade en Colombia? La marca es de PepsiCo: nació en 1965 en la Universidad de Florida, donde un equipo de médicos dirigido por Robert Cade buscaba por qué los jugadores rendían mal con el calor; el nombre es un guiño a la mascota, los Gators. Pasó a PepsiCo en 2001, cuando PepsiCo se quedó con Quaker Oats (PepsiCo, 2026; Universidad de Florida).\n\nEn Colombia, Postobón, nacida en Medellín en 1904, es socia de PepsiCo desde 1947 y en su portafolio están H2Oh, Pepsi, 7 Up y Gatorade; en 2019 PepsiCo la eligió su mejor embotelladora del mundo de 2018 (Postobón, 2 jul. 2019; Valora Analitik, 11 jul. 2025).\n\nFuentes: PepsiCo (2026), Universidad de Florida, Postobón (2 jul. 2019), Valora Analitik (11 jul. 2025), Portafolio (15 jul. 2025).",
+  "hashtags": [
+    "#Gatorade",
+    "#DeQuienEs",
+    "#Bebidas",
+    "#Hidratacion",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Gatorade nació en 1965 en la Universidad de Florida (equipo del Dr. Robert Cade) para el bajo rendimiento de los jugadores; el nombre es un guiño a los Gators; en 2001 Quaker Oats, dueña de Gatorade desde 1983, pasó a ser parte de PepsiCo",
+      "url": "https://www.pepsico.com/en/newsroom/stories/2026/how-gatorade-started-sports-hydration"
+    },
+    {
+      "afirmacion": "Universidad de Florida: la idea surgió en 1965; Robert Cade lideró la investigación; las pruebas con el equipo de fútbol americano empezaron en septiembre de 1965; para 1966 ya se llamaba Gatorade",
+      "url": "https://research.ufl.edu/publications/explore/v08n1/gatorade.html"
+    },
+    {
+      "afirmacion": "Gatorade, de PepsiCo desde 2001 tras la compra de Quaker Oats",
+      "url": "https://en.wikipedia.org/wiki/Gatorade"
+    },
+    {
+      "afirmacion": "Postobón, relación con PepsiCo desde 1947; marcas de PepsiCo en su portafolio: H2Oh, Pepsi, 7UP, Mountain Dew, Gatorade y Lipton; mejor embotellador del mundo de PepsiCo en 2018",
+      "url": "https://www.postobon.com/sites/default/files/postobon_bottler_of_the_year_external_press_release.pdf"
+    },
+    {
+      "afirmacion": "Postobón, fundada en 1904 por Valerio Tobón y Gabriel Posada; alianza con PepsiCo para distribuir Pepsi, 7 Up y Gatorade",
+      "url": "https://www.valoraanalitik.com/?p=484984"
+    },
+    {
+      "afirmacion": "Postobón nació en 1904 en Medellín",
+      "url": "https://www.portafolio.co/negocios/empresas/esta-es-la-historia-de-postobon-icono-del-sector-de-bebidas-que-busca-alianzas-635415"
+    }
+  ],
+  "copy": {
+    "gancho": "El Gatorade es de PepsiCo, una gringa. Pero el que compras en la tienda lo reparte una empresa colombiana 🥤",
+    "cuerpo": "Nació en 1965 por culpa del calor en una universidad de Florida. Su nombre viene de un caimán. Y en Colombia llega por otro camino.",
+    "busqueda": "¿Quién distribuye Gatorade en Colombia?",
+    "pregunta": "¿Gatorade para el ejercicio, para el calor o para el guayabo?",
+    "envio": "al que se toma un Gatorade después de la fiesta"
+  },
+  "fijado": "¿Tu sabor de siempre: el naranja, el azul o el rojo? 👇"
+}

@@ -1,0 +1,273 @@
+{
+  "id": "2026-12-26-olimpica-contra-ara",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Ara]] u [[Olímpica]]?",
+    "dato": "Solo una ganó plata",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Olímpica contra Ara: en 2025 Ara (Jerónimo Martins, Portugal) facturó $16,37 billones y perdió $579.417 millones; Olímpica (familia Char, Barranquilla) facturó cerca de $7 billones ($7,05 billones en Supersociedades; $6,9 billones según la empresa) y ganó $80.589 millones, con una utilidad que creció 26,6 %. Ara cerró 2025 con 1.653 tiendas; Olímpica con 412",
+  "pregunta_principal": "¿Tú mercas en Ara o en Olímpica?",
+  "respuesta": [
+    "La que ganó plata fue Olímpica"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ara vende más del doble que Olímpica. Pero en 2025 solo una ganó plata. ¿Cuál?",
+      "titulo": "Solo una [[ganó plata]]",
+      "destacar": [
+        "más del doble",
+        "ganó plata"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Ara Cúcuta feb 2022.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Olimpica Cúcuta feb 2022.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$16,4 bill",
+            "texto": "Ara, ventas 2025",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$7 bill.",
+            "texto": "Olímpica, ventas 2025",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara facturó 16,4 billones de pesos en 2025. Olímpica, cerca de 7.",
+      "segun": "según Supersociedades",
+      "destacar": [
+        "16,4 billones",
+        "7"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas Ara Cúcuta my 2021.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · billones",
+          "items": [
+            {
+              "texto": "Ara",
+              "valor": 16.37,
+              "etiqueta": "16,4"
+            },
+            {
+              "texto": "Olímpica",
+              "valor": 7.05,
+              "etiqueta": "~7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara tiene 1.653 tiendas. Olímpica, 412.",
+      "destacar": [
+        "1.653",
+        "412"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Olímpica Chía sep 2018.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1.653",
+            "texto": "tiendas Ara",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "412",
+            "texto": "tiendas Olímpica",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Ara es de Jerónimo Martins, una cadena portuguesa. Abre tiendas sin parar.",
+      "destacar": [
+        "portuguesa"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Mosteiro dos Jerônimos, Lisboa (24984944184).jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lisboa",
+          "etiqueta": "Jerónimo Martins · Portugal"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Olímpica es de la familia Char, de Barranquilla.",
+      "destacar": [
+        "Char",
+        "Barranquilla"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Olímpica Av 7 Bog 2018.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla · Olímpica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero Ara cerró 2025 perdiendo 579.000 millones.",
+      "destacar": [
+        "579.000 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Ara St Marta feb 2021.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-$579.417M",
+          "etiqueta": "resultado de Ara en 2025",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] La que ganó plata fue Olímpica: unos 80.000 millones, según Supersociedades.",
+      "destacar": [
+        "Olímpica",
+        "80.000 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "billetes colombianos #5288140"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$80.589M",
+          "etiqueta": "ganancia de Olímpica en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú mercas en Ara o en Olímpica?",
+      "destacar": [
+        "Ara",
+        "Olímpica"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Ara Cúcuta feb 2022.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Ara u Olímpica? En 2025, según los estados financieros reportados a Supersociedades, Jerónimo Martins Colombia (Tiendas Ara) facturó $16,37 billones y perdió $579.417 millones; Supertiendas y Droguerías Olímpica facturó $7,05 billones y ganó $80.589 millones (Valora Analitik, 1 jul. 2026; Revista Clevel, 2026). Olímpica reportó $6,9 billones de ingresos y una utilidad 26,6 % mayor que en 2024 (La República, 15 abr. 2026; Forbes Colombia, 16 abr. 2026).\n\nAra cerró 2025 con 1.653 tiendas (Jerónimo Martins, informe anual 2025; La República) y Olímpica con 412 (La República; Forbes Colombia).\n\nAra es de la portuguesa Jerónimo Martins, con sede en Lisboa (Portafolio; Noticias RCN). Olímpica es del Grupo Empresarial Olímpica, de la familia Char, de Barranquilla (Portafolio; Bloomberg Línea).\n\nFuentes: Valora Analitik (1 jul. 2026), Revista Clevel (2026), La República (15 abr. 2026), Forbes Colombia (16 abr. 2026), Jerónimo Martins (2025), Portafolio, Noticias RCN, Bloomberg Línea.",
+  "hashtags": [
+    "#TiendasAra",
+    "#Olimpica",
+    "#Supermercados",
+    "#GuerraDeMarcas",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Supersociedades 2025: Jerónimo Martins (Ara) ingresos $16,37 billones y pérdidas de $579.417 millones; Olímpica ingresos $7,05 billones y utilidades de $80.589 millones",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "Ara 2025: ingresos $16,37 billones (+18,4 %) y pérdida de $579.417 millones",
+      "url": "https://revistaclevel.com/d1-exito-y-ara-los-supermercados-mas-grandes-de-colombia-por-ingresos-en-2025"
+    },
+    {
+      "afirmacion": "Olímpica: ingresos de $6,9 billones en 2025, utilidad 26,6 % mayor, 412 tiendas al cierre de 2025",
+      "url": "https://amp.larepublica.co/empresas/olimpica-reporto-ingresos-por-6-9-billones-y-su-utilidad-crecio-26-6-durante-2025-4371642"
+    },
+    {
+      "afirmacion": "Olímpica: ingresos de $6,9 billones en 2025, utilidad neta +26,6 %, 412 tiendas",
+      "url": "https://forbes.co/negocios/cadena-de-supermercados-olimpica-alcanzo-ingresos-por-69-billones-en-2025"
+    },
+    {
+      "afirmacion": "Ara cerró 2025 con 1.653 tiendas",
+      "url": "https://reports.jeronimomartins.com/annual-report/2025/management-report/performance-of-the-business-areas/food-distribution/ara.html"
+    },
+    {
+      "afirmacion": "Ara tenía 1.653 tiendas (febrero de 2026)",
+      "url": "https://www.larepublica.co/empresas/las-grandes-cadenas-del-formato-hard-discount-superaran-4-700-tiendas-este-ano-4326966"
+    },
+    {
+      "afirmacion": "Jerónimo Martins, con sede en Lisboa, es la dueña de Tiendas Ara",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-jeronimo-martins-la-empresa-duena-de-tiendas-ara-que-donara-12-millones-de-euros-a-colombia-500848"
+    },
+    {
+      "afirmacion": "Jerónimo Martins, fundado en Lisboa, es dueño de Tiendas Ara",
+      "url": "https://www.noticiasrcn.com/economia/tiendas-ara-dueno-quien-es-1052487"
+    },
+    {
+      "afirmacion": "El Grupo Empresarial Olímpica está controlado por la familia Char, de Barranquilla",
+      "url": "https://www.portafolio.co/negocios/empresas/isimo-alcanzo-ventas-mensuales-de-alrededor-de-80-mil-millones-y-se-expandio-a-315-tiendas-en-colombia-494277"
+    },
+    {
+      "afirmacion": "Banco de la familia Char; matriz Supertiendas y Droguerías Olímpica",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-de-la-familia-char-apostara-en-2025-por-creditos-de-vivienda-y-libranzas/"
+    }
+  ],
+  "copy": {
+    "gancho": "Ara vende más del doble que Olímpica. Y aun así, en 2025 solo una de las dos ganó plata 🛒",
+    "cuerpo": "Una abre tiendas sin parar con plata de Portugal. La otra es de una familia de Barranquilla. Los números de Supersociedades no dejan duda.",
+    "envio": "al que hace el mercado de la casa",
+    "busqueda": "¿Ara u Olímpica: cuál ganó plata en 2025?"
+  },
+  "fijado": "Voto abierto: 1️⃣ Ara o 2️⃣ Olímpica. Escribe tu número y te digo cómo va 👇"
+}
