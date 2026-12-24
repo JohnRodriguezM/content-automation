@@ -14,7 +14,7 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { COLA_CINE, FPS_CINE, cuando, segmentos, type Seg } from "../src/cineTiempos";
+import { COLA_CINE, FPS_CINE, cuando, llave, segmentos, type Seg } from "../src/cineTiempos";
 import { guionSchema, type Guion, type Timing, type TomaCine } from "../src/schema";
 import { huella } from "./cola-cine.mjs";
 
@@ -73,11 +73,25 @@ const CUALQUIERA = ["tierra", "gondola-pasillo", "monedas-dos", "robot-retrato",
 /** Lo vivo solo se puede pegar donde la toma lo espera: la foto en una valla, el chat en el celular, las palabras en una pantalla. */
 const PEGA: Record<string, RegExp> = { foto: /^(valla|foto)/, chat: /^(celular|telefono)/, palabras: /^(muro|monitor)/, lineas: /^(muro|monitor)/, precio: /^(gondola-precio|tarjeta)/ };
 
+/** Un tablero que no alcanzó a hacerse traía la cifra del video: pasa a ir grande arriba, en la palabra en que giraba. */
+const datoDeTablero = (p: Record<string, unknown>, s: Seg | undefined, ws: Timing["palabras"]) => {
+  if (!s) return undefined;
+  const ini = s.from / FPS_CINE, off = s.toma.desde ?? 0, t2 = typeof p.t2 === "number" ? p.t2 : 1e9, gira = t2 < off + s.dur / FPS_CINE - 0.4, L = ((gira ? p.lineas2 : p.lineas) ?? []) as string[];
+  const valor = L.find((l) => /\d/.test(l)), resto = L.filter((l) => l !== valor).join(" ").toLowerCase(); if (!valor || valor.length > 22) return undefined;
+  const t = gira ? Math.max(ini, ini + t2 - off) : ini, w = ws.filter((q) => q.inicio >= t - 0.25)[0]; if (!w) return undefined;
+  const n = ws.filter((q) => q.inicio <= w.inicio && llave(q.texto) === llave(w.texto)).length;
+  return { valor, ...(resto ? { etiqueta: resto[0].toUpperCase() + resto.slice(1) } : {}), al: llave(w.texto) + (n > 1 ? `#${n}` : "") };
+};
+
 if (require.main === module && process.argv[2] === "sustituir") {
   const [, , , props, planArchivo, drive] = process.argv, x = JSON.parse(readFileSync(props, "utf8")), faltan = JSON.parse(readFileSync(planArchivo, "utf8")) as Plan;
   const hay = new Set(readFileSync(path.join(drive, "lista.txt"), "utf8").split("\n").map((l) => l.trim())), esta = (id: string) => hay.has(`${id}.mp4`) && !faltan[id], ids = new Set<string>(), cambio: Record<string, string> = {}; let previa = "";
-  for (const e of x.props.guion.escenas) for (const t of (e.cine?.tomas ?? []) as TomaCine[]) {
+  const T = x.props.timing as Timing, segs = segmentos(x.props.guion as Guion, T, FPS_CINE, Math.ceil((T.duracion + COLA_CINE) * FPS_CINE));
+  for (const [i, e] of (x.props.guion as Guion).escenas.entries()) for (const t of (e.cine?.tomas ?? []) as TomaCine[]) {
     if (faltan[t.id]) {
+      if (faltan[t.id].toma === "tablero" && e.cine && !e.cine.dato) {
+        const d = datoDeTablero(faltan[t.id].p, segs.find((q) => q.esc === i && q.toma.id === t.id), T.palabras.filter((q) => q.inicio >= T.escenas[i].inicio - 0.01 && q.inicio < T.escenas[i].fin)); if (d) { e.cine.dato = d; console.log(`  cifra del tablero: ${JSON.stringify(d)}`); }
+      }
       const de = t.id, por = cambio[de] ?? [t.si_falta, ...(PARECIDAS[faltan[t.id].toma] ?? []), ...CUALQUIERA].find((id) => id && id !== previa && esta(id));
       if (!por) throw new Error(`no hay con qué reemplazar "${de}"`);
       cambio[de] = por; t.id = por; delete t.haz; delete t.numeros; if (t.vivo && !PEGA[t.vivo.tipo]?.test(por)) delete t.vivo; console.log(`REEMPLAZO ${de} → ${por}`);
