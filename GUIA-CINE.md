@@ -4,9 +4,51 @@ John, 23-dic: "que todo se sienta muy real y que el storytelling vaya relacionad
 bien estructurado en contar una historia que sea atrapante, y se queden ahí escuchando hasta el final, tanto en los videos de IA como en
 los videos de marcas".
 
-**Estado: aprobado por John el 23-dic** ("Si hazlo, està genial esto"), con las dos muestras de `muestras/` como referencia. Jumbo contra
-Alkosto sale así el 24-dic a las 19:30 y los guiones nuevos, desde el 26-dic. Los que no digan `"plantilla": "cine"` siguen con
-GUIA-GUIONES.md y GUIA-IA.md. La cara de John: solo en el Día (la pone el render, partida con una escena); los demás van sin cara, como las muestras.
+**Estado (John, 23-dic 23:07): punto medio** ("vamos de una vez con ese punto medio, es lo mejor"). Desde el 26-dic, los videos de marcas
+son los de GUIA-GUIONES.md con escenas de cine **solo en el gancho y en la respuesta**: para escribirlos basta la sección que sigue. El
+video completo en cine (`"plantilla": "cine"`, el resto de esta guía) queda para lo que John pida: así van Jumbo contra Alkosto (24-dic,
+19:30, para comparar) y los dos de IA del 26-dic. La cara de John: solo en el Día y en los de IA con GUIA-IA.md.
+
+## Punto medio: marcas, desde el 26-dic
+
+El guion es el de siempre (Diseño Impacto: portada con las marcas, fotos reales vistas en `fotos.yml`, datos y texto grande). A dos
+escenas se les agrega `cine`; sus `imagenes` y su `motion` se dejan completos, porque de ellos sale la versión de respaldo.
+
+```json
+{"bloque": "gancho", "narracion": "[curious] Jumbo o Alkosto: uno de los dos perdió 138.000 millones de pesos en un año. ¿Cuál?",
+ "titulo": "Uno [[perdió plata]]", "imagenes": ["…las dos fotos de siempre…"],
+ "cine": {"tomas": [{"id": "duelo-jumbo-alkosto", "desde": 0.6}, {"id": "monedas-caen-2", "al": "138.000"}]}}
+
+{"bloque": "consecuencia", "narracion": "[excited] Y la familia ganó: Alkosto vendió 14,5 billones…", "imagenes": ["…"], "motion": ["…"],
+ "cine": {"cartel": {"etiqueta": "El que ganó", "texto": "Alkosto", "al": "Alkosto"},
+          "tomas": [{"id": "valla", "vivo": {"tipo": "foto", "esc": 1, "n": 2, "x": 0.79, "y": 0.42, "zoom": 1.9}}]}}
+```
+
+- **Gancho.** El cine entra después de la portada (1,15 s) y sale cuando llega el "?". Encima queda `titulo` (corto y distinto a la
+  portada). Una o dos tomas; si una sola pasa de 3 segundos, repítela con `al` y `zoom` (1,2) para cortar a un plano más cerrado.
+- **Respuesta.** La valla se prende con la foto real justo cuando se dice el nombre: la luz, el golpe y el cartel amarillo se acomodan
+  solos. `valla-parpadea` es para el que perdió. Después del cartel siguen los datos de esa escena.
+  Si el nombre se dice tarde, `cine.al` = una palabra 1 o 2 segundos antes, y mientras tanto va el primer dato (el validador avisa).
+- **La foto en la valla** es 4:3 y sin `x`, `y`, `zoom` sale completa. Acércala solo si la viste y el logo queda chico.
+- **Solo tomas que ya estén en `blender/cine/hechas.json`.** La toma muestra lo que dice la frase; si ninguna sirve, el gancho va sin
+  `cine`, con sus fotos, y solo la respuesta lleva la valla.
+- **Sin repetirse:** la misma toma de gancho, máximo 2 videos en 7 días (`grep -l '"monedas-caen-2"' guiones/*.json`). La valla sí va siempre:
+  es la firma del canal.
+- Los sonidos salen solos. En el historial, `"formato": "punto-medio"`.
+- Se hacen las dos versiones: la de cine (`-cine.mp4`) es la que se publica y, si algo falla, sale la normal. Ninguna espera a la otra.
+
+| Toma de gancho | La frase que cuenta |
+|---|---|
+| duelo-jumbo-alkosto | dos supermercados se enfrentan: dos carritos llenos se estrellan (no dice nombres) |
+| monedas-caen-2 | "perdió X millones": una torre de monedas se derrumba |
+| monedas-triple | "vende el triple", "gana el doble": una torre alta y una baja |
+| persiana-se-va | cerró, se fue del país |
+| tiendas-abren * | abre tiendas sin parar |
+| vaso-naranja * | una bebida servida con hielo |
+| costura-flores * | ropa, telas, diseñadoras |
+| bus-de-quien *, tren-de-quien * | buses y trenes, con "¿DE QUIÉN ES?" en el aviso |
+
+\* Llegan con los videos del 26-dic: úsalas cuando salgan en `hechas.json`.
 
 ## En qué segundo se va la gente (TikTok, 234 videos con curva, 9-nov a 23-dic)
 

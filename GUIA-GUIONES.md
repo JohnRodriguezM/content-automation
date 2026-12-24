@@ -66,6 +66,8 @@ John (21-dic): "quiero que nuestras animaciones, videos, respuestas a comentario
 
 **Qué hace el render solo:** el cuadro 0 es la portada (foto de `portada.foto`, `portada.texto` gigante, `portada.dato` en rojo; en las rivalidades, las dos marcas partidas con VS) → ráfaga con un corte cada ~0,75 s usando las fotos del gancho y un adelanto de las pistas → "PISTA 1, 2, 3…" con barra de avance → la `respuesta` cae con golpe, confeti y rayos en la palabra exacta → cierre con la pregunta y el botón de seguir, sin tarjeta final. El carrusel usa las mismas pistas.
 
+**Desde el 26-dic, punto medio (John):** a la escena del gancho y a la de la respuesta se les agrega `cine` (escenas 3D realistas). Cómo: sección "Punto medio" de GUIA-CINE.md. Todo lo demás sigue como dice aquí.
+
 **Qué cambia al escribir:**
 1. **Las fotos se escogen viéndolas.** Antes de escribir las búsquedas, lanza el buscador visual y mira las hojas:
    `gh api -X POST repos/JohnRodriguezM/content-automation/actions/workflows/fotos.yml/dispatches -f ref=main -f "inputs[busquedas]=Tiendas D1; Oxxo Bogotá; pixabay:chocolate milk"` (separadas por `;`, máx. 40). Deja en Drive `fotos/<fecha>/<corrida>/NN-<búsqueda>.jpg` (hojas numeradas; se bajan con el conector de Drive) y en el log el nombre exacto de cada foto. En el guion va **ese nombre tal cual**: título exacto en `commons`, o la descripción con su número en `pixabay` ("chicharrón de paquete #4756831"). Con el título exacto el render pide el archivo directo; una búsqueda suelta en Commons falla la mitad de las veces.

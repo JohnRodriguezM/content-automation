@@ -73,6 +73,19 @@ export const ventanasCine = (g: Guion, timing: Timing, fps: number, total: numbe
 /** Segundo de la toma en que se prende cada valla: en la respuesta, la luz cae justo cuando entra el cartel con el nombre. */
 export const GOLPE: Record<string, number> = { valla: 1.28, "valla-larga": 1.28, "valla-parpadea": 2.1 };
 
+/** El sonido de cada escena de cine (nombre, volumen y segundo de la toma): en el punto medio solo se escribe `sonidos` para cambiarlo. */
+const SONIDOS: [RegExp, [string, number, number][]][] = [
+  [/^valla-parpadea/, [["cine-neon", 0.45, 0], ["cine-neon", 0.45, 1.35]]], [/^valla/, [["cine-enchufe", 0.9, 1.18], ["cine-neon", 0.3, 1.2]]],
+  [/^duelo-jumbo/, [["cine-carrito", 0.45, 0.6], ["cine-metal", 0.9, 1.72], ["cine-golpe", 0.5, 1.72]]], [/^duelo|^gondola/, [["cine-carrito", 0.4, 0]]],
+  [/^monedas-caen/, [["cine-monedas", 0.6, 0.5]]], [/^monedas/, [["cine-monedas", 0.4, 0.3]]], [/^balanza/, [["cine-balanza", 0.55, 0.1]]],
+  [/^persiana/, [["cine-persiana", 0.45, 0]]], [/^tiendas/, [["cine-persianas", 0.5, 0]]], [/^tablero/, [["cine-paletas", 0.6, 0]]], [/^foto-mesa/, [["cine-foto", 0.8, 0.52]]],
+  [/^vaso/, [["cine-servir", 0.6, 0]]], [/^lab-limon/, [["cine-gotas", 0.7, 0.3]]], [/^lab/, [["cine-mezcla", 0.6, 0]]], [/^costura/, [["cine-costura", 0.5, 0]]],
+  [/^bus/, [["cine-bus", 0.55, 0], ["cine-lluvia", 0.3, 0]]], [/^tren/, [["cine-tren", 0.42, 0]]], [/^tierra|^red-|^neuronal/, [["cine-espacio", 0.22, 0]]],
+  [/^robot-retrato/, [["cine-servo", 0.4, 0.4]]], [/^retrato-duda/, [["cine-servo", 0.3, 0.1], ["cine-servo", 0.28, 0.95]]], [/^celular-chat/, [["cine-encendido", 0.16, 0.1], ["ping", 0.8, 1.5]]],
+  [/^fondo-del-mar|^cables/, [["cine-espacio", 0.2, 0], ["cine-datos", 0.18, 0]]], [/^datacenter/, [["cine-servidores", 0.4, 0]]], [/^chip/, [["cine-encendido", 0.3, 0]]], [/^agentes/, [["cine-oficina", 0.5, 0]]],
+];
+const sonidosDe = (t: Seg["toma"]) => (SONIDOS.find(([r]) => r.test(t.id))?.[1] ?? []).map(([n, v, en]) => ({ n, v, en: en - (t.desde ?? 0) })).filter((x) => x.en > -0.2).map((x) => ({ ...x, en: Math.max(0, x.en) }));
+
 /** Las tomas de cine de un guion de impacto, en cuadros del video (sin contar la apertura con cara). */
 export const segmentosImpacto = (g: Guion, timing: Timing, fps: number, total: number, conCara: boolean): Seg[] =>
   ventanasCine(g, timing, fps, total, conCara).flatMap(({ esc, a, b, f0 }) => {
@@ -84,7 +97,7 @@ export const segmentosImpacto = (g: Guion, timing: Timing, fps: number, total: n
       if (from >= b - Math.round(0.4 * fps) && k > 0) return; // ya no cabe
       const u = out[out.length - 1], sigue = Boolean(u && u.toma.id === t.id && t.desde === undefined && !t.entra);
       if (sigue && !t.zoom) return;
-      out.push({ toma: sigue ? { ...u!.toma, sonidos: undefined, sello: undefined, ...t, entra: undefined } : t, esc, from, dur: 0, sigue });
+      out.push({ toma: sigue ? { ...u!.toma, sonidos: undefined, sello: undefined, ...t, entra: undefined } : { ...t, sonidos: t.sonidos ?? sonidosDe(t) }, esc, from, dur: 0, sigue });
     });
     out.forEach((s, k) => { s.dur = (out[k + 1]?.from ?? b) - s.from; });
     // La valla: apagada hasta el nombre (se recorta o va más lenta) y prendida desde ahí
@@ -92,7 +105,7 @@ export const segmentosImpacto = (g: Guion, timing: Timing, fps: number, total: n
     if (k >= 0) {
       const s = out[k], golpe = GOLPE[s.toma.id], dt = (f0! - s.from) / fps;
       out.splice(k, 1,
-        { ...s, dur: f0! - s.from, toma: { ...s.toma, desde: Math.max(0, golpe - dt), vel: Math.min(1, golpe / dt), sonidos: s.toma.sonidos?.map((x) => (typeof x.en === "number" ? { ...x, en: Math.max(0, dt + x.en - golpe) } : x)) } },
+        { ...s, dur: f0! - s.from, toma: { ...s.toma, ...(s.toma.id === "valla-parpadea" ? {} : { vivo: undefined }), desde: Math.max(0, golpe - dt), vel: Math.min(1, golpe / dt), sonidos: s.toma.sonidos?.map((x) => (typeof x.en === "number" ? { ...x, en: Math.max(0, dt + x.en - golpe) } : x)) } },
         { ...s, from: f0!, dur: s.from + s.dur - f0!, toma: { ...s.toma, desde: golpe, sonidos: undefined, entra: undefined } });
     }
     return out;
