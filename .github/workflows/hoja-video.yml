@@ -17,7 +17,7 @@ on:
         required: false
         default: ""
       liviana:
-        description: "si = además deja <nombre>.liviana.mp4 (720p, <10 MB) para verlo por el conector de Drive"
+        description: "si = además deja <nombre>.liviana.mp4 (720 de alto, <10 MB) para verlo por el conector de Drive; hd = la misma en 720 de ancho, para mostrársela a John"
         required: false
         default: ""
 
@@ -54,6 +54,11 @@ jobs:
             ffmpeg -v error -y "${ini[@]}" -i v.mp4 -vf "fps=$CUADROS/$d,scale=270:-1,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\:hms}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x$((CUADROS/6))" -frames:v 1 -q:v 4 h.jpg
             rclone copyto h.jpg "drive:${r%.*}.hoja.jpg"
             echo "Hoja: ${d%.*} s"
+            if [ "$LIVIANA" = "hd" ]; then
+              dd=$(ffprobe -v error -show_entries format=duration -of csv=p=0 v.mp4); k=$(python3 -c "print(min(2600,int(9.2*8*1024/$dd-140)))")
+              ffmpeg -v error -y -i v.mp4 -vf "scale=720:-2" -c:v libx264 -preset slow -b:v ${k}k -maxrate $((k*2))k -bufsize $((k*3))k -c:a aac -b:a 128k -movflags +faststart l.mp4
+              rclone copyto l.mp4 "drive:${r%.*}.liviana.mp4"; echo "Liviana en 720 de ancho: $(stat -c%s l.mp4) bytes"
+            fi
             if [ "$LIVIANA" = "si" ]; then
               ffmpeg -v error -y -i v.mp4 -vf "scale=-2:720" -c:v libx264 -preset veryfast -crf 30 -maxrate 1800k -bufsize 3600k -c:a aac -b:a 96k -movflags +faststart l.mp4
               rclone copyto l.mp4 "drive:${r%.*}.liviana.mp4"
