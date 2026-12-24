@@ -1,0 +1,505 @@
+{
+ "id": "2026-12-27-gracias-a-chatgpt",
+ "pilar": "tecnologia",
+ "narrador": "john",
+ "plantilla": "cine",
+ "cine": {
+  "musica": "cine"
+ },
+ "portada": {
+  "texto": "¿Le dices [[gracias]]\na ChatGPT?",
+  "serie": "IA explicada"
+ },
+ "tema": "Decirle gracias a ChatGPT cuesta decenas de millones de dólares según Sam Altman (X, 16-abr-2025); el estudio de Penn State de 2025 encontró que ser grosero acertaba más (84,8 contra 80,8 %) y la repetición de 2026 lo dejó en empate (82,6 contra 82,2 %); amenazar a otro modelo lo hizo bajar 11 puntos",
+ "pregunta_principal": "¿Tú le das las gracias?",
+ "respuesta": [
+  "nunca sabe"
+ ],
+ "escenas": [
+  {
+   "bloque": "gancho",
+   "narracion": "[curious] Cada vez que le dices gracias a ChatGPT, alguien paga. ¿Cuánto?",
+   "imagenes": [],
+   "destacar": [
+    "gracias",
+    "paga"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "celular-chat",
+      "desde": 0.5,
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "¡Gracias!",
+       "respuesta": "¡Con gusto!"
+      },
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.35,
+        "en": 0
+       },
+       {
+        "n": "ping",
+        "v": 0.8,
+        "en": 1.0
+       }
+      ]
+     },
+     {
+      "id": "robot-retrato",
+      "al": "alguien",
+      "zoom": 1.2,
+      "foco": [
+       0.5,
+       0.1
+      ],
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.3,
+        "en": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "Alguien lo preguntó en X, y contestó el jefe de OpenAI: decenas de millones de dólares.",
+   "imagenes": [],
+   "destacar": [
+    "OpenAI",
+    "millones"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "muro-palabras",
+      "entra": "empuje",
+      "vivo": {
+       "tipo": "lineas",
+       "titulo": "PREGUNTA EN X, 2025",
+       "lineas": [
+        "¿Cuánta plata pierde",
+        "OpenAI en luz porque",
+        "la gente le dice",
+        "«por favor» y «gracias»?"
+       ]
+      },
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.2,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "monedas-caen-2",
+      "al": "decenas",
+      "sonidos": [
+       {
+        "n": "cine-monedas",
+        "v": 0.6,
+        "en": 0.3
+       }
+      ]
+     }
+    ],
+    "dato": {
+     "valor": "Decenas de millones",
+     "etiqueta": "de dólares, según Sam Altman",
+     "al": "decenas"
+    },
+    "fuente": "Sam Altman en X, 16 de abril de 2025"
+   }
+  },
+  {
+   "bloque": "decision",
+   "narracion": "Es que un gracias no es gratis. Viaja hasta un centro de datos, despierta los chips… y todo para contestarte: ¡con gusto!",
+   "imagenes": [],
+   "destacar": [
+    "gratis",
+    "chips"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "celular-chat",
+      "desde": 1.0,
+      "zoom": 1.42,
+      "foco": [
+       0.4,
+       0.6
+      ],
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "¡Gracias!"
+      }
+     },
+     {
+      "id": "fondo-del-mar",
+      "al": "Viaja",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-espacio",
+        "v": 0.2,
+        "en": 0
+       },
+       {
+        "n": "cine-datos",
+        "v": 0.18,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "chip-oro",
+      "al": "despierta",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-encendido",
+        "v": 0.3,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "celular-chat",
+      "al": "todo",
+      "desde": 1.2,
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "¡Gracias!",
+       "respuesta": "¡Con gusto!"
+      },
+      "sonidos": [
+       {
+        "n": "ping",
+        "v": 0.8,
+        "en": 0.5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "decision",
+   "narracion": "[pause] ¿Y al menos sirve? ¿Contesta mejor si eres amable?",
+   "imagenes": [],
+   "destacar": [
+    "sirve",
+    "amable"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "retrato-duda",
+      "entra": "negro",
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.4,
+        "en": 0.1
+       },
+       {
+        "n": "cine-servo",
+        "v": 0.3,
+        "en": 0.95
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "La universidad Penn State hizo la prueba: las mismas 50 preguntas, de la más amable a la más grosera. Y ganó la más grosera.",
+   "imagenes": [],
+   "destacar": [
+    "50",
+    "grosera"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "agentes",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-oficina",
+        "v": 0.5,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "amable",
+      "entra": "empuje",
+      "vivo": {
+       "tipo": "barras",
+       "titulo": "RESPUESTAS CORRECTAS, 2025",
+       "filas": [
+        [
+         "Muy grosero",
+         84.8
+        ],
+        [
+         "Muy amable",
+         80.8
+        ]
+       ],
+       "al": "ganó",
+       "nota": "De cada 100, con GPT-4o"
+      },
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.2,
+        "en": 0
+       },
+       {
+        "n": "impacto",
+        "v": 0.5,
+        "en": "@ganó+0.5"
+       }
+      ]
+     }
+    ],
+    "fuente": "Penn State, octubre de 2025"
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "Pero este año los mismos investigadores lo repitieron. ¿Y qué pasó? Casi empate.",
+   "imagenes": [],
+   "destacar": [
+    "repitieron",
+    "empate"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "datacenter-pulso",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-servidores",
+        "v": 0.4,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "qué",
+      "entra": "empuje",
+      "vivo": {
+       "tipo": "barras",
+       "titulo": "RESPUESTAS CORRECTAS, 2026",
+       "filas": [
+        [
+         "Muy grosero",
+         82.6
+        ],
+        [
+         "Muy amable",
+         82.2
+        ]
+       ],
+       "al": "pasó",
+       "nota": "De cada 100, con GPT-4o"
+      },
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.2,
+        "en": 0
+       },
+       {
+        "n": "cine-sello",
+        "v": 0.5,
+        "en": "@empate+0.1"
+       }
+      ]
+     }
+    ],
+    "fuente": "Penn State, mayo de 2026"
+   }
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "Lo que sí le hizo daño a otro modelo fue amenazarlo: bajó 11 puntos.",
+   "imagenes": [],
+   "destacar": [
+    "amenazarlo",
+    "11"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "red-dentro",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.45,
+        "en": 0
+       },
+       {
+        "n": "cine-espacio",
+        "v": 0.18,
+        "en": 0.2
+       }
+      ]
+     }
+    ],
+    "dato": {
+     "valor": "-11 puntos",
+     "etiqueta": "GPT-5 nano, cuando lo amenazaban",
+     "al": "11"
+    },
+    "fuente": "Penn State, mayo de 2026 · 570 preguntas"
+   }
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "¿Entonces para qué darle las gracias? El jefe de OpenAI dio su razón. Dijo que era plata bien gastada… porque uno nunca sabe.",
+   "imagenes": [],
+   "destacar": [
+    "gracias",
+    "nunca"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "agentes",
+      "desde": 2.2,
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-oficina",
+        "v": 0.4,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "robot-retrato",
+      "al": "Dijo",
+      "zoom": 1.14,
+      "foco": [
+       0.5,
+       0
+      ],
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.3,
+        "en": 0.3
+       }
+      ]
+     },
+     {
+      "id": "robot-retrato",
+      "al": "uno",
+      "zoom": 1.6,
+      "foco": [
+       0.5,
+       0.24
+      ],
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.6,
+        "en": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "cierre",
+   "narracion": "¿Tú le das las gracias?",
+   "imagenes": [],
+   "destacar": [
+    "gracias"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "robot-retrato",
+      "desde": 2.6,
+      "zoom": 1.3,
+      "foco": [
+       0.5,
+       0.2
+      ],
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.3,
+        "en": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "¿Le dices gracias a ChatGPT? En abril de 2025 alguien preguntó en X cuánta plata perdía OpenAI en electricidad porque la gente le dice «por favor» y «gracias». Sam Altman, el jefe de la empresa, contestó: decenas de millones de dólares, bien gastados, «uno nunca sabe». Fue una respuesta de una línea, no una cuenta publicada.\n\n¿Y sirve para que conteste mejor? Dos investigadores de Penn State le hicieron 50 preguntas a GPT-4o en cinco tonos. En 2025 acertó 84,8 de cada 100 con el tono más grosero y 80,8 con el más amable. En febrero de 2026 repitieron la prueba y quedaron casi iguales: 82,6 y 82,2.\n\nEn otra prueba con 570 preguntas, el tono pesó más en unos modelos que en otros: GPT-5 nano pasó de 82,4 a 71,2 cuando lo amenazaban. O sea que no hay un tono que gane siempre.\n\nLas imágenes son una recreación en 3D y el chat es un ejemplo.\n\nFuentes: Sam Altman en X (16 abr. 2025), USA Today, The Register, Dobariya y Kumar, Penn State (arXiv, oct. 2025 y may. 2026).",
+ "hashtags": [
+  "#ChatGPT",
+  "#InteligenciaArtificial",
+  "#IA",
+  "#Tecnologia",
+  "#SamAltman"
+ ],
+ "copy": {
+  "gancho": "Cada vez que le dices gracias a ChatGPT, alguien paga.",
+  "cuerpo": "El jefe de OpenAI dijo cuánto: decenas de millones de dólares. Un estudio encontró que tratarlo mal funcionaba mejor, y este año lo repitieron y se cayó el cuento. ¿Entonces para qué ser amable? Su razón es la mejor parte.",
+  "envio": "a quien le dice «por favor» a ChatGPT",
+  "pregunta": "¿Tú le das las gracias?",
+  "busqueda": "¿Sirve decirle gracias a ChatGPT?"
+ },
+ "fijado": "¿Tú le das las gracias o vas al grano? 👇",
+ "experimento": "IA-cine",
+ "fuentes": [
+  {
+   "medio": "USA Today",
+   "titulo": "Saying 'please' and 'thank you' to ChatGPT costs millions of dollars, CEO says",
+   "fecha": "2025-04-21",
+   "url": "https://www.aol.com/saying-please-thank-chatgpt-costs-124258737.html",
+   "afirmacion": "Sam Altman respondió en X el 16 de abril de 2025: decenas de millones de dólares bien gastados, uno nunca sabe"
+  },
+  {
+   "medio": "The Register",
+   "titulo": "Being polite to ChatGPT costs OpenAI tens of millions",
+   "fecha": "2025-04-21",
+   "url": "https://www.theregister.com/2025/04/21/users_being_polite_to_chatgpt",
+   "afirmacion": "Un usuario preguntó en X cuánta electricidad se gasta en los por favor y gracias; Altman contestó que decenas de millones de dólares"
+  },
+  {
+   "medio": "arXiv (Penn State)",
+   "titulo": "Mind Your Tone: Investigating How Prompt Politeness Affects LLM Accuracy",
+   "fecha": "2025-10-06",
+   "url": "https://arxiv.org/abs/2510.04950",
+   "afirmacion": "50 preguntas en cinco tonos con GPT-4o: 80,8 % de aciertos con el tono muy amable y 84,8 % con el muy grosero"
+  },
+  {
+   "medio": "arXiv (Penn State)",
+   "titulo": "Mind Your Tone: Does Tone Alter LLM Performance?",
+   "fecha": "2026-05-27",
+   "url": "https://arxiv.org/pdf/2605.29027",
+   "afirmacion": "Repetición de febrero de 2026 con GPT-4o: 82,2 % muy amable y 82,6 % muy grosero. Con 570 preguntas, GPT-5 nano bajó de 82,4 % (neutro) a 71,2 % con amenazas"
+  }
+ ]
+}

@@ -96,10 +96,10 @@ const Ojitos: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /** Chat genérico (nunca la interfaz de una marca). La pregunta es dorada: es lo que el video va siguiendo. */
-const Chat: React.FC<{ v: Extract<Vivo, { tipo: "chat" }>; t: number; salePulso: number | null }> = ({ v, t, salePulso }) => {
+const Chat: React.FC<{ v: Extract<Vivo, { tipo: "chat" }>; t: number; salePulso: number | null; responde: number | null }> = ({ v, t, salePulso, responde }) => {
   const listo = Boolean(v.respuesta), escrito = listo ? v.pregunta.length : Math.floor(interpolate(t, [0.25, 1.35], [0, v.pregunta.length], clamp)), env = listo ? -1 : 1.5;
   const sube = listo ? 1 : sale((t - env) / 0.28), glow = salePulso === null ? 0 : lim((t - salePulso) / 0.35);
-  const resp = v.respuesta ? v.respuesta.slice(0, Math.floor(interpolate(t, [0.45, 1.0], [0, v.respuesta.length], clamp))) : "";
+  const resp = v.respuesta ? v.respuesta.slice(0, Math.floor(interpolate(t, [responde ?? 0.45, (responde ?? 0.45) + 0.55], [0, v.respuesta.length], clamp))) : "";
   return (
     <AbsoluteFill style={{ background: "linear-gradient(180deg,#12161D 0%,#0A0C11 100%)", fontFamily: TEXTO, color: "#fff" }}>
       <div style={{ display: "flex", justifyContent: "space-between", padding: "26px 44px 0", fontSize: 25, fontWeight: 600, opacity: 0.85 }}><span>12:07</span><span style={{ width: 46, height: 22, borderRadius: 6, border: "3px solid #fff", display: "inline-block", position: "relative" }}><span style={{ position: "absolute", inset: 3, right: 12, background: "#fff", borderRadius: 2 }} /></span></div>
@@ -111,7 +111,7 @@ const Chat: React.FC<{ v: Extract<Vivo, { tipo: "chat" }>; t: number; salePulso:
         {t > env ? (
           <div style={{ alignSelf: "flex-end", maxWidth: 500, background: glow > 0.3 ? "linear-gradient(180deg,#FFF0CC,#FFD98A)" : `linear-gradient(180deg,#FFD27A,${ORO})`, color: "#1A1205", padding: "26px 32px", borderRadius: "38px 38px 10px 38px", fontSize: 48, lineHeight: 1.16, fontWeight: 700, letterSpacing: -1, transform: `translateY(${(1 - sube) * 560}px) scale(${1 + 0.05 * glow})`, boxShadow: `0 0 ${20 + 90 * glow}px rgba(255,190,70,${0.25 + 0.75 * glow})` }}>{v.pregunta}</div>
         ) : null}
-        {!listo && t > env + 0.4 ? (
+        {(listo ? responde !== null && t > responde - 1.1 && t < responde : t > env + 0.4) ? (
           <div style={{ alignSelf: "flex-start", background: "#1E2632", padding: "30px 34px", borderRadius: "38px 38px 38px 10px", display: "flex", gap: 14 }}>
             {[0, 1, 2].map((i) => <span key={i} style={{ width: 17, height: 17, borderRadius: 9, background: "#9FB0C3", opacity: 0.35 + 0.65 * Math.max(0, Math.sin(t * 9 - i * 0.9)) }} />)}
           </div>
@@ -153,6 +153,46 @@ const Palabras: React.FC<{ v: Extract<Vivo, { tipo: "palabras" }>; t: number; ti
         </div>
       ) : null}
       {v.nota ? <div style={{ position: "absolute", left: 60, top: 800, fontSize: 28, fontWeight: 500, opacity: 0.55 }}>{v.nota}</div> : null}
+    </AbsoluteFill>
+  );
+};
+/** La conversación completa en una pantalla: se arma, una luz la relee desde el primer mensaje, se le cae el principio o se borra. */
+const Hilo: React.FC<{ v: Extract<Vivo, { tipo: "hilo" }>; t: number; m: Record<"llega" | "lee" | "borra" | "cae", number | null> }> = ({ v, t, m }) => {
+  const n = v.mensajes.length, tam = lim(820 / (0.53 * Math.max(...v.mensajes.map((x) => x.length))), 38, 62), paso = Math.min(150, 960 / n);
+  const barre = m.lee === null ? null : (((t - m.lee) % 1.7) / 1.25) * (n + 0.6) - 0.3; // la luz vuelve a empezar cada 1,7 s: relee
+  return (
+    <AbsoluteFill style={{ padding: "46px 50px", fontFamily: TEXTO, fontWeight: 700, color: "#fff", opacity: m.borra === null ? 1 : 1 - lim((t - m.borra) / 0.22) }}>
+      {v.mensajes.map((x, i) => {
+        const mia = i % 2 === 0, ini = m.llega === null ? 0.15 + i * 0.55 : m.llega + i * 0.09, p = sale((t - ini) / 0.22);
+        const cerca = barre === null || t < m.lee! ? null : Math.max(0, 1 - Math.abs(barre - i) / 0.75), brillo = cerca === null ? 1 : 0.42 + 0.58 * cerca;
+        const c = i === 0 && m.cae !== null ? lim((t - m.cae) / 0.7) : 0;
+        return (
+          <div key={i} style={{ position: "absolute", left: 50, right: 50, top: 46 + i * paso, display: "flex", justifyContent: mia ? "flex-end" : "flex-start", opacity: p * brillo * (1 - c), transform: `translate(${(1 - p) * (mia ? 60 : -60)}px, ${c * c * 520}px) rotate(${c * 16}deg)` }}>
+            <span style={{ fontSize: tam, letterSpacing: -1, padding: `${paso * 0.13}px 34px ${paso * 0.15}px`, borderRadius: 34, whiteSpace: "nowrap", background: mia ? `rgba(255,190,80,${0.16 + 0.34 * (cerca ?? 0)})` : `rgba(255,255,255,${0.09 + 0.24 * (cerca ?? 0)})`, border: `3px solid ${mia ? ORO : "rgba(255,255,255,.55)"}`, color: mia ? ORO : "#fff" }}>{x}</span>
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+/** Dos o más resultados que crecen a la vez, con su cifra. */
+const Barras: React.FC<{ v: Extract<Vivo, { tipo: "barras" }>; t: number; desde: number }> = ({ v, t, desde }) => {
+  const q = sale((t - desde) / 0.9), vs = v.filas.map((f) => f[1]), alto = Math.max(...vs), empate = alto - Math.min(...vs) < 1;
+  return (
+    <AbsoluteFill style={{ color: "#fff", fontFamily: TEXTO, padding: "58px 60px" }}>
+      <div style={{ fontFamily: MONO, fontWeight: 600, fontSize: 46, color: ORO, letterSpacing: 0.5 }}>{v.titulo}</div>
+      <div style={{ marginTop: 56, display: "flex", flexDirection: "column", gap: 62 }}>
+        {v.filas.map(([w, x], i) => {
+          const gana = !empate && x === alto, val = x * q, c = gana || empate ? ORO : "#fff";
+          return (
+            <div key={i} style={{ opacity: lim(t * 5 - i * 0.6) }}>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}><span style={{ fontSize: 82, fontWeight: 800, letterSpacing: -3, color: c }}>{w}</span><span style={{ fontFamily: MONO, fontWeight: 600, fontSize: 88, letterSpacing: -3, color: c }}>{val.toFixed(1).replace(".", ",")}</span></div>
+              <div style={{ height: 40, marginTop: 18, borderRadius: 20, background: "rgba(255,255,255,.13)", overflow: "hidden" }}><div style={{ height: "100%", width: `${val}%`, borderRadius: 20, background: gana || empate ? ORO : "#B98A3A" }} /></div>
+            </div>
+          );
+        })}
+      </div>
+      {v.nota ? <div style={{ marginTop: 56, fontSize: 40, fontWeight: 600, opacity: 0.7 }}>{v.nota}</div> : null}
     </AbsoluteFill>
   );
 };
@@ -244,8 +284,10 @@ export const Plano: React.FC<{ s: Seg; k: number; segs: Seg[]; sig?: Seg; d: Dat
     <AbsoluteFill style={est}>
       <AbsoluteFill style={z > 1 ? { transform: `scale(${z})`, transformOrigin: `${fx * 100}% ${fy * 100}%` } : undefined}>
       <OffthreadVideo src={staticFile(`cine/${toma.id}.mp4`)} startFrom={Math.max(0, Math.round(off * fps) - pre)} playbackRate={vel} muted style={{ position: "absolute", width: W, height: H, objectFit: "cover" }} />
-      {c?.e && v?.tipo === "chat" ? <Pegado e={c.e} w={600} h={1200} radio={82}><Chat v={v} t={t} salePulso={rel("sale")} /><AbsoluteFill style={{ background: "linear-gradient(118deg, rgba(255,255,255,.10) 0%, rgba(255,255,255,.02) 32%, rgba(255,255,255,0) 60%)" }} /></Pegado> : null}
+      {c?.e && v?.tipo === "chat" ? <Pegado e={c.e} w={600} h={1200} radio={82}><Chat v={v} t={t} salePulso={rel("sale")} responde={v.responde ? rel(v.responde) : null} /><AbsoluteFill style={{ background: "linear-gradient(118deg, rgba(255,255,255,.10) 0%, rgba(255,255,255,.02) 32%, rgba(255,255,255,0) 60%)" }} /></Pegado> : null}
       {c?.e && v?.tipo === "palabras" ? <Pegado e={c.e} w={1000} h={1100} modo="screen" brillo><Palabras v={v} t={t} tiempos={v.pasos.map((p, i) => (p.al ? rel(p.al) : null) ?? falta * ((i + 1) / (v.pasos.length + 0.4)))} /></Pegado> : null}
+      {c?.e && v?.tipo === "hilo" ? <Pegado e={c.e} w={1000} h={1100} modo="screen" brillo><Hilo v={v} t={t} m={{ llega: v.llega ? rel(v.llega) : null, lee: v.lee ? rel(v.lee) : null, borra: v.borra ? rel(v.borra) : null, cae: v.cae ? rel(v.cae) : null }} /></Pegado> : null}
+      {c?.e && v?.tipo === "barras" ? <Pegado e={c.e} w={1000} h={1100} modo="screen" brillo><Barras v={v} t={t} desde={(v.al ? rel(v.al) : null) ?? 0.35} /></Pegado> : null}
       {c?.e && v?.tipo === "lineas" ? <Pegado e={c.e} w={1200} h={1000} modo="screen" brillo><Lineas v={v} t={t} /></Pegado> : null}
       {c?.e && v?.tipo === "precio" ? <Pegado e={c.e} w={900} h={640} modo="multiply"><Precio v={v} /></Pegado> : null}
       {([[v, c?.e], [toma.vivo2, c?.e2]] as const).map(([x, q], i) =>
