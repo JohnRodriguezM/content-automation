@@ -1,0 +1,231 @@
+{
+  "id": "2026-12-24-ara-contra-exito-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué más es de los dueños del [[Éxito]]?",
+    "dato": "No es un supermercado",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de Ara contra Éxito: los centros comerciales Viva son del Grupo Éxito (51 %; el otro 49 %, un fondo inmobiliario, hoy Patria Investments según Valora Analitik). 12 centros comerciales y 5 galerías, ~582.000 m² y más de 1.800 locales (Valora, 29 sep. 2026); el mayor dueño de centros comerciales del país por área arrendable y ~$126.000 millones de ingresos en el primer trimestre de 2026, +8,3 % (La República, 22 jul. 2026); Viva Envigado costó más de $600.000 millones (El Espectador, 2018)",
+  "pregunta_principal": "¿Qué más es de los dueños del Éxito?",
+  "respuesta": [
+    "Viva"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que el Éxito es de los Calleja. Pero también tienen lugares donde seguro has estado. ¿Cuáles?",
+      "titulo": "¿Qué más [[tienen]]?",
+      "destacar": [
+        "Calleja"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Éxito Tunal"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "atrio de centro comercial #2746846"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nadie en Colombia tiene más área de centros comerciales.",
+      "segun": "según La República",
+      "destacar": [
+        "Nadie"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Número [[1]] del país",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "escaleras eléctricas de centro comercial #283448"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Son 12 centros comerciales y cinco galerías.",
+      "fecha": "2026",
+      "destacar": [
+        "12",
+        "cinco"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "12 centros comerciales"
+            },
+            {
+              "icono": "edificio",
+              "texto": "5 galerías"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pasillo de centro comercial #509536"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Con más de 1.800 locales.",
+      "destacar": [
+        "1.800"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+1.800",
+          "etiqueta": "locales comerciales",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "plano de arquitectura #1857175"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Entre enero y marzo de 2026 facturaron unos 126.000 millones.",
+      "fecha": "2026",
+      "segun": "según La República",
+      "destacar": [
+        "126.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$126 mil M",
+          "etiqueta": "ingresos, 1.er trimestre 2026",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "billetes colombianos #5288140"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Son los centros comerciales Viva. Solo Viva Envigado costó más de 600.000 millones.",
+      "destacar": [
+        "Viva",
+        "600.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Centros comerciales [[Viva]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Centro Comercial Viva, Villavicencio - panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "El Éxito tiene el 51 %. El otro 49 %, un fondo inmobiliario.",
+      "segun": "según Valora Analitik",
+      "destacar": [
+        "51 %",
+        "49 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "51 %",
+            "texto": "Grupo Éxito",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "49 %",
+            "texto": "fondo inmobiliario",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "apretón de manos de negocio #3100563"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "destacar": [],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "bolsas de compras de papel #791582"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Qué más es de los dueños del Éxito? Los centros comerciales Viva. Según La República (22 jul. 2026), el Grupo Éxito, con Viva Malls, encabeza la lista de dueños de centros comerciales en Colombia por área arrendable (más de 580.000 m²), y sus ingresos del primer trimestre de 2026 crecieron 8,3 %, hasta cerca de $126.000 millones.\n\nViva Malls tiene 17 activos (12 centros comerciales y cinco galerías), unos 582.000 m² y más de 1.800 locales; el Grupo Éxito tiene el 51 % y el 49 % es de un fondo inmobiliario (Valora Analitik, 29 sep. 2026). Viva Envigado, inaugurado en 2018, costó más de $600.000 millones y tiene 350 locales (El Espectador, 10 oct. 2018). Y el Grupo Éxito es en un 86,84 % de la familia Calleja, de El Salvador (Valora Analitik).\n\nFuentes: La República (22 jul. 2026), Valora Analitik (29 sep. 2026), El Espectador (10 oct. 2018), Portafolio (26 dic. 2016), Valora Analitik.",
+  "hashtags": [
+    "#AlmacenesExito",
+    "#CentrosComerciales",
+    "#DeQuienEs",
+    "#Calleja",
+    "#Negocios"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Grupo Éxito (Viva Malls) encabeza el ranking de dueños de centros comerciales en Colombia con más de 580.000 m² de área bruta arrendable; ingresos del primer trimestre de 2026 +8,3 %, cerca de $126.000 millones; opera en Medellín, Envigado, Barranquilla, Tunja, Fontibón y Villavicencio",
+      "url": "https://www.larepublica.co/empresas/principales-duenos-de-los-centros-comerciales-en-colombia-4440537"
+    },
+    {
+      "afirmacion": "Viva Malls: 17 activos (12 centros comerciales y cinco galerías), unos 582.000 m² y más de 1.800 espacios comerciales; Grupo Éxito 51 % y Patria Investments 49 %",
+      "url": "https://www.valoraanalitik.com/?p=614597"
+    },
+    {
+      "afirmacion": "Viva Envigado: más de $600.000 millones de inversión, 137.000 m² y 350 locales; Viva Malls es del Grupo Éxito y el Fondo Inmobiliario Colombia",
+      "url": "https://www.elespectador.com/?p=3018158"
+    },
+    {
+      "afirmacion": "Viva Malls se creó en 2016: Grupo Éxito 51 % y el Fondo Inmobiliario Colombia 49 %",
+      "url": "https://www.portafolio.co/negocios/empresas/bancolombia-se-queda-con-el-49-de-viva-malls-del-exito-502489"
+    },
+    {
+      "afirmacion": "La familia Calleja (El Salvador) quedó con el 86,84 % de Grupo Éxito",
+      "url": "https://www.valoraanalitik.com/?p=352155"
+    }
+  ],
+  "copy": {
+    "gancho": "El Éxito no solo vende mercado 🛒 Sus dueños también cobran arriendo donde tú sales a pasear.",
+    "cuerpo": "Nadie en Colombia tiene más área de centros comerciales que ellos. Y solo uno costó más de 600.000 millones.",
+    "envio": "a quien se pasa el domingo entero en el centro comercial",
+    "pregunta": "¿Al centro comercial vas a comprar, a comer o a caminar?",
+    "busqueda": "¿Qué empresas tiene el Grupo Éxito?"
+  },
+  "fijado": "¿Mercado en el súper del centro comercial o en la tienda del barrio? Escoge uno 👇"
+}
