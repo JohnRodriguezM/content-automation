@@ -79,7 +79,7 @@ const datoDeTablero = (p: Record<string, unknown>, s: Seg | undefined, ws: Timin
   if (!s) return undefined;
   const ini = s.from / FPS_CINE, off = s.toma.desde ?? 0, t2 = typeof p.t2 === "number" ? p.t2 : 1e9, gira = t2 < off + s.dur / FPS_CINE - 0.4, L = ((gira ? p.lineas2 : p.lineas) ?? []) as string[];
   const valor = L.find((l) => /\d/.test(l)), resto = L.filter((l) => l !== valor).join(" ").toLowerCase(); if (!valor || valor.length > 22) return undefined;
-  const t = gira ? Math.max(ini, ini + t2 - off) : ini, w = ws.filter((q) => q.inicio >= t - 0.25)[0]; if (!w) return undefined;
+  const t = gira ? Math.max(ini, ini + t2 - off) : ini, luego = ws.filter((q) => q.inicio >= t - 0.25), w = (gira ? luego.find((q) => llave(q.texto) === llave(valor)) : undefined) ?? luego[0]; if (!w) return undefined; // si la cifra se dice, sale con ella
   const n = ws.filter((q) => q.inicio <= w.inicio && llave(q.texto) === llave(w.texto)).length;
   return { valor, ...(resto ? { etiqueta: resto[0].toUpperCase() + resto.slice(1) } : {}), al: llave(w.texto) + (n > 1 ? `#${n}` : "") };
 };
