@@ -81,6 +81,7 @@ la historia.
 | cuchara | una cantidad mínima a escala real: una gota junto a una semilla de ajonjolí, o una cuchara que se llena hasta los ml exactos | fase, ml |
 | tierra | de qué país es, a cuántos llega | centro, pares, sale |
 | robot_retrato | la IA: mira, duda, sonríe | color, ojos, gesto |
+| robot-apagon (ya hecha) | "la iban a apagar", una amenaza: se va la luz del taller en el segundo 1,5 y quedan los ojos prendidos | sale de robot-retrato con apagon.py: así se sacan variaciones de una escena final sin volver a renderizar |
 | pantallas (telefono, monitor, muro) | un chat, código, la IA escogiendo palabras | tipo, tono, robot |
 | mar, cables | internet, por dónde viaja | — |
 | datacenter | el edificio, el cómputo; un apagón; una alarma | pulso, apaga, alerta |
@@ -107,10 +108,12 @@ la historia.
 - `desde` = segundo de la toma en que arranca, para saltarse la entrada.
 - `vivo` = lo que se pega con la perspectiva exacta: `chat`, `palabras`, `lineas`, `hilo`, `barras`, `foto`, `precio`, `nota` (una hoja con un
   nombre o una cifra impresa, para lo que no tiene foto: una familia, un socio, un porcentaje). En el tablón, `vivo` es la primera y `vivo2` la segunda.
-- La pantalla se mueve con la voz (referencia: los dos del 27-dic). En `chat`, `responde` = palabra en la que la IA contesta (antes salen los tres
+- La pantalla se mueve con la voz (referencia: los del 27 y el 28-dic). En `chat`, `responde` = palabra en la que la IA contesta (antes salen los tres
   puntos). `hilo` = la conversación completa en el muro: `llega`, `lee` (la recorre; con `total: 50`, se devuelve al primer mensaje y los cuenta),
   `cae` (se le cae el primero), `borra`. `barras` = 2 a 4 resultados con `al`: antes de esa palabra salen con "?" y no se sabe quién gana. En `lineas`,
-  `borra: {al, n: [2, 4]}` tacha y borra esas líneas. Con mucho texto, `zoom` 1.2 y `foco` [0.5, 0.62] para que se lea sin chocar con los subtítulos.
+  `al: ["palabra", …]` dice cuándo se escribe cada una y `borra: {al, n: [2, 4]}` las tacha y las borra (`queda: true` las deja tachadas).
+  `examen` = hoja de respuestas con una en blanco que se rellena en `al` y se pega en `pega`. En `barras`, `rojo: true` cuando ganar es malo
+  (errores). Un `chat` sin `pregunta` es la IA escribiendo primero. Con mucho texto, `zoom` 1.2 y `foco` [0.5, 0.62] para que se lea sin chocar con los subtítulos.
 - La foto se encuadra con `x`, `y` (centro, 0 a 1) y `zoom`: que se lea el logo y que no salga gente reconocible. `"esc": 1` usa la foto de otra
   escena (pedir dos veces la misma foto no funciona: la segunda llega vacía).
 - `sello` = una palabra que cae grande. Con `tras` cae un pelo después de la palabra, para no taparla: `{"texto": "INVENTADO", "al": "perfecto", "tras": 0.34}`.
