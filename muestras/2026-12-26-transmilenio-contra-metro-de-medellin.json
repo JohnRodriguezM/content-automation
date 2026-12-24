@@ -28,7 +28,8 @@
        "p": {
         "tipo": "bus",
         "letrero": "¿DE QUIÉN ES?",
-        "llega": 2.9
+        "lejos": 17,
+        "llega": 1.9
        }
       },
       "si_falta": "valla",
@@ -68,7 +69,7 @@
      {
       "id": "bus-de-quien",
       "al": "Pero",
-      "desde": 1.9,
+      "desde": 0.85,
       "sonidos": [
        {
         "n": "cine-lluvia",
@@ -356,7 +357,7 @@
     "tomas": [
      {
       "id": "bus-de-quien",
-      "desde": 2.4,
+      "desde": 1.0,
       "sonidos": [
        {
         "n": "cine-lluvia",
@@ -381,7 +382,7 @@
    }
   }
  ],
- "caption": "¿TransMilenio o el Metro de Medellín? En Bogotá, el pasaje troncal cuesta $3.550 desde el 14 de enero de 2026 (Alcaldía de Bogotá; Portafolio, 14 ene. 2026). En el Metro de Medellín, desde el 10 de enero de 2026, el perfil frecuente con Cívica paga $3.820 y el pasaje al portador, $4.400 (El Tiempo, 9 ene. 2026; El Colombiano, ene. 2026).\n\nLas dos son empresas públicas. TransMilenio S. A. planea y controla el sistema, y el Distrito tiene el 73,38 % de sus acciones; los buses son de concesionarios privados que ganaron por licitación la provisión de la flota y la operación (Alcaldía de Bogotá).\n\nLa Empresa de Transporte Masivo del Valle de Aburrá (Metro de Medellín) es 50 % del Municipio de Medellín y 50 % del Departamento de Antioquia (Metro de Medellín; El Tiempo, 4 ago. 2026) y tiene una flota de 80 trenes: 42 MAN iniciales y 38 CAF comprados en 2009 y 2017 (Metro de Medellín; Wikipedia).\n\nFuentes: Alcaldía de Bogotá (2018, 2026), Portafolio (14 ene. 2026), El Tiempo (9 ene. y 4 ago. 2026), El Colombiano (ene. 2026), Metro de Medellín, Wikipedia.",
+ "caption": "¿TransMilenio o el Metro de Medellín? En Bogotá, el pasaje troncal cuesta $3.550 desde el 14 de enero de 2026 (Alcaldía de Bogotá; Portafolio, 14 ene. 2026). En el Metro de Medellín, desde el 10 de enero de 2026, el perfil frecuente con Cívica paga $3.820 y el pasaje al portador, $4.400 (El Tiempo, 9 ene. 2026; El Colombiano, ene. 2026).\n\nLas dos son empresas públicas. TransMilenio S. A. planea y controla el sistema, y el Distrito tiene el 73,38 % de sus acciones; los buses son de concesionarios privados que ganaron por licitación la provisión de la flota y la operación (Alcaldía de Bogotá).\n\nLa Empresa de Transporte Masivo del Valle de Aburrá (Metro de Medellín) es 50 % del Municipio de Medellín y 50 % del Departamento de Antioquia (Metro de Medellín; El Tiempo, 4 ago. 2026) y tiene una flota de 80 trenes: 42 MAN iniciales y 38 CAF comprados en 2009 y 2017 (Metro de Medellín; Wikipedia).\n\nLas escenas son una recreación en 3D; las fotos son reales.\n\nFuentes: Alcaldía de Bogotá (2018, 2026), Portafolio (14 ene. 2026), El Tiempo (9 ene. y 4 ago. 2026), El Colombiano (ene. 2026), Metro de Medellín, Wikipedia.",
  "hashtags": [
   "#TransMilenio",
   "#MetroDeMedellin",

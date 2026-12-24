@@ -1,6 +1,6 @@
 """
 Lo que mueve a la gente, de frente y a la cámara: p.tipo "bus" (de noche, bajo la lluvia, frena sobre la calle mojada) o "tren" (sale del fondo del túnel).
-Genéricos, sin logos de nadie. p.letrero = lo que dice el aviso de luces ("¿DE QUIÉN ES?"); p.color [r,g,b]; p.llega = segundo en que frena (2.3); p.sigue: true = no frena, pasa de largo.
+Genéricos, sin logos de nadie. p.letrero = lo que dice el aviso de luces ("¿DE QUIÉN ES?"); p.color [r,g,b]; p.llega = segundo en que frena (2.3); p.lejos = a cuántos metros empieza (32 el bus, 46 el tren: con 15 ya entra encima); p.sigue: true = no frena, pasa de largo.
 """
 import bpy, math, random, numpy as np
 from mathutils import Vector
@@ -117,7 +117,7 @@ def arma(p):
     T = Toma(); rn = random.Random(6); tr = p.get("tipo", "bus") == "tren"; tl = float(p.get("llega", 2.3)); sg = bool(p.get("sigue")); r, C, fs = (tren if tr else bus)(p, T, rn); T.mov.append(r); ll = (tunel if tr else calle)(T, rn); T.lente = dict(LENTE, niebla=((0.022, 0.028, 0.036), 5.0, 50.0, 0.85)) if tr else LENTE
     for k, f in enumerate(fs):  # el chorro de cada faro
         l = M.luz(f"chorro{k}", f, f + Vector((0, -10, 0.10 if not tr else -0.10)), 190 if not tr else 420, (0.16, 0.16), (1.0, 0.94, 0.82) if not tr else (0.92, 0.96, 1.0), tipo="SPOT"); l.data.spot_size = math.radians(56); l.data.spot_blend = 0.9; l.data.shadow_soft_size = 0.06; l.parent = r
-    yf = 6.0 if not tr else 6.6; ya = 32.0 if not tr else 46.0; h = 0.60 if not tr else 1.05; cam = base.camara((0, -1, h), (0, 6, 1.2), 33, 1.2 if tr else 0.5); off = 0.55 if not tr else 0.0
+    yf = 6.0 if not tr else 6.6; ya = float(p.get("lejos", 46 if tr else 32)); h = 0.60 if not tr else 1.05; cam = base.camara((0, -1, h), (0, 6, 1.2), 33, 1.2 if tr else 0.5); off = 0.55 if not tr else 0.0
     mv = T.camara(cam, [(0, (off, -1.0, h), (0.0, 7.0, h + 1.45), (0, yf, 1.2), 33), (1, (off * 0.5, 0.35, h + 0.10), (0, 7.0, h + 1.50), (0, yf, 1.4), 33)], DUR, temblor=0.008)
     def anima(t):
         mv(t)

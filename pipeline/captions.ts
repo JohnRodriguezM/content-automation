@@ -71,10 +71,12 @@ const MARCAS: Record<string, Marca> = {
 };
 // Videos de IA de John (plantilla ia, 21-dic): sin el lema, el canal ni el buscador de marcas, ni #DeQuienEs
 const IA: Marca = { lema: "", canal: false, buscador: false, tagsFijos: [], relleno: "#InteligenciaArtificial", fotografo: "" };
-const marcaDe = (g: Guion) => (g.plantilla === "ia" ? IA : MARCAS[(g.narrador ?? "john").toLowerCase()] ?? MARCAS.john);
+/** Los de IA van con la plantilla "ia" o, desde el 26-dic, con la de cine (pilar tecnologia). */
+const esIA = (g: Guion) => g.plantilla === "ia" || (g.plantilla === "cine" && g.pilar === "tecnologia");
+const marcaDe = (g: Guion) => (esIA(g) ? IA : MARCAS[(g.narrador ?? "john").toLowerCase()] ?? MARCAS.john);
 const GENERICOS = new Set(["#negocios", "#colombia", "#fyp", "#parati", "#viral", "#emprendimiento"]);
 
-const sinCorchetes = (t: string) => t.replace(/\[\[|\]\]/g, "");
+const sinCorchetes = (t: string) => t.replace(/\[\[|\]\]/g, "").replace(/(?<=[\p{L}\d])\s*\n\s*(?=¿)/gu, ": ").replace(/\s*\n\s*/g, " "); // en cine el título trae saltos de línea: "Ara u Olímpica: ¿cuál gana plata?"
 const norm = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
 function partes(g: Guion) {
@@ -137,7 +139,7 @@ const secretos = (g: Guion) => (g.dia ? [] : g.respuesta ?? []).map(norm).filter
  * toda frase que diga de quién es la marca.
  */
 const DE_QUIEN = /\b(due[ñn][oa]s?|pertenece\w*|matriz|filial|controla\w*|propiedad de|accionista\w*|(es|son|era|sigue siendo) (hoy )?(del?|de la|de los|parte del?) )\b/i;
-const sinRespuesta = (g: Guion) => !g.dia && !g.respuesta?.length && g.plantilla !== "ia" && /due[ñn]o|de qui[eé]n/i.test(g.portada?.texto ?? g.pregunta_principal);
+const sinRespuesta = (g: Guion) => !g.dia && !g.respuesta?.length && !esIA(g) && /due[ñn]o|de qui[eé]n/i.test(g.portada?.texto ?? g.pregunta_principal);
 const revela = (g: Guion, t: string) => { const n = ` ${norm(t)} `; return secretos(g).some((x) => n.includes(` ${x} `)) || (sinRespuesta(g) && !t.includes("?") && DE_QUIEN.test(t)); };
 
 /** Frases de un texto, sin los paréntesis de fuentes y sin partir abreviaturas ("EE. UU.", "S. A."). */
@@ -174,6 +176,8 @@ function fuentesCortas(fuentes: string) {
   return xs.length ? `Fuentes: ${xs.join(", ").replace(/, ([^,]*)$/, " y $1")}.` : "";
 }
 
+/** Que se sepa qué es real y qué está recreado. */
+const notaImagenes = (g: Guion) => (esIA(g) ? "Las imágenes son una recreación en 3D." : g.plantilla === "cine" ? "Escenas recreadas en 3D; las fotos son reales." : "");
 export function captionTikTok(g: Guion) {
   const p = partes(g);
   if (!esJohn(g)) {
@@ -188,7 +192,7 @@ export function captionTikTok(g: Guion) {
       p.tags.join(" "),
     ].filter(Boolean).join("\n\n");
   }
-  const ia = g.plantilla === "ia";
+  const ia = esIA(g);
   return [
     lineaDia(g),
     primeraLinea(g, p.titulo, p.gancho),
@@ -196,7 +200,7 @@ export function captionTikTok(g: Guion) {
     preguntaFinal(g, p.titulo, p.pregunta),
     llamadoMarca(g, "tiktok"),
     [seguirPor(g, "tiktok"), !ia && !g.dia && hayCanal(g) ? "Aviso por mi canal de WhatsApp (enlace en el perfil)." : ""].filter(Boolean).join(" "),
-    [fuentesCortas(p.fuentes), ia ? "Las imágenes son una recreación en 3D." : ""].filter(Boolean).join(" "),
+    [fuentesCortas(p.fuentes), notaImagenes(g)].filter(Boolean).join(" "),
     etiquetas(g, "tiktok").join(" "),
   ].filter(Boolean).join("\n\n");
 }
@@ -206,7 +210,7 @@ export function captionTikTok(g: Guion) {
  * 1,7 del video). Su texto manda a deslizar hasta el final y a seguir; no es una copia del texto del video.
  */
 export function captionCarrusel(g: Guion) {
-  if (!esJohn(g) || g.plantilla === "ia") return captionTikTok(g);
+  if (!esJohn(g) || esIA(g)) return captionTikTok(g);
   const p = partes(g);
   return [
     lineaDia(g),
@@ -224,13 +228,13 @@ export function captionCarrusel(g: Guion) {
 /** YouTube: el 82 % de su público no es de Colombia y allá se "suscribe", no se "sigue"; no hay enlace en el perfil que valga. */
 export function captionYouTube(g: Guion) {
   if (!esJohn(g)) return captionTikTok(g);
-  const p = partes(g), ia = g.plantilla === "ia";
+  const p = partes(g), ia = esIA(g);
   return [
     primeraLinea(g, p.titulo, p.gancho),
     conBusqueda(g, cuerpoCorto(g, p.parrafos, ia ? 420 : 300)),
     preguntaFinal(g, p.titulo, p.pregunta),
     seguirPor(g, "youtube"),
-    [fuentesCortas(p.fuentes), ia ? "Las imágenes son una recreación en 3D." : ""].filter(Boolean).join(" "),
+    [fuentesCortas(p.fuentes), notaImagenes(g)].filter(Boolean).join(" "),
     etiquetas(g, "youtube").join(" "),
   ].filter(Boolean).join("\n\n");
 }
@@ -241,7 +245,7 @@ export const tituloYouTube = (g: Guion) => sinCorchetes(g.youtube?.titulo || g.p
 function busquedaDe(g: Guion) {
   if (g.copy?.busqueda) return g.copy.busqueda.trim();
   const t = sinCorchetes(g.portada?.texto ?? "").trim();
-  return !g.dia && g.plantilla !== "ia" && /^¿.*(due[ñn]o|de qui[eé]n (es|son)).*\?$/i.test(t) ? t : "";
+  return !g.dia && !esIA(g) && /^¿.*(due[ñn]o|de qui[eé]n (es|son)).*\?$/i.test(t) ? t : "";
 }
 /** El cuerpo con la búsqueda al final, si el gancho y el cuerpo no la traen ya. */
 function conBusqueda(g: Guion, cuerpo: string) {
@@ -257,10 +261,10 @@ const REMATES = ["Está en el video 👀", "Lo digo en el video.", "La respuesta
 /** Por qué seguir: el próximo video de esa red, con su título (nunca su respuesta). Si no hay uno cerca, la promesa de siempre. */
 function seguirPor(g: Guion, red: Red, carrusel = false) {
   const verbo = red === "youtube" ? "🔔 Suscríbete" : "➕ Sígueme";
-  if (g.plantilla === "ia") return `${verbo}: te explico la IA como ingeniero, sin humo.`;
+  if (esIA(g)) return `${verbo}: te explico la IA como ingeniero, sin humo.`;
   if (g.dia) return `${verbo} para ver qué marca dice que sí primero.`;
   const s = siguiente(g.id, red, new Date(), { carrusel });
-  if (!s) return `${verbo}: ${LEMA.toLowerCase()}`;
+  if (!s) return `${verbo}: ${LEMA[0].toLowerCase()}${LEMA.slice(1)}`;
   if (s.dia) return `${verbo}: lo próximo es ${s.titulo.replace(/ del reto$/, "")} hasta que una marca me dé una entrevista.`;
   return / contra /.test(s.titulo) && !s.titulo.includes("?") ? `${verbo}: la próxima pelea es ${s.titulo}.` : `${verbo}, que lo próximo es: ${s.titulo}`;
 }
@@ -275,7 +279,7 @@ const DE_SERIE = new Set(["#dequienes", "#guerrademarcas", "#hastalaentrevista",
  * YouTube, 3. Nunca uno que diga la respuesta.
  */
 export function etiquetas(g: Guion, red: Red) {
-  const ia = g.plantilla === "ia", max = red === "tiktok" ? 5 : 3;
+  const ia = esIA(g), max = red === "tiktok" ? 5 : 3;
   const pegado = (t: string) => norm(t).replace(/ /g, "");
   // En los guiones viejos (sin `respuesta`), un hashtag que solo aparece en las frases que dicen de quién es la marca también la cuenta
   const delatan = sinRespuesta(g) ? pegado(g.caption.split(/(?<=[.!?])\s+/).filter((f) => !f.includes("?") && DE_QUIEN.test(f)).join(" ")) : "";
@@ -327,7 +331,7 @@ export function captionInstagram(g: Guion) {
       p.tags.join(" "),
     ].filter(Boolean).join("\n\n");
   }
-  const ia = g.plantilla === "ia";
+  const ia = esIA(g);
   const envio = g.copy?.envio?.trim() || p.pregunta.match(/^m[aá]ndaselo (a[l ].+?)\.?$/i)?.[1] || (ia ? "a quien usa ChatGPT todos los días" : "a quien no te lo va a creer");
   return [
     lineaDia(g),
@@ -337,7 +341,7 @@ export function captionInstagram(g: Guion) {
     llamadoMarca(g, "instagram"),
     [g.dia ? "" : `📤 Mándaselo ${envio}.`, seguirPor(g, "ig")].filter(Boolean).join("\n"),
     m.buscador ? `🔎 En el enlace del perfil: el dueño de cualquier marca${hayCanal(g) ? " y mi canal de WhatsApp" : ""}.` : "",
-    [fuentesCortas(p.fuentes), ia ? "Las imágenes son una recreación en 3D." : fotosPropias(g) ? `Fotos: ${m.fotografo}.` : `Fotos: ${bancos(g)} (créditos en el video).`].filter(Boolean).join(" "),
+    [fuentesCortas(p.fuentes), ia ? "" : fotosPropias(g) ? `Fotos: ${m.fotografo}.` : `Fotos: ${bancos(g)} (créditos en el video).`, notaImagenes(g)].filter(Boolean).join(" "),
     etiquetas(g, "ig").join(" "),
   ].filter(Boolean).join("\n\n");
 }

@@ -87,7 +87,8 @@ async function preparar(id) {
     rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-${D.narrador}*`, "--filter", "- **").split("\n").filter(Boolean);
   // La versión de YouTube (-yt.mp4, estrategia por red) solo la sube YouTube; las demás redes, la normal.
   // Copias de revisión (.liviana.mp4 de hoja-video.yml, .crudo.mp4) nunca se publican: solo el render final.
-  const mp4 = rutas.find((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4") && !/\.(liviana|crudo)\.mp4$/.test(x));
+  // Si hay versión de cine y la de antes (respaldo), sale la de cine.
+  const finales = rutas.filter((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4") && !/\.(liviana|crudo)\.mp4$/.test(x)), mp4 = finales.find((x) => x.endsWith("-cine.mp4")) ?? finales[0];
   const mp4Yt = rutas.find((x) => x.endsWith("-yt.mp4"));
   const txt = rutas.find((x) => x.endsWith(".descripcion.txt"));
   // Los de John se arman al publicar (textos.mjs: dicen cuál es el próximo video); el de Drive queda de respaldo.
@@ -105,7 +106,7 @@ async function preparar(id) {
   try {
     const g = JSON.parse(await readFile(`guiones/${id}.json`, "utf8"));
     // Estrategia por red (11-dic): el guion puede traer su propio título de YouTube (allá el público es sobre todo de fuera de Colombia).
-    titulo = (g.youtube?.titulo || g.portada?.texto || "").replace(/\[\[|\]\]/g, "").trim();
+    titulo = (g.youtube?.titulo || g.portada?.texto || "").replace(/\[\[|\]\]/g, "").replace(/(?<=[\p{L}\d])\s*\n\s*(?=¿)/gu, ": ").replace(/\s+/g, " ").trim();
   } catch {}
   if (!titulo) titulo = texto.split("\n")[0].split(/(?<=[?.!])\s/)[0];
   // Con apertura de cara (E3) el video arranca con John: la portada de TikTok se corre esos milisegundos.
@@ -375,7 +376,7 @@ async function prepararIg(it) {
   if (!txt) throw new Error(`falta el texto ${nnn}-*.instagram.txt en ${ARCHIVO}`);
   const texto = (await readFile(await bajar(`${ARCHIVO}/${txt}`), "utf8")).trim();
   let titulo = "";
-  try { const g = JSON.parse(await readFile(`guiones/${it.id}.json`, "utf8")); titulo = (g.youtube?.titulo || g.portada?.texto || "").replace(/\[\[|\]\]/g, "").trim(); } catch {}
+  try { const g = JSON.parse(await readFile(`guiones/${it.id}.json`, "utf8")); titulo = (g.youtube?.titulo || g.portada?.texto || "").replace(/\[\[|\]\]/g, "").replace(/\s+/g, " ").trim(); } catch {}
   // Las portadas viejas a veces son una etiqueta sin la marca ("Cero créditos"): entonces va la primera frase del texto.
   if (!/[¿?]| contra /.test(titulo)) titulo = texto.split("\n")[0].split(/(?<=[?.!])\s/)[0];
   return { id: it.id, video: await bajar(`${ARCHIVO}/${it.ig}`), nombre: it.ig, texto, titulo: titulo.slice(0, 100) };
