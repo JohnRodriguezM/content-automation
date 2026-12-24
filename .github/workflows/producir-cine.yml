@@ -6,7 +6,7 @@ name: Producir videos de cine
 #   donde=nube → las hace GitHub, repartidas en trabajos. Solo para una urgencia: sus términos no permiten usarlo así a diario
 #   forzar=1 → no espera: cambia lo que falte por escenas de la biblioteca (lo usa cine-vigilante.yml cuando se acerca la hora)
 #   armar    → une las tomas, las guarda en Drive (JOHN/_cine/tomas) para reutilizarlas, arma el video y lo deja en JOHN/<fecha>
-# producir-video.yml ignora los de plantilla cine; los del punto medio también los hace, sin las escenas: esa versión es el respaldo. En toda la cuenta corren 20 trabajos a la vez: `paralelo` deja libres los que publican.
+# producir-video.yml ignora los de plantilla cine. Los del punto medio los hace primero sin las escenas (el respaldo) y al final lanza este. En toda la cuenta corren 20 trabajos a la vez: `paralelo` deja libres los que publican.
 on:
   push:
     branches: [main]
@@ -40,7 +40,8 @@ jobs:
         env: { PEDIDOS: "${{ inputs.guiones }}" }
         run: |
           archivos="$PEDIDOS"; [ -n "$archivos" ] || archivos=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'guiones/*.json' 2>/dev/null | tr '\n' ' ' || true)
-          si=""; for f in $archivos; do [ -f "$f" ] && jq -e '(.plantilla // "") == "cine" or any(.escenas[]; .cine != null)' "$f" > /dev/null && si="$si $f"; done
+          cual='(.plantilla // "") == "cine"'; [ "$GITHUB_EVENT_NAME" = push ] || cual="$cual or any(.escenas[]; .cine != null)" # con un push, los del punto medio los lanza producir-video.yml cuando ya hay voz
+          si=""; for f in $archivos; do [ -f "$f" ] && jq -e "$cual" "$f" > /dev/null && si="$si $f"; done
           echo "De cine: ${si:-ninguno}"; echo "matriz=$(printf '%s\n' $si | jq -R . | jq -sc 'map(select(length>0))')" >> "$GITHUB_OUTPUT"
 
   video:

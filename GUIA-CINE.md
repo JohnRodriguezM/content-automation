@@ -35,7 +35,8 @@ escenas se les agrega `cine`; sus `imagenes` y su `motion` se dejan completos, p
 - **Sin repetirse:** la misma toma de gancho, máximo 2 videos en 7 días (`grep -l '"monedas-caen-2"' guiones/*.json`). La valla sí va siempre:
   es la firma del canal.
 - Los sonidos salen solos. En el historial, `"formato": "punto-medio"`.
-- Se hacen las dos versiones: la de cine (`-cine.mp4`) es la que se publica y, si algo falla, sale la normal. Ninguna espera a la otra.
+- Se hacen las dos versiones, solas: primero la normal (el respaldo) y unos 10 minutos después la de cine (`<id>-john-cine.mp4`), que es la
+  que se publica. Mira las dos hojas en Drive (`….hoja.jpg`): si la de cine salió mal, quita `cine` de esa escena y guarda otra vez.
 
 | Toma de gancho | La frase que cuenta |
 |---|---|

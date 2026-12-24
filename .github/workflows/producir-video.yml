@@ -20,6 +20,10 @@ on:
         required: false
         default: "0"
 
+permissions:
+  contents: read
+  actions: write # para lanzar producir-cine.yml al final
+
 jobs:
   listar:
     runs-on: ubuntu-latest
@@ -162,6 +166,16 @@ jobs:
           if ls out/"$id"-john* >/dev/null 2>&1; then dueno=JOHN; elif ls out/"$id"-sebas* >/dev/null 2>&1; then dueno=SEBAS; else dueno="Sin dueño"; fi
           echo "Carpeta: $dueno/$fecha"
           rclone copy out/ "drive:$dueno/$fecha/" --include "$id-*.mp4" --include "$id-*.descripcion.txt" --include "$id-*.apertura.json" --include "$id-*portada.jpg" --include "$id-*-carrusel-*.jpg" --include "$id-*.hoja.jpg" -v
+
+      # Punto medio (John, 23-dic): si el guion trae escenas de cine en el gancho y la respuesta, arma también esa versión, que es la que se
+      # publica (<id>-john-cine.mp4). Va al final para que la voz ya esté guardada (no se paga dos veces) y el respaldo ya esté en Drive.
+      - name: Versión con escenas de cine
+        if: inputs.solo_portada != '1'
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}", GUION: "${{ matrix.guion }}" }
+        run: |
+          jq -e 'any(.escenas[]; .cine != null)' "$GUION" > /dev/null || { echo "sin escenas de cine"; exit 0; }
+          gh workflow run producir-cine.yml -R "$GITHUB_REPOSITORY" -f guiones="$GUION" && echo "lanzada la versión de cine de $GUION"
 
       # Respaldo opcional: si se llena la cuota de artefactos de GitHub no debe tumbar el job (el video ya está en Drive)
       - uses: actions/upload-artifact@v5
