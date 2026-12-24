@@ -73,6 +73,8 @@ la historia.
 | vehiculo | un bus de noche o un tren en el túnel, de frente, con aviso de luces | tipo, letrero, llega, sigue, color |
 | liquido | una bebida cae sobre hielo (`vaso`); mezclar un ingrediente o exprimir limón (`lab`) | modo, color, cae, ini, fin |
 | costura | la ropa: aguja, tela y puntada en primerísimo plano | tela, color, hilo, ritmo, para |
+| robot_bebe | lo que la IA consume: toma con pitillo y el vaso baja de nivel | color, liquido, desde, hasta, mira |
+| cuchara | una cantidad mínima a escala real: una gota junto a una semilla de ajonjolí, o una cuchara que se llena hasta los ml exactos | fase, ml |
 | tierra | de qué país es, a cuántos llega | centro, pares, sale |
 | robot_retrato | la IA: mira, duda, sonríe | color, ojos, gesto |
 | pantallas (telefono, monitor, muro) | un chat, código, la IA escogiendo palabras | tipo, tono, robot |
@@ -107,7 +109,8 @@ la historia.
 - `tacha` (en `cine`, no en la toma) = lo que NO hay, tachado mientras se dice: `[{"texto": "libros", "al": "libro"}]`.
 - `dato` = cifra grande arriba, cuando se dice; en rojo si empieza con "−".
 - `sonidos` = efecto, volumen (`v`) y segundo desde que entra la toma (`en`: un número, o `"@palabra-0.1"` para que caiga con esa palabra). Los golpes van en los silencios o justo después de la palabra clave; todo lo
-  demás queda 8 a 12 dB por debajo de la voz (se mide con el paso `audio` de `scripts/cine-prueba.ts`).
+  demás queda 8 a 12 dB por debajo de la voz (se mide con el paso `audio` de `scripts/cine-prueba.ts`). Los ambientes largos (tren, bus, lluvia,
+  servidores, costura…) bajan solos a la mitad mientras John habla.
 - `id` = nombre en la biblioteca (`blender/cine/plan.json`): sirve para cualquier video y ya está hecha.
 - `haz` = una toma a la medida de este video (una cifra, un año, un nombre en el contrato). El `id` lo pones tú, distinto a los de la
   biblioteca. Los tiempos se escriben con la palabra: `"@firmó"` es el segundo en que se dice; `"@firmó-0.1"`, un pelo antes. Lo que dura
