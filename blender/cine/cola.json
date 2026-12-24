@@ -4,72 +4,9 @@
   "p": {},
   "para": "2026-12-26T07:30",
   "guiones": [
-   "guiones/2026-12-26-gatorade-postobon.json",
    "guiones/2026-12-26-olimpica-contra-ara.json",
    "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json",
    "guiones/2026-12-26-cuanta-agua-chatgpt.json"
-  ]
- },
- "vaso-naranja": {
-  "toma": "liquido",
-  "p": {
-   "modo": "vaso"
-  },
-  "para": "2026-12-26T07:30",
-  "guiones": [
-   "guiones/2026-12-26-gatorade-postobon.json"
-  ]
- },
- "foto-mesa-2": {
-  "toma": "foto_mesa",
-  "p": {
-   "lado": 1
-  },
-  "para": "2026-12-26T07:30",
-  "guiones": [
-   "guiones/2026-12-26-gatorade-postobon.json"
-  ]
- },
- "tablero-pregunta": {
-  "toma": "tablero",
-  "dur": 4.66,
-  "p": {
-   "lineas": [
-    "FLORIDA",
-    "1965"
-   ],
-   "lineas2": [
-    "¿NO VAN",
-    "AL BAÑO?"
-   ],
-   "t2": 1.68,
-   "paso": 0.055
-  },
-  "para": "2026-12-26T07:30",
-  "guiones": [
-   "guiones/2026-12-26-gatorade-postobon.json"
-  ]
- },
- "lab-polvo": {
-  "toma": "liquido",
-  "p": {
-   "modo": "lab",
-   "cae": "polvo"
-  },
-  "para": "2026-12-26T07:30",
-  "guiones": [
-   "guiones/2026-12-26-gatorade-postobon.json"
-  ]
- },
- "lab-limon": {
-  "toma": "liquido",
-  "p": {
-   "modo": "lab",
-   "cae": "limon"
-  },
-  "para": "2026-12-26T07:30",
-  "guiones": [
-   "guiones/2026-12-26-gatorade-postobon.json"
   ]
  },
  "valla-larga": {
@@ -80,39 +17,8 @@
   },
   "para": "2026-12-26T07:30",
   "guiones": [
-   "guiones/2026-12-26-gatorade-postobon.json",
    "guiones/2026-12-26-olimpica-contra-ara.json",
    "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
-  ]
- },
- "tablon-postobon": {
-  "toma": "tablon",
-  "dur": 6.33,
-  "p": {
-   "llega": 5.15
-  },
-  "para": "2026-12-26T07:30",
-  "guiones": [
-   "guiones/2026-12-26-gatorade-postobon.json"
-  ]
- },
- "tablero-dia-11": {
-  "toma": "tablero",
-  "dur": 3.54,
-  "p": {
-   "lineas": [
-    "DÍA 10"
-   ],
-   "lineas2": [
-    "DÍA 11"
-   ],
-   "t2": 1.29,
-   "paso": 0.055,
-   "color": "amarillo"
-  },
-  "para": "2026-12-26T07:30",
-  "guiones": [
-   "guiones/2026-12-26-gatorade-postobon.json"
   ]
  },
  "tiendas-abren": {
@@ -410,6 +316,16 @@
   "para": "2026-12-26T10:30",
   "guiones": [
    "guiones/2026-12-26-dia-11-johanna-ortiz.json"
+  ]
+ },
+ "vaso-naranja": {
+  "toma": "liquido",
+  "p": {
+   "modo": "vaso"
+  },
+  "para": "2026-12-26T07:30",
+  "guiones": [
+   "guiones/2026-12-26-gatorade-postobon.json"
   ]
  }
 }
