@@ -1,0 +1,207 @@
+{
+  "id": "2026-12-26-cuota-aprendices-15-trabajadores",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "15 trabajadores: [[aprendiz]] o pago",
+    "dato": "$2.891.619 al mes",
+    "foto": "1.1",
+    "serie": "Reforma laboral · 3/7"
+  },
+  "tema": "Las empresas privadas con 15 o más trabajadores (salvo construcción) deben vincular aprendices: uno por cada 20 trabajadores y uno adicional por fracción de 10 (Ley 789 de 2002); la Ley 2466 de 2025 subió la monetización de la cuota a 1,5 salarios mínimos por aprendiz no contratado: $2.891.619 al mes en 2027",
+  "pregunta_principal": "¿Mi negocio está obligado a tener aprendices del SENA y cuánto cuesta no tenerlos?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Tienes 15 trabajadores? Te toca un aprendiz o pagar $2.891.619.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 trabajadores"
+      ],
+      "titulo": "Cuota SENA: [[15]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Las empresas privadas con 15 trabajadores o más tienen que vincular aprendices.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 trabajadores"
+      ],
+      "segun": "según la Ley 789 de 2002"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La cuota es un aprendiz por cada 20 trabajadores, y uno más por fracción de diez.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cada 20"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "15 a 20 trabajadores: 1"
+            },
+            {
+              "icono": "documentos",
+              "texto": "1 por cada 20"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Fracción de 10: 1 más"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si no lo contratas, puedes monetizar la cuota: le pagas al SENA.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "monetizar"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] La reforma laboral subió ese pago a 1,5 salarios mínimos por aprendiz.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,5"
+      ],
+      "segun": "según la Ley 2466",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1,5",
+          "etiqueta": "salarios mínimos por aprendiz no contratado",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2027 son $2.891.619 al mes. El apoyo de un aprendiz en práctica, $1.927.746.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$2.891.619"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$1,93 M",
+            "texto": "aprendiz en práctica",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "$2,89 M",
+            "texto": "monetizar la cuota",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Con menos de 15 no estás obligado, pero puedes recibir uno voluntario.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "menos de 15"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Te sale mejor el aprendiz o el pago?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Según la Ley 789 de 2002, citada por Portafolio, las empresas privadas que ocupan 15 trabajadores o más, en actividades distintas de la construcción, están obligadas a vincular aprendices: uno por cada 20 trabajadores y uno adicional por fracción de diez. Con menos de 15, se puede recibir un aprendiz de forma voluntaria.\n\nQuien no contrata puede monetizar la cuota. La Ley 2466 de 2025 fijó ese pago al SENA en 1,5 salarios mínimos por cada aprendiz no vinculado (Función Pública): $2.891.619 al mes en 2027, según Actualícese. El apoyo de un aprendiz en fase práctica es de $1.927.746, sin contar su seguridad social. Revisa tu caso con tu contador.\n\nFuentes: Portafolio (10 ene. 2020), Ley 2466 de 2025 (Función Pública), Actualícese (18 dic. 2026).",
+  "hashtags": [
+    "#AprendizSENA",
+    "#CuotaDeAprendices",
+    "#ReformaLaboral",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Empresas privadas con 15 o más trabajadores (salvo construcción) obligadas; 1 aprendiz por cada 20 y uno adicional por fracción de 10; con menos de 15, voluntario",
+      "url": "https://www.portafolio.co/economia/empleo/que-empresas-estan-obligadas-a-contratar-aprendices-del-sena-537028"
+    },
+    {
+      "afirmacion": "Art. 23 Ley 2466 (art. 34 Ley 789): monetización de 1,5 SMMLV por aprendiz no contratado",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Monetización 2027: $2.891.619; apoyo fase práctica 2027: $1.927.746",
+      "url": "https://actualicese.com/apoyo-de-sostenimiento-para-aprendices-sena/"
+    },
+    {
+      "afirmacion": "Monetización mensual por aprendiz no vinculado",
+      "url": "https://blog.alegra.com/colombia/contrato-de-aprendizaje-en-colombia/"
+    }
+  ]
+}

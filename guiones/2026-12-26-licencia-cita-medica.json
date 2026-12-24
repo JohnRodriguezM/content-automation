@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-26-licencia-cita-medica",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Cita médica: [[se paga]]",
+    "dato": "Ley 2466 de 2025",
+    "foto": "1.1",
+    "serie": "Reforma laboral · 4/7"
+  },
+  "tema": "La Ley 2466 de 2025 (art. 15, num. 6 del art. 57 CST) incluyó entre las licencias remuneradas las citas médicas de urgencia y las programadas con especialistas, incluida la endometriosis: sin descuento salarial ni sanción, con aviso previo y certificado del prestador de salud",
+  "pregunta_principal": "¿Puedo descontarle a un empleado las horas de una cita médica con el especialista?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tu empleado tiene cita con el especialista. ¿Le descuentas esas horas?",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "especialista"
+      ],
+      "titulo": "Cita médica: [[se paga]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La reforma laboral reescribió las licencias remuneradas del Código del Trabajo.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "licencias remuneradas"
+      ],
+      "segun": "según la Ley 2466",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Licencias [[remuneradas]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ahora incluye las citas médicas de urgencia y las programadas con especialistas.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "urgencia",
+        "especialistas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Cita de urgencia"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Cita con especialista"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Según Noticias Caracol, no implica descuento salarial ni sanción disciplinaria.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "descuento"
+      ],
+      "segun": "según Noticias Caracol"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El trabajador avisa con antelación y lleva el certificado de quien lo atendió.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "certificado"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La norma también nombra los tratamientos por endometriosis.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "endometriosis"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Pide el soporte y registra esas horas como licencia, no como falta.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "licencia"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En tu negocio esas horas se descontaban?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 2466 de 2025 modificó el numeral 6 del artículo 57 del Código Sustantivo del Trabajo. Entre las licencias remuneradas que el empleador debe conceder, el literal e) incluye las citas médicas de urgencia y las citas programadas con especialistas, con mención a la endometriosis (Función Pública).\n\nSegún Noticias Caracol, el trabajador puede ausentarse sin descuento salarial ni sanción disciplinaria, con aviso previo y soporte. Alegra explica que debe informar con antelación y aportar el certificado del prestador de salud. Revisa tu reglamento con tu contador o abogado.\n\nFuentes: Ley 2466 de 2025 (Función Pública), Noticias Caracol (15 dic. 2025), Alegra (9 jul. 2026).",
+  "hashtags": [
+    "#ReformaLaboral",
+    "#LicenciasRemuneradas",
+    "#Nomina",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 15 Ley 2466 (num. 6 art. 57 CST) literal e): licencia remunerada para citas médicas de urgencia o programadas con especialistas, incluida endometriosis",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Sin descuento salarial ni sanción disciplinaria; aviso previo y soporte",
+      "url": "https://www.noticiascaracol.com/economia/empleados-tendran-estos-cuatro-permisos-remunerados-en-2026-segun-la-reforma-laboral-so35"
+    },
+    {
+      "afirmacion": "Informar con antelación y aportar certificado del prestador de salud",
+      "url": "https://blog.alegra.com/colombia/licencias-remuneradas-colombia/"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "2026-12-26-aprendiz-lectiva-75",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Aprendiz: del 50 % al [[75 %]]",
+    "dato": "Fase lectiva, 2027",
+    "foto": "1.1",
+    "serie": "Reforma laboral · 2/7"
+  },
+  "tema": "La Ley 2466 de 2025 subió el apoyo de sostenimiento del aprendiz en fase lectiva del 50 % al 75 % del salario mínimo ($1.445.810 en 2027) y en fase práctica del 75 % al 100 %; en fase lectiva la empresa paga salud y riesgos laborales",
+  "pregunta_principal": "¿Cuánto se le paga en 2027 a un aprendiz del SENA en fase lectiva?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tu aprendiz en etapa lectiva recibía medio mínimo. Ya no.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "medio mínimo"
+      ],
+      "titulo": "Aprendiz: [[75 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Antes de la reforma laboral, el apoyo en la fase lectiva era el 50 % del mínimo.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "50 %"
+      ],
+      "segun": "según Buk"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley 2466 de 2025 lo subió al 75 %. Y en la práctica, al 100 %.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "75 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "50 %",
+            "texto": "fase lectiva, antes",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "75 %",
+            "texto": "fase lectiva, ahora",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Con el mínimo de 2027, la fase lectiva queda en $1.445.810 al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$1.445.810"
+      ],
+      "segun": "según Actualícese",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1.445.810",
+          "etiqueta": "apoyo mensual en fase lectiva, 2027",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Además, en esa fase la empresa paga su salud y sus riesgos laborales.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "salud",
+        "riesgos laborales"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Salud"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Riesgos laborales"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En la fase práctica se suma la pensión.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pensión"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de recibir un aprendiz, pregunta en qué fase llega. El costo cambia bastante.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "en qué fase"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Lo tenías presupuestado al 50 o al 75?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Antes de la reforma laboral, el aprendiz del SENA recibía el 50 % del salario mínimo en la fase lectiva y el 75 % en la práctica, según Buk. La Ley 2466 de 2025 los subió al 75 % y al 100 %, respectivamente (texto de la ley en Función Pública).\n\nCon el mínimo de 2027, el apoyo en fase lectiva queda en $1.445.810 al mes, según Actualícese. En esa fase, la ley dice que el aprendiz está cubierto por salud y riesgos laborales, a cargo de la empresa; en la fase práctica se agrega la pensión. Revisa cada caso con tu contador.\n\nFuentes: Ley 2466 de 2025 (Función Pública), Buk (sep. 2025), Actualícese (18 dic. 2026).",
+  "hashtags": [
+    "#AprendizSENA",
+    "#ReformaLaboral",
+    "#SalarioMinimo2027",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Antes de la reforma: 50 % del SMMLV en fase lectiva y 75 % en práctica; ahora 75 % y 100 %",
+      "url": "https://www.buk.co/blog/derechos-actuales-aprendices-sena"
+    },
+    {
+      "afirmacion": "Art. 21 Ley 2466: 75 % fase lectiva, 100 % fase práctica; en lectiva salud y riesgos laborales a cargo de la empresa; en práctica, además pensión",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Apoyo fase lectiva 2027: $1.445.810",
+      "url": "https://actualicese.com/apoyo-de-sostenimiento-para-aprendices-sena/"
+    }
+  ]
+}

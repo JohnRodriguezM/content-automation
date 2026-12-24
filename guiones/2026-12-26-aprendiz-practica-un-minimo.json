@@ -1,0 +1,192 @@
+{
+  "id": "2026-12-26-aprendiz-practica-un-minimo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Aprendiz en práctica: [[un mínimo]]",
+    "dato": "$1.927.746 en 2027",
+    "foto": "1.1",
+    "serie": "Reforma laboral · 1/7"
+  },
+  "tema": "Con la Ley 2466 de 2025 el contrato de aprendizaje es un contrato laboral especial a término fijo y el apoyo de sostenimiento en fase práctica es el 100 % del salario mínimo: $1.927.746 al mes en 2027; en la práctica el aprendiz se afilia a salud, pensión y riesgos laborales como dependiente",
+  "pregunta_principal": "¿Cuánto cuesta al mes un aprendiz del SENA en fase práctica en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un aprendiz del SENA en práctica te costará $1.927.746 al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$1.927.746"
+      ],
+      "titulo": "Aprendiz: [[$1.927.746]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Desde la reforma laboral de 2025, el contrato de aprendizaje es laboral.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "laboral"
+      ],
+      "segun": "según la Ley 2466",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Contrato [[laboral]] especial",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Es un contrato especial y a término fijo, regido por el Código del Trabajo.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "término fijo"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En la fase práctica, el apoyo de sostenimiento es el 100 % del salario mínimo.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100 %",
+          "etiqueta": "del mínimo en la fase práctica",
+          "icono": "dinero",
+          "progreso": 1
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Con el mínimo de 2027, son $1.927.746 cada mes.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "$1.927.746"
+      ],
+      "segun": "según Actualícese",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$1,75 M",
+            "texto": "apoyo en práctica 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$1,93 M",
+            "texto": "apoyo en práctica 2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en esa fase lo afilias a salud, pensión y riesgos laborales, como a un dependiente.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "salud, pensión"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si recibes aprendices en enero, presupuesta el mínimo nuevo, no el de 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mínimo nuevo"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu aprendiz ya está en la fase práctica?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 2466 de 2025 (reforma laboral) modificó el artículo 81 del Código Sustantivo del Trabajo: el contrato de aprendizaje es ahora un contrato laboral especial y a término fijo. En la formación tradicional, el apoyo de sostenimiento es como mínimo el 75 % del salario mínimo en la fase lectiva y el 100 % en la fase práctica (Función Pública).\n\nCon el salario mínimo de 2027 en $1.927.746, el apoyo en fase práctica queda en $1.927.746 al mes, según Actualícese; en 2026 era de $1.750.905, según Alegra. En la fase práctica, la ley ordena afiliar al aprendiz a riesgos laborales, pensión y salud como dependiente. Revisa cada caso con tu contador.\n\nFuentes: Ley 2466 de 2025 (Función Pública), Actualícese (18 dic. 2026), Alegra (18 dic. 2026).",
+  "hashtags": [
+    "#AprendizSENA",
+    "#ReformaLaboral",
+    "#ContratoDeAprendizaje",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 21 Ley 2466 de 2025 (art. 81 CST): contrato laboral especial a término fijo; apoyo 75 % fase lectiva y 100 % fase práctica; en fase práctica afiliación a riesgos laborales, pensión y salud como dependiente",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Apoyo de sostenimiento 2027 en fase práctica: $1.927.746 (100 % del SMMLV)",
+      "url": "https://actualicese.com/apoyo-de-sostenimiento-para-aprendices-sena/"
+    },
+    {
+      "afirmacion": "Apoyo en fase práctica 2026: $1.750.905",
+      "url": "https://blog.alegra.com/colombia/contrato-de-aprendizaje-en-colombia/"
+    }
+  ]
+}

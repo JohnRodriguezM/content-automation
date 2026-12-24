@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-26-cuidadores-15-dias-responder",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Horario de cuidador: [[15 días]]",
+    "dato": "Ley 2466, art. 46",
+    "foto": "1.1",
+    "serie": "Reforma laboral · 7/7"
+  },
+  "tema": "El artículo 46 de la Ley 2466 de 2025 permite al trabajador con responsabilidades de cuidado proponer una distribución flexible de su jornada; el empleador responde en máximo 15 días hábiles y, si niega, debe justificar o proponer una alternativa; la Corte Constitucional (T-363 de 2026, 9 nov.) protegió a un padre al que le negaron teletrabajo para cuidar a su hijo por ser hombre",
+  "pregunta_principal": "¿Qué hago si un empleado me pide horario flexible para cuidar a un familiar?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Te piden horario flexible para cuidar a un hijo. Tienes 15 días.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 días"
+      ],
+      "titulo": "Cuidador: [[15 días]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El artículo 46 de la Ley 2466 de 2025 creó esa jornada flexible para quien cuida.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "artículo 46"
+      ],
+      "segun": "según la Ley 2466"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El trabajador acredita el cuidado y propone cómo distribuir su jornada.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "propone"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Acredita el cuidado"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Propone su horario"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Tú respondes en máximo 15 días hábiles.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 días hábiles"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "15",
+          "etiqueta": "días hábiles para responder",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si dices que no, debes justificarlo o hacerle una propuesta alternativa.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "justificarlo"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en noviembre, la Corte Constitucional protegió a un padre: le negaron teletrabajo porque la regla era solo para madres.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Corte Constitucional"
+      ],
+      "segun": "según Vanguardia"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Responde por escrito y con razones objetivas del negocio.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio podría dar horario flexible?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 46 de la Ley 2466 de 2025 permite al trabajador con responsabilidades familiares de cuidado proponer una distribución flexible de su jornada. El empleador tiene máximo 15 días hábiles para responder y, si la niega, debe justificarlo o plantear una alternativa (Función Pública). El Tiempo explica que aplica a quien cuida hijos menores, adultos mayores o personas con discapacidad o enfermedades crónicas, y que si la negativa no tiene razón real el trabajador puede acudir al Ministerio del Trabajo.\n\nSegún Vanguardia, en la sentencia T-363 del 9 de noviembre de 2026 la Corte Constitucional protegió a un trabajador de Colpensiones al que le negaron teletrabajo para cuidar a su hijo porque la regla interna solo lo daba a las madres. Una solicitud se puede negar por razones objetivas, pero no por ser hombre. Revisa tu caso con tu abogado.\n\nFuentes: Ley 2466 de 2025 (Función Pública), El Tiempo (25 feb. 2026), Vanguardia (12 dic. 2026).",
+  "hashtags": [
+    "#ReformaLaboral",
+    "#Cuidadores",
+    "#HorarioFlexible",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 46 Ley 2466: jornada flexible para cuidadores; respuesta en máximo 15 días hábiles; negativa justificada o propuesta alternativa",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Quién puede pedirla y mediación del Ministerio del Trabajo",
+      "url": "https://www.eltiempo.com/justicia/servicios/puedo-acceder-a-una-jornada-flexible-siendo-trabajador-y-teniendo-responsabilidades-familiares-de-cuidado-3535053"
+    },
+    {
+      "afirmacion": "Sentencia T-363 de 2026 (9 nov.): Corte protegió a padre al que Colpensiones negó teletrabajo por regla solo para madres; se puede negar por razones objetivas pero no por ser hombre",
+      "url": "https://www.vanguardia.com/colombia/2026/12/12/padres-tambien-podran-pedir-teletrabajo-para-cuidar-a-sus-hijos-corte-constitucional/"
+    }
+  ]
+}

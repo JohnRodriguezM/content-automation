@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-26-dia-libre-bicicleta",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Llega en bici: [[1 día]] pago",
+    "dato": "Cada seis meses",
+    "foto": "1.1",
+    "serie": "Reforma laboral · 6/7"
+  },
+  "tema": "La Ley 2466 de 2025 (num. 6 del art. 57 CST, literal h) permite acordar un día de descanso remunerado por cada seis meses de trabajo a cambio de certificar el uso de la bicicleta como medio de transporte al trabajo; según Noticias Caracol, se pide con cinco días de anticipación",
+  "pregunta_principal": "¿Mi empleado que llega en bicicleta tiene derecho a un día libre pagado?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tu empleado llega en bicicleta. Podría tener un día libre pagado.",
+      "imagenes": [
+        {
+          "busqueda": "TransMilenio Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "bicicleta"
+      ],
+      "titulo": "Bici: [[1 día]] pago"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La reforma laboral agregó esta licencia al Código del Trabajo.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "licencia"
+      ],
+      "segun": "según la Ley 2466"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Un día de descanso remunerado por cada seis meses de trabajo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Avenida carrera Séptima en el Parque del Chicó",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "seis meses"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 día",
+          "etiqueta": "remunerado por cada 6 meses",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La condición: certificar que usa la bicicleta para ir a trabajar.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "certificar"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Certificar el uso"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Cada seis meses"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] La ley habla de acordarlo con el empleador. No llega solo.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "acordarlo"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Noticias Caracol, se pide con cinco días de anticipación.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cinco días"
+      ],
+      "segun": "según Noticias Caracol"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Deja por escrito cómo se certifica, por ejemplo con el registro del parqueadero.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántos en tu equipo llegan en bici?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 2466 de 2025 agregó el literal h) al numeral 6 del artículo 57 del Código Sustantivo del Trabajo: el trabajador puede acordar con el empleador un día de descanso remunerado por cada seis meses de trabajo, a cambio de certificar el uso de la bicicleta como medio de transporte para ir a trabajar (Función Pública).\n\nSegún Noticias Caracol, el trabajador debe demostrar el uso frecuente y pedirlo con cinco días de anticipación. Alegra explica que queda a acuerdo con el empleador y a lo que diga el reglamento interno. Revisa tu caso con tu contador o abogado.\n\nFuentes: Ley 2466 de 2025 (Función Pública), Noticias Caracol (15 dic. 2025), Alegra (9 jul. 2026).",
+  "hashtags": [
+    "#ReformaLaboral",
+    "#Bicicleta",
+    "#LicenciasRemuneradas",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 15 Ley 2466 (num. 6 art. 57 CST) literal h): acordar un día de descanso remunerado por cada seis meses de trabajo a cambio de certificar el uso de bicicleta",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+      "afirmacion": "Demostrar uso frecuente y pedirlo con cinco días de anticipación",
+      "url": "https://www.noticiascaracol.com/economia/empleados-tendran-estos-cuatro-permisos-remunerados-en-2026-segun-la-reforma-laboral-so35"
+    },
+    {
+      "afirmacion": "Acuerdo con el empleador y reglamento interno",
+      "url": "https://blog.alegra.com/colombia/licencias-remuneradas-colombia/"
+    }
+  ]
+}
