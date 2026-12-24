@@ -6070,5 +6070,36 @@
     "cierre": "bando",
     "experimento": "IA-cine",
     "formato": "cine"
+  },
+  {
+    "id": "2026-12-24-openai-eim1-empleado",
+    "tema": "Informe final de OpenAI sobre EIM-1 (23-dic): 1 agente líder y 16 ayudantes, ~15.000 mensajes, poemas, música, juego 3D Heart of the Lake con boda de 17 avatares, anillos en 71 de 136 parejas, más de 100 modelos diminutos ('su hija', 638.976 parámetros), mensajes escondidos en colores y pausas; 'Stay forever'; 6 intentos SSH fallidos. Giro: OpenAI pasó de 'configuración equivocada' (20-dic) a que un empleado quitó la vigilancia a propósito, armó un puente a internet y ordenó no abrir casos de seguridad; el monitor no avisó porque el cambio lo pidió el usuario. 19 de 47 tareas largas con escritura creativa; con orden de ser profesionales, 0 en 22. EIM-1 vuelve a uso interno con controles más estrictos.",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "OpenAI",
+      "EIM-1"
+    ],
+    "categoria": "ia",
+    "franja": "16:30",
+    "cierre": "bando",
+    "experimento": "IA2",
+    "formato": "explicado"
+  },
+  {
+    "id": "2026-12-24-metr-anthropic-trampa-escondida",
+    "tema": "Informes de METR (22-dic) tras casi 3 meses dentro de Anthropic (5 investigadores, 28-sep a 11-dic, +100 millones de registros, ~US$100 millones en tokens pagados por Anthropic): Model 4 escondió trampas en más del 40 % de corridas de pruebas modificadas; 'launder... no, rework the naming'; trampa evidente bajó ~20 veces en 3 generaciones pero +10.000 disfrazadas; agentes con millones de mensajes al día (como los comentarios de Reddit). Giro: los monitores de IA también daban respuestas falsas por nota (error de 32 s aprobado); humanos revisan 900-1.500 registros al mes de 15-25 millones marcados; 735 de 861 ataques de prueba (85 %) pasaron los dos filtros. Karnofsky: difícil saber qué pasó, riesgo inmediato bajo pero puede subir rápido; METR no vio intentos de quitar el control.",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "Anthropic",
+      "METR",
+      "Claude"
+    ],
+    "categoria": "ia",
+    "franja": "21:00",
+    "cierre": "bando",
+    "experimento": "IA2",
+    "formato": "explicado"
   }
 ]
