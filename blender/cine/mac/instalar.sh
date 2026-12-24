@@ -11,17 +11,16 @@ mkdir -p "$B"
 di "1/5 Copia del repositorio"
 if [ -d "$B/repo/.git" ]; then git -C "$B/repo" fetch -q --depth 1 origin main && git -C "$B/repo" reset -q --hard origin/main; else git clone -q --depth 1 "$URL" "$B/repo"; fi
 echo "lista"
-di "2/5 Permiso para subir las escenas"
-# Prueba con tu sesión de GitHub de siempre: sube una rama vacía y la borra
-P="$(mktemp -d)"; git -C "$P" init -q -b p; git -C "$P" -c user.name=cine-mac -c user.email=cine-mac@users.noreply.github.com -c commit.gpgsign=false commit -q --allow-empty -m "prueba de permiso [skip ci]"
-if git -C "$P" push -q -f "$URL" HEAD:refs/heads/prueba-mac; then git -C "$P" push -q "$URL" --delete prueba-mac; echo "listo"; else echo; echo "GitHub no dejó subir. Inicia sesión en la Terminal (con 'gh auth login') y vuelve a correr este comando."; exit 1; fi
-rm -rf "$P"
-di "3/5 Python y Blender (la primera vez baja unos 400 MB)"
+di "2/5 Python y Blender (la primera vez baja unos 400 MB)"
 export UV_INSTALL_DIR="$B/bin" UV_NO_MODIFY_PATH=1 UV_PYTHON_INSTALL_DIR="$B/python" UV_CACHE_DIR="$B/cache" UV_LINK_MODE=copy
 [ -x "$B/bin/uv" ] || curl -LsSf https://astral.sh/uv/install.sh | sh >/dev/null 2>&1
 [ -x "$B/venv/bin/python" ] || "$B/bin/uv" venv -q --python 3.13 --managed-python "$B/venv"
 "$B/bin/uv" pip install -q --python "$B/venv/bin/python" -r "$B/repo/blender/cine/requisitos.txt"; rm -rf "$B/cache"
 echo "listo"
+di "3/5 Permiso para subir las escenas"
+# Con tu sesión de GitHub de siempre: sube una rama de prueba y la borra
+"$B/venv/bin/python" "$B/repo/blender/cine/mac/cola.py" --permiso 2>&1 | tail -1 | tee "$B/permiso-salida.txt"
+grep -q "PERMISO ok" "$B/permiso-salida.txt" || { echo; echo "GitHub no dejó subir. Inicia sesión en la Terminal (con 'gh auth login') y vuelve a correr este comando."; exit 1; }
 di "4/5 Prueba de velocidad (la primera vez tarda varios minutos: prepara la tarjeta gráfica)"
 caffeinate -i "$B/venv/bin/python" "$B/repo/blender/cine/mac/cola.py" --prueba | grep -E "MEDIDA|dispositivo|falló|Error" | tee "$B/velocidad.txt" || { echo "La prueba falló. Mándale a Claude el archivo $B/registro.txt"; exit 1; }
 grep -q MEDIDA "$B/velocidad.txt" || { echo "La prueba no terminó. Mándale a Claude el archivo $B/registro.txt"; exit 1; }

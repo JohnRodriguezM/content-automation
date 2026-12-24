@@ -56,6 +56,13 @@ def corre(x, sal, ini, fin, foto=0, formato="png"):
         if not foto and len(seg) % 12 == 0 and seg and not conectado(): p.terminate(); p.wait(); raise InterruptedError("se desconectó de la corriente: sigo cuando vuelva")
     if p.wait(): raise RuntimeError("Blender falló:\n    " + "\n    ".join(cola))
     return seg, disp
+def subir(n, archivos):
+    """Cada toma va en su propia rama (toma/<nombre>), encima de main: así GitHub corre recibir-toma.yml, que la guarda y borra la rama."""
+    I = {**os.environ, "GIT_INDEX_FILE": os.path.join(BASE, "indice-envio")}; quien = ["-c", "user.name=cine-mac", "-c", "user.email=cine-mac@users.noreply.github.com", "-c", "commit.gpgsign=false"]
+    if os.path.exists(I["GIT_INDEX_FILE"]): os.remove(I["GIT_INDEX_FILE"])
+    git("read-tree", "origin/main", env=I)
+    for f in archivos: git("update-index", "--add", "--cacheinfo", f"100644,{git('hash-object', '-w', f)},_toma/{os.path.basename(f)}", env=I)
+    c = git(*quien, "commit-tree", git("write-tree", env=I), "-p", "origin/main", "-m", f"Toma {n}"); git("push", "-q", "-f", "origin", f"{c}:refs/heads/toma/{n}")
 def hacer(n, x):
     T, S = cuadros_de(x), os.path.join(BASE, "cuadros", f"{n}-{huella(x)}"); os.makedirs(S, exist_ok=True); t0 = time.time()
     for f in glob.glob(S + "/[0-9]*.png"):  # un cuadro a medio escribir se repite: todo PNG completo termina en IEND
@@ -74,9 +81,7 @@ def hacer(n, x):
     if esq: json.dump(esq, open(f"{E}/{n}.json", "w"))
     json.dump({k: x[k] for k in ("toma", "dur", "p") if k in x}, open(f"{E}/{n}.plan.json", "w"), ensure_ascii=False)
     json.dump(dict(huella=huella(x), cuadros=T, segundos_por_cuadro=round(sum(seg) / max(1, len(seg)), 1), dispositivo=disp), open(f"{E}/{n}.datos.json", "w"), ensure_ascii=False)
-    # cada toma va en su propia rama, sin historia: nada se pisa y el repositorio no crece
-    url = git("remote", "get-url", "origin"); quien = ["-c", "user.name=cine-mac", "-c", "user.email=cine-mac@users.noreply.github.com", "-c", "commit.gpgsign=false"]
-    git("init", "-q", "-b", "toma", donde=E); git("add", "-A", donde=E); git(*quien, "commit", "-qm", f"Toma {n}", donde=E); git("push", "-q", "-f", url, f"HEAD:refs/heads/toma/{n}", donde=E)
+    subir(n, sorted(glob.glob(E + "/*")))
     m = leer(os.path.join(BASE, "enviadas.json"), {}); m[n] = huella(x); json.dump(m, open(os.path.join(BASE, "enviadas.json"), "w"), indent=1)
     shutil.rmtree(E, ignore_errors=True); shutil.rmtree(S, ignore_errors=True); dice(f"✓ {n} enviada en {(time.time() - t0) / 60:.0f} min")
 def main():
@@ -85,6 +90,8 @@ def main():
     except OSError: 
         if "--prueba" in sys.argv: print("Ya está trabajando en otra escena: la medida de velocidad está en registro.txt")
         return
+    if "--permiso" in sys.argv:  # sube una rama de prueba con tu sesión de GitHub de siempre, y la borra
+        f = os.path.join(BASE, "permiso.txt"); open(f, "w").write("prueba\n"); subir("permiso", [f]); git("push", "-q", "origin", "--delete", "toma/permiso"); return print("PERMISO ok")
     if "--prueba" in sys.argv:
         S = os.path.join(BASE, "prueba"); shutil.rmtree(S, ignore_errors=True); corre(dict(toma="robot_retrato"), S, 0, 0, foto=40, formato="jpg"); t = time.time()
         seg, disp = corre(dict(toma="robot_retrato"), S, 60, 64); print(f"MEDIDA {sum(seg[1:]) / max(1, len(seg) - 1):.1f} segundos por cuadro ({disp or 'procesador'})"); return
