@@ -95,11 +95,12 @@ def main():
     if "--prueba" in sys.argv:
         S = os.path.join(BASE, "prueba"); shutil.rmtree(S, ignore_errors=True); corre(dict(toma="robot_retrato"), S, 0, 0, foto=40, formato="jpg"); t = time.time()
         seg, disp = corre(dict(toma="robot_retrato"), S, 60, 64); print(f"MEDIDA {sum(seg[1:]) / max(1, len(seg) - 1):.1f} segundos por cuadro ({disp or 'procesador'})"); return
-    fallas = {}
+    fallas = {}; yo = open(os.path.abspath(__file__), "rb").read()
     while True:
         if not conectado(): return dice("sin corriente: espero a que lo conectes")
         try: git("fetch", "-q", "--depth", "1", "origin", "main"); git("reset", "-q", "--hard", "origin/main")
         except (sp.CalledProcessError, sp.TimeoutExpired) as e: return dice("no pude traer el repositorio (¿sin internet?)", str(getattr(e, "stderr", "") or e)[-200:].strip())
+        if open(os.path.abspath(__file__), "rb").read() != yo: os.execv(sys.executable, [sys.executable, os.path.abspath(__file__), *sys.argv[1:]])  # llegó una versión nueva de este programa
         xs = [k for k in pendientes("--ya" in sys.argv) if fallas.get(k[0], 0) < 2]
         if not xs: return
         n, x = xs[0]
