@@ -94,7 +94,9 @@ if (require.main === module && process.argv[2] === "sustituir") {
       }
       const de = t.id, por = cambio[de] ?? [t.si_falta, ...(PARECIDAS[faltan[t.id].toma] ?? []), ...CUALQUIERA].find((id) => id && id !== previa && esta(id));
       if (!por) throw new Error(`no hay con qué reemplazar "${de}"`);
-      cambio[de] = por; t.id = por; delete t.haz; delete t.numeros; if (t.vivo && !PEGA[t.vivo.tipo]?.test(por)) delete t.vivo; console.log(`REEMPLAZO ${de} → ${por}`);
+      cambio[de] = por; t.id = por; delete t.haz; delete t.numeros; 
+      if (t.vivo?.tipo === "nota" && PEGA.lineas.test(por)) t.vivo = { tipo: "lineas", lineas: [...(t.vivo.texto ?? "").split("\n"), ...(t.vivo.detalle ? [t.vivo.detalle] : [])].slice(0, 4) } as TomaCine["vivo"]; // la hoja que iba impresa se escribe en la pantalla
+      if (t.vivo && !PEGA[t.vivo.tipo]?.test(por)) delete t.vivo; console.log(`REEMPLAZO ${de} → ${por}`);
     }
     previa = t.id; ids.add(t.id);
   }
