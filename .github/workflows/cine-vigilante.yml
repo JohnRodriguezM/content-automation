@@ -1,7 +1,8 @@
 name: Vigilante de cine
 
-# Revisa los videos de cine de hoy y mañana que todavía no están en Drive. Si faltan más de 9 horas para su franja, los vuelve a pedir (se arman
-# si ya llegaron sus escenas). Si faltan menos, los arma ya con lo que haya (forzar=1): ninguna franja se queda vacía porque el Mac estuvo apagado.
+# Revisa los videos de cine de hoy y mañana que todavía no están en Drive (<id>-john-cine.mp4). Si ya llegaron todas sus escenas, los arma. Si
+# faltan escenas y quedan menos de 9 horas para su franja: con versión de siempre en la carpeta, no hace nada (sale esa); sin ella, lo arma ya con
+# lo que haya (forzar=1). Ninguna franja se queda vacía porque el Mac estuvo apagado.
 # Lo lanza el Radar de la mañana; el cron es respaldo (GitHub se salta varias corridas).
 on:
   schedule:
@@ -32,9 +33,13 @@ jobs:
             hay=$(rclone lsf "drive:JOHN/$dia/" --files-only --include "*-john*.mp4" 2>/dev/null || true)
             while IFS=$'\t' read -r id franja; do
               f="guiones/$id.json"; [ -f "$f" ] && [ "$(jq -r '.plantilla // ""' "$f")" = "cine" ] || continue
-              grep -q "^$id-john" <<< "$hay" && continue
-              falta=$(( ($(TZ=America/Bogota date -d "$dia $franja" +%s) - ahora) / 60 )); echo "$id ($franja): falta el video, sale en $falta min"
-              if [ "$falta" -lt 20 ]; then continue; elif [ "$falta" -lt 540 ]; then ya="$ya $f"; else luego="$luego $f"; fi
+              grep -q "^$id-john-cine" <<< "$hay" && continue
+              viejo=0; ! grep -q "^$id-john" <<< "$hay" || viejo=1   # hay versión de siempre: si no alcanza, sale esa y no se fuerza nada
+              espera=$(jq --arg g "$f" '[.[] | select((.guiones // []) | index($g))] | length' blender/cine/cola.json)
+              falta=$(( ($(TZ=America/Bogota date -d "$dia $franja" +%s) - ahora) / 60 )); echo "$id ($franja): falta la versión de cine, sale en $falta min, le faltan $espera escenas, versión de siempre: $viejo"
+              if [ "$falta" -lt 20 ]; then continue
+              elif [ "$espera" = "0" ]; then luego="$luego $f"
+              elif [ "$viejo" = "0" ] && [ "$falta" -lt 540 ]; then ya="$ya $f"; fi
             done < <(jq -r --arg d "$dia" '.[] | select(.narrador=="john" and (.id|startswith($d)) and (.franja // "" | test("^[0-9]{2}:[0-9]{2}$")) and (.publicado != true)) | [.id,.franja] | @tsv' temas/historial.json)
           done
           corriendo=$(gh run list -R "$GITHUB_REPOSITORY" --workflow producir-cine.yml --status in_progress -L 5 --json databaseId -q length)
