@@ -4,105 +4,7 @@
   "p": {},
   "para": "2026-12-26T07:30",
   "guiones": [
-   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json",
    "guiones/2026-12-26-cuanta-agua-chatgpt.json"
-  ]
- },
- "valla-larga": {
-  "toma": "valla",
-  "dur": 4.5,
-  "p": {
-   "prende": 1.28
-  },
-  "para": "2026-12-26T07:30",
-  "guiones": [
-   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
-  ]
- },
- "bus-de-quien": {
-  "toma": "vehiculo",
-  "dur": 4.01,
-  "p": {
-   "tipo": "bus",
-   "letrero": "¿DE QUIÉN ES?",
-   "lejos": 17,
-   "llega": 1.9
-  },
-  "para": "2026-12-26T12:30",
-  "guiones": [
-   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
-  ]
- },
- "tren-de-quien": {
-  "toma": "vehiculo",
-  "dur": 2.45,
-  "p": {
-   "tipo": "tren",
-   "letrero": "¿DE QUIÉN ES?",
-   "llega": 1.5
-  },
-  "para": "2026-12-26T12:30",
-  "guiones": [
-   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
-  ]
- },
- "tablero-pasajes": {
-  "toma": "tablero",
-  "dur": 5.91,
-  "p": {
-   "lineas": [
-    "BOGOTÁ",
-    "$3.550"
-   ],
-   "lineas2": [
-    "MEDELLÍN",
-    "$3.820"
-   ],
-   "t2": 2.8,
-   "paso": 0.055,
-   "color": "amarillo"
-  },
-  "para": "2026-12-26T12:30",
-  "guiones": [
-   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
-  ]
- },
- "balanza-empate": {
-  "toma": "balanza",
-  "p": {
-   "gana": "empate"
-  },
-  "para": "2026-12-26T12:30",
-  "guiones": [
-   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
-  ]
- },
- "contrato-buses": {
-  "toma": "contrato",
-  "dur": 4.91,
-  "p": {
-   "titulo": "LICITACIÓN DE BUSES",
-   "sello": "ADJUDICADO",
-   "tc": 3.35,
-   "lineas": [
-    "Pone los buses: empresas privadas",
-    "Planea y controla: TransMilenio S. A."
-   ]
-  },
-  "para": "2026-12-26T12:30",
-  "guiones": [
-   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
-  ]
- },
- "tablon-metro": {
-  "toma": "tablon",
-  "dur": 3.91,
-  "p": {
-   "llega": 1.53
-  },
-  "para": "2026-12-26T12:30",
-  "guiones": [
-   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
   ]
  },
  "robot-bebe": {
@@ -236,6 +138,33 @@
   "para": "2026-12-26T19:30",
   "guiones": [
    "guiones/2026-12-26-olimpica-contra-ara.json"
+  ]
+ },
+ "bus-de-quien": {
+  "toma": "vehiculo",
+  "dur": 2.12,
+  "p": {
+   "tipo": "bus",
+   "letrero": "¿DE QUIÉN ES?",
+   "lejos": 17,
+   "llega": 1.9
+  },
+  "para": "2026-12-26T12:30",
+  "guiones": [
+   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
+  ]
+ },
+ "tren-de-quien": {
+  "toma": "vehiculo",
+  "dur": 2.75,
+  "p": {
+   "tipo": "tren",
+   "letrero": "¿DE QUIÉN ES?",
+   "llega": 1.5
+  },
+  "para": "2026-12-26T12:30",
+  "guiones": [
+   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
   ]
  }
 }
