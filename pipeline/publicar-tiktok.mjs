@@ -89,7 +89,7 @@ async function preparar(id) {
   // Copias de revisión (.liviana.mp4 de hoja-video.yml, .crudo.mp4) nunca se publican: solo el render final.
   // Si hay versión de cine y la de antes (respaldo), sale la de cine.
   const finales = rutas.filter((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4") && !/\.(liviana|crudo)\.mp4$/.test(x)), mp4 = finales.find((x) => x.endsWith("-cine.mp4")) ?? finales[0];
-  const mp4Yt = rutas.find((x) => x.endsWith("-yt.mp4"));
+  const mp4Yt = rutas.find((x) => x.endsWith("-yt.mp4") && (!mp4?.endsWith("-cine.mp4") || x.endsWith("-cine-yt.mp4"))); // con versión de cine, la de YouTube vieja no cuenta
   const txt = rutas.find((x) => x.endsWith(".descripcion.txt"));
   // Los de John se arman al publicar (textos.mjs: dicen cuál es el próximo video); el de Drive queda de respaldo.
   const fresco = D.narrador === "john" ? textosAlDia(id, log, mp4 ?? "") : null;
