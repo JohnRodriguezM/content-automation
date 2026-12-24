@@ -1,0 +1,451 @@
+{
+ "id": "2026-12-26-de-donde-saca-chatgpt",
+ "pilar": "tecnologia",
+ "narrador": "john",
+ "plantilla": "cine",
+ "cine": {
+  "musica": "cine"
+ },
+ "portada": {
+  "texto": "¿De dónde saca [[ChatGPT]]\nlo que te dice?",
+  "serie": "IA por dentro"
+ },
+ "tema": "Qué pasa entre que le preguntas algo a una IA y te contesta: el viaje de la pregunta (cable submarino, centro de datos, chip, red neuronal) y cómo arma la respuesta calculando la palabra que sigue",
+ "pregunta_principal": "¿De dónde saca ChatGPT lo que contesta?",
+ "respuesta": [
+  "palabra sigue"
+ ],
+ "escenas": [
+  {
+   "bloque": "gancho",
+   "narracion": "[curious] ChatGPT no tiene tu respuesta guardada en ningún lado. ¿Entonces de dónde la saca?",
+   "imagenes": [],
+   "destacar": [
+    "guardada",
+    "saca"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "robot-retrato",
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.42,
+        "en": 0
+       },
+       {
+        "n": "cine-servo",
+        "v": 0.3,
+        "en": 0.42
+       }
+      ],
+      "zoom": 1.14,
+      "foco": [
+       0.5,
+       0
+      ]
+     },
+     {
+      "id": "celular-chat",
+      "al": "entonces",
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "¿Qué hago de almuerzo hoy?"
+      },
+      "sonidos": [
+       {
+        "n": "cine-encendido",
+        "v": 0.16,
+        "en": 0.1
+       },
+       {
+        "n": "ping",
+        "v": 0.8,
+        "en": 1.5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "Sigue el rastro de tu pregunta: sale del celular y cruza el mar por un cable en el fondo.",
+   "imagenes": [],
+   "destacar": [
+    "celular",
+    "mar",
+    "cable"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "celular-chat",
+      "zoom": 1.42,
+      "foco": [
+       0.4,
+       0.6
+      ]
+     },
+     {
+      "id": "fondo-del-mar",
+      "al": "y",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-espacio",
+        "v": 0.2,
+        "en": 0
+       },
+       {
+        "n": "cine-datos",
+        "v": 0.18,
+        "en": 0
+       }
+      ]
+     }
+    ],
+    "fuente": "99 % del internet internacional va por cables así (UIT)"
+   }
+  },
+  {
+   "bloque": "decision",
+   "narracion": "Llega a un edificio con miles de computadores prendidos día y noche.",
+   "imagenes": [],
+   "destacar": [
+    "computadores"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "datacenter-pulso",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-servidores",
+        "v": 0.16,
+        "en": 0
+       },
+       {
+        "n": "cine-datos",
+        "v": 0.14,
+        "en": 0.3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "decision",
+   "narracion": "Y entra a un chip que cabe en tu mano, con 208.000 millones de interruptores.",
+   "imagenes": [],
+   "destacar": [
+    "chip"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "chip-oro",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.16,
+        "en": 0
+       },
+       {
+        "n": "impacto",
+        "v": 0.85,
+        "en": 1.95
+       }
+      ]
+     }
+    ],
+    "dato": {
+     "valor": "208.000 millones",
+     "etiqueta": "de interruptores en un solo chip",
+     "al": "208.000"
+    },
+    "fuente": "NVIDIA, chip Blackwell"
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "[pause] Pero ahí adentro no hay un libro. Ni una página. Ni una respuesta. Solo números.",
+   "imagenes": [],
+   "destacar": [
+    "números"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "red-dentro",
+      "entra": "negro",
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.5,
+        "en": 0
+       },
+       {
+        "n": "cine-espacio",
+        "v": 0.16,
+        "en": 0.2
+       },
+       {
+        "n": "cine-encendido",
+        "v": 0.3,
+        "en": 5.0
+       }
+      ],
+      "numeros": "solo"
+     }
+    ],
+    "tacha": [
+     {
+      "texto": "libros",
+      "al": "libro"
+     },
+     {
+      "texto": "páginas",
+      "al": "página"
+     },
+     {
+      "texto": "respuestas",
+      "al": "respuesta"
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "Y con esos números hace una sola cosa: calcular qué palabra sigue. Y la que sigue. Y la que sigue.",
+   "imagenes": [],
+   "destacar": [
+    "palabra",
+    "sigue"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "muro-palabras",
+      "vivo": {
+       "tipo": "palabras",
+       "inicio": "Hoy te queda fácil un",
+       "pasos": [
+        {
+         "al": "palabra",
+         "op": [
+          [
+           "arroz",
+           61
+          ],
+          [
+           "pollo",
+           22
+          ],
+          [
+           "sancocho",
+           9
+          ]
+         ]
+        },
+        {
+         "al": "sigue#2",
+         "op": [
+          [
+           "con",
+           74
+          ],
+          [
+           "chino",
+           15
+          ],
+          [
+           "blanco",
+           6
+          ]
+         ]
+        },
+        {
+         "al": "sigue#3",
+         "op": [
+          [
+           "pollo",
+           58
+          ],
+          [
+           "huevo",
+           27
+          ],
+          [
+           "atún",
+           8
+          ]
+         ]
+        }
+       ],
+       "nota": "ejemplo ilustrativo"
+      },
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.1,
+        "en": 0
+       },
+       {
+        "n": "tic",
+        "v": 0.35,
+        "en": 3.43
+       },
+       {
+        "n": "tic",
+        "v": 0.35,
+        "en": 4.79
+       },
+       {
+        "n": "tic",
+        "v": 0.45,
+        "en": 5.79
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "la",
+      "zoom": 1.2,
+      "foco": [
+       0.44,
+       0.36
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "[thoughtful] Por eso, cuando no sabe, a veces no se calla: te inventa algo que suena perfecto.",
+   "imagenes": [],
+   "destacar": [
+    "inventa",
+    "perfecto"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "retrato-duda",
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.3,
+        "en": 0.1
+       },
+       {
+        "n": "cine-servo",
+        "v": 0.28,
+        "en": 0.95
+       }
+      ]
+     },
+     {
+      "id": "celular-chat",
+      "al": "inventa",
+      "desde": 1.7,
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "¿Quién inventó el celular?",
+       "respuesta": "Simón Bolívar, en 1819."
+      },
+      "sonidos": [
+       {
+        "n": "ping",
+        "v": 0.8,
+        "en": 0.45
+       },
+       {
+        "n": "impacto",
+        "v": 0.85,
+        "en": 1.49
+       },
+       {
+        "n": "cine-sello",
+        "v": 0.5,
+        "en": 1.49
+       }
+      ],
+      "sello": {
+       "texto": "INVENTADO",
+       "al": "perfecto",
+       "tras": 0.34
+      }
+     }
+    ],
+    "fuente": "OpenAI, «Why language models hallucinate»"
+   }
+  },
+  {
+   "bloque": "cierre",
+   "narracion": "¿Qué es lo más raro que te ha inventado?",
+   "imagenes": [],
+   "destacar": [
+    "raro"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "robot-retrato",
+      "desde": 2.3,
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.25,
+        "en": 0.3
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "¿De dónde saca ChatGPT lo que te contesta? Tu pregunta sale del celular, viaja por fibra óptica (según la UIT, los cables submarinos llevan cerca del 99 % del tráfico internacional de internet) y llega a centros de datos llenos de chips como el Blackwell de NVIDIA, de 208.000 millones de transistores. Adentro no hay un archivo con respuestas: el modelo son miles de millones de números con los que calcula, una por una, la palabra que más probablemente sigue. Los chats de hoy también pueden buscar en internet, pero la respuesta se escribe igual: palabra por palabra. Y como en su entrenamiento adivinar daba más puntos que decir «no sé», a veces inventa con toda seguridad (OpenAI, 2025). Las imágenes son una recreación en 3D y el ejemplo del celular es inventado a propósito.\n\nFuentes: UIT (2026), NVIDIA, IBM Think, CSET de Georgetown, OpenAI (5 sep. 2025).",
+ "hashtags": [
+  "#InteligenciaArtificial",
+  "#ChatGPT",
+  "#IA",
+  "#Tecnologia",
+  "#ComoFunciona"
+ ],
+ "fuentes": [
+  {
+   "afirmacion": "Los cables submarinos llevan cerca del 99 % del tráfico internacional de internet (UIT)",
+   "url": "https://www.itu.int/en/mediacentre/backgrounders/pages/submarine-cable-resilience.aspx"
+  },
+  {
+   "afirmacion": "Las GPU Blackwell tienen 208.000 millones de transistores (NVIDIA)",
+   "url": "https://nvidia.com/blackwell"
+  },
+  {
+   "afirmacion": "GPT-3 es un conjunto de 175.000 millones de números (parámetros), unos 350 GB (IBM Think)",
+   "url": "https://www.ibm.com/think/news/what-does-ai-look-like"
+  },
+  {
+   "afirmacion": "Un modelo de lenguaje recibe un texto y predice qué palabra sigue, y repite el proceso (CSET, Georgetown)",
+   "url": "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/"
+  },
+  {
+   "afirmacion": "Los modelos inventan con seguridad porque el entrenamiento y las evaluaciones premian adivinar por encima de reconocer que no saben (OpenAI, 5-sep-2025)",
+   "url": "https://openai.com/index/why-language-models-hallucinate/"
+  }
+ ],
+ "copy": {
+  "gancho": "ChatGPT no tiene tu respuesta guardada en ningún lado.",
+  "cuerpo": "Tu pregunta sale del celular, cruza el mar por un cable y llega a un chip con 208.000 millones de interruptores. Ahí adentro no hay libros ni páginas: solo números. Así arma lo que te contesta, y por eso a veces inventa.",
+  "envio": "a quien le cree todo a ChatGPT",
+  "pregunta": "¿Tú le crees de una o revisas antes?",
+  "busqueda": "¿Cómo funciona ChatGPT?"
+ },
+ "fijado": "¿Qué es lo más raro que te ha inventado? La del celular y Bolívar es un ejemplo mío 😅👇",
+ "experimento": "IA-cine"
+}

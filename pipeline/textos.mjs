@@ -10,7 +10,9 @@ import { existsSync } from "node:fs";
 
 const TSX = "tsx@4.19.2"; // la de package.json
 const hechos = new Map();
-export function textosAlDia(id, log = console.log) {
+// Si el Mac no alcanzó y sale la versión de respaldo (sin escenas en 3D), el texto no puede decir que las hay. `archivo` = el mp4 que se publica
+const NOTA_CINE = / ?Escenas recreadas en 3D; las fotos son reales\./g;
+export function textosAlDia(id, log = console.log, archivo = "") {
   if (!id || !existsSync(`guiones/${id}.json`)) return null;
   if (!hechos.has(id)) {
     let t = null;
@@ -23,5 +25,7 @@ export function textosAlDia(id, log = console.log) {
     }
     hechos.set(id, t);
   }
-  return hechos.get(id);
+  const t = hechos.get(id);
+  if (!t || !archivo || /-cine\.mp4$/.test(archivo)) return t;
+  return Object.fromEntries(Object.entries(t).map(([k, v]) => [k, typeof v === "string" ? v.replace(NOTA_CINE, "") : v]));
 }

@@ -3,6 +3,7 @@
  *   npx tsx scripts/cine-prueba.ts muestras/<id>.json cuadros 0,2.5,7 <carpeta>       → JPG de esos segundos
  *   npx tsx scripts/cine-prueba.ts muestras/<id>.json video <salida.mp4> [escala=0.4]  → video chiquito con sonido
  *   npx tsx scripts/cine-prueba.ts muestras/<id>.json audio <salida.wav>               → solo la mezcla de sonido (rápido)
+ * CARA="3.3|texto de apertura|2.4|texto de cierre" prueba la pantalla partida con public/caras/prueba.mp4 (un clip cualquiera).
  * Usa out/muestras/<id>.timing.json, public/audio/<id>-john-x112.mp3, public/cine/*.mp4 y las fotos de public/img/<id>/<escena>-<n>.jpg.
  */
 import { existsSync, mkdirSync, readFileSync } from "node:fs";
@@ -16,7 +17,8 @@ const [archivo, modo, a, b] = process.argv.slice(2);
   const guion = guionSchema.parse(JSON.parse(readFileSync(archivo, "utf8")));
   guion.escenas.forEach((e, i) => e.imagenes.forEach((m, k) => { const f = `img/${guion.id}/${i + 1}-${k + 1}.jpg`; if (!m.archivo && existsSync(path.join(RAIZ, "public", f))) { m.archivo = f; m.credito ??= "Foto: autor · CC BY-SA 3.0 · Wikimedia Commons"; } }));
   const timing = JSON.parse(readFileSync(path.join(RAIZ, `out/muestras/${guion.id}.timing.json`), "utf8"));
-  const inputProps = { guion, timing, audio: `audio/${guion.id}-john-x112.mp3`, musica: `sonidos/musica-${guion.cine?.musica ?? "cine"}.mp3`, efectos: true, perfil: null, usuario: null, apertura: null, cierre: null };
+  const inputProps = { guion, timing, audio: `audio/${guion.id}-john-x112.mp3`, musica: `sonidos/musica-${guion.cine?.musica ?? "cine"}.mp3`, efectos: true, perfil: null, usuario: null, apertura: null, cierre: null } as Record<string, unknown>;
+  if (process.env.CARA) { const [da, ta, dc, tc] = process.env.CARA.split("|"); inputProps.apertura = { src: "caras/prueba.mp4", duracion: Number(da), texto: ta }; if (dc) inputProps.cierre = { src: "caras/prueba.mp4", duracion: Number(dc), texto: tc }; }
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: path.join(RAIZ, "public") });
   const browserExecutable = process.env.REMOTION_BROWSER || null, chromeMode = "headless-shell" as const;
   const puppeteerInstance = await openBrowser("chrome", { browserExecutable, chromeMode });

@@ -28,7 +28,7 @@ const ORO = "#FFC247", ROJO = "#FF5B47";
 const GRANDE = "Anton, Oswald, sans-serif", TEXTO = "Inter, sans-serif", MONO = "'IBM Plex Mono', monospace";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 /** Música: desde qué segundo suena (se salta la entrada, que casi no se oye) y con qué ganancia queda unos 13 dB por debajo de la voz. */
-const MUSICA: Record<string, [number, number]> = { "sonidos/musica-cine.mp3": [3, 0.17], "sonidos/musica-tension.mp3": [9, 0.36], "sonidos/musica-juego.mp3": [0, 0.20], "sonidos/musica-energia.mp3": [0, 0.15], "sonidos/musica-lujo.mp3": [0, 0.20] };
+const MUSICA: Record<string, [number, number]> = { "sonidos/musica-cine.mp3": [3, 0.17], "sonidos/musica-tension.mp3": [9, 0.36], "sonidos/musica-juego.mp3": [0, 0.20], "sonidos/musica-energia.mp3": [0, 0.15], "sonidos/musica-lujo.mp3": [0, 0.13] };
 const lim = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const sale = (p: number) => Easing.out(Easing.cubic)(lim(p));
 const suave = (p: number) => Easing.inOut(Easing.cubic)(lim(p));
@@ -342,7 +342,14 @@ const Grano: React.FC = () => {
   const f = useCurrentFrame();
   return <AbsoluteFill style={{ backgroundImage: `url(${staticFile("cine-grano.png")})`, backgroundPosition: `${Math.floor(random(`x${f}`) * 512)}px ${Math.floor(random(`y${f}`) * 512)}px`, mixBlendMode: "overlay", opacity: 0.20 }} />;
 };
-const Son: React.FC<{ n: string; v?: number; en: number }> = ({ n, v = 0.35, en }) => <Sequence from={Math.max(0, Math.round(en))} layout="none"><Audio src={staticFile(`sonidos/${n}.mp3`)} volume={v} /></Sequence>;
+// Los ambientes largos (tren, bus, lluvia…) bajan a la mitad mientras John habla; los golpes cortos suenan completos.
+const AMBIENTE = /^cine-(tren|bus|lluvia|espacio|oficina|servidores|costura|servir|carrito|datos|mezcla|alarma|persianas?)$/;
+const bajoVoz = (palabras: Palabra[], fps: number) => (f: number) => {
+  const t = f / fps; let d = 1;
+  for (const p of palabras) { if (t >= p.inicio && t <= p.fin) { d = 0; break; } d = Math.min(d, t < p.inicio ? p.inicio - t : t - p.fin); }
+  return interpolate(d, [0.08, 0.35], [0.5, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+};
+const Son: React.FC<{ n: string; v?: number; en: number; baja: (f: number) => number }> = ({ n, v = 0.35, en, baja }) => { const de = Math.max(0, Math.round(en)); return <Sequence from={de} layout="none"><Audio src={staticFile(`sonidos/${n}.mp3`)} volume={AMBIENTE.test(n) ? (f) => v * baja(de + f) : v} /></Sequence>; };
 
 /** John habla abajo y arriba va una escena del video con el título (el Día, E9). Al cerrar: a quién hay que etiquetar. */
 const PARTE = 960;
@@ -358,7 +365,7 @@ const Partida: React.FC<{ src: string; texto: string; dur: number; toma: string;
       <div style={{ position: "absolute", left: 0, top: PARTE, width: W, height: H - PARTE, overflow: "hidden", borderTop: `6px solid ${ORO}` }}>
         <OffthreadVideo src={staticFile(src)} style={{ position: "absolute", left: 0, top: -640, width: W, height: H }} />
       </div>
-      <div style={{ position: "absolute", left: 60, right: 60, top: PARTE - 150, height: 130, display: "flex", alignItems: "flex-end", justifyContent: "center", textAlign: "center", opacity: o, fontFamily: TEXTO, fontWeight: 800, fontSize: texto.length > 60 ? 46 : 56, lineHeight: 1.12, letterSpacing: -1.4, color: "#fff", textShadow: SOMBRA }}>{texto}</div>
+      <div style={{ position: "absolute", left: 60, right: 60, top: PARTE - 150, height: 130, display: "flex", alignItems: "flex-end", justifyContent: "center", textAlign: "center", opacity: o, fontFamily: TEXTO, fontWeight: 800, fontSize: texto.length > 60 ? 46 : 56, lineHeight: 1.12, letterSpacing: -1.4, color: "#fff", textShadow: SOMBRA, textWrap: "balance" } as React.CSSProperties}>{texto}</div>
     </AbsoluteFill>
   );
 };
@@ -368,7 +375,7 @@ export const CineVideo: React.FC<VideoProps> = (x) => {
   const d = useDatos(a || c ? ids : []);
   if (!a && !c) return <CuerpoCine {...x} />;
   if (!d) return <AbsoluteFill style={{ background: "#000" }} />;
-  const otra = ids.find((id) => id !== ids[0]) ?? ids[0], fin = ids[ids.length - 1];
+  const otra = ids.find((id) => id !== ids[0]) ?? ids[0], fin = ids[0]; // al cerrar vuelve la escena del gancho: la última suele traer el nombre en letras y chocaba con el título
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       {a ? <Sequence durationInFrames={nA}><Partida src={a.src} texto={a.texto} dur={nA} toma={otra} desde={0} largo={d.dur[otra] ?? 3}>{g.portada?.texto ? <Titulo texto={g.portada.texto} hasta={nA + 20} dia={g.dia?.n} arriba={150} /> : null}</Partida></Sequence> : null}
@@ -382,6 +389,7 @@ const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, 
   const segs = React.useMemo(() => segmentos(g, timing, fps, total), [g, timing, fps, total]);
   const d = useDatos(segs.map((s) => s.toma.id));
   const destacar = React.useMemo(() => new Set(g.escenas.flatMap((e) => e.destacar.map(llave))), [g]);
+  const baja = React.useMemo(() => bajoVoz(timing.palabras, fps), [timing, fps]);
   const volumen = React.useMemo(() => volumenMusica(timing.palabras, fps, total, MUSICA[musica ?? ""]?.[1] ?? 0.2), [timing, fps, total, musica]);
   const titulo = g.portada?.texto, corte = segs.find((s) => s.from >= 1.9 * fps)?.from ?? Math.round(2.4 * fps); // si el primer corte es muy rápido, el título aguanta hasta el siguiente para que se alcance a leer
   if (!d) return <AbsoluteFill style={{ background: "#000" }} />;
@@ -413,8 +421,8 @@ const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, 
       {musica ? <Audio loop src={staticFile(musica)} startFrom={Math.round((MUSICA[musica]?.[0] ?? 0) * fps)} volume={volumen} /> : null}
       {efectos ? segs.map((s, i) => (
         <React.Fragment key={i}>
-          {s.toma.entra === "empuje" ? <Son n="whoosh" v={0.22} en={s.from - 7} /> : null}
-          {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)}
+          {s.toma.entra === "empuje" ? <Son n="whoosh" v={0.22} baja={baja} en={s.from - 7} /> : null}
+          {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} baja={baja} en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)}
         </React.Fragment>
       )) : null}
     </AbsoluteFill>

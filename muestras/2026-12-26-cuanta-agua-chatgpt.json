@@ -99,6 +99,15 @@
         "en": 0.55
        }
       ]
+     },
+     {
+      "id": "gota-ajonjoli",
+      "al": "semilla",
+      "zoom": 1.3,
+      "foco": [
+       0.36,
+       0.52
+      ]
      }
     ],
     "dato": {
@@ -274,12 +283,24 @@
       ]
      },
      {
-      "id": "agentes",
+      "id": "monitor-verde",
       "al": "programar",
-      "zoom": 1.35,
-      "foco": [
-       0.5,
-       0.55
+      "vivo": {
+       "tipo": "lineas",
+       "lineas": [
+        "> programar",
+        "> investigar",
+        "> revisar miles",
+        "  de datos"
+       ]
+      },
+      "si_falta": "muro-palabras",
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.25,
+        "en": 0
+       }
       ]
      }
     ]
@@ -321,12 +342,12 @@
     "tomas": [
      {
       "id": "cuchara-agua",
-      "desde": 5.4,
+      "desde": 4.1,
       "sonidos": [
        {
         "n": "cine-servir",
         "v": 0.45,
-        "en": 0.6
+        "en": 1.8
        }
       ]
      }
@@ -350,12 +371,12 @@
     "tomas": [
      {
       "id": "tablero-botella",
-      "desde": 1.0,
+      "desde": 1.45,
       "sonidos": [
        {
         "n": "cine-paletas",
         "v": 0.7,
-        "en": "@42-0.45"
+        "en": "@Alcanza-0.15"
        },
        {
         "n": "impacto",
@@ -436,7 +457,14 @@
   "#CentrosDeDatos",
   "#IA"
  ],
- "fijado": "¿Sabías que la IA gasta agua? ¿Para qué la usas tú: para preguntar o para que trabaje por ti? 👇",
+ "copy": {
+  "gancho": "Cada vez que le escribes a ChatGPT, en algún centro de datos se gasta agua. ¿Cuánta?",
+  "cuerpo": "OpenAI dio el número este mes y es casi nada: 0,002 mililitros por pregunta típica. El promedio gasta casi 500 veces más. Te explico por qué las dos cuentas son ciertas y qué pasa cuando le sumas la luz.",
+  "envio": "a quien usa ChatGPT todo el día",
+  "pregunta": "¿Tú la usas para preguntar o para que trabaje por ti?",
+  "busqueda": "¿Cuánta agua gasta ChatGPT?"
+ },
+ "fijado": "¿Para qué la usas más: para preguntar o para que trabaje por ti? 👇",
  "fuentes": [
   {
    "afirmacion": "Julio de 2026: agua directa por consulta 0,002 ml (mediana), 0,97 ml (promedio) y 1,0 ml (percentil 90); agua indirecta por la electricidad en EE. UU. 0,91 ml (mediana) y 11 ml (promedio); 250.000 consultas medianas por botella de 500 ml; una semilla de ajonjolí; unas pocas tareas largas suben el promedio; enfriamiento por evaporación",

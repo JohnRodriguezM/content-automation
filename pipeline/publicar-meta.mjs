@@ -255,7 +255,7 @@ async function preparar(item) {
     const finales = rutas.filter((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4") && !/\.(liviana|crudo)\.mp4$/.test(x)), n = finales.find((x) => x.endsWith("-cine.mp4")) ?? finales[0];
     const d = rutas.find((x) => x.endsWith(".descripcion.txt") && path.dirname(x) === path.dirname(n || ""));
     // Los de John se arman al publicar (textos.mjs: dicen cuál es el próximo video); el de Drive queda de respaldo.
-    const fresco = D.narrador === "john" ? textosAlDia(ref, log) : null;
+    const fresco = D.narrador === "john" ? textosAlDia(ref, log, n ?? "") : null;
     if (!n || (!d && !fresco)) throw new Error(`no está en Drive (${ref}-${D.narrador}*)`);
     dir = path.dirname(n);
     mp4 = await bajar(dir, path.basename(n));

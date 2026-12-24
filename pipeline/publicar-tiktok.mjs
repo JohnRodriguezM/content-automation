@@ -92,7 +92,7 @@ async function preparar(id) {
   const mp4Yt = rutas.find((x) => x.endsWith("-yt.mp4"));
   const txt = rutas.find((x) => x.endsWith(".descripcion.txt"));
   // Los de John se arman al publicar (textos.mjs: dicen cuál es el próximo video); el de Drive queda de respaldo.
-  const fresco = D.narrador === "john" ? textosAlDia(id, log) : null;
+  const fresco = D.narrador === "john" ? textosAlDia(id, log, mp4 ?? "") : null;
   if (!mp4 || (!txt && !fresco)) throw new Error(`no está en Drive (${id}-${D.narrador}*.mp4 y .descripcion.txt)`);
   let texto = fresco?.tiktok;
   if (!texto) {
