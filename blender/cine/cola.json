@@ -7,27 +7,6 @@
    "guiones/2026-12-26-cuanta-agua-chatgpt.json"
   ]
  },
- "tablero-botella": {
-  "toma": "tablero",
-  "dur": 7.07,
-  "p": {
-   "lineas": [
-    "250.000",
-    "PREGUNTAS"
-   ],
-   "lineas2": [
-    "42",
-    "PREGUNTAS"
-   ],
-   "t2": 4.8,
-   "paso": 0.055,
-   "color": "amarillo"
-  },
-  "para": "2026-12-26T21:00",
-  "guiones": [
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
-  ]
- },
  "cuchara-agua": {
   "toma": "cuchara",
   "dur": 9.6,
