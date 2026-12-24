@@ -278,7 +278,10 @@ async function main() {
           else if (escenaResp < g.escenas.length - 3) avisos.push(`la respuesta sale en la escena ${escenaResp + 1} de ${g.escenas.length}: los que pegaron la decían en la 7 de 8`);
         }
       }
-      if (conAcentosCine(g)) revisarCine(g, errores, avisos, true);
+      if (conAcentosCine(g)) {
+        revisarCine(g, errores, avisos, true);
+        errores.push("trae `cine`, y John lo quiere solo en los videos de IA completos (plantilla \"cine\"): los de marcas van sin nada de cine (Límite 14, 24-dic). Quita el campo `cine`");
+      }
       if (cine) revisarCine(g, errores, avisos);
       else if (!gancho?.titulo) errores.push("el gancho necesita `titulo`: sale arriba en el arranque (2-5 palabras, idealmente con el número)");
       else if (gancho.titulo.length > 40) avisos.push(`título del gancho largo (${gancho.titulo.length} caracteres): mejor 2-5 palabras`);

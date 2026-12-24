@@ -1076,7 +1076,8 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         const fotos = todas.filter((x) => x.f), datos = todas.filter((x) => !x.f);
         const etiqueta = rev.length === 1 ? "La respuesta" : rev[0] === r ? "Primero" : "Y el otro";
         if (conCine(i, a, b, datos, fotos, r, etiqueta)) return;
-        if (f0 - a > Math.round(0.4 * fps)) repartir(i, a, f0, fotos.slice(0, 1).length ? fotos.slice(0, 1) : todas.slice(0, 1));
+        const primero = g.escenas[i].cine?.al ? datos.splice(0, 1) : []; // punto medio con `al`, sin las escenas de cine: antes del nombre va el primer dato, no la foto que lo delata
+        if (f0 - a > Math.round(0.4 * fps)) repartir(i, a, f0, primero.length ? primero : fotos.slice(0, 1).length ? fotos.slice(0, 1) : todas.slice(0, 1));
         const quedan = [...fotos.slice(1), ...datos];
         const sigue = f0 + largo < b - Math.round(0.6 * fps) && quedan.length > 0;
         out.push({ from: f0, dur: (sigue ? f0 + largo : b) - f0, esc: i, entra: "corte", el: (d) => <Respuesta texto={r.texto} etiqueta={etiqueta} seed={`${g.id}r${i}`} img={fotos[0]?.img ?? fotoPortada(g)} dur={d} efectos={efectos} />, credito: fotos[0]?.img?.credito });

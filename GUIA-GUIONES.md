@@ -66,7 +66,7 @@ John (21-dic): "quiero que nuestras animaciones, videos, respuestas a comentario
 
 **Qué hace el render solo:** el cuadro 0 es la portada (foto de `portada.foto`, `portada.texto` gigante, `portada.dato` en rojo; en las rivalidades, las dos marcas partidas con VS) → ráfaga con un corte cada ~0,75 s usando las fotos del gancho y un adelanto de las pistas → "PISTA 1, 2, 3…" con barra de avance → la `respuesta` cae con golpe, confeti y rayos en la palabra exacta → cierre con la pregunta y el botón de seguir, sin tarjeta final. El carrusel usa las mismas pistas.
 
-**Desde el 26-dic, punto medio (John):** a la escena del gancho y a la de la respuesta se les agrega `cine` (escenas 3D realistas). Cómo: sección "Punto medio" de GUIA-CINE.md. Todo lo demás sigue como dice aquí.
+**Sin escenas de cine (John, 24-dic: marcas "sin nada de cine"):** nada de 3D realista ni del campo `cine` en estos guiones; eso es solo para los de IA (Límite 14).
 
 **Qué cambia al escribir:**
 1. **Las fotos se escogen viéndolas.** Antes de escribir las búsquedas, lanza el buscador visual y mira las hojas:
