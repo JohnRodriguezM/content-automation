@@ -37,12 +37,13 @@ const suave = (p: number) => Easing.inOut(Easing.cubic)(lim(p));
 
 type Punto = [number, number];
 type Cuadro = { e?: Punto[]; e2?: Punto[]; p?: [number, number, number][] };
-type Datos = { dur: Record<string, number>; pts: Record<string, Record<string, Cuadro>> };
+export type Datos = { dur: Record<string, number>; pts: Record<string, Record<string, Cuadro>> };
 
-const useDatos = (ids: string[]) => {
-  const [d, pon] = React.useState<Datos | null>(null);
-  const [h] = React.useState(() => delayRender("tomas de cine"));
+export const useDatos = (ids: string[]) => {
+  const [d, pon] = React.useState<Datos | null>(ids.length ? null : { dur: {}, pts: {} });
+  const [h] = React.useState(() => (ids.length ? delayRender("tomas de cine") : null));
   React.useEffect(() => {
+    if (h === null) return; // un video sin escenas de cine no espera nada
     const trae = async (f: string) => { try { const r = await fetch(staticFile(f)); return r.ok ? await r.json() : null; } catch { return null; } };
     (async () => {
       const dur = (await trae("cine/indice.json")) ?? {};
@@ -174,6 +175,8 @@ const Precio: React.FC<{ v: Extract<Vivo, { tipo: "precio" }> }> = ({ v }) => (
 
 /** La foto que pide la toma: de su escena, o de otra (`esc`). */
 const fotoDe = (g: Guion, esc: number, v?: Vivo) => (v?.tipo === "foto" ? g.escenas[v.esc ? v.esc - 1 : esc]?.imagenes[v.n - 1] : undefined);
+/** Crédito de las fotos pegadas en una toma. */
+export const creditoVivo = (g: Guion, esc: number, t: Seg["toma"]) => [...new Set([t.vivo, t.vivo2].flatMap((v) => fotoDe(g, esc, v)?.credito ?? []))].join(" · ") || undefined;
 /** Foto real impresa (la valla, la foto que cae en la mesa, el tablón): `x`, `y` y `zoom` encuadran para que se lea el logo. */
 const Foto: React.FC<{ v: Extract<Vivo, { tipo: "foto" }>; src: string }> = ({ v, src }) => <Img src={staticFile(src)} style={{ width: 1200, height: 900, objectFit: "cover", objectPosition: `${v.x * 100}% ${v.y * 100}%`, transform: `scale(${v.zoom})`, transformOrigin: `${v.x * 100}% ${v.y * 100}%`, filter: "brightness(1.10) contrast(1.05) saturate(1.10)" }} />;
 /** Hoja con un nombre o una cifra impresos: para lo que no tiene foto (una persona, una familia, un año). Nunca imita el logo de nadie. */
@@ -218,7 +221,7 @@ const ritmo = (segs: Seg[], k: number, largo: number, fps: number): { off: numbe
   const vel = Math.min(segs[a].toma.vel ?? 1, Math.max(0.4, (largo - off - 0.06) / falta)); // si la toma quedó corta para la frase, va un poco más lenta
   return { off: off + antes * vel, vel, antes };
 };
-const Plano: React.FC<{ s: Seg; k: number; segs: Seg[]; sig?: Seg; d: Datos; g: Guion; timing: Timing }> = ({ s, k, segs, sig, d, g, timing }) => {
+export const Plano: React.FC<{ s: Seg; k: number; segs: Seg[]; sig?: Seg; d: Datos; g: Guion; timing: Timing }> = ({ s, k, segs, sig, d, g, timing }) => {
   const f = useCurrentFrame() - (s.toma.entra === "fundido" ? FUN : 0);
   const { fps } = useVideoConfig();
   const { toma } = s, pre = toma.entra === "fundido" ? FUN : 0, falta = s.dur / fps, { off, vel, antes } = ritmo(segs, k, d.dur[toma.id] ?? 99, fps);
@@ -338,18 +341,18 @@ const Subtitulos: React.FC<{ palabras: Palabra[]; destacar: Set<string>; negros:
 
 /* ───────────────────────────── Montaje ───────────────────────────── */
 
-const Grano: React.FC = () => {
+export const Grano: React.FC = () => {
   const f = useCurrentFrame();
   return <AbsoluteFill style={{ backgroundImage: `url(${staticFile("cine-grano.png")})`, backgroundPosition: `${Math.floor(random(`x${f}`) * 512)}px ${Math.floor(random(`y${f}`) * 512)}px`, mixBlendMode: "overlay", opacity: 0.20 }} />;
 };
 // Los ambientes largos (tren, bus, lluvia…) bajan a la mitad mientras John habla; los golpes cortos suenan completos.
 const AMBIENTE = /^cine-(tren|bus|lluvia|espacio|oficina|servidores|costura|servir|carrito|datos|mezcla|alarma|persianas?)$/;
-const bajoVoz = (palabras: Palabra[], fps: number) => (f: number) => {
+export const bajoVoz = (palabras: Palabra[], fps: number) => (f: number) => {
   const t = f / fps; let d = 1;
   for (const p of palabras) { if (t >= p.inicio && t <= p.fin) { d = 0; break; } d = Math.min(d, t < p.inicio ? p.inicio - t : t - p.fin); }
   return interpolate(d, [0.08, 0.35], [0.5, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 };
-const Son: React.FC<{ n: string; v?: number; en: number; baja: (f: number) => number }> = ({ n, v = 0.35, en, baja }) => { const de = Math.max(0, Math.round(en)); return <Sequence from={de} layout="none"><Audio src={staticFile(`sonidos/${n}.mp3`)} volume={AMBIENTE.test(n) ? (f) => v * baja(de + f) : v} /></Sequence>; };
+export const Son: React.FC<{ n: string; v?: number; en: number; baja: (f: number) => number }> = ({ n, v = 0.35, en, baja }) => { const de = Math.max(0, Math.round(en)); return <Sequence from={de} layout="none"><Audio src={staticFile(`sonidos/${n}.mp3`)} volume={AMBIENTE.test(n) ? (f) => v * baja(de + f) : v} /></Sequence>; };
 
 /** John habla abajo y arriba va una escena del video con el título (el Día, E9). Al cerrar: a quién hay que etiquetar. */
 const PARTE = 960;

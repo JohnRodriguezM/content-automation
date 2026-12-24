@@ -32,7 +32,7 @@ jobs:
           for dia in "$(TZ=America/Bogota date +%F)" "$(TZ=America/Bogota date -d tomorrow +%F)"; do
             hay=$(rclone lsf "drive:JOHN/$dia/" --files-only --include "*-john*.mp4" 2>/dev/null || true)
             while IFS=$'\t' read -r id franja; do
-              f="guiones/$id.json"; [ -f "$f" ] && [ "$(jq -r '.plantilla // ""' "$f")" = "cine" ] || continue
+              f="guiones/$id.json"; [ -f "$f" ] && jq -e '(.plantilla // "") == "cine" or any(.escenas[]; .cine != null)' "$f" > /dev/null || continue
               grep -q "^$id-john-cine" <<< "$hay" && continue
               viejo=0; ! grep -q "^$id-john" <<< "$hay" || viejo=1   # hay versión de siempre: si no alcanza, sale esa y no se fuerza nada
               espera=$(jq --arg g "$f" '[.[] | select((.guiones // []) | index($g))] | length' blender/cine/cola.json)

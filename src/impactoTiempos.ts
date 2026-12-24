@@ -1,0 +1,90 @@
+/**
+ * Tiempos de las plantillas impacto e IA, sin nada de React: los usan los videos (src/Impacto.tsx, src/IA2.tsx) y el que manda a hacer las
+ * escenas de cine (pipeline/cine.ts).
+ *
+ * Punto medio (John, 23-dic: "vamos de una vez con ese punto medio"): los videos de marcas siguen como el 22-dic (portada, fotos reales,
+ * texto grande, pistas y respuesta) y las escenas de cine van solo donde se decide el video: el gancho, después de la portada, y la
+ * respuesta. En los de IA (plantilla "ia") es igual, y el título del gancho va encima de la escena de cine desde el cuadro 0. En el guion es
+ * el campo `cine` de esas escenas; si la escena de cine no está lista, sale lo de siempre.
+ */
+import { ANTES, cuando, palabrasDe, type Seg } from "./cineTiempos";
+import type { Guion, Timing } from "./schema";
+
+export const FPS_IMPACTO = 30;
+export const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}]/gu, "");
+/** Primera palabra con peso de una `respuesta`. */
+export const primera = (t: string) => t.split(/\s+/).map(norm).filter((w) => w.length > 2 || /\d/.test(w))[0] ?? norm(t);
+
+/** Revelaciones: en qué cuadro se dice cada `respuesta` (la primera vez, después de la mitad del guion). */
+export const revelaciones = (g: Guion, timing: Timing, fps: number) => {
+  const out: { esc: number; f: number; texto: string }[] = [];
+  const desde = Math.floor(g.escenas.length / 2) - 1;
+  const plano = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  for (const r of g.respuesta ?? []) {
+    const clave = primera(r);
+    // La escena que dice la respuesta completa manda: "Uber tiene un pedazo de DiDi" no se confunde con otra mención de Uber
+    const suya = g.escenas.findIndex((e, i) => i >= desde && plano(e.narracion).includes(plano(r)));
+    const p = timing.palabras.find((w) => {
+      const esc = timing.escenas.findIndex((e) => w.inicio >= e.inicio - 0.02 && w.inicio < e.fin);
+      return (suya >= 0 ? esc === suya : esc >= desde) && norm(w.texto).startsWith(clave);
+    });
+    if (!p) continue;
+    const esc = timing.escenas.findIndex((e) => p.inicio >= e.inicio - 0.02 && p.inicio < e.fin);
+    if (esc < 0 || esc === g.escenas.length - 1 || out.some((x) => x.esc === esc)) continue;
+    out.push({ esc, f: Math.max(0, Math.round(p.inicio * fps) - 3), texto: r });
+  }
+  return out.sort((a, b) => a.f - b.f);
+};
+
+/** Cuadro en que empieza cada escena (la imagen se adelanta un pelo a la voz). */
+export const iniDe = (timing: Timing, fps: number, i: number) => (i === 0 ? 0 : Math.max(0, Math.round(timing.escenas[i].inicio * fps) - 3));
+/** La portada se queda ~1,1 s (con cara ya se vio en la pantalla partida: entra directo a la historia). */
+export const finPortada = (fin0: number, fps: number, conCara: boolean) => (conCara ? 0 : Math.min(Math.round(1.15 * fps), Math.round(fin0 * 0.45)));
+/** Cuadro en que se destapa la respuesta y cuánto se queda. */
+export const destape = (f: number, a: number, b: number, fps: number, segundos = 1.7) => {
+  const f0 = Math.min(Math.max(f, a), b - Math.round(0.9 * fps));
+  return { f0, largo: Math.min(Math.round(segundos * fps), b - f0) };
+};
+
+export type VentanaCine = { esc: number; a: number; b: number; f0?: number };
+/** Entre qué cuadros va el cine de cada escena que lo trae. Gancho: de la portada al "?". Respuesta: hasta que se lee. Otra: la primera parte. */
+export const ventanasCine = (g: Guion, timing: Timing, fps: number, total: number, conCara: boolean): VentanaCine[] => {
+  const n = g.escenas.length, ini = (i: number) => iniDe(timing, fps, i), fin = (i: number) => (i < n - 1 ? ini(i + 1) : total), rev = revelaciones(g, timing, fps);
+  return g.escenas.flatMap((e, i): VentanaCine[] => {
+    if (!e.cine?.tomas.length || i === n - 1) return [];
+    const a = ini(i), b = fin(i);
+    const r = rev.find((x) => x.esc === i), dicho = e.cine.cartel?.al ? cuando(palabrasDe(timing, i), e.cine.cartel.al) : null; // el cartel puede caer en otra palabra
+    const fr = dicho !== null ? Math.round(dicho * fps) - 3 : r?.f;
+    if (g.plantilla === "ia") return [{ esc: i, a, b, ...(r && e.cine.cartel ? { f0: destape(fr!, a, b, fps).f0 } : {}) }];
+    if (i === 0) {
+      const p = finPortada(b, fps, conCara), pregunta = [...palabrasDe(timing, 0)].reverse().find((w) => w.texto.includes("¿"));
+      const q = Math.min(b - Math.round(0.7 * fps), Math.max(b - Math.round(1.25 * fps), pregunta ? Math.round(pregunta.inicio * fps) - 3 : 0));
+      return [{ esc: 0, a: p, b: Math.max(p + Math.round(0.8 * fps), q) }];
+    }
+    const quedan = Math.max(0, e.imagenes.length - 1) + (e.motion?.length ?? 0) > 0;
+    if (r) {
+      const { f0, largo } = destape(fr!, a, b, fps, e.cine.cartel?.dura ?? 1.7);
+      return [{ esc: i, a, b: quedan && f0 + largo < b - Math.round(0.6 * fps) ? f0 + largo : b, f0 }];
+    }
+    return [{ esc: i, a, b: quedan && b - a > 2.4 * fps ? a + Math.round((b - a) * 0.6) : b }];
+  });
+};
+
+/** Las tomas de cine de un guion de impacto, en cuadros del video (sin contar la apertura con cara). */
+export const segmentosImpacto = (g: Guion, timing: Timing, fps: number, total: number, conCara: boolean): Seg[] =>
+  ventanasCine(g, timing, fps, total, conCara).flatMap(({ esc, a, b }) => {
+    const ws = palabrasDe(timing, esc), out: Seg[] = [];
+    g.escenas[esc].cine!.tomas.forEach((t, k) => {
+      const dicho = t.al ? cuando(ws, t.al) : null;
+      if (t.al && dicho === null) console.warn(`cine: escena ${esc + 1}, no encuentro la palabra "${t.al}"`);
+      const from = k === 0 ? a : Math.max((out[out.length - 1]?.from ?? a) + Math.round(0.4 * fps), dicho === null ? 0 : Math.round((dicho - ANTES) * fps));
+      if (from >= b - Math.round(0.4 * fps) && k > 0) return; // ya no cabe
+      const u = out[out.length - 1], sigue = Boolean(u && u.toma.id === t.id && t.desde === undefined && !t.entra);
+      if (sigue && !t.zoom) return;
+      out.push({ toma: sigue ? { ...u!.toma, sonidos: undefined, sello: undefined, ...t, entra: undefined } : t, esc, from, dur: 0, sigue });
+    });
+    out.forEach((s, k) => { s.dur = (out[k + 1]?.from ?? b) - s.from; });
+    return out;
+  });
+/** ¿Trae escenas de cine y es de la plantilla impacto? */
+export const conAcentosCine = (g: Guion) => g.plantilla !== "cine" && g.escenas.some((e) => e.cine?.tomas.length);

@@ -177,6 +177,9 @@ export const cineSchema = z.object({
   // Lista que se va tachando mientras se dice ("ni un libro, ni una página")
   tacha: z.array(z.object({ texto: z.string().max(18), al: z.string() })).max(4).optional(),
   fuente: z.string().max(60).optional(), // letra pequeña arriba ("Supersociedades, 2025")
+  // Solo en el punto medio (plantillas impacto e ia): el cartel de la respuesta, encima de la escena. `al` = la palabra en la que cae (si no, la de `respuesta`); `dura` = segundos (1,7);
+  // `top` = a qué altura, para no tapar la escena
+  cartel: z.object({ al: z.string().optional(), dura: z.number().min(0.8).max(4).optional(), top: z.number().min(300).max(1100).optional(), etiqueta: z.string().max(24).optional(), texto: z.string().max(40).optional() }).optional(),
 });
 
 export const escenaSchema = z.object({
@@ -332,4 +335,4 @@ export const COLA_TARJETA = 3;
 // apertura: clip de John (2-4 s, en public/) que va antes del video; texto = la frase que dice, como subtítulo
 // cierre: clip de John que va después de la tarjeta final (video del Día, E9, desde el 16-dic)
 export type Apertura = { src: string; duracion: number; texto: string };
-export type VideoProps = { guion: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; perfil?: string | null; usuario?: string | null; apertura?: Apertura | null; cierre?: Apertura | null };
+export type VideoProps = { cine?: boolean; guion: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; perfil?: string | null; usuario?: string | null; apertura?: Apertura | null; cierre?: Apertura | null };

@@ -36,7 +36,7 @@ jobs:
       - run: npm ci
       - run: npx remotion browser ensure
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq > /dev/null; curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
-      - run: npx tsx pipeline/validar.ts "$GUION"
+      - run: npx tsx pipeline/validar.ts "$GUION" || [[ "$GUION" == muestras/* ]] # una muestra puede repetir tema o fotos
       - id: c
         run: |
           id=$(basename "$GUION" .json); h=$(jq -c '[.narrador, .modelo_voz, [.escenas[].narracion]]' "$GUION" | sha256sum | cut -c1-16)
@@ -57,6 +57,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           CANAL_WHATSAPP: ${{ vars.CANAL_WHATSAPP }}
           ESTILO: documental
+          CINE: "1"
           RENDER_EXTERNO: "1"
           SIN_PORTADA: "1"
         run: npx tsx pipeline/producir.ts "$GUION"

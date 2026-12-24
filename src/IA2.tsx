@@ -18,6 +18,9 @@ import * as THREE from "three";
 import { Bloque, Bola, Estudio, Robot, Sombra, type Gesto, type RobotProps, type V3 } from "./Robot";
 import { BotonSeguir, CaraPartida, Entero, Fondo, PANEL, Pegatina, Sfx, Subtitulos, ajusta, limpio, useResorte, type Color } from "./Impacto";
 import { norm } from "./Video";
+import { Grano, Plano, Son, bajoVoz, useDatos } from "./Cine";
+import { momento } from "./cineTiempos";
+import { segmentosImpacto } from "./impactoTiempos";
 import { volumenMusica } from "./Efectos";
 import { GANANCIA } from "./plantillas";
 import type { Escena, Guion, IAVisual, Timing, VideoProps } from "./schema";
@@ -571,6 +574,22 @@ const ArranqueIA: React.FC<{ g: Guion; dur: number; caja?: number }> = ({ g, dur
   );
 };
 
+/** Punto medio: el mismo titular gigante, pero encima de la escena de cine del gancho (que ya se está moviendo). */
+const TituloCine: React.FC<{ g: Guion; dur: number }> = ({ g, dur }) => {
+  const f = useCurrentFrame();
+  const e = interpolate(f, [0, 5, 9], [0.97, 1.02, 1], clamp), o = interpolate(f, [dur - 5, dur], [1, 0], clamp);
+  const top = g.escenas[0].cine?.cartel?.top ?? 350, abajo = top > 700; // que no tape lo que importa de la escena: arriba, o debajo de la cara del robot
+  return (
+    <AbsoluteFill style={{ opacity: o }}>
+      <AbsoluteFill style={{ background: abajo ? "linear-gradient(0deg, rgba(10,8,20,.80) 0%, rgba(10,8,20,.62) 42%, rgba(10,8,20,0) 62%)" : "linear-gradient(180deg, rgba(10,8,20,.72) 0%, rgba(10,8,20,.55) 34%, rgba(10,8,20,0) 58%)" }} />
+      <div style={{ position: "absolute", inset: 0, transform: `scale(${e})`, transformOrigin: abajo ? "50% 60%" : "50% 24%" }}>
+        <div style={{ position: "absolute", top: top - 100, left: 0, right: 0, textAlign: "center" }}><Pegatina fondo="#C8FF3D" tinta={TINTA} tam={42} rot={-1} quieta>{g.portada?.serie ?? "IA explicada"}</Pegatina></div>
+        <Titulo texto={g.portada?.texto ?? g.escenas[0].titulo ?? g.tema} c={VIOLETA} top={top} alto={430} max={175} quieto />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const EncabezadoIA: React.FC<{ inicio: number; fin: number; cortes: number[]; chips: (string | undefined)[]; serie: string }> = ({ inicio, fin, cortes, chips, serie }) => {
   const f = useCurrentFrame();
   if (f < inicio || f >= fin) return null;
@@ -616,7 +635,7 @@ const CierreIA: React.FC<{ g: Guion; dur: number; usuario: string | null; efecto
 
 const VACIAS = new Set("de del la las el los lo en y e o u a al un una unos unas por con que se su sus es le mi tu no más menos".split(" "));
 
-export const IAVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica, efectos, usuario, apertura, cierre }) => {
+export const IAVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica, efectos, usuario, apertura, cierre, cine }) => {
   const { fps, durationInFrames: total } = useVideoConfig();
   const nA = apertura ? Math.round(apertura.duracion * fps) : 0;
   const nC = cierre ? Math.round(cierre.duracion * fps) : 0;
@@ -629,7 +648,7 @@ export const IAVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica,
         </Sequence>
       )}
       <Sequence from={nA} durationInFrames={total - nA - nC}>
-        <CuerpoIA g={g} timing={timing} audio={audio} musica={musica} efectos={efectos} usuario={usuario ?? null} total={total - nA - nC} conCara={nA > 0} />
+        <CuerpoIA g={g} timing={timing} audio={audio} musica={musica} efectos={efectos} usuario={usuario ?? null} total={total - nA - nC} conCara={nA > 0} cine={cine} />
       </Sequence>
       {cierre && (
         <Sequence from={total - nC} durationInFrames={nC}>
@@ -645,9 +664,15 @@ export const IAVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica,
   );
 };
 
-const CuerpoIA: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; usuario: string | null; total: number; conCara: boolean }> = ({ g, timing, audio, musica, efectos, usuario, total, conCara }) => {
+const CuerpoIA: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; usuario: string | null; total: number; conCara: boolean; cine?: boolean }> = ({ g, timing, audio, musica, efectos, usuario, total, conCara, cine }) => {
   const { fps } = useVideoConfig();
   const n = g.escenas.length;
+  // Punto medio (John, 23-dic): escenas de cine en el gancho y la respuesta; solo si están todas sus tomas, si no, la pieza 3D de siempre
+  const segsCine = React.useMemo(() => (cine ? segmentosImpacto(g, timing, fps, total, conCara) : []), [cine, g, timing, fps, total, conCara]);
+  const dCine = useDatos(segsCine.map((s) => s.toma.id));
+  const cines = React.useMemo(() => (dCine ? segsCine.filter((s) => segsCine.every((q) => q.esc !== s.esc || dCine.dur[q.toma.id])) : []), [segsCine, dCine]);
+  const enCine = React.useMemo(() => new Set(cines.map((s) => s.esc)), [cines]);
+  const baja = React.useMemo(() => bajoVoz(timing.palabras, fps), [timing, fps]);
   const ini = React.useMemo(() => timing.escenas.map((e, i) => (i === 0 ? 0 : Math.max(0, Math.round(e.inicio * fps) - 3))), [timing, fps]);
   const fin = (i: number) => (i < n - 1 ? ini[i + 1] : total);
   const destacar = React.useMemo(() => new Set(g.escenas.flatMap((e) => e.destacar.flatMap((d) => d.split(/\s+/).map(norm))).filter((w) => /[\p{L}\d]/u.test(w) && !VACIAS.has(w))), [g]);
@@ -665,12 +690,28 @@ const CuerpoIA: React.FC<{ g: Guion; timing: Timing; audio: string | null; music
   }, [g]);
   // Sin cara, el cuadro 0 es la portada; con cara ya se vio en la pantalla partida
   const portada = conCara ? 0 : Math.min(Math.round(1.3 * fps), Math.round(fin(0) * 0.45));
+  const portadaCine = Math.min(Math.round(1.9 * fps), Math.round(fin(0) * 0.5));
   const T = 7;
+  if (!dCine) return <AbsoluteFill style={{ background: TINTA }} />;
   return (
     <AbsoluteFill style={{ background: TINTA }}>
       {audio && <Audio src={src(audio)} />}
       {musica && <Audio src={src(musica)} loop volume={(f) => volumen(f) * (GANANCIA[musica] ?? 1)} />}
       {g.escenas.map((e: Escena, i) => {
+        if (enCine.has(i)) {
+          const suyas = cines.filter((s) => s.esc === i);
+          return (
+            <React.Fragment key={i}>
+              {suyas.map((s, j) => (
+                <Sequence key={j} from={s.from} durationInFrames={s.dur + (j === suyas.length - 1 ? T : 0)}>
+                  <Plano s={s} k={j} segs={suyas} sig={suyas[j + 1]} d={dCine} g={g} timing={timing} />
+                  <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.40) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 56%, rgba(0,0,0,.42) 76%, rgba(0,0,0,.52) 100%)" }} />
+                  <Grano />
+                </Sequence>
+              ))}
+            </React.Fragment>
+          );
+        }
         const from = i === 0 ? portada : ini[i];
         const dur = fin(i) - from;
         const ultima = i === n - 1;
@@ -684,9 +725,11 @@ const CuerpoIA: React.FC<{ g: Guion; timing: Timing; audio: string | null; music
           </Sequence>
         );
       })}
-      {portada > 0 && <Sequence durationInFrames={portada}><ArranqueIA g={g} dur={portada} /><Sfx n="impacto" v={0.45} on={efectos} /></Sequence>}
-      <EncabezadoIA inicio={portada} fin={ini[n - 1]} cortes={ini} chips={g.escenas.map((e) => e.ia?.chip)} serie={g.portada?.serie ?? "IA explicada"} />
-      <Subtitulos palabras={timing.palabras} destacar={destacar} mudo={[[0, portada], [ini[n - 1], total]]} colorClave="#6B3DF5" colorCifra="#C8FF3D" top={1300} />
+      {efectos ? cines.flatMap((s, i) => (s.toma.sonidos ?? []).map((x, k) => <Son key={`${i}-${k}`} n={x.n} v={x.v} baja={baja} en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)) : null}
+      {portada > 0 && !enCine.has(0) && <Sequence durationInFrames={portada}><ArranqueIA g={g} dur={portada} /><Sfx n="impacto" v={0.45} on={efectos} /></Sequence>}
+      {portada > 0 && enCine.has(0) && <Sequence durationInFrames={portadaCine}><TituloCine g={g} dur={portadaCine} /><Sfx n="impacto" v={0.45} on={efectos} /></Sequence>}
+      <EncabezadoIA inicio={enCine.has(0) && portada > 0 ? portadaCine : portada} fin={ini[n - 1]} cortes={ini} chips={g.escenas.map((e) => e.ia?.chip)} serie={g.portada?.serie ?? "IA explicada"} />
+      <Subtitulos palabras={timing.palabras} destacar={destacar} mudo={[[0, enCine.has(0) && portada > 0 ? portadaCine : portada], [ini[n - 1], total]]} colorClave="#6B3DF5" colorCifra="#C8FF3D" top={1300} />
     </AbsoluteFill>
   );
 };

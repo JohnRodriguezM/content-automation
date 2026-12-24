@@ -11,18 +11,19 @@ import path from "node:path";
 import { bundle } from "@remotion/bundler";
 import { openBrowser, renderMedia, renderStill, selectComposition } from "@remotion/renderer";
 import { guionSchema } from "../src/schema";
+import { musicaDe, musicaIA } from "../src/plantillas";
 const RAIZ = path.resolve(__dirname, "..");
 const [archivo, modo, a, b] = process.argv.slice(2);
 (async () => {
   const guion = guionSchema.parse(JSON.parse(readFileSync(archivo, "utf8")));
   guion.escenas.forEach((e, i) => e.imagenes.forEach((m, k) => { const f = `img/${guion.id}/${i + 1}-${k + 1}.jpg`; if (!m.archivo && existsSync(path.join(RAIZ, "public", f))) { m.archivo = f; m.credito ??= "Foto: autor · CC BY-SA 3.0 · Wikimedia Commons"; } }));
   const timing = JSON.parse(readFileSync(path.join(RAIZ, `out/muestras/${guion.id}.timing.json`), "utf8"));
-  const inputProps = { guion, timing, audio: `audio/${guion.id}-john-x112.mp3`, musica: `sonidos/musica-${guion.cine?.musica ?? "cine"}.mp3`, efectos: true, perfil: null, usuario: null, apertura: null, cierre: null } as Record<string, unknown>;
+  const inputProps = { guion, timing, audio: `audio/${guion.id}-john-x112.mp3`, musica: guion.plantilla === "cine" ? `sonidos/musica-${guion.cine?.musica ?? "cine"}.mp3` : guion.plantilla === "ia" ? musicaIA(guion) : musicaDe(guion), efectos: true, cine: true, perfil: null, usuario: guion.plantilla === "cine" ? null : "@johnjrodriguez_", apertura: null, cierre: null } as Record<string, unknown>;
   if (process.env.CARA) { const [da, ta, dc, tc] = process.env.CARA.split("|"); inputProps.apertura = { src: "caras/prueba.mp4", duracion: Number(da), texto: ta }; if (dc) inputProps.cierre = { src: "caras/prueba.mp4", duracion: Number(dc), texto: tc }; }
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: path.join(RAIZ, "public") });
   const browserExecutable = process.env.REMOTION_BROWSER || null, chromeMode = "headless-shell" as const;
   const puppeteerInstance = await openBrowser("chrome", { browserExecutable, chromeMode });
-  const composition = await selectComposition({ serveUrl, id: "Cine", inputProps, puppeteerInstance, browserExecutable, chromeMode });
+  const composition = await selectComposition({ serveUrl, id: guion.plantilla === "cine" ? "Cine" : guion.plantilla === "ia" ? "IA" : "Impacto", inputProps, puppeteerInstance, browserExecutable, chromeMode });
   console.log(`${composition.durationInFrames} cuadros a ${composition.fps} (${(composition.durationInFrames / composition.fps).toFixed(1)} s)`);
   if (modo === "cuadros") {
     mkdirSync(b, { recursive: true });

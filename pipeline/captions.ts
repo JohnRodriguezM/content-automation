@@ -177,7 +177,7 @@ function fuentesCortas(fuentes: string) {
 }
 
 /** Que se sepa qué es real y qué está recreado. */
-const notaImagenes = (g: Guion) => (esIA(g) ? "Las imágenes son una recreación en 3D." : g.plantilla === "cine" ? "Escenas recreadas en 3D; las fotos son reales." : "");
+const notaImagenes = (g: Guion) => (esIA(g) ? "Las imágenes son una recreación en 3D." : g.plantilla === "cine" || g.escenas.some((e) => e.cine) ? "Escenas recreadas en 3D; las fotos son reales." : "");
 export function captionTikTok(g: Guion) {
   const p = partes(g);
   if (!esJohn(g)) {

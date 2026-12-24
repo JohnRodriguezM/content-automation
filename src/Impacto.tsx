@@ -29,6 +29,9 @@ import { Credito, norm } from "./Video";
 import { Recorte, leerNumero } from "./Documental";
 import { volumenMusica } from "./Efectos";
 import { esGuerra, GANANCIA } from "./plantillas";
+import { Grano, Plano, Son, bajoVoz, creditoVivo, useDatos } from "./Cine";
+import { momento, type Seg } from "./cineTiempos";
+import { destape, finPortada, iniDe, primera, revelaciones, segmentosImpacto, ventanasCine } from "./impactoTiempos";
 import type { Escena, Guion, Imagen, Motion, Palabra, Timing, VideoProps } from "./schema";
 
 const W = 1080;
@@ -42,7 +45,6 @@ const suave = (p: number) => Easing.inOut(Easing.cubic)(Math.min(1, Math.max(0, 
 const src = (s: string) => (s.startsWith("http") ? s : staticFile(s));
 export const limpio = (t: string) => t.replace(/\[\[|\]\]/g, "");
 /** Primera palabra con peso de un nombre ("Santo Domingo" → "santo", "La Lechera" → "lechera"). */
-const primera = (t: string) => t.split(/\s+/).map(norm).filter((w) => w.length > 2 || /\d/.test(w))[0] ?? norm(t);
 const TR = 7; // cuadros de transición entre tomas
 
 
@@ -667,6 +669,33 @@ const Respuesta: React.FC<{ texto: string; etiqueta: string; seed: string; img?:
   );
 };
 
+/** Sombra arriba y abajo para que el encabezado y el subtítulo se lean sobre la escena real, y el mismo grano de la plantilla cine. */
+const VeloCine: React.FC = () => <><AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.40) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 55%, rgba(0,0,0,.42) 74%, rgba(0,0,0,.55) 100%)" }} /><Grano /></>;
+/** El título del gancho encima de la escena real: quien llega sin sonido entiende de qué va. */
+const TituloGancho: React.FC<{ texto: string; desde: number }> = ({ texto, desde }) => {
+  const e = useResorte(desde, 260, 14);
+  return (
+    <div style={{ position: "absolute", left: 60, right: 60, top: 236, textAlign: "center", fontFamily: GRANDE, fontSize: ajusta(texto, 940, 330, 150, 0.48, 1.16), lineHeight: 1.16, color: "#fff", textTransform: "uppercase", textWrap: "balance", textShadow: "0 6px 26px rgba(0,0,0,.75)", transform: `scale(${0.8 + 0.2 * e})`, transformOrigin: "50% 0%", opacity: Math.min(1, e * 1.4) }}>
+      <Partes texto={texto} marcado={(t, i) => <span key={i} style={{ color: "#101014", textShadow: "none", backgroundImage: "linear-gradient(to bottom, transparent 0 12%, #FFD21F 12% 97%, transparent 97%)", padding: "0 18px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}><Entero t={t} /></span>} />
+    </div>
+  );
+};
+/** La respuesta sobre la escena real (punto medio): el mismo cartel amarillo, sin rayos ni confeti. `desde` = cuadro en que se destapa. */
+const RespuestaCine: React.FC<{ texto: string; etiqueta: string; desde: number; top?: number }> = ({ texto, etiqueta, desde, top = 880 }) => {
+  const f = useCurrentFrame() - desde;
+  const e = useResorte(desde, 320, 12);
+  if (f < 0) return null;
+  return (
+    <AbsoluteFill>
+      <div style={{ position: "absolute", left: 40, right: 40, top, textAlign: "center" }}>
+        <div style={{ marginBottom: 18 }}><Pegatina fondo="#E5372B" tinta="#fff" tam={50} rot={-2} desde={desde + 3}>{etiqueta}</Pegatina></div>
+        <div style={{ display: "inline-block", background: "#FFD21F", color: "#101014", fontFamily: GRANDE, fontSize: ajusta(texto, 880, 250, 210, 0.5, 1.1), lineHeight: 1.08, textTransform: "uppercase", textWrap: "balance", padding: "8px 42px 20px", boxShadow: "16px 18px 0 rgba(10,10,14,0.85)", transform: `scale(${0.3 + 0.7 * e}) rotate(${-2 + (1 - e) * 10}deg)` }}>{texto}</div>
+      </div>
+      <AbsoluteFill style={{ background: "#fff", opacity: interpolate(f, [0, 5], [0.7, 0], clamp) }} />
+    </AbsoluteFill>
+  );
+};
+
 /* ───────────────────────────── Cierre ───────────────────────────── */
 
 export const BotonSeguir: React.FC<{ usuario: string; desde: number; efectos?: boolean }> = ({ usuario, desde, efectos }) => {
@@ -830,7 +859,7 @@ export const Subtitulos: React.FC<{ palabras: Palabra[]; destacar: Set<string>; 
 /* ───────────────────────────── Montaje ───────────────────────────── */
 
 type Entra = "corte" | "empuje" | "cortina" | "zoom";
-type Toma = { from: number; dur: number; esc: number; entra: Entra; propia?: boolean; el: (dur: number) => React.ReactNode; sonido?: [string, number]; credito?: string };
+type Toma = { from: number; dur: number; esc: number; entra: Entra; propia?: boolean; fija?: boolean; el: (dur: number) => React.ReactNode; sonido?: [string, number]; credito?: string };
 
 const Paso: React.FC<{ entra: Entra; sale: Entra | null; dur: number; color: string; children: React.ReactNode }> = ({ entra, sale, dur, color, children }) => {
   const f = useCurrentFrame();
@@ -850,27 +879,6 @@ const Paso: React.FC<{ entra: Entra; sale: Entra | null; dur: number; color: str
 
 const VACIAS = new Set("de del la las el los lo en y e o u a al un una unos unas por con que se su sus es le mi tu no más menos".split(" "));
 
-/** Revelaciones: en qué cuadro se dice cada `respuesta` (la primera vez, después de la mitad del guion). */
-export const revelaciones = (g: Guion, timing: Timing, fps: number) => {
-  const out: { esc: number; f: number; texto: string }[] = [];
-  const desde = Math.floor(g.escenas.length / 2) - 1;
-  const plano = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-  for (const r of g.respuesta ?? []) {
-    const clave = primera(r);
-    // La escena que dice la respuesta completa manda: "Uber tiene un pedazo de DiDi" no se confunde con otra mención de Uber
-    const suya = g.escenas.findIndex((e, i) => i >= desde && plano(e.narracion).includes(plano(r)));
-    const p = timing.palabras.find((w) => {
-      const esc = timing.escenas.findIndex((e) => w.inicio >= e.inicio - 0.02 && w.inicio < e.fin);
-      return (suya >= 0 ? esc === suya : esc >= desde) && norm(w.texto).startsWith(clave);
-    });
-    if (!p) continue;
-    const esc = timing.escenas.findIndex((e) => p.inicio >= e.inicio - 0.02 && p.inicio < e.fin);
-    if (esc < 0 || esc === g.escenas.length - 1 || out.some((x) => x.esc === esc)) continue;
-    out.push({ esc, f: Math.max(0, Math.round(p.inicio * fps) - 3), texto: r });
-  }
-  return out.sort((a, b) => a.f - b.f);
-};
-
 const ordenDe = (e: Escena): ("f" | "p")[] => {
   const nf = e.imagenes.length, np = e.motion?.length ?? 0;
   const base = (e.orden ?? Array.from({ length: Math.max(nf, np) }, () => "fp").join("")).split("") as ("f" | "p")[];
@@ -882,7 +890,7 @@ const ordenDe = (e: Escena): ("f" | "p")[] => {
   return out;
 };
 
-export const ImpactoVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica, efectos, usuario, apertura, cierre }) => {
+export const ImpactoVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica, efectos, usuario, apertura, cierre, cine }) => {
   const { fps, durationInFrames: total } = useVideoConfig();
   const nA = apertura ? Math.round(apertura.duracion * fps) : 0;
   const nC = cierre ? Math.round(cierre.duracion * fps) : 0;
@@ -896,7 +904,7 @@ export const ImpactoVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, mu
         </Sequence>
       )}
       <Sequence from={nA} durationInFrames={cuerpo}>
-        <Cuerpo g={g} timing={timing} audio={audio} musica={musica} efectos={efectos} usuario={usuario ?? null} total={cuerpo} conCara={nA > 0} />
+        <Cuerpo g={g} timing={timing} audio={audio} musica={musica} efectos={efectos} usuario={usuario ?? null} total={cuerpo} conCara={nA > 0} cine={cine} />
       </Sequence>
       {cierre && (
         <Sequence from={total - nC} durationInFrames={nC}>
@@ -931,7 +939,7 @@ export const CaraPartida: React.FC<{ src: string; texto: string; dur: number; ch
   );
 };
 
-const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; usuario: string | null; total: number; conCara: boolean }> = ({ g, timing, audio, musica, efectos, usuario, total, conCara }) => {
+const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; usuario: string | null; total: number; conCara: boolean; cine?: boolean }> = ({ g, timing, audio, musica, efectos, usuario, total, conCara, cine }) => {
   const { fps } = useVideoConfig();
   const paleta = React.useMemo(() => paletaDe(g), [g]);
   const versus = React.useMemo(() => esRivalidad(g), [g]);
@@ -939,8 +947,15 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
   const rev = React.useMemo(() => revelaciones(g, timing, fps), [g, timing, fps]);
   const destacar = React.useMemo(() => new Set(g.escenas.flatMap((e) => e.destacar.flatMap((d) => d.split(/\s+/).map(norm))).filter((w) => /[\p{L}\d]/u.test(w) && !VACIAS.has(w))), [g]);
 
+  // Punto medio: escenas de cine en el gancho y la respuesta. Una escena va en cine solo si están todas sus tomas; si no, sus fotos de siempre
+  const segsCine = React.useMemo(() => (cine ? segmentosImpacto(g, timing, fps, total, conCara) : []), [cine, g, timing, fps, total, conCara]);
+  const dCine = useDatos(segsCine.map((s) => s.toma.id));
+  const cines = React.useMemo(() => (dCine ? segsCine.filter((s) => segsCine.every((q) => q.esc !== s.esc || dCine.dur[q.toma.id])) : []), [segsCine, dCine]);
+  const baja = React.useMemo(() => bajoVoz(timing.palabras, fps), [timing, fps]);
+
   const { tomas, caps, portadaFin } = React.useMemo(() => {
-    const ini = (i: number) => (i === 0 ? 0 : Math.max(0, Math.round(timing.escenas[i].inicio * fps) - 3));
+    const ini = (i: number) => iniDe(timing, fps, i);
+    const ventanas = cines.length ? ventanasCine(g, timing, fps, total, conCara) : [];
     const fin = (i: number) => (i < n - 1 ? ini(i + 1) : total);
     const out: Toma[] = [];
     let color = 0;
@@ -987,8 +1002,25 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
       });
     };
 
-    // La portada se queda ~1,1 s (con cara ya se vio en la pantalla partida: entra directo a la historia)
-    const portadaFin = conCara ? 0 : Math.min(Math.round(1.15 * fps), Math.round(fin(0) * 0.45));
+    /** Pone las tomas de cine de una escena y dice en qué cuadro terminan (null = esta escena no va en cine). */
+    const enCine = (i: number, r?: { f: number; texto: string }, etiqueta = ""): number | null => {
+      const suyas = cines.filter((s) => s.esc === i), v = ventanas.find((x) => x.esc === i);
+      if (!suyas.length || !v || !dCine) return null;
+      suyas.forEach((s, k) => out.push({
+        from: s.from, dur: s.dur, esc: i, entra: "corte", fija: true, propia: true, credito: creditoVivo(g, i, s.toma),
+        el: () => (
+          <AbsoluteFill style={{ background: "#000" }}>
+            <Plano s={s} k={k} segs={suyas} sig={suyas[k + 1]} d={dCine} g={g} timing={timing} />
+            <VeloCine />
+            {i === 0 && g.escenas[0].titulo ? <TituloGancho texto={g.escenas[0].titulo} desde={v.a - s.from + 2} /> : null}
+            {r && v.f0 !== undefined ? <RespuestaCine texto={g.escenas[i].cine?.cartel?.texto ?? r.texto} etiqueta={g.escenas[i].cine?.cartel?.etiqueta ?? etiqueta} desde={v.f0 - s.from} top={g.escenas[i].cine?.cartel?.top} /> : null}
+          </AbsoluteFill>
+        ),
+      }));
+      return v.b;
+    };
+
+    const portadaFin = finPortada(fin(0), fps, conCara);
     g.escenas.forEach((e, i) => {
       const a = ini(i), b = fin(i);
       const palabra = e.destacar.find((d) => d.length > 2 && d.length < 14) ?? undefined;
@@ -1006,6 +1038,12 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
       });
       if (i === 0) {
         if (portadaFin > 0) out.push({ from: 0, dur: portadaFin, esc: 0, entra: "corte", el: (d) => (versus ? <ArranqueVersus g={g} dur={d} r={versus} /> : <Arranque g={g} dur={d} />), credito: fotoPortada(g)?.credito });
+        const finCine = enCine(0);
+        if (finCine !== null) {
+          const cq = sig();
+          out.push({ from: finCine, dur: b - finCine, esc: 0, entra: "corte", el: () => <Interrogante g={g} seed={`${g.id}q`} c={cq} versus={versus} />, sonido: ["impacto", 0.35] });
+          return;
+        }
         // Ráfaga del gancho: un corte cada ~0,75 s (lo que se decide en los primeros 3 s). Primero lo suyo y después un
         // adelanto de las pistas (nunca de la escena de la respuesta en adelante); cierra con el "?" mientras se hace la pregunta.
         const p = versus ? undefined : fotoPortada(g);
@@ -1023,10 +1061,11 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
       }
       const r = rev.find((x) => x.esc === i);
       if (r) {
-        const f0 = Math.min(Math.max(r.f, a), b - Math.round(0.9 * fps));
-        const largo = Math.min(Math.round(1.7 * fps), b - f0);
+        const { f0, largo } = destape(r.f, a, b, fps);
         const fotos = todas.filter((x) => x.f), datos = todas.filter((x) => !x.f);
         const etiqueta = rev.length === 1 ? "La respuesta" : rev[0] === r ? "Primero" : "Y el otro";
+        const finCine = enCine(i, r, etiqueta);
+        if (finCine !== null) { if (finCine < b) repartir(i, finCine, b, [...datos, ...fotos.slice(1)]); return; }
         if (f0 - a > Math.round(0.4 * fps)) repartir(i, a, f0, fotos.slice(0, 1).length ? fotos.slice(0, 1) : todas.slice(0, 1));
         const quedan = [...fotos.slice(1), ...datos];
         const sigue = f0 + largo < b - Math.round(0.6 * fps) && quedan.length > 0;
@@ -1034,11 +1073,13 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         if (sigue) repartir(i, f0 + largo, b, datos.length ? [...datos, ...fotos.slice(1)] : quedan);
         return;
       }
+      const finCine = enCine(i);
+      if (finCine !== null) { if (finCine < b) repartir(i, finCine, b, [...todas.filter((x) => !x.f), ...todas.filter((x) => x.f).slice(1)]); return; }
       repartir(i, a, b, todas);
     });
     // Transiciones: cambio de escena con cortina o empuje; dentro de la escena, corte seco o zoom
     out.forEach((t, k) => {
-      if (k === 0 || t.entra === "cortina") return;
+      if (k === 0 || t.entra === "cortina" || t.fija) return;
       const r = random(`${g.id}tr${k}`);
       t.entra = t.esc !== out[k - 1].esc ? (r < 0.5 ? "empuje" : "cortina") : !t.propia && r < 0.6 ? "zoom" : "corte";
     });
@@ -1051,14 +1092,16 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
       caps.push({ from: ini(i), hasta: fin(i), clase: esR ? "respuesta" : primera >= 0 && i > primera ? "extra" : "pista", texto: recap ? `Día ${g.dia!.n}` : primera < 0 ? "" : esR ? (rev.length > 1 ? "¡Aquí está!" : "Respuesta") : i > primera ? "Y ojo" : `Pista ${i}` });
     }
     return { tomas: out, caps, portadaFin };
-  }, [g, timing, fps, total, paleta, rev, versus, efectos, usuario, conCara, n]);
+  }, [g, timing, fps, total, paleta, rev, versus, efectos, usuario, conCara, n, cines, dCine]);
 
+  const ventanaDe = (esc: number) => ventanasCine(g, timing, fps, total, conCara).find((x) => x.esc === esc);
   const finHistoria = tomas[tomas.length - 1].from;
   const volumen = React.useMemo(() => volumenMusica(timing.palabras, fps, total, 0.18), [timing.palabras, fps, total]);
   const ganancia = GANANCIA[musica ?? ""] ?? 1;
   const subida = rev[0] ? rev[0].f - Math.round(2 * fps) : -1;
   // Mientras está la portada o la respuesta en pantalla no hay subtítulo encima (el texto grande ya lo dice)
   const mudo: [number, number][] = [[0, portadaFin]];
+  if (!dCine) return <AbsoluteFill style={{ background: "#121217" }} />;
   return (
     <AbsoluteFill style={{ background: "#121217" }}>
       {audio && <Audio src={src(audio)} />}
@@ -1074,6 +1117,12 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
           {k > 0 && t.sonido && <Sfx n={t.entra === "empuje" && t.sonido[0] === "swish" ? "whoosh" : t.sonido[0]} v={t.entra === "empuje" && t.sonido[0] === "swish" ? 0.14 : t.sonido[1]} on={efectos} />}
         </Sequence>
       ))}
+      {efectos ? cines.map((s, i) => (
+        <React.Fragment key={`cine${i}`}>
+          {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} baja={baja} en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)}
+          {(() => { const r = rev.find((x) => x.esc === s.esc), v = r ? ventanaDe(s.esc) : undefined; return v?.f0 !== undefined && v.f0 >= s.from && v.f0 < s.from + s.dur ? <><Sfx n="impacto" v={0.6} on desde={v.f0} /><Sfx n="revelar" v={0.5} on desde={v.f0} /></> : null; })()}
+        </React.Fragment>
+      )) : null}
       {g.escenas.map((e, i) => {
         const cap = caps.find((_, k) => k === i - 1);
         return cap && (e.fecha || e.segun || e.rotulo) ? <Sequence key={i} from={cap.from + 4} durationInFrames={Math.max(1, cap.hasta - cap.from - 4)}><Sellos e={e} dur={cap.hasta - cap.from - 4} /></Sequence> : null;

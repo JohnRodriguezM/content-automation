@@ -8,6 +8,7 @@ import path from "node:path";
 import { guionSchema, type Guion } from "../src/schema";
 import { sinEtiquetas } from "../src/timing";
 import { cuando } from "../src/cineTiempos";
+import { conAcentosCine } from "../src/impactoTiempos";
 import { biblioteca, existeToma } from "./cine";
 import { existsSync } from "node:fs";
 
@@ -152,13 +153,18 @@ function revisarImpacto(g: Guion, errores: string[], avisos: string[]) {
  * Plantilla cine (GUIA-CINE.md): que cada toma exista o se pueda hacer, que entre con una palabra que sí se dice y que la historia tenga
  * con qué moverse. El ritmo real de John es de unas 2,8 palabras por segundo.
  */
-function revisarCine(g: Guion, errores: string[], avisos: string[]) {
+function revisarCine(g: Guion, errores: string[], avisos: string[], medio = false) {
   const B = biblioteca(), hechas = new Set<string>(), usos = new Map<string, number>(); let previa = "";
-  if (!g.portada?.texto) errores.push("cine: falta portada.texto (el título del primer cuadro; \\n parte las líneas)");
+  if (medio) { // punto medio (GUIA-CINE.md): escenas de cine solo en el gancho y la respuesta; lo demás, como siempre
+    const con = g.escenas.flatMap((e, i) => (e.cine ? [i + 1] : []));
+    if (!g.escenas[0]?.cine) avisos.push("punto medio: el gancho va sin escena de cine");
+    if (con.length > 3) errores.push(`punto medio: escenas de cine en ${con.length} frases (${con.join(", ")}): van en el gancho y la respuesta (máx. 3)`);
+    if (g.escenas[g.escenas.length - 1]?.cine) errores.push("punto medio: el cierre no lleva escena de cine");
+  } else if (!g.portada?.texto) errores.push("cine: falta portada.texto (el título del primer cuadro; \\n parte las líneas)");
   else { const ls = g.portada.texto.replace(/\[\[|\]\]/g, "").split("\n"); if (ls.length > 3) errores.push("cine: portada.texto de más de 3 líneas"); if (ls.some((l) => l.length > 24)) avisos.push("cine: línea del título de más de 24 letras: queda chiquita"); }
   g.escenas.forEach((e, i) => {
     const n = `escena ${i + 1}`;
-    if (!e.cine) { errores.push(`${n}: sin \`cine\` (sus tomas)`); return; }
+    if (!e.cine) { if (!medio) errores.push(`${n}: sin \`cine\` (sus tomas)`); return; }
     const ws = sinEtiquetas(e.narracion).split(/\s+/).filter(Boolean).map((texto, k) => ({ texto, inicio: k, fin: k + 1 })), dice = (al: string) => cuando(ws, al) !== null;
     const mal = (al: string | undefined, que: string) => { if (al && !dice(al)) errores.push(`${n}: ${que} "${al}" no se dice en la frase`); };
     e.cine.tomas.forEach((t, k) => {
@@ -176,12 +182,13 @@ function revisarCine(g: Guion, errores: string[], avisos: string[]) {
       if (t.id !== previa) usos.set(t.id, (usos.get(t.id) ?? 0) + 1);
       previa = t.id;
     });
-    mal(e.cine.dato?.al, "dato.al"); e.cine.tacha?.forEach((x) => mal(x.al, "tacha.al"));
+    mal(e.cine.dato?.al, "dato.al"); mal(e.cine.cartel?.al, "cartel.al"); e.cine.tacha?.forEach((x) => mal(x.al, "tacha.al"));
     const seg = ws.length / 2.8 / e.cine.tomas.length;
     if (seg > 5.5) avisos.push(`${n}: unos ${seg.toFixed(0)} s por toma: agrega otra o un acercamiento (\`zoom\`)`);
   });
   for (const [id, k] of usos) if (k > 2) avisos.push(`la toma "${id}" sale ${k} veces`);
   const primera = g.escenas[0]?.cine?.tomas ?? [];
+  if (medio) return;
   if (primera.length < 2) avisos.push("cine: la primera frase con una sola toma: ahí se va la mitad de la gente (van 2 o 3)");
   if (!/\?/.test(g.escenas[g.escenas.length - 1]?.narracion ?? "")) avisos.push("cine: el cierre no es una pregunta");
 }
@@ -227,7 +234,7 @@ async function main() {
       }
       if (john6dic || explicado) {
         // 5-dic: los cortos que pegaron tenían 83-96 palabras (31-39 s) y los terminaba el 25-33 %; los de 44-55 s, el 2-8 %.
-        if (explicado) {} else if (cine) {
+        if (explicado) {} else if (cine || conAcentosCine(g)) {
           const [a, b] = g.pilar === "tecnologia" ? [100, 225] : [85, 125]; // IA: hasta 1:15; marcas: hasta 42 s
           if (palabras < a || palabras > b) errores.push(`${palabras} palabras de narración (cine, ${g.pilar === "tecnologia" ? "IA" : "marcas"}: ${a}-${b})`);
         } else if (palabras < 75 || palabras > 105) errores.push(`${palabras} palabras de narración (John: 78-100 para quedar en 30-38 s)`);
@@ -266,6 +273,7 @@ async function main() {
           else if (escenaResp < g.escenas.length - 3) avisos.push(`la respuesta sale en la escena ${escenaResp + 1} de ${g.escenas.length}: los que pegaron la decían en la 7 de 8`);
         }
       }
+      if (conAcentosCine(g)) revisarCine(g, errores, avisos, true);
       if (cine) revisarCine(g, errores, avisos);
       else if (!gancho?.titulo) errores.push("el gancho necesita `titulo`: sale arriba en el arranque (2-5 palabras, idealmente con el número)");
       else if (gancho.titulo.length > 40) avisos.push(`título del gancho largo (${gancho.titulo.length} caracteres): mejor 2-5 palabras`);
@@ -308,7 +316,7 @@ async function main() {
       // Videos de clientes: sus precios, productos y condiciones salen de la empresa misma (una fuente basta).
       if (g.pilar !== "tecnologia" && g.fuentes.length < (g.marca ? 1 : 2)) errores.push("menos de 2 fuentes: cada dato sobre empresas o personas reales necesita fuente");
       const sinMotion = g.escenas.filter((e) => !e.motion).length;
-      if (sinMotion > 1 && !cine) avisos.push(`${sinMotion} escenas sin gráficos (motion)`);
+      if (sinMotion > 1 && !cine && g.plantilla !== "ia") avisos.push(`${sinMotion} escenas sin gráficos (motion)`);
       if (!g.narrador) errores.push("falta narrador (sebas | john)");
       const repetido = historial.find((h) => h.id !== g.id && (h.id.slice(11) === g.id.slice(11) || h.tema.toLowerCase() === g.tema.toLowerCase()));
       if (repetido) errores.push(`tema ya hecho: ${repetido.id}`);

@@ -1,0 +1,359 @@
+{
+ "id": "2026-12-24-cine-jumbo-contra-alkosto",
+ "pilar": "negocios",
+ "narrador": "john",
+ "tema": "Jumbo contra Alkosto en 2025 (Supersociedades): Colombiana de Comercio (Alkosto, Ktronix) facturó $14,58 billones y ganó $403.753 millones; Cencosud Colombia (Jumbo, Metro, Easy) facturó $4,43 billones y perdió $138.038 millones; Cencosud vende US$17.445 millones en seis países, compró Carrefour Colombia en 2012 por US$2.600 millones y firmó en junio de 2026 la compra de Makro",
+ "pregunta_principal": "¿Tú dónde mercas: en Jumbo o en Alkosto?",
+ "caption": "¿Jumbo o Alkosto? En 2025, Colombiana de Comercio, la empresa de Alkosto y Ktronix, facturó $14,58 billones y ganó $403.753 millones, según datos de la Superintendencia de Sociedades. Cencosud Colombia, la dueña de Jumbo, Metro y Easy, facturó unos $4,4 billones y perdió $138.038 millones (Valora Analitik; La República).\n\nAfuera la historia es otra: Cencosud, de Chile, vendió US$17.445 millones en seis países en 2025 y ganó US$419 millones (Forbes). Llegó a Colombia en 2008 con Easy, compró las tiendas de Carrefour en 2012 por US$2.600 millones y el 26 de junio de 2026 firmó la compra de Makro por US$158 millones, sujeta al permiso de la SIC. Colombiana de Comercio es el Grupo Corbeta, fundado en Medellín en 1938 por Santiago Mejía Olarte (El Colombiano). Las escenas son una recreación en 3D; las fotos de las tiendas son reales.",
+ "hashtags": [
+  "#GuerraDeMarcas",
+  "#Alkosto",
+  "#Jumbo",
+  "#Supermercados",
+  "#DeQuienEs"
+ ],
+ "fuentes": [
+  {
+   "afirmacion": "Colombiana de Comercio (Alkosto y Ktronix): ingresos 2025 $14,58 billones, utilidad $403.753 millones; Cencosud Colombia: $4,43 billones y pérdida de $138.037 millones (Supersociedades)",
+   "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+  },
+  {
+   "afirmacion": "Las mismas cifras, y la historia de cada empresa",
+   "url": "https://www.larepublica.co/empresas/quien-es-quien-entre-los-retails-que-tienen-mayor-facturacion-en-el-mercado-4443616"
+  },
+  {
+   "afirmacion": "Colombiana de Comercio (Grupo Corbeta), fundada en 1938 en Medellín por Santiago Mejía Olarte",
+   "url": "https://www.elcolombiano.com/forjadores/historia-grupo-corbeta-empresas-medellin-FJ19670252"
+  },
+  {
+   "afirmacion": "Cencosud 2025: ingresos de US$17.445 millones en seis países y utilidad de US$419 millones",
+   "url": "https://forbes.co/2026/02/06/negocios/la-chilena-cencosud-cerro-2025-con-aumento-en-utilidades-de-704-tras-alcanzar-los-us419-millones/"
+  },
+  {
+   "afirmacion": "Cencosud compró Carrefour Colombia en octubre de 2012 por unos US$2.600 millones (72 hipermercados); ya estaba en Colombia con Easy",
+   "url": "https://cooperativa.cl/noticias/economia/retail/supermercados/cencosud-oficializo-compra-de-hipermercados-carrefour-en-colombia/2012-10-18/210943.html"
+  },
+  {
+   "afirmacion": "El 26 de junio de 2026 firmó la compra del 100 % de Makro Colombia por US$158 millones; el cierre depende del permiso de la SIC",
+   "url": "https://lexlatin.com/noticias/cencosud-adquiere-makro-colombia-expandir-formato-mayorista"
+  }
+ ],
+ "portada": {
+  "texto": "¿[[Jumbo]] o [[Alkosto]]?",
+  "dato": "Uno perdió 138.000 millones",
+  "foto": "1.1",
+  "serie": "Guerra de marcas"
+ },
+ "respuesta": [
+  "la familia ganó: Alkosto",
+  "el gigante: el dueño de Jumbo"
+ ],
+ "escenas": [
+  {
+   "bloque": "gancho",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "The Super Market 1.JPG"
+    },
+    {
+     "fuente": "commons",
+     "busqueda": "Tienda Alkosto Suba Btá"
+    }
+   ],
+   "titulo": "Uno [[perdió plata]]",
+   "cine": {
+    "tomas": [
+     {
+      "id": "duelo-jumbo-alkosto",
+      "desde": 0.6,
+      "zoom": 1.06,
+      "foco": [
+       0.5,
+       0
+      ],
+      "sonidos": [
+       {
+        "n": "cine-carrito",
+        "v": 0.45,
+        "en": 0
+       },
+       {
+        "n": "cine-metal",
+        "v": 0.9,
+        "en": 1.12
+       },
+       {
+        "n": "cine-golpe",
+        "v": 0.5,
+        "en": 1.12
+       }
+      ]
+     },
+     {
+      "id": "monedas-caen-2",
+      "al": "138.000",
+      "sonidos": [
+       {
+        "n": "cine-monedas",
+        "v": 0.6,
+        "en": 0.5
+       }
+      ]
+     }
+    ]
+   },
+   "narracion": "[curious] Jumbo o Alkosto: uno de los dos perdió 138.000 millones de pesos en un año. ¿Cuál?",
+   "destacar": [
+    "perdió",
+    "138.000"
+   ]
+  },
+  {
+   "bloque": "contexto",
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "billetes de 50 mil pesos #5288142"
+    }
+   ],
+   "segun": "según Supersociedades",
+   "motion": [
+    {
+     "tipo": "barras3d",
+     "titulo": "Ventas 2025 · billones",
+     "items": [
+      {
+       "texto": "Uno",
+       "valor": 14.5,
+       "etiqueta": "14,5"
+      },
+      {
+       "texto": "El otro",
+       "valor": 4.4,
+       "etiqueta": "4,4"
+      }
+     ]
+    }
+   ],
+   "narracion": "Primera pista: uno vende más del triple que el otro.",
+   "destacar": [
+    "triple"
+   ]
+  },
+  {
+   "bloque": "decision",
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "Costanera Center, Santiago de Chile #4815240"
+    }
+   ],
+   "motion": [
+    {
+     "tipo": "dato",
+     "valor": "US$17.445M",
+     "etiqueta": "vendió en seis países en 2025",
+     "icono": "dinero"
+    }
+   ],
+   "narracion": "Pero el que vende menos aquí, afuera es un gigante.",
+   "destacar": [
+    "gigante"
+   ]
+  },
+  {
+   "bloque": "decision",
+   "imagenes": [],
+   "fecha": "2012",
+   "motion": [
+    {
+     "tipo": "globo",
+     "desde": "santiago",
+     "etiqueta": "Sale de Chile"
+    },
+    {
+     "tipo": "dato",
+     "valor": "US$2.600M",
+     "etiqueta": "pagó por las tiendas de Carrefour",
+     "icono": "dinero"
+    }
+   ],
+   "narracion": "Es chileno, y en 2012 pagó 2.600 millones de dólares por las tiendas de Carrefour.",
+   "destacar": [
+    "chileno",
+    "2.600",
+    "carrefour"
+   ]
+  },
+  {
+   "bloque": "consecuencia",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Medellín skyline"
+    }
+   ],
+   "fecha": "1938",
+   "motion": [
+    {
+     "tipo": "mapa",
+     "puntos": [
+      {
+       "lugar": "medellin",
+       "etiqueta": "Medellín · desde 1938"
+      }
+     ]
+    }
+   ],
+   "narracion": "[pause] Al frente tenía a una familia de Medellín que vende desde 1938.",
+   "destacar": [
+    "familia",
+    "1938"
+   ]
+  },
+  {
+   "bloque": "consecuencia",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Tienda Alkosto Cll 10 Av nqs Btá"
+    }
+   ],
+   "cine": {
+    "cartel": {
+     "etiqueta": "El que ganó",
+     "texto": "Alkosto",
+     "al": "Alkosto",
+     "dura": 1.4
+    },
+    "tomas": [
+     {
+      "id": "valla",
+      "vivo": {
+       "tipo": "foto",
+       "n": 2,
+       "x": 0.79,
+       "y": 0.42,
+       "zoom": 1.9,
+       "desde": 1.27,
+       "esc": 1
+      },
+      "sonidos": [
+       {
+        "n": "cine-enchufe",
+        "v": 0.9,
+        "en": 1.18
+       },
+       {
+        "n": "cine-neon",
+        "v": 0.3,
+        "en": 1.2
+       }
+      ],
+      "desde": 0.5
+     }
+    ]
+   },
+   "motion": [
+    {
+     "tipo": "contraste",
+     "antes": {
+      "valor": "$14,5 bill",
+      "texto": "vendió Alkosto",
+      "icono": "dinero"
+     },
+     "despues": {
+      "valor": "$403.753M",
+      "texto": "le quedaron",
+      "icono": "dinero"
+     }
+    }
+   ],
+   "narracion": "[excited] Y la familia ganó: Alkosto vendió 14,5 billones y le quedaron 403.000 millones.",
+   "destacar": [
+    "alkosto",
+    "403.000"
+   ]
+  },
+  {
+   "bloque": "consecuencia",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Tienda Jumbo Btá N"
+    }
+   ],
+   "cine": {
+    "cartel": {
+     "etiqueta": "El que perdió",
+     "texto": "El dueño de Jumbo",
+     "al": "dueño"
+    },
+    "tomas": [
+     {
+      "id": "valla-parpadea",
+      "vivo": {
+       "tipo": "foto",
+       "n": 1,
+       "x": 0.655,
+       "y": 0.24,
+       "zoom": 2.0,
+       "esc": 1
+      },
+      "sonidos": [
+       {
+        "n": "cine-neon",
+        "v": 0.45,
+        "en": 0
+       },
+       {
+        "n": "cine-neon",
+        "v": 0.45,
+        "en": 1.35
+       }
+      ]
+     }
+    ]
+   },
+   "narracion": "[sighs] El que perdió fue el gigante: el dueño de Jumbo.",
+   "destacar": [
+    "gigante",
+    "jumbo"
+   ]
+  },
+  {
+   "bloque": "aprendizaje",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Makro Cúcuta my 2021"
+    }
+   ],
+   "motion": [
+    {
+     "tipo": "titulo",
+     "texto": "¿Se va? [[No]]",
+     "icono": "edificio"
+    }
+   ],
+   "narracion": "¿Y se va? No. En junio firmó la compra de Makro.",
+   "destacar": [
+    "makro"
+   ]
+  },
+  {
+   "bloque": "cierre",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "The Super Market 1.JPG"
+    }
+   ],
+   "narracion": "¿Tú dónde mercas?",
+   "destacar": [
+    "mercas"
+   ]
+  }
+ ]
+}

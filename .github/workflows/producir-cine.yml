@@ -1,12 +1,12 @@
 name: Producir videos de cine
 
-# Guiones con "plantilla": "cine" (GUIA-CINE.md), de principio a fin:
+# Guiones con "plantilla": "cine" y los del punto medio (los de siempre con el campo `cine` en el gancho y la respuesta), de principio a fin:
 #   preparar → voz, tiempos y fotos; mira qué tomas ya están en Drive y qué falta (pipeline/cine.ts resuelve los "@palabra" con la voz)
 #   si falta alguna → va a la cola del Mac de John (blender/cine/cola.json) y el video espera; al llegar la última se arma solo
 #   donde=nube → las hace GitHub, repartidas en trabajos. Solo para una urgencia: sus términos no permiten usarlo así a diario
 #   forzar=1 → no espera: cambia lo que falte por escenas de la biblioteca (lo usa cine-vigilante.yml cuando se acerca la hora)
 #   armar    → une las tomas, las guarda en Drive (JOHN/_cine/tomas) para reutilizarlas, arma el video y lo deja en JOHN/<fecha>
-# producir-video.yml ignora estos guiones. En toda la cuenta corren 20 trabajos a la vez: `paralelo` deja libres los que publican.
+# producir-video.yml ignora los de plantilla cine; los del punto medio también los hace, sin las escenas: esa versión es el respaldo. En toda la cuenta corren 20 trabajos a la vez: `paralelo` deja libres los que publican.
 on:
   push:
     branches: [main]
@@ -40,7 +40,7 @@ jobs:
         env: { PEDIDOS: "${{ inputs.guiones }}" }
         run: |
           archivos="$PEDIDOS"; [ -n "$archivos" ] || archivos=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'guiones/*.json' 2>/dev/null | tr '\n' ' ' || true)
-          si=""; for f in $archivos; do [ -f "$f" ] && [ "$(jq -r '.plantilla // ""' "$f")" = "cine" ] && si="$si $f"; done
+          si=""; for f in $archivos; do [ -f "$f" ] && jq -e '(.plantilla // "") == "cine" or any(.escenas[]; .cine != null)' "$f" > /dev/null && si="$si $f"; done
           echo "De cine: ${si:-ninguno}"; echo "matriz=$(printf '%s\n' $si | jq -R . | jq -sc 'map(select(length>0))')" >> "$GITHUB_OUTPUT"
 
   video:
