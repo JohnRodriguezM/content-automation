@@ -66,5 +66,9 @@
  "lab-polvo": {"toma": "liquido", "p": {"modo": "lab", "cae": "polvo"}, "orden": 0.41, "biblioteca": true},
  "lab-limon": {"toma": "liquido", "p": {"modo": "lab", "cae": "limon"}, "orden": 0.42, "biblioteca": true},
  "costura-flores": {"toma": "costura", "p": {}, "orden": 0.5, "biblioteca": true},
- "costura-lisa": {"toma": "costura", "p": {"tela": "lisa"}, "orden": 10.9, "biblioteca": true}
+ "costura-lisa": {"toma": "costura", "p": {"tela": "lisa"}, "orden": 10.9, "biblioteca": true},
+ "valla-larga": {"toma": "valla", "dur": 4.5, "p": {"prende": 1.28}, "orden": 0.05, "biblioteca": true},
+ "robot-bebe": {"toma": "robot_bebe", "dur": 4.5, "p": {}, "orden": 0.45, "biblioteca": true},
+ "gota-ajonjoli": {"toma": "cuchara", "dur": 4.0, "p": {"fase": "gota"}, "orden": 0.46, "biblioteca": true},
+ "vaso-agua": {"toma": "liquido", "p": {"modo": "vaso", "color": [0.78, 0.92, 1.0]}, "orden": 10.85, "biblioteca": true}
 }

@@ -136,8 +136,8 @@
        "toma": "tierra",
        "p": {
         "centro": [
-         24,
-         -44
+         20,
+         -42
         ],
         "pares": [
          [
@@ -150,7 +150,8 @@
          0.62,
          0.2
         ],
-        "sale": 0.5
+        "sale": 0.5,
+        "fin": 4.3
        }
       },
       "si_falta": "tierra",
@@ -170,10 +171,10 @@
      {
       "id": "tierra-lisboa",
       "al": "metió",
-      "zoom": 1.28,
+      "zoom": 1.25,
       "foco": [
-       0.42,
-       0.55
+       0.15,
+       0.56
       ]
      }
     ],
@@ -307,7 +308,8 @@
    "cine": {
     "tomas": [
      {
-      "id": "valla",
+      "id": "valla-larga",
+      "si_falta": "valla",
       "vivo": {
        "tipo": "foto",
        "n": 1,

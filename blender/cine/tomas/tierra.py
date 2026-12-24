@@ -1,6 +1,6 @@
 """
 La Tierra de noche desde el espacio, con las luces de las ciudades (imágenes públicas de la NASA) y la red de internet como hilos de luz.
-p: centro [lat, lon], arcos (cuántos), color; pares [["santiago","bogota"], …] = solo esas rutas, más gruesas.
+p: centro [lat, lon], arcos (cuántos), color; pares [["santiago","bogota"], …] = solo esas rutas, más gruesas. p.fin = distancia final de la cámara (3.3; de un continente a otro, 4.3 para que quepan los dos).
 """
 import bpy, math, random, os, numpy as np
 from mathutils import Vector, Euler
@@ -46,7 +46,7 @@ def arma(p):
     s_ = bpy.data.lights.new("sol", "SUN"); s_.energy = 2.6; s_.angle = 0.01; so_ = bpy.data.objects.new("sol", s_); bpy.context.scene.collection.objects.link(so_); so_.rotation_mode = "QUATERNION"; so_.rotation_quaternion = sol.to_track_quat("Z", "Y")
     piv = bpy.data.objects.new("piv", None); bpy.context.scene.collection.objects.link(piv)
     for o in (g, ar, no): o.parent = piv
-    la, lo = p.get("centro", (9, -74)); cam = base.camara((0, -3.4, 0), (0, 0, 0), 50, 200.0); cam.data.dof.use_dof = False; mv = T.camara(cam, [(0, (0.10, -4.6, 0.30), (0.02, 0, 0.06), (0, -1, 0), 50), (1, (0, -3.30, 0.10), (0, 0, 0.02), (0, -1, 0), 50)], DUR, temblor=0.0015)
+    la, lo = p.get("centro", (9, -74)); fi = float(p.get("fin", 3.30)); cam = base.camara((0, -3.4, 0), (0, 0, 0), 50, 200.0); cam.data.dof.use_dof = False; mv = T.camara(cam, [(0, (0.10, -1.30 - fi, 0.30), (0.02, 0, 0.06), (0, -1, 0), 50), (1, (0, -fi, 0.10), (0, 0, 0.02), (0, -1, 0), 50)], DUR, temblor=0.0015)
     T.mov.append(piv); T.props.append((t.outputs[0], "default_value"))
     def anima(q):
         mv(q); t.outputs[0].default_value = q + (0.0 if solo else 1.2); k = suave(q / DUR); lon = lo + mix(26, -4, k); piv.rotation_euler = (math.radians(la * -1.0) * -1.0, 0, math.radians(-90 - lon)); piv.rotation_euler = _ori(la * mix(0.5, 1.0, k), lon)

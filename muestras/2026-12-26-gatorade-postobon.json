@@ -131,11 +131,12 @@
        "toma": "tablero",
        "p": {
         "lineas": [
+         "FLORIDA",
          "1965"
         ],
         "lineas2": [
-         "¿POR QUÉ",
-         "NO ORINAN?"
+         "¿NO VAN",
+         "AL BAÑO?"
         ],
         "t2": "@por-0.15",
         "paso": 0.055
@@ -253,7 +254,8 @@
       ]
      },
      {
-      "id": "valla",
+      "id": "valla-larga",
+      "si_falta": "valla",
       "al": "De",
       "vivo": {
        "tipo": "foto",
