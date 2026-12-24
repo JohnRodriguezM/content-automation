@@ -71,7 +71,7 @@ const Root: React.FC = () => {
         component={CineVideo}
         {...comun}
         fps={FPS_CINE}
-        calculateMetadata={({ props }: { props: VideoProps }) => ({ durationInFrames: Math.ceil((props.timing.duracion + COLA_CINE) * FPS_CINE) })}
+        calculateMetadata={({ props }: { props: VideoProps }) => ({ durationInFrames: Math.round((props.apertura?.duracion ?? 0) * FPS_CINE) + Math.ceil((props.timing.duracion + COLA_CINE) * FPS_CINE) + Math.round((props.cierre?.duracion ?? 0) * FPS_CINE) })}
       />
       {/* Editorial: fondo blanco y diseño de revista, para clientes (plantilla "editorial" en el guion) */}
       <Composition id="Editorial" component={EditorialVideo} {...comun} />

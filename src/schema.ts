@@ -149,6 +149,7 @@ export const vivoSchema = z.discriminatedUnion("tipo", [
   // foto real de la escena (imagenes[n-1]) en una valla o impresa; x, y = centro del encuadre (0-1) y zoom, para que se lea el logo
   z.object({ tipo: z.literal("foto"), n: z.number().int().min(1).default(1), x: z.number().min(0).max(1).default(0.5), y: z.number().min(0).max(1).default(0.5), zoom: z.number().min(1).max(4).default(1), desde: z.number().optional() }), // desde = segundo de la toma en que aparece (cuando prenden las lámparas)
   z.object({ tipo: z.literal("precio"), valor: z.string().max(12), detalle: z.string().max(24).optional() }), // etiqueta de la góndola
+  z.object({ tipo: z.literal("nota"), texto: z.string().max(40), detalle: z.string().max(34).optional() }), // hoja con un nombre o una cifra, donde iría una foto (\n parte líneas)
 ]);
 export const tomaCineSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/), // nombre en blender/cine/plan.json: el video llega a public/cine/<id>.mp4
@@ -164,9 +165,10 @@ export const tomaCineSchema = z.object({
   zoom: z.number().min(1).max(2).optional(),
   foco: z.tuple([z.number(), z.number()]).optional(), // hacia dónde se acerca (0-1)
   vivo: vivoSchema.optional(),
+  vivo2: vivoSchema.optional(), // en el tablón, la segunda foto (a la que llega el hilo): foto o nota
   numeros: z.string().optional(), // red neuronal: palabra desde la que cada esfera muestra su número
   sello: z.object({ texto: z.string().max(14), al: z.string(), tras: z.number().min(0).max(1.5).optional() }).optional(), // palabra grande que cae como un sello ("INVENTADO"), `tras` segundos después de decir `al`
-  sonidos: z.array(z.object({ n: z.string(), v: z.number().min(0).max(1).optional(), en: z.number().optional() })).max(4).optional(), // en = segundos desde que entra la toma
+  sonidos: z.array(z.object({ n: z.string(), v: z.number().min(0).max(1).optional(), en: z.union([z.number(), z.string().regex(/^@/)]).optional() })).max(4).optional(), // en = segundos desde que entra la toma, o "@palabra±s"
 });
 export const cineSchema = z.object({
   tomas: z.array(tomaCineSchema).min(1).max(4),

@@ -30,10 +30,10 @@ class Toma:
             cam.data.lens = mix(a[4], b[4], q); fo = Vector(mezv(a[3], b[3], q)); d = cam.rotation_quaternion @ Vector((0, 0, -1)); cam.data.dof.focus_distance = max(0.01, (fo - cam.location).dot(d))
         return mueve
     def exporta(s, ini, fin, fps):
-        """Por cuadro: e = esquinas de la pantalla (0..1, desde arriba a la izquierda) para pegarle el contenido vivo; p = puntos sueltos [x, y, distancia]."""
+        """Por cuadro: e = esquinas de la pantalla (0..1, desde arriba a la izquierda) para pegarle el contenido vivo (e2, e3 si hay más superficies); p = puntos sueltos [x, y, distancia]."""
         e = bpy.context.scene; out = {}
         for f in range(ini, fin + 1):
             e.frame_set(f); bpy.context.view_layer.update(); q = out[f] = {}
-            if s.esquinas: ob, pts = s.esquinas; q["e"] = [[round(c.x, 5), round(1 - c.y, 5)] for c in (world_to_camera_view(e, e.camera, ob.matrix_world @ Vector(p)) for p in pts)]
+            for k, (ob, pts) in enumerate(s.esquinas if isinstance(s.esquinas, list) else [s.esquinas] if s.esquinas else []): q["e" if k == 0 else f"e{k + 1}"] = [[round(c.x, 5), round(1 - c.y, 5)] for c in (world_to_camera_view(e, e.camera, ob.matrix_world @ Vector(p)) for p in pts)]
             if s.puntos: q["p"] = [[round(c.x, 4), round(1 - c.y, 4), round(c.z, 3)] for c in (world_to_camera_view(e, e.camera, Vector(p)) for p in s.puntos)]
         return out

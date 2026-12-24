@@ -45,6 +45,10 @@ jobs:
       - uses: actions/cache/restore@v4
         id: voz
         with: { path: "public/audio/${{ steps.c.outputs.id }}-*", key: "voz-${{ steps.c.outputs.id }}-${{ steps.c.outputs.hash }}" }
+      # El Día (y el que traiga "cara": true) abre y cierra con un clip de John; los demás van sin cara, como las muestras que aprobó
+      - name: Elegir clip con la cara de John
+        continue-on-error: true
+        run: if [ "$(jq -r '(.cara // false) or (.dia != null)' "$GUION")" = "true" ]; then node pipeline/caras.mjs elegir "$GUION"; else echo "sin cara"; fi
       - name: Voz, fotos y tiempos
         env:
           ELEVENLABS_API_KEY_JOHN: ${{ secrets.ELEVENLABS_API_KEY_JOHN }}
@@ -82,6 +86,7 @@ jobs:
           path: |
             public/audio/${{ steps.c.outputs.id }}-*
             public/img/${{ steps.c.outputs.id }}/
+            public/caras/
             out/
           retention-days: 1
 

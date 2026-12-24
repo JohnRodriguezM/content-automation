@@ -54,6 +54,16 @@ const EFECTOS: { archivo: string; texto: string; segundos: number }[] = [
   { archivo: "cine-espacio.mp3", texto: "Deep space ambience, low warm drone with a faint airy shimmer, no melody", segundos: 5.0 },
   { archivo: "cine-metal.mp3", texto: "Massive steel object landing on wet concrete in a warehouse, deep metallic impact with long reverb", segundos: 2.5 },
   { archivo: "cine-enchufe.mp3", texto: "Network cable clicking firmly into a port followed by a soft electronic power surge", segundos: 1.5 },
+  { archivo: "cine-bus.mp3", texto: "City bus approaching on a wet street at night in light rain, engine and tire spray getting louder, then air brakes hissing to a stop", segundos: 4.0 },
+  { archivo: "cine-tren.mp3", texto: "Subway train rushing toward the listener inside a tunnel, roar growing fast, steel wheels on rails, then braking", segundos: 3.0 },
+  { archivo: "cine-lluvia.mp3", texto: "Steady light rain on asphalt at night, distant city, no thunder, seamless", segundos: 6.0 },
+  { archivo: "cine-persianas.mp3", texto: "Several metal store shutters rolling up one right after another along a quiet street, neon signs buzzing on", segundos: 3.5 },
+  { archivo: "cine-foto.mp3", texto: "Printed photograph slapped down onto a wooden desk, single short paper hit, close mic", segundos: 0.8 },
+  { archivo: "cine-hilo.mp3", texto: "String pulled tight across a corkboard, soft fibrous slide ending with a pushpin pressed in", segundos: 1.8 },
+  { archivo: "cine-servir.mp3", texto: "Cold drink poured over ice cubes into a tall glass, ice crackling, very close mic, no music", segundos: 4.0 },
+  { archivo: "cine-mezcla.mp3", texto: "Fine powder poured into a glass beaker of water while a magnetic stirrer swirls, quiet laboratory", segundos: 3.0 },
+  { archivo: "cine-gotas.mp3", texto: "Slow drops of juice falling into liquid in a glass beaker, close mic, quiet laboratory", segundos: 2.5 },
+  { archivo: "cine-costura.mp3", texto: "Sewing machine stitching fabric at medium steady speed, close mic, workshop", segundos: 4.0 },
 ];
 
 const MUSICAS = [{

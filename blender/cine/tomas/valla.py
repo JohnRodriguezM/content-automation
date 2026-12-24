@@ -9,9 +9,9 @@ from duelo import asfalto
 from toma import Toma, suave, mix, pulso, lim
 DUR = 4.0; W, H, ZC, Y0 = 4.8, 3.6, 4.35, 6.0
 LENTE = dict(resplandor=0.55, umbral=0.95, tam=0.6, dispersion=0.010, niebla=((0.020, 0.026, 0.040), 9.0, 60.0, 0.75))
-def fachada(nombre, seed, on=0.34):
+def fachada(nombre, seed, on=0.34, ce_=(1.25, 1.55)):
     """Edificio lejano: ventanas prendidas al azar, cada una con su tono."""
-    m, n, b, _ = M.nuevo(nombre); P = n("ShaderNodeNewGeometry").outputs["Position"]; s = n("ShaderNodeSeparateXYZ", {"Vector": P}); u, v = n.m("DIVIDE", n.m("ADD", s.outputs[0], s.outputs[1]), 1.25), n.m("DIVIDE", s.outputs[2], 1.55)
+    m, n, b, _ = M.nuevo(nombre); P = n("ShaderNodeNewGeometry").outputs["Position"]; s = n("ShaderNodeSeparateXYZ", {"Vector": P}); u, v = n.m("DIVIDE", n.m("ADD", s.outputs[0], s.outputs[1]), ce_[0]), n.m("DIVIDE", s.outputs[2], ce_[1])
     ce = n("ShaderNodeCombineXYZ", {"X": n.m("FLOOR", u), "Y": n.m("FLOOR", v), "Z": float(seed)}).outputs[0]; w = n("ShaderNodeTexWhiteNoise", {"Vector": ce}, noise_dimensions="3D"); fu, fv = n.m("FRACT", u), n.m("FRACT", v)
     ma = n.m("MULTIPLY", n.m("MULTIPLY", n.m("GREATER_THAN", fu, 0.20), n.m("LESS_THAN", fu, 0.80)), n.m("MULTIPLY", n.m("GREATER_THAN", fv, 0.24), n.m("LESS_THAN", fv, 0.78))); pr = n.m("LESS_THAN", w.outputs["Value"], on); hu = n("ShaderNodeSeparateColor", {"Color": w.outputs["Color"]})
     n.pon(b, "Base Color", (0.020, 0.020, 0.024)); n.pon(b, "Roughness", 0.7); n.pon(b, "Emission Color", n.mezcla(n.rango(hu.outputs[1], 0.45, 0.75), (1.0, 0.60, 0.26), (0.62, 0.78, 1.0))); n.pon(b, "Emission Strength", n.m("MULTIPLY", n.m("MULTIPLY", ma, pr), n.m("ADD", 0.10, n.m("MULTIPLY", n.m("POWER", hu.outputs[2], 2.0), 1.1)))); return M.sin_muestreo(m)

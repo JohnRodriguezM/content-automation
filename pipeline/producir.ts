@@ -386,7 +386,7 @@ async function main() {
       const elegida = JSON.parse(await readFile(path.join(PUBLIC, "caras", "elegida.json"), "utf8"));
       if (elegida.id === guion.id && elegida.src && (await existe(path.join(PUBLIC, elegida.src)))) {
         apertura = { src: elegida.src, duracion: elegida.duracion, texto: elegida.texto };
-        await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: Math.round(elegida.duracion * 1000), ...(impacto || ia2 ? { portadaMs: 400 } : {}), numero: elegida.numero, archivo: elegida.archivo }) + "\n");
+        await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: Math.round(elegida.duracion * 1000), ...(impacto || ia2 || cine ? { portadaMs: 400 } : {}), numero: elegida.numero, archivo: elegida.archivo }) + "\n");
         console.log(`  apertura con cara: #${elegida.numero} "${elegida.texto}" (${elegida.duracion.toFixed(1)} s)`);
       }
       const c = elegida.id === guion.id ? elegida.cierre : null;

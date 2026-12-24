@@ -19,7 +19,7 @@ import "@fontsource/ibm-plex-mono/600.css";
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { volumenMusica } from "./Efectos";
-import { ANTES, COLA_CINE, FPS_CINE, cuando, llave, palabrasDe, segmentos, type Seg } from "./cineTiempos";
+import { ANTES, COLA_CINE, FPS_CINE, cuando, llave, momento, palabrasDe, segmentos, type Seg } from "./cineTiempos";
 import type { Guion, Palabra, Timing, VideoProps, Vivo } from "./schema";
 
 export { COLA_CINE, FPS_CINE };
@@ -36,7 +36,7 @@ const suave = (p: number) => Easing.inOut(Easing.cubic)(lim(p));
 /* ───────────────────────────── Línea de tiempo ───────────────────────────── */
 
 type Punto = [number, number];
-type Cuadro = { e?: Punto[]; p?: [number, number, number][] };
+type Cuadro = { e?: Punto[]; e2?: Punto[]; p?: [number, number, number][] };
 type Datos = { dur: Record<string, number>; pts: Record<string, Record<string, Cuadro>> };
 
 const useDatos = (ids: string[]) => {
@@ -72,7 +72,7 @@ const enCuadro = (pts: Record<string, Cuadro> | undefined, t: number): Cuadro | 
   const A = pts[String(a)], B = pts[String(b)] ?? A;
   if (!A) return null;
   const mix = <T extends number[]>(x?: T[], y?: T[]) => x?.map((p, i) => p.map((v, j) => v + ((y?.[i]?.[j] ?? v) - v) * k) as T);
-  return { e: mix(A.e, B.e), p: mix(A.p, B.p) };
+  return { e: mix(A.e, B.e), e2: mix(A.e2, B.e2), p: mix(A.p, B.p) };
 };
 const Pegado: React.FC<{ e: Punto[]; w: number; h: number; modo?: "multiply" | "screen"; radio?: number; brillo?: boolean; children: React.ReactNode }> = ({ e, w, h, modo, radio, brillo, children }) => {
   const est: React.CSSProperties = { position: "absolute", left: 0, top: 0, width: w, height: h, transformOrigin: "0 0", transform: matriz(w, h, e.map(([x, y]) => [x * W, y * H] as Punto)), overflow: "hidden", borderRadius: radio };
@@ -172,6 +172,19 @@ const Precio: React.FC<{ v: Extract<Vivo, { tipo: "precio" }> }> = ({ v }) => (
   </AbsoluteFill>
 );
 
+/** Foto real impresa (la valla, la foto que cae en la mesa, el tablón): `x`, `y` y `zoom` encuadran para que se lea el logo. */
+const Foto: React.FC<{ v: Extract<Vivo, { tipo: "foto" }>; src: string }> = ({ v, src }) => <Img src={staticFile(src)} style={{ width: 1200, height: 900, objectFit: "cover", objectPosition: `${v.x * 100}% ${v.y * 100}%`, transform: `scale(${v.zoom})`, transformOrigin: `${v.x * 100}% ${v.y * 100}%`, filter: "brightness(1.10) contrast(1.05) saturate(1.10)" }} />;
+/** Hoja con un nombre o una cifra impresos: para lo que no tiene foto (una persona, una familia, un año). Nunca imita el logo de nadie. */
+const Nota: React.FC<{ v: Extract<Vivo, { tipo: "nota" }> }> = ({ v }) => {
+  const ls = v.texto.split("\n"), tam = Math.min(300, (v.detalle ? 620 : 760) / (1.12 * ls.length), ...ls.map((l) => 1060 / anchoAnton(l)));
+  return (
+    <AbsoluteFill style={{ background: "#F6F1E4", alignItems: "center", justifyContent: "center", color: "#1A1712", textAlign: "center" }}>
+      {ls.map((l, i) => <div key={i} style={{ fontFamily: GRANDE, fontSize: tam, lineHeight: 1.12, textTransform: "uppercase", whiteSpace: "nowrap", letterSpacing: 1 }}>{l}</div>)}
+      {v.detalle ? <div style={{ fontFamily: TEXTO, fontWeight: 700, fontSize: 62, letterSpacing: -1.5, marginTop: 26, color: "#8E1B14" }}>{v.detalle}</div> : null}
+    </AbsoluteFill>
+  );
+};
+
 /** Sello grande arriba ("INVENTADO"), que cae cuando se dice la palabra. */
 const Sello: React.FC<{ texto: string; q: number }> = ({ texto, q }) => (
   <div style={{ position: "absolute", left: 0, right: 0, top: 232, textAlign: "center", transform: `rotate(-6deg) scale(${1.9 - 0.9 * sale(q)})`, opacity: lim(q * 1.6) }}>
@@ -230,11 +243,8 @@ const Plano: React.FC<{ s: Seg; k: number; segs: Seg[]; sig?: Seg; d: Datos; g: 
       {c?.e && v?.tipo === "palabras" ? <Pegado e={c.e} w={1000} h={1100} modo="screen" brillo><Palabras v={v} t={t} tiempos={v.pasos.map((p, i) => (p.al ? rel(p.al) : null) ?? falta * ((i + 1) / (v.pasos.length + 0.4)))} /></Pegado> : null}
       {c?.e && v?.tipo === "lineas" ? <Pegado e={c.e} w={1200} h={1000} modo="screen" brillo><Lineas v={v} t={t} /></Pegado> : null}
       {c?.e && v?.tipo === "precio" ? <Pegado e={c.e} w={900} h={640} modo="multiply"><Precio v={v} /></Pegado> : null}
-      {c?.e && v?.tipo === "foto" && tc >= (v.desde ?? 0) && e.imagenes[v.n - 1]?.archivo ? (
-        <Pegado e={c.e} w={1200} h={900} modo="multiply">
-          <Img src={staticFile(e.imagenes[v.n - 1].archivo!)} style={{ width: 1200, height: 900, objectFit: "cover", transform: `scale(${v.zoom})`, transformOrigin: `${v.x * 100}% ${v.y * 100}%`, filter: "brightness(1.10) contrast(1.05) saturate(1.10)" }} />
-        </Pegado>
-      ) : null}
+      {([[v, c?.e], [toma.vivo2, c?.e2]] as const).map(([x, q], i) =>
+        !x || !q || (x.tipo === "foto" && tc < (x.desde ?? 0)) ? null : x.tipo === "foto" && e.imagenes[x.n - 1]?.archivo ? <Pegado key={i} e={q} w={1200} h={900} modo="multiply"><Foto v={x} src={e.imagenes[x.n - 1].archivo!} /></Pegado> : x.tipo === "nota" ? <Pegado key={i} e={q} w={1200} h={900} modo="multiply"><Nota v={x} /></Pegado> : null)}
       </AbsoluteFill>
       {toma.sello && sello !== null && t >= sello ? <Sello texto={toma.sello.texto} q={(t - sello) / 0.13} /> : null}
       {num !== null && c?.p ? <Numeros pts={c.p} t={t} desde={num} /> : null}
@@ -252,12 +262,13 @@ const Marcado: React.FC<{ t: string }> = ({ t }) => <>{t.split(/(\[\[[^\]]+\]\])
 const anchoAnton = (t: string) => [...t.toUpperCase()].reduce((n, x) => n + (/[.,:;'!¡|I1]/.test(x) ? 0.27 : /\s/.test(x) ? 0.23 : /[MW]/.test(x) ? 0.62 : 0.475), 0);
 /** El cuadro 0 es la portada: el título va sobre la escena más fuerte y se va antes del primer cambio de toma. Cada línea (\n) llena el ancho.
  *  Va debajo de y=240 porque el perfil de Instagram y el de TikTok recortan a 3:4 (de y=240 a y=1680). */
-const Titulo: React.FC<{ texto: string; hasta: number }> = ({ texto, hasta }) => {
+const Titulo: React.FC<{ texto: string; hasta: number; dia?: number; arriba?: number }> = ({ texto, hasta, dia, arriba = 254 }) => {
   const f = useCurrentFrame();
   if (f >= hasta) return null;
   const p = interpolate(f, [hasta - 6, hasta], [0, 1], clamp);
   return (
-    <div style={{ position: "absolute", left: 60, right: 60, top: 254, textAlign: "center", fontFamily: GRANDE, textTransform: "uppercase", color: "#fff", textShadow: SOMBRA, letterSpacing: 0.5, opacity: 1 - p, transform: `translateY(${-24 * p}px)` }}>
+    <div style={{ position: "absolute", left: 60, right: 60, top: arriba, textAlign: "center", fontFamily: GRANDE, textTransform: "uppercase", color: "#fff", textShadow: SOMBRA, letterSpacing: 0.5, opacity: 1 - p, transform: `translateY(${-24 * p}px)` }}>
+      {dia ? <div style={{ marginBottom: 14 }}><span style={{ display: "inline-block", background: ORO, color: "#15100A", textShadow: "none", fontSize: 66, lineHeight: 1, padding: "12px 28px 14px", borderRadius: 12, letterSpacing: 1 }}>DÍA {dia}</span></div> : null}
       {texto.split("\n").map((l, i) => <div key={i} style={{ fontSize: Math.min(168, 930 / anchoAnton(l.replace(/\[\[|\]\]/g, ""))), lineHeight: 1.13, whiteSpace: "nowrap" }}><Marcado t={l} /></div>)}
     </div>
   );
@@ -331,7 +342,40 @@ const Grano: React.FC = () => {
 };
 const Son: React.FC<{ n: string; v?: number; en: number }> = ({ n, v = 0.35, en }) => <Sequence from={Math.max(0, Math.round(en))} layout="none"><Audio src={staticFile(`sonidos/${n}.mp3`)} volume={v} /></Sequence>;
 
-export const CineVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica, efectos }) => {
+/** John habla abajo y arriba va una escena del video con el título (el Día, E9). Al cerrar: a quién hay que etiquetar. */
+const PARTE = 960;
+const Partida: React.FC<{ src: string; texto: string; dur: number; toma: string; desde: number; largo: number; children?: React.ReactNode }> = ({ src, texto, dur, toma, desde, largo, children }) => {
+  const f = useCurrentFrame(), { fps } = useVideoConfig(), o = interpolate(f, [0, 4, dur - 4, dur], [0, 1, 1, 0], clamp);
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      <div style={{ position: "absolute", left: 0, top: 0, width: W, height: PARTE, overflow: "hidden" }}>
+        <OffthreadVideo src={staticFile(`cine/${toma}.mp4`)} startFrom={Math.round(desde * fps)} playbackRate={Math.min(1, Math.max(0.4, (largo - desde - 0.1) / (dur / fps)))} muted style={{ position: "absolute", left: 0, top: -(H * 0.5 - PARTE / 2), width: W, height: H, objectFit: "cover" }} />
+        <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,.10) 55%, rgba(0,0,0,.55) 100%)" }} />
+        {children}
+      </div>
+      <div style={{ position: "absolute", left: 0, top: PARTE, width: W, height: H - PARTE, overflow: "hidden", borderTop: `6px solid ${ORO}` }}>
+        <OffthreadVideo src={staticFile(src)} style={{ position: "absolute", left: 0, top: -640, width: W, height: H }} />
+      </div>
+      <div style={{ position: "absolute", left: 60, right: 60, top: PARTE - 150, height: 130, display: "flex", alignItems: "flex-end", justifyContent: "center", textAlign: "center", opacity: o, fontFamily: TEXTO, fontWeight: 800, fontSize: texto.length > 60 ? 46 : 56, lineHeight: 1.12, letterSpacing: -1.4, color: "#fff", textShadow: SOMBRA }}>{texto}</div>
+    </AbsoluteFill>
+  );
+};
+export const CineVideo: React.FC<VideoProps> = (x) => {
+  const { fps, durationInFrames: total } = useVideoConfig(), { guion: g, apertura: a, cierre: c } = x;
+  const nA = a ? Math.round(a.duracion * fps) : 0, nC = c ? Math.round(c.duracion * fps) : 0, ids = React.useMemo(() => g.escenas.flatMap((e) => e.cine?.tomas.map((t) => t.id) ?? []), [g]);
+  const d = useDatos(a || c ? ids : []);
+  if (!a && !c) return <CuerpoCine {...x} />;
+  if (!d) return <AbsoluteFill style={{ background: "#000" }} />;
+  const otra = ids.find((id) => id !== ids[0]) ?? ids[0], fin = ids[ids.length - 1];
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      {a ? <Sequence durationInFrames={nA}><Partida src={a.src} texto={a.texto} dur={nA} toma={otra} desde={0} largo={d.dur[otra] ?? 3}>{g.portada?.texto ? <Titulo texto={g.portada.texto} hasta={nA + 20} dia={g.dia?.n} arriba={150} /> : null}</Partida></Sequence> : null}
+      <Sequence from={nA} durationInFrames={total - nA - nC}><CuerpoCine {...x} sinTitulo={nA > 0} /></Sequence>
+      {c ? <Sequence from={total - nC} durationInFrames={nC}><Partida src={c.src} texto={c.texto} dur={nC} toma={fin} desde={0} largo={d.dur[fin] ?? 3}>{g.dia ? <Titulo texto={`[[Etiqueta]] a\n${g.dia.marca}`} hasta={nC + 20} arriba={270} /> : null}</Partida></Sequence> : null}
+    </AbsoluteFill>
+  );
+};
+const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, timing, audio, musica, efectos, sinTitulo }) => {
   const { fps, durationInFrames: total } = useVideoConfig();
   const segs = React.useMemo(() => segmentos(g, timing, fps, total), [g, timing, fps, total]);
   const d = useDatos(segs.map((s) => s.toma.id));
@@ -344,7 +388,7 @@ export const CineVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, music
       {segs.map((s, i) => { const pre = s.toma.entra === "fundido" ? FUN : 0; return <Sequence key={i} from={s.from - pre} durationInFrames={s.dur + pre}><Plano s={s} k={i} segs={segs} sig={segs[i + 1]} d={d} g={g} timing={timing} /></Sequence>; })}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.34) 0%, rgba(0,0,0,0) 24%, rgba(0,0,0,0) 56%, rgba(0,0,0,.42) 74%, rgba(0,0,0,.50) 100%)" }} />
       <Grano />
-      {titulo ? <Titulo texto={titulo} hasta={Math.min(corte, Math.round(2.9 * fps))} /> : null}
+      {titulo && !sinTitulo ? <Titulo texto={titulo} dia={g.dia?.n} hasta={Math.min(corte, Math.round(2.9 * fps))} /> : null}
       {g.escenas.map((e, i) => {
         const x = e.cine; if (!x) return null;
         const ws = palabrasDe(timing, i), ini = timing.escenas[i].inicio, fin = i + 1 < g.escenas.length ? timing.escenas[i + 1].inicio : total / fps;
@@ -368,7 +412,7 @@ export const CineVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, music
       {efectos ? segs.map((s, i) => (
         <React.Fragment key={i}>
           {s.toma.entra === "empuje" ? <Son n="whoosh" v={0.22} en={s.from - 7} /> : null}
-          {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} en={s.from + (x.en ?? 0) * fps} />)}
+          {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)}
         </React.Fragment>
       )) : null}
     </AbsoluteFill>

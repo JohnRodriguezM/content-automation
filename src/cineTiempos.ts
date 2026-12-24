@@ -15,6 +15,11 @@ export const cuando = (ws: Palabra[], al: string) => {
   const [w, n] = al.split("#");
   return ws.filter((p) => llave(p.texto) === llave(w))[Number(n ?? 1) - 1]?.inicio ?? null;
 };
+/** Un momento escrito como número (segundos desde que entra la toma) o como "@palabra±s" (cuando se dice esa palabra). */
+export const momento = (v: number | string | undefined, ws: Palabra[], ini: number) => {
+  const m = typeof v === "string" ? v.match(/^@(.+?)([+-]\d*\.?\d+)?$/) : null;
+  return m ? Math.max(0, (cuando(ws, m[1]) ?? ini) - ini + Number(m[2] ?? 0)) : Number(v ?? 0);
+};
 export const palabrasDe = (t: Timing, i: number) => t.palabras.filter((p) => p.inicio >= t.escenas[i].inicio - 0.01 && p.inicio < t.escenas[i].fin - 0.001);
 
 /** Qué toma va en cada momento (en cuadros). Un acercamiento es un segmento aparte que `sigue` la misma toma. */
