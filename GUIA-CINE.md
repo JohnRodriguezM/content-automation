@@ -5,8 +5,8 @@ bien estructurado en contar una historia que sea atrapante, y se queden ahí esc
 los videos de marcas".
 
 **Estado (John, 24-dic): solo para los videos de IA, y ahí al 100 %** ("los de IA 100% en cine y los de marcas en el formato que habiamos
-definido Ayer, osea sin nada de cine"). La referencia son los dos del 26-dic: `guiones/2026-12-26-de-donde-saca-chatgpt.json` y
-`guiones/2026-12-26-cuanta-agua-chatgpt.json`. Van sin la cara de John y duran cerca de 1 minuto. Los de marcas siguen con GUIA-GUIONES.md
+definido Ayer, osea sin nada de cine"). La referencia son los seis del 26 al 28-dic (`guiones/2026-12-2[678]-*` con `"plantilla": "cine"`);
+los más logrados, `2026-12-28-la-ia-que-chantajeo` (historia) y `2026-12-27-chatgpt-se-acuerda-de-ti` (explicación). Van sin la cara de John y duran cerca de 1 minuto. Los de marcas siguen con GUIA-GUIONES.md
 (Diseño Impacto) y no llevan `cine`; lo que esta guía dice de historia y ritmo también les sirve, lo de las tomas no.
 
 (El punto medio, con `cine` solo en el gancho y la respuesta de la plantilla de siempre, se probó el 23-dic en la noche y John lo descartó. El
@@ -56,6 +56,30 @@ la historia.
 - **Logos, productos y tiendas: siempre foto real** (en la valla o impresa). En 3D no se recrean marcas, personajes ni billetes de verdad;
   un nombre en letra neutra sí.
 - Los documentos y escenas que representan un hecho real llevan "Recreación" en `fuente`.
+
+## Un video de IA, de la idea al guion
+
+1. **Tema.** De los dos del día, uno es una **historia que pasó** (una prueba, un error, un experimento, con alguien adentro y un giro) y el otro
+   **explica algo que la gente usa** y que no cuadra ("ChatGPT no se acuerda de ti"). Una noticia sirve si se entiende sin saber de IA y cabe en
+   un minuto. Si hay una fecha que ayude de verdad, se usa (Día de los Inocentes: la IA que inventa).
+2. **Texto: 9 o 10 escenas, 140 a 175 palabras (50-60 s).** Escena 1: el choque en máximo 10 palabras y la pregunta. Una pista temprana que se
+   paga después ("ya no sabe cómo te llamas" → "ahí estaba tu nombre"). La respuesta en la 6 o la 7. Una comparación de la vida de acá (el Icfes, el
+   almuerzo, el primo). Al final, el matiz honesto contado como giro ("con un detalle: pudieron haber leído sobre la prueba").
+3. **La pantalla muestra la prueba, no un resumen:** el chat, los correos, la hoja del examen, las barras con "?" hasta que se dice quién gana.
+   Personajes y ejemplos inventados, con nombre (Laura, Kyle) y marcados "Ejemplo ilustrativo" en `fuente` o en el caption.
+4. **Verdad.** Mínimo 2 fuentes, una primaria. Si fue una prueba, se dice en la escena 2. Lo que dice una empresa de sí misma va con "según" o
+   "cree". Los límites del estudio van en el caption. La cifra en pantalla lleva su `fuente`.
+5. **Tomas:** 2 o 3 por escena, máximo 2 frases seguidas en el muro, y la primera toma distinta a la que abrió los últimos 4 videos de IA.
+6. **Cierre** de 3 a 9 palabras que se contesta con algo propio y que no se haya usado en los últimos 10 videos.
+
+Lo que hubo que corregir en los primeros seis (para no repetirlo):
+
+- La primera imagen es la portada: la escena arranca ya prendida (`desde`), con el título sobre algo oscuro.
+- Una pantalla vacía más de 1 segundo se siente como un error: algo se escribe mientras llega la palabra.
+- En `chat`, sin `respuesta`, la pregunta se demora 1,5 s en salir. Si tiene que verse de una, van `respuesta` y `responde`.
+- Acercarse mucho a un texto lo corta por los lados o lo tapa con los subtítulos: el muro va con `zoom` 1.2 a 1.27.
+- Un golpe encima de la frase del gancho tapa la voz: máximo 0,3. En una palabra del medio, máximo 0,4.
+- `dato` tapa lo que esté en la parte de arriba del muro: con pantalla, la cifra va adentro de la pantalla.
 
 ## Las tomas (blender/cine/tomas; se ven en Drive JOHN/_cine)
 
@@ -136,7 +160,7 @@ la historia.
   casi lo mismo (un contrato → `contrato-vendido`; una foto → `valla`).
 - El primer corte puede llegar en menos de 1 segundo: el título aguanta hasta el siguiente (mínimo 1,9 s) para que se alcance a leer.
 - Por video, máximo 4 tomas a la medida: las demás, de la biblioteca. Lo que diga un contrato, un tablero o un letrero sale de las fuentes
-  del guion, igual que la narración. Cada toma nueva de 5 s son entre 40 minutos y 2 horas de una máquina (se reparten entre varias).
+  del guion, igual que la narración. Cada toma nueva de 5 s son entre 6 y 15 minutos del Mac de John (chip M4), si está prendido y conectado.
 - `npx tsx pipeline/validar.ts` revisa que las tomas existan, que las palabras se digan y que no falte nada.
 
 ## Cómo se produce
