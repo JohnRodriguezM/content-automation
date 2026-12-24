@@ -19,7 +19,7 @@ export UV_INSTALL_DIR="$B/bin" UV_NO_MODIFY_PATH=1 UV_PYTHON_INSTALL_DIR="$B/pyt
 echo "listo"
 di "3/5 Permiso para subir las escenas"
 # Con tu sesión de GitHub de siempre: sube una rama de prueba y la borra
-"$B/venv/bin/python" "$B/repo/blender/cine/mac/cola.py" --permiso 2>&1 | tail -1 | tee "$B/permiso-salida.txt"
+"$B/venv/bin/python" "$B/repo/blender/cine/mac/cola.py" --permiso 2>&1 | tail -1 | tee "$B/permiso-salida.txt" || true
 grep -q "PERMISO ok" "$B/permiso-salida.txt" || { echo; echo "GitHub no dejó subir. Inicia sesión en la Terminal (con 'gh auth login') y vuelve a correr este comando."; exit 1; }
 di "4/5 Prueba de velocidad (la primera vez tarda varios minutos: prepara la tarjeta gráfica)"
 caffeinate -i "$B/venv/bin/python" "$B/repo/blender/cine/mac/cola.py" --prueba | grep -E "MEDIDA|dispositivo|falló|Error" | tee "$B/velocidad.txt" || { echo "La prueba falló. Mándale a Claude el archivo $B/registro.txt"; exit 1; }
