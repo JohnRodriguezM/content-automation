@@ -4,8 +4,9 @@ John, 23-dic: "que todo se sienta muy real y que el storytelling vaya relacionad
 bien estructurado en contar una historia que sea atrapante, y se queden ahí escuchando hasta el final, tanto en los videos de IA como en
 los videos de marcas".
 
-**Estado: en muestras.** Nada de esto entra al calendario hasta que John apruebe las dos muestras (`muestras/`). Mientras tanto, los
-guiones diarios siguen con GUIA-GUIONES.md y GUIA-IA.md.
+**Estado: aprobado por John el 23-dic** ("Si hazlo, està genial esto"), con las dos muestras de `muestras/` como referencia. Jumbo contra
+Alkosto sale así el 24-dic a las 19:30 y los guiones nuevos, desde el 26-dic. Los que no digan `"plantilla": "cine"` siguen con
+GUIA-GUIONES.md y GUIA-IA.md. La cara de John: solo en el Día (la pone el render, partida con una escena); los demás van sin cara, como las muestras.
 
 ## En qué segundo se va la gente (TikTok, 234 videos con curva, 9-nov a 23-dic)
 
@@ -58,7 +59,7 @@ la historia.
 |---|---|---|
 | duelo (`vista: "lado"`) | dos marcas que chocan | choque, colores |
 | monedas | cuánto vende cada uno; una pérdida que se derrumba | valores, cae, armada, tc, lento (0,055 = cámara lenta) |
-| balanza | quién pesa más | gana, pesos |
+| balanza | quién pesa más, o un empate | gana ("izq", "der", "empate"), pesos |
 | tablero | un año o una cifra que gira hasta quedar (y puede cambiar a otra) | lineas, lineas2, t2, paso (0,055 = rápido), color |
 | letras | un nombre: la respuesta | lineas, metal, tono |
 | contrato | compró, vendió, firmó, le negaron | sello, titulo, lineas, tc |
@@ -66,6 +67,12 @@ la historia.
 | fabrica | lo produce, cuánto se fabrica | color, tapa, producto |
 | gondola | el supermercado, el precio (etiqueta en blanco para el precio real) | modo, carrito |
 | valla | la foto real de la marca; las lámparas prenden en la palabra | prende, falla |
+| foto_mesa | una foto real impresa cae sobre el escritorio (la marca, el lugar, el producto) | lado (−1 o 1), cae |
+| tablon | "¿de quién es?": un hilo rojo sale de la foto de la marca y llega a su dueño (`vivo` y `vivo2`) | llega |
+| tiendas | abre tiendas sin parar: una cuadra donde las persianas suben una tras otra; o las cierra | accion, letrero, neon, paso |
+| vehiculo | un bus de noche o un tren en el túnel, de frente, con aviso de luces | tipo, letrero, llega, sigue, color |
+| liquido | una bebida cae sobre hielo (`vaso`); mezclar un ingrediente o exprimir limón (`lab`) | modo, color, cae, ini, fin |
+| costura | la ropa: aguja, tela y puntada en primerísimo plano | tela, color, hilo, ritmo, para |
 | tierra | de qué país es, a cuántos llega | centro, pares, sale |
 | robot_retrato | la IA: mira, duda, sonríe | color, ojos, gesto |
 | pantallas (telefono, monitor, muro) | un chat, código, la IA escogiendo palabras | tipo, tono, robot |
@@ -92,11 +99,14 @@ la historia.
 - `al` = la palabra en la que entra la toma ("sigue#2" = la segunda vez que se dice). La misma toma en dos frases seguidas continúa.
 - `zoom` (1,15 a 1,45) y `foco` = la misma toma de antes, cortada a un encuadre más cerrado. Va con la palabra (`al`) y no reinicia la escena.
 - `desde` = segundo de la toma en que arranca, para saltarse la entrada.
-- `vivo` = lo que se pega con la perspectiva exacta: `chat`, `palabras`, `lineas`, `foto`, `precio`.
+- `vivo` = lo que se pega con la perspectiva exacta: `chat`, `palabras`, `lineas`, `foto`, `precio`, `nota` (una hoja con un nombre o una cifra
+  impresa, para lo que no tiene foto: una familia, un socio, un porcentaje). En el tablón, `vivo` es la primera y `vivo2` la segunda.
+- La foto se encuadra con `x`, `y` (centro, 0 a 1) y `zoom`: que se lea el logo y que no salga gente reconocible. `"esc": 1` usa la foto de otra
+  escena (pedir dos veces la misma foto no funciona: la segunda llega vacía).
 - `sello` = una palabra que cae grande. Con `tras` cae un pelo después de la palabra, para no taparla: `{"texto": "INVENTADO", "al": "perfecto", "tras": 0.34}`.
 - `tacha` (en `cine`, no en la toma) = lo que NO hay, tachado mientras se dice: `[{"texto": "libros", "al": "libro"}]`.
 - `dato` = cifra grande arriba, cuando se dice; en rojo si empieza con "−".
-- `sonidos` = efecto, volumen (`v`) y segundo de la toma (`en`). Los golpes van en los silencios o justo después de la palabra clave; todo lo
+- `sonidos` = efecto, volumen (`v`) y segundo desde que entra la toma (`en`: un número, o `"@palabra-0.1"` para que caiga con esa palabra). Los golpes van en los silencios o justo después de la palabra clave; todo lo
   demás queda 8 a 12 dB por debajo de la voz (se mide con el paso `audio` de `scripts/cine-prueba.ts`).
 - `id` = nombre en la biblioteca (`blender/cine/plan.json`): sirve para cualquier video y ya está hecha.
 - `haz` = una toma a la medida de este video (una cifra, un año, un nombre en el contrato). El `id` lo pones tú, distinto a los de la
@@ -108,19 +118,27 @@ la historia.
   "lineas": ["Vende: Carrefour Colombia", "Precio: US$ 2.600 millones"]}}}
 ```
 
-- Por video, máximo 3 tomas a la medida: las demás, de la biblioteca. Lo que diga un contrato, un tablero o un letrero sale de las fuentes
+- `si_falta` = la toma de la biblioteca que la reemplaza si a la hora de publicar no alcanzó a hacerse. Toda toma nueva lleva una que cuente
+  casi lo mismo (un contrato → `contrato-vendido`; una foto → `valla`).
+- El primer corte puede llegar en menos de 1 segundo: el título aguanta hasta el siguiente (mínimo 1,9 s) para que se alcance a leer.
+- Por video, máximo 4 tomas a la medida: las demás, de la biblioteca. Lo que diga un contrato, un tablero o un letrero sale de las fuentes
   del guion, igual que la narración. Cada toma nueva de 5 s son entre 40 minutos y 2 horas de una máquina (se reparten entre varias).
 - `npx tsx pipeline/validar.ts` revisa que las tomas existan, que las palabras se digan y que no falte nada.
 
 ## Cómo se produce
 
-`producir-cine.yml` hace todo: la voz, las tomas que falten, el video, la portada y la hoja de cuadros, y lo deja en Drive `JOHN/<fecha>/`
-como cualquier otro. Lo que ya está en Drive no se vuelve a hacer: cambiar el caption o un subtítulo cuesta 5 minutos; cambiar una frase
-rehace solo las tomas a la medida que dependan de ella.
+1. El guion entra a `guiones/` y `producir-cine.yml` hace la voz, resuelve los `"@palabra"` y mira qué tomas faltan en Drive (`JOHN/_cine/tomas`).
+2. Lo que falte va a la cola (`blender/cine/cola.json`) y **lo renderiza el Mac de John** (`blender/cine/mac/cola.py`, que él instaló con
+   `instalar.sh`): primero los videos con fecha; de noche, la biblioteca. Cada toma terminada sube sola y `recibir-toma.yml` la guarda en Drive.
+3. Cuando llega la última, el video se arma solo y queda en `JOHN/<fecha>/` como `<id>-john-cine.mp4`.
+4. **Plan B:** `cine-vigilante.yml` revisa hoy y mañana. Si faltan menos de 9 horas para la franja y la toma no llegó, arma el video con
+   `si_falta` o con la escena que más se le parece. Ninguna franja se queda vacía porque el Mac estuvo apagado.
 
-- Un segundo de video son 24 cuadros de 15 a 80 s de máquina cada uno. Con 12 trabajos a la vez, 10 s de tomas nuevas tardan unos 15 a 25
-  minutos. En toda la cuenta corren 20 trabajos a la vez: siempre quedan libres los que publican a su hora.
-- Para agregar algo a la biblioteca: se escribe en `blender/cine/plan.json`, se mira con `cine.yml modo=foto` y se renderiza con `modo=video`.
+- `node pipeline/cola-cine.mjs estado` dice qué falta. Lo que ya está en Drive no se vuelve a hacer: cambiar el caption cuesta 5 minutos;
+  cambiar una frase rehace solo las tomas a la medida que dependan de ella.
+- **Nada de renderizar escenas a diario en GitHub** (`donde=nube`): sus términos reservan esas máquinas para el código del repositorio y ahí
+  corre todo lo que publica. Es solo para una urgencia, avisándole a John.
+- Para agregar algo a la biblioteca: se escribe en `blender/cine/plan.json` con `"biblioteca": true` y su `orden`; el Mac la hace esa noche.
 - Muestras que John tiene que aprobar: `cine-muestra.yml` (`paso=voz`, luego `paso=video`). Quedan en `JOHN/_cine/muestras`, fuera del
   calendario. `paso=calendario` pone una muestra aprobada en lugar del video de ese día, y `volver=1` lo deshace.
 - Para revisar en segundos: `scripts/cine-prueba.ts` (cuadros sueltos, video chiquito o solo la mezcla de sonido).

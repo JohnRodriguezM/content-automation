@@ -172,6 +172,8 @@ const Precio: React.FC<{ v: Extract<Vivo, { tipo: "precio" }> }> = ({ v }) => (
   </AbsoluteFill>
 );
 
+/** La foto que pide la toma: de su escena, o de otra (`esc`). */
+const fotoDe = (g: Guion, esc: number, v?: Vivo) => (v?.tipo === "foto" ? g.escenas[v.esc ? v.esc - 1 : esc]?.imagenes[v.n - 1] : undefined);
 /** Foto real impresa (la valla, la foto que cae en la mesa, el tablón): `x`, `y` y `zoom` encuadran para que se lea el logo. */
 const Foto: React.FC<{ v: Extract<Vivo, { tipo: "foto" }>; src: string }> = ({ v, src }) => <Img src={staticFile(src)} style={{ width: 1200, height: 900, objectFit: "cover", objectPosition: `${v.x * 100}% ${v.y * 100}%`, transform: `scale(${v.zoom})`, transformOrigin: `${v.x * 100}% ${v.y * 100}%`, filter: "brightness(1.10) contrast(1.05) saturate(1.10)" }} />;
 /** Hoja con un nombre o una cifra impresos: para lo que no tiene foto (una persona, una familia, un año). Nunca imita el logo de nadie. */
@@ -244,7 +246,7 @@ const Plano: React.FC<{ s: Seg; k: number; segs: Seg[]; sig?: Seg; d: Datos; g: 
       {c?.e && v?.tipo === "lineas" ? <Pegado e={c.e} w={1200} h={1000} modo="screen" brillo><Lineas v={v} t={t} /></Pegado> : null}
       {c?.e && v?.tipo === "precio" ? <Pegado e={c.e} w={900} h={640} modo="multiply"><Precio v={v} /></Pegado> : null}
       {([[v, c?.e], [toma.vivo2, c?.e2]] as const).map(([x, q], i) =>
-        !x || !q || (x.tipo === "foto" && tc < (x.desde ?? 0)) ? null : x.tipo === "foto" && e.imagenes[x.n - 1]?.archivo ? <Pegado key={i} e={q} w={1200} h={900} modo="multiply"><Foto v={x} src={e.imagenes[x.n - 1].archivo!} /></Pegado> : x.tipo === "nota" ? <Pegado key={i} e={q} w={1200} h={900} modo="multiply"><Nota v={x} /></Pegado> : null)}
+        !x || !q || (x.tipo === "foto" && tc < (x.desde ?? 0)) ? null : x.tipo === "foto" && fotoDe(g, s.esc, x)?.archivo ? <Pegado key={i} e={q} w={1200} h={900} modo="multiply"><Foto v={x} src={fotoDe(g, s.esc, x)!.archivo!} /></Pegado> : x.tipo === "nota" ? <Pegado key={i} e={q} w={1200} h={900} modo="multiply"><Nota v={x} /></Pegado> : null)}
       </AbsoluteFill>
       {toma.sello && sello !== null && t >= sello ? <Sello texto={toma.sello.texto} q={(t - sello) / 0.13} /> : null}
       {num !== null && c?.p ? <Numeros pts={c.p} t={t} desde={num} /> : null}
@@ -381,7 +383,7 @@ const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, 
   const d = useDatos(segs.map((s) => s.toma.id));
   const destacar = React.useMemo(() => new Set(g.escenas.flatMap((e) => e.destacar.map(llave))), [g]);
   const volumen = React.useMemo(() => volumenMusica(timing.palabras, fps, total, MUSICA[musica ?? ""]?.[1] ?? 0.2), [timing, fps, total, musica]);
-  const titulo = g.portada?.texto, corte = segs[1]?.from ?? Math.round(2.4 * fps);
+  const titulo = g.portada?.texto, corte = segs.find((s) => s.from >= 1.9 * fps)?.from ?? Math.round(2.4 * fps); // si el primer corte es muy rápido, el título aguanta hasta el siguiente para que se alcance a leer
   if (!d) return <AbsoluteFill style={{ background: "#000" }} />;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
@@ -402,7 +404,7 @@ const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, 
             {x.dato && z > a + 6 ? <Sequence from={a} durationInFrames={z - a}><Dato valor={x.dato.valor} etiqueta={x.dato.etiqueta} dur={z - a} /></Sequence> : null}
             {x.tacha?.length ? <Tachados xs={x.tacha.map((q) => ({ texto: q.texto, f: Math.round(((cuando(ws, q.al) ?? ini) - ANTES) * fps) }))} hasta={Math.round((x.tomas.find((q) => q.numeros)?.numeros ? cuando(ws, x.tomas.find((q) => q.numeros)!.numeros!) ?? fin : fin) * fps)} /> : null}
             {x.fuente ? pie(fa, Math.min(Math.round(fin * fps) - 2, tope) - fa, x.fuente, 27) : null}
-            {suyas.map((q) => { const c = q.toma.vivo?.tipo === "foto" ? e.imagenes[q.toma.vivo.n - 1]?.credito : null; return c ? <React.Fragment key={q.from}><Sequence from={q.from} durationInFrames={q.dur}><div style={{ position: "absolute", left: 70, right: 70, top: x.fuente && q === ult ? 196 : 156, textAlign: "center", fontFamily: TEXTO, fontWeight: 500, fontSize: 22, color: "rgba(255,255,255,.66)", textShadow: SOMBRA }}>{c}</div></Sequence></React.Fragment> : null; })}
+            {suyas.map((q) => { const c = [...new Set([q.toma.vivo, q.toma.vivo2].flatMap((v) => fotoDe(g, i, v)?.credito ?? []))].join(" · "); return c ? <React.Fragment key={q.from}><Sequence from={q.from} durationInFrames={q.dur}><div style={{ position: "absolute", left: 70, right: 70, top: x.fuente && q === ult ? 196 : 156, textAlign: "center", fontFamily: TEXTO, fontWeight: 500, fontSize: 22, color: "rgba(255,255,255,.66)", textShadow: SOMBRA }}>{c}</div></Sequence></React.Fragment> : null; })}
           </React.Fragment>
         );
       })}

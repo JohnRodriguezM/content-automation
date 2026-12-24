@@ -46,9 +46,9 @@
       "vivo": {
        "tipo": "foto",
        "n": 1,
-       "x": 0.5,
-       "y": 0.5,
-       "zoom": 1.0
+       "x": 0.475,
+       "y": 0.62,
+       "zoom": 1.75
       },
       "si_falta": "valla",
       "sonidos": [
@@ -211,9 +211,9 @@
       "vivo": {
        "tipo": "foto",
        "n": 1,
-       "x": 0.5,
-       "y": 0.5,
-       "zoom": 1.0
+       "x": 0.455,
+       "y": 0.34,
+       "zoom": 2.4
       },
       "vivo2": {
        "tipo": "nota",
@@ -254,9 +254,9 @@
       "vivo": {
        "tipo": "foto",
        "n": 1,
-       "x": 0.5,
-       "y": 0.5,
-       "zoom": 1.0
+       "x": 0.42,
+       "y": 0.4,
+       "zoom": 1.45
       },
       "sonidos": [
        {
@@ -299,12 +299,7 @@
   {
    "bloque": "aprendizaje",
    "narracion": "[excited] La que ganó plata fue Olímpica: 80.000 millones, con la cuarta parte de las tiendas.",
-   "imagenes": [
-    {
-     "fuente": "commons",
-     "busqueda": "Tienda Olimpica Cúcuta feb 2022.jpg"
-    }
-   ],
+   "imagenes": [],
    "destacar": [
     "Olímpica",
     "80.000"
@@ -316,10 +311,11 @@
       "vivo": {
        "tipo": "foto",
        "n": 1,
-       "x": 0.5,
-       "y": 0.5,
-       "zoom": 1.0,
-       "desde": 1.27
+       "x": 0.475,
+       "y": 0.62,
+       "zoom": 1.75,
+       "desde": 1.27,
+       "esc": 1
       },
       "sonidos": [
        {

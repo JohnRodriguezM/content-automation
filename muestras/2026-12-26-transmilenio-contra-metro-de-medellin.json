@@ -53,7 +53,7 @@
        "p": {
         "tipo": "tren",
         "letrero": "¿DE QUIÉN ES?",
-        "llega": 2.1
+        "llega": 1.5
        }
       },
       "si_falta": "tierra",
@@ -221,9 +221,9 @@
       "vivo": {
        "tipo": "foto",
        "n": 1,
-       "x": 0.5,
-       "y": 0.5,
-       "zoom": 1.0
+       "x": 0.3,
+       "y": 0.55,
+       "zoom": 1.5
       },
       "si_falta": "valla",
       "sonidos": [
@@ -262,9 +262,9 @@
       "vivo": {
        "tipo": "foto",
        "n": 1,
-       "x": 0.5,
-       "y": 0.5,
-       "zoom": 1.0,
+       "x": 0.45,
+       "y": 0.505,
+       "zoom": 1.05,
        "desde": 1.27
       },
       "sonidos": [
@@ -304,12 +304,7 @@
   {
    "bloque": "aprendizaje",
    "narracion": "¿Y quién es el dueño del Metro? Mitad la ciudad, mitad Antioquia.",
-   "imagenes": [
-    {
-     "fuente": "commons",
-     "busqueda": "Estación San Antonio, Metro de Medellín - 01.jpg"
-    }
-   ],
+   "imagenes": [],
    "destacar": [
     "mitad"
    ],
@@ -326,9 +321,10 @@
       "vivo": {
        "tipo": "foto",
        "n": 1,
-       "x": 0.5,
-       "y": 0.5,
-       "zoom": 1.0
+       "x": 0.45,
+       "y": 0.505,
+       "zoom": 1.05,
+       "esc": 6
       },
       "vivo2": {
        "tipo": "nota",
@@ -441,6 +437,6 @@
  "plantilla": "cine",
  "cine": {
   "musica": "tension",
-  "portada": 0.7
+  "portada": 2.2
  }
 }

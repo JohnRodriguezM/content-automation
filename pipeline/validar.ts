@@ -169,7 +169,7 @@ function revisarCine(g: Guion, errores: string[], avisos: string[]) {
       } else if (!B[t.id] && !hechas.has(t.id)) errores.push(`${n}: la toma "${t.id}" no está en la biblioteca ni trae \`haz\``);
       if (k > 0 && !t.al) errores.push(`${n}: la toma ${k + 1} (${t.id}) necesita \`al\`: la palabra en la que entra`);
       mal(t.al, "al"); mal(t.sello?.al, "sello.al"); mal(t.numeros, "numeros");
-      for (const v of [t.vivo, t.vivo2]) if (v?.tipo === "foto" && !e.imagenes[v.n - 1]) errores.push(`${n}: la foto ${v.n} de "${t.id}" no está en \`imagenes\``);
+      for (const v of [t.vivo, t.vivo2]) if (v?.tipo === "foto" && !g.escenas[v.esc ? v.esc - 1 : i]?.imagenes[v.n - 1]) errores.push(`${n}: la foto ${v.n} de "${t.id}" no está en \`imagenes\``);
       if (t.vivo?.tipo === "palabras") t.vivo.pasos.forEach((p) => mal(p.al, "pasos.al"));
       for (const x of t.sonidos ?? []) if (!existsSync(path.join(RAIZ, "public/sonidos", `${x.n}.mp3`))) errores.push(`${n}: no existe el sonido "${x.n}"`); else if (typeof x.en === "string") mal(x.en.match(/^@(.+?)([+-]\d*\.?\d+)?$/)?.[1], "sonidos.en");
       if (t.zoom && t.id !== previa && i + k > 0) avisos.push(`${n}: \`zoom\` en "${t.id}" sin la misma toma antes: entra ya acercada`);
