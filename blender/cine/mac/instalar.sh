@@ -38,7 +38,7 @@ cat > "$AG" <<PL
 <key>StandardOutPath</key><string>/dev/null</string><key>StandardErrorPath</key><string>$B/errores.txt</string>
 </dict></plist>
 PL
-launchctl bootout "gui/$(id -u)/com.marcasdecolombia.cine" 2>/dev/null || true
+launchctl bootout "gui/$(id -u)/com.marcasdecolombia.cine" 2>/dev/null && sleep 3 || true
 launchctl bootstrap "gui/$(id -u)" "$AG"
 di "Listo."
 echo "Mientras el Mac esté prendido y conectado a la corriente, hace solo las escenas pendientes."
