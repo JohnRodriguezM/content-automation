@@ -8,9 +8,11 @@ on:
       paralelo: { type: string, default: "12" }
       por_tramo: { type: string, default: "12" }
       carpeta: { type: string, default: "" }
+      donde: { type: string, default: "mac" }
+      forzar: { type: string, default: "0" }
 
 permissions:
-  contents: read
+  contents: write
 
 env:
   RCLONE_CONFIG_DRIVE_TYPE: drive
@@ -26,6 +28,7 @@ jobs:
     outputs:
       id: ${{ steps.c.outputs.id }}
       matriz: ${{ steps.p.outputs.matriz }}
+      listo: ${{ steps.p.outputs.listo }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -58,11 +61,21 @@ jobs:
         with: { path: "public/audio/${{ steps.c.outputs.id }}-*", key: "voz-${{ steps.c.outputs.id }}-${{ steps.c.outputs.hash }}" }
       - name: Qué tomas faltan
         id: p
-        env: { MODO: video, CUADROS: "", POR: "${{ inputs.por_tramo }}", CINE_PLAN: out/cine/plan.json }
+        env: { MODO: video, CUADROS: "", POR: "${{ inputs.por_tramo }}", CINE_PLAN: out/cine/plan.json, DONDE: "${{ inputs.donde }}", FORZAR: "${{ inputs.forzar }}" }
         run: |
-          id=${{ steps.c.outputs.id }}; mkdir -p hay; rclone lsf drive:JOHN/_cine/tomas/ --files-only > hay/lista.txt; rclone copy drive:JOHN/_cine/tomas/ hay/ --include "*.plan.json"
+          set -euo pipefail; id=${{ steps.c.outputs.id }}; mkdir -p hay; rclone lsf drive:JOHN/_cine/tomas/ --files-only > hay/lista.txt; rclone copy drive:JOHN/_cine/tomas/ hay/ --include "*.plan.json"
           npx tsx pipeline/cine.ts plan "$GUION" "out/$id.timing.json" hay
-          if [ "$(jq length out/cine/plan.json)" = "0" ]; then echo "matriz=[]" >> "$GITHUB_OUTPUT"; else NOMBRES=todas python3 blender/cine/plan.py | grep '^matriz=' >> "$GITHUB_OUTPUT"; fi
+          n=$(jq length out/cine/plan.json); P=$(ls out/$id-*.props.json | head -1)
+          if [ "$n" = "0" ]; then echo "matriz=[]" >> "$GITHUB_OUTPUT"; echo "listo=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$DONDE" = "nube" ]; then NOMBRES=todas python3 blender/cine/plan.py | grep '^matriz=' >> "$GITHUB_OUTPUT"; echo "listo=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # Lo normal: las hace el Mac de John. Van a la cola y, cuando llega la última, recibir-toma.yml vuelve a lanzar este video.
+          echo "matriz=[]" >> "$GITHUB_OUTPUT"; cp out/cine/plan.json /tmp/pedido.json; para=$(jq -r --arg id "$id" '[.[]|select(.id==$id)][0].franja // "12:00"' temas/historial.json)
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main; git reset -q --hard origin/main; PLAN=/tmp/pedido.json PARA="${id:0:10}T$para" node pipeline/cola-cine.mjs pedir; git add blender/cine/cola.json; git diff --cached --quiet || git commit -qm "Cine: $n escena(s) pendientes de $id [skip ci]"
+            git push -q origin HEAD:main && break; sleep $((i * 3))
+          done
+          if [ "$FORZAR" = "1" ]; then npx tsx pipeline/cine.ts sustituir "$P" out/cine/plan.json hay; echo "listo=1" >> "$GITHUB_OUTPUT"; else echo "listo=0" >> "$GITHUB_OUTPUT"; echo "ESPERA: $n escena(s) en la cola del Mac"; fi
       - uses: actions/upload-artifact@v5
         with:
           name: base-${{ steps.c.outputs.id }}
@@ -104,7 +117,7 @@ jobs:
 
   armar:
     needs: [preparar, render]
-    if: always() && needs.preparar.result == 'success' && (needs.render.result == 'success' || needs.render.result == 'skipped')
+    if: always() && needs.preparar.result == 'success' && needs.preparar.outputs.listo == '1' && (needs.render.result == 'success' || needs.render.result == 'skipped')
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:

@@ -21,7 +21,7 @@ function aPython(x) {
   if (typeof x === "string") return JSON.stringify(x).replace(/[\u007f-\uffff]/g, (c) => `\\u${c.charCodeAt(0).toString(16).padStart(4, "0")}`);
   return JSON.stringify(x ?? null);
 }
-const [modo] = process.argv.slice(2), cola = leer("cola.json"), hechas = leer("hechas.json");
+const directo = process.argv[1]?.endsWith("cola-cine.mjs"), modo = directo ? process.argv[2] : "", cola = leer("cola.json"), hechas = leer("hechas.json");
 if (modo === "recibida") {
   const V = process.env.V, d = JSON.parse(readFileSync(process.env.DATOS, "utf8")), suyos = cola[V]?.guiones ?? [];
   hechas[V] = d.huella; if (cola[V] && huella(cola[V]) === d.huella) delete cola[V];

@@ -84,14 +84,21 @@ jobs:
           ARCHIVOS: ${{ steps.g.outputs.archivos }}
         run: |
           # Los videos de IA "explicados" (hasta 3:00) se renderizan por tramos en producir-largo.yml
-          largos=""; cortos=""
+          # Los de cine van por producir-cine.yml: si les falta alguna escena, la pide a la cola del Mac y se arman solos cuando llega
+          largos=""; cortos=""; cine=""
           for f in $ARCHIVOS; do
-            if [ -f "$f" ] && [ "$(jq -r '.formato // ""' "$f")" = "explicado" ]; then largos="$largos $f"; else cortos="$cortos $f"; fi
+            if [ -f "$f" ] && [ "$(jq -r '.plantilla // ""' "$f")" = "cine" ]; then cine="$cine $f"
+            elif [ -f "$f" ] && [ "$(jq -r '.formato // ""' "$f")" = "explicado" ]; then largos="$largos $f"; else cortos="$cortos $f"; fi
           done
           if [ -n "${cortos// /}" ]; then
             gh workflow run producir-video.yml --ref main -f guiones="${cortos# }"
             sleep 8
             echo "RENDER $(gh run list --workflow producir-video.yml -L 1 --json databaseId,url -q '.[0] | "\(.databaseId) \(.url)"')"
+          fi
+          if [ -n "${cine// /}" ]; then
+            gh workflow run producir-cine.yml --ref main -f guiones="${cine# }"
+            sleep 8
+            echo "RENDER $(gh run list --workflow producir-cine.yml -L 1 --json databaseId,url -q '.[0] | "\(.databaseId) \(.url)"') (cine)"
           fi
           if [ -n "${largos// /}" ]; then
             gh workflow run producir-largo.yml --ref main -f guiones="${largos# }"

@@ -2,7 +2,9 @@ name: Producir videos de cine
 
 # Guiones con "plantilla": "cine" (GUIA-CINE.md), de principio a fin:
 #   preparar → voz, tiempos y fotos; mira qué tomas ya están en Drive y qué falta (pipeline/cine.ts resuelve los "@palabra" con la voz)
-#   render   → las tomas que faltan, repartidas en trabajos (Blender Cycles sin tarjeta gráfica)
+#   si falta alguna → va a la cola del Mac de John (blender/cine/cola.json) y el video espera; al llegar la última se arma solo
+#   donde=nube → las hace GitHub, repartidas en trabajos. Solo para una urgencia: sus términos no permiten usarlo así a diario
+#   forzar=1 → no espera: cambia lo que falte por escenas de la biblioteca (lo usa cine-vigilante.yml cuando se acerca la hora)
 #   armar    → une las tomas, las guarda en Drive (JOHN/_cine/tomas) para reutilizarlas, arma el video y lo deja en JOHN/<fecha>
 # producir-video.yml ignora estos guiones. En toda la cuenta corren 20 trabajos a la vez: `paralelo` deja libres los que publican.
 on:
@@ -14,10 +16,12 @@ on:
       guiones: { description: "Guiones de cine separados por espacio. Vacío = los del último commit", required: false, default: "" }
       paralelo: { description: "Trabajos de render a la vez", required: false, default: "12" }
       por_tramo: { description: "Cuadros por trabajo", required: false, default: "12" }
+      donde: { description: "mac | nube (urgencias)", required: false, default: "mac" }
+      forzar: { description: "1 = armar ya con lo que haya", required: false, default: "0" }
       carpeta: { description: "Carpeta de Drive (vacío = JOHN/<fecha>, la del calendario). Para pruebas: JOHN/_cine/muestras/<id>", required: false, default: "" }
 
 permissions:
-  contents: read
+  contents: write
 
 env:
   RCLONE_CONFIG_DRIVE_TYPE: drive
@@ -52,4 +56,6 @@ jobs:
       paralelo: ${{ inputs.paralelo || '12' }}
       por_tramo: ${{ inputs.por_tramo || '12' }}
       carpeta: ${{ inputs.carpeta || '' }}
+      donde: ${{ inputs.donde || 'mac' }}
+      forzar: ${{ inputs.forzar || '0' }}
     secrets: inherit

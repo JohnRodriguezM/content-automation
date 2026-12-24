@@ -5,13 +5,18 @@
  *     → out/cine/plan.json     lo que hay que renderizar, listo para blender/cine/plan.py (con la duración y los "@palabra" resueltos)
  *     → out/cine/tomas.txt     todas las tomas del video
  *
+ *   npx tsx pipeline/cine.ts sustituir out/<id>-john.props.json out/cine/plan.json <carpeta con lo de Drive>
+ *     → cambia en las props cada toma que no alcanzó a hacerse por una de la biblioteca (si_falta, o la que más se le parece), para que el
+ *       video salga a su hora aunque el Mac haya estado apagado
+ *
  * La biblioteca (blender/cine/plan.json) sirve para cualquier video. Una toma con `haz` es de este video: sus tiempos salen de la voz, así
  * que si el texto cambia se vuelve a hacer; si no cambia nada, se reutiliza (se compara con <toma>.plan.json, que se guarda al lado).
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { COLA_CINE, FPS_CINE, cuando, segmentos, type Seg } from "../src/cineTiempos";
-import { guionSchema, type Guion, type Timing } from "../src/schema";
+import { guionSchema, type Guion, type Timing, type TomaCine } from "../src/schema";
+import { huella } from "./cola-cine.mjs";
 
 const RAIZ = path.resolve(__dirname, "..");
 const AQ = path.join(RAIZ, "blender/cine");
@@ -58,12 +63,34 @@ export const planDe = (g: Guion, timing: Timing): { plan: Plan; ids: string[] } 
   return { plan, ids: Object.keys(M) };
 };
 
-if (require.main === module) {
+/** Con qué se reemplaza cada tipo de toma, en orden: la primera que ya esté en Drive. */
+const PARECIDAS: Record<string, string[]> = {
+  contrato: ["contrato-vendido", "tierra", "monedas-dos"], tablero: ["monedas-dos", "monedas-triple", "balanza"], monedas: ["monedas-dos", "monedas-triple", "monedas-caen-2"], persiana: ["persiana-abre", "persiana-cierra", "gondola-pasillo"],
+  letras: ["duelo-carritos", "gondola-pasillo", "tierra"], tierra: ["tierra", "cables"], duelo: ["duelo-carritos", "duelo-jumbo-alkosto"], balanza: ["balanza", "monedas-dos"], fabrica: ["fabrica", "gondola-pasillo"], gondola: ["gondola-pasillo", "gondola-precio"],
+  chip: ["chip-die", "chip-oro"], neuronal: ["neuronal-aprende", "red-dentro", "neuronal"], pantallas: ["muro-palabras", "celular-chat"], robot_retrato: ["robot-retrato", "retrato-duda"], valla: ["valla", "valla-parpadea"],
+};
+const CUALQUIERA = ["tierra", "gondola-pasillo", "monedas-dos", "robot-retrato", "duelo-jumbo-alkosto"];
+/** Lo vivo solo se puede pegar donde la toma lo espera: la foto en una valla, el chat en el celular, las palabras en una pantalla. */
+const PEGA: Record<string, RegExp> = { foto: /^(valla|foto)/, chat: /^(celular|telefono)/, palabras: /^(muro|monitor)/, lineas: /^(muro|monitor)/, precio: /^(gondola-precio|tarjeta)/ };
+
+if (require.main === module && process.argv[2] === "sustituir") {
+  const [, , , props, planArchivo, drive] = process.argv, x = JSON.parse(readFileSync(props, "utf8")), faltan = JSON.parse(readFileSync(planArchivo, "utf8")) as Plan;
+  const hay = new Set(readFileSync(path.join(drive, "lista.txt"), "utf8").split("\n").map((l) => l.trim())), esta = (id: string) => hay.has(`${id}.mp4`) && !faltan[id], ids = new Set<string>(), cambio: Record<string, string> = {}; let previa = "";
+  for (const e of x.props.guion.escenas) for (const t of (e.cine?.tomas ?? []) as TomaCine[]) {
+    if (faltan[t.id]) {
+      const de = t.id, por = cambio[de] ?? [t.si_falta, ...(PARECIDAS[faltan[t.id].toma] ?? []), ...CUALQUIERA].find((id) => id && id !== previa && esta(id));
+      if (!por) throw new Error(`no hay con qué reemplazar "${de}"`);
+      cambio[de] = por; t.id = por; delete t.haz; delete t.numeros; if (t.vivo && !PEGA[t.vivo.tipo]?.test(por)) delete t.vivo; console.log(`REEMPLAZO ${de} → ${por}`);
+    }
+    previa = t.id; ids.add(t.id);
+  }
+  writeFileSync(props, JSON.stringify(x) + "\n"); writeFileSync(planArchivo, "{}"); writeFileSync(path.join(path.dirname(planArchivo), "tomas.txt"), [...ids].join("\n") + "\n");
+} else if (require.main === module) {
   const [modo, archivo, tiempos, drive] = process.argv.slice(2);
-  if (modo !== "plan") throw new Error("Uso: cine.ts plan <guion> <timing> [carpeta con lo de Drive]");
+  if (modo !== "plan") throw new Error("Uso: cine.ts plan <guion> <timing> [carpeta con lo de Drive] | sustituir <props> <plan> <carpeta con lo de Drive>");
   const g = guionSchema.parse(JSON.parse(readFileSync(archivo, "utf8"))), timing = JSON.parse(readFileSync(tiempos, "utf8")) as Timing, { plan, ids } = planDe(g, timing);
   const hay = new Set(drive && existsSync(path.join(drive, "lista.txt")) ? readFileSync(path.join(drive, "lista.txt"), "utf8").split("\n").map((x) => x.trim()) : []);
-  const igual = (id: string) => { const f = drive && path.join(drive, `${id}.plan.json`); return Boolean(f && existsSync(f) && JSON.stringify(JSON.parse(readFileSync(f, "utf8"))) === JSON.stringify(plan[id])); };
+  const igual = (id: string) => { const f = drive && path.join(drive, `${id}.plan.json`); return Boolean(f && existsSync(f) && huella(JSON.parse(readFileSync(f, "utf8"))) === huella(plan[id])); };
   const B = biblioteca(), falta = ids.filter((id) => !hay.has(`${id}.mp4`) || (!B[id] && !igual(id)));
   mkdirSync(path.join(RAIZ, "out/cine"), { recursive: true });
   writeFileSync(path.join(RAIZ, "out/cine/plan.json"), JSON.stringify(Object.fromEntries(falta.map((id) => [id, plan[id]])), null, 1));
