@@ -1,0 +1,483 @@
+{
+ "id": "2026-12-26-cuanta-agua-chatgpt",
+ "pilar": "tecnologia",
+ "narrador": "john",
+ "plantilla": "cine",
+ "cine": {
+  "musica": "cine",
+  "portada": 1.4
+ },
+ "portada": {
+  "texto": "¿Cuánta [[agua]]\nse toma [[ChatGPT]]?",
+  "serie": "IA explicada"
+ },
+ "tema": "Cuánta agua gasta una consulta a ChatGPT, según el informe de OpenAI del 9 de diciembre de 2026 (muestra de julio): la consulta típica (mediana) usa 0,002 ml en el centro de datos, el volumen de una semilla de ajonjolí; el promedio, 0,97 ml (casi 500 veces más), por unas pocas tareas largas; sumando el agua de producir la electricidad en Estados Unidos, unos 12 ml por consulta promedio: 42 consultas por botella de medio litro en vez de 250.000",
+ "pregunta_principal": "¿Tú la usas para preguntar o para que trabaje por ti?",
+ "respuesta": [
+  "para 42"
+ ],
+ "escenas": [
+  {
+   "bloque": "gancho",
+   "narracion": "[curious] ChatGPT toma agua cada vez que le escribes. ¿Cuánta?",
+   "imagenes": [],
+   "destacar": [
+    "agua"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "robot-bebe",
+      "sonidos": [
+       {
+        "n": "cine-servir",
+        "v": 0.18,
+        "en": 0
+       },
+       {
+        "n": "cine-servidores",
+        "v": 0.25,
+        "en": 0
+       }
+      ],
+      "si_falta": "robot-retrato"
+     },
+     {
+      "id": "robot-bebe",
+      "al": "Cuánta",
+      "zoom": 1.35,
+      "foco": [
+       0.5,
+       0.74
+      ],
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.35,
+        "en": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "OpenAI dio el número este mes: 0,002 mililitros por pregunta. El tamaño de una semilla de ajonjolí.",
+   "imagenes": [],
+   "destacar": [
+    "0,002",
+    "semilla"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "foto-mesa",
+      "desde": 0.12,
+      "vivo": {
+       "tipo": "nota",
+       "texto": "INFORME\nDE OPENAI",
+       "detalle": "9 de diciembre de 2026"
+      },
+      "si_falta": "celular-chat",
+      "sonidos": [
+       {
+        "n": "cine-foto",
+        "v": 0.8,
+        "en": 0.4
+       }
+      ]
+     },
+     {
+      "id": "gota-ajonjoli",
+      "al": "0,002",
+      "si_falta": "chip-oro",
+      "sonidos": [
+       {
+        "n": "cine-gotas",
+        "v": 0.7,
+        "en": 0.55
+       }
+      ]
+     },
+     {
+      "id": "gota-ajonjoli",
+      "al": "semilla",
+      "zoom": 1.3,
+      "foco": [
+       0.36,
+       0.52
+      ]
+     }
+    ],
+    "dato": {
+     "valor": "0,002 ml",
+     "etiqueta": "por pregunta típica",
+     "al": "0,002"
+    },
+    "fuente": "OpenAI, 9 de diciembre de 2026 · Recreación"
+   }
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "Con una botella de medio litro alcanzaría para 250.000 preguntas.",
+   "imagenes": [],
+   "destacar": [
+    "250.000"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "tablero-botella",
+      "haz": {
+       "toma": "tablero",
+       "p": {
+        "lineas": [
+         "250.000",
+         "PREGUNTAS"
+        ],
+        "lineas2": [
+         "42",
+         "PREGUNTAS"
+        ],
+        "t2": 4.8,
+        "paso": 0.055,
+        "color": "amarillo"
+       }
+      },
+      "si_falta": "monedas-dos",
+      "sonidos": [
+       {
+        "n": "cine-paletas",
+        "v": 0.6,
+        "en": 0
+       }
+      ]
+     }
+    ],
+    "fuente": "OpenAI: agua usada en el centro de datos"
+   }
+  },
+  {
+   "bloque": "decision",
+   "narracion": "¿Y para qué quiere agua una IA? Para no quemarse. Sus chips se calientan, y hay centros de datos que los enfrían evaporando agua.",
+   "imagenes": [],
+   "destacar": [
+    "quemarse",
+    "evaporando"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "chip-oro",
+      "sonidos": [
+       {
+        "n": "cine-encendido",
+        "v": 0.3,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "datacenter-pulso",
+      "al": "centros",
+      "sonidos": [
+       {
+        "n": "cine-servidores",
+        "v": 0.5,
+        "en": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "decision",
+   "narracion": "[pause] Pero ese número no cuenta todo.",
+   "imagenes": [],
+   "destacar": [
+    "no"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "retrato-duda",
+      "entra": "negro",
+      "desde": 0.6,
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.5,
+        "en": 0.1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "Es el de una pregunta típica. El promedio gasta casi 500 veces más.",
+   "imagenes": [],
+   "destacar": [
+    "promedio",
+    "500"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "cuchara-agua",
+      "haz": {
+       "toma": "cuchara",
+       "p": {
+        "ml": [
+         [
+          "@promedio",
+          1
+         ],
+         [
+          6.0,
+          12
+         ]
+        ]
+       }
+      },
+      "si_falta": "chip-oro",
+      "sonidos": [
+       {
+        "n": "cine-gotas",
+        "v": 0.7,
+        "en": "@promedio"
+       }
+      ]
+     }
+    ],
+    "dato": {
+     "valor": "x 500",
+     "etiqueta": "lo que gasta la consulta promedio",
+     "al": "500"
+    },
+    "fuente": "OpenAI: 0,97 ml contra 0,002 ml"
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "¿Por qué? Porque unas pocas consultas ponen a la IA a trabajar en serio: programar, investigar, revisar miles de datos.",
+   "imagenes": [],
+   "destacar": [
+    "trabajar",
+    "miles"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "agentes",
+      "si_falta": "robot-retrato",
+      "sonidos": [
+       {
+        "n": "cine-oficina",
+        "v": 0.5,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "monitor-verde",
+      "al": "programar",
+      "vivo": {
+       "tipo": "lineas",
+       "lineas": [
+        "> programar",
+        "> investigar",
+        "> revisar miles",
+        "  de datos"
+       ]
+      },
+      "si_falta": "muro-palabras",
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.25,
+        "en": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "Y falta la luz: producir esa electricidad también gasta agua.",
+   "imagenes": [],
+   "destacar": [
+    "luz",
+    "electricidad"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "tierra",
+      "si_falta": "tierra-seis-paises",
+      "sonidos": [
+       {
+        "n": "cine-espacio",
+        "v": 0.25,
+        "en": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "Con eso, la consulta promedio en Estados Unidos llega a 12 mililitros. Casi una cucharada.",
+   "imagenes": [],
+   "destacar": [
+    "12",
+    "cucharada"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "cuchara-agua",
+      "desde": 4.1,
+      "sonidos": [
+       {
+        "n": "cine-servir",
+        "v": 0.45,
+        "en": 1.8
+       }
+      ]
+     }
+    ],
+    "dato": {
+     "valor": "12 ml",
+     "etiqueta": "con el agua que gasta producir la luz",
+     "al": "12"
+    },
+    "fuente": "OpenAI · Fox Business, diciembre de 2026"
+   }
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "¿Y la botella? Ya no alcanza para 250.000 preguntas. Alcanza para 42.",
+   "imagenes": [],
+   "destacar": [
+    "42"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "tablero-botella",
+      "desde": 1.45,
+      "sonidos": [
+       {
+        "n": "cine-paletas",
+        "v": 0.7,
+        "en": "@Alcanza-0.15"
+       },
+       {
+        "n": "impacto",
+        "v": 0.6,
+        "en": "@42"
+       }
+      ]
+     }
+    ],
+    "fuente": "Cuenta de Fox Business con los datos de OpenAI"
+   }
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "Las dos cuentas son ciertas. Tu pregunta corta casi no gasta; la IA que trabaja sola por horas, sí.",
+   "imagenes": [],
+   "destacar": [
+    "ciertas",
+    "sí"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "robot-retrato",
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.4,
+        "en": 0.4
+       }
+      ]
+     },
+     {
+      "id": "agentes-fila",
+      "al": "IA",
+      "si_falta": "datacenter-pulso",
+      "sonidos": [
+       {
+        "n": "cine-oficina",
+        "v": 0.45,
+        "en": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "cierre",
+   "narracion": "¿Tú la usas para preguntar o para que trabaje por ti?",
+   "imagenes": [],
+   "destacar": [
+    "preguntar",
+    "trabaje"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "robot-bebe",
+      "desde": 1.1,
+      "sonidos": [
+       {
+        "n": "cine-servidores",
+        "v": 0.25,
+        "en": 0
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "¿Cuánta agua gasta ChatGPT cada vez que le escribes? El 9 de diciembre de 2026 OpenAI publicó su estimación con datos de julio: la consulta típica (la mediana) usa 0,002 mililitros de agua en el centro de datos, el volumen de una semilla de ajonjolí. Con medio litro alcanzaría para unas 250.000.\n\nEl promedio es otra cosa: 0,97 mililitros, casi 500 veces más, porque unas pocas tareas largas (programar, revisar datos por horas) gastan muchísimo más que una pregunta corta.\n\nY eso no incluye el agua que se gasta produciendo la electricidad. Sumándola, en Estados Unidos la consulta promedio llega a casi 12 mililitros: unas 42 por botella de medio litro (Fox Business, dic. 2026).\n\nLo que falta en la cuenta: el informe cubre un solo mes y cerca de una cuarta parte de su capacidad, y no incluye entrenar los modelos ni construir los centros de datos.\n\nLas imágenes son una recreación en 3D.\n\nFuentes: OpenAI (9 dic. 2026), Fox Business (dic. 2026), Ynet (dic. 2026).",
+ "hashtags": [
+  "#ChatGPT",
+  "#InteligenciaArtificial",
+  "#Agua",
+  "#CentrosDeDatos",
+  "#IA"
+ ],
+ "copy": {
+  "gancho": "Cada vez que le escribes a ChatGPT, en algún centro de datos se gasta agua. ¿Cuánta?",
+  "cuerpo": "OpenAI dio el número este mes y es casi nada: 0,002 mililitros por pregunta típica. El promedio gasta casi 500 veces más. Te explico por qué las dos cuentas son ciertas y qué pasa cuando le sumas la luz.",
+  "envio": "a quien usa ChatGPT todo el día",
+  "pregunta": "¿Tú la usas para preguntar o para que trabaje por ti?",
+  "busqueda": "¿Cuánta agua gasta ChatGPT?"
+ },
+ "fijado": "¿Para qué la usas más: para preguntar o para que trabaje por ti? 👇",
+ "fuentes": [
+  {
+   "afirmacion": "Julio de 2026: agua directa por consulta 0,002 ml (mediana), 0,97 ml (promedio) y 1,0 ml (percentil 90); agua indirecta por la electricidad en EE. UU. 0,91 ml (mediana) y 11 ml (promedio); 250.000 consultas medianas por botella de 500 ml; una semilla de ajonjolí; unas pocas tareas largas suben el promedio; enfriamiento por evaporación",
+   "url": "https://openai.com/blog/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "afirmacion": "La consulta promedio en EE. UU., sumando el agua indirecta, usa casi 12 ml: unas 42 por botella de 500 ml; el promedio directo es casi 500 veces la mediana",
+   "url": "https://www.foxbusiness.com/technology/openai-reveals-chatgpt-water-electricity-usage-new-report"
+  },
+  {
+   "afirmacion": "Percentil 90: 1 ml de agua para enfriar (500 veces la mediana) y 11 ml para generar electricidad",
+   "url": "https://ynetnews.com/tech-and-digital/article/h1twrx3lme"
+  }
+ ],
+ "experimento": "IA-cine"
+}
