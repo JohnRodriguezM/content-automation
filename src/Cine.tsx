@@ -352,7 +352,7 @@ export const bajoVoz = (palabras: Palabra[], fps: number) => (f: number) => {
   for (const p of palabras) { if (t >= p.inicio && t <= p.fin) { d = 0; break; } d = Math.min(d, t < p.inicio ? p.inicio - t : t - p.fin); }
   return interpolate(d, [0.08, 0.35], [0.5, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 };
-export const Son: React.FC<{ n: string; v?: number; en: number; baja: (f: number) => number }> = ({ n, v = 0.35, en, baja }) => { const de = Math.max(0, Math.round(en)); return <Sequence from={de} layout="none"><Audio src={staticFile(`sonidos/${n}.mp3`)} volume={AMBIENTE.test(n) ? (f) => v * baja(de + f) : v} /></Sequence>; };
+export const Son: React.FC<{ n: string; v?: number; en: number; baja: (f: number) => number; cuida?: boolean }> = ({ n, v = 0.35, en, baja, cuida }) => { const de = Math.max(0, Math.round(en)); return <Sequence from={de} layout="none"><Audio src={staticFile(`sonidos/${n}.mp3`)} volume={AMBIENTE.test(n) ? (f) => v * baja(de + f) : cuida && baja(de + 4) < 0.8 ? v * 0.55 : v} /></Sequence>; }; // `cuida`: un golpe encima de una palabra suena más bajo
 
 /** John habla abajo y arriba va una escena del video con el título (el Día, E9). Al cerrar: a quién hay que etiquetar. */
 const PARTE = 960;

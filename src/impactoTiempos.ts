@@ -52,7 +52,7 @@ export const ventanasCine = (g: Guion, timing: Timing, fps: number, total: numbe
   const n = g.escenas.length, ini = (i: number) => iniDe(timing, fps, i), fin = (i: number) => (i < n - 1 ? ini(i + 1) : total), rev = revelaciones(g, timing, fps);
   return g.escenas.flatMap((e, i): VentanaCine[] => {
     if (!e.cine?.tomas.length || i === n - 1) return [];
-    const a = ini(i), b = fin(i);
+    const b = fin(i), entra = e.cine.al ? cuando(palabrasDe(timing, i), e.cine.al) : null, a = Math.max(ini(i), entra === null ? 0 : Math.round(entra * fps) - 3);
     const r = rev.find((x) => x.esc === i), dicho = e.cine.cartel?.al ? cuando(palabrasDe(timing, i), e.cine.cartel.al) : null; // el cartel puede caer en otra palabra
     const fr = dicho !== null ? Math.round(dicho * fps) - 3 : r?.f;
     if (g.plantilla === "ia") return [{ esc: i, a, b, ...(r && e.cine.cartel ? { f0: destape(fr!, a, b, fps).f0 } : {}) }];
@@ -61,7 +61,7 @@ export const ventanasCine = (g: Guion, timing: Timing, fps: number, total: numbe
       const q = Math.min(b - Math.round(0.7 * fps), Math.max(b - Math.round(1.25 * fps), pregunta ? Math.round(pregunta.inicio * fps) - 3 : 0));
       return [{ esc: 0, a: p, b: Math.max(p + Math.round(0.8 * fps), q) }];
     }
-    const quedan = Math.max(0, e.imagenes.length - 1) + (e.motion?.length ?? 0) > 0;
+    const nm = e.motion?.length ?? 0, quedan = Math.max(0, e.imagenes.length - 1) + Math.max(0, nm - (e.cine.al ? 1 : 0)) > 0; // con `al`, el primer dato va antes del cine
     if (r) {
       const { f0, largo } = destape(fr!, a, b, fps, e.cine.cartel?.dura ?? 1.7);
       return [{ esc: i, a, b: quedan && f0 + largo < b - Math.round(0.6 * fps) ? f0 + largo : b, f0 }];
@@ -70,9 +70,12 @@ export const ventanasCine = (g: Guion, timing: Timing, fps: number, total: numbe
   });
 };
 
+/** Segundo de la toma en que se prende cada valla: en la respuesta, la luz cae justo cuando entra el cartel con el nombre. */
+export const GOLPE: Record<string, number> = { valla: 1.28, "valla-larga": 1.28, "valla-parpadea": 2.1 };
+
 /** Las tomas de cine de un guion de impacto, en cuadros del video (sin contar la apertura con cara). */
 export const segmentosImpacto = (g: Guion, timing: Timing, fps: number, total: number, conCara: boolean): Seg[] =>
-  ventanasCine(g, timing, fps, total, conCara).flatMap(({ esc, a, b }) => {
+  ventanasCine(g, timing, fps, total, conCara).flatMap(({ esc, a, b, f0 }) => {
     const ws = palabrasDe(timing, esc), out: Seg[] = [];
     g.escenas[esc].cine!.tomas.forEach((t, k) => {
       const dicho = t.al ? cuando(ws, t.al) : null;
@@ -84,6 +87,14 @@ export const segmentosImpacto = (g: Guion, timing: Timing, fps: number, total: n
       out.push({ toma: sigue ? { ...u!.toma, sonidos: undefined, sello: undefined, ...t, entra: undefined } : t, esc, from, dur: 0, sigue });
     });
     out.forEach((s, k) => { s.dur = (out[k + 1]?.from ?? b) - s.from; });
+    // La valla: apagada hasta el nombre (se recorta o va más lenta) y prendida desde ahí
+    const k = f0 === undefined ? -1 : out.findIndex((s) => f0 > s.from + 2 && f0 < s.from + s.dur && GOLPE[s.toma.id] && s.toma.desde === undefined && !s.sigue);
+    if (k >= 0) {
+      const s = out[k], golpe = GOLPE[s.toma.id], dt = (f0! - s.from) / fps;
+      out.splice(k, 1,
+        { ...s, dur: f0! - s.from, toma: { ...s.toma, desde: Math.max(0, golpe - dt), vel: Math.min(1, golpe / dt), sonidos: s.toma.sonidos?.map((x) => (typeof x.en === "number" ? { ...x, en: Math.max(0, dt + x.en - golpe) } : x)) } },
+        { ...s, from: f0!, dur: s.from + s.dur - f0!, toma: { ...s.toma, desde: golpe, sonidos: undefined, entra: undefined } });
+    }
     return out;
   });
 /** ¿Trae escenas de cine y es de la plantilla impacto? */

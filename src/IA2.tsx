@@ -725,7 +725,7 @@ const CuerpoIA: React.FC<{ g: Guion; timing: Timing; audio: string | null; music
           </Sequence>
         );
       })}
-      {efectos ? cines.flatMap((s, i) => (s.toma.sonidos ?? []).map((x, k) => <Son key={`${i}-${k}`} n={x.n} v={x.v} baja={baja} en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)) : null}
+      {efectos ? cines.flatMap((s, i) => (s.toma.sonidos ?? []).map((x, k) => <Son key={`${i}-${k}`} n={x.n} v={x.v} baja={baja} cuida en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)) : null}
       {portada > 0 && !enCine.has(0) && <Sequence durationInFrames={portada}><ArranqueIA g={g} dur={portada} /><Sfx n="impacto" v={0.45} on={efectos} /></Sequence>}
       {portada > 0 && enCine.has(0) && <Sequence durationInFrames={portadaCine}><TituloCine g={g} dur={portadaCine} /><Sfx n="impacto" v={0.45} on={efectos} /></Sequence>}
       <EncabezadoIA inicio={enCine.has(0) && portada > 0 ? portadaCine : portada} fin={ini[n - 1]} cortes={ini} chips={g.escenas.map((e) => e.ia?.chip)} serie={g.portada?.serie ?? "IA explicada"} />

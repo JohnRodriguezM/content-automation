@@ -182,7 +182,7 @@ function revisarCine(g: Guion, errores: string[], avisos: string[], medio = fals
       if (t.id !== previa) usos.set(t.id, (usos.get(t.id) ?? 0) + 1);
       previa = t.id;
     });
-    mal(e.cine.dato?.al, "dato.al"); mal(e.cine.cartel?.al, "cartel.al"); e.cine.tacha?.forEach((x) => mal(x.al, "tacha.al"));
+    mal(e.cine.dato?.al, "dato.al"); mal(e.cine.cartel?.al, "cartel.al"); mal(e.cine.al, "cine.al"); e.cine.tacha?.forEach((x) => mal(x.al, "tacha.al"));
     const seg = ws.length / 2.8 / e.cine.tomas.length;
     if (seg > 5.5) avisos.push(`${n}: unos ${seg.toFixed(0)} s por toma: agrega otra o un acercamiento (\`zoom\`)`);
   });

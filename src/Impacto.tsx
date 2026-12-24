@@ -689,7 +689,7 @@ const RespuestaCine: React.FC<{ texto: string; etiqueta: string; desde: number; 
     <AbsoluteFill>
       <div style={{ position: "absolute", left: 40, right: 40, top, textAlign: "center" }}>
         <div style={{ marginBottom: 18 }}><Pegatina fondo="#E5372B" tinta="#fff" tam={50} rot={-2} desde={desde + 3}>{etiqueta}</Pegatina></div>
-        <div style={{ display: "inline-block", background: "#FFD21F", color: "#101014", fontFamily: GRANDE, fontSize: ajusta(texto, 880, 250, 210, 0.5, 1.1), lineHeight: 1.08, textTransform: "uppercase", textWrap: "balance", padding: "8px 42px 20px", boxShadow: "16px 18px 0 rgba(10,10,14,0.85)", transform: `scale(${0.3 + 0.7 * e}) rotate(${-2 + (1 - e) * 10}deg)` }}>{texto}</div>
+        {texto ? <div style={{ display: "inline-block", background: "#FFD21F", color: "#101014", fontFamily: GRANDE, fontSize: ajusta(texto, 880, 250, 210, 0.5, 1.1), lineHeight: 1.08, textTransform: "uppercase", textWrap: "balance", padding: "8px 42px 20px", boxShadow: "16px 18px 0 rgba(10,10,14,0.85)", transform: `scale(${0.3 + 0.7 * e}) rotate(${-2 + (1 - e) * 10}deg)` }}>{texto}</div> : null}
       </div>
       <AbsoluteFill style={{ background: "#fff", opacity: interpolate(f, [0, 5], [0.7, 0], clamp) }} />
     </AbsoluteFill>
@@ -1020,6 +1020,17 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
       return v.b;
     };
 
+    type Pieza = { t: Pick<Toma, "el" | "sonido" | "credito" | "propia">; peso: number };
+    /** Una escena con cine: lo que va antes de su palabra (`cine.al`), el cine y después sus datos. */
+    const conCine = (i: number, a: number, b: number, datos: Pieza[], fotos: Pieza[], r?: { f: number; texto: string }, etiqueta = "") => {
+      const v = ventanas.find((x) => x.esc === i), al = g.escenas[i].cine?.al;
+      if (!v || !cines.some((s) => s.esc === i)) return false;
+      if (v.a > a) repartir(i, a, v.a, al && datos.length ? datos.slice(0, 1) : fotos.slice(0, 1));
+      const f = enCine(i, r, etiqueta)!, resto = [...datos.slice(al ? 1 : 0), ...fotos.slice(1)];
+      if (f < b && resto.length) repartir(i, f, b, resto);
+      return true;
+    };
+
     const portadaFin = finPortada(fin(0), fps, conCara);
     g.escenas.forEach((e, i) => {
       const a = ini(i), b = fin(i);
@@ -1064,8 +1075,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         const { f0, largo } = destape(r.f, a, b, fps);
         const fotos = todas.filter((x) => x.f), datos = todas.filter((x) => !x.f);
         const etiqueta = rev.length === 1 ? "La respuesta" : rev[0] === r ? "Primero" : "Y el otro";
-        const finCine = enCine(i, r, etiqueta);
-        if (finCine !== null) { if (finCine < b) repartir(i, finCine, b, [...datos, ...fotos.slice(1)]); return; }
+        if (conCine(i, a, b, datos, fotos, r, etiqueta)) return;
         if (f0 - a > Math.round(0.4 * fps)) repartir(i, a, f0, fotos.slice(0, 1).length ? fotos.slice(0, 1) : todas.slice(0, 1));
         const quedan = [...fotos.slice(1), ...datos];
         const sigue = f0 + largo < b - Math.round(0.6 * fps) && quedan.length > 0;
@@ -1073,8 +1083,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         if (sigue) repartir(i, f0 + largo, b, datos.length ? [...datos, ...fotos.slice(1)] : quedan);
         return;
       }
-      const finCine = enCine(i);
-      if (finCine !== null) { if (finCine < b) repartir(i, finCine, b, [...todas.filter((x) => !x.f), ...todas.filter((x) => x.f).slice(1)]); return; }
+      if (conCine(i, a, b, todas.filter((x) => !x.f), todas.filter((x) => x.f))) return;
       repartir(i, a, b, todas);
     });
     // Transiciones: cambio de escena con cortina o empuje; dentro de la escena, corte seco o zoom
@@ -1119,7 +1128,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
       ))}
       {efectos ? cines.map((s, i) => (
         <React.Fragment key={`cine${i}`}>
-          {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} baja={baja} en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)}
+          {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} baja={baja} cuida en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)}
           {(() => { const r = rev.find((x) => x.esc === s.esc), v = r ? ventanaDe(s.esc) : undefined; return v?.f0 !== undefined && v.f0 >= s.from && v.f0 < s.from + s.dur ? <><Sfx n="impacto" v={0.6} on desde={v.f0} /><Sfx n="revelar" v={0.5} on desde={v.f0} /></> : null; })()}
         </React.Fragment>
       )) : null}
