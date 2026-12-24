@@ -1,90 +1,13 @@
 {
- "costura-flores": {
-  "toma": "costura",
-  "p": {},
-  "para": "2026-12-26T10:30",
-  "guiones": [
-   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
-  ]
- },
- "tierra-cali": {
-  "toma": "tierra",
-  "dur": 3.62,
-  "p": {
-   "centro": [
-    14,
-    -79
-   ],
-   "pares": [
-    [
-     "cali",
-     "miami"
-    ]
-   ],
-   "color": [
-    1,
-    0.42,
-    0.5
-   ],
-   "sale": 0.68
-  },
-  "para": "2026-12-26T10:30",
-  "guiones": [
-   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
-  ]
- },
- "costura-lisa": {
-  "toma": "costura",
-  "p": {
-   "tela": "lisa"
-  },
-  "para": "2026-12-26T10:30",
-  "guiones": [
-   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
-  ]
- },
  "foto-mesa": {
   "toma": "foto_mesa",
   "p": {},
   "para": "2026-12-26T07:30",
   "guiones": [
-   "guiones/2026-12-26-dia-11-johanna-ortiz.json",
    "guiones/2026-12-26-gatorade-postobon.json",
    "guiones/2026-12-26-olimpica-contra-ara.json",
    "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json",
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
-  ]
- },
- "contrato-hm": {
-  "toma": "contrato",
-  "dur": 4.45,
-  "p": {
-   "titulo": "COLECCIÓN 2019",
-   "sello": "FIRMADO",
-   "tc": 2.73,
-   "lineas": [
-    "Marca: H&M",
-    "Diseña: una caleña"
-   ]
-  },
-  "para": "2026-12-26T10:30",
-  "guiones": [
-   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
-  ]
- },
- "letras-johanna": {
-  "toma": "letras",
-  "dur": 4.2,
-  "p": {
-   "lineas": [
-    "JOHANNA",
-    "ORTIZ"
-   ],
-   "metal": "oro",
-   "tono": "calido"
-  },
-  "para": "2026-12-26T10:30",
-  "guiones": [
+   "guiones/2026-12-26-cuanta-agua-chatgpt.json",
    "guiones/2026-12-26-dia-11-johanna-ortiz.json"
   ]
  },
@@ -464,6 +387,83 @@
   "para": "2026-12-26T21:00",
   "guiones": [
    "guiones/2026-12-26-cuanta-agua-chatgpt.json"
+  ]
+ },
+ "costura-flores": {
+  "toma": "costura",
+  "p": {},
+  "para": "2026-12-26T10:30",
+  "guiones": [
+   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
+  ]
+ },
+ "tierra-cali": {
+  "toma": "tierra",
+  "dur": 3.62,
+  "p": {
+   "centro": [
+    14,
+    -79
+   ],
+   "pares": [
+    [
+     "cali",
+     "miami"
+    ]
+   ],
+   "color": [
+    1,
+    0.42,
+    0.5
+   ],
+   "sale": 0.68
+  },
+  "para": "2026-12-26T10:30",
+  "guiones": [
+   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
+  ]
+ },
+ "costura-lisa": {
+  "toma": "costura",
+  "p": {
+   "tela": "lisa"
+  },
+  "para": "2026-12-26T10:30",
+  "guiones": [
+   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
+  ]
+ },
+ "contrato-hm": {
+  "toma": "contrato",
+  "dur": 4.45,
+  "p": {
+   "titulo": "COLECCIÓN 2019",
+   "sello": "FIRMADO",
+   "tc": 2.73,
+   "lineas": [
+    "Marca: H&M",
+    "Diseña: una caleña"
+   ]
+  },
+  "para": "2026-12-26T10:30",
+  "guiones": [
+   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
+  ]
+ },
+ "letras-johanna": {
+  "toma": "letras",
+  "dur": 4.2,
+  "p": {
+   "lineas": [
+    "JOHANNA",
+    "ORTIZ"
+   ],
+   "metal": "oro",
+   "tono": "calido"
+  },
+  "para": "2026-12-26T10:30",
+  "guiones": [
+   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
   ]
  }
 }
