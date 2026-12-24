@@ -66,10 +66,11 @@ export const planDe = (g: Guion, timing: Timing): { plan: Plan; ids: string[] } 
 /** Con qué se reemplaza cada tipo de toma, en orden: la primera que ya esté en Drive. */
 const PARECIDAS: Record<string, string[]> = {
   contrato: ["contrato-vendido", "tierra", "monedas-dos"], tablero: ["monedas-dos", "monedas-triple", "balanza"], monedas: ["monedas-dos", "monedas-triple", "monedas-caen-2"], persiana: ["persiana-abre", "persiana-cierra", "gondola-pasillo"],
+  liquido: ["vaso-naranja", "vaso-agua", "gondola-pasillo"], costura: ["costura-flores", "costura-lisa"], vehiculo: ["bus-noche", "tren-tunel", "valla"], tiendas: ["tiendas-abren", "persiana-abre", "gondola-pasillo"], tablon: ["foto-mesa", "valla"], foto_mesa: ["foto-mesa", "foto-mesa-2", "valla"], cuchara: ["vaso-agua", "gota-ajonjoli"], robot_bebe: ["robot-retrato"],
   letras: ["duelo-carritos", "gondola-pasillo", "tierra"], tierra: ["tierra", "cables"], duelo: ["duelo-carritos", "duelo-jumbo-alkosto"], balanza: ["balanza", "monedas-dos"], fabrica: ["fabrica", "gondola-pasillo"], gondola: ["gondola-pasillo", "gondola-precio"],
   chip: ["chip-die", "chip-oro"], neuronal: ["neuronal-aprende", "red-dentro", "neuronal"], pantallas: ["muro-palabras", "celular-chat"], robot_retrato: ["robot-retrato", "retrato-duda"], valla: ["valla", "valla-parpadea"],
 };
-const CUALQUIERA = ["tierra", "gondola-pasillo", "monedas-dos", "robot-retrato", "duelo-jumbo-alkosto"];
+const CUALQUIERA = { ia: ["tierra", "datacenter-pulso", "robot-retrato", "muro-palabras"], marcas: ["foto-mesa", "tierra", "gondola-pasillo", "monedas-dos", "tierra-seis-paises", "monedas-triple", "valla"] }; // un robot no va en la historia de una marca
 /** Lo vivo solo se puede pegar donde la toma lo espera: la foto en una valla, el chat en el celular, las palabras en una pantalla. */
 const PEGA: Record<string, RegExp> = { foto: /^(valla|foto)/, chat: /^(celular|telefono)/, palabras: /^(muro|monitor)/, lineas: /^(muro|monitor)/, precio: /^(gondola-precio|tarjeta)/ };
 
@@ -92,7 +93,7 @@ if (require.main === module && process.argv[2] === "sustituir") {
       if (faltan[t.id].toma === "tablero" && e.cine && !e.cine.dato) {
         const d = datoDeTablero(faltan[t.id].p, segs.find((q) => q.esc === i && q.toma.id === t.id), T.palabras.filter((q) => q.inicio >= T.escenas[i].inicio - 0.01 && q.inicio < T.escenas[i].fin)); if (d) { e.cine.dato = d; console.log(`  cifra del tablero: ${JSON.stringify(d)}`); }
       }
-      const de = t.id, por = cambio[de] ?? [t.si_falta, ...(PARECIDAS[faltan[t.id].toma] ?? []), ...CUALQUIERA].find((id) => id && id !== previa && esta(id));
+      const de = t.id, por = cambio[de] ?? [t.si_falta, ...(PARECIDAS[faltan[t.id].toma] ?? []), ...CUALQUIERA[x.props.guion.pilar === "tecnologia" ? "ia" : "marcas"]].find((id) => id && id !== previa && esta(id));
       if (!por) throw new Error(`no hay con qué reemplazar "${de}"`);
       cambio[de] = por; t.id = por; delete t.haz; delete t.numeros; 
       if (t.vivo?.tipo === "nota" && PEGA.lineas.test(por)) t.vivo = { tipo: "lineas", lineas: [...(t.vivo.texto ?? "").split("\n"), ...(t.vivo.detalle ? [t.vivo.detalle] : [])].slice(0, 4) } as TomaCine["vivo"]; // la hoja que iba impresa se escribe en la pantalla
