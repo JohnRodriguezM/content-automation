@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-24-d1-contra-oxxo-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Cuál pierde plata: [[D1]] u [[Oxxo]]?",
+    "dato": "Uno vende 16 veces más",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de D1 contra Oxxo: en 2025 D1 vendió $21,6 billones y ganó $418.933 millones (Supersociedades, vía Valora Analitik y La República); Oxxo Colombia (Cadena Comercial Oxxo Colombia, de FEMSA) vendió unos $1,37 billones y perdió $157.606 millones (Portafolio; Capitalia con datos de Supersociedades), después de perder $131.621 millones en 2024 (Mall & Retail); en 2026 Oxxo destinó más de $100.000 millones a aperturas y logística (Portafolio)",
+  "pregunta_principal": "¿Cuál pierde plata: D1 u Oxxo?",
+  "respuesta": [
+    "Oxxo perdió"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes de quién son D1 y Oxxo. Pero uno de los dos pierde plata en Colombia. ¿Cuál?",
+      "titulo": "¿Quién [[pierde]] plata?",
+      "destacar": [
+        "pierde plata"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "TiendasD1.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "OXXO en Armenia, Quindío.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025 D1 vendió 21,6 billones. Oxxo, casi 1,4 billones.",
+      "fecha": "2025",
+      "destacar": [
+        "21,6 billones",
+        "1,4 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas en Colombia (2025)",
+          "items": [
+            {
+              "texto": "D1",
+              "valor": 21.6,
+              "etiqueta": "21,6 bill"
+            },
+            {
+              "texto": "Oxxo",
+              "valor": 1.37,
+              "etiqueta": "1,4 bill"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Interior de una Tienda D1 en Ábrego"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "D1 vende casi 16 veces más.",
+      "destacar": [
+        "16 veces"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[16]] veces más",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas D1 Bog may 2018 - 1"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y Oxxo no frena: en 2026 metió más de 100.000 millones en aperturas y logística.",
+      "fecha": "2026",
+      "segun": "según Portafolio",
+      "destacar": [
+        "100.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$100 mil M",
+          "etiqueta": "en aperturas y logística (2026)",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Oxxo Guadalajara.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] La ganancia: a D1 le quedaron 418.933 millones en 2025.",
+      "fecha": "2025",
+      "segun": "según Supersociedades",
+      "destacar": [
+        "418.933 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$419 mil M",
+          "etiqueta": "ganancia de D1 en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas d1 Cll 80 Bogotá"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Y Oxxo perdió 157.606 millones.",
+      "fecha": "2025",
+      "segun": "según Portafolio",
+      "destacar": [
+        "157.606 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "−158 mil M",
+          "etiqueta": "pérdida de Oxxo en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "billetes colombianos #5288140"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "En 2024 ya había perdido 131.621 millones. Pesa lo que gasta en crecer.",
+      "fecha": "2024",
+      "segun": "según Mall & Retail",
+      "destacar": [
+        "131.621 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "−132 mil M",
+            "texto": "Oxxo (2024)",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "−158 mil M",
+            "texto": "Oxxo (2025)",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "Monterrey al atardecer #555080"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "destacar": [],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "bolsas de compras de papel #791582"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Cuál de los dos pierde plata en Colombia? En 2025, D1 tuvo ingresos por $21,6 billones y una utilidad neta de $418.933 millones, según datos de la Superintendencia de Sociedades que publicaron Valora Analitik (1 jul. 2026) y La República (27 jul. 2026).\n\nOxxo, de la mexicana FEMSA, vendió unos $1,37 billones en 2025 y registró una pérdida neta de $157.606 millones (Portafolio, 23 jul. 2026; Capitalia con datos de Supersociedades). En 2024 ya había perdido $131.621 millones; Mall & Retail lo atribuye al gasto en tiendas nuevas, logística y mercadeo (Pulzo, ago. 2025).\n\nY no frena: en 2026 destinó más de $100.000 millones a aperturas y logística, y espera cerrar el año con ingresos superiores a $1,6 billones (Portafolio, 24 nov. 2026).\n\nFuentes: Valora Analitik (1 jul. 2026 y 5 may. 2026), La República (27 jul. 2026), Portafolio (23 jul. 2026 y 24 nov. 2026), Capitalia (Supersociedades), Pulzo / Mall & Retail (ago. 2025).",
+  "hashtags": [
+    "#D1",
+    "#Oxxo",
+    "#DeQuienEs",
+    "#Supermercados",
+    "#Negocios"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "D1: ingresos por $21,60 billones y utilidades por $418.933 millones en 2025, según la Superintendencia de Sociedades",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "Tiendas D1 alcanzó ingresos de $21,6 billones y tuvo una utilidad neta de $418.933 millones",
+      "url": "https://www.larepublica.co/empresas/quien-es-quien-entre-los-retails-que-tienen-mayor-facturacion-en-el-mercado-4443616"
+    },
+    {
+      "afirmacion": "D1: ganancias de $418.933 millones e ingresos de $21,56 billones en 2025",
+      "url": "https://www.valoraanalitik.com/formula-d1-ganancias-200-tiendas-al-ano/"
+    },
+    {
+      "afirmacion": "Cadena Comercial Oxxo Colombia S.A.S. (Femsa): pérdida neta de $157.606 millones en 2025",
+      "url": "https://www.portafolio.co/negocios/empresas/estas-son-las-empresas-que-tuvieron-las-mayores-perdidas-en-colombia-en-498802"
+    },
+    {
+      "afirmacion": "Cadena Comercial Oxxo Colombia: ingresos de $1.368,3 mil millones y pérdida neta de $157,6 mil millones en 2025; pérdida de $131,6 mil millones en 2024 (datos de Supersociedades)",
+      "url": "https://capitalia.ai/empresas/cadena-comercial-oxxo-colombia-s-a-s-900236520"
+    },
+    {
+      "afirmacion": "Oxxo registró pérdidas de $131.621 millones (2024, Mapa Nacional del Retail de Mall & Retail); el gasto en tiendas nuevas, logística y mercadeo explica las pérdidas",
+      "url": "https://www.pulzo.com/economia/como-estan-realmente-isimo-dollarcity-oxxo-otras-grandes-marcas-colombia-PP4753410A"
+    },
+    {
+      "afirmacion": "Oxxo destinó en 2026 más de $100.000 millones a aperturas y logística; proyecta ingresos superiores a $1,6 billones en 2026",
+      "url": "https://www.portafolio.co/negocios/comercio/colombia-protagonista-en-la-operacion-internacional-de-oxxo-que-proyecta-crecer-20-este-ano-en-el-pais-507009"
+    }
+  ],
+  "copy": {
+    "gancho": "D1 vende casi 16 veces más que Oxxo 🛒 Pero lo que importa es cuánto le queda a cada uno.",
+    "cuerpo": "Uno de los dos ganó más de 400.000 millones en 2025. El otro sigue abriendo una tienda tras otra.",
+    "envio": "a quien jura que montar un Oxxo es negocio seguro",
+    "busqueda": "¿D1 y Oxxo ganan plata en Colombia?"
+  },
+  "fijado": "Si te toca escoger para el mercado de la semana: 1️⃣ D1 o 2️⃣ Oxxo. Escribe tu número 👇"
+}
