@@ -213,7 +213,7 @@ const Lineas: React.FC<{ v: Extract<Vivo, { tipo: "lineas" }>; t: number; borra:
   return (
     <AbsoluteFill style={{ padding: "56px 64px", fontFamily: MONO, color: "#fff", fontWeight: 600 }}>
       {v.titulo ? <div style={{ fontSize: Math.min(60, tam * 0.85), color: ORO, marginBottom: 30 }}>{v.titulo}</div> : null}
-      {v.lineas.map((l, i) => { const j = v.borra?.n.indexOf(i + 1) ?? -1, d = j < 0 || borra === null ? -1 : t - borra - j * 0.4, n = Math.floor(Math.min(lim((t - (al[i] ?? 0.2 + i * 0.5)) / (al[i] === undefined ? 0.45 : 0.3)), v.borra?.queda ? 1 : 1 - lim((d - 0.28) / 0.3)) * l.length); return <div key={i} style={{ fontSize: tam, lineHeight: `${alto}px`, minHeight: alto, whiteSpace: "nowrap", ...(d > 0 ? { color: ROJO, textDecoration: "line-through", textDecorationThickness: 7 } : {}) }}>{l.slice(0, n)}{n > 0 && n < l.length ? "▌" : ""}</div>; })}
+      {v.lineas.map((l, i) => { const j = v.borra?.n.indexOf(i + 1) ?? -1, d = j < 0 || borra === null ? -1 : t - borra - j * (v.borra?.queda ? 0.13 : 0.4), n = Math.floor(Math.min(lim((t - (al[i] ?? 0.2 + i * 0.5)) / (al[i] === undefined ? 0.45 : 0.3)), v.borra?.queda ? 1 : 1 - lim((d - 0.28) / 0.3)) * l.length); return <div key={i} style={{ fontSize: tam, lineHeight: `${alto}px`, minHeight: alto, whiteSpace: "pre", ...(d > 0 ? { color: ROJO, textDecoration: "line-through", textDecorationThickness: 7 } : {}) }}>{l.slice(0, n)}{n > 0 && n < l.length ? "▌" : ""}</div>; })}
     </AbsoluteFill>
   );
 };
@@ -227,9 +227,9 @@ const Examen: React.FC<{ v: Extract<Vivo, { tipo: "examen" }>; t: number; llena:
         const vacia = i === v.blanco - 1, q = vacia ? (llena === null ? 0 : lim((t - llena) / 0.28)) : lim((t - 0.1 - i * 0.12) / 0.12), brilla = vacia && (llena === null || t < llena) ? 0.55 + 0.45 * Math.sin(t * 7) : 0, bien = vacia && pega !== null ? sale((t - pega) / 0.2) : 0;
         return (
           <div key={i} style={{ display: "flex", alignItems: "center", height: 172, borderRadius: 40, padding: "0 26px", background: vacia ? `rgba(255,190,80,${0.05 + 0.13 * brilla})` : undefined }}>
-            <span style={{ width: 128, fontSize: 74, color: vacia ? ORO : "#fff" }}>{21 + i}</span>
-            {["A", "B", "C", "D"].map((l, j) => { const on = j === (vacia ? AZAR : ok) ? q : 0; return <span key={l} style={{ width: 118, height: 118, marginRight: 40, borderRadius: 60, border: `7px solid ${vacia ? ORO : "rgba(255,255,255,.8)"}`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 58, color: on > 0.6 ? "#1A1205" : "rgba(255,255,255,.8)", background: `radial-gradient(circle, ${vacia ? ORO : "#fff"} ${on * 100}%, transparent ${on * 100 + 1}%)` }}>{l}</span>; })}
-            {bien > 0 ? <svg width={120} height={120} viewBox="0 0 24 24" style={{ marginLeft: -4, transform: `scale(${1.7 - 0.7 * bien})`, opacity: bien }}><path d="M4 13l5 5L20 6" fill="none" stroke="#5BE38B" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" /></svg> : null}
+            <span style={{ width: 114, fontSize: 72, letterSpacing: -2, color: vacia ? ORO : "#fff" }}>{21 + i}</span>
+            {["A", "B", "C", "D"].map((l, j) => { const on = j === (vacia ? AZAR : ok) ? q : 0; return <span key={l} style={{ width: 118, height: 118, marginRight: 27, borderRadius: 60, border: `7px solid ${vacia ? ORO : "rgba(255,255,255,.8)"}`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 58, color: on > 0.6 ? "#1A1205" : "rgba(255,255,255,.8)", background: `radial-gradient(circle, ${vacia ? ORO : "#fff"} ${on * 100}%, transparent ${on * 100 + 1}%)` }}>{l}</span>; })}
+            {bien > 0 ? <svg width={120} height={120} viewBox="0 0 24 24" style={{ marginLeft: 2, transform: `scale(${1.7 - 0.7 * bien})`, opacity: bien }}><path d="M4 13l5 5L20 6" fill="none" stroke="#5BE38B" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" /></svg> : null}
           </div>
         );
       })}

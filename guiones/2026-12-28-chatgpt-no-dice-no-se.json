@@ -1,0 +1,549 @@
+{
+ "id": "2026-12-28-chatgpt-no-dice-no-se",
+ "pilar": "tecnologia",
+ "narrador": "john",
+ "plantilla": "cine",
+ "cine": {
+  "musica": "cine"
+ },
+ "portada": {
+  "texto": "ChatGPT casi nunca\ndice [[no sé]]",
+  "serie": "IA explicada"
+ },
+ "tema": "Por qué la IA inventa en vez de decir no sé: la calificaron como un examen de opción múltiple (OpenAI, sep-2025); un modelo de 2025 (o4-mini) acertó 24 y falló 75 de cada 100, y el siguiente (GPT-5 thinking mini) dijo no sé en 52 y bajó los errores a 26; el cumpleaños del investigador con tres fechas malas; Día de los Inocentes y el Icfes",
+ "pregunta_principal": "¿Tú en el Icfes dejaste alguna en blanco?",
+ "respuesta": [
+  "calificaron igual"
+ ],
+ "escenas": [
+  {
+   "bloque": "gancho",
+   "narracion": "[curious] Hoy es Día de los Inocentes… y el que más te puede engañar no es tu primo. Es ChatGPT. ¿Sabes por qué?",
+   "imagenes": [],
+   "destacar": [
+    "Inocentes",
+    "ChatGPT"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "valla-parpadea",
+      "desde": 2.2,
+      "vel": 0.5,
+      "zoom": 1.12,
+      "foco": [
+       0.5,
+       0
+      ],
+      "vivo": {
+       "tipo": "nota",
+       "texto": "DÍA DE LOS\nINOCENTES",
+       "detalle": "28 de diciembre"
+      },
+      "sonidos": [
+       {
+        "n": "cine-neon",
+        "v": 0.28,
+        "en": 0
+       },
+       {
+        "n": "cine-golpe",
+        "v": 0.26,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "retrato-duda",
+      "al": "y",
+      "desde": 0.5,
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.35,
+        "en": 0.5
+       }
+      ]
+     },
+     {
+      "id": "robot-retrato",
+      "al": "Es#2",
+      "desde": 3.0,
+      "zoom": 1.12,
+      "foco": [
+       0.5,
+       0.3
+      ],
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.3,
+        "en": 0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "No es por maldad. Es que casi nunca te contesta: no sé.",
+   "imagenes": [],
+   "destacar": [
+    "maldad",
+    "no"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "red-dentro",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-espacio",
+        "v": 0.25,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "celular-chat",
+      "al": "casi",
+      "desde": 0.7,
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "¿Seguro?",
+       "respuesta": "¡Segurísimo!",
+       "responde": "contesta"
+      },
+      "sonidos": [
+       {
+        "n": "ping",
+        "v": 0.8,
+        "en": "@contesta"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "Investigadores de OpenAI le preguntaron a una IA el cumpleaños de uno de ellos. Dio tres fechas distintas. Las tres, malas.",
+   "imagenes": [],
+   "destacar": [
+    "cumpleaños",
+    "malas"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "datacenter-pulso",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-servidores",
+        "v": 0.35,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "cumpleaños",
+      "entra": "empuje",
+      "zoom": 1.24,
+      "foco": [
+       0.5,
+       0.45
+      ],
+      "vivo": {
+       "tipo": "lineas",
+       "titulo": "¿CUÁNDO CUMPLE AÑOS?",
+       "lineas": [
+        "3 de julio",
+        "15 de junio",
+        "1 de enero"
+       ],
+       "al": [
+        "Dio",
+        "tres",
+        "fechas"
+       ],
+       "borra": {
+        "al": "malas",
+        "n": [
+         1,
+         2,
+         3
+        ],
+        "queda": true
+       }
+      },
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.22,
+        "en": "@Dio"
+       },
+       {
+        "n": "cine-golpe",
+        "v": 0.4,
+        "en": "@malas"
+       }
+      ]
+     }
+    ],
+    "fuente": "OpenAI, 2025 · La IA era DeepSeek-V3"
+   }
+  },
+  {
+   "bloque": "decision",
+   "narracion": "¿Te acuerdas del Icfes? Si no sabías una, ¿la dejabas en blanco? Jamás. Rellenabas cualquiera.",
+   "imagenes": [],
+   "destacar": [
+    "Icfes",
+    "Jamás"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "muro-palabras",
+      "desde": 1.4,
+      "entra": "empuje",
+      "vivo": {
+       "tipo": "examen",
+       "al": "Rellenabas",
+       "pega": "pegabas"
+      },
+      "sonidos": [
+       {
+        "n": "papel",
+        "v": 0.5,
+        "en": 0.1
+       },
+       {
+        "n": "tic",
+        "v": 0.6,
+        "en": "@Rellenabas"
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "una",
+      "zoom": 1.24,
+      "foco": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "decision",
+   "narracion": "Porque en blanco la perdías seguro. Y adivinando, de pronto la pegabas.",
+   "imagenes": [],
+   "destacar": [
+    "blanco",
+    "pegabas"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "muro-palabras",
+      "zoom": 1.34,
+      "foco": [
+       0.44,
+       0.62
+      ],
+      "sonidos": [
+       {
+        "n": "revelar",
+        "v": 0.4,
+        "en": "@pegabas"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "Pues a la IA la calificaron igual: un punto si acierta. Y si dice no sé, cero. Como si se hubiera equivocado.",
+   "imagenes": [],
+   "destacar": [
+    "igual",
+    "cero"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "entrena",
+      "entra": "empuje",
+      "si_falta": "agentes",
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.3,
+        "en": 0
+       },
+       {
+        "n": "cine-espacio",
+        "v": 0.2,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "punto",
+      "entra": "empuje",
+      "zoom": 1.24,
+      "foco": [
+       0.5,
+       0.45
+      ],
+      "vivo": {
+       "tipo": "lineas",
+       "titulo": "ASÍ LA CALIFICARON",
+       "lineas": [
+        "Acierta      1",
+        "Dice «no sé» 0",
+        "Se equivoca  0"
+       ],
+       "al": [
+        "punto",
+        "dice",
+        "Como"
+       ]
+      },
+      "sonidos": [
+       {
+        "n": "tic",
+        "v": 0.5,
+        "en": "@punto"
+       },
+       {
+        "n": "cine-golpe",
+        "v": 0.3,
+        "en": "@cero"
+       }
+      ]
+     }
+    ],
+    "fuente": "OpenAI, septiembre de 2025"
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "¿El resultado? Un modelo de 2025 casi nunca se quedó callado. Acertó 24 de cada 100. Y se equivocó en 75.",
+   "imagenes": [],
+   "destacar": [
+    "callado",
+    "75"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "retrato-duda",
+      "desde": 1.0,
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.35,
+        "en": 0.2
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "nunca",
+      "entra": "empuje",
+      "zoom": 1.24,
+      "foco": [
+       0.5,
+       0.45
+      ],
+      "vivo": {
+       "tipo": "barras",
+       "titulo": "DE CADA 100 PREGUNTAS",
+       "filas": [
+        [
+         "Acertó",
+         24
+        ],
+        [
+         "Dijo «no sé»",
+         1
+        ],
+        [
+         "Se equivocó",
+         75
+        ]
+       ],
+       "al": "Acertó",
+       "rojo": true,
+       "nota": "OpenAI o4-mini"
+      },
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.22,
+        "en": 0
+       },
+       {
+        "n": "impacto",
+        "v": 0.45,
+        "en": "@equivocó"
+       }
+      ]
+     }
+    ],
+    "fuente": "OpenAI, prueba SimpleQA"
+   }
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "El siguiente aprendió a decir no sé en la mitad. Y sus errores bajaron a 26.",
+   "imagenes": [],
+   "destacar": [
+    "mitad",
+    "26"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "chip-oro",
+      "entra": "empuje",
+      "desde": 1.2,
+      "sonidos": [
+       {
+        "n": "cine-encendido",
+        "v": 0.3,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "chip-oro",
+      "al": "errores",
+      "zoom": 1.22,
+      "foco": [
+       0.55,
+       0.5
+      ],
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.24,
+        "en": 0
+       }
+      ]
+     }
+    ],
+    "dato": {
+     "valor": "De 75 a 26",
+     "etiqueta": "errores de cada 100, con GPT-5 thinking mini",
+     "al": "errores"
+    },
+    "fuente": "OpenAI, prueba SimpleQA"
+   }
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "Así que si el dato te importa, pídele la fuente. Y ábrela.",
+   "imagenes": [],
+   "destacar": [
+    "fuente",
+    "ábrela"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "celular-chat",
+      "desde": 0.7,
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "¿De dónde sacaste eso?",
+       "respuesta": "Aquí está el enlace.",
+       "responde": "fuente"
+      },
+      "sonidos": [
+       {
+        "n": "ping",
+        "v": 0.8,
+        "en": "@fuente"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "cierre",
+   "narracion": "¿Tú en el Icfes dejaste alguna en blanco?",
+   "imagenes": [],
+   "destacar": [
+    "Icfes"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "robot-retrato",
+      "desde": 2.6,
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.25,
+        "en": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "¿Por qué ChatGPT inventa en vez de decir «no sé»? En septiembre de 2025, investigadores de OpenAI publicaron una explicación: a los modelos los evalúan como en un examen de opción múltiple. Si aciertan suman un punto; si se equivocan o dicen «no sé», cero. Así que adivinar siempre conviene.\n\nEn su ejemplo, le pidieron a una IA (DeepSeek-V3) la fecha de cumpleaños de uno de los autores, y solo si la sabía. Dio tres fechas en tres intentos, todas malas.\n\nEn la prueba SimpleQA, el modelo o4-mini acertó 24 de cada 100, se equivocó en 75 y casi nunca se abstuvo. GPT-5 thinking mini acertó 22, dijo que no sabía en 52 y se equivocó en 26. Acertaron parecido, pero uno inventaba mucho más.\n\nLas imágenes son una recreación en 3D.\n\nFuentes: OpenAI, «Why language models hallucinate» (5 sep. 2025); Kalai, Nachum, Vempala y Zhang (arXiv 2509.04664).",
+ "hashtags": [
+  "#ChatGPT",
+  "#InteligenciaArtificial",
+  "#IA",
+  "#DiaDeLosInocentes",
+  "#Icfes"
+ ],
+ "copy": {
+  "gancho": "Hoy es Día de los Inocentes, y el que más te puede engañar no es tu primo: es ChatGPT.",
+  "cuerpo": "No lo hace por maldad. Lo calificaron como te calificaban a ti en el Icfes, y por eso prefiere adivinar antes que decir «no sé». OpenAI lo midió: un modelo se equivocó en 75 de cada 100 preguntas difíciles.",
+  "envio": "a quien le cree todo a ChatGPT",
+  "pregunta": "¿Tú en el Icfes dejaste alguna en blanco?",
+  "busqueda": "¿Por qué ChatGPT inventa cosas?"
+ },
+ "fijado": "¿Tú en el Icfes dejabas en blanco o rellenabas cualquiera? 👇",
+ "experimento": "IA-cine",
+ "fuentes": [
+  {
+   "medio": "OpenAI",
+   "titulo": "Why language models hallucinate",
+   "fecha": "2025-09-05",
+   "url": "https://openai.com/index/why-language-models-hallucinate/",
+   "afirmacion": "Las evaluaciones premian adivinar; o4-mini se abstuvo en 1 %, acertó 24 % y falló 75 %; gpt-5-thinking-mini se abstuvo en 52 %, acertó 22 % y falló 26 %"
+  },
+  {
+   "medio": "arXiv",
+   "titulo": "Why Language Models Hallucinate",
+   "fecha": "2025-09-04",
+   "url": "https://arxiv.org/abs/2509.04664",
+   "afirmacion": "DeepSeek-V3 dio tres fechas de cumpleaños incorrectas (03-07, 15-06 y 01-01) aunque se le pidió contestar solo si la sabía; los modelos adivinan como estudiantes en un examen"
+  },
+  {
+   "medio": "Universidad de las Naciones Unidas (C3)",
+   "titulo": "Why AI Keeps Making Up Facts",
+   "fecha": "2025-09",
+   "url": "https://c3.unu.edu/blog/why-ai-keeps-making-up-facts",
+   "afirmacion": "Resume el estudio y repite el ejemplo de las tres fechas incorrectas"
+  }
+ ]
+}
