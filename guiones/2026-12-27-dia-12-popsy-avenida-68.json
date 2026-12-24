@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-27-dia-12-popsy-avenida-68",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué heladería nació en la [[avenida 68]]?",
+    "dato": "Dejó la ONU por helados",
+    "foto": "1.1",
+    "serie": "Día 12"
+  },
+  "dia": {
+    "n": 12,
+    "marca": "Popsy"
+  },
+  "tema": "Día 12 de la serie 'hasta que una marca colombiana me dé una entrevista': Popsy. Álvaro Londoño, economista que trabajaba en la ONU, volvió a Colombia y con su esposa Elena abrió en 1981 una heladería en la avenida 68 de Bogotá; hoy tiene más de 200 puntos en 46 ciudades del país y vende más de 12 millones de helados al año; sigue siendo de la familia Londoño",
+  "pregunta_principal": "¿Conoces a alguien en Popsy? Etiquétalo: quiero entrevistar a los Londoño.",
+  "respuesta": [
+    "Popsy"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un economista dejó la ONU para vender helados en Bogotá. ¿Sabes qué marca fundó?",
+      "titulo": "De la ONU a [[los helados]]",
+      "destacar": [
+        "ONU",
+        "helados"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cono de helado #2588541"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "helados en vitrina #235071"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se llamaba Álvaro Londoño y llevaba años fuera del país.",
+      "destacar": [
+        "Álvaro Londoño"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "maleta y mapa #770994"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Economista"
+            },
+            {
+              "icono": "edificio",
+              "texto": "ONU"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "¿Helados?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Volvió con su esposa, Elena, a abrir una heladería.",
+      "destacar": [
+        "Elena"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "bolas de helado #2239377"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una idea: [[una heladería]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 1981 abrieron un local pequeño en la avenida 68.",
+      "destacar": [
+        "1981",
+        "avenida 68"
+      ],
+      "fecha": "1981",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Avenida 68 Bogota.JPG"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1981",
+          "etiqueta": "primer local, avenida 68",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy tiene más de 200 puntos en 46 ciudades del país.",
+      "destacar": [
+        "200 puntos",
+        "46 ciudades"
+      ],
+      "fecha": "2026",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "helado de chocolate #4401300"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1",
+            "texto": "local en 1981",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "+200",
+            "texto": "puntos en 46 ciudades",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y vende más de 12 millones de helados al año.",
+      "destacar": [
+        "12 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "sundae de helado #912759"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+12 M",
+          "etiqueta": "helados al año",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Popsy. Y sigue siendo de la familia Londoño.",
+      "destacar": [
+        "Popsy",
+        "familia Londoño"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "conos de helado #5928048"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sigue en [[la familia]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] 45 años después, quiero que me lo cuenten ellos.",
+      "destacar": [
+        "45 años"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "45 años: [[que me los cuenten]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a alguien en Popsy? Etiquétalo: quiero entrevistar a los Londoño.",
+      "destacar": [
+        "Popsy"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cono de helado #2588541"
+        }
+      ]
+    }
+  ],
+  "caption": "Hoy, Popsy.\n\nÁlvaro Londoño era economista y trabajaba en la ONU. Volvió a Colombia y, con su esposa Elena, abrió en 1981 una pequeña heladería en la avenida 68 de Bogotá (Las2orillas, 2 abr. 2025; Diario La Economía, 1 may. 2021; Popsy).\n\nHoy Popsy tiene más de 200 puntos de venta en 46 ciudades del país y vende, en promedio, más de 12 millones de helados al año (Canal Trece, 10 nov. 2025; Las2orillas). Sigue siendo de la familia Londoño (Diario La Economía; Pulzo).\n\nFuentes: Popsy (corporativo.heladospopsy.com), Las2orillas (2 abr. 2025), Diario La Economía (1 may. 2021), Canal Trece (10 nov. 2025), Pulzo.",
+  "hashtags": [
+    "#Popsy",
+    "#Helados",
+    "#Bogota",
+    "#MarcasColombianas",
+    "#Emprendimiento"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Popsy nació el 15 de febrero de 1981 por Álvaro Londoño y su esposa Elena; heladería colombiana",
+      "url": "https://corporativo.heladospopsy.com/nuestra-historia/"
+    },
+    {
+      "afirmacion": "Álvaro Londoño, economista, director del Programa de Economía de la ONU para Centroamérica, volvió a Colombia; con su esposa Elena abrió en 1981 en la avenida 68 de Bogotá; más de 200 puntos de venta en 46 ciudades; más de 12 millones de helados al año (estimado)",
+      "url": "https://www.las2orillas.co/los-dos-esposos-que-se-inventaron-popsy-la-famosa-heladeria-que-nacio-en-la-avenida-68/"
+    },
+    {
+      "afirmacion": "Álvaro Londoño, economista que dejó la ONU, y su esposa Elena; 15 de febrero de 1981 en la avenida 68 de Bogotá; más de 200 puntos en 46 ciudades de Colombia; Carlos Londoño, socio fundador, lidera el grupo",
+      "url": "https://diariolaeconomia.com/fabricas-e-inversiones/item/6195-con-popsy-colombia-lleva-40-anos-disfrutando-el-mejor-helado.html"
+    },
+    {
+      "afirmacion": "Álvaro Londoño y Helena de Londoño abrieron en 1981 un pequeño local en la avenida 68; más de 200 puntos de venta en 46 ciudades; más de 12 millones de helados al año en promedio",
+      "url": "https://canaltrece.com.co/noticias/5-marcas-que-no-sabias-que-nacieron-en-bogota/"
+    },
+    {
+      "afirmacion": "Los dueños de Popsy son la familia Londoño, de Bogotá",
+      "url": "https://www.pulzo.com/economia/popsy-heladeria-colombiana-quienes-duenos-importante-negocio-PP2733394"
+    }
+  ],
+  "copy": {
+    "gancho": "Día 12: un economista dejó la ONU para vender helados en Bogotá 🍦 Y le salió mejor que bien.",
+    "cuerpo": "Arrancó con un local pequeño en 1981. Hoy vende más de 12 millones de helados al año.",
+    "busqueda": "¿Quién fundó Popsy?"
+  },
+  "fijado": "¿Cuál era tu helado de la infancia: cono, sundae o malteada? 👇"
+}

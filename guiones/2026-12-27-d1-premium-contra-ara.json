@@ -1,0 +1,276 @@
+{
+  "id": "2026-12-27-d1-premium-contra-ara",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[D1]] o [[Ara]]?",
+    "dato": "Una se puso elegante",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "D1 contra Ara en 2026: leche entera Latti de 900 ml a $3.150 en D1 (dic. 2026). Ara vendió 20,6 % más entre enero y septiembre de 2026 (Jerónimo Martins) y sumó 68 tiendas netas (85 abiertas). D1 respondió con 10 tiendas 'premium' (luz cálida, piso tipo madera, mejores muebles) en Bogotá, Medellín, Bucaramanga y Montería, sin dejar el precio de descuento, y espera cerrar 2026 con 2.850 tiendas",
+  "pregunta_principal": "¿Tú mercas en D1 o en Ara?",
+  "respuesta": [
+    "Es D1"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La leche de bolsa del D1: 3.150 pesos. Y una de estas dos tiendas se puso elegante. ¿Cuál?",
+      "titulo": "Una se puso [[elegante]]",
+      "destacar": [
+        "3.150 pesos",
+        "elegante"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda D1 Suba Btá.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas Ara Bogotá S Col.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$3.150",
+          "etiqueta": "leche Latti de 900 ml en D1",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara viene volando: hasta septiembre vendió 20,6 % más.",
+      "destacar": [
+        "20,6 %"
+      ],
+      "fecha": "2026",
+      "segun": "según Jerónimo Martins",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Ara Cúcuta jn 2021.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+20,6 %",
+          "etiqueta": "ventas de Ara, ene-sep 2026",
+          "progreso": 0.206
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Abrió 85 tiendas y le quedaron 68 nuevas, descontando las que cerró.",
+      "destacar": [
+        "68 nuevas"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Ara St Marta feb 2021.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "85",
+            "texto": "tiendas abiertas",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "68",
+            "texto": "nuevas netas",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] La otra se movió distinto: luz cálida, piso tipo madera y mejores muebles.",
+      "destacar": [
+        "luz cálida"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "lámpara de luz cálida #465350"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "bombilla",
+              "texto": "Luz cálida"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Piso tipo madera"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Mejores muebles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ya van 10 así, en Bogotá, Medellín, Bucaramanga y Montería.",
+      "destacar": [
+        "10"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "piso de madera #1866663"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá · 4"
+            },
+            {
+              "lugar": "medellin",
+              "etiqueta": "Medellín · 3"
+            },
+            {
+              "lugar": "bucaramanga",
+              "etiqueta": "Bucaramanga · 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es D1. Y dice que los precios siguen siendo de descuento.",
+      "destacar": [
+        "D1",
+        "descuento"
+      ],
+      "segun": "según El Heraldo",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas D1 por dentro.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "D1 [[premium]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y espera cerrar el año con 2.850 tiendas.",
+      "destacar": [
+        "2.850 tiendas"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "D1 Cuc my 2021.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2.850",
+          "etiqueta": "tiendas D1 al cierre de 2026",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si el precio empata, la pelea se va a la tienda.",
+      "destacar": [
+        "la tienda"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Si el precio empata, [[gana la tienda]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú mercas en D1 o en Ara?",
+      "destacar": [
+        "D1",
+        "Ara"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda D1 Suba Btá.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿D1 o Ara? En la tienda en línea de D1, la leche entera en bolsa Latti de 900 ml cuesta $3.150 (consultado el 24 dic. 2026).\n\nEntre enero y septiembre de 2026, Ara vendió 20,6 % más en Colombia y sumó 68 tiendas netas: abrió 85 y cerró 17 (Investing.com, 29 oct. 2026; Pulzo/Mall y Retail, 18 nov. 2026).\n\nD1 abrió 10 tiendas de formato \"premium\" (4 en Bogotá y Anapoima, 3 en Medellín, 2 en Bucaramanga y Floridablanca, 1 en Montería), con luz cálida, piso tipo madera y mejores muebles, y dice que mantiene la propuesta de descuento (El Heraldo, 7 oct. 2026; Pulzo/Mall y Retail, 15 dic. 2026). Espera cerrar 2026 con 2.850 tiendas (El Universal, 2 nov. 2026).\n\nFuentes: D1 (24 dic. 2026), Investing.com (29 oct. 2026), Pulzo (18 nov. y 15 dic. 2026), El Heraldo (7 oct. 2026), El Universal (2 nov. 2026).",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#TiendasD1",
+    "#TiendasAra",
+    "#Supermercados",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Leche Entera Bolsa UHT Latti 900 ml: $3.150 en D1",
+      "url": "https://www.d1.com.co/leche-entera-bolsa-uht-latti-900ml-12000094/p"
+    },
+    {
+      "afirmacion": "Ara: ventas +20,6 % sin efecto cambiario en 9M 2026; 85 tiendas nuevas, 68 netas",
+      "url": "https://www.investing.com/news/company-news/jeronimo-martins-9m-2026-slides-volume-growth-offsets-deflation-93CH-4982423"
+    },
+    {
+      "afirmacion": "Ara 9M 2026: ventas +20,6 % en pesos; 85 tiendas abiertas, 17 cerradas, 68 netas; 1.721 tiendas a septiembre",
+      "url": "https://www.pulzo.com/economia/tiendas-ara-aporto-128--ventas-mundiales-jeronimo-martins-crece-PP5355371A"
+    },
+    {
+      "afirmacion": "D1 inaugura 10 tiendas premium: Bogotá (4, incluye Anapoima), Medellín (3), Bucaramanga (2, incluye Floridablanca), Montería (1); los productos mantienen la propuesta de descuento",
+      "url": "https://www.elheraldo.co/colombia/2026/10/07/d1-lanza-10-tiendas-premium-en-colombia-la-transformacion-se-centra-en-la-imagen-y-la-experiencia-de-compra/"
+    },
+    {
+      "afirmacion": "D1 prueba en 2026 tiendas con iluminación cálida, mobiliario más sofisticado, pisos tipo madera y mejor exhibición, con precios bajos; Ara +20,6 % en nueve meses y 68 tiendas netas",
+      "url": "https://www.pulzo.com/economia/que-cambios-hizo-d1-2026-colombia-ganancias-que-tuvieron-con-ara-e-isimo-PP5377814A"
+    },
+    {
+      "afirmacion": "D1 espera cerrar 2026 con 2.850 puntos de venta, según su director financiero Andrés Valencia",
+      "url": "https://www.eluniversal.com.co/economica/2026/11/02/conozca-cuantos-empleos-genera-en-promedio-cada-apertura-de-una-tienda-d1/"
+    }
+  ],
+  "copy": {
+    "gancho": "D1 contra Ara: una de las dos cambió las luces, el piso y los muebles 🛒 Y dice que los precios siguen igual.",
+    "cuerpo": "Ara vendió 20,6 % más este año y abrió 85 tiendas. La otra respondió por otro lado.",
+    "busqueda": "¿Qué son las tiendas D1 premium?",
+    "envio": "al que dice que el D1 de su barrio parece una bodega"
+  },
+  "fijado": "Voto abierto: 1️⃣ D1 o 2️⃣ Ara. Escribe tu número y te digo cómo va 👇",
+  "youtube": {
+    "titulo": "D1 contra Ara en Colombia: una de las dos tiendas de descuento se puso elegante"
+  }
+}

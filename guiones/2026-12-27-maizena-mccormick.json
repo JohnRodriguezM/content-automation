@@ -1,0 +1,250 @@
+{
+  "id": "2026-12-27-maizena-mccormick",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De quién va a ser [[Maizena]]?",
+    "dato": "Va a cambiar de dueño",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Maizena (natilla y buñuelos) va a cambiar de dueño: Unilever le pasa su negocio de alimentos (Fruco, Knorr, Hellmann's, Maizena) a McCormick, en un negocio de US$44.800 millones anunciado el 31 de marzo de 2026 que se cerraría a mediados de 2027 y en Colombia necesita el visto bueno de la SIC. Precio de referencia: natilla Maizena tradicional de 300 g, $10.550 en Éxito (24 dic. 2026). En 2026 Maizena produjo casi seis millones de natillas y buñuelos y tiene cerca del 47 % de esas mezclas en el canal tradicional",
+  "pregunta_principal": "¿En tu casa la natilla es de caja o de olla?",
+  "respuesta": [
+    "McCormick"
+  ],
+  "promesa": "Día 12",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Natilla Maizena de 300 gramos: 10.550 pesos en el Éxito. Y va a cambiar de dueño. ¿Quién se la queda?",
+      "titulo": "Va a cambiar de [[dueño]]",
+      "destacar": [
+        "10.550 pesos",
+        "cambiar de dueño"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "NatillaColombiana.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "BUÑUELOS NAVIDEÑOS.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$10.550",
+          "etiqueta": "natilla Maizena de 300 g",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Este año hizo casi seis millones de natillas y buñuelos.",
+      "destacar": [
+        "seis millones"
+      ],
+      "segun": "según La República",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Buñuelos Colombianos (24221303805).jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6 M",
+          "etiqueta": "natillas y buñuelos en 2026",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y en tiendas de barrio vende casi la mitad de esas mezclas.",
+      "destacar": [
+        "casi la mitad"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "flan de caramelo #5130830"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "47 %",
+          "etiqueta": "de las mezclas en tiendas de barrio",
+          "progreso": 0.47
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Hoy Maizena es de Unilever.",
+      "destacar": [
+        "Unilever"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Duryea's Maizena two prize medals advertisement, Hunt's Merchants' Magazine, March 1867.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Hoy es de [[Unilever]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero en marzo, Unilever decidió salirse de la comida.",
+      "destacar": [
+        "salirse de la comida"
+      ],
+      "fecha": "MAR. 2026",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "salsa de tomate #617231"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Fruco"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Knorr"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Maizena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Fruco, Knorr, Hellmann's y Maizena van a pasar a una gringa.",
+      "destacar": [
+        "empresa gringa"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "frascos de especias #2548653"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "nuevayork",
+          "etiqueta": "Estados Unidos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es McCormick, la de las especias. Negocio de 44.800 millones de dólares.",
+      "destacar": [
+        "McCormick",
+        "44.800 millones"
+      ],
+      "segun": "según Valora Analitik",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "especiero de cocina #1650049"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$44.800M",
+          "etiqueta": "valor del negocio",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Falta la SIC. Se cerraría a mediados de 2027.",
+      "destacar": [
+        "SIC",
+        "2027"
+      ],
+      "fecha": "2027",
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Falta la [[SIC]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 12 del reto.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "NatillaColombiana.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿De quién va a ser Maizena? En la tienda en línea del Éxito, una natilla Maizena tradicional de 300 gramos tiene precio normal de $10.550 (consultado el 24 dic. 2026).\n\nEste año la marca produjo casi seis millones de unidades entre natillas y buñuelos y tiene cerca del 47 % de esas mezclas en el canal tradicional, según su gerente de marca (La República, 16 dic. 2026). Hoy Maizena es de Unilever, que en Colombia se quedará con belleza y cuidado personal: Dove, Rexona, Sedal, Savital (La República, 13 oct. 2026).\n\nEl 31 de marzo de 2026, Unilever anunció que une su negocio de alimentos con McCormick, la estadounidense de especias y salsas, en un negocio valorado en US$44.800 millones. En Colombia, Fruco, Knorr, Hellmann's y Maizena pasan a una empresa controlada por McCormick. El cierre se espera a mediados de 2027 y aquí necesita la aprobación de la SIC (Valora Analitik, 13 oct. 2026; Pulzo, 16 oct. 2026).\n\nFuentes: Éxito (24 dic. 2026), La República (16 dic. 2026), La República (13 oct. 2026), Valora Analitik (13 oct. 2026), Pulzo (16 oct. 2026).",
+  "hashtags": [
+    "#Maizena",
+    "#Natilla",
+    "#Navidad",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Natilla MAIZENA tradicional 300 g: precio normal $10.550 (descuento $7.385) en Éxito",
+      "url": "https://www.exito.com/mezcla-natilla-844387/p"
+    },
+    {
+      "afirmacion": "Casi seis millones de unidades entre natillas y buñuelos en 2026; cerca del 47 % del canal tradicional en premezclas de natilla y buñuelo; entrevista a la gerente de marca Maizena y Fruco de Unilever",
+      "url": "https://www.larepublica.co/empresas/maria-isabel-valdiri-gerente-de-marca-maizena-y-fruco-de-unilever-hablo-sobre-el-mercado-de-la-natilla-y-bunuelos-4546147"
+    },
+    {
+      "afirmacion": "Unilever le pasará a McCormick el control de Fruco, Knorr, Maizena y Hellmann's; se queda en Colombia con Dove, Rexona, Axe, Pond's, Savital, Sedal y Ego; negocio de unos US$44.800 millones; la SIC recibió la solicitud de preevaluación",
+      "url": "https://www.larepublica.co/empresas/estas-son-las-marcas-que-tendra-unilever-tras-salir-de-alimentos-y-aseo-del-hogar-4500972"
+    },
+    {
+      "afirmacion": "Unilever Foods se combina con McCormick (anunciado el 31 mar. 2026), valor US$44.800 millones; en Colombia los activos de alimentos de Unilever pasan a una compañía controlada por McCormick (Fruco, Hellmann's, Knorr, Maizena); cierre esperado a mediados de 2027; requiere autorización de la SIC",
+      "url": "https://www.valoraanalitik.com/fusion-negocio-alimentos-unilever-colombia/"
+    },
+    {
+      "afirmacion": "Fruco, Knorr, Maizena y Hellmann's cambiarán de manos; US$44.800 millones; anunciado el 31 de marzo de 2026; requiere aprobación de la SIC; cierre esperado a mediados de 2027",
+      "url": "https://www.pulzo.com/economia/fruco-knorr-maizena-cambiaran-manos-negocio-sacude-mercado-PP5331940"
+    }
+  ],
+  "copy": {
+    "gancho": "La natilla Maizena va a cambiar de dueño 🎄 Y el que se la queda no vende natilla.",
+    "cuerpo": "Unilever decidió salirse de la comida. Con Maizena se van Fruco, Knorr y Hellmann's.",
+    "busqueda": "¿Quién es el dueño de Maizena?",
+    "pregunta": "¿Natilla de caja o de olla, revolviendo una hora?",
+    "envio": "a quien todavía tiene natilla de la novena en la nevera"
+  },
+  "fijado": "¿En tu casa la natilla va con buñuelo o con hojuela? Solo una 👇"
+}

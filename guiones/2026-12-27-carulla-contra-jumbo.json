@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-27-carulla-contra-jumbo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Carulla]] o [[Jumbo]]?",
+    "dato": "Una nació en Bogotá en 1905",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Carulla contra Jumbo: Coca-Cola de 3 litros a $11.990 en Jumbo (dic. 2026). Carulla nació en Bogotá en 1905 (José Carulla Vidal, inmigrante español), tiene 135 tiendas y desde 2005 es del Grupo Éxito, hoy de la familia Calleja (El Salvador, 86,84 %). Jumbo es de la chilena Cencosud, que llegó en 2012 comprando las tiendas de Carrefour",
+  "pregunta_principal": "¿Tú mercas en Carulla o en Jumbo?",
+  "respuesta": [
+    "Es Carulla"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Una Coca-Cola de 3 litros en Jumbo: 11.990 pesos. Y uno de estos supermercados nació en Bogotá hace 121 años. ¿Cuál?",
+      "titulo": "Uno nació en [[1905]]",
+      "destacar": [
+        "11.990 pesos",
+        "121 años"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Jumbo Suba Btá.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Carulla Bogotá N este.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$11.990",
+          "etiqueta": "Coca-Cola de 3 litros en Jumbo",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Jumbo llegó a Colombia en 2012.",
+      "destacar": [
+        "2012"
+      ],
+      "fecha": "2012",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Jumbo Plaza imp Btá.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2012",
+          "etiqueta": "llega Jumbo a Colombia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su dueña, la chilena Cencosud, compró las tiendas de Carrefour.",
+      "destacar": [
+        "Cencosud",
+        "Carrefour"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Jumbo Lo Castillo, Vitacura, Santiago 20231209.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "etiqueta": "Cencosud · Chile"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] La otra arrancó en 1905, cuando un inmigrante español llegó a Bogotá.",
+      "destacar": [
+        "1905",
+        "inmigrante español"
+      ],
+      "fecha": "1905",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tienda de abarrotes antigua #2060616"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1905",
+          "etiqueta": "llega a Bogotá",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hoy la cadena lleva su apellido.",
+      "destacar": [
+        "su apellido"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "báscula de tienda antigua #1517586"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La cadena lleva [[su apellido]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Carulla. Hoy tiene 135 tiendas.",
+      "destacar": [
+        "Carulla",
+        "135 tiendas"
+      ],
+      "segun": "según El Colombiano",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Carulla de Btá, Suba.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "135",
+          "etiqueta": "tiendas Carulla",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero ya no es de los Carulla: es del Éxito, de los Calleja de El Salvador.",
+      "destacar": [
+        "Calleja",
+        "El Salvador"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Frutas y verduras a la venta en un supermercado Carulla de Bogotá 4.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "sansalvador",
+          "etiqueta": "Calleja · El Salvador"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El nombre se queda. El dueño cambia.",
+      "destacar": [
+        "el dueño cambia"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El nombre se queda, [[el dueño cambia]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú mercas en Carulla o en Jumbo?",
+      "destacar": [
+        "Carulla",
+        "Jumbo"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Jumbo Suba Btá.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Carulla o Jumbo? En la tienda en línea de Jumbo, una Coca-Cola Original de 3 litros cuesta $11.990 (consultado el 24 dic. 2026).\n\nJumbo es de Cencosud, el grupo chileno que entró al negocio de supermercados en Colombia en 2012 al comprar las tiendas de Carrefour (Cooperativa, 18 oct. 2012; Diario Financiero).\n\nCarulla nació en Bogotá: José Carulla Vidal, inmigrante español, llegó en 1905 y fundó el negocio que hoy lleva su apellido (Blu Radio, 29 nov. 2024; El Colombiano, 24 jul. 2025). Hoy tiene 135 tiendas (El Colombiano; Pulzo, 24 jul. 2025). Desde 2005 es del Grupo Éxito, que a su vez es de la familia salvadoreña Calleja, dueña del 86,84 % (Pulzo; Blu Radio; Valora Analitik).\n\nFuentes: Jumbo (24 dic. 2026), Cooperativa (18 oct. 2012), Diario Financiero, Blu Radio (29 nov. 2024), El Colombiano (24 jul. 2025), Pulzo (24 jul. 2025), Valora Analitik.",
+  "hashtags": [
+    "#GuerraDeMarcas",
+    "#Carulla",
+    "#Jumbo",
+    "#Supermercados",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Coca-Cola Gaseosa Sabor Original 3L: $11.990 en Jumbo",
+      "url": "https://www.jumbocolombia.com/gaseosa-coca-cola-sabor-original-3l-305026/p"
+    },
+    {
+      "afirmacion": "Cencosud oficializó la compra de las tiendas de Carrefour en Colombia (oct. 2012)",
+      "url": "https://cooperativa.cl/noticias/economia/retail/supermercados/cencosud-oficializo-compra-de-hipermercados-carrefour-en-colombia/2012-10-18/210943.html"
+    },
+    {
+      "afirmacion": "Cencosud compró Carrefour Colombia en noviembre de 2012",
+      "url": "https://www.df.cl/empresas/retail/ventas-de-jumbo-en-colombia-llegaran-a-us-2-000-millones-este-ano-y"
+    },
+    {
+      "afirmacion": "José Carulla Vidal, nacido en España en 1874, llegó a Bogotá y a los 30 años fundó un almacén con su apellido; la historia arranca en 1905; el Grupo Calleja de El Salvador adquirió el 86,84 % del Grupo Éxito, dueño de Carulla",
+      "url": "https://www.bluradio.com/economia/asi-nacio-el-supermercado-mas-antiguo-del-pais-ahora-el-exito-lo-pondra-en-cada-barrio-rs15"
+    },
+    {
+      "afirmacion": "José Carulla Vidal, empresario español, constituyó Carulla en 1905; Carulla tiene 135 tiendas (90 supermercados y 45 Express); es del Grupo Éxito, presidido por Carlos Calleja",
+      "url": "https://www.elcolombiano.com/negocios/carulla-cumple-120-anos-tranformacion-expansion-100-millones-KA28283933"
+    },
+    {
+      "afirmacion": "José Carulla, inmigrante catalán, llegó a Bogotá en 1905; en 2005 Carulla fue adquirida por el Grupo Éxito; 135 tiendas",
+      "url": "https://www.pulzo.com/economia/por-que-carulla-llama-asi-explicacion-nombre-legendario-lugar-PP4676216"
+    },
+    {
+      "afirmacion": "La familia Calleja (El Salvador) quedó con el 86,84 % de Grupo Éxito",
+      "url": "https://www.valoraanalitik.com/?p=352155"
+    }
+  ],
+  "copy": {
+    "gancho": "Carulla contra Jumbo: uno de los dos nació en Bogotá hace más de un siglo 🛒 El otro llegó en 2012.",
+    "cuerpo": "Uno lleva el apellido de quien lo fundó. El otro compró las tiendas de una cadena francesa.",
+    "busqueda": "¿Quién es el dueño de Carulla y quién el de Jumbo?",
+    "envio": "al que solo va a Carulla por las muestras gratis"
+  },
+  "fijado": "Voto abierto: 1️⃣ Carulla o 2️⃣ Jumbo. Escribe tu número y te digo cómo va 👇",
+  "youtube": {
+    "titulo": "Carulla contra Jumbo: uno de estos supermercados de Colombia nació en 1905"
+  }
+}
