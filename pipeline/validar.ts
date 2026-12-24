@@ -8,7 +8,7 @@ import path from "node:path";
 import { guionSchema, type Guion } from "../src/schema";
 import { sinEtiquetas } from "../src/timing";
 import { cuando } from "../src/cineTiempos";
-import { conAcentosCine } from "../src/impactoTiempos";
+import { conAcentosCine, norm as pelada, primera as claveDe } from "../src/impactoTiempos";
 import { biblioteca, existeToma } from "./cine";
 import { existsSync } from "node:fs";
 
@@ -183,7 +183,12 @@ function revisarCine(g: Guion, errores: string[], avisos: string[], medio = fals
       previa = t.id;
     });
     mal(e.cine.dato?.al, "dato.al"); mal(e.cine.cartel?.al, "cartel.al"); mal(e.cine.al, "cine.al"); e.cine.tacha?.forEach((x) => mal(x.al, "tacha.al"));
-    const seg = ws.length / 2.8 / e.cine.tomas.length;
+    const seg = medio && i > 0 ? 0 : (ws.length / 2.8 - (medio ? 2.4 : 0)) / e.cine.tomas.length; // en punto medio el gancho empieza con la portada y termina con el "?"
+    if (medio && e.cine.tomas[0]?.id.startsWith("valla")) {
+      const donde = (al: string) => ws.findIndex((w) => pelada(w.texto).startsWith(pelada(al))), nombre = e.cine.cartel?.al ?? g.respuesta?.map(claveDe).find((r) => donde(r) >= 0);
+      const apagada = nombre ? (donde(nombre) - (e.cine.al ? donde(e.cine.al) : 0)) / 2.8 : 0;
+      if (apagada > 2.8) avisos.push(`${n}: la valla estaría apagada unos ${apagada.toFixed(0)} s hasta "${nombre}": pon cine.al en una palabra más cerca del nombre (antes va el primer dato)`);
+    }
     if (seg > 5.5) avisos.push(`${n}: unos ${seg.toFixed(0)} s por toma: agrega otra o un acercamiento (\`zoom\`)`);
   });
   for (const [id, k] of usos) if (k > 2) avisos.push(`la toma "${id}" sale ${k} veces`);

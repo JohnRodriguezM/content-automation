@@ -3,7 +3,9 @@
  "pilar": "negocios",
  "narrador": "john",
  "portada": {
-  "texto": "[[TransMilenio]] o [[Metro]]\n¿cuál sí es dueño?",
+  "texto": "¿[[TransMilenio]] o [[Metro]]?",
+  "dato": "Solo uno es dueño",
+  "foto": "1.1",
   "serie": "Guerra de marcas"
  },
  "tema": "TransMilenio contra Metro de Medellín (exprimir el hit de TransMilenio, Límite 10 y regla 10 de estrategia.md): pasaje de TransMilenio $3.550 desde el 14-ene-2026; Metro de Medellín $3.820 perfil frecuente (Cívica) y $4.400 al portador desde el 10-ene-2026. Las dos empresas son públicas: TransMilenio S. A. es 73,38 % del Distrito y los buses son de concesionarios privados; el Metro es 50 % Medellín y 50 % Antioquia, y tiene flota propia de 80 trenes (MAN y CAF)",
@@ -15,24 +17,24 @@
   {
    "bloque": "gancho",
    "narracion": "[curious] TransMilenio y el Metro de Medellín cobran casi lo mismo. Pero solo uno es dueño de lo que te mueve. ¿Cuál?",
-   "imagenes": [],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Autobús de TransMilenio en la estación Marsella.JPG"
+    },
+    {
+     "fuente": "commons",
+     "busqueda": "01-26-2026 - Tren CAF Metro de Medellín (segunda orden).jpg"
+    }
+   ],
    "destacar": [
     "dueño"
    ],
+   "titulo": "Cobran [[casi igual]]",
    "cine": {
     "tomas": [
      {
       "id": "bus-de-quien",
-      "haz": {
-       "toma": "vehiculo",
-       "p": {
-        "tipo": "bus",
-        "letrero": "¿DE QUIÉN ES?",
-        "lejos": 17,
-        "llega": 1.9
-       }
-      },
-      "si_falta": "valla",
       "sonidos": [
        {
         "n": "cine-bus",
@@ -44,11 +46,27 @@
         "v": 0.3,
         "en": 0
        }
-      ]
+      ],
+      "haz": {
+       "toma": "vehiculo",
+       "p": {
+        "tipo": "bus",
+        "letrero": "¿DE QUIÉN ES?",
+        "lejos": 17,
+        "llega": 1.9
+       }
+      }
      },
      {
       "id": "tren-de-quien",
-      "al": "Metro",
+      "al": "Pero",
+      "sonidos": [
+       {
+        "n": "cine-tren",
+        "v": 0.42,
+        "en": 0
+       }
+      ],
       "haz": {
        "toma": "vehiculo",
        "p": {
@@ -56,32 +74,7 @@
         "letrero": "¿DE QUIÉN ES?",
         "llega": 1.5
        }
-      },
-      "si_falta": "tierra",
-      "sonidos": [
-       {
-        "n": "cine-tren",
-        "v": 0.42,
-        "en": 0
-       }
-      ]
-     },
-     {
-      "id": "bus-de-quien",
-      "al": "Pero",
-      "desde": 0.85,
-      "sonidos": [
-       {
-        "n": "cine-lluvia",
-        "v": 0.25,
-        "en": 0
-       },
-       {
-        "n": "cine-golpe",
-        "v": 0.35,
-        "en": "@dueño"
-       }
-      ]
+      }
      }
     ]
    }
@@ -89,118 +82,74 @@
   {
    "bloque": "contexto",
    "narracion": "En Bogotá pagas 3.550 pesos. En Medellín, 3.820 con la Cívica.",
-   "imagenes": [],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Estación TransMilenio Calle 26 con Articulado.JPG"
+    },
+    {
+     "fuente": "commons",
+     "busqueda": "Estación San Antonio, Metro de Medellín - 01.jpg"
+    }
+   ],
    "destacar": [
     "3.550",
     "3.820"
    ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "tablero-pasajes",
-      "haz": {
-       "toma": "tablero",
-       "p": {
-        "lineas": [
-         "BOGOTÁ",
-         "$3.550"
-        ],
-        "lineas2": [
-         "MEDELLÍN",
-         "$3.820"
-        ],
-        "t2": "@En#2-0.1",
-        "paso": 0.055,
-        "color": "amarillo"
-       }
-      },
-      "si_falta": "monedas-triple",
-      "sonidos": [
-       {
-        "n": "cine-paletas",
-        "v": 0.6,
-        "en": 0
-       },
-       {
-        "n": "cine-paletas",
-        "v": 0.6,
-        "en": "@En#2-0.1"
-       }
-      ]
-     }
-    ],
-    "fuente": "Pasajes de 2026 · en Medellín, perfil frecuente"
-   }
+   "motion": [
+    {
+     "tipo": "dato",
+     "valor": "$3.550",
+     "etiqueta": "pasaje de TransMilenio",
+     "icono": "dinero"
+    },
+    {
+     "tipo": "dato",
+     "valor": "$3.820",
+     "etiqueta": "Metro, con la Cívica",
+     "icono": "dinero"
+    }
+   ]
   },
   {
    "bloque": "contexto",
    "narracion": "Y las dos empresas son públicas. Hasta ahí, empate.",
-   "imagenes": [],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Bogotá - TransMilenio, estación Ciudad Universitaria.JPG"
+    }
+   ],
    "destacar": [
     "empate"
    ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "balanza-empate",
-      "si_falta": "balanza",
-      "sonidos": [
-       {
-        "n": "cine-balanza",
-        "v": 0.55,
-        "en": 0.1
-       }
-      ]
-     }
-    ]
-   }
+   "motion": [
+    {
+     "tipo": "titulo",
+     "texto": "Las dos son [[públicas]]",
+     "icono": "edificio"
+    }
+   ]
   },
   {
    "bloque": "decision",
    "narracion": "[pause] Pero en Bogotá los buses rojos los ponen empresas privadas, que ganaron una licitación.",
-   "imagenes": [],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Bi-articulated bus TransMilenio BOG 03 2018 8544.jpg"
+    }
+   ],
    "destacar": [
     "privadas"
    ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "contrato-buses",
-      "entra": "negro",
-      "haz": {
-       "toma": "contrato",
-       "p": {
-        "titulo": "LICITACIÓN DE BUSES",
-        "sello": "ADJUDICADO",
-        "tc": "@ganaron",
-        "lineas": [
-         "Pone los buses: empresas privadas",
-         "Planea y controla: TransMilenio S. A."
-        ]
-       }
-      },
-      "si_falta": "contrato-vendido",
-      "sonidos": [
-       {
-        "n": "papel",
-        "v": 0.7,
-        "en": 0
-       },
-       {
-        "n": "cine-sello",
-        "v": 0.8,
-        "en": "@ganaron-0.03"
-       },
-       {
-        "n": "impacto",
-        "v": 0.6,
-        "en": "@ganaron-0.03"
-       }
-      ]
-     }
-    ],
-    "fuente": "Recreación · Alcaldía de Bogotá"
-   }
+   "motion": [
+    {
+     "tipo": "titulo",
+     "texto": "Los buses son [[de privados]]",
+     "icono": "documentos"
+    }
+   ]
   },
   {
    "bloque": "consecuencia",
@@ -208,40 +157,19 @@
    "imagenes": [
     {
      "fuente": "commons",
-     "busqueda": "2019 Bogotá - Estación Parque Tercer Milenio - Buses de Transmilenio en la avenida Caracas.jpg"
+     "busqueda": "TransMilenio 03.jpg"
     }
    ],
    "destacar": [
     "no"
    ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "foto-mesa",
-      "desde": 0.12,
-      "vivo": {
-       "tipo": "foto",
-       "n": 1,
-       "x": 0.3,
-       "y": 0.55,
-       "zoom": 1.5
-      },
-      "si_falta": "valla",
-      "sonidos": [
-       {
-        "n": "cine-foto",
-        "v": 0.8,
-        "en": 0.4
-       }
-      ],
-      "sello": {
-       "texto": "NO ES SUYO",
-       "al": "no",
-       "tras": 0.05
-      }
-     }
-    ]
-   }
+   "motion": [
+    {
+     "tipo": "titulo",
+     "texto": "Dice TransMilenio y [[no es suyo]]",
+     "icono": "pregunta"
+    }
+   ]
   },
   {
    "bloque": "aprendizaje",
@@ -256,134 +184,82 @@
     "ochenta",
     "sí"
    ],
+   "motion": [
+    {
+     "tipo": "dato",
+     "valor": "80",
+     "etiqueta": "trenes propios del Metro",
+     "icono": "edificio"
+    }
+   ],
    "cine": {
-    "tomas": [
-     {
-      "id": "valla-larga",
-      "si_falta": "valla",
-      "vivo": {
-       "tipo": "foto",
-       "n": 1,
-       "x": 0.45,
-       "y": 0.505,
-       "zoom": 1.05,
-       "desde": 1.27
-      },
-      "sonidos": [
-       {
-        "n": "cine-enchufe",
-        "v": 0.9,
-        "en": 1.26
-       },
-       {
-        "n": "impacto",
-        "v": 0.8,
-        "en": 1.28
-       }
-      ]
-     },
-     {
-      "id": "tren-de-quien",
-      "al": "ochenta",
-      "desde": 0.4,
-      "sonidos": [
-       {
-        "n": "cine-tren",
-        "v": 0.38,
-        "en": 0
-       }
-      ]
-     }
-    ],
-    "dato": {
-     "valor": "80 trenes",
-     "etiqueta": "todos son del Metro",
-     "al": "ochenta"
+    "cartel": {
+     "etiqueta": "Sí es dueño",
+     "texto": "El Metro",
+     "al": "Metro",
+     "dura": 1.4
     },
-    "fuente": "Metro de Medellín"
-   }
-  },
-  {
-   "bloque": "aprendizaje",
-   "narracion": "¿Y quién es el dueño del Metro? Mitad la ciudad, mitad Antioquia.",
-   "imagenes": [],
-   "destacar": [
-    "mitad"
-   ],
-   "cine": {
     "tomas": [
-     {
-      "id": "tablon-metro",
-      "haz": {
-       "toma": "tablon",
-       "p": {
-        "llega": "@Mitad-0.05"
-       }
-      },
-      "vivo": {
-       "tipo": "foto",
-       "n": 1,
-       "x": 0.45,
-       "y": 0.505,
-       "zoom": 1.05,
-       "esc": 6
-      },
-      "vivo2": {
-       "tipo": "nota",
-       "texto": "50 % MEDELLÍN\n50 % ANTIOQUIA",
-       "detalle": "los únicos dos socios"
-      },
-      "si_falta": "foto-mesa",
-      "sonidos": [
-       {
-        "n": "cine-hilo",
-        "v": 0.7,
-        "en": "@Mitad-1.3"
-       }
-      ]
-     }
-    ],
-    "fuente": "Metro de Medellín · El Tiempo, 2026"
-   }
-  },
-  {
-   "bloque": "cierre",
-   "narracion": "¿Tú con cuál te quedas: TransMilenio o el Metro?",
-   "imagenes": [],
-   "destacar": [
-    "TransMilenio",
-    "Metro"
-   ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "bus-de-quien",
-      "desde": 1.0,
-      "sonidos": [
-       {
-        "n": "cine-lluvia",
-        "v": 0.25,
-        "en": 0
-       }
-      ]
-     },
      {
       "id": "tren-de-quien",
-      "al": "Metro",
-      "desde": 0.8,
       "sonidos": [
        {
         "n": "cine-tren",
-        "v": 0.45,
+        "v": 0.4,
         "en": 0
        }
       ]
      }
     ]
    }
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "¿Y quién es el dueño del Metro? Mitad la ciudad, mitad Antioquia.",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Línea K (Medellín Metrocable) 01.jpg"
+    }
+   ],
+   "destacar": [
+    "mitad"
+   ],
+   "motion": [
+    {
+     "tipo": "barras3d",
+     "titulo": "Dueños del Metro",
+     "items": [
+      {
+       "texto": "Medellín",
+       "valor": 50,
+       "etiqueta": "50 %"
+      },
+      {
+       "texto": "Antioquia",
+       "valor": 50,
+       "etiqueta": "50 %"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bloque": "cierre",
+   "narracion": "¿Tú con cuál te quedas: TransMilenio o el Metro?",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Autobús de TransMilenio en la estación Marsella.JPG"
+    }
+   ],
+   "destacar": [
+    "TransMilenio",
+    "Metro"
+   ]
   }
  ],
- "caption": "¿TransMilenio o el Metro de Medellín? En Bogotá, el pasaje troncal cuesta $3.550 desde el 14 de enero de 2026 (Alcaldía de Bogotá; Portafolio, 14 ene. 2026). En el Metro de Medellín, desde el 10 de enero de 2026, el perfil frecuente con Cívica paga $3.820 y el pasaje al portador, $4.400 (El Tiempo, 9 ene. 2026; El Colombiano, ene. 2026).\n\nLas dos son empresas públicas. TransMilenio S. A. planea y controla el sistema, y el Distrito tiene el 73,38 % de sus acciones; los buses son de concesionarios privados que ganaron por licitación la provisión de la flota y la operación (Alcaldía de Bogotá).\n\nLa Empresa de Transporte Masivo del Valle de Aburrá (Metro de Medellín) es 50 % del Municipio de Medellín y 50 % del Departamento de Antioquia (Metro de Medellín; El Tiempo, 4 ago. 2026) y tiene una flota de 80 trenes: 42 MAN iniciales y 38 CAF comprados en 2009 y 2017 (Metro de Medellín; Wikipedia).\n\nLas escenas son una recreación en 3D; las fotos son reales.\n\nFuentes: Alcaldía de Bogotá (2018, 2026), Portafolio (14 ene. 2026), El Tiempo (9 ene. y 4 ago. 2026), El Colombiano (ene. 2026), Metro de Medellín, Wikipedia.",
+ "caption": "¿TransMilenio o el Metro de Medellín? En Bogotá, el pasaje troncal cuesta $3.550 desde el 14 de enero de 2026 (Alcaldía de Bogotá; Portafolio, 14 ene. 2026). En el Metro de Medellín, desde el 10 de enero de 2026, el perfil frecuente con Cívica paga $3.820 y el pasaje al portador, $4.400 (El Tiempo, 9 ene. 2026; El Colombiano, ene. 2026).\n\nLas dos son empresas públicas. TransMilenio S. A. planea y controla el sistema, y el Distrito tiene el 73,38 % de sus acciones; los buses son de concesionarios privados que ganaron por licitación la provisión de la flota y la operación (Alcaldía de Bogotá).\n\nLa Empresa de Transporte Masivo del Valle de Aburrá (Metro de Medellín) es 50 % del Municipio de Medellín y 50 % del Departamento de Antioquia (Metro de Medellín; El Tiempo, 4 ago. 2026) y tiene una flota de 80 trenes: 42 MAN iniciales y 38 CAF comprados en 2009 y 2017 (Metro de Medellín; Wikipedia).\n\nLas escenas en 3D son una recreación; las fotos son reales.\n\nFuentes: Alcaldía de Bogotá (2018, 2026), Portafolio (14 ene. 2026), El Tiempo (9 ene. y 4 ago. 2026), El Colombiano (ene. 2026), Metro de Medellín, Wikipedia.",
  "hashtags": [
   "#TransMilenio",
   "#MetroDeMedellin",
@@ -435,10 +311,5 @@
   "envio": "al que siempre dice que en Medellín todo es mejor",
   "busqueda": "¿De quién son los buses de TransMilenio y los trenes del Metro?"
  },
- "fijado": "Voto abierto: 1️⃣ TransMilenio o 2️⃣ Metro de Medellín. Escribe tu número y te digo cómo va 👇",
- "plantilla": "cine",
- "cine": {
-  "musica": "tension",
-  "portada": 2.2
- }
+ "fijado": "Voto abierto: 1️⃣ TransMilenio o 2️⃣ Metro de Medellín. Escribe tu número y te digo cómo va 👇"
 }

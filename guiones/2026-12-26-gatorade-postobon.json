@@ -3,7 +3,9 @@
  "pilar": "negocios",
  "narrador": "john",
  "portada": {
-  "texto": "¿Quién reparte\nel [[Gatorade]]?",
+  "texto": "¿Quién reparte el [[Gatorade]] en Colombia?",
+  "dato": "No es PepsiCo",
+  "foto": "1.1",
   "serie": "¿De quién es?"
  },
  "tema": "Gatorade es de PepsiCo, pero en Colombia lo distribuye Postobón: Gatorade nació en 1965 en la Universidad de Florida (equipo del Dr. Robert Cade; el nombre viene de los Gators); pasó a PepsiCo en 2001 con Quaker Oats; Postobón (Medellín, 1904) es socia de PepsiCo desde 1947 y distribuye Pepsi, 7 Up y Gatorade; PepsiCo la eligió mejor embotelladora del mundo de 2018",
@@ -20,12 +22,17 @@
     {
      "fuente": "commons",
      "busqueda": "HK Soft drink pre-packed plastic bottles Watsons Water Gatorade July 2017 IX1.jpg"
+    },
+    {
+     "fuente": "pixabay",
+     "busqueda": "vaso con hielo y agua #1206584"
     }
    ],
    "destacar": [
     "PepsiCo",
     "aquí"
    ],
+   "titulo": "Lo reparte [[una de aquí]]",
    "cine": {
     "tomas": [
      {
@@ -36,39 +43,15 @@
         "v": 0.6,
         "en": 0
        }
-      ],
-      "si_falta": "fabrica"
-     },
-     {
-      "id": "foto-mesa",
-      "al": "compras",
-      "desde": 0.18,
-      "vivo": {
-       "tipo": "foto",
-       "n": 1,
-       "x": 0.52,
-       "y": 0.24,
-       "zoom": 1.45
-      },
-      "si_falta": "valla",
-      "sonidos": [
-       {
-        "n": "cine-foto",
-        "v": 0.8,
-        "en": 0.34
-       }
       ]
      },
      {
       "id": "vaso-naranja",
-      "al": "Sabes",
-      "desde": 2.7,
-      "sonidos": [
-       {
-        "n": "cine-golpe",
-        "v": 0.35,
-        "en": 0
-       }
+      "al": "reparte",
+      "zoom": 1.25,
+      "foco": [
+       0.5,
+       0.55
       ]
      }
     ]
@@ -80,139 +63,25 @@
    "imagenes": [
     {
      "fuente": "commons",
-     "busqueda": "Ben Hill Griffin Stadium - Florida Gators.jpg"
+     "busqueda": "University of Florida bell tower at night.jpg"
     }
    ],
    "destacar": [
     "1965",
     "pregunta"
    ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "foto-mesa-2",
-      "desde": 0.12,
-      "vivo": {
-       "tipo": "foto",
-       "n": 1,
-       "x": 0.5,
-       "y": 0.5,
-       "zoom": 1.0
-      },
-      "si_falta": "valla",
-      "sonidos": [
-       {
-        "n": "cine-foto",
-        "v": 0.8,
-        "en": 0.4
-       }
-      ]
-     }
-    ],
-    "dato": {
-     "valor": "1965",
-     "etiqueta": "Universidad de Florida",
-     "al": "1965"
+   "fecha": "1965",
+   "motion": [
+    {
+     "tipo": "globo",
+     "desde": "miami",
+     "etiqueta": "U. de Florida · 1965"
     }
-   }
+   ]
   },
   {
    "bloque": "contexto",
    "narracion": "Un entrenador le preguntó a un médico por qué sus jugadores no orinaban en los partidos.",
-   "imagenes": [],
-   "destacar": [
-    "orinaban"
-   ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "tablero-pregunta",
-      "haz": {
-       "toma": "tablero",
-       "p": {
-        "lineas": [
-         "FLORIDA",
-         "1965"
-        ],
-        "lineas2": [
-         "¿NO VAN",
-         "AL BAÑO?"
-        ],
-        "t2": "@por-0.15",
-        "paso": 0.055
-       }
-      },
-      "si_falta": "lab-polvo",
-      "sonidos": [
-       {
-        "n": "cine-paletas",
-        "v": 0.6,
-        "en": 0
-       },
-       {
-        "n": "cine-paletas",
-        "v": 0.6,
-        "en": "@por-0.15"
-       }
-      ]
-     }
-    ],
-    "fuente": "Universidad de Florida · Sports Illustrated"
-   }
-  },
-  {
-   "bloque": "decision",
-   "narracion": "Lo sudaban todo. Entonces él mezcló agua, azúcar y sales.",
-   "imagenes": [],
-   "destacar": [
-    "azúcar",
-    "sales"
-   ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "lab-polvo",
-      "sonidos": [
-       {
-        "n": "cine-mezcla",
-        "v": 0.6,
-        "en": 0
-       }
-      ],
-      "si_falta": "vaso-naranja"
-     }
-    ],
-    "fuente": "Recreación"
-   }
-  },
-  {
-   "bloque": "decision",
-   "narracion": "Sabía horrible… hasta que su esposa propuso ponerle limón.",
-   "imagenes": [],
-   "destacar": [
-    "horrible",
-    "limón"
-   ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "lab-limon",
-      "sonidos": [
-       {
-        "n": "cine-gotas",
-        "v": 0.7,
-        "en": 0.3
-       }
-      ],
-      "si_falta": "vaso-naranja"
-     }
-    ],
-    "fuente": "Recreación"
-   }
-  },
-  {
-   "bloque": "consecuencia",
-   "narracion": "El equipo se llamaba los Gators. De ahí salió Gatorade.",
    "imagenes": [
     {
      "fuente": "commons",
@@ -220,58 +89,82 @@
     }
    ],
    "destacar": [
+    "orinaban"
+   ],
+   "motion": [
+    {
+     "tipo": "titulo",
+     "texto": "¿Por qué [[no orinaban?]]",
+     "icono": "pregunta"
+    }
+   ]
+  },
+  {
+   "bloque": "decision",
+   "narracion": "Lo sudaban todo. Entonces él mezcló agua, azúcar y sales.",
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "agua salpicando en vaso #2374311"
+    },
+    {
+     "fuente": "pixabay",
+     "busqueda": "cuchara con azúcar #485055"
+    }
+   ],
+   "destacar": [
+    "azúcar",
+    "sales"
+   ],
+   "motion": [
+    {
+     "tipo": "titulo",
+     "texto": "Agua + azúcar + [[sales]]",
+     "icono": "bombilla"
+    }
+   ]
+  },
+  {
+   "bloque": "decision",
+   "narracion": "Sabía horrible… hasta que su esposa propuso ponerle limón.",
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "limón cayendo en agua #1203562"
+    }
+   ],
+   "destacar": [
+    "horrible",
+    "limón"
+   ],
+   "motion": [
+    {
+     "tipo": "titulo",
+     "texto": "Le puso [[limón]]",
+     "icono": "bombilla"
+    }
+   ]
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "El equipo se llamaba los Gators. De ahí salió Gatorade.",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Ben Hill Griffin Stadium - Florida Gators.jpg"
+    }
+   ],
+   "destacar": [
     "Gators",
     "Gatorade"
    ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "foto-mesa-2",
-      "desde": 0.12,
-      "vivo": {
-       "tipo": "foto",
-       "n": 1,
-       "x": 0.5,
-       "y": 0.5,
-       "zoom": 1.0
-      },
-      "si_falta": "valla",
-      "sonidos": [
-       {
-        "n": "cine-foto",
-        "v": 0.7,
-        "en": 0.4
-       }
-      ]
-     },
-     {
-      "id": "valla-larga",
-      "si_falta": "valla",
-      "al": "De",
-      "vivo": {
-       "tipo": "foto",
-       "n": 1,
-       "x": 0.52,
-       "y": 0.24,
-       "zoom": 1.45,
-       "desde": 1.27,
-       "esc": 1
-      },
-      "sonidos": [
-       {
-        "n": "cine-enchufe",
-        "v": 0.8,
-        "en": 1.26
-       },
-       {
-        "n": "impacto",
-        "v": 0.7,
-        "en": 1.28
-       }
-      ]
-     }
-    ]
-   }
+   "motion": [
+    {
+     "tipo": "titulo",
+     "texto": "Gators + [[ade]]",
+     "icono": "bombilla"
+    }
+   ]
   },
   {
    "bloque": "aprendizaje",
@@ -286,102 +179,72 @@
     "Postobón",
     "1947"
    ],
+   "motion": [
+    {
+     "tipo": "contraste",
+     "antes": {
+      "valor": "PepsiCo",
+      "texto": "dueña de la marca",
+      "icono": "edificio"
+     },
+     "despues": {
+      "valor": "¿?",
+      "texto": "la que lo reparte aquí",
+      "icono": "pregunta"
+     }
+    }
+   ],
    "cine": {
+    "al": "1947",
+    "cartel": {
+     "etiqueta": "Lo reparte",
+     "texto": "Postobón",
+     "al": "Postobón"
+    },
     "tomas": [
      {
-      "id": "tablon-postobon",
-      "haz": {
-       "toma": "tablon",
-       "p": {
-        "llega": "@es#2-0.1"
-       }
-      },
+      "id": "valla",
       "vivo": {
-       "tipo": "nota",
-       "texto": "PEPSICO",
-       "detalle": "dueña desde 2001"
-      },
-      "vivo2": {
        "tipo": "foto",
        "n": 1,
        "x": 0.74,
        "y": 0.4,
-       "zoom": 1.65
+       "zoom": 1.65,
+       "desde": 1.27,
+       "esc": 7
       },
-      "si_falta": "valla",
       "sonidos": [
        {
-        "n": "cine-hilo",
-        "v": 0.7,
-        "en": "@es#2-1.4"
-       }
-      ]
-     },
-     {
-      "id": "tablon-postobon",
-      "al": "Postobón",
-      "zoom": 1.18,
-      "foco": [
-       0.5,
-       0.45
-      ],
-      "sonidos": [
-       {
-        "n": "impacto",
-        "v": 0.7,
-        "en": 0
-       }
-      ]
-     }
-    ],
-    "fuente": "Postobón"
-   }
-  },
-  {
-   "bloque": "cierre",
-   "narracion": "Sígueme: en el próximo, el Día 11 del reto.",
-   "imagenes": [],
-   "destacar": [
-    "Día",
-    "11"
-   ],
-   "cine": {
-    "tomas": [
-     {
-      "id": "tablero-dia-11",
-      "haz": {
-       "toma": "tablero",
-       "p": {
-        "lineas": [
-         "DÍA 10"
-        ],
-        "lineas2": [
-         "DÍA 11"
-        ],
-        "t2": "@Día-0.25",
-        "paso": 0.055,
-        "color": "amarillo"
-       }
-      },
-      "si_falta": "tablero-alkosto-2",
-      "sonidos": [
-       {
-        "n": "cine-paletas",
-        "v": 0.6,
-        "en": 0
+        "n": "cine-enchufe",
+        "v": 0.9,
+        "en": 1.18
        },
        {
-        "n": "cine-paletas",
-        "v": 0.6,
-        "en": "@Día-0.25"
+        "n": "cine-neon",
+        "v": 0.3,
+        "en": 1.2
        }
       ]
      }
     ]
    }
+  },
+  {
+   "bloque": "cierre",
+   "narracion": "Sígueme: en el próximo, el Día 11 del reto.",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Carro repartidor postobon en N de Btá.jpg"
+    }
+   ],
+   "destacar": [
+    "Día",
+    "11"
+   ]
   }
  ],
- "caption": "¿Quién reparte el Gatorade en Colombia? La marca es de PepsiCo: nació en 1965 en la Universidad de Florida, donde un equipo de médicos dirigido por Robert Cade buscaba por qué los jugadores rendían mal con el calor; el nombre es un guiño a la mascota, los Gators. Pasó a PepsiCo en 2001, cuando PepsiCo se quedó con Quaker Oats (PepsiCo, 2026; Universidad de Florida).\n\nEn Colombia, Postobón, nacida en Medellín en 1904, es socia de PepsiCo desde 1947 y en su portafolio están H2Oh, Pepsi, 7 Up y Gatorade; en 2019 PepsiCo la eligió su mejor embotelladora del mundo de 2018 (Postobón, 2 jul. 2019; Valora Analitik, 11 jul. 2025).\n\nLa pregunta que lo empezó todo la hizo un entrenador asistente, Dwayne Douglas: por qué sus jugadores no orinaban en las prácticas y los partidos. Lo perdían todo en sudor. La primera mezcla llevaba agua, sales y azúcar, y sabía tan mal que algunos vomitaban; el jugo de limón fue idea de Mary, la esposa de Cade (Sports Illustrated, 2001; History; archivo de la Universidad de Florida).\n\nLas escenas son una recreación en 3D; las fotos son reales.\n\nFuentes: PepsiCo (2026), Universidad de Florida, Postobón (2 jul. 2019), Valora Analitik (11 jul. 2025), Portafolio (15 jul. 2025), Sports Illustrated (2 jul. 2001), History, archivo de la Universidad de Florida.",
+ "caption": "¿Quién reparte el Gatorade en Colombia? La marca es de PepsiCo: nació en 1965 en la Universidad de Florida, donde un equipo de médicos dirigido por Robert Cade buscaba por qué los jugadores rendían mal con el calor; el nombre es un guiño a la mascota, los Gators. Pasó a PepsiCo en 2001, cuando PepsiCo se quedó con Quaker Oats (PepsiCo, 2026; Universidad de Florida).\n\nEn Colombia, Postobón, nacida en Medellín en 1904, es socia de PepsiCo desde 1947 y en su portafolio están H2Oh, Pepsi, 7 Up y Gatorade; en 2019 PepsiCo la eligió su mejor embotelladora del mundo de 2018 (Postobón, 2 jul. 2019; Valora Analitik, 11 jul. 2025).\n\nLa pregunta que lo empezó todo la hizo un entrenador asistente, Dwayne Douglas: por qué sus jugadores no orinaban en las prácticas y los partidos. Lo perdían todo en sudor. La primera mezcla llevaba agua, sales y azúcar, y sabía tan mal que algunos vomitaban; el jugo de limón fue idea de Mary, la esposa de Cade (Sports Illustrated, 2001; History; archivo de la Universidad de Florida).\n\nLas escenas en 3D son una recreación; las fotos son reales.\n\nFuentes: PepsiCo (2026), Universidad de Florida, Postobón (2 jul. 2019), Valora Analitik (11 jul. 2025), Portafolio (15 jul. 2025), Sports Illustrated (2 jul. 2001), History, archivo de la Universidad de Florida.",
  "hashtags": [
   "#Gatorade",
   "#DeQuienEs",
@@ -434,10 +297,5 @@
   "pregunta": "¿Gatorade para el ejercicio, para el calor o para el guayabo?",
   "envio": "al que se toma un Gatorade después de la fiesta"
  },
- "fijado": "¿Tu sabor de siempre: el naranja, el azul o el rojo? 👇",
- "plantilla": "cine",
- "cine": {
-  "musica": "cine",
-  "portada": 1.6
- }
+ "fijado": "¿Tu sabor de siempre: el naranja, el azul o el rojo? 👇"
 }
