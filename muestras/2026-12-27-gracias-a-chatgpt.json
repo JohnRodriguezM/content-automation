@@ -27,13 +27,7 @@
    "cine": {
     "tomas": [
      {
-      "id": "celular-chat",
-      "desde": 0.5,
-      "vivo": {
-       "tipo": "chat",
-       "pregunta": "¡Gracias!",
-       "respuesta": "¡Con gusto!"
-      },
+      "id": "monedas-caen-2",
       "sonidos": [
        {
         "n": "cine-golpe",
@@ -41,25 +35,37 @@
         "en": 0
        },
        {
-        "n": "ping",
-        "v": 0.8,
-        "en": 1.0
+        "n": "cine-monedas",
+        "v": 0.6,
+        "en": 0.25
        }
       ]
      },
      {
       "id": "robot-retrato",
       "al": "alguien",
-      "zoom": 1.2,
-      "foco": [
-       0.5,
-       0.1
-      ],
+      "desde": 1.6,
       "sonidos": [
        {
         "n": "cine-servo",
         "v": 0.3,
-        "en": 0.2
+        "en": 0.9
+       }
+      ]
+     },
+     {
+      "id": "robot-retrato",
+      "al": "Cuánto",
+      "zoom": 1.45,
+      "foco": [
+       0.5,
+       0.24
+      ],
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.4,
+        "en": 0
        }
       ]
      }
@@ -79,6 +85,11 @@
      {
       "id": "muro-palabras",
       "entra": "empuje",
+      "zoom": 1.24,
+      "foco": [
+       0.5,
+       0.4
+      ],
       "vivo": {
        "tipo": "lineas",
        "titulo": "PREGUNTA EN X, 2025",
@@ -98,13 +109,20 @@
       ]
      },
      {
-      "id": "monedas-caen-2",
+      "id": "monedas-triple",
       "al": "decenas",
+      "entra": "empuje",
+      "desde": 0.3,
       "sonidos": [
        {
         "n": "cine-monedas",
-        "v": 0.6,
+        "v": 0.5,
         "en": 0.3
+       },
+       {
+        "n": "impacto",
+        "v": 0.4,
+        "en": "@millones"
        }
       ]
      }
@@ -129,15 +147,17 @@
     "tomas": [
      {
       "id": "celular-chat",
-      "desde": 1.0,
-      "zoom": 1.42,
+      "desde": 0.7,
+      "zoom": 1.3,
       "foco": [
-       0.4,
-       0.6
+       0.42,
+       0.62
       ],
       "vivo": {
        "tipo": "chat",
-       "pregunta": "¡Gracias!"
+       "pregunta": "¡Gracias!",
+       "respuesta": "¡Con gusto!",
+       "responde": "Viaja"
       }
      },
      {
@@ -172,17 +192,23 @@
      {
       "id": "celular-chat",
       "al": "todo",
-      "desde": 1.2,
+      "desde": 1.6,
+      "zoom": 1.3,
+      "foco": [
+       0.42,
+       0.62
+      ],
       "vivo": {
        "tipo": "chat",
        "pregunta": "¡Gracias!",
-       "respuesta": "¡Con gusto!"
+       "respuesta": "¡Con gusto!",
+       "responde": "con"
       },
       "sonidos": [
        {
         "n": "ping",
         "v": 0.8,
-        "en": 0.5
+        "en": "@con"
        }
       ]
      }
@@ -243,6 +269,11 @@
       "id": "muro-palabras",
       "al": "amable",
       "entra": "empuje",
+      "zoom": 1.24,
+      "foco": [
+       0.5,
+       0.4
+      ],
       "vivo": {
        "tipo": "barras",
        "titulo": "RESPUESTAS CORRECTAS, 2025",
@@ -301,6 +332,12 @@
       "id": "muro-palabras",
       "al": "qué",
       "entra": "empuje",
+      "desde": 1.5,
+      "zoom": 1.24,
+      "foco": [
+       0.5,
+       0.4
+      ],
       "vivo": {
        "tipo": "barras",
        "titulo": "RESPUESTAS CORRECTAS, 2026",
@@ -350,13 +387,18 @@
       "sonidos": [
        {
         "n": "cine-golpe",
-        "v": 0.45,
+        "v": 0.36,
         "en": 0
        },
        {
         "n": "cine-espacio",
         "v": 0.18,
         "en": 0.2
+       },
+       {
+        "n": "cine-golpe",
+        "v": 0.4,
+        "en": "@bajó"
        }
       ]
      }
@@ -394,23 +436,19 @@
      {
       "id": "robot-retrato",
       "al": "Dijo",
-      "zoom": 1.14,
-      "foco": [
-       0.5,
-       0
-      ],
+      "desde": 0.9,
       "sonidos": [
        {
         "n": "cine-servo",
-        "v": 0.3,
-        "en": 0.3
+        "v": 0.35,
+        "en": 1.9
        }
       ]
      },
      {
       "id": "robot-retrato",
       "al": "uno",
-      "zoom": 1.6,
+      "zoom": 1.4,
       "foco": [
        0.5,
        0.24
@@ -418,7 +456,7 @@
       "sonidos": [
        {
         "n": "cine-golpe",
-        "v": 0.6,
+        "v": 0.42,
         "en": 0
        }
       ]
@@ -436,18 +474,19 @@
    "cine": {
     "tomas": [
      {
-      "id": "robot-retrato",
-      "desde": 2.6,
-      "zoom": 1.3,
-      "foco": [
-       0.5,
-       0.2
-      ],
+      "id": "celular-chat",
+      "desde": 1.0,
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "Gracias. Uno nunca sabe.",
+       "respuesta": "Lo tendré en cuenta.",
+       "responde": "das"
+      },
       "sonidos": [
        {
-        "n": "cine-servo",
-        "v": 0.3,
-        "en": 0.2
+        "n": "ping",
+        "v": 0.8,
+        "en": "@das"
        }
       ]
      }

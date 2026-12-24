@@ -1,0 +1,595 @@
+{
+ "id": "2026-12-27-chatgpt-se-acuerda-de-ti",
+ "pilar": "tecnologia",
+ "narrador": "john",
+ "plantilla": "cine",
+ "cine": {
+  "musica": "cine"
+ },
+ "portada": {
+  "texto": "¿[[ChatGPT]] se acuerda\nde ti?",
+  "serie": "IA por dentro"
+ },
+ "tema": "Por qué ChatGPT parece acordarse de la conversación: el modelo no guarda nada entre mensajes; la aplicación le manda toda la charla otra vez en cada mensaje, hay un tope de lo que cabe y lo primero se cae, y la memoria entre chats son apuntes sobre la persona que se le pasan al empezar",
+ "pregunta_principal": "¿Qué es lo más raro que sabe de ti?",
+ "respuesta": [
+  "completa otra vez"
+ ],
+ "escenas": [
+  {
+   "bloque": "gancho",
+   "narracion": "[curious] ChatGPT no se acuerda de ti. Ni de lo que le dijiste hace un minuto. ¿Entonces cómo te sigue la conversación?",
+   "imagenes": [],
+   "destacar": [
+    "acuerda",
+    "cómo"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "celular-chat",
+      "desde": 0.45,
+      "zoom": 1.12,
+      "foco": [
+       0.45,
+       0.3
+      ],
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "¿Te acuerdas de mí?",
+       "respuesta": "¡Claro que sí, Laura!",
+       "responde": "acuerda"
+      },
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.42,
+        "en": 0
+       },
+       {
+        "n": "ping",
+        "v": 0.8,
+        "en": "@acuerda"
+       }
+      ]
+     },
+     {
+      "id": "robot-retrato",
+      "al": "Ni",
+      "desde": 3.0,
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.35,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "red-dentro",
+      "al": "Entonces",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-espacio",
+        "v": 0.3,
+        "en": 0
+       },
+       {
+        "n": "cine-encendido",
+        "v": 0.16,
+        "en": 0.1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "Le escribes: me llamo Laura. Te saluda por tu nombre… y en ese instante lo olvida todo.",
+   "imagenes": [],
+   "destacar": [
+    "Laura",
+    "olvida"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "muro-palabras",
+      "entra": "empuje",
+      "vivo": {
+       "tipo": "hilo",
+       "mensajes": [
+        "Hola, me llamo Laura",
+        "¡Hola, Laura!"
+       ],
+       "borra": "olvida"
+      },
+      "sonidos": [
+       {
+        "n": "tic",
+        "v": 0.4,
+        "en": 0.2
+       },
+       {
+        "n": "tic",
+        "v": 0.4,
+        "en": 0.75
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "y",
+      "zoom": 1.3,
+      "foco": [
+       0.5,
+       0.42
+      ],
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.38,
+        "en": "@olvida"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "Hay una pista. En un chat larguísimo le preguntas cómo te llamas… y no tiene ni idea.",
+   "imagenes": [],
+   "destacar": [
+    "pista",
+    "idea"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "robot-retrato",
+      "desde": 0.6,
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.4,
+        "en": 0.1
+       }
+      ]
+     },
+     {
+      "id": "celular-chat",
+      "al": "preguntas",
+      "desde": 0.7,
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "¿Cómo me llamo?",
+       "respuesta": "Todavía no me lo has dicho.",
+       "responde": "no"
+      },
+      "sonidos": [
+       {
+        "n": "ping",
+        "v": 0.8,
+        "en": "@no"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "decision",
+   "narracion": "Cuando mandas un mensaje, la aplicación hace un truco: le pega toda la conversación, desde el primer hola.",
+   "imagenes": [],
+   "destacar": [
+    "truco",
+    "toda"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "fondo-del-mar",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-espacio",
+        "v": 0.2,
+        "en": 0
+       },
+       {
+        "n": "cine-datos",
+        "v": 0.18,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "pega",
+      "desde": 1.5,
+      "entra": "empuje",
+      "zoom": 1.2,
+      "foco": [
+       0.5,
+       0.42
+      ],
+      "vivo": {
+       "tipo": "hilo",
+       "mensajes": [
+        "Hola, me llamo Laura",
+        "¡Hola, Laura!",
+        "¿Qué hago de almuerzo?",
+        "Un arroz con pollo",
+        "¿Y si no tengo pollo?"
+       ],
+       "llega": "pega"
+      },
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.22,
+        "en": 0
+       },
+       {
+        "n": "impacto",
+        "v": 0.5,
+        "en": 0
+       }
+      ]
+     }
+    ],
+    "fuente": "OpenAI, guía para desarrolladores"
+   }
+  },
+  {
+   "bloque": "decision",
+   "narracion": "¿Por qué toda? Porque el que te contesta arranca en blanco, como si te acabara de conocer.",
+   "imagenes": [],
+   "destacar": [
+    "toda",
+    "blanco"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "datacenter-pulso",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-servidores",
+        "v": 0.3,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "retrato-duda",
+      "al": "arranca",
+      "desde": 0.7,
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.35,
+        "en": 0.1
+       },
+       {
+        "n": "cine-servo",
+        "v": 0.3,
+        "en": 1.2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "Así que la lee completa otra vez. Siempre. Antes de contestarte una sola palabra.",
+   "imagenes": [],
+   "destacar": [
+    "completa",
+    "Siempre"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "entrena",
+      "entra": "empuje",
+      "si_falta": "red-dentro",
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.3,
+        "en": 0
+       },
+       {
+        "n": "cine-espacio",
+        "v": 0.2,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "celular-chat",
+      "al": "Antes",
+      "desde": 0.7,
+      "vivo": {
+       "tipo": "chat",
+       "pregunta": "¿Y si no tengo pollo?",
+       "respuesta": "Échale atún.",
+       "responde": "palabra"
+      },
+      "sonidos": [
+       {
+        "n": "ping",
+        "v": 0.8,
+        "en": "@palabra"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "¿Vas por el mensaje cincuenta? Lee los cincuenta.",
+   "imagenes": [],
+   "destacar": [
+    "cincuenta"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "muro-palabras",
+      "entra": "empuje",
+      "desde": 0.8,
+      "vivo": {
+       "tipo": "hilo",
+       "mensajes": [
+        "Hola, me llamo Laura",
+        "¡Hola, Laura!",
+        "¿Qué hago de almuerzo?",
+        "Un arroz con pollo",
+        "¿Y si no tengo pollo?",
+        "Échale atún",
+        "Ayúdame con un correo",
+        "Claro, ¿para quién es?"
+       ],
+       "total": 50,
+       "llega": "Vas",
+       "lee": "Lee"
+      }
+     },
+     {
+      "id": "muro-palabras",
+      "al": "Lee",
+      "zoom": 1.2,
+      "foco": [
+       0.5,
+       0.64
+      ],
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.3,
+        "en": 0.05
+       },
+       {
+        "n": "cine-espacio",
+        "v": 0.2,
+        "en": 0.05
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "[pause] Pero hay un límite de lo que puede leer. Y cuando se llena, lo que suele caerse es el principio. Ahí estaba tu nombre.",
+   "imagenes": [],
+   "destacar": [
+    "límite",
+    "principio"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "chip-oro",
+      "entra": "negro",
+      "sonidos": [
+       {
+        "n": "cine-encendido",
+        "v": 0.3,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "llena",
+      "desde": 2.2,
+      "zoom": 1.17,
+      "foco": [
+       0.5,
+       0.62
+      ],
+      "vivo": {
+       "tipo": "hilo",
+       "mensajes": [
+        "Hola, me llamo Laura",
+        "¡Hola, Laura!",
+        "¿Qué hago de almuerzo?",
+        "Un arroz con pollo",
+        "¿Y si no tengo pollo?",
+        "Échale atún",
+        "Ayúdame con un correo",
+        "Claro, ¿para quién es?"
+       ],
+       "llega": "llena",
+       "cae": "principio"
+      },
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.36,
+        "en": "@principio+0.25"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "¿Y la memoria, la que sabe cosas de ti en un chat nuevo? Son apuntes: una lista que le pasan antes de empezar. La puedes ver y borrar en la configuración.",
+   "imagenes": [],
+   "destacar": [
+    "apuntes",
+    "borrar"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "agentes",
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-oficina",
+        "v": 0.45,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "Son",
+      "desde": 0.4,
+      "entra": "empuje",
+      "vivo": {
+       "tipo": "lineas",
+       "titulo": "LO QUE SABE DE ELLA",
+       "lineas": [
+        "Se llama Laura",
+        "Vive en Cali",
+        "Tiene una perra",
+        "Odia el cilantro"
+       ],
+       "borra": {
+        "al": "borrar",
+        "n": [
+         2,
+         4
+        ]
+       }
+      },
+      "sonidos": [
+       {
+        "n": "cine-datos",
+        "v": 0.25,
+        "en": 0
+       }
+      ]
+     },
+     {
+      "id": "muro-palabras",
+      "al": "puedes",
+      "zoom": 1.28,
+      "foco": [
+       0.45,
+       0.42
+      ],
+      "sonidos": [
+       {
+        "n": "cine-golpe",
+        "v": 0.3,
+        "en": "@borrar"
+       },
+       {
+        "n": "cine-golpe",
+        "v": 0.3,
+        "en": "@borrar+0.4"
+       }
+      ]
+     }
+    ],
+    "fuente": "OpenAI, memoria de ChatGPT · Ejemplo ilustrativo"
+   }
+  },
+  {
+   "bloque": "cierre",
+   "narracion": "¿Qué es lo más raro que sabe de ti?",
+   "imagenes": [],
+   "destacar": [
+    "raro"
+   ],
+   "cine": {
+    "tomas": [
+     {
+      "id": "robot-retrato",
+      "desde": 2.6,
+      "entra": "empuje",
+      "sonidos": [
+       {
+        "n": "cine-servo",
+        "v": 0.25,
+        "en": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "caption": "¿ChatGPT se acuerda de ti? El modelo que te contesta, no. OpenAI lo dice en su guía para desarrolladores: cada petición es independiente y no guarda nada de la anterior. Lo que hace la aplicación es mandarle otra vez la conversación con cada mensaje nuevo, y él la lee completa antes de contestarte.\n\nEso tiene un tope, la ventana de contexto. Cuando la charla ya no cabe, algo se queda por fuera, y lo primero que suele perderse es el principio. Por eso en un chat muy largo se le olvidan cosas que le dijiste al comienzo.\n\nLa función de memoria es otra cosa: son datos que la aplicación guarda sobre ti y de tus chats pasados, y que usa para personalizar las respuestas. La puedes revisar, borrar o apagar en la configuración, en Personalización.\n\nLas imágenes son una recreación en 3D y la conversación de Laura es un ejemplo inventado.\n\nFuentes: OpenAI (guía de estado de la conversación; Memoria y nuevos controles para ChatGPT), Anthropic (documentación de la API).",
+ "hashtags": [
+  "#ChatGPT",
+  "#InteligenciaArtificial",
+  "#IA",
+  "#Tecnologia",
+  "#ComoFunciona"
+ ],
+ "copy": {
+  "gancho": "ChatGPT no se acuerda de ti. Ni de lo que le dijiste hace un minuto.",
+  "cuerpo": "Cada vez que le escribes, la aplicación le manda la conversación entera y él la lee desde el primer hola. Por eso en un chat muy largo se le olvida cómo te llamas. Y la memoria que sí sabe cosas de ti es una lista que puedes borrar.",
+  "envio": "a quien le cuenta todo a ChatGPT",
+  "pregunta": "¿Qué es lo más raro que sabe de ti?",
+  "busqueda": "¿ChatGPT guarda mis conversaciones?"
+ },
+ "fijado": "¿Qué es lo más raro que sabe de ti? Pregúntale «¿qué sabes de mí?» y me cuentas 👇",
+ "experimento": "IA-cine",
+ "fuentes": [
+  {
+   "medio": "OpenAI",
+   "titulo": "Conversation state (guía para desarrolladores)",
+   "fecha": "2026-12",
+   "url": "https://developers.openai.com/api/docs/guides/conversation-state",
+   "afirmacion": "Cada petición de generación de texto es independiente y sin estado; para una conversación de varios turnos hay que mandar los mensajes anteriores en la petición nueva"
+  },
+  {
+   "medio": "OpenAI",
+   "titulo": "Memory and new controls for ChatGPT",
+   "fecha": "2025-04-10",
+   "url": "https://openai.com/index/memory-and-new-controls-for-chatgpt/",
+   "afirmacion": "La memoria funciona de dos formas: recuerdos guardados y referencias a chats pasados; se pueden ver y borrar en Configuración > Personalización > Administrar memoria"
+  },
+  {
+   "medio": "Prompt Architects",
+   "titulo": "Why Does ChatGPT Forget What I Told It?",
+   "fecha": "2026-08-26",
+   "url": "https://prompt-architects.com/blog/142-why-does-chatgpt-forget-what-i-told-it",
+   "afirmacion": "ChatGPT reenvía toda la conversación en cada turno; cuando ya no cabe en la ventana de contexto, lo más viejo se deja de mandar"
+  },
+  {
+   "medio": "Mitchell Bryson",
+   "titulo": "Context is not memory",
+   "fecha": "2026-10-21",
+   "url": "https://mitchellbryson.com/articles/context-is-not-memory",
+   "afirmacion": "La documentación de Anthropic dice que la API no guarda estado: siempre se manda el historial completo de la conversación"
+  }
+ ]
+}

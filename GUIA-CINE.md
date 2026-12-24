@@ -105,8 +105,12 @@ la historia.
 - `al` = la palabra en la que entra la toma ("sigue#2" = la segunda vez que se dice). La misma toma en dos frases seguidas continúa.
 - `zoom` (1,15 a 1,45) y `foco` = la misma toma de antes, cortada a un encuadre más cerrado. Va con la palabra (`al`) y no reinicia la escena.
 - `desde` = segundo de la toma en que arranca, para saltarse la entrada.
-- `vivo` = lo que se pega con la perspectiva exacta: `chat`, `palabras`, `lineas`, `foto`, `precio`, `nota` (una hoja con un nombre o una cifra
-  impresa, para lo que no tiene foto: una familia, un socio, un porcentaje). En el tablón, `vivo` es la primera y `vivo2` la segunda.
+- `vivo` = lo que se pega con la perspectiva exacta: `chat`, `palabras`, `lineas`, `hilo`, `barras`, `foto`, `precio`, `nota` (una hoja con un
+  nombre o una cifra impresa, para lo que no tiene foto: una familia, un socio, un porcentaje). En el tablón, `vivo` es la primera y `vivo2` la segunda.
+- La pantalla se mueve con la voz (referencia: los dos del 27-dic). En `chat`, `responde` = palabra en la que la IA contesta (antes salen los tres
+  puntos). `hilo` = la conversación completa en el muro: `llega`, `lee` (la recorre; con `total: 50`, se devuelve al primer mensaje y los cuenta),
+  `cae` (se le cae el primero), `borra`. `barras` = 2 a 4 resultados con `al`: antes de esa palabra salen con "?" y no se sabe quién gana. En `lineas`,
+  `borra: {al, n: [2, 4]}` tacha y borra esas líneas. Con mucho texto, `zoom` 1.2 y `foco` [0.5, 0.62] para que se lea sin chocar con los subtítulos.
 - La foto se encuadra con `x`, `y` (centro, 0 a 1) y `zoom`: que se lea el logo y que no salga gente reconocible. `"esc": 1` usa la foto de otra
   escena (pedir dos veces la misma foto no funciona: la segunda llega vacía).
 - `sello` = una palabra que cae grande. Con `tras` cae un pelo después de la palabra, para no taparla: `{"texto": "INVENTADO", "al": "perfecto", "tras": 0.34}`.
