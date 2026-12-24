@@ -98,30 +98,6 @@
    "guiones/2026-12-26-cuanta-agua-chatgpt.json"
   ]
  },
- "costura-flores": {
-  "toma": "costura",
-  "p": {},
-  "para": "2026-12-26T10:30",
-  "guiones": [
-   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
-  ]
- },
- "letras-johanna": {
-  "toma": "letras",
-  "dur": 1.92,
-  "p": {
-   "lineas": [
-    "JOHANNA",
-    "ORTIZ"
-   ],
-   "metal": "oro",
-   "tono": "calido"
-  },
-  "para": "2026-12-26T10:30",
-  "guiones": [
-   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
-  ]
- },
  "vaso-naranja": {
   "toma": "liquido",
   "p": {
@@ -165,6 +141,30 @@
   "para": "2026-12-26T12:30",
   "guiones": [
    "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
+  ]
+ },
+ "costura-flores": {
+  "toma": "costura",
+  "p": {},
+  "para": "2026-12-26T10:30",
+  "guiones": [
+   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
+  ]
+ },
+ "letras-johanna": {
+  "toma": "letras",
+  "dur": 1.92,
+  "p": {
+   "lineas": [
+    "JOHANNA",
+    "ORTIZ"
+   ],
+   "metal": "oro",
+   "tono": "calido"
+  },
+  "para": "2026-12-26T10:30",
+  "guiones": [
+   "guiones/2026-12-26-dia-11-johanna-ortiz.json"
   ]
  }
 }
