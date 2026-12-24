@@ -50,9 +50,9 @@
   "guiones": [
    "guiones/2026-12-26-dia-11-johanna-ortiz.json",
    "guiones/2026-12-26-gatorade-postobon.json",
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json",
    "guiones/2026-12-26-olimpica-contra-ara.json",
-   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
+   "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json",
+   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
   ]
  },
  "contrato-hm": {
@@ -191,97 +191,6 @@
   "para": "2026-12-26T07:30",
   "guiones": [
    "guiones/2026-12-26-gatorade-postobon.json"
-  ]
- },
- "robot-bebe": {
-  "toma": "robot_bebe",
-  "dur": 4.5,
-  "p": {},
-  "para": "2026-12-26T21:00",
-  "guiones": [
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
-  ]
- },
- "gota-ajonjoli": {
-  "toma": "cuchara",
-  "dur": 4,
-  "p": {
-   "fase": "gota"
-  },
-  "para": "2026-12-26T21:00",
-  "guiones": [
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
-  ]
- },
- "tablero-botella": {
-  "toma": "tablero",
-  "dur": 7.07,
-  "p": {
-   "lineas": [
-    "250.000",
-    "PREGUNTAS"
-   ],
-   "lineas2": [
-    "42",
-    "PREGUNTAS"
-   ],
-   "t2": 4.8,
-   "paso": 0.055,
-   "color": "amarillo"
-  },
-  "para": "2026-12-26T21:00",
-  "guiones": [
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
-  ]
- },
- "cuchara-agua": {
-  "toma": "cuchara",
-  "dur": 9.6,
-  "p": {
-   "ml": [
-    [
-     1.93,
-     1
-    ],
-    [
-     6,
-     12
-    ]
-   ]
-  },
-  "para": "2026-12-26T21:00",
-  "guiones": [
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
-  ]
- },
- "monitor-verde": {
-  "toma": "pantallas",
-  "p": {
-   "tipo": "monitor",
-   "tono": "verde",
-   "robot": "oro"
-  },
-  "para": "2026-12-26T21:00",
-  "guiones": [
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
-  ]
- },
- "tierra": {
-  "toma": "tierra",
-  "p": {},
-  "para": "2026-12-26T21:00",
-  "guiones": [
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
-  ]
- },
- "agentes-fila": {
-  "toma": "agentes",
-  "p": {
-   "camara": "fila"
-  },
-  "para": "2026-12-26T21:00",
-  "guiones": [
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
   ]
  },
  "tiendas-abren": {
@@ -464,6 +373,97 @@
   "para": "2026-12-26T12:30",
   "guiones": [
    "guiones/2026-12-26-transmilenio-contra-metro-de-medellin.json"
+  ]
+ },
+ "robot-bebe": {
+  "toma": "robot_bebe",
+  "dur": 4.5,
+  "p": {},
+  "para": "2026-12-26T21:00",
+  "guiones": [
+   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
+  ]
+ },
+ "gota-ajonjoli": {
+  "toma": "cuchara",
+  "dur": 4,
+  "p": {
+   "fase": "gota"
+  },
+  "para": "2026-12-26T21:00",
+  "guiones": [
+   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
+  ]
+ },
+ "tablero-botella": {
+  "toma": "tablero",
+  "dur": 7.07,
+  "p": {
+   "lineas": [
+    "250.000",
+    "PREGUNTAS"
+   ],
+   "lineas2": [
+    "42",
+    "PREGUNTAS"
+   ],
+   "t2": 4.8,
+   "paso": 0.055,
+   "color": "amarillo"
+  },
+  "para": "2026-12-26T21:00",
+  "guiones": [
+   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
+  ]
+ },
+ "cuchara-agua": {
+  "toma": "cuchara",
+  "dur": 9.6,
+  "p": {
+   "ml": [
+    [
+     1.93,
+     1
+    ],
+    [
+     6,
+     12
+    ]
+   ]
+  },
+  "para": "2026-12-26T21:00",
+  "guiones": [
+   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
+  ]
+ },
+ "monitor-verde": {
+  "toma": "pantallas",
+  "p": {
+   "tipo": "monitor",
+   "tono": "verde",
+   "robot": "oro"
+  },
+  "para": "2026-12-26T21:00",
+  "guiones": [
+   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
+  ]
+ },
+ "tierra": {
+  "toma": "tierra",
+  "p": {},
+  "para": "2026-12-26T21:00",
+  "guiones": [
+   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
+  ]
+ },
+ "agentes-fila": {
+  "toma": "agentes",
+  "p": {
+   "camara": "fila"
+  },
+  "para": "2026-12-26T21:00",
+  "guiones": [
+   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
   ]
  }
 }
