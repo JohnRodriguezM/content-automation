@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-25-kokoriko-kko-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién vende más pollo que [[Kokoriko]]?",
+    "dato": "Casi seis veces más",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de Kokoriko: su rival Frisby vende casi seis veces más pollo. Kokoriko espera cerrar 2026 con cerca de 2 millones de pollos (Portafolio, 15 jul. 2026) y proyectaba ~$170.000 millones de ingresos en 2025 (Valora Analitik); Frisby vende cerca de 1 millón de pollos al mes y factura en promedio $1,3 billones al año (La República, 16 jun. 2026; Cambio: 950.000 al mes), nació en 1977 en Pereira como pizzería (Cambio), tiene 290 restaurantes (Valora Analitik, feb. 2026) y sigue siendo familiar",
+  "pregunta_principal": "¿Quién vende más pollo que Kokoriko?",
+  "respuesta": [
+    "Frisby"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes quién compró Kokoriko. Pero otra cadena vende casi seis veces más pollo. ¿Cuál?",
+      "titulo": "Casi [[seis veces]] más",
+      "destacar": [
+        "seis veces"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pollo asado en asador #412365"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "pollo asado entero #705579"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Kokoriko espera cerrar 2026 con unos dos millones de pollos.",
+      "segun": "según Portafolio",
+      "fecha": "2026",
+      "destacar": [
+        "dos millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2 M",
+          "etiqueta": "pollos de Kokoriko en 2026",
+          "icono": "grafica_baja"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pollos en el asador #1573570"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su rival vende casi un millón. Pero cada mes.",
+      "segun": "según La República",
+      "destacar": [
+        "cada mes"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2 M",
+            "texto": "Kokoriko, al año",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "1 M",
+            "texto": "su rival, al mes",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "balde de pollo frito #7201681"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y factura en promedio 1,3 billones de pesos al año.",
+      "destacar": [
+        "1,3 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1,3 B",
+          "etiqueta": "billones al año, en promedio",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "billetes colombianos #5288142"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Kokoriko proyectaba unos 170.000 millones en 2025.",
+      "segun": "según Valora Analitik",
+      "fecha": "2025",
+      "destacar": [
+        "170.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ni una [[séptima parte]]",
+          "icono": "grafica_baja"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "monedas colombianas #4910727"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Lo curioso: arrancó en 1977 como pizzería, en Pereira.",
+      "fecha": "1977",
+      "destacar": [
+        "pizzería",
+        "Pereira"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Empezó con [[pizza]]",
+          "icono": "bombilla"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pizza en pizzería #4971539"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Frisby. Tiene 290 restaurantes y sigue siendo familiar.",
+      "segun": "según Valora Analitik",
+      "destacar": [
+        "Frisby",
+        "290"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "290",
+          "etiqueta": "restaurantes de Frisby",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Frisby Usaquén, Bogotá.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien jura que Kokoriko es el más grande.",
+      "destacar": [],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pollo asado en asador #412365"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Quién vende más pollo que Kokoriko? Frisby. Kokoriko espera cerrar 2026 con cerca de dos millones de pollos vendidos, según su directora nacional, Luz Fanny González, en Portafolio (15 jul. 2026). A comienzos de 2025 proyectaba ingresos cercanos a $170.000 millones (Valora Analitik).\n\nFrisby vende cerca de un millón de pollos al mes y factura en promedio $1,3 billones al año, según su presidenta y cofundadora, Liliana Restrepo, en La República (16 jun. 2026); Cambio contaba unos 950.000 al mes en mayo de 2025.\n\nFrisby nació el 17 de junio de 1977 en Pereira como pizzería; el pollo llegó después. La fundaron Liliana Restrepo y su esposo, Alfredo Hoyos Mazuera, y sigue siendo una empresa familiar (Cambio). Tiene 290 restaurantes en 61 municipios (Valora Analitik, 18 feb. 2026).\n\nFuentes: Portafolio (15 jul. 2026), La República (16 jun. 2026), Cambio (8 may. 2025), Valora Analitik (18 feb. 2026), Valora Analitik (20 abr. 2026).",
+  "hashtags": [
+    "#Kokoriko",
+    "#PolloAsado",
+    "#ComidaRapida",
+    "#DeQuienEs",
+    "#Negocios"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Kokoriko espera cerrar 2026 con cerca de dos millones de unidades de pollo vendidas (Luz Fanny González, directora nacional)",
+      "url": "https://www.portafolio.co/negocios/comercio/kokoriko-apunta-a-vender-dos-millones-de-pollos-mientras-acelera-su-transformacion-digital-esta-es-su-estrategia-498272"
+    },
+    {
+      "afirmacion": "Frisby vende cerca de un millón de pollos al mes e ingresos promedio de $1,3 billones anuales (Liliana Restrepo, presidenta y cofundadora)",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-liliana-restrepo-presidente-y-cofundadora-de-frisby-4412675"
+    },
+    {
+      "afirmacion": "Frisby vende unos 950.000 pollos al mes; nació el 17 de junio de 1977 en Pereira como pizzería y el pollo llegó después; fundadores Alfredo Hoyos Mazuera y Liliana Restrepo; sigue siendo empresa familiar",
+      "url": "https://cambiocolombia.com/cambio/articulo/2025/5/frisby-la-cadena-de-restaurantes-pereirana-que-vende-casi-un-millon-de-pollos-al-mes/"
+    },
+    {
+      "afirmacion": "Frisby tiene 290 restaurantes y presencia en 61 municipios al cierre de 2025",
+      "url": "https://www.valoraanalitik.com/operacion-frisby-800-toneladas-mes/"
+    },
+    {
+      "afirmacion": "Kokoriko proyectaba ingresos cercanos a $170.000 millones a comienzos de 2025",
+      "url": "https://www.valoraanalitik.com/kokoriko-cambia-de-dueno-la-cadena-pasa-a-manos-del-fondo-colombiano-kko/"
+    }
+  ],
+  "copy": {
+    "gancho": "Kokoriko cambió de dueño este año 🐔 Pero hay una cadena que le vende casi seis veces más pollo.",
+    "cuerpo": "Lo que Kokoriko vende en un año, su rival lo vende en un par de meses. Y empezó vendiendo otra cosa.",
+    "busqueda": "¿Qué cadena vende más pollo en Colombia?",
+    "pregunta": "¿Pollo asado con arepa o pollo apanado con papas?",
+    "envio": "a quien jura que el mejor pollo de Colombia es el de su barrio"
+  },
+  "fijado": "¿En tu casa el domingo era pollo asado o apanado? Escoge uno 👇"
+}
