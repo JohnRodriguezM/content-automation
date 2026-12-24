@@ -70,5 +70,6 @@
  "valla-larga": {"toma": "valla", "dur": 4.5, "p": {"prende": 1.28}, "orden": 0.05, "biblioteca": false},
  "robot-bebe": {"toma": "robot_bebe", "dur": 4.5, "p": {}, "orden": 11, "biblioteca": true},
  "gota-ajonjoli": {"toma": "cuchara", "dur": 4.0, "p": {"fase": "gota"}, "orden": 12, "biblioteca": true},
- "vaso-agua": {"toma": "liquido", "p": {"modo": "vaso", "color": [0.78, 0.92, 1.0]}, "orden": 10.85, "biblioteca": false}
+ "vaso-agua": {"toma": "liquido", "p": {"modo": "vaso", "color": [0.78, 0.92, 1.0]}, "orden": 10.85, "biblioteca": false},
+ "robot-apagon": {"toma": "robot_retrato", "p": {"apagon": 1.5}, "nota": "sale de robot-retrato con blender/cine/apagon.py: no se vuelve a renderizar"}
 }

@@ -108,7 +108,7 @@ const Chat: React.FC<{ v: Extract<Vivo, { tipo: "chat" }>; t: number; salePulso:
         <div><div style={{ fontSize: 36, fontWeight: 700, letterSpacing: -0.6 }}>Asistente de IA</div><div style={{ fontSize: 24, color: "#6EE7A8", fontWeight: 500 }}>en línea</div></div>
       </div>
       <div style={{ padding: "26px 32px", display: "flex", flexDirection: "column", gap: 20 }}>
-        {t > env ? (
+        {t > env && v.pregunta ? (
           <div style={{ alignSelf: "flex-end", maxWidth: 500, background: glow > 0.3 ? "linear-gradient(180deg,#FFF0CC,#FFD98A)" : `linear-gradient(180deg,#FFD27A,${ORO})`, color: "#1A1205", padding: "26px 32px", borderRadius: "38px 38px 10px 38px", fontSize: 48, lineHeight: 1.16, fontWeight: 700, letterSpacing: -1, transform: `translateY(${(1 - sube) * 560}px) scale(${1 + 0.05 * glow})`, boxShadow: `0 0 ${20 + 90 * glow}px rgba(255,190,70,${0.25 + 0.75 * glow})` }}>{v.pregunta}</div>
         ) : null}
         {(listo ? responde !== null && t > Math.min(responde - 1.1, 1.1) && t < responde : t > env + 0.4) ? (
@@ -187,17 +187,18 @@ const Hilo: React.FC<{ v: Extract<Vivo, { tipo: "hilo" }>; t: number; m: Record<
 };
 /** Dos o más resultados que crecen a la vez, con su cifra. Antes de que se diga, ni la cifra ni el color cuentan quién ganó. */
 const Barras: React.FC<{ v: Extract<Vivo, { tipo: "barras" }>; t: number; desde: number }> = ({ v, t, desde }) => {
+  const FUERTE = v.rojo ? ROJO : ORO, dec = v.filas.every((f) => Number.isInteger(f[1])) ? 0 : 1;
   const q = sale((t - desde) / 0.9), vs = v.filas.map((f) => f[1]), alto = Math.max(...vs), empate = alto - Math.min(...vs) < 1, k = v.filas.length < 3 ? 1.3 : 1, ya = lim((t - desde - 0.55) / 0.2);
   return (
     <AbsoluteFill style={{ color: "#fff", fontFamily: TEXTO, padding: "56px 56px" }}>
       <div style={{ fontFamily: MONO, fontWeight: 600, fontSize: 48, color: ORO, letterSpacing: 0.5 }}>{v.titulo}</div>
       <div style={{ marginTop: 52 * k, display: "flex", flexDirection: "column", gap: 62 * k }}>
         {v.filas.map(([w, x], i) => {
-          const gana = empate || x === alto, val = x * q, c = gana && ya > 0.5 ? ORO : "#fff";
+          const gana = empate || x === alto, val = x * q, c = gana && ya > 0.5 ? FUERTE : "#fff";
           return (
             <div key={i} style={{ opacity: lim(t * 5 - i * 0.6) }}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}><span style={{ fontSize: 80 * k, fontWeight: 800, letterSpacing: -3 * k, color: c, whiteSpace: "nowrap" }}>{w}</span><span style={{ fontFamily: MONO, fontWeight: 600, fontSize: 88 * k, letterSpacing: -4 * k, color: c, transform: gana ? `scale(${1 + 0.16 * Math.sin(Math.PI * ya)})` : undefined, transformOrigin: "100% 60%" }}>{t < desde ? "?" : val.toFixed(1).replace(".", ",")}</span></div>
-              <div style={{ height: 42 * k, marginTop: 16, borderRadius: 30, background: "rgba(255,255,255,.13)", overflow: "hidden" }}><div style={{ height: "100%", width: `${val}%`, borderRadius: 30, background: gana && ya > 0.5 ? ORO : "#B98A3A" }} /></div>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}><span style={{ fontSize: 80 * k, fontWeight: 800, letterSpacing: -3 * k, color: c, whiteSpace: "nowrap" }}>{w}</span><span style={{ fontFamily: MONO, fontWeight: 600, fontSize: 88 * k, letterSpacing: -4 * k, color: c, transform: gana ? `scale(${1 + 0.16 * Math.sin(Math.PI * ya)})` : undefined, transformOrigin: "100% 60%" }}>{t < desde ? "?" : val.toFixed(dec).replace(".", ",")}</span></div>
+              <div style={{ height: 42 * k, marginTop: 16, borderRadius: 30, background: "rgba(255,255,255,.13)", overflow: "hidden" }}><div style={{ height: "100%", width: `${val}%`, borderRadius: 30, background: gana && ya > 0.5 ? FUERTE : v.rojo ? "#8A8F98" : "#B98A3A" }} /></div>
             </div>
           );
         })}
@@ -207,12 +208,31 @@ const Barras: React.FC<{ v: Extract<Vivo, { tipo: "barras" }>; t: number; desde:
   );
 };
 /** Texto que se escribe en una pantalla: reglas, código, una lista. Entre más corto, más grande. */
-const Lineas: React.FC<{ v: Extract<Vivo, { tipo: "lineas" }>; t: number; borra: number | null }> = ({ v, t, borra }) => {
+const Lineas: React.FC<{ v: Extract<Vivo, { tipo: "lineas" }>; t: number; borra: number | null; al: (number | null)[] }> = ({ v, t, borra, al }) => {
   const tam = lim(1070 / (0.605 * Math.max(...v.lineas.map((l) => l.length))), 50, 128), alto = Math.min(1.5 * tam, 760 / v.lineas.length);
   return (
     <AbsoluteFill style={{ padding: "56px 64px", fontFamily: MONO, color: "#fff", fontWeight: 600 }}>
       {v.titulo ? <div style={{ fontSize: Math.min(60, tam * 0.85), color: ORO, marginBottom: 30 }}>{v.titulo}</div> : null}
-      {v.lineas.map((l, i) => { const j = v.borra?.n.indexOf(i + 1) ?? -1, d = j < 0 || borra === null ? -1 : t - borra - j * 0.4, n = Math.floor(Math.min(lim((t - 0.2 - i * 0.5) / 0.45), 1 - lim((d - 0.28) / 0.3)) * l.length); return <div key={i} style={{ fontSize: tam, lineHeight: `${alto}px`, minHeight: alto, whiteSpace: "nowrap", ...(d > 0 ? { color: ROJO, textDecoration: "line-through", textDecorationThickness: 7 } : {}) }}>{l.slice(0, n)}{n > 0 && n < l.length ? "▌" : ""}</div>; })}
+      {v.lineas.map((l, i) => { const j = v.borra?.n.indexOf(i + 1) ?? -1, d = j < 0 || borra === null ? -1 : t - borra - j * 0.4, n = Math.floor(Math.min(lim((t - (al[i] ?? 0.2 + i * 0.5)) / (al[i] === undefined ? 0.45 : 0.3)), v.borra?.queda ? 1 : 1 - lim((d - 0.28) / 0.3)) * l.length); return <div key={i} style={{ fontSize: tam, lineHeight: `${alto}px`, minHeight: alto, whiteSpace: "nowrap", ...(d > 0 ? { color: ROJO, textDecoration: "line-through", textDecorationThickness: 7 } : {}) }}>{l.slice(0, n)}{n > 0 && n < l.length ? "▌" : ""}</div>; })}
+    </AbsoluteFill>
+  );
+};
+/** Hoja de respuestas de un examen: la que quedó en blanco parpadea, se rellena una cualquiera y, a veces, se pega. */
+const Examen: React.FC<{ v: Extract<Vivo, { tipo: "examen" }>; t: number; llena: number | null; pega: number | null }> = ({ v, t, llena, pega }) => {
+  const MARCAS = [2, 0, 3, 1, 0], AZAR = 2;
+  return (
+    <AbsoluteFill style={{ padding: "50px 60px", fontFamily: MONO, fontWeight: 600, color: "#fff" }}>
+      <div style={{ fontSize: 50, color: ORO, marginBottom: 26 }}>{v.titulo}</div>
+      {MARCAS.map((ok, i) => {
+        const vacia = i === v.blanco - 1, q = vacia ? (llena === null ? 0 : lim((t - llena) / 0.28)) : lim((t - 0.1 - i * 0.12) / 0.12), brilla = vacia && (llena === null || t < llena) ? 0.55 + 0.45 * Math.sin(t * 7) : 0, bien = vacia && pega !== null ? sale((t - pega) / 0.2) : 0;
+        return (
+          <div key={i} style={{ display: "flex", alignItems: "center", height: 172, borderRadius: 40, padding: "0 26px", background: vacia ? `rgba(255,190,80,${0.05 + 0.13 * brilla})` : undefined }}>
+            <span style={{ width: 128, fontSize: 74, color: vacia ? ORO : "#fff" }}>{21 + i}</span>
+            {["A", "B", "C", "D"].map((l, j) => { const on = j === (vacia ? AZAR : ok) ? q : 0; return <span key={l} style={{ width: 118, height: 118, marginRight: 40, borderRadius: 60, border: `7px solid ${vacia ? ORO : "rgba(255,255,255,.8)"}`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 58, color: on > 0.6 ? "#1A1205" : "rgba(255,255,255,.8)", background: `radial-gradient(circle, ${vacia ? ORO : "#fff"} ${on * 100}%, transparent ${on * 100 + 1}%)` }}>{l}</span>; })}
+            {bien > 0 ? <svg width={120} height={120} viewBox="0 0 24 24" style={{ marginLeft: -4, transform: `scale(${1.7 - 0.7 * bien})`, opacity: bien }}><path d="M4 13l5 5L20 6" fill="none" stroke="#5BE38B" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" /></svg> : null}
+          </div>
+        );
+      })}
     </AbsoluteFill>
   );
 };
@@ -298,7 +318,8 @@ export const Plano: React.FC<{ s: Seg; k: number; segs: Seg[]; sig?: Seg; d: Dat
       {c?.e && v?.tipo === "palabras" ? <Pegado e={c.e} w={1000} h={1100} modo="screen" brillo><Palabras v={v} t={t} tiempos={v.pasos.map((p, i) => (p.al ? rel(p.al) : null) ?? falta * ((i + 1) / (v.pasos.length + 0.4)))} /></Pegado> : null}
       {c?.e && v?.tipo === "hilo" ? <Pegado e={c.e} w={1000} h={1100} modo="screen" brillo><Hilo v={v} t={t} m={{ llega: v.llega ? rel(v.llega) : null, lee: v.lee ? rel(v.lee) : null, borra: v.borra ? rel(v.borra) : null, cae: v.cae ? rel(v.cae) : null }} /></Pegado> : null}
       {c?.e && v?.tipo === "barras" ? <Pegado e={c.e} w={1000} h={1100} modo="screen" brillo><Barras v={v} t={t} desde={(v.al ? rel(v.al) : null) ?? 0.35} /></Pegado> : null}
-      {c?.e && v?.tipo === "lineas" ? <Pegado e={c.e} w={1200} h={1000} modo="screen" brillo><Lineas v={v} t={t} borra={v.borra ? rel(v.borra.al) : null} /></Pegado> : null}
+      {c?.e && v?.tipo === "lineas" ? <Pegado e={c.e} w={1200} h={1000} modo="screen" brillo><Lineas v={v} t={t} borra={v.borra ? rel(v.borra.al) : null} al={(v.al ?? []).map((x) => rel(x) ?? 99)} /></Pegado> : null}
+      {c?.e && v?.tipo === "examen" ? <Pegado e={c.e} w={1000} h={1060} modo="screen" brillo><Examen v={v} t={t} llena={v.al ? rel(v.al) : null} pega={v.pega ? rel(v.pega) : null} /></Pegado> : null}
       {c?.e && v?.tipo === "precio" ? <Pegado e={c.e} w={900} h={640} modo="multiply"><Precio v={v} /></Pegado> : null}
       {([[v, c?.e], [toma.vivo2, c?.e2]] as const).map(([x, q], i) =>
         !x || !q || (x.tipo === "foto" && tc < (x.desde ?? 0)) ? null : x.tipo === "foto" && fotoDe(g, s.esc, x)?.archivo ? <Pegado key={i} e={q} w={1200} h={900} modo="multiply"><Foto v={x} src={fotoDe(g, s.esc, x)!.archivo!} /></Pegado> : x.tipo === "nota" ? <Pegado key={i} e={q} w={1200} h={900} modo="multiply"><Nota v={x} /></Pegado> : null)}

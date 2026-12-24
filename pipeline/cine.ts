@@ -80,7 +80,7 @@ const PARECIDAS: Record<string, string[]> = {
 };
 const CUALQUIERA = { ia: ["tierra", "datacenter-pulso", "robot-retrato", "muro-palabras"], marcas: ["foto-mesa", "tierra", "gondola-pasillo", "monedas-dos", "tierra-seis-paises", "monedas-triple", "valla"] }; // un robot no va en la historia de una marca
 /** Lo vivo solo se puede pegar donde la toma lo espera: la foto en una valla, el chat en el celular, las palabras en una pantalla. */
-const PEGA: Record<string, RegExp> = { foto: /^(valla|foto)/, chat: /^(celular|telefono)/, palabras: /^(muro|monitor)/, lineas: /^(muro|monitor)/, hilo: /^muro/, barras: /^(muro|monitor)/, precio: /^(gondola-precio|tarjeta)/ };
+const PEGA: Record<string, RegExp> = { foto: /^(valla|foto)/, chat: /^(celular|telefono)/, palabras: /^(muro|monitor)/, lineas: /^(muro|monitor)/, hilo: /^muro/, examen: /^(muro|monitor)/, barras: /^(muro|monitor)/, precio: /^(gondola-precio|tarjeta)/ };
 
 /** Un tablero que no alcanzó a hacerse traía la cifra del video: pasa a ir grande arriba, en la palabra en que giraba. */
 const datoDeTablero = (p: Record<string, unknown>, s: Seg | undefined, ws: Timing["palabras"]) => {
