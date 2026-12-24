@@ -3,8 +3,8 @@ import numpy as np, cv2, random, os
 from PIL import Image, ImageDraw, ImageFont
 AQ = os.path.dirname(os.path.abspath(__file__))
 def fuente(tam, cual="anton"):
-    r = {"anton": os.path.join(AQ, "..", "fuentes", "Anton-Regular.ttf"), "sans": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "mono": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"}[cual]
-    return ImageFont.truetype(r if os.path.exists(r) else os.path.join(AQ, "..", "fuentes", "Anton-Regular.ttf"), tam)
+    r = {"anton": "Anton-Regular.ttf", "sans": "DejaVuSans-Bold.ttf", "mono": "DejaVuSansMono-Bold.ttf"}[cual]  # van en el repositorio: el Mac no trae las DejaVu
+    return ImageFont.truetype(os.path.join(AQ, "..", "fuentes", r), tam)
 
 def tarjeta(lado_cm=18.0, N=4096, paq=6.0, seed=3):
     """Devuelve dict de mapas N×N: cobre (0..1), alto, dist (cm a lo largo de la pista, para los pulsos), fase, seda, oro (pads y vías), hoyo."""

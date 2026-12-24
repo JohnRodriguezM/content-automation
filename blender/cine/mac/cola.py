@@ -11,7 +11,7 @@ biblioteca la hace de 7 p. m. a 8 a. m. para no estorbar. Todo queda escrito en 
   python cola.py            → lo normal      python cola.py --prueba   → un cuadro, para medir la velocidad
   python cola.py --ya       → todo lo pendiente ahora mismo, sin importar la hora
 """
-import fcntl, glob, hashlib, json, os, platform, shutil, subprocess as sp, sys, time
+import fcntl, glob, hashlib, json, os, platform, re, shutil, subprocess as sp, sys, time
 from datetime import datetime
 BASE = os.environ.get("CINE_BASE", os.path.expanduser("~/cine-mac")); REPO = os.path.join(BASE, "repo"); AQ = os.path.join(REPO, "blender", "cine"); MAC = platform.system() == "Darwin"
 ANCHO, MUESTRAS, FPS = int(os.environ.get("CINE_ANCHO", 720)), int(os.environ.get("CINE_MUESTRAS", 28)), 24
@@ -40,7 +40,8 @@ def pendientes(ya):
 def cuadros_de(x):
     if "dur" in x: return round(float(x["dur"]) * FPS)
     for l in open(os.path.join(AQ, "tomas", x["toma"] + ".py")):
-        if l.startswith("DUR"): return round(float(l.split("=")[1].split("#")[0]) * FPS)
+        m = re.match(r"DUR\s*=\s*([\d.]+)", l)  # la línea puede traer más cosas después: "DUR = 4.5; W, H = …"
+        if m: return round(float(m.group(1)) * FPS)
     raise RuntimeError(f"{x['toma']}: no dice cuánto dura")
 def corre(x, sal, ini, fin, foto=0, formato="png"):
     cmd = [sys.executable, os.path.join(AQ, "render.py"), "--toma", x["toma"], "--salida", sal, "--ancho", str(ANCHO), "--alto", str(ANCHO * 16 // 9 // 2 * 2), "--muestras", str(MUESTRAS), "--dur", str(x.get("dur", 0)), "--p", json.dumps(x.get("p", {})), "--formato", formato]
