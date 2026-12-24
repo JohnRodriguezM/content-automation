@@ -50,7 +50,8 @@
   "guiones": [
    "guiones/2026-12-26-dia-11-johanna-ortiz.json",
    "guiones/2026-12-26-gatorade-postobon.json",
-   "guiones/2026-12-26-cuanta-agua-chatgpt.json"
+   "guiones/2026-12-26-cuanta-agua-chatgpt.json",
+   "guiones/2026-12-26-olimpica-contra-ara.json"
   ]
  },
  "contrato-hm": {
@@ -156,7 +157,8 @@
   },
   "para": "2026-12-26T07:30",
   "guiones": [
-   "guiones/2026-12-26-gatorade-postobon.json"
+   "guiones/2026-12-26-gatorade-postobon.json",
+   "guiones/2026-12-26-olimpica-contra-ara.json"
   ]
  },
  "tablon-postobon": {
@@ -278,6 +280,102 @@
   "para": "2026-12-26T21:00",
   "guiones": [
    "guiones/2026-12-26-cuanta-agua-chatgpt.json"
+  ]
+ },
+ "tiendas-abren": {
+  "toma": "tiendas",
+  "p": {},
+  "para": "2026-12-26T19:30",
+  "guiones": [
+   "guiones/2026-12-26-olimpica-contra-ara.json"
+  ]
+ },
+ "balanza": {
+  "toma": "balanza",
+  "p": {
+   "gana": "der"
+  },
+  "para": "2026-12-26T19:30",
+  "guiones": [
+   "guiones/2026-12-26-olimpica-contra-ara.json"
+  ]
+ },
+ "monedas-ara-olimpica": {
+  "toma": "monedas",
+  "dur": 4.67,
+  "p": {
+   "valores": [
+    16.4,
+    7.05
+   ]
+  },
+  "para": "2026-12-26T19:30",
+  "guiones": [
+   "guiones/2026-12-26-olimpica-contra-ara.json"
+  ]
+ },
+ "tierra-lisboa": {
+  "toma": "tierra",
+  "dur": 6.83,
+  "p": {
+   "centro": [
+    20,
+    -42
+   ],
+   "pares": [
+    [
+     "lisboa",
+     "bogota"
+    ]
+   ],
+   "color": [
+    1,
+    0.62,
+    0.2
+   ],
+   "sale": 0.5,
+   "fin": 4.3
+  },
+  "para": "2026-12-26T19:30",
+  "guiones": [
+   "guiones/2026-12-26-olimpica-contra-ara.json"
+  ]
+ },
+ "tablon-olimpica": {
+  "toma": "tablon",
+  "dur": 3.41,
+  "p": {
+   "llega": 1.46
+  },
+  "para": "2026-12-26T19:30",
+  "guiones": [
+   "guiones/2026-12-26-olimpica-contra-ara.json"
+  ]
+ },
+ "tablero-olimpica": {
+  "toma": "tablero",
+  "dur": 3.25,
+  "p": {
+   "lineas": [
+    "+$80.589",
+    "MILLONES"
+   ],
+   "paso": 0.055,
+   "color": "amarillo"
+  },
+  "para": "2026-12-26T19:30",
+  "guiones": [
+   "guiones/2026-12-26-olimpica-contra-ara.json"
+  ]
+ },
+ "gondola-pasillo": {
+  "toma": "gondola",
+  "p": {
+   "modo": "pasillo"
+  },
+  "para": "2026-12-26T19:30",
+  "guiones": [
+   "guiones/2026-12-26-olimpica-contra-ara.json"
   ]
  }
 }
