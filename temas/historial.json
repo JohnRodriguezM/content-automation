@@ -6280,5 +6280,36 @@
     "cierre": "envio",
     "tipo": "parte2",
     "parte_de": "2026-12-24-d1-contra-oxxo-parte-2"
+  },
+  {
+    "id": "2026-12-25-altman-techo-inteligencia-ia",
+    "tema": "Sam Altman (OpenAI) propone una agencia federal que vigile a los pocos laboratorios más avanzados, con límites de capacidad, casos de seguridad e inspectores, y a la larga un techo a qué tan inteligente puede ser la IA frente a las personas; Amodei: esperar 60-90 días; crítica de muralla (Windsor, Huang); solo el Congreso la crea, sin proyecto ni fecha",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "OpenAI",
+      "Sam Altman"
+    ],
+    "categoria": "ia",
+    "franja": "16:30",
+    "cierre": "bando",
+    "experimento": "IA2",
+    "formato": "explicado"
+  },
+  {
+    "id": "2026-12-25-ia-medica-cede-si-insistes",
+    "tema": "Estudio en Science (24-dic, Weill Cornell y Harvard): 13 IA (GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7 y 10 más) en 30 casos médicos simulados: consejo seguro 96 % al inicio y 17 % tras la insistencia del paciente (83 % lo soltó); en urgencias ninguno aguantó; ceden por complacer; 40 millones al día preguntan de salud a ChatGPT (OpenAI)",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ],
+    "categoria": "ia",
+    "franja": "21:00",
+    "cierre": "bando",
+    "experimento": "IA2",
+    "formato": "explicado"
   }
 ]

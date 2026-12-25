@@ -1,0 +1,396 @@
+{
+  "id": "2026-12-25-altman-techo-inteligencia-ia",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "ia",
+  "formato": "explicado",
+  "portada": {
+    "texto": "Quiere ponerle [[techo a la IA]]",
+    "dato": "El jefe de ChatGPT",
+    "serie": "IA explicada"
+  },
+  "tema": "Sam Altman (OpenAI) propone en X (23-dic-2026) una agencia federal de EE. UU. solo para el puñado de laboratorios con sistemas capaces de daño catastrófico: límites de capacidad comunes, casos de seguridad para pasarlos, inspectores en laboratorios y centros de datos, y a la larga límites a 'qué tan inteligente puede ser la IA frente a las personas', que subirían con la capacidad humana; dice que los modelos ya superan a las personas en cosas importantes y que OpenAI frenó por su cuenta. Contraste: Amodei (Anthropic) propuso esperar 60-90 días. Giro: lectura de muralla (Richard Windsor: captura regulatoria; Jensen Huang); OpenAI prefiere regla nacional frente a leyes estatales. Solo el Congreso crea la agencia; sin proyecto ni fecha; Mark Warner duda (CNBC).",
+  "pregunta_principal": "¿Por qué el jefe de ChatGPT pide que le pongan límites a la IA?",
+  "respuesta": [
+    "muralla"
+  ],
+  "caption": "Sam Altman, jefe de OpenAI, publicó en X el 23 de diciembre que \"es un momento urgente para la IA\" y propuso una agencia federal en Estados Unidos. Según TechCrunch y Betanews, vigilaría solo al puñado de empresas con los sistemas más avanzados, capaces de causar daño catastrófico: tendrían límites de capacidad comunes y, para pasarlos, un caso de seguridad (un expediente con pruebas de que el riesgo está controlado), con inspecciones a laboratorios y centros de datos. Altman escribió que la agencia tendrá que \"poner límites a qué tan inteligente puede ser la IA frente a las personas\", límites que podrían subir con la capacidad humana. Dice que los modelos ya son más inteligentes que las personas en algunas cosas y que OpenAI frenó por su cuenta.\n\nDario Amodei (Anthropic) propuso en noviembre que los modelos nuevos esperen 60 a 90 días antes de ayudar a crear los siguientes (Stock Analysis). Hay críticas: el analista Richard Windsor advierte que si los que dominan escriben las reglas se bloquea a los nuevos; Jensen Huang (Nvidia) ha dicho que cuando los laboratorios piden reglas nuevas en el fondo piden librarse de las existentes (OfficeChai). OpenAI prefiere una regla nacional a leyes estatales.\n\nEs una propuesta: no trae proyecto ni fecha y solo el Congreso puede crear la agencia; el senador Mark Warner le dijo a CNBC que duda que pase. Las imágenes son una recreación en 3D.\n\nFuentes: TechCrunch (23 dic. 2026), Betanews (24 dic. 2026), Stock Analysis (24 dic. 2026), OfficeChai (24 dic. 2026), The Primary (24 dic. 2026).",
+  "hashtags": [
+    "#OpenAI",
+    "#SamAltman",
+    "#ChatGPT",
+    "#RegulacionIA",
+    "#IA"
+  ],
+  "copy": {
+    "gancho": "El jefe de ChatGPT pidió que el gobierno le ponga techo a qué tan inteligente puede ser la IA. ¿Por qué lo pide él?",
+    "cuerpo": "Sam Altman propuso una agencia que vigile a las empresas de IA más poderosas, con límites y permisos para pasarlos. Te explico qué propone y por qué no todos le creen.",
+    "envio": "a quien cree que la IA no tiene control",
+    "pregunta": "¿Seguridad o jugada?",
+    "busqueda": "¿Quién regula la inteligencia artificial?"
+  },
+  "fijado": "¿Le crees a Sam Altman? Sí o no 👇",
+  "fuentes": [
+    {
+      "medio": "TechCrunch",
+      "titulo": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "fecha": "2026-12-23",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "afirmacion": "Post en X del 23-dic; agencia enfocada en los laboratorios más capaces y sistemas capaces de daño catastrófico; límites de capacidad comunes y requisitos de caso de seguridad; 'place limits on how smart AI can be relative to people', límites que pueden subir con la capacidad humana; 'This is an urgent moment for AI'"
+    },
+    {
+      "medio": "Betanews",
+      "titulo": "Altman proposes federal agency to cap AI intelligence",
+      "fecha": "2026-12-24",
+      "url": "https://betanews.com/article/altman-federal-ai-agency-capability-limits/",
+      "afirmacion": "Startups e investigadores lejos de la frontera quedarían por fuera (documento de OpenAI de septiembre); inspectores en laboratorios; criterios: inteligencia general, capacidades, alineación, seguridad de centros de datos; OpenAI frenó por su cuenta; sin proyecto ni calendario; preferencia por una norma nacional y seguir con California"
+    },
+    {
+      "medio": "Stock Analysis",
+      "titulo": "OpenAI's Altman asks US to cap how smart AI can get, weeks after Anthropic CEO urged a 'speed limit'",
+      "fecha": "2026-12-24",
+      "url": "https://stockanalysis.com/news/altman-federal-agency-cap-ai-intelligence/",
+      "afirmacion": "'On our own initiative, we have substantially slowed...'; Amodei (noviembre): esperar 60-90 días antes de usar un modelo nuevo para construir otros; Mark Warner a CNBC: duda que se cree la agencia; requiere ley del Congreso"
+    },
+    {
+      "medio": "OfficeChai",
+      "titulo": "In \"Urgent Moment For AI\", Sam Altman Calls For Federal AI Agency That Would Cap How Smart AI Can Be Relative To People",
+      "fecha": "2026-12-24",
+      "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+      "afirmacion": "'Models are now smarter than people in some important ways'; crítica de que reglas estrechas afianzan a los que las escriben; Jensen Huang: cuando los laboratorios piden regulación nueva en realidad piden librarse de las leyes existentes"
+    },
+    {
+      "medio": "The Primary",
+      "titulo": "Sam Altman pitches federal agency to restrict advanced AI",
+      "fecha": "2026-12-24",
+      "url": "https://theprimary.com/ai-tech/2026-12-24/sam-altman-federal-ai-agency-proposal",
+      "afirmacion": "Richard Windsor (Radio Free Mobile): dejar que los dominantes escriban sus reglas arriesga captura regulatoria y bloquea a nuevos; inspección de seguridad de centros de datos; OpenAI contra el mosaico de leyes estatales"
+    }
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El jefe de ChatGPT pidió ponerle techo a la IA. Un límite a qué tan inteligente puede ser.",
+      "imagenes": [],
+      "destacar": [
+        "techo"
+      ],
+      "ia": {
+        "visual": "alerta",
+        "chip": "SAM ALTMAN · 23 DE DICIEMBRE",
+        "lineas": [
+          "⚠ LÍMITE DE INTELIGENCIA",
+          "propuesta del jefe de OpenAI"
+        ]
+      },
+      "titulo": "Un techo para [[la IA]]"
+    },
+    {
+      "bloque": "gancho",
+      "narracion": "¿Por qué el que más gana con la inteligencia artificial pide que se la frenen? Hay dos lecturas.",
+      "imagenes": [],
+      "destacar": [
+        "dos lecturas"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "¿Por qué [[frenarse]]?"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sam Altman dirige OpenAI, la empresa de ChatGPT. El veintitrés de diciembre escribió en X: es un momento urgente para la IA.",
+      "imagenes": [],
+      "destacar": [
+        "urgente"
+      ],
+      "ia": {
+        "visual": "cita",
+        "cita": "Es un momento urgente para la IA.",
+        "etiqueta": "Sam Altman, en X (23-dic)"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo que pide es una agencia del gobierno de Estados Unidos, un regulador dedicado solo a la inteligencia artificial más avanzada.",
+      "imagenes": [],
+      "destacar": [
+        "agencia"
+      ],
+      "ia": {
+        "visual": "neuronal",
+        "chip": "la propuesta",
+        "titulo": "Una agencia [[federal]]",
+        "etiqueta": "solo para la IA más avanzada"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Primero, a quién vigilaría. No a todo el mundo: solo al puñado de empresas que hacen los modelos más poderosos.",
+      "imagenes": [],
+      "destacar": [
+        "puñado"
+      ],
+      "ia": {
+        "visual": "agentes",
+        "chip": "a quién vigila",
+        "titulo": "Un [[puñado]] de empresas",
+        "etiqueta": "los modelos más poderosos"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y solo a los sistemas que razonablemente puedan causar un daño catastrófico. Las empresas pequeñas y los investigadores quedarían por fuera.",
+      "imagenes": [],
+      "destacar": [
+        "catastrófico"
+      ],
+      "ia": {
+        "visual": "alerta",
+        "chip": "qué entra",
+        "lineas": [
+          "⚠ DAÑO CATASTRÓFICO: ENTRA",
+          "empresas pequeñas: por fuera",
+          "investigadores: por fuera"
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Segundo, cómo funcionaría. Habría límites de capacidad comunes, y para pasarlos la empresa tendría que presentar un caso de seguridad.",
+      "imagenes": [],
+      "destacar": [
+        "caso de seguridad"
+      ],
+      "ia": {
+        "visual": "pruebas",
+        "chip": "límites de capacidad",
+        "lineas": [
+          "límite de capacidad .. ALCANZADO",
+          "caso de seguridad .... PENDIENTE",
+          "pasar el límite ...... NO"
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Un caso de seguridad es un expediente con pruebas de que los riesgos están controlados. Algo así como el permiso antes de abrir un edificio.",
+      "imagenes": [],
+      "destacar": [
+        "expediente"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "qué es un caso de seguridad",
+        "lineas": [
+          "# pruebas de que el riesgo",
+          "# está controlado",
+          "puede_avanzar = False"
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y habría inspectores que podrían revisar el trabajo adentro de los laboratorios y la seguridad de los centros de datos.",
+      "imagenes": [],
+      "destacar": [
+        "inspectores"
+      ],
+      "ia": {
+        "visual": "datacenter",
+        "chip": "inspecciones",
+        "titulo": "Inspectores [[adentro]]"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Tercero, lo más raro. Altman escribió que esa agencia tendrá que ponerle límites a qué tan inteligente puede ser la IA comparada con las personas.",
+      "imagenes": [],
+      "destacar": [
+        "comparada con las personas"
+      ],
+      "ia": {
+        "visual": "cita",
+        "cita": "Esta agencia tendrá que poner límites a qué tan inteligente puede ser la IA frente a las personas.",
+        "etiqueta": "Sam Altman, en X"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y ese techo podría ir subiendo a medida que las personas también se vuelvan más capaces.",
+      "imagenes": [],
+      "destacar": [
+        "subiendo"
+      ],
+      "ia": {
+        "visual": "neuronal",
+        "chip": "el techo",
+        "titulo": "Un techo que [[sube]]",
+        "etiqueta": "si las personas también suben"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Por qué ahora? Altman dice que los modelos ya son más inteligentes que las personas en algunas cosas importantes.",
+      "imagenes": [],
+      "destacar": [
+        "más inteligentes"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "Más listos [[en algunas cosas]]"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y, según él, OpenAI ya bajó por su cuenta, y bastante, la velocidad con la que mejora sus modelos.",
+      "imagenes": [],
+      "destacar": [
+        "por su cuenta"
+      ],
+      "ia": {
+        "visual": "apagado",
+        "chip": "según Altman"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "No es el único. Dario Amodei, el jefe de Anthropic, propuso en noviembre que cada modelo nuevo espere de sesenta a noventa días antes de ayudar a crear el siguiente.",
+      "imagenes": [],
+      "destacar": [
+        "sesenta a noventa días"
+      ],
+      "ia": {
+        "visual": "versus",
+        "chip": "dos propuestas",
+        "items": [
+          {
+            "k": "OpenAI: un techo"
+          },
+          {
+            "k": "Anthropic: 60-90 días"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ahora, la otra lectura. Hay quienes ven esto como una muralla: reglas que escriben los grandes y que les cierran el paso a los nuevos.",
+      "imagenes": [],
+      "destacar": [
+        "muralla"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "¿Seguridad o [[muralla]]?"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El analista Richard Windsor lo advirtió: si los que dominan escriben sus propias reglas, se bloquea a los que vienen detrás.",
+      "imagenes": [],
+      "destacar": [
+        "bloquea"
+      ],
+      "ia": {
+        "visual": "versus",
+        "chip": "el riesgo, según críticos",
+        "items": [
+          {
+            "k": "Grandes: hacen reglas"
+          },
+          {
+            "k": "Nuevos: por fuera"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y Jensen Huang, el jefe de Nvidia, ha dicho que cuando los laboratorios piden reglas nuevas, en el fondo piden librarse de las que ya existen.",
+      "imagenes": [],
+      "destacar": [
+        "librarse"
+      ],
+      "ia": {
+        "visual": "chip",
+        "chip": "NVIDIA",
+        "titulo": "La crítica de [[Huang]]",
+        "etiqueta": "jefe de Nvidia"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Además, OpenAI prefiere una sola regla nacional, en vez de leyes distintas en cada estado, como las que se discuten en California.",
+      "imagenes": [],
+      "destacar": [
+        "una sola regla"
+      ],
+      "ia": {
+        "visual": "codigo",
+        "chip": "lo que prefiere OpenAI",
+        "lineas": [
+          "# una regla nacional",
+          "# en vez de una por estado",
+          "reglas = 1"
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "¿Y qué cambia para ti? Por ahora, nada. Es una propuesta, no una ley, y no trae proyecto ni fecha.",
+      "imagenes": [],
+      "destacar": [
+        "nada"
+      ],
+      "ia": {
+        "visual": "pruebas",
+        "chip": "cómo va",
+        "lineas": [
+          "ley ........ NO",
+          "proyecto ... NO",
+          "fecha ...... NO"
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Para crear esa agencia, el Congreso de Estados Unidos tendría que aprobarla. Y el senador Mark Warner le dijo a CNBC que duda que pase.",
+      "imagenes": [],
+      "destacar": [
+        "Congreso"
+      ],
+      "ia": {
+        "visual": "titular",
+        "titulo": "Depende del [[Congreso]]"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si algún día existe, los modelos más poderosos, los que están detrás de apps como ChatGPT, tendrían un techo puesto desde afuera.",
+      "imagenes": [],
+      "destacar": [
+        "desde afuera"
+      ],
+      "ia": {
+        "visual": "chat",
+        "chip": "si se aprobara",
+        "lineas": [
+          "U: ¿Qué tan lista puedes ser?",
+          "IA: Hasta donde me dejen"
+        ]
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Como ingeniero: el techo solo sirve si no lo diseñan ellos. ¿Seguridad o jugada?",
+      "imagenes": [],
+      "destacar": [
+        "no lo diseñan ellos"
+      ],
+      "ia": {
+        "visual": "pregunta"
+      }
+    }
+  ]
+}
