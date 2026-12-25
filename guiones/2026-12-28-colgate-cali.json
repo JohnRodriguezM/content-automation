@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-28-colgate-cali",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Dónde se hace la [[Colgate]] de Colombia?",
+    "dato": "No es en Estados Unidos",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Colgate es gringa (William Colgate, 1806), llegó a Colombia en 1943 por Cartagena y en 1952 abrió su fábrica en Cali, cerca de Buenaventura; esa planta hace más de 273 millones de tubos de crema dental al año, además de Palmolive, Protex y Axion, y exporta a Perú, Ecuador y Bolivia",
+  "pregunta_principal": "¿Tú aprietas el tubo desde abajo o desde la mitad?",
+  "respuesta": [
+    "en Cali"
+  ],
+  "promesa": "Día 13",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Colgate hace en Colombia más de 273 millones de tubos al año. ¿Sabes en qué ciudad?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Colgate Dental Cream ca 1950s.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "tubo de crema dental #3662843"
+        }
+      ],
+      "destacar": [
+        "273",
+        "ciudad"
+      ],
+      "titulo": "273 millones de [[tubos]]",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+273M",
+          "etiqueta": "tubos al año, hechos aquí",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La marca es gringa. William Colgate la arrancó en 1806.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Colgate Toothpaste Pump Dispenser.jpg"
+        }
+      ],
+      "destacar": [
+        "gringa",
+        "1806"
+      ],
+      "fecha": "1806",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1806",
+          "etiqueta": "William Colgate la arranca",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y a Colombia llegó en 1943, por Cartagena.",
+      "imagenes": [],
+      "destacar": [
+        "1943",
+        "Cartagena"
+      ],
+      "fecha": "1943",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "cartagena",
+              "etiqueta": "Cartagena · 1943"
+            }
+          ],
+          "ruta": false
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Nueve años después, tocaba escoger dónde poner la fábrica.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "banda transportadora de fábrica #2147405"
+        }
+      ],
+      "destacar": [
+        "fábrica"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Dónde va [[la fábrica?]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La quería cerca de Buenaventura, el puerto más importante de entonces.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Muelle Buenaventura.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Sociedad portuaria regional de buenaventura.jpg"
+        }
+      ],
+      "destacar": [
+        "Buenaventura",
+        "puerto"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Cerca del [[puerto]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] La puso en Cali. Y ahí sigue, desde 1952.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Panorámica - Cali - Valle del Cauca - Colombia.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Cali, Colombia (4170427119).jpg"
+        }
+      ],
+      "destacar": [
+        "Cali",
+        "1952"
+      ],
+      "fecha": "1952",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "cali",
+              "etiqueta": "Cali · desde 1952"
+            }
+          ],
+          "ruta": false
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ahí también hace Palmolive, Protex y Axion. Y exporta a Perú, Ecuador y Bolivia.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cepillo de dientes con crema #3191097"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "camión de carga en carretera #4932521"
+        }
+      ],
+      "destacar": [
+        "Protex",
+        "Perú",
+        "Bolivia"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Palmolive, Protex, Axion"
+            },
+            {
+              "icono": "dinero",
+              "texto": "A Perú, Ecuador y Bolivia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 13 del reto.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Colgate Dental Cream ca 1950s.jpg"
+        }
+      ],
+      "destacar": [
+        "Día",
+        "13"
+      ]
+    }
+  ],
+  "caption": "¿Dónde se hace la Colgate que se vende en Colombia? La marca es estadounidense: William Colgate arrancó el negocio en 1806 y la crema dental llegó en 1873 (Valora Analitik, 7 ago. 2023).\n\nColgate-Palmolive llegó a Colombia en 1943, por Cartagena, y en 1952 abrió su primera planta en Cali, escogida por su cercanía a Buenaventura, entonces el puerto más importante del país (La República, 1 ago. 2023; Valora Analitik, 7 ago. 2023).\n\nLa planta de Cali hace más de 273 millones de tubos de crema dental al año, unas 20.600 toneladas (La República, 13 sep. 2023). Ahí también se fabrican Palmolive, Protex, Speed Stick, Axion, Suavitel y Fabuloso, y desde Cali se exporta a Perú, Ecuador y Bolivia; en la última década invirtió unos US$140 millones en la planta (Valora Analitik; La República).\n\nFuentes: Valora Analitik (7 ago. 2023), La República (1 ago. 2023), La República (13 sep. 2023).",
+  "hashtags": [
+    "#Colgate",
+    "#DeQuienEs",
+    "#CremaDental",
+    "#Cali",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Colgate-Palmolive llegó a Colombia en 1943; primera planta en 1952 en Cali, escogida por la cercanía a Buenaventura, entonces el puerto más importante; William Colgate arrancó en 1806; en Cali se hacen Colgate, Palmolive, Protex, Speed Stick, Axion, Suavitel, Fabuloso y Ajax; exporta a Perú, Ecuador, Bolivia y República Dominicana",
+      "url": "https://www.valoraanalitik.com/historia-de-colgate-palmolive-en-colombia/"
+    },
+    {
+      "afirmacion": "Colgate-Palmolive llegó en 1943 por Cartagena; planta de Cali desde 1952; 80 años en 2023; inversión de unos US$140 millones en 10 años",
+      "url": "https://www.larepublica.co/empresas/la-compania-colgate-palmolive-en-colombia-celebro-80-anos-operando-en-la-industria-3670490"
+    },
+    {
+      "afirmacion": "La planta de Cali produce más de 273 millones de tubos de crema dental al año (más de 20.600 toneladas); exporta a Ecuador, Perú, Bolivia y Venezuela",
+      "url": "https://www.larepublica.co/empresas/francisco-munoz-gerente-general-de-colgate-en-la-region-andina-sobre-las-exportaciones-desde-cali-3703001"
+    }
+  ],
+  "copy": {
+    "gancho": "La Colgate es gringa. Pero los tubos que compras en Colombia salen de una fábrica de aquí 🪥 Y la ciudad no fue al azar.",
+    "cuerpo": "Llegó al país en 1943. Nueve años después escogió dónde montar la planta, pensando en un puerto.",
+    "busqueda": "¿Dónde se fabrica la crema dental Colgate en Colombia?",
+    "pregunta": "¿Tú aprietas el tubo desde abajo o desde la mitad?",
+    "envio": "al que deja el tubo de crema destapado"
+  },
+  "fijado": "¿En tu casa es Colgate o la que esté en promoción? 👇"
+}

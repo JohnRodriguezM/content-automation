@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-28-makro-contra-pricesmart",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Makro]] o [[PriceSmart]]?",
+    "dato": "Con la mitad vende más",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Makro contra PriceSmart: Makro tiene 21 tiendas en Colombia y PriceSmart 10 clubes; en 2025 PriceSmart Colombia vendió $2,77 billones y ganó $25.956 millones, mientras Makro vendió cerca de $1,8 billones y perdió unos $43.000 millones; Makro (marca de SHV, Holanda) llegó en 1995 y aceptó venderse a Cencosud por US$158 millones; PriceSmart es de San Diego y cobra membresía",
+  "pregunta_principal": "¿Tú haces mercado en Makro o en PriceSmart?",
+  "respuesta": [
+    "es PriceSmart"
+  ],
+  "youtube": {
+    "titulo": "Makro contra PriceSmart en Colombia: uno tiene la mitad de tiendas y vende más"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Makro tiene 21 tiendas en Colombia. PriceSmart, 10. ¿Cuál vende más?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Makro Cúcuta my 2021.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "PriceSmart Headquarters.jpg"
+        }
+      ],
+      "destacar": [
+        "21",
+        "10",
+        "vende"
+      ],
+      "titulo": "21 contra [[10]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Makro llegó en 1995, pensado para tenderos y restaurantes.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "carrito de supermercado #1275480"
+        }
+      ],
+      "destacar": [
+        "1995",
+        "tenderos"
+      ],
+      "fecha": "1995",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "21",
+          "etiqueta": "tiendas de Makro en 16 ciudades",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La marca nació en Holanda, con el grupo SHV.",
+      "imagenes": [],
+      "destacar": [
+        "Holanda",
+        "SHV"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "amsterdam",
+          "etiqueta": "Makro · SHV, Holanda"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "PriceSmart es de San Diego. Y para entrar pagas una membresía.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tarjeta plástica de pago #185069"
+        }
+      ],
+      "destacar": [
+        "San Diego",
+        "membresía"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "sandiego",
+          "etiqueta": "PriceSmart · San Diego"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 2025, Makro vendió unos 1,8 billones. Y perdió 43.000 millones.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pasillo de supermercado #2619380"
+        }
+      ],
+      "destacar": [
+        "1,8",
+        "perdió"
+      ],
+      "segun": "según Forbes",
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-$43.000M",
+          "etiqueta": "resultado de Makro en 2025",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] La que vende más es PriceSmart: casi 2,8 billones, y con ganancia.",
+      "imagenes": [],
+      "destacar": [
+        "PriceSmart",
+        "2,8"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · billones",
+          "items": [
+            {
+              "texto": "PriceSmart",
+              "valor": 2.77,
+              "etiqueta": "2,77"
+            },
+            {
+              "texto": "Makro",
+              "valor": 1.8,
+              "etiqueta": "~1,8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y Makro, que perdía plata, aceptó venderse a Cencosud, la dueña de Jumbo.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tiquete de compra en supermercado #2614155"
+        }
+      ],
+      "destacar": [
+        "Cencosud",
+        "Jumbo"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$158M",
+          "etiqueta": "lo que acordó pagar Cencosud",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú haces mercado en Makro o en PriceSmart?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Makro Cúcuta my 2021.jpg"
+        }
+      ],
+      "destacar": [
+        "Makro",
+        "PriceSmart"
+      ]
+    }
+  ],
+  "caption": "¿Quién vende más en Colombia: Makro o PriceSmart? Makro tiene 21 tiendas en 16 ciudades y llegó al país en 1995; la marca es del grupo holandés SHV (El Colombiano, 25 mar. 2025; Infobae, 27 jun. 2026). PriceSmart, fundada en San Diego en 1994 por Sol Price, tiene 10 clubes en Colombia, su país con más, y para comprar hay que pagar una membresía (Forbes Colombia, 2020; Valora Analitik, 2026).\n\nEn 2025, según el informe de Supersociedades, PriceSmart Colombia tuvo ingresos por $2,77 billones (17,2 % más) y una utilidad de $25.956 millones (Revista C-Level, 7 sep. 2026). Makro vendió cerca de $1,8 billones y perdió unos $43.000 millones (Forbes Colombia, 10 sep. 2026; Halcones y Palomas, 26 jun. 2026).\n\nEn junio, Cencosud, la chilena dueña de Jumbo, Metro y Easy, acordó comprar el 100 % de Makro Colombia por unos US$158 millones (El Tiempo; Infobae; Cencosud).\n\nFuentes: Revista C-Level (7 sep. 2026), Forbes Colombia (10 sep. 2026), Halcones y Palomas (26 jun. 2026), El Colombiano (25 mar. 2025), Infobae (27 jun. 2026), El Tiempo, Cencosud, Forbes Colombia (19 oct. 2020), Valora Analitik.",
+  "hashtags": [
+    "#Makro",
+    "#PriceSmart",
+    "#Supermercados",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "PriceSmart Colombia: ingresos 2025 de $2,77 billones (+17,2 %) y utilidad de $25.956 millones (Supersociedades)",
+      "url": "https://revistaclevel.com/d1-exito-y-ara-los-supermercados-mas-grandes-de-colombia-por-ingresos-en-2025"
+    },
+    {
+      "afirmacion": "PriceSmart: ventas netas de mercancías en Colombia de US$292,1 millones en seis meses (sep. 2024-feb. 2025); 10 clubes en Colombia",
+      "url": "https://www.halconesypalomas.com/2025/04/21/pricesmart-completo-364-636-membresias-en-sus-diez-clubes-en-colombia-y-vendio-66-mas-en-el-pais/"
+    },
+    {
+      "afirmacion": "Makro 2025: ventas de cerca de $1,8 billones y pérdida de unos $43.000 millones; 21 tiendas en 16 ciudades; venta a Cencosud por US$158 millones pendiente de la SIC",
+      "url": "https://forbes.co/2026/09/10/negocios/cencosud-compro-makro-colombia/"
+    },
+    {
+      "afirmacion": "Makro Supermayorista 2025: ingresos de $1,75 billones y pérdida neta de $43.207 millones; la marca Makro es de la holandesa SHV Holdings; Cencosud la compra por US$158 millones",
+      "url": "https://halconesypalomas.com/2026/06/26/a-comienzos-del-2027-y-tras-32-anos-de-operaciones-en-colombia-21-hipermercados-makro-pasaran-a-llamarse-metro-de-cencosud/"
+    },
+    {
+      "afirmacion": "Makro: 21 tiendas en 16 ciudades, 30 años en Colombia; SHV es el holding dueño de Makro",
+      "url": "https://www.elcolombiano.com/negocios/empresas/makro-expansion-colombia-2027-inversion-nuevas-tiendas-EO26930466"
+    },
+    {
+      "afirmacion": "Makro llegó a Colombia en 1995 con su primera tienda al sur de Bogotá; Cencosud compra el 100 % por US$158 millones",
+      "url": "https://www.infobae.com/colombia/2026/06/27/la-multinacional-chilena-cencosud-confirmo-la-compra-total-de-makro-en-colombia-por-usd-158-millones-asi-fue-el-negocio/"
+    },
+    {
+      "afirmacion": "Cencosud (Chile), dueña de Jumbo, compra el 100 % de Makro Colombia por unos US$158 millones; Makro atiende comerciantes, restaurantes y hoteles",
+      "url": "https://www.eltiempo.com/economia/empresas/chilena-cencosud-da-un-golpe-de-us-158-millones-y-se-queda-con-makro-colombia-para-conquistar-el-negocio-mayorista-3567398"
+    },
+    {
+      "afirmacion": "Cencosud: Makro opera 21 tiendas en 16 ciudades; inversión de US$158 millones",
+      "url": "https://www.cencosud.com/en/cencosud/makro/colombia"
+    },
+    {
+      "afirmacion": "PriceSmart fue fundada en 1994 en San Diego por Sol Price y su hijo Robert; modelo de membresía",
+      "url": "https://forbes.co/2020/10/19/editors-picks/de-boca-en-boca-como-pricesmart-se-volvio-una-compania-billonaria-en-colombia/"
+    },
+    {
+      "afirmacion": "PriceSmart tiene 10 clubes en Colombia, el país con más de la cadena",
+      "url": "https://www.valoraanalitik.com/pricesmart-tiene-en-la-mira-la-apertura-de-cinco-nuevos-almacenes/"
+    }
+  ],
+  "copy": {
+    "gancho": "Makro contra PriceSmart: uno tiene 21 tiendas en Colombia y el otro 10 🛒 Y el de menos tiendas es el que más vende.",
+    "cuerpo": "Uno nació en Holanda y el otro en San Diego. A uno solo entras si pagas.",
+    "busqueda": "¿Quién vende más en Colombia: Makro o PriceSmart?",
+    "envio": "al que compra el paquete de 48 rollos aunque viva solo"
+  },
+  "fijado": "Voto abierto: 1️⃣ Makro o 2️⃣ PriceSmart. Escribe tu número y te digo cómo va 👇"
+}

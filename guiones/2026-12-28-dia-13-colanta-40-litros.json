@@ -1,0 +1,257 @@
+{
+  "id": "2026-12-28-dia-13-colanta-40-litros",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué marca nació de [[40 litros]]?",
+    "dato": "Nadie les compraba la leche",
+    "foto": "1.1",
+    "serie": "Día 13"
+  },
+  "dia": {
+    "n": 13,
+    "marca": "Colanta"
+  },
+  "tema": "Día 13 de la serie 'hasta que una marca colombiana me dé una entrevista': Colanta. En 1964 las grandes compradoras de leche de Antioquia solo recibían lotes de 40 litros o más y la mayoría de campesinos sacaba menos de 10; el 24 de junio de 1964, 65 campesinos se reunieron en Donmatías y fundaron la cooperativa (Coolechera, luego Colanta); en 1976 vendió su primera leche pasteurizada en botellas de vidrio; hoy sigue siendo una cooperativa y recibe más de 2 millones de litros al día",
+  "pregunta_principal": "¿Conoces a alguien en Colanta? Etiquétalo: quiero entrevistarlos.",
+  "respuesta": [
+    "Colanta"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En 1964, las lecheras grandes solo compraban de a 40 litros. Y casi ningún campesino sacaba 10. ¿Qué marca nació de ahí?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tarros de leche en finca #1809238"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "cantina de leche metálica #4585830"
+        }
+      ],
+      "destacar": [
+        "40",
+        "10"
+      ],
+      "titulo": "Solo de a [[40 litros]]",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "40 L",
+            "texto": "lo mínimo que compraban",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "<10 L",
+            "texto": "lo que sacaba un campesino",
+            "icono": "pregunta"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pasó en Donmatías, en el norte de Antioquia.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Parque de Donmatías.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Donmatías-pórtico.jpg"
+        }
+      ],
+      "destacar": [
+        "Donmatías",
+        "Antioquia"
+      ],
+      "fecha": "1964",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "donmatias",
+              "etiqueta": "Donmatías · 1964"
+            }
+          ],
+          "ruta": false
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ese 24 de junio se reunieron 65 campesinos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "vacas en potrero #2641195"
+        }
+      ],
+      "destacar": [
+        "65",
+        "campesinos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "65",
+          "etiqueta": "campesinos el 24 de junio",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Solos no llegaban a los 40 litros. Juntos, sí.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cantinas de leche en granja #3381290"
+        }
+      ],
+      "destacar": [
+        "Solos",
+        "Juntos"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Solos no. [[Juntos, sí]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 1976 vendieron su primera leche pasteurizada, en botella de vidrio.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "botella de leche de vidrio #2740848"
+        }
+      ],
+      "destacar": [
+        "1976",
+        "vidrio"
+      ],
+      "fecha": "1976",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1976",
+          "etiqueta": "su primera leche en botella",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Primero se llamó Coolechera. Hoy es Colanta.",
+      "imagenes": [],
+      "destacar": [
+        "Coolechera",
+        "Colanta"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Coolechera",
+            "texto": "1964",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "Colanta",
+            "texto": "hoy",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Sigue siendo de campesinos asociados. Y recibe más de dos millones de litros al día.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "leche servida en vaso #1379822"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "vaca lechera holstein #234835"
+        }
+      ],
+      "destacar": [
+        "campesinos",
+        "dos millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+2M",
+          "etiqueta": "litros de leche al día",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a alguien en Colanta? Etiquétalo: quiero entrevistarlos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tarros de leche en finca #1809238"
+        }
+      ],
+      "destacar": [
+        "Colanta",
+        "entrevistarlos"
+      ]
+    }
+  ],
+  "caption": "Hoy, Colanta.\n\nEn los años sesenta, las tres empresas que compraban leche en Antioquia solo recibían lotes de 40 litros o más, y la mayoría de los campesinos sacaba menos de 10 (El Colombiano, 26 nov. 2022). El 24 de junio de 1964, 65 campesinos se reunieron en Donmatías, en el norte de Antioquia, y fundaron la cooperativa, que primero se llamó Coolechera y después de 1973 pasó a ser Colanta (El Colombiano; Las2orillas, 10 dic. 2023; El Colombiano, 23 jun. 2009).\n\nEl 25 de julio de 1976 vendió su primera leche pasteurizada, en botellas de vidrio (El Colombiano, 2009 y 2022). Hoy sigue siendo una cooperativa: recibe más de 2 millones de litros de leche al día y es la cooperativa agroindustrial más grande del país (El Colombiano, 2022; La República, 9 oct. 2020). En 2024 cumplió 60 años (Colanta).\n\nFuentes: El Colombiano (26 nov. 2022 y 23 jun. 2009), Las2orillas (10 dic. 2023), La República (9 oct. 2020), Colanta (colanta.com).",
+  "hashtags": [
+    "#Colanta",
+    "#Leche",
+    "#Antioquia",
+    "#MarcasColombianas",
+    "#Cooperativas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Fundada el 24 de junio de 1964 en Donmatías por 65 campesinos; primero Coolechera, Colanta después de 1973; Proleche, Paquita y San Martín solo compraban lotes de 40 litros o más y la mayoría producía menos de 10; primera venta el 25 de julio de 1976 con 5.720 botellas de vidrio de leche pasteurizada; 2,5 millones de litros al día; la cooperativa agroindustrial más grande del país",
+      "url": "https://www.elcolombiano.com/forjadores/colanta-empodero-a-los-campesinos-lecheros-DM19377217"
+    },
+    {
+      "afirmacion": "Fundada el 24 de junio de 1964 en Donmatías, norte de Antioquia; primer litro vendido el 25 de julio de 1976; más de 12.000 campesinos dueños; 2,5 millones de litros al día",
+      "url": "https://www.elcolombiano.com/historico/colanta_45_anos_de_un_sueno_lechero-FJEC_48915"
+    },
+    {
+      "afirmacion": "1964, 65 campesinos en Don Matías; se llamaba Coolechera",
+      "url": "https://www.las2orillas.co/asi-fue-como-65-campesinos-empezaron-colanta-la-productora-de-leche-mas-grande-de-colombia/"
+    },
+    {
+      "afirmacion": "Colanta, cooperativa de campesinos de Donmatías desde 1964; 2,3 millones de litros al día, cerca del 26 % de la leche que se vende en Colombia",
+      "url": "https://www.larepublica.co/especiales/los-beneficios-de-las-cooperativas/colanta-cumple-56-anos-liderando-el-sector-de-los-alimentos-lacteos-y-carnicos-en-el-pais-3071542"
+    },
+    {
+      "afirmacion": "24 de junio de 1964 en Donmatías; nombre original Cooperativa Lechera de Donmatías",
+      "url": "https://es.wikipedia.org/wiki/Colanta"
+    },
+    {
+      "afirmacion": "Colanta cumple 60 años; cuentas oficiales enlazadas: Instagram colanta_oficial, TikTok @colanta_oficial, Facebook ColantaOficial",
+      "url": "https://colanta.com/60-anos-colanta/"
+    }
+  ],
+  "copy": {
+    "gancho": "Día 13: en 1964 nadie le compraba la leche a un campesino que sacaba menos de 40 litros 🥛 Así que se juntaron.",
+    "cuerpo": "Eran 65, en un pueblo del norte de Antioquia. Doce años después vendieron su primera botella.",
+    "busqueda": "¿Cómo nació Colanta?"
+  },
+  "fijado": "¿En tu casa la leche es en bolsa o en caja? 👇"
+}

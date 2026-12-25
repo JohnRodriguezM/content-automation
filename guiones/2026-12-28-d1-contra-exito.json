@@ -1,0 +1,249 @@
+{
+  "id": "2026-12-28-d1-contra-exito",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[D1]] o [[Éxito]]?",
+    "dato": "Uno vende menos y gana más",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "D1 contra Éxito: en 2025 D1 vendió $21,6 billones y ganó $418.933 millones; Almacenes Éxito vendió $16,9 billones y ganó $592.108 millones (Supersociedades). De cada 100 pesos de ventas, a D1 le quedaron menos de 2 y al Éxito unos 3,5 (cálculo propio). D1 es de Valorem (Santo Domingo); el Éxito, de la familia Calleja (El Salvador)",
+  "pregunta_principal": "¿Tú mercas en D1 o en el Éxito?",
+  "respuesta": [
+    "fue el Éxito"
+  ],
+  "youtube": {
+    "titulo": "D1 contra Éxito en Colombia: uno vende 5 billones más, pero el otro gana más plata"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] D1 vende casi cinco billones más que el Éxito. Pero uno ganó más plata. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda D1 Los Santos sder ene 2022.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Exito Sb, Bogotá.jpg"
+        }
+      ],
+      "destacar": [
+        "cinco billones",
+        "plata"
+      ],
+      "titulo": "Vende más, ¿[[gana más?]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "D1 vendió 21,6 billones en 2025: el que más vende del país.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas D1 Bog may 2018 - 3.jpg"
+        }
+      ],
+      "destacar": [
+        "21,6",
+        "más vende"
+      ],
+      "segun": "según Supersociedades",
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$21,6B",
+          "etiqueta": "ventas de D1 en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El Éxito vendió 16,9 billones. Es de los Calleja, de El Salvador.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Éxito Country Bogotá sep 2018 - 2.jpg"
+        }
+      ],
+      "destacar": [
+        "16,9",
+        "Calleja"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · billones",
+          "items": [
+            {
+              "texto": "D1",
+              "valor": 21.6,
+              "etiqueta": "21,6"
+            },
+            {
+              "texto": "Éxito",
+              "valor": 16.9,
+              "etiqueta": "16,9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero vender más no es ganar más.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pasillo de supermercado #2619380"
+        }
+      ],
+      "destacar": [
+        "ganar"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Vender ≠ [[ganar]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "D1 ganó unos 419.000 millones.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Coche de mercado D1.jpg"
+        }
+      ],
+      "destacar": [
+        "419.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$419.000M",
+          "etiqueta": "ganancia de D1 en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] El que ganó más fue el Éxito: 592.000 millones, vendiendo menos.",
+      "imagenes": [],
+      "destacar": [
+        "Éxito",
+        "592.000"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ganancia 2025 · miles de millones",
+          "items": [
+            {
+              "texto": "Éxito",
+              "valor": 592,
+              "etiqueta": "592"
+            },
+            {
+              "texto": "D1",
+              "valor": 419,
+              "etiqueta": "419"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] De cada 100 pesos, a D1 le quedan menos de dos. Al Éxito, tres y medio.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tiquete de compra en supermercado #2614155"
+        }
+      ],
+      "destacar": [
+        "100 pesos",
+        "dos",
+        "tres"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$1,9",
+            "texto": "le queda a D1 de cada $100",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "$3,5",
+            "texto": "le queda al Éxito",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú mercas en D1 o en el Éxito?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda D1 Los Santos sder ene 2022.jpg"
+        }
+      ],
+      "destacar": [
+        "D1",
+        "Éxito"
+      ]
+    }
+  ],
+  "caption": "¿D1 o Éxito? En 2025, según el informe de Supersociedades, D1 tuvo ingresos por $21,6 billones y utilidades por $418.933 millones; Almacenes Éxito, ingresos por $16,9 billones y utilidades por $592.108 millones (Valora Analitik, 1 jul. 2026; Revista C-Level, 7 sep. 2026). D1 es el primer retail del país por ventas (El Colombiano).\n\nLa cuenta del margen es nuestra: $418.933 millones sobre $21,6 billones es 1,9 % (menos de 2 pesos de cada 100); $592.108 millones sobre $16,9 billones es 3,5 %.\n\nD1 es de Valorem, del grupo Santo Domingo, con el 60,25 % (Portafolio). El Éxito es controlado por la familia Calleja, de El Salvador, desde 2023 (Valora Analitik; Bloomberg Línea).\n\nFuentes: Valora Analitik (1 jul. 2026), Revista C-Level (7 sep. 2026), El Colombiano, Portafolio, Bloomberg Línea (16 oct. 2023).",
+  "hashtags": [
+    "#TiendasD1",
+    "#AlmacenesExito",
+    "#Supermercados",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "2025 (Supersociedades): D1 ingresos $21,60 billones y utilidades $418.933 millones; Almacenes Éxito ingresos $16,91 billones y utilidades $592.108 millones",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "D1 $21,61 billones y utilidad $418.933 millones; Almacenes Éxito $16,92 billones y utilidad $592.108 millones (Supersociedades, 2025)",
+      "url": "https://revistaclevel.com/d1-exito-y-ara-los-supermercados-mas-grandes-de-colombia-por-ingresos-en-2025"
+    },
+    {
+      "afirmacion": "D1, primer retail de Colombia por ingresos en 2025; Éxito $16,9 billones",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    },
+    {
+      "afirmacion": "Valorem (grupo Santo Domingo) tiene el 60,25 % de D1",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-el-dueno-de-tiendas-d1-y-como-obtuvo-la-empresa-en-colombia-633834"
+    },
+    {
+      "afirmacion": "Calleja queda con el 86,84 % de Grupo Éxito",
+      "url": "https://www.valoraanalitik.com/?p=352155"
+    },
+    {
+      "afirmacion": "Casino vende su participación en el Éxito a los Calleja (El Salvador)",
+      "url": "https://www.bloomberglinea.com/2023/10/16/casino-vendera-su-participacion-en-la-red-colombiana-exito-por-us556-millones/"
+    }
+  ],
+  "copy": {
+    "gancho": "D1 le vende casi 5 billones más que el Éxito 🛒 Y aun así, en la cuenta que importa, pierde.",
+    "cuerpo": "Uno es de los Santo Domingo y el otro de una familia salvadoreña. Los dos publicaron sus números de 2025.",
+    "busqueda": "¿Quién gana más plata, D1 o el Éxito?",
+    "envio": "al que dice que el D1 es más barato que todo"
+  },
+  "fijado": "Voto abierto: 1️⃣ D1 o 2️⃣ Éxito. Escribe tu número y te digo cómo va 👇"
+}
