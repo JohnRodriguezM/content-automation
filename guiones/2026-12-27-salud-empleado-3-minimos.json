@@ -1,0 +1,216 @@
+{
+  "id": "2026-12-27-salud-empleado-3-minimos",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Salud: sube desde [[3 mínimos]]",
+    "dato": "Hasta 3 mínimos sigue en 4 %",
+    "foto": "1.1",
+    "serie": "Ya es ley · 5/7"
+  },
+  "tema": "La Ley de Rescate Económico (Ley 2646 de 2026) vuelve progresivo el aporte a salud del trabajador dependiente desde 2027: 4 % hasta 3 salarios mínimos ($5.783.238 en 2027), 4,5 % de 3 a 4, 5,5 % de 4 a 10, 6 % de 10 a 20 y 6,5 % de 20 a 25; el empleador debe aplicar el descuento correcto en la nómina",
+  "pregunta_principal": "¿Cuánto se le descuenta de salud a un empleado en 2027 con la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En enero, el descuento de salud cambia para algunos de tu equipo.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "salud"
+      ],
+      "titulo": "Salud: sube desde [[3 mínimos]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy el trabajador aporta 4 %. Con la Ley 2646, la tarifa sube según cuánto gana.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4 %"
+      ],
+      "segun": "según RTVC",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Aporte a salud [[por rangos]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hasta 3 mínimos, sigue en 4 %. En 2027, eso es hasta 5.783.238 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5.783.238"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "4 %",
+          "etiqueta": "hasta 3 mínimos (sin cambio)",
+          "icono": "dinero",
+          "progreso": 0.04
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "De 3 a 4 mínimos, 4,5 %. De 4 a 10, 5,5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4,5 %",
+        "5,5 %"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "3 a 4 mínimos: 4,5 %"
+            },
+            {
+              "icono": "dinero",
+              "texto": "4 a 10 mínimos: 5,5 %"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Y arriba de 10 mínimos, entre 6 % y 6,5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,5 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "4 %",
+            "texto": "hoy",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "6,5 %",
+            "texto": "de 20 a 25 mínimos",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si tienes empleados que ganan más de 3 mínimos, su neto de enero baja.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "neto"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Avísales antes y ajusta la nómina con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "avísales"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ajusta la nómina [[de enero]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Alguien de tu equipo gana más de 3 mínimos?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, sancionada el 24 de diciembre de 2026 como Ley 2646, vuelve progresivo el aporte a salud de los trabajadores dependientes, según RTVC Noticias y El Tiempo. Según Portafolio, el cambio rige desde el 1 de enero de 2027.\n\nLas tarifas: hasta 3 salarios mínimos, 4 % (sin cambio); de 3 a 4, 4,5 %; de 4 a 10, 5,5 %; de 10 a 20, 6 %, y de 20 a 25, 6,5 %, según RTVC Noticias. Con el mínimo de 2027 en $1.927.746, el límite de 3 mínimos es $5.783.238, según Portafolio. Para los independientes, la tarifa va de 12,5 % a 14 % según el ingreso.\n\nSi tienes empleados por encima de 3 mínimos, su descuento en la nómina de enero cambia. Revisa el cálculo con tu contador.\n\nFuentes: RTVC Noticias (25 dic. 2026), El Tiempo (24 dic. 2026), Portafolio (dic. 2026).",
+  "hashtags": [
+    "#Nomina",
+    "#LeyDeRescate",
+    "#AportesSalud",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 2646 de 2026: cotización progresiva a salud: hasta 3 SMMLV 4 %; 3 a 4, 4,5 %; 4 a 10, 5,5 %; 10 a 20, 6 %; 20 a 25, 6,5 %",
+      "url": "https://www.rtvcnoticias.com/politica/gobierno/abelardo-de-la-espriella-sanciono-la-ley-de-rescate-economico"
+    },
+    {
+      "afirmacion": "Aportes a salud de empleados escalan de 4 % a 6,5 % según salarios mínimos; independientes de 12,5 % a 14 %",
+      "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-sanciono-la-reforma-tributaria-y-de-ajuste-fiscal-asi-funcionaran-los-recortes-y-cambios-que-aprobo-el-congreso-3611863"
+    },
+    {
+      "afirmacion": "Rige desde el 1 de enero de 2027; 3 SMMLV = $5.783.238; tabla de tarifas por rango",
+      "url": "https://www.portafolio.co/economia/reforma-tributaria-quienes-pagaran-mas-por-salud-en-2027-y-cuales-seran-los-nuevos-porcentajes-508589"
+    }
+  ]
+}

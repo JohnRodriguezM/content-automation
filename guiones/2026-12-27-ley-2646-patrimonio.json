@@ -1,0 +1,207 @@
+{
+  "id": "2026-12-27-ley-2646-patrimonio",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Ya es ley: la [[2646]]",
+    "dato": "Sancionada el 24 de diciembre",
+    "foto": "1.1",
+    "serie": "Ya es ley · 1/7"
+  },
+  "tema": "El presidente sancionó el 24 de diciembre de 2026 la Ley de Rescate Económico como Ley 2646 de 2026 (166 artículos), que rige desde su promulgación con fechas propias para varias medidas; entre ellas, deroga el impuesto al patrimonio desde el 1 de enero de 2027 (2026 es el último año gravable) sin afectar las obligaciones causadas antes",
+  "pregunta_principal": "¿Qué número tiene la Ley de Rescate y qué pasa con el impuesto al patrimonio?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La Ley de Rescate ya tiene número. Y borra un impuesto.",
+      "imagenes": [
+        {
+          "busqueda": "Casa-narino-1-fachada",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "número"
+      ],
+      "titulo": "Ya es ley: la [[2646]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El presidente la sancionó el 24 de diciembre como Ley 2646 de 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "24 de diciembre"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2646",
+          "etiqueta": "de 2026 · sancionada el 24 dic.",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Son 166 artículos y rige desde su promulgación, aunque varias medidas traen fecha propia.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "166 artículos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "166",
+          "etiqueta": "artículos",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[thoughtful] Y entre sus cambios, borra un impuesto.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "borra"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El impuesto al patrimonio se deroga desde el 1 de enero de 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se deroga"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2026",
+            "texto": "último año gravable",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "2027",
+            "texto": "sin impuesto al patrimonio",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ojo: lo que se causó antes de 2027 se sigue pagando con las reglas de antes.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se sigue pagando"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Lo de 2026 [[se paga igual]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si declaraste patrimonio, no lo borres del calendario todavía. Revisa con tu contador qué te queda pendiente.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "contador"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Pendientes de 2026: [[con tu contador]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿A tu negocio le tocaba ese impuesto?",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El presidente sancionó el 24 de diciembre de 2026 la Ley de Rescate Económico, que quedó como Ley 2646 de 2026, según El Tiempo y RTVC Noticias. Tiene 166 artículos y, por su último artículo, rige desde su promulgación, aunque varias medidas traen fechas propias en 2027.\n\nUno de sus cambios: el impuesto al patrimonio se deroga desde el 1 de enero de 2027, de modo que 2026 es el último año gravable, según La Opinión. Las obligaciones causadas antes de 2027 se siguen rigiendo por las reglas vigentes, según El Tiempo. Revisa con tu contador si te queda algo pendiente de 2026.\n\nFuentes: El Tiempo (24 dic. 2026), RTVC Noticias (25 dic. 2026), La Opinión (25 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#ImpuestoAlPatrimonio",
+    "#ReformaTributaria",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Sancionada el 24 de diciembre de 2026 como Ley 2646 de 2026, 166 artículos; rige a partir de su promulgación salvo reglas particulares; patrimonio derogado sin afectar obligaciones causadas antes de 2027",
+      "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-sanciono-la-reforma-tributaria-y-de-ajuste-fiscal-asi-funcionaran-los-recortes-y-cambios-que-aprobo-el-congreso-3611863"
+    },
+    {
+      "afirmacion": "Ley 2646 de 2026, 166 artículos; art. 166: rige desde su promulgación con disposiciones con fechas específicas",
+      "url": "https://www.rtvcnoticias.com/politica/gobierno/abelardo-de-la-espriella-sanciono-la-ley-de-rescate-economico"
+    },
+    {
+      "afirmacion": "Impuesto al patrimonio se deroga desde el 1 de enero de 2027; 2026 es el último año gravable; obligaciones causadas antes se rigen por las reglas vigentes",
+      "url": "https://laopinion.co/colombia/de-la-espriella-sanciono-la-ley-de-rescate-economico-con-cambios-en-renta-iva-y-consumo"
+    }
+  ]
+}

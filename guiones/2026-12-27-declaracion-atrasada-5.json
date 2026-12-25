@@ -1,0 +1,210 @@
+{
+  "id": "2026-12-27-declaracion-atrasada-5",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "¿Declaración atrasada? Sanción al [[5 %]]",
+    "dato": "Plazo: 30 de junio de 2027",
+    "foto": "1.1",
+    "serie": "Ya es ley · 3/7"
+  },
+  "tema": "Con la Ley de Rescate Económico (Ley 2646 de 2026), las declaraciones tributarias vencidas hasta el 30 de septiembre de 2026 que no se presentaron pueden presentarse hasta el 30 de junio de 2027 con la sanción por extemporaneidad reducida al 5 %, pagando el impuesto completo e intereses al 5 % anual; también aplica a correcciones que aumentan el pago y a otras obligaciones formales incumplidas",
+  "pregunta_principal": "¿Qué pasa si tengo una declaración sin presentar a la DIAN?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Una declaración que nunca presentaste? Hay una ventana hasta junio.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "hasta junio"
+      ],
+      "titulo": "Atrasada: sanción al [[5 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Aplica a declaraciones que vencieron hasta el 30 de septiembre de 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 de septiembre"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 sep.",
+          "etiqueta": "vencidas hasta esa fecha",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Si la presentas antes del 30 de junio de 2027, la sanción por extemporaneidad baja al 5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "100 %",
+            "texto": "sanción normal",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "5 %",
+            "texto": "antes del 30 jun.",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Pero el impuesto se paga completo, con intereses al 5 % anual.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "completo"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Impuesto completo"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Intereses al 5 % anual"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "También sirve si corriges una declaración y te toca pagar más.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "corriges"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Correcciones: [[también al 5 %]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y para otras obligaciones formales que dejaste pendientes, si las subsanas a tiempo.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pendientes"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Busca en el RUT qué te falta y arma la lista con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "RUT"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Haz la lista [[antes de junio]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Te queda alguna declaración sin presentar?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico (Ley 2646 de 2026, sancionada el 24 de diciembre) abre una ventana para ponerse al día con la DIAN. Según Valora Analitik, las declaraciones vencidas hasta el 30 de septiembre de 2026 pueden presentarse hasta el 30 de junio de 2027 con la sanción por extemporaneidad reducida al 5 %, pagando el impuesto completo e intereses al 5 % anual.\n\nLa misma sanción del 5 % aplica a las correcciones que aumentan el valor a pagar o reducen el saldo a favor o las pérdidas, y a otras obligaciones formales incumplidas que se subsanen antes del 30 de junio de 2027, según Valora Analitik y Actualícese. La sanción reducida no baja de la sanción mínima. Revisa tu caso con tu contador.\n\nFuentes: Valora Analitik (21 dic. 2026), Actualícese (22 dic. 2026).",
+  "hashtags": [
+    "#DIAN",
+    "#LeyDeRescate",
+    "#DeclaracionDeRenta",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Declaraciones vencidas hasta el 30 sep. 2026 pueden presentarse hasta el 30 jun. 2027 con extemporaneidad al 5 %, impuesto completo e intereses al 5 % anual; correcciones que aumentan el pago y otras obligaciones formales también al 5 %",
+      "url": "https://www.valoraanalitik.com/deudas-con-la-dian-asi-puede-aprovechar-el-alivio-que-trae-la-ley-de-rescate-economico/"
+    },
+    {
+      "afirmacion": "Declaraciones omitidas, correcciones y obligaciones formales: sanciones al 5 % con cumplimiento a más tardar el 30 jun. 2027; piso de sanción mínima",
+      "url": "https://actualicese.com/alivios-en-sanciones-e-intereses-de-la-ley-de-rescate/"
+    }
+  ]
+}

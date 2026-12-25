@@ -1,0 +1,219 @@
+{
+  "id": "2026-12-27-deuda-dian-sancion-5",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Deuda con la DIAN: sanción al [[5 %]]",
+    "dato": "Hasta el 30 de junio de 2027",
+    "foto": "1.1",
+    "serie": "Ya es ley · 2/7"
+  },
+  "tema": "La Ley de Rescate Económico (Ley 2646 de 2026) permite a quien tenga obligaciones tributarias, aduaneras o cambiarias en mora al 30 de septiembre de 2026 pagar el 100 % del impuesto, solo el 5 % de la sanción actualizada (sin bajar de la sanción mínima) e intereses al 5 % anual, hasta el 30 de junio de 2027; no se aceptan compensaciones como pago",
+  "pregunta_principal": "¿Cuánto me rebajan de una deuda vieja con la DIAN con la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Debes una sanción a la DIAN? Podrías pagar solo el 5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5 %"
+      ],
+      "titulo": "Sanción DIAN: [[5 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Aplica a deudas que estaban en mora al 30 de septiembre de 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 de septiembre"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 sep.",
+          "etiqueta": "corte de la mora (2026)",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La condición: pagas el impuesto completo, el 5 % de la sanción e intereses al 5 % anual.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "impuesto completo"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "100 % del impuesto"
+            },
+            {
+              "icono": "documentos",
+              "texto": "5 % de la sanción"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Intereses al 5 % anual"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Un ejemplo: debes 2 millones de impuesto y 1 millón de sanción.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2 millones"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Pagas los 2 millones y apenas 50.000 pesos de sanción.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "50.000"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$1 M",
+            "texto": "sanción original",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$50.000",
+            "texto": "lo que pagas",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "No baja de la sanción mínima ni se paga con saldos a favor.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sanción mínima"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sin [[compensaciones]] como pago",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] El plazo vence el 30 de junio de 2027. Revisa tu caso con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 de junio"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 jun.",
+          "etiqueta": "plazo para acogerse (2027)",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tienes alguna deuda vieja con la DIAN?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, sancionada el 24 de diciembre de 2026 como Ley 2646, trae una reducción de sanciones para obligaciones tributarias, aduaneras o cambiarias que estaban en mora al 30 de septiembre de 2026, según Valora Analitik y Actualícese.\n\nLa condición: pagar el 100 % del impuesto, el 5 % de la sanción actualizada e intereses moratorios al 5 % anual, a más tardar el 30 de junio de 2027. La sanción reducida no puede quedar por debajo de la sanción mínima y no se aceptan compensaciones ni cruces de cuentas como pago. En el ejemplo de Valora Analitik, con $2 millones de impuesto y $1 millón de sanción se pagan los $2 millones y $50.000 de sanción, más los intereses al 5 %.\n\nSegún Actualícese, estas reducciones no se acumulan entre sí y los pagos hechos antes de la ley no generan devolución. Revisa tu caso con tu contador.\n\nFuentes: Valora Analitik (21 dic. 2026), Actualícese (22 dic. 2026), El Tiempo (24 dic. 2026).",
+  "hashtags": [
+    "#DIAN",
+    "#LeyDeRescate",
+    "#SancionesDIAN",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Mora al 30 sep. 2026; pagar 100 % de la obligación, intereses al 5 % anual y 5 % de las sanciones, sin bajar de la mínima; plazo 30 jun. 2027; no se admiten compensaciones; ejemplo $2 M impuesto + $1 M sanción → $2 M + $50.000",
+      "url": "https://www.valoraanalitik.com/deudas-con-la-dian-asi-puede-aprovechar-el-alivio-que-trae-la-ley-de-rescate-economico/"
+    },
+    {
+      "afirmacion": "Corte 30 sep. 2026, plazo 30 jun. 2027, 5 % de la sanción actualizada, intereses al 5 % anual, piso de la sanción mínima, sin acumulación, pagos previos no generan devolución",
+      "url": "https://actualicese.com/alivios-en-sanciones-e-intereses-de-la-ley-de-rescate/"
+    },
+    {
+      "afirmacion": "Ley 2646 sancionada el 24 dic. 2026; contribuyentes en mora al 30 sep. 2026 pueden reducir sanciones e intereses hasta el 30 jun. 2027",
+      "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-sanciono-la-reforma-tributaria-y-de-ajuste-fiscal-asi-funcionaran-los-recortes-y-cambios-que-aprobo-el-congreso-3611863"
+    }
+  ]
+}

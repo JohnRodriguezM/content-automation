@@ -1,0 +1,204 @@
+{
+  "id": "2026-12-27-acuerdo-pago-12-meses",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Deuda DIAN en [[12 cuotas]]",
+    "dato": "Con un abono inicial del 10 %",
+    "foto": "1.1",
+    "serie": "Ya es ley · 4/7"
+  },
+  "tema": "La Ley de Rescate Económico (Ley 2646 de 2026) crea una facilidad de pago abreviada con la DIAN para obligaciones en mora al 30 de septiembre de 2026: solicitud hasta el 30 de junio de 2027, hasta 12 meses sin garantía si se cumple el inciso 2 del art. 814 del Estatuto Tributario, abono inicial de al menos el 10 % del total reducido, intereses al 5 % anual; si se incumple se pierden las reducciones",
+  "pregunta_principal": "¿Puedo pagarle a la DIAN por cuotas con la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿No te alcanza para pagarle a la DIAN de contado? Hay 12 cuotas.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12 cuotas"
+      ],
+      "titulo": "DIAN en [[12 cuotas]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es para deudas que estaban en mora al 30 de septiembre de 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 de septiembre"
+      ],
+      "segun": "según Valora Analitik",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 sep.",
+          "etiqueta": "corte de la mora (2026)",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pides el acuerdo hasta el 30 de junio de 2027 y abonas al menos el 10 % al pedirlo.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10 %",
+          "etiqueta": "abono inicial mínimo",
+          "icono": "dinero",
+          "progreso": 0.1
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El resto, en cuotas mensuales hasta por 12 meses, con intereses al 5 % anual.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12 meses"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Hasta 12 cuotas mensuales"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Intereses al 5 % anual"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Sin garantía, si cumples ciertas condiciones. Si no, la DIAN puede pedirla.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "garantía"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Ojo: si incumples una cuota, pierdes las rebajas de esa deuda.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pierdes"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Incumples: [[pierdes la rebaja]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Pide cuotas que tu caja de verdad aguante. Calcúlalo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tu caja"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Cuotas que [[tu caja aguante]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Pagarías de contado o en cuotas?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico (Ley 2646 de 2026, sancionada el 24 de diciembre) trae una facilidad de pago abreviada con la DIAN para obligaciones que estaban en mora al 30 de septiembre de 2026. Según Valora Analitik, la solicitud se puede hacer hasta el 30 de junio de 2027.\n\nEl plazo es de hasta 12 meses sin garantía si se cumple el inciso 2 del artículo 814 del Estatuto Tributario; en otros casos la DIAN puede exigirla. Hay que abonar al menos el 10 % del total, calculado después de las reducciones, a más tardar al presentar la solicitud, y el saldo se paga en cuotas mensuales con interés moratorio del 5 % anual. Si se incumple, se pierden las reducciones de las obligaciones incumplidas, según Valora Analitik y Actualícese. Revisa tu caso con tu contador.\n\nFuentes: Valora Analitik (21 dic. 2026), Actualícese (22 dic. 2026).",
+  "hashtags": [
+    "#DIAN",
+    "#LeyDeRescate",
+    "#AcuerdoDePago",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Facilidad de pago abreviada: mora al 30 sep. 2026, solicitud hasta 30 jun. 2027, hasta 12 meses sin garantía si se cumple inciso 2 art. 814 ET, abono inicial ≥10 % del total reducido, cuotas mensuales, interés 5 % anual, incumplir hace perder las reducciones",
+      "url": "https://www.valoraanalitik.com/deudas-con-la-dian-asi-puede-aprovechar-el-alivio-que-trae-la-ley-de-rescate-economico/"
+    },
+    {
+      "afirmacion": "Facilidad de pago abreviada hasta 12 meses para obligaciones en mora al 30 sep. 2026, sin garantía con condiciones del inciso 2 art. 814 ET, abono inicial de al menos el 10 % del total reducido",
+      "url": "https://actualicese.com/alivios-en-sanciones-e-intereses-de-la-ley-de-rescate/"
+    }
+  ]
+}

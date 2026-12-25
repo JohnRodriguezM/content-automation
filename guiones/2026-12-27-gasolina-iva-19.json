@@ -1,0 +1,219 @@
+{
+  "id": "2026-12-27-gasolina-iva-19",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Gasolina: IVA de 5 % a [[19 %]]",
+    "dato": "Desde el 1 de enero de 2027",
+    "foto": "1.1",
+    "serie": "Ya es ley · 6/7"
+  },
+  "tema": "Con la Ley de Rescate Económico (Ley 2646 de 2026), desde el 1 de enero de 2027 el IVA de la gasolina corriente sobre el ingreso al productor pasa de 5 % a 19 % y el diésel (ACPM) se mantiene en 5 %; el gremio Somos Uno calcula que el galón en Bogotá quedaría cerca de $18.100 en enero (unos $1.650 más) y el diésel cerca de $12.300 (unos $630 más), cálculos del gremio y no oficiales",
+  "pregunta_principal": "¿Cuánto subiría la gasolina en enero de 2027 por la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En enero, la gasolina pasa a IVA de 19 %.",
+      "imagenes": [
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "19 %"
+      ],
+      "titulo": "Gasolina: IVA al [[19 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy es 5 % sobre el ingreso al productor, no sobre el precio en la bomba.",
+      "imagenes": [
+        {
+          "busqueda": "Bomba de gasolina en Bucaramanga.jpeg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ingreso al productor"
+      ],
+      "segun": "según Portafolio",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "5 %",
+            "texto": "IVA hoy",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "19 %",
+            "texto": "desde el 1 de enero",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El diésel, el ACPM, se queda en 5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bomba de gasolina",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ACPM"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "ACPM: [[sigue en 5 %]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] El gremio Somos Uno calcula el galón en Bogotá cerca de 18.100 pesos en enero.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18.100"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$18.100",
+          "etiqueta": "galón en Bogotá (cálculo del gremio)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Unos 1.650 pesos más por galón. Es cálculo del gremio, no cifra oficial.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.650"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+$1.650",
+          "etiqueta": "por galón (estimado de Somos Uno)",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si haces domicilios en moto o carro de gasolina, revisa ese costo.",
+      "imagenes": [
+        {
+          "busqueda": "125cc motorcycle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "domicilios"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "celular",
+              "texto": "Domicilios"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Revisa el costo por envío"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Antes de subir precios, mide cuántos galones gastas al mes.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "galones"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Primero mide [[tus galones]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio anda con gasolina o con ACPM?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Desde el 1 de enero de 2027, con la Ley de Rescate Económico (Ley 2646 de 2026, sancionada el 24 de diciembre), el IVA de la gasolina sobre el ingreso al productor pasa de 5 % a 19 %, según Infobae y Portafolio. La base es el ingreso al productor, no el precio final en la estación. El diésel (ACPM) se mantiene en 5 %.\n\nSegún cálculos del gremio de estaciones Somos Uno citados por Portafolio, en enero el galón de gasolina corriente en Bogotá costaría cerca de $18.100, unos $1.650 más que sin la reforma, y el diésel cerca de $12.300, unos $630 más. Son estimaciones del gremio, no cifras oficiales: el precio final depende de la resolución mensual de precios.\n\nSi tu negocio reparte en moto o carro de gasolina, revisa cuánto gastas al mes antes de ajustar precios.\n\nFuentes: Portafolio (23 dic. 2026), Infobae (25 dic. 2026).",
+  "hashtags": [
+    "#Gasolina",
+    "#LeyDeRescate",
+    "#IVA",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "IVA de la gasolina corriente sobre el ingreso al productor pasa de 5 % a 19 % desde el 1 ene. 2027; diésel se mantiene en 5 %; Somos Uno calcula el galón en Bogotá en ~$18.100 en enero (~$1.650 más) y el diésel ~$12.300 (~$630 más), cálculos del gremio",
+      "url": "https://www.portafolio.co/economia/reforma-tributaria/por-cuenta-del-rescate-4-billones-mas-de-la-gasolina-al-presupuesto-508935"
+    },
+    {
+      "afirmacion": "1 de enero de 2027: IVA sobre el ingreso al productor de la gasolina sube del 5 % al 19 %; el ACPM se mantiene en 5 %; ley sancionada",
+      "url": "https://www.infobae.com/colombia/2026/12/25/el-calendario-de-la-ley-de-rescate-fiscal-sancionada-por-el-presidente-abelardo-de-la-espriella-asi-quedaron-las-fechas-de-los-cambios-tributarios/"
+    }
+  ]
+}

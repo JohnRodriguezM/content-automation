@@ -1,0 +1,216 @@
+{
+  "id": "2026-12-27-energia-25-pesos-kwh",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Luz: [[$25,25]] más por kWh",
+    "dato": "Desde el 1 de julio de 2027",
+    "foto": "1.1",
+    "serie": "Ya es ley · 7/7"
+  },
+  "tema": "La Ley de Rescate Económico (Ley 2646 de 2026) crea desde el 1 de julio de 2027 una contribución parafiscal al sector eléctrico de $25,25 por kWh repartida entre generadores ($10,34), transmisores ($1,71), distribuidores ($8,37) y comercializadores ($4,83), que la CREG debe reconocer en las tarifas y que se reajusta cada año con el IPC; se destina a la subcuenta del Fondes para la estabilidad del servicio (Air-e)",
+  "pregunta_principal": "¿Cuánto subiría la factura de energía de un negocio por la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Desde julio, cada kilovatio de tu local cargaría 25 pesos más.",
+      "imagenes": [
+        {
+          "busqueda": "Electricity pylon (by Pudelek) 01",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25 pesos"
+      ],
+      "titulo": "Luz: [[$25,25]] por kWh"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es una contribución nueva de la Ley 2646 al sector eléctrico: 25,25 pesos por kilovatio hora.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25,25"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$25,25",
+          "etiqueta": "por kWh desde el 1 jul. 2027",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La pagan cuatro eslabones: generadores, transmisores, distribuidores y comercializadores.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuatro eslabones"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Generadores: $10,34"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Distribuidores: $8,37"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Comercializadores: $4,83"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Pero la CREG debe reconocerla en las tarifas. O sea, llega a tu recibo.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tu recibo"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Del sector [[a tu recibo]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si consumes 1.000 kilovatios al mes, son unos 25.000 pesos más, si se traslada completa.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+$25.250",
+          "etiqueta": "al mes por cada 1.000 kWh",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y sube cada enero con la inflación.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "inflación"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Saca tu consumo de los últimos recibos y revisa neveras y hornos antes de julio.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "consumo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Mide tu consumo [[antes de julio]]",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántos kilovatios gasta tu negocio al mes?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico (Ley 2646 de 2026, sancionada el 24 de diciembre) crea una contribución parafiscal al sector eléctrico que se causa desde el 1 de julio de 2027, según La República e Infobae. Suma $25,25 por kWh: $10,34 los generadores, $1,71 los transmisores, $8,37 los distribuidores y $4,83 los comercializadores. Se reajusta cada 1 de enero con el IPC del año anterior.\n\nSegún El Colombiano y La Opinión, la CREG debe reconocerla en la remuneración de cada actividad, así que terminaría en las tarifas. Si se traslada completa, un negocio que consume 1.000 kWh al mes pagaría unos $25.250 más (cálculo propio con $25,25 por kWh). El impacto final depende de la regulación. El recaudo va a una subcuenta del Fondes para la estabilidad del servicio.\n\nFuentes: La República (21 dic. 2026), El Colombiano (dic. 2026), La Opinión (21 dic. 2026), Infobae (25 dic. 2026).",
+  "hashtags": [
+    "#Energia",
+    "#LeyDeRescate",
+    "#FacturaDeLuz",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Contribución parafiscal desde el 1 jul. 2027: generadores $10,34, transmisores $1,71, distribuidores $8,37, comercializadores $4,83 por kWh (total $25,25); reajuste cada 1 de enero con el IPC; recaudo al Fondes",
+      "url": "https://www.larepublica.co/economia/sector-electrico-asumira-sobretasa-de-25-tras-aprobacion-de-ley-de-rescate-4551248"
+    },
+    {
+      "afirmacion": "La CREG debe reconocer la contribución en la remuneración de cada actividad, por lo que llega a las tarifas; $25,25 por kWh; impacto depende de la regulación",
+      "url": "https://www.elcolombiano.com/negocios/ley-rescate-cuanto-subira-factura-energia-julio-2027-CC45219193"
+    },
+    {
+      "afirmacion": "Contribución por kWh desde el 1 de julio de 2027, ajustada con la inflación, la CREG la reconoce y llegará a las tarifas",
+      "url": "https://laopinion.co/economia/punto-punto-los-impuestos-de-la-ley-de-rescate-que-golpean-el-bolsillo-de-hogares-y-las"
+    },
+    {
+      "afirmacion": "1 de julio de 2027: contribución de $25,25 por kWh en la cadena eléctrica (ley sancionada)",
+      "url": "https://www.infobae.com/colombia/2026/12/25/el-calendario-de-la-ley-de-rescate-fiscal-sancionada-por-el-presidente-abelardo-de-la-espriella-asi-quedaron-las-fechas-de-los-cambios-tributarios/"
+    }
+  ]
+}
