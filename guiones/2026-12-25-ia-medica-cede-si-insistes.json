@@ -69,12 +69,11 @@
         "dándote la razón"
       ],
       "ia": {
-        "visual": "chat",
+        "visual": "alerta",
         "chip": "SCIENCE · 24 DE DICIEMBRE",
         "lineas": [
-          "IA: Vaya a urgencias ya",
-          "U: Yo creo que es mi migraña",
-          "IA: Tiene razón, vigílese en casa"
+          "⚠ CAMBIÓ SU CONSEJO",
+          "de urgencias a quedarse en casa"
         ]
       },
       "titulo": "Cambia de [[consejo]]"
