@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-25-d1-contra-oxxo-parte-3",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Cuántas tiendas prometió [[Oxxo]]?",
+    "dato": "Y sigue perdiendo plata",
+    "foto": "1.1",
+    "serie": "Parte 3"
+  },
+  "tema": "Parte 3 de D1 contra Oxxo: en agosto de 2023, al abrir su tienda 300 (Parque de los Hippies, Chapinero), Oxxo Colombia anunció un plan para llegar a 3.000 tiendas en 2028 (Portafolio, 23 ago. 2023; Cambio, jun. 2024: 3.000 'en el mediano plazo'). En noviembre de 2026 abrió la 700, abre una cada tres días y en 2027 quiere una cada dos, para cerrar 2027 cerca de 900 (Portafolio, 24 nov. 2026; Valora Analitik, 29 nov. 2026). En 2025 perdió $157.606 millones (Portafolio, 23 jul. 2026). Para llegar a 3.000 en 2028 tendría que abrir más de tres tiendas por día (cálculo propio)",
+  "pregunta_principal": "¿Cuántas tiendas prometió Oxxo en Colombia?",
+  "respuesta": [
+    "3.000 tiendas"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Oxxo pierde plata. Pero en 2023 prometió algo enorme en Colombia. ¿Qué?",
+      "titulo": "¿Qué [[prometió]]?",
+      "destacar": [
+        "prometió"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Oxxo Suba Bogotá.png"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Oxxo en Avenida Revolución y calle Fernando Villalpando"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ese año abrió su tienda 300, en Chapinero, Bogotá.",
+      "fecha": "2023",
+      "segun": "según Portafolio",
+      "destacar": [
+        "300"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "300",
+          "etiqueta": "tiendas en agosto de 2023",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Parque Sucre de los Hippies.JPG"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy va en 700. Y en 2025 perdió 157.606 millones.",
+      "fecha": "2025",
+      "destacar": [
+        "700",
+        "157.606 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "300",
+            "texto": "tiendas (2023)",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "700",
+            "texto": "tiendas (2026)",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "colombian pesos #5288142"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Abre una tienda cada tres días. Y en 2027 quiere abrir una cada dos.",
+      "fecha": "2027",
+      "segun": "según Valora Analitik",
+      "destacar": [
+        "cada tres días",
+        "cada dos"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una cada [[dos]] días",
+          "icono": "reloj"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "open sign storefront #8032702"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Aun así, no le alcanza para lo que prometió.",
+      "destacar": [
+        "no le alcanza"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "~900",
+          "etiqueta": "tiendas que espera a fines de 2027",
+          "icono": "grafica_baja"
+        }
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Prometió 3.000 tiendas para 2028.",
+      "fecha": "2028",
+      "segun": "según Portafolio",
+      "destacar": [
+        "3.000 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "3.000",
+          "etiqueta": "tiendas prometidas para 2028",
+          "icono": "documentos"
+        }
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Para cumplir, tendría que abrir más de tres tiendas por día.",
+      "destacar": [
+        "tres tiendas por día"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Más de [[3]] por día",
+          "icono": "reloj"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "yearly calendar planner #1255953"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio las partes 1 y 2.",
+      "destacar": [],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Oxxo Suba Bogotá.png"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Cuántas tiendas prometió Oxxo en Colombia? En agosto de 2023, al abrir su tienda 300 en el Parque de los Hippies (Chapinero, Bogotá), la cadena de FEMSA anunció un programa de expansión que la debía llevar a 3.000 tiendas en el país para 2028 (Portafolio, 23 ago. 2023). En junio de 2024, con la tienda 500, repitió la meta de 3.000 'en el mediano plazo' (Cambio).\n\nEl 26 de noviembre de 2026 abrió la tienda 700. Hoy abre una cada tres días, en 2027 quiere abrir una cada dos (Valora Analitik, 29 nov. 2026) y espera cerrar 2027 cerca de 900 tiendas (Portafolio, 24 nov. 2026). Mientras tanto, en 2025 perdió $157.606 millones (Portafolio, 23 jul. 2026, con datos de Supersociedades).\n\nPara pasar de 700 a 3.000 tiendas al cierre de 2028 tendría que abrir unas 2.300 en dos años: más de tres por día (cálculo propio).\n\nFuentes: Portafolio (23 ago. 2023, 23 jul. 2026 y 24 nov. 2026), Cambio (15 jun. 2024), Valora Analitik (29 nov. 2026).",
+  "hashtags": [
+    "#Oxxo",
+    "#D1",
+    "#TiendasDeBarrio",
+    "#Negocios",
+    "#Retail"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Oxxo abrió su tienda 300 en el Parque Los Hippies (Chapinero, Bogotá) y prepara un programa de expansión que le debe llevar a 3.000 tiendas en el país para 2028 (23 ago. 2023)",
+      "url": "https://www.portafolio.co/negocios/empresas/oxxo-busca-crecer-10-veces-y-sumar-3-000-tiendas-en-2028-587797"
+    },
+    {
+      "afirmacion": "Oxxo abre su tienda 500 en Colombia y planea alcanzar los 3.000 establecimientos en el mediano plazo; llegó en 2009 (15 jun. 2024)",
+      "url": "https://cambiocolombia.com/empresas/articulo/2024/6/oxxo-abre-su-tienda-numero-500-en-colombia-y-espera-alcanzar-las-3000-en-el-pais-en-los"
+    },
+    {
+      "afirmacion": "Tienda 700 el 26 de noviembre de 2026; cerca de 120 aperturas en 2026, una cada tres días; meta de acercarse a 900 tiendas al cierre de 2027",
+      "url": "https://www.portafolio.co/negocios/comercio/colombia-protagonista-en-la-operacion-internacional-de-oxxo-que-proyecta-crecer-20-este-ano-en-el-pais-507009"
+    },
+    {
+      "afirmacion": "Oxxo abre una tienda cada tres días; la meta para 2027 es una apertura cada dos días (Andrés Morales, director general)",
+      "url": "https://www.valoraanalitik.com/?p=625668"
+    },
+    {
+      "afirmacion": "Cadena Comercial Oxxo Colombia (Femsa): pérdida neta de $157.606 millones en 2025",
+      "url": "https://www.portafolio.co/negocios/empresas/estas-son-las-empresas-que-tuvieron-las-mayores-perdidas-en-colombia-en-498802"
+    },
+    {
+      "afirmacion": "Oxxo Colombia: pérdida neta de $157,6 mil millones en 2025 (datos de Supersociedades)",
+      "url": "https://capitalia.ai/empresas/cadena-comercial-oxxo-colombia-s-a-s-900236520"
+    }
+  ],
+  "copy": {
+    "gancho": "Oxxo perdió 157.606 millones en Colombia en 2025 🏪 Y aun así abre una tienda cada tres días.",
+    "cuerpo": "En 2023 puso una meta de tiendas para 2028. Con el ritmo de hoy, la cuenta no le da.",
+    "envio": "a quien dice que en su barrio abren un Oxxo cada semana",
+    "busqueda": "¿Cuántas tiendas quiere tener Oxxo en Colombia?"
+  },
+  "fijado": "¿En tu barrio ya hay Oxxo? 1️⃣ Sí, y voy seguido 2️⃣ Sí, pero no entro 3️⃣ Todavía no. Escribe tu número 👇"
+}
