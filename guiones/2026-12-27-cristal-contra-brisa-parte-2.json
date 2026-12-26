@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-27-cristal-contra-brisa-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Cuál es la [[otra agua]] de Coca-Cola?",
+    "dato": "No es Brisa",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de Cristal contra Brisa: la otra agua de Coca-Cola en Colombia es Manantial. Sale de manantiales de la vereda Santa Elena, en La Calera (Cambio, oct. 2025); el permiso para sacarla es de 1984 y en 2024 la embotelladora sacaba 279.000 litros al día (El Espectador, 28 ago. 2024). En 2016 Manantial tenía ~22,4 % del agua en botella; con Brisa, FEMSA sumaba 47,5 % contra 43,1 % de Postobón (La República, 16 jun. 2016). En abril de 2026 la CAR le recortó 42 % el caudal, de 3,23 a 1,9 litros por segundo (Portafolio y Cambio, 15 abr. 2026)",
+  "pregunta_principal": "¿Cuál es la otra agua de Coca-Cola?",
+  "respuesta": [
+    "Manantial"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Brisa es de Coca-Cola. Pero tiene otra agua que seguro tomas. ¿Cuál?",
+      "titulo": "Otra agua de [[Coca-Cola]]",
+      "destacar": [
+        "Brisa",
+        "otra agua"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Coca Cola FEMSA Colombia.png"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "water, bottle, glass, pouring, drink #2105211"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sale de unos pozos en La Calera.",
+      "destacar": [
+        "La Calera"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "La Calera, Cundinamarca, Colombia 04.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "La Calera from above.JPG"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "A un paso de [[Bogotá]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según El Espectador, el permiso para sacarla es de 1984.",
+      "segun": "según El Espectador",
+      "fecha": "1984",
+      "destacar": [
+        "1984"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "La Calera, Cundinamarca, Colombia 01.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1984",
+          "etiqueta": "año del permiso",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2024 sacaba 279.000 litros al día.",
+      "fecha": "2024",
+      "destacar": [
+        "279.000 litros"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "stream, brook, field, meadow, mountain #5627504"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "279.000",
+          "etiqueta": "litros al día (2024)",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Según La República, en 2016 tenía el 22 % del mercado.",
+      "segun": "según La República",
+      "destacar": [
+        "22 %"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "22 %",
+          "etiqueta": "del agua en botella (2016)",
+          "progreso": 0.22,
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Manantial. Con Brisa, Coca-Cola sumaba el 47 %, más que Postobón.",
+      "destacar": [
+        "Manantial",
+        "47 %"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "water, bottles, mineral water, scene, glass #4850175"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Agua en botella · 2016",
+          "items": [
+            {
+              "texto": "FEMSA",
+              "valor": 47.5,
+              "etiqueta": "47,5 %"
+            },
+            {
+              "texto": "Postobón",
+              "valor": 43.1,
+              "etiqueta": "43,1 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[sighs] Pero en abril, la CAR le recortó el agua un 42 %.",
+      "segun": "según Portafolio",
+      "fecha": "2026",
+      "destacar": [
+        "42 %"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "La Calera, Cundinamarca, Colombia 05.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "3,23 L/s",
+            "texto": "antes",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "1,9 L/s",
+            "texto": "desde abril 2026",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "destacar": [
+        "parte 1"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "water-drop, droplet, water, splash, ripple #4645249"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Cuál es la otra agua de Coca-Cola en Colombia? Además de Brisa, es Manantial. La embotella Indega, de Coca-Cola, con agua de manantiales de la vereda Santa Elena, en La Calera (Cambio, 2 oct. 2025).\n\nEl permiso para sacar esa agua se dio en 1984 y debe renovarse cada 10 años; en 2024 la embotelladora sacaba 279.000 litros al día (El Espectador, 28 ago. 2024).\n\nEn 2016, Manantial tenía cerca del 22,4 % del agua en botella y Brisa el 25 %: FEMSA, el embotellador de Coca-Cola, sumaba 47,5 %, contra 43,1 % de Postobón, aunque Cristal era la marca número uno con 29,2 % (La República, 16 jun. 2016).\n\nEl 15 de abril de 2026 la CAR negó el permiso en 3 de los 7 manantiales y bajó el caudal de 3,23 a 1,9 litros por segundo, un 42 % menos, con concesión de 5 años en vez de 10 (Portafolio y Cambio, 15 abr. 2026).\n\nFuentes: Cambio (2 oct. 2025 y 15 abr. 2026), El Espectador (28 ago. 2024), La República (16 jun. 2016), Portafolio (15 abr. 2026).",
+  "hashtags": [
+    "#AguaBrisa",
+    "#AguaCristal",
+    "#CocaCola",
+    "#AguaEnBotella",
+    "#LaCalera"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Indega S. A., embotelladora del agua Manantial y propiedad de Coca-Cola, capta agua de siete manantiales en la vereda Santa Elena de La Calera",
+      "url": "https://cambiocolombia.com/medio-ambiente/articulo/2025/10/como-es-vivir-en-las-veredas-vecinas-a-la-planta-de-manantial/"
+    },
+    {
+      "afirmacion": "La embotelladora Manantial, que pertenece a Coca-Cola, extrae diariamente 279.000 litros de agua; el permiso se otorgó en 1984 y se renueva cada 10 años (28 ago. 2024)",
+      "url": "https://www.elespectador.com/bogota/concesion-con-la-que-coca-cola-extrae-agua-de-la-calera-funciona-hace-30-anos-por-que-bogota-noticias-hoy/"
+    },
+    {
+      "afirmacion": "2016: Cristal (Postobón) 29,2 %; Brisa 25 % y Manantial ~22,4 %; FEMSA 47,5 % y Postobón 43,1 % del agua en botella",
+      "url": "https://www.larepublica.co/empresas/cristal-brisa-y-manantial-las-marcas-que-dominan-el-mercado-del-agua-en-botella-2390206"
+    },
+    {
+      "afirmacion": "15 abr. 2026: la CAR negó 3 de los 7 manantiales a Indega, embotelladora de Coca-Cola en La Calera, y bajó el caudal de 3,2 a 1,9 litros por segundo (42 % menos), Resolución 347 de 2026",
+      "url": "https://www.portafolio.co/negocios/empresas/car-cundinamarca-nego-prorroga-a-embotelladora-de-coca-cola-para-uso-de-agua-de-tres-manantiales-en-la-calera-492026"
+    },
+    {
+      "afirmacion": "La CAR redujo el caudal de 3,23 a 1,9 litros por segundo y la concesión de 10 a 5 años a Indega, principal operadora de Coca-Cola FEMSA en Colombia (15 abr. 2026)",
+      "url": "https://cambiocolombia.com/pais/articulo/2026/4/car-reduce-captacion-de-agua-a-coca-cola-en-manantiales-de-la-calera-y-otorga-concesion-por-cinco-anos"
+    },
+    {
+      "afirmacion": "Coca-Cola FEMSA adquirió Panamco en 2003 y en 2009 compró, junto con The Coca-Cola Company, el negocio de agua Brisa en Colombia",
+      "url": "https://coca-colafemsa.com/en/about-us/history.html"
+    }
+  ],
+  "copy": {
+    "gancho": "Brisa no es la única agua de Coca-Cola en Colombia 💧 La otra sale de un pueblo al lado de Bogotá.",
+    "cuerpo": "Tiene permiso para sacar agua desde 1984 y en 2016 tenía el 22 % del mercado. Este año la CAR le cerró la llave a medias.",
+    "envio": "a quien vio la parte 1 de Cristal contra Brisa",
+    "busqueda": "¿Qué marcas de agua son de Coca-Cola en Colombia?"
+  },
+  "fijado": "¿En tu nevera hay agua con gas o sin gas? No se vale decir las dos 👇"
+}
