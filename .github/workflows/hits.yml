@@ -1,19 +1,23 @@
-name: Lo que está pegando ahora (Instagram)
+name: Radar de hits (lo que está pegando ahora)
 
-# Reels de las últimas horas que van mucho más rápido de lo normal para la cuenta que los publicó (pipeline/hits.mjs).
-# Lee la lista de cuentas de Drive (nicho/cuentas.txt) y deja el resultado en Drive (nicho/hits-ig.json).
-# El log solo dice conteos: el repo es público.
+# Reels de otras cuentas que van mucho más rápido de lo normal, y qué tan cerca están de lo que a este canal le funciona
+# (pipeline/hits.mjs). Lee la lista de cuentas de Drive (nicho/cuentas-hits.txt) y deja el resultado en Drive (nicho/hits.json).
+# El log solo dice conteos: el repo es público. Lo lanza la tarea programada "Radar de hits"; no necesita el Mac de John.
 on:
   workflow_dispatch:
     inputs:
       horas:
         description: "Edad máxima del reel, en horas"
         required: false
-        default: "72"
+        default: "96"
       modo:
         description: "vacío = buscar hits | probar = revisar cuentas candidatas (Drive nicho/candidatos-hits.txt)"
         required: false
         default: ""
+
+concurrency:
+  group: hits
+  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -21,11 +25,9 @@ permissions:
 jobs:
   hits:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     env:
       META_TOKEN: ${{ secrets.META_TOKEN }}
-      HORAS: ${{ inputs.horas || '72' }}
-      MODO: ${{ inputs.modo }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
@@ -36,5 +38,16 @@ jobs:
         with: { node-version: 20 }
       - name: Instalar rclone
         run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Nuestros números (60 días), para la probabilidad por marca
+        if: inputs.modo != 'probar'
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY_JOHN }}
+          MODO: semana
+          DIAS: "60"
+        run: node pipeline/metricas.mjs > /tmp/metricas.log || echo "sin métricas propias; sigo con el promedio"
       - name: Buscar
+        env:
+          MODO: ${{ inputs.modo }}
+          HORAS: ${{ inputs.horas || '96' }}
+          METRICAS: /tmp/metricas.log
         run: node pipeline/hits.mjs
