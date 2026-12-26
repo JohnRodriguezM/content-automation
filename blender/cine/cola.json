@@ -1,1 +1,154 @@
-{}
+{
+ "calor-termometro": {
+  "toma": "termometro",
+  "dur": 5.56,
+  "p": {
+   "desde": 31,
+   "hasta": 42.2,
+   "t0": 0.1,
+   "tarda": 3
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ },
+ "calor-limbo": {
+  "toma": "pacifico",
+  "dur": 3.54,
+  "p": {
+   "vista": "limbo",
+   "baja": 1.7
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ },
+ "calor-53": {
+  "toma": "tablero",
+  "dur": 4.54,
+  "p": {
+   "lineas": [
+    "19",
+    "DÍAS"
+   ],
+   "lineas2": [
+    "53",
+    "RÉCORDS"
+   ],
+   "t2": 2,
+   "paso": 0.055,
+   "color": "amarillo"
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ },
+ "calor-marca": {
+  "toma": "termometro",
+  "dur": 2.87,
+  "p": {
+   "desde": 38.5,
+   "hasta": 42.2,
+   "t0": 0,
+   "tarda": 1.2,
+   "cerca": 0
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ },
+ "calor-boya": {
+  "toma": "oceano",
+  "dur": 4.31,
+  "p": {
+   "objeto": "boya",
+   "prende": 1.2
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ },
+ "calor-pacifico": {
+  "toma": "pacifico",
+  "dur": 10.3,
+  "p": {
+   "afloja": 4.91,
+   "vuelve": 5.71,
+   "llega": 7.44
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ },
+ "calor-maqueta": {
+  "toma": "maqueta",
+  "dur": 10.33,
+  "p": {
+   "nubes": 2.38,
+   "abre": 4.73,
+   "aire": 3.73
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ },
+ "calor-suelo": {
+  "toma": "suelo",
+  "dur": 3.91,
+  "p": {
+   "sombra": 0.57
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ },
+ "calor-grieta": {
+  "toma": "suelo",
+  "dur": 3.25,
+  "p": {
+   "plano": "grieta",
+   "sombra": -9
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ },
+ "calor-bote": {
+  "toma": "oceano",
+  "dur": 6.08,
+  "p": {
+   "objeto": "bote"
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ },
+ "calor-enero": {
+  "toma": "tablero",
+  "dur": 3.12,
+  "p": {
+   "lineas": [
+    "DICIEMBRE"
+   ],
+   "lineas2": [
+    "ENERO"
+   ],
+   "t2": 1.71,
+   "paso": 0.055
+  },
+  "para": "2026-12-26T21:45",
+  "guiones": [
+   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
+  ]
+ }
+}
