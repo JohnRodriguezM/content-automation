@@ -31,7 +31,7 @@ const deDrive = (ruta) => execFileSync("rclone", ["cat", `drive:${ruta}`], { enc
 const aDrive = (nombre, datos) => { writeFileSync(`/tmp/${nombre}`, JSON.stringify(datos, null, 1)); execFileSync("rclone", ["copyto", `/tmp/${nombre}`, `drive:nicho/${nombre}`]); };
 // El cupo por hora de la API (#4) es uno solo para toda la app: el publicador de Instagram y la tarea de comentarios usan el mismo. Meta dice en
 // cada respuesta cuánto va gastado (x-app-usage, en %): al llegar a TOPE se para y el radar trabaja con lo que alcanzó a leer.
-const TOPE = Number(process.env.TOPE || 60); let uso = 0;
+const TOPE = Number(process.env.TOPE || 55); let uso = 0;
 async function cuenta(c, campos) {
   if (uso >= TOPE) return { error: { message: `cupo: paré en ${uso} %` } };
   const url = new URL(G);
