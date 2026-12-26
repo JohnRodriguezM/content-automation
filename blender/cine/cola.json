@@ -126,7 +126,11 @@
   "toma": "oceano",
   "dur": 6.08,
   "p": {
-   "objeto": "bote"
+   "objeto": "bote",
+   "estrella": [
+    3.2,
+    20.2
+   ]
   },
   "para": "2026-12-26T21:45",
   "guiones": [
@@ -143,7 +147,7 @@
    "lineas2": [
     "ENERO"
    ],
-   "t2": 1.71,
+   "t2": 1.36,
    "paso": 0.055
   },
   "para": "2026-12-26T21:45",
