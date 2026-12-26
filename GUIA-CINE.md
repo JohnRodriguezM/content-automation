@@ -112,6 +112,15 @@ Lo que hubo que corregir en los primeros seis (para no repetirlo):
 | chip | el procesador (con nombre grabado o destapado) | texto, die, color |
 | neuronal | por dentro del modelo; aprende | camara, color, aprende |
 | entrena, ensamble, agentes, caja, versus | entrenar, una IA que hace otra, miles de agentes, encerrarla, dos modelos | ver cada archivo |
+| termometro | cuánto calor hizo: la columna sube hasta la temperatura exacta | desde, hasta, t0, tarda, cerca |
+| pacifico | el Pacífico desde el espacio: el agua caliente cruza; o el Sol detrás de la Tierra (`vista: "limbo"`) | afloja, vuelve, llega, baja |
+| maqueta | cómo se mueve el aire: sube del mar caliente y baja seco sobre las montañas; las nubes se deshacen | nubes, aire, abre |
+| oceano | el mar: una boya que lo mide (atardecer) o el bote de un pescador (noche, con una estrella) | objeto, prende, estrella |
+| suelo | la sequía: barro cuarteado y un bote varado; la sombra se va y pega el sol | sombra, plano |
+
+**Un tema que no es de IA** (solo si John lo pide, como el calor del 26-dic): `"experimento": "tema"` en el guion y en el historial, para que el texto y
+los hashtags no hablen de IA; categoría `marcas-colombia` y tipo `noticia`. Ejemplo: `guiones/2026-12-26-por-que-hace-tanto-calor.json`. Los sonidos de
+lugar (`cine-chicharras`, `cine-mar`, `cine-bote`, `cine-viento`) van con `v` de 0,18 a 0,5 y se apagan solos cuando se acaba su toma.
 
 ## Cómo se escribe
 
