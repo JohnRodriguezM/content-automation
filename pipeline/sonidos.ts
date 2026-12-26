@@ -64,6 +64,12 @@ const EFECTOS: { archivo: string; texto: string; segundos: number }[] = [
   { archivo: "cine-mezcla.mp3", texto: "Fine powder poured into a glass beaker of water while a magnetic stirrer swirls, quiet laboratory", segundos: 3.0 },
   { archivo: "cine-gotas.mp3", texto: "Slow drops of juice falling into liquid in a glass beaker, close mic, quiet laboratory", segundos: 2.5 },
   { archivo: "cine-costura.mp3", texto: "Sewing machine stitching fabric at medium steady speed, close mic, workshop", segundos: 4.0 },
+  // Clima (26-dic): calor, mar y viento
+  { archivo: "cine-chicharras.mp3", texto: "Loud cicadas buzzing in scorching midday heat in the dry tropical countryside, steady, no birds, no music", segundos: 6.0 },
+  { archivo: "cine-mar.mp3", texto: "Open ocean swell rolling and splashing against a steel buoy, light wind, no seagulls, no music", segundos: 5.0 },
+  { archivo: "cine-bote.mp3", texto: "Small wooden rowboat creaking gently on a calm sea at night, water lapping against the hull, close and quiet", segundos: 7.0 },
+  { archivo: "cine-viento.mp3", texto: "Dry hot wind blowing over cracked earth, low soft gusts with fine dust, no music", segundos: 6.0 },
+  { archivo: "cine-nubes.mp3", texto: "Soft airy vapor dissolving into nothing, gentle rising hiss fading to silence", segundos: 2.5 },
 ];
 
 const MUSICAS = [{
