@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-26-cruz-verde-femsa-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Con quién llegó [[Cruz Verde]] a Colombia?",
+    "dato": "Hoy ya no le entrega",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de Cruz Verde: entró a Colombia de la mano de Sanitas. En 2012 Socofar, su matriz chilena, tomó el control de Farmasanitas, cadena que la Organización Sanitas Internacional fundó en 1990 (134 puntos en 24 departamentos, US$300 millones al año; Portafolio y Diario Financiero, ene. 2012). Sanitas hoy se llama Keralty, dueña de la EPS Sanitas (La República 2018; Bloomberg Línea 2024). En 2023 Cruz Verde le reclamó a la EPS unos $400.000 millones (Portafolio y Valora Analitik, 12 abr. 2026), no renovó el contrato y desde el 1 de noviembre de 2026 Colsubsidio entrega los medicamentos que daba Cruz Verde (La República, 30 oct. 2026)",
+  "pregunta_principal": "¿Con quién llegó Cruz Verde a Colombia?",
+  "respuesta": [
+    "Sanitas"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Cruz Verde es del dueño de Oxxo. Pero entró a Colombia gracias a otra marca. ¿Cuál?",
+      "titulo": "¿Gracias a [[quién]]?",
+      "destacar": [
+        "Oxxo"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Cruz Verde Apoquindo, Las Condes, Santiago 20250602.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Cruz Verde Juan XXIII, Vitacura, Santiago 20231104.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2012, su matriz chilena compró el control de una cadena colombiana.",
+      "fecha": "2012",
+      "segun": "según Portafolio",
+      "destacar": [
+        "2012"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una cadena [[colombiana]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Santiago de Chile, Desde Cerro San Cristóbal (cropped).jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "134 droguerías en 24 departamentos.",
+      "destacar": [
+        "134 droguerías"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "134",
+          "etiqueta": "droguerías en 24 departamentos",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pharmacy, medicine, drugstore, medication, shelf #535057"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Vendía 300 millones de dólares al año.",
+      "destacar": [
+        "300 millones de dólares"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$300M",
+          "etiqueta": "en ventas al año (2012)",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] La había fundado en 1990 una empresa de salud.",
+      "fecha": "1990",
+      "destacar": [
+        "1990"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una empresa de [[salud]]",
+          "icono": "pregunta"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "stethoscope, medical, healthcare, clinic, doctor #563427"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Era de Sanitas, el grupo de la EPS Sanitas.",
+      "destacar": [
+        "Sanitas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El grupo de la [[EPS]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Eps Sanitas de Bogotá N agst 2018 - 1.jpeg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Edificio IPS Sanitas Btá.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[sighs] En 2023 le reclamó unos 400.000 millones. Desde noviembre, no le entrega remedios.",
+      "fecha": "2023",
+      "segun": "según Portafolio",
+      "destacar": [
+        "400.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "400.000",
+          "etiqueta": "millones que le reclamó (2023)",
+          "icono": "documentos"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "final, notice, warning, debt, pay #4896425"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien reclamaba en Cruz Verde los remedios de Sanitas.",
+      "destacar": [],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Farmacia Cruz Verde Coventry, Ñuñoa.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Con quién llegó Cruz Verde a Colombia? Con Sanitas. En enero de 2012, Socofar, la matriz chilena de Cruz Verde, anunció su llegada al país asociada a Farmasanitas, la cadena de droguerías que la Organización Sanitas Internacional fundó en 1990: 134 puntos en 24 departamentos y ventas de unos US$300 millones al año (Portafolio, 26 ene. 2012; Diario Financiero, 27 ene. 2012). En 2018 la Organización Sanitas cambió su nombre a Keralty (La República), el grupo dueño de la EPS Sanitas (Bloomberg Línea, abr. 2024). Hoy Cruz Verde es de FEMSA, la dueña de Oxxo.\n\nLa relación se rompió. En 2023, Cruz Verde dijo que la EPS Sanitas le debía cerca de $400.000 millones; en abril de 2026 anunció que no renovaría el contrato de entrega de medicamentos (Portafolio y Valora Analitik, 12 abr. 2026). Desde el 1 de noviembre de 2026, Colsubsidio entrega los medicamentos que antes daba Cruz Verde a los afiliados de Sanitas (La República, 30 oct. 2026).\n\nFuentes: Portafolio (26 ene. 2012 y 12 abr. 2026), Diario Financiero (27 ene. 2012), La República (12 abr. 2018 y 30 oct. 2026), Bloomberg Línea (3 abr. 2024), Valora Analitik (12 abr. 2026).",
+  "hashtags": [
+    "#CruzVerde",
+    "#EPSSanitas",
+    "#Droguerias",
+    "#Medicamentos",
+    "#Negocios"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "En enero de 2012, la Organización Sanitas Internacional y el grupo chileno Socofar (operador de Cruz Verde en Chile) anunciaron su sociedad en Farmasanitas: 134 puntos de venta en 24 departamentos y ventas de 300 millones de dólares al año",
+      "url": "https://www.portafolio.co/negocios/empresas/chilena-socofar-llega-colombia-asociada-farmasanitas-91806"
+    },
+    {
+      "afirmacion": "Socofar, matriz de Cruz Verde, adquiere el control de Farmasanitas, fundada en 1990 por la Organización Sanitas Internacional; 134 locales en 24 departamentos; US$300 millones al año (27 ene. 2012)",
+      "url": "https://www.df.cl/empresas/matriz-de-cruz-verde-compra-la-cadena-colombiana-farmasanitas"
+    },
+    {
+      "afirmacion": "La Organización Sanitas cambió de nombre a Keralty (12 abr. 2018)",
+      "url": "https://www.larepublica.co/empresas/keralty-inaugurara-24-centros-medicos-para-2020-2712669"
+    },
+    {
+      "afirmacion": "EPS Sanitas pertenece al Grupo Keralty (3 abr. 2024)",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/quienes-son-los-duenos-de-la-eps-sanitas/"
+    },
+    {
+      "afirmacion": "En 2023 Cruz Verde advirtió que dejaría de suministrar medicamentos por deudas de Sanitas estimadas en cerca de $400.000 millones; no renovará el contrato de dispensación con EPS Sanitas (12 abr. 2026)",
+      "url": "https://www.portafolio.co/negocios/empresas/cruz-verde-dejara-de-dispensar-medicamentos-a-afiliados-de-sanitas-desde-octubre-de-2026-en-todo-el-pais-491834"
+    },
+    {
+      "afirmacion": "Cruz Verde dejará de entregar medicamentos a afiliados de EPS Sanitas por deudas millonarias y falta de acuerdos; deuda de cerca de $400.000 millones en 2023 (12 abr. 2026)",
+      "url": "https://www.valoraanalitik.com/?p=570916"
+    },
+    {
+      "afirmacion": "A partir del 1 de noviembre de 2026, Servicio Farmacéutico Colsubsidio entrega los medicamentos que antes suministraba Cruz Verde a afiliados de EPS Sanitas (30 oct. 2026)",
+      "url": "https://www.larepublica.co/empresas/eps-sanitas-detalla-sedes-para-entrega-de-medicinas-tras-cambio-de-cruz-verde-4515404"
+    },
+    {
+      "afirmacion": "Cruz Verde es de FEMSA, la dueña de OXXO",
+      "url": "https://www.pulzo.com/economia/droguerias-cruz-verde-colombia-quien-es-duena-esa-empresa-PP2915906"
+    }
+  ],
+  "copy": {
+    "gancho": "Cruz Verde no llegó sola a Colombia 💊 Y hoy ya no le entrega los remedios a quien la trajo.",
+    "cuerpo": "En 2012 se quedó con 134 droguerías de una empresa que conoces. Catorce años después, la relación terminó por plata.",
+    "busqueda": "¿Cómo llegó Cruz Verde a Colombia?",
+    "pregunta": "¿Dónde reclamas tus remedios: en la droguería de la EPS o en la del barrio?",
+    "envio": "a quien hizo fila dos horas en Cruz Verde por una fórmula"
+  },
+  "fijado": "¿Te tocó cambiar de droguería para reclamar tus remedios este año? 1️⃣ Sí 2️⃣ No 3️⃣ Todavía no me llegan. Escribe tu número 👇"
+}
