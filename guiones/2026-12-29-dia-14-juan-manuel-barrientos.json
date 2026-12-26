@@ -1,0 +1,243 @@
+{
+  "id": "2026-12-29-dia-14-juan-manuel-barrientos",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién tiene la primera [[estrella Michelin]] colombiana?",
+    "dato": "Empezó con un carro de perros",
+    "foto": "1.2",
+    "serie": "Día 14"
+  },
+  "dia": {
+    "n": 14,
+    "marca": "Juan Manuel Barrientos",
+    "tipo": "persona"
+  },
+  "tema": "Día 14 (persona) de la serie 'hasta que una marca colombiana me dé una entrevista': Juan Manuel Barrientos, chef de Medellín y dueño de Elcielo. Decidió ser cocinero a los 19; su primer local no tenía cocina de verdad y adaptó un carro de perros; lo primero que vendió fue sopa de tomate; abrió en Bogotá y Miami; en 2021 Elcielo Washington fue el primer restaurante colombiano con estrella Michelin y en 2022 llegó otra en Miami",
+  "pregunta_principal": "¿Conoces a Juan Manuel Barrientos? Etiquétalo: quiero entrevistarlo.",
+  "respuesta": [
+    "Juan Manuel Barrientos"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Empezó con un carro de perros. Hoy tiene la primera estrella Michelin colombiana. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "carrito de perros calientes #868070"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "plato de alta cocina #4282018"
+        }
+      ],
+      "destacar": [
+        "carro de perros",
+        "Michelin"
+      ],
+      "titulo": "De un carro de perros a [[Michelin]]",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "🌭",
+            "texto": "carro de perros",
+            "icono": "pregunta"
+          },
+          "despues": {
+            "valor": "★",
+            "texto": "estrella Michelin",
+            "icono": "bombilla"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Decidió ser cocinero a los 19 años, en Medellín.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Medellín - Panorámica 04.jpg"
+        }
+      ],
+      "destacar": [
+        "19 años",
+        "Medellín"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "19",
+          "etiqueta": "años: decide ser cocinero",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su primer local era pequeño y sin cocina de verdad.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "olla en el fogón #480951"
+        }
+      ],
+      "destacar": [
+        "sin cocina"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sin [[cocina]] de verdad",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Lo primero que vendió fue una sopa de tomate.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "sopa de tomate #1429793"
+        }
+      ],
+      "destacar": [
+        "sopa de tomate"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Después abrió en Bogotá y en Miami.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "mesa de restaurante servida #449952"
+        }
+      ],
+      "destacar": [
+        "Bogotá",
+        "Miami"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Medellín"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Bogotá"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Miami"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 2021, su restaurante de Washington ganó una estrella Michelin. El primero colombiano.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "plato gourmet #1850039"
+        }
+      ],
+      "destacar": [
+        "2021",
+        "estrella Michelin"
+      ],
+      "fecha": "2021",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2021",
+          "etiqueta": "primera estrella Michelin colombiana",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Juan Manuel Barrientos, de Elcielo. Un año después, otra estrella en Miami.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "plato de mariscos gourmet #4265994"
+        }
+      ],
+      "destacar": [
+        "Juan Manuel Barrientos",
+        "Elcielo"
+      ],
+      "fecha": "2022",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Juan Manuel Barrientos]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a Juan Manuel Barrientos? Etiquétalo: quiero entrevistarlo.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "mesa de restaurante elegante #1170331"
+        }
+      ],
+      "destacar": [
+        "Etiquétalo"
+      ]
+    }
+  ],
+  "caption": "Juan Manuel Barrientos decidió ser cocinero a los 19 años, en Medellín. Su primer local era pequeño, sin una cocina de verdad: tuvo que adaptar un carro de perros, y lo primero que vendió fue una sopa de tomate (El Espectador, Revista Vea, 4 oct. 2023; Bloomberg Línea, 15 may. 2022).\n\nCon Elcielo abrió en Medellín, luego en Bogotá (2011) y Miami (2015), y en 2020 en Washington (Bloomberg Línea). En abril de 2021, Elcielo Washington recibió una estrella Michelin, el primer restaurante colombiano en lograrlo (Semana, 22 abr. 2021); en 2022 llegó la segunda, con Elcielo Miami (Portafolio, 3 ene. 2024; elcielo.com.co).\n\nFuentes: Revista Vea / El Espectador (4 oct. 2023), Bloomberg Línea (15 may. 2022), Semana (22 abr. 2021), Portafolio (3 ene. 2024), Elcielo.",
+  "hashtags": [
+    "#JuanManuelBarrientos",
+    "#Elcielo",
+    "#GuiaMichelin",
+    "#ChefColombiano",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Decidió ser cocinero a los 19 años; empezó en un local pequeño de Medellín sin cocina de verdad y adaptó un carro de perros; lo primero que vendió fue sopa de tomate",
+      "url": "https://www.elespectador.com/revista-vea/famosos/juan-manuel-barrientos-de-top-chef-cuenta-como-inicio-sin-dinero-ni-cocina/"
+    },
+    {
+      "afirmacion": "Combinaba cocina y negocio desde los 19; Elcielo: Medellín (2007), Bogotá (2011), Miami (2015), Washington (sept. 2020); estrella Michelin en Washington en 2021",
+      "url": "https://www.bloomberglinea.com/2022/05/15/chef-juan-m-barrientos-empezo-con-us20000-y-ahora-tiene-una-estrella-michelin/"
+    },
+    {
+      "afirmacion": "Elcielo Washington recibió una estrella Michelin: el primer restaurante colombiano en recibirla (22 abr. 2021)",
+      "url": "https://www.semana.com/cultura/articulo/el-cielo-el-primer-restaurante-colombiano-en-recibir-una-estrella-michelin/202112/"
+    },
+    {
+      "afirmacion": "Elcielo con estrellas Michelin en Washington y Miami; Washington, primer restaurante colombiano de cocina de vanguardia con estrella; restaurantes en Medellín, Bogotá, Miami y Washington",
+      "url": "https://www.portafolio.co/tendencias/entretenimiento/la-historia-del-chef-paisa-que-puso-sus-restaurantes-en-la-guia-michelin-595324"
+    },
+    {
+      "afirmacion": "Elcielo Washington, estrella Michelin en 2021; Elcielo Miami, en 2022",
+      "url": "https://elcielo.com.co/es/juan-manuel-barrientos-elcielo-restaurant-estrella-michelin/"
+    },
+    {
+      "afirmacion": "Instagram y Facebook oficiales enlazados desde la web: elcielorestaurant",
+      "url": "https://elcielo.com.co/contact/"
+    }
+  ],
+  "copy": {
+    "gancho": "Arrancó en un local sin cocina, con un carro de perros adaptado 🌭 Años después, la Guía Michelin le dio una estrella.",
+    "cuerpo": "Es de Medellín y lo primero que vendió fue una sopa de tomate. Hoy tiene restaurantes en Colombia y en Estados Unidos.",
+    "busqueda": "¿Cuál fue el primer restaurante colombiano con estrella Michelin?"
+  },
+  "fijado": "Día 14 del reto. ¿Qué chef o marca colombiana quieres que entreviste después? Escríbela 👇"
+}

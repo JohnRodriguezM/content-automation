@@ -1,0 +1,249 @@
+{
+  "id": "2026-12-29-bary-nutrium-monterojo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Bary]]?",
+    "dato": "Le pelea la mesa a Fruco",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Las salsas Bary (también atún y avena, hechos en Itagüí) le compiten a Fruco (1948, hoy de Unilever). Bary es de Nutrium, la empresa de alimentos de la Organización Ardila Lülle (Postobón, RCN), que también maneja Tostao y Hatsu y en junio de 2026 compró Vector Foods, dueña de las papas MonteRojo",
+  "pregunta_principal": "¿En tu casa las papas van con salsa rosada o con salsa de tomate?",
+  "respuesta": [
+    "Ardila Lülle"
+  ],
+  "promesa": "Día 15",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Bary le pelea a Fruco la mesa de tu casa. ¿Sabes quién es su dueño?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "salsa de tomate en botella #617231"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "salsas para la mesa #5809911"
+        }
+      ],
+      "destacar": [
+        "Fruco",
+        "dueño"
+      ],
+      "titulo": "Bary contra [[Fruco]]",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿De quién es [[Bary]]?",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fruco nació en 1948 y hoy es de Unilever.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tomates y salsa #1448361"
+        }
+      ],
+      "destacar": [
+        "1948",
+        "Unilever"
+      ],
+      "fecha": "1948",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1948",
+          "etiqueta": "nace Fruco · hoy de Unilever",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Bary hace salsas, atún y avena en Itagüí.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "atún en lata #8051752"
+        }
+      ],
+      "destacar": [
+        "Itagüí"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Planta en Itagüí"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Salsas, atún y avena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En junio de 2026, su empresa, Nutrium, compró las papas MonteRojo.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "papas de paquete #1555512"
+        }
+      ],
+      "destacar": [
+        "Nutrium",
+        "MonteRojo"
+      ],
+      "fecha": "JUN. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2026",
+          "etiqueta": "Nutrium compra MonteRojo",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Nutrium también maneja los cafés Tostao y el té Hatsu.",
+      "imagenes": [],
+      "destacar": [
+        "Tostao",
+        "Hatsu"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Bary"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Tostao"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Hatsu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y Nutrium es de un grupo que conoces por la gaseosa.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Gaseosas Postobón"
+        }
+      ],
+      "destacar": [
+        "gaseosa"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Mismo dueño que [[tu gaseosa]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es la Organización Ardila Lülle: la de Postobón y la de RCN.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Postobón Cúcuta"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Postobón S. A. logo"
+        }
+      ],
+      "destacar": [
+        "Ardila Lülle",
+        "Postobón",
+        "RCN"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Ardila Lülle]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 15 del reto.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "salsa de tomate en botella #617231"
+        }
+      ],
+      "destacar": [
+        "Día",
+        "15"
+      ]
+    }
+  ],
+  "caption": "¿Quién es el dueño de Bary? Las salsas Bary, que le compiten a Fruco, se fabrican en Itagüí (Antioquia), junto con atún y avena; su dueña es Nutrium (antes Nutrimenti de Colombia), la empresa de alimentos de la Organización Ardila Lülle (Pulzo, 5 sep. 2023; Valora Analitik, 25 jun. 2026).\n\nNutrium maneja además Tostao, Hatsu, Pompeya y Doña Guayaba, y en junio de 2026 compró Vector Foods, dueña de las papas MonteRojo y UAU; la SIC cerró el trámite el 9 de junio (Valora Analitik; Forbes Colombia, 26 jun. 2026).\n\nLa Organización Ardila Lülle es también la dueña de Postobón y de RCN (Portafolio). Fruco nació en 1948 y es de Unilever (Portafolio).\n\nFuentes: Pulzo (5 sep. 2023), Valora Analitik (25 jun. 2026), Forbes Colombia (26 jun. 2026), Portafolio.",
+  "hashtags": [
+    "#Bary",
+    "#Fruco",
+    "#Salsas",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Bary es de Nutrimenti de Colombia (Organización Ardila Lülle); planta en Itagüí; salsas, condimentos, avena, pasabocas y atún; compite con Fruco",
+      "url": "https://www.pulzo.com/economia/grupo-ardila-lule-duenos-salsas-baratas-bary-competencia-directa-fruco-PP3015567"
+    },
+    {
+      "afirmacion": "OAL, a través de Nutrium, compró Vector Foods (MonteRojo y UAU); Nutrium maneja Tostao, Bary, Hatsu, Pompeya; hace salsas, atún y avena; SIC cerró el trámite el 9 de junio de 2026",
+      "url": "https://www.valoraanalitik.com/ardila-lulle-vector-foods-papas-monterojo/"
+    },
+    {
+      "afirmacion": "Nutrium, que ya maneja Bary, Pompeya y Hatsu, compró Vector Foods (junio de 2026)",
+      "url": "https://forbes.co/2026/06/26/negocios/organizacion-ardila-lulle-fortalece-su-negocio-de-alimentos-con-la-compra-de-vector-foods/"
+    },
+    {
+      "afirmacion": "Empresas del conglomerado Ardila Lülle: Postobón, RCN, Atlético Nacional",
+      "url": "https://www.portafolio.co/negocios/empresas/estas-son-las-empresas-del-conglomerado-ardila-luelle-555119"
+    },
+    {
+      "afirmacion": "La Organización Ardila Lülle sigue siendo dueña de Postobón (no la ha vendido)",
+      "url": "https://forbes.co/2025/07/15/negocios/organizacion-ardila-lulle-aclara-que-no-ha-vendido-postobon-a-empresa-de-guatemala/"
+    },
+    {
+      "afirmacion": "Fruco cumple 75 años (nació en 1948) y es de Unilever",
+      "url": "https://www.portafolio.co/negocios/empresas/la-nota-empresarial-fruco-celebra-75-anos-de-existencia-llegando-a-los-hogares-colombianos-483326"
+    }
+  ],
+  "copy": {
+    "gancho": "Bary le pelea a Fruco la mesa de los colombianos 🍟 Y su dueño también te vende otra cosa que tomas todos los días.",
+    "cuerpo": "Hace salsas, atún y avena en Itagüí. Y este año su empresa compró unas papas paisas.",
+    "busqueda": "¿Quién es el dueño de las salsas Bary?",
+    "pregunta": "¿En tu casa las papas van con salsa rosada, de tomate o con las dos?",
+    "envio": "al que le echa salsa rosada a todo"
+  },
+  "fijado": "¿En tu casa es Bary o Fruco? No se vale decir la que esté en promoción 👇"
+}

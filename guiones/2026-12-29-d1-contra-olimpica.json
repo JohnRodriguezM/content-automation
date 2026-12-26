@@ -1,0 +1,250 @@
+{
+  "id": "2026-12-29-d1-contra-olimpica",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[D1]] u [[Olímpica]]?",
+    "dato": "Una vende el doble por tienda",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "D1 contra Olímpica: D1 tenía 2.745 tiendas en feb-2026 y vendió $21,6 billones en 2025 (unos $7.900 millones por tienda, cálculo propio); Olímpica cerró 2025 con 412 tiendas y $7,05 billones (unos $17.000 millones por tienda): vende más del doble por tienda. D1 es de Valorem (Santo Domingo); Olímpica, de la familia Char (Barranquilla). Olímpica suma más de 440.000 m²",
+  "pregunta_principal": "¿Tú mercas en D1 o en Olímpica?",
+  "respuesta": [
+    "gana Olímpica"
+  ],
+  "youtube": {
+    "titulo": "D1 contra Olímpica en Colombia: una tiene 6 veces más tiendas, pero ¿cuál vende más en cada una?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] D1 tiene más de 2.700 tiendas. Olímpica, 412. Pero una vende el doble por tienda. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "D1 Cúcuta enero 2020.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Vista panorámica de Barranquilla.jpg"
+        }
+      ],
+      "destacar": [
+        "2.700",
+        "412",
+        "doble"
+      ],
+      "titulo": "2.745 contra [[412]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Supersociedades, D1 vendió 21,6 billones en 2025. Ningún supermercado vende más.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "D1 SM feb 2021.jpg"
+        }
+      ],
+      "destacar": [
+        "21,6",
+        "Ningún"
+      ],
+      "segun": "según Supersociedades",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$21,6B",
+          "etiqueta": "ventas de D1 en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es de Valorem, de la familia Santo Domingo.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "D1 Cuc my 2021.jpg"
+        }
+      ],
+      "destacar": [
+        "Santo Domingo"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "60,25 %",
+          "etiqueta": "de D1 es de Valorem",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Olímpica vendió 7 billones. Es de los Char, de Barranquilla.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Panorámica centro de Barranquilla 2026-04-07.jpg"
+        }
+      ],
+      "destacar": [
+        "7 billones",
+        "Char"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · billones",
+          "items": [
+            {
+              "texto": "D1",
+              "valor": 21.6,
+              "etiqueta": "21,6"
+            },
+            {
+              "texto": "Olímpica",
+              "valor": 7.05,
+              "etiqueta": "7,05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Cada D1 vende, en promedio, unos 7.900 millones al año.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "calculadora y recibo #761599"
+        }
+      ],
+      "destacar": [
+        "7.900 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$7.900M",
+          "etiqueta": "al año por tienda D1 (cálculo)",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Cada Olímpica, unos 17.000 millones. Más del doble: gana Olímpica.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "carrito de mercado #1275480"
+        }
+      ],
+      "destacar": [
+        "17.000 millones",
+        "gana Olímpica"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas por tienda · miles de millones",
+          "items": [
+            {
+              "texto": "Olímpica",
+              "valor": 17.1,
+              "etiqueta": "17,1"
+            },
+            {
+              "texto": "D1",
+              "valor": 7.9,
+              "etiqueta": "7,9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Olímpica suma 440.000 metros cuadrados: más de mil por tienda.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pasillo de supermercado #3105629"
+        }
+      ],
+      "destacar": [
+        "440.000",
+        "mil"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Pocas tiendas, [[grandes]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú mercas en D1 o en Olímpica?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "D1 Cúcuta enero 2020.jpg"
+        }
+      ],
+      "destacar": [
+        "D1",
+        "Olímpica"
+      ]
+    }
+  ],
+  "caption": "¿D1 u Olímpica? D1 tenía 2.745 tiendas en febrero de 2026 (La República) y 2.850 en agosto (Valora Analitik). En 2025 vendió $21,6 billones, según Supersociedades: el primer supermercado del país por ingresos (Valora Analitik, 1 jul. 2026; El Colombiano). Es de Valorem, del grupo Santo Domingo, con el 60,25 % (Portafolio).\n\nOlímpica, de la familia Char, de Barranquilla, cerró 2025 con 412 tiendas y más de 440.000 m² (Valora Analitik, 18 abr. 2026), y vendió $7,05 billones según Supersociedades ($6,9 billones según la empresa).\n\nLa cuenta por tienda es nuestra: $21,6 billones entre 2.745 tiendas da unos $7.900 millones; $7,05 billones entre 412, unos $17.000 millones. Los 440.000 m² entre 412 tiendas dan más de 1.000 m² por tienda.\n\nFuentes: Valora Analitik (1 jul. 2026; 18 abr. 2026), La República (16 feb. 2026), El Colombiano, Portafolio, Bloomberg Línea.",
+  "hashtags": [
+    "#TiendasD1",
+    "#Olimpica",
+    "#Supermercados",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "2025 (Supersociedades): D1 ingresos $21,60 billones; Supertiendas y Droguerías Olímpica $7,05 billones",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "D1 tenía 2.745 puntos de venta en 550 municipios (feb. 2026)",
+      "url": "https://www.larepublica.co/empresas/las-grandes-cadenas-del-formato-hard-discount-superaran-4-700-tiendas-este-ano-4326966"
+    },
+    {
+      "afirmacion": "D1 tiene 2.850 tiendas (ago. 2026)",
+      "url": "https://www.valoraanalitik.com/?p=606497"
+    },
+    {
+      "afirmacion": "D1, primer retail de Colombia por ingresos en 2025 ($21,6 billones); Olímpica $7,1 billones",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    },
+    {
+      "afirmacion": "Olímpica cerró 2025 con 412 tiendas, más de 440.000 m² de área comercial e ingresos de $6,9 billones",
+      "url": "https://www.valoraanalitik.com/?p=572922"
+    },
+    {
+      "afirmacion": "Valorem (grupo Santo Domingo) tiene el 60,25 % de D1",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-el-dueno-de-tiendas-d1-y-como-obtuvo-la-empresa-en-colombia-633834"
+    },
+    {
+      "afirmacion": "Olímpica y Banco Serfinanza son de la familia Char, de Barranquilla",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-de-la-familia-char-apostara-en-2025-por-creditos-de-vivienda-y-libranzas/"
+    }
+  ],
+  "copy": {
+    "gancho": "D1 tiene seis veces más tiendas que Olímpica 🛒 Pero cuando divides las ventas por tienda, la cuenta se voltea.",
+    "cuerpo": "Uno es de los Santo Domingo y el otro de una familia de Barranquilla. Los dos publicaron sus números de 2025.",
+    "busqueda": "¿Quién vende más, D1 u Olímpica?",
+    "envio": "al que dice que el D1 de su barrio siempre está lleno"
+  },
+  "fijado": "Voto abierto: 1️⃣ D1 o 2️⃣ Olímpica. Escribe tu número y te digo cómo va 👇"
+}
