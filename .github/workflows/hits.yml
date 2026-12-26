@@ -10,6 +10,10 @@ on:
         description: "Edad máxima del reel, en horas"
         required: false
         default: "72"
+      modo:
+        description: "vacío = buscar hits | probar = revisar cuentas candidatas (Drive nicho/candidatos-hits.txt)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -21,6 +25,7 @@ jobs:
     env:
       META_TOKEN: ${{ secrets.META_TOKEN }}
       HORAS: ${{ inputs.horas || '72' }}
+      MODO: ${{ inputs.modo }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}

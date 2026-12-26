@@ -22,6 +22,30 @@ const VISTAS = Number(process.env.VISTAS || 300000);
 if (!TOKEN) throw new Error("Falta META_TOKEN");
 
 const mediana = (a) => { const s = [...a].sort((x, y) => x - y); return s.length ? s[Math.floor(s.length / 2)] : 0; };
+// MODO=probar: revisa cuentas candidatas (drive:nicho/candidatos-hits.txt) antes de sumarlas a la lista: si existen y son
+// de creador o empresa, cuántos seguidores tienen, la mediana de vistas de sus reels y de qué hablan.
+if (process.env.MODO === "probar") {
+  const cand = execFileSync("rclone", ["cat", "drive:nicho/candidatos-hits.txt"], { encoding: "utf8" })
+    .split("\n").map((c) => c.trim().replace(/^@/, "")).filter((c) => /^[A-Za-z0-9._]{1,30}$/.test(c));
+  const hay = []; let no = 0;
+  for (const c of [...new Set(cand)]) {
+    const url = new URL(G);
+    url.searchParams.set("fields", `business_discovery.username(${c}){name,biography,followers_count,media_count,media.limit(30){caption,view_count,media_product_type,timestamp}}`);
+    url.searchParams.set("access_token", TOKEN);
+    const j = await (await fetch(url)).json().catch(() => ({}));
+    const bd = j.business_discovery;
+    if (!bd) { no++; if (/limit|too many/i.test(j.error?.message || "")) { console.log(`tope de la API: ${j.error.message}`); break; } continue; }
+    const reels = (bd.media?.data || []).filter((m) => m.media_product_type === "REELS" && m.view_count > 0).sort((a, b) => b.view_count - a.view_count);
+    hay.push({ cuenta: c, nombre: bd.name || "", bio: (bd.biography || "").replace(/\s+/g, " ").slice(0, 140), seguidores: bd.followers_count,
+      publicaciones: bd.media_count, reels: reels.length, mediana: mediana(reels.map((m) => m.view_count)),
+      ultimo: (bd.media?.data || [])[0]?.timestamp?.slice(0, 10) || "", mejores: reels.slice(0, 3).map((m) => `${m.view_count} · ${(m.caption || "").replace(/\s+/g, " ").slice(0, 90)}`) });
+  }
+  writeFileSync("/tmp/prueba-cuentas.json", JSON.stringify(hay, null, 1));
+  execFileSync("rclone", ["copyto", "/tmp/prueba-cuentas.json", "drive:nicho/prueba-cuentas.json"]);
+  console.log(`${cand.length} candidatas: ${hay.length} existen, ${no} no → Drive nicho/prueba-cuentas.json`);
+  process.exit(0);
+}
+
 const cuentas = execFileSync("rclone", ["cat", "drive:nicho/cuentas.txt"], { encoding: "utf8" })
   .split("\n").map((c) => c.trim().replace(/^@/, "")).filter((c) => c && !c.startsWith("#"));
 
