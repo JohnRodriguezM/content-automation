@@ -34,7 +34,7 @@ def loma(nombre, y, alto, col, seed, ancho=260, n_=520):
     xs = np.linspace(-ancho / 2, ancho / 2, n_); h = np.array([alto * (0.42 + 0.75 * noise.fractal(Vector((x * 0.028 / (alto / 9), seed * 3.1, 0)), 1.0, 2.1, 6)) for x in xs]); h = np.maximum(h, 0.2); V = np.concatenate([np.stack([xs, np.full(n_, y), np.full(n_, -3.0)], 1), np.stack([xs, np.full(n_, y), h], 1)]); a = np.arange(n_ - 1); C = np.stack([a, a + 1, n_ + a + 1, n_ + a], 1); m = bpy.data.materials.new(nombre); m.node_tree.nodes.clear(); n = M.Nodos(m.node_tree); n("ShaderNodeOutputMaterial", {"Surface": n("ShaderNodeEmission", {"Color": col, "Strength": 1.0})}); o = M.malla_obj(nombre, V, C, None, None, M.sin_muestreo(m)); o.visible_shadow = False; return o
 def arma(p):
     T = Toma(); sm = float(p.get("sombra", 1.4)); cerca = p.get("plano") == "grieta"; mt = suelo_mat(); malla("cerca", (-1.9, 1.9, -0.6, 3.4, 0.0062), mt); malla("lejos", (-8, 8, 3.38, 17, 0.026), mt); sets.plano("fondo", (0, 160, -0.03), (420, 290), M.simple("lejos", (0.300, 0.205, 0.128), 0.95))
-    s, bg = cielo_tarde(17.0, math.radians(-7), 0.080, 3.2); s.sun_disc = False
+    s, bg = cielo_tarde(17.0, math.radians(-7), 0.080, 3.2, (1.0, 0.83, 0.60)); s.sun_disc = False
     loma("lomas1", 150, 15, (0.300, 0.205, 0.150), 1); loma("lomas2", 110, 9, (0.205, 0.130, 0.090), 2)
     raiz, _ = Bo.casco(3.0, 0.92, 0.42, 0.95, 0.9); raiz.location = (0.10, 4.05, -0.02); raiz.rotation_euler = (0.30, 0.035, math.radians(52)); cu = M.simple("cuerda", (0.36, 0.28, 0.18), 0.95); sets.cable("amarra", [(-1.05, 3.25, 0.40), (-1.18, 2.85, 0.07), (-0.92, 2.35, 0.03), (-1.10, 1.85, 0.02), (-0.72, 1.55, 0.03)], 0.011, cu)
     d = Vector((-0.20, 0.93, 0.36)).normalized(); l = bpy.data.lights.new("sol", "SUN"); l.energy = 7.5; l.angle = 0.011; l.color = M.temp(4000); so = bpy.data.objects.new("sol", l); bpy.context.scene.collection.objects.link(so); so.rotation_mode = "QUATERNION"; so.rotation_quaternion = d.to_track_quat("Z", "Y")
@@ -46,6 +46,6 @@ def arma(p):
     cam = base.camara((0, -1, 0.4), (0, 3, 0.4), 34, 5.0)
     ruta = [(0, (-0.42, -0.55, 0.20), (0.02, 2.2, 0.42), (0, 1.6, 0.05), 32), (1, (-0.12, 0.35, 0.115), (0.05, 3.2, 0.33), (0, 1.5, 0.0), 32)] if cerca else [(0, (0.55, -0.85, 0.62), (0.08, 3.6, 0.86), (0.1, 3.4, 0.3), 36), (1, (0.12, 0.10, 0.36), (0.06, 3.6, 0.62), (0.1, 3.2, 0.2), 36)]
     mv = T.camara(cam, ruta, DUR, curva=lambda k: lim(k), temblor=0.004)
-    def anima(q): mv(q); k = suave((q - sm) / 1.3); co.outputs[0].default_value = d.x * 26 + mix(-16, 13, k); ks = suave((q - sm - 0.35) / 0.8); ve.outputs[0].default_value = ks; em.inputs["Strength"].default_value = 4 + 110 * ks; bg.inputs["Strength"].default_value = mix(0.032, 0.062, k)
+    def anima(q): mv(q); k = suave((q - sm) / 1.3); co.outputs[0].default_value = d.x * 26 + mix(-16, 13, k); ks = suave((q - sm - 0.35) / 0.8); ve.outputs[0].default_value = ks; em.inputs["Strength"].default_value = 4 + 420 * ks; bg.inputs["Strength"].default_value = mix(0.032, 0.062, k)
     T.anima = anima
     return T

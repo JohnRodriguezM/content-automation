@@ -222,6 +222,8 @@ export const escenaSchema = z.object({
 
 export const guionSchema = z.object({
   id: z.string().regex(/^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/),
+  /** De qué prueba o grupo es: "IA-cine" (los dos diarios de IA) o "tema" (un tema del momento en cine que no es de IA). */
+  experimento: z.string().optional(),
   pilar: z.enum(["negocios", "biografias", "tecnologia"]),
   // Cuenta de ElevenLabs que pone la voz; --narrador o NARRADOR la reemplazan
   narrador: z.enum(["sebas", "john"]).optional(),

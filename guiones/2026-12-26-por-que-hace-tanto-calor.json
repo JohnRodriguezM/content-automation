@@ -1,0 +1,582 @@
+{
+  "id": "2026-12-26-por-que-hace-tanto-calor",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "tension",
+    "portada": 1.5
+  },
+  "portada": {
+    "texto": "¿Por qué hace\ntanto [[calor]]?",
+    "serie": "Explicado"
+  },
+  "tema": "Por qué hace tanto calor en Colombia en diciembre de 2026: en diciembre llega ~12 % menos sol que en marzo y aun así cayeron 53 récords (Ideam, 1 al 19-dic); El Niño muy fuerte: el agua caliente del Pacífico volvió hacia Ecuador y Perú (+5 °C en noviembre, NOAA), el aire sube allá y baja seco sobre el norte de Suramérica, hay menos nubes y el suelo seco no refresca; el nombre viene de los pescadores del Perú y la Navidad; enero sería el mes más crítico",
+  "pregunta_principal": "¿A cuánto llegó el termómetro donde vives?",
+  "respuesta": [
+    "quitó las nubes"
+  ],
+  "caption": "¿Por qué hace tanto calor en Colombia si en diciembre el sol nos llega con menos fuerza? Por la inclinación de la Tierra, a las ciudades andinas les llega en diciembre cerca de 12 % menos energía del sol que en marzo, sin contar las nubes. Y aun así, entre el 1 y el 19 de diciembre de 2026 el Ideam contó 53 récords diarios de temperatura máxima en 50 estaciones (datos preliminares). El más alto: 42,2 °C en Natagaima, Tolima, el 16 de diciembre; el anterior era 41,4 °C, de 2015. Bogotá llegó a 24,3 °C el 17 y pasó una marca de 1997.\n\nLo que cambió fue el Pacífico. Con El Niño los vientos alisios se debilitan y el agua caliente vuelve hacia América: en noviembre, frente a Ecuador y Perú, el mar estuvo 5 °C por encima de lo normal (NOAA). El aire sube sobre esa agua, baja seco sobre el norte de Suramérica y se forman menos nubes. Con menos lluvia, el suelo se seca y deja de refrescar al evaporarse.\n\nEl Niño no lo explica todo: también pesan la temporada seca, el asfalto de las ciudades y el calentamiento del planeta. Para la NOAA es un evento “muy fuerte”, su categoría más alta, y para el Ideam enero sería el mes más crítico. En días así: agua, sombra y nadie solo en un carro cerrado.\n\nLas imágenes son una recreación en 3D; la mancha del mar no es un mapa de datos.\n\nFuentes: Ideam (Infobae, 20 dic. 2026), El Tiempo (18 dic. 2026), NOAA (The Watchers, 10 dic. 2026), NOAA JetStream, Cuaderno de nubes, de Luis F. Molina (23 dic. 2026).",
+  "hashtags": [
+    "#Calor",
+    "#Colombia",
+    "#FenomenoDelNiño",
+    "#Ideam",
+    "#Clima"
+  ],
+  "copy": {
+    "gancho": "Este calor no es culpa del sol: en diciembre nos llega con menos fuerza que en marzo. ¿Entonces de quién?",
+    "cuerpo": "En 19 días cayeron 53 récords y Natagaima, Tolima, llegó a 42,2 °C. La culpa la tiene un mar que está lejos de tu casa, y no porque nos mande calor. Te explico qué nos quitó.",
+    "envio": "a quien no se despega del ventilador",
+    "pregunta": "¿A cuánto llegó el termómetro donde vives?",
+    "busqueda": "¿Por qué hace tanto calor en Colombia?"
+  },
+  "experimento": "tema",
+  "fijado": "Ciudad y grados: ¿a cuánto llegó donde vives? 🌡️👇",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Este calor no es culpa del sol. ¿De quién, entonces?",
+      "destacar": [
+        "sol"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-termometro",
+            "haz": {
+              "toma": "termometro",
+              "p": {
+                "desde": 31,
+                "hasta": 42.2,
+                "t0": 0.1,
+                "tarda": 3.0
+              }
+            },
+            "si_falta": "tierra",
+            "sonidos": [
+              {
+                "n": "cine-chicharras",
+                "v": 0.55,
+                "en": 0
+              },
+              {
+                "n": "subida",
+                "v": 0.22,
+                "en": 0.9
+              }
+            ]
+          },
+          {
+            "id": "calor-termometro",
+            "al": "quién",
+            "zoom": 1.25,
+            "foco": [
+              0.5,
+              0.42
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En diciembre, el sol nos llega con menos fuerza que en marzo. [excited] Y aun así, en 19 días cayeron 53 récords.",
+      "destacar": [
+        "menos",
+        "53"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-limbo",
+            "haz": {
+              "toma": "pacifico",
+              "p": {
+                "vista": "limbo",
+                "baja": "@menos-0.3"
+              }
+            },
+            "si_falta": "tierra",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.4,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "calor-53",
+            "al": "Y",
+            "haz": {
+              "toma": "tablero",
+              "p": {
+                "lineas": [
+                  "19",
+                  "DÍAS"
+                ],
+                "lineas2": [
+                  "53",
+                  "RÉCORDS"
+                ],
+                "t2": "@cayeron-0.15",
+                "paso": 0.055,
+                "color": "amarillo"
+              }
+            },
+            "si_falta": "tierra-seis-paises",
+            "sonidos": [
+              {
+                "n": "cine-paletas",
+                "v": 0.65,
+                "en": 0
+              },
+              {
+                "n": "cine-paletas",
+                "v": 0.6,
+                "en": "@cayeron-0.15"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ideam, 1 al 19 de diciembre · Datos preliminares"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "42,2 grados en Natagaima, Tolima.",
+      "destacar": [
+        "42,2"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-marca",
+            "haz": {
+              "toma": "termometro",
+              "p": {
+                "desde": 38.5,
+                "hasta": 42.2,
+                "t0": 0.0,
+                "tarda": 1.2,
+                "cerca": 0
+              }
+            },
+            "si_falta": "tierra",
+            "sonidos": [
+              {
+                "n": "cine-chicharras",
+                "v": 0.6,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": 0.15
+              }
+            ]
+          }
+        ],
+        "fuente": "Ideam, 16 de diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "¿Qué cambió? El mar. [pause] Casi siempre, el viento empuja el agua caliente del Pacífico hacia Asia. Este año aflojó, y esa agua se devolvió.",
+      "destacar": [
+        "mar",
+        "devolvió"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-boya",
+            "entra": "negro",
+            "haz": {
+              "toma": "oceano",
+              "p": {
+                "objeto": "boya",
+                "prende": "@mar"
+              }
+            },
+            "si_falta": "fondo-del-mar",
+            "sonidos": [
+              {
+                "n": "cine-mar",
+                "v": 0.6,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "calor-pacifico",
+            "al": "Casi",
+            "haz": {
+              "toma": "pacifico",
+              "p": {
+                "afloja": "@aflojó-0.1",
+                "vuelve": "@aflojó+0.7",
+                "llega": "@devolvió+0.9"
+              }
+            },
+            "si_falta": "tierra",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.35,
+                "en": 0
+              },
+              {
+                "n": "cine-viento",
+                "v": 0.35,
+                "en": 0
+              },
+              {
+                "n": "subida",
+                "v": 0.3,
+                "en": "@devolvió-0.9"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Frente a Ecuador y Perú llegó a estar 5 grados más caliente de lo normal.",
+      "destacar": [
+        "5"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-pacifico"
+          },
+          {
+            "id": "calor-boya",
+            "al": "5",
+            "desde": 1.4,
+            "sonidos": [
+              {
+                "n": "cine-mar",
+                "v": 0.6,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.35,
+                "en": 0.1
+              }
+            ]
+          }
+        ],
+        "dato": {
+          "valor": "+5 °C",
+          "etiqueta": "la superficie del mar frente a Ecuador y Perú",
+          "al": "5"
+        },
+        "fuente": "NOAA, noviembre de 2026 · Recreación"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero ese mar no nos mandó el calor. Nos quitó las nubes.",
+      "destacar": [
+        "nubes"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-maqueta",
+            "entra": "negro",
+            "haz": {
+              "toma": "maqueta",
+              "p": {
+                "nubes": "@quitó-0.1",
+                "abre": "@sube+0.5",
+                "aire": "@sube-0.5"
+              }
+            },
+            "si_falta": "tierra",
+            "sonidos": [
+              {
+                "n": "cine-nubes",
+                "v": 0.7,
+                "en": "@quitó-0.1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El aire sube del agua caliente y baja seco sobre nosotros. Y donde el aire baja, casi no se forman nubes.",
+      "destacar": [
+        "sube",
+        "baja"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-maqueta",
+            "sonidos": [
+              {
+                "n": "cine-viento",
+                "v": 0.45,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "calor-maqueta",
+            "al": "donde",
+            "zoom": 1.45,
+            "foco": [
+              0.74,
+              0.52
+            ]
+          }
+        ],
+        "fuente": "Recreación de la circulación del aire en El Niño"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Sin nubes no hay sombra. Sin lluvia, el suelo se seca. Y un suelo seco ya no suda: no refresca.",
+      "destacar": [
+        "sombra",
+        "seco"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-suelo",
+            "haz": {
+              "toma": "suelo",
+              "p": {
+                "sombra": "@sombra-0.55"
+              }
+            },
+            "si_falta": "tierra",
+            "sonidos": [
+              {
+                "n": "cine-viento",
+                "v": 0.6,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@sombra"
+              }
+            ]
+          },
+          {
+            "id": "calor-grieta",
+            "al": "Y",
+            "haz": {
+              "toma": "suelo",
+              "p": {
+                "plano": "grieta",
+                "sombra": -9
+              }
+            },
+            "si_falta": "tierra",
+            "sonidos": [
+              {
+                "n": "cine-chicharras",
+                "v": 0.45,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Los pescadores del Perú ya lo conocían. Le pusieron El Niño, por el Niño Dios: llegaba en Navidad.",
+      "destacar": [
+        "Niño",
+        "Navidad"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-bote",
+            "entra": "fundido",
+            "haz": {
+              "toma": "oceano",
+              "p": {
+                "objeto": "bote"
+              }
+            },
+            "si_falta": "fondo-del-mar",
+            "sonidos": [
+              {
+                "n": "cine-bote",
+                "v": 0.75,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "calor-bote",
+            "al": "Niño#2",
+            "zoom": 1.4,
+            "foco": [
+              0.74,
+              0.16
+            ]
+          }
+        ],
+        "fuente": "NOAA"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Este es de los más fuertes que se han medido. Y para el Ideam, lo más duro llega en enero.",
+      "destacar": [
+        "fuertes",
+        "enero"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-pacifico",
+            "desde": 7.6,
+            "zoom": 1.15,
+            "foco": [
+              0.6,
+              0.5
+            ],
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.35,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "calor-enero",
+            "al": "Y",
+            "haz": {
+              "toma": "tablero",
+              "p": {
+                "lineas": [
+                  "DICIEMBRE"
+                ],
+                "lineas2": [
+                  "ENERO"
+                ],
+                "t2": "@enero-0.6",
+                "paso": 0.055
+              }
+            },
+            "si_falta": "tierra-seis-paises",
+            "sonidos": [
+              {
+                "n": "cine-paletas",
+                "v": 0.6,
+                "en": 0
+              },
+              {
+                "n": "cine-paletas",
+                "v": 0.65,
+                "en": "@enero-0.6"
+              }
+            ]
+          }
+        ],
+        "fuente": "NOAA · Ideam, diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿A cuánto llegó el termómetro donde vives?",
+      "destacar": [
+        "cuánto"
+      ],
+      "imagenes": [],
+      "cine": {
+        "tomas": [
+          {
+            "id": "calor-termometro",
+            "desde": 2.9,
+            "sonidos": [
+              {
+                "n": "cine-chicharras",
+                "v": 0.5,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "fuentes": [
+    {
+      "medio": "Infobae Colombia (Ideam, Comunicado Especial 136)",
+      "titulo": "Colombia alcanza temperaturas de 42,2 °C y rompe 53 récords de calor en diciembre",
+      "fecha": "2026-12-20",
+      "url": "https://www.infobae.com/colombia/2026/12/20/colombia-alcanza-temperaturas-de-422-c-y-rompe-53-records-de-calor-en-diciembre-alerta-el-ideam/",
+      "afirmacion": "53 récords diarios de temperatura máxima del 1 al 19 de diciembre de 2026 en 50 estaciones de 18 departamentos y Bogotá; 42,2 °C en Natagaima, Tolima (16 dic.), récord anterior 41,4 °C de 2015; datos preliminares"
+    },
+    {
+      "medio": "El Tiempo",
+      "titulo": "Récords de calor en Bogotá y otras ciudades: ¿qué se puede esperar del fenómeno de El Niño en 2027?",
+      "fecha": "2026-12-18",
+      "url": "https://www.eltiempo.com/vida/medio-ambiente/records-de-calor-en-bogota-y-otras-ciudades-que-se-puede-esperar-del-fenomeno-de-el-nino-en-3610493",
+      "afirmacion": "Bogotá: 24,3 °C el 17 de diciembre (récord anterior de 1997: 23,8); para el Ideam, enero será el mes más crítico"
+    },
+    {
+      "medio": "Cuaderno de nubes (Luis F. Molina)",
+      "titulo": "¿Por qué está haciendo tanto calor este diciembre?",
+      "fecha": "2026-12-23",
+      "url": "https://meteo.luisfmolina.com/cuaderno/tanto-calor-en-diciembre/",
+      "afirmacion": "En diciembre llega a lo alto de la atmósfera cerca de 12 % menos energía que en marzo; El Niño favorece que el aire baje sobre el norte de Suramérica, donde se calienta y se seca; con el suelo seco la energía ya no se va en evaporar agua y calienta el aire"
+    },
+    {
+      "medio": "The Watchers (NOAA, 10 dic. 2026)",
+      "titulo": "NOAA lowers chance of historic-strength El Niño to 25%, but very strong event remains likely",
+      "fecha": "2026-12-10",
+      "url": "https://watchers.news/2026/12/10/noaa-lowers-chance-of-historic-strength-el-nino-to-25-but-very-strong-event-remains-likely/",
+      "afirmacion": "Noviembre de 2026: región Niño 1+2 (frente a Ecuador y Perú) +5,0 °C; vientos anómalos del oeste cerca de la superficie; 96 % de probabilidad de evento muy fuerte"
+    },
+    {
+      "medio": "NOAA JetStream",
+      "titulo": "El Niño/Southern Oscillation (ENSO)",
+      "fecha": "2026",
+      "url": "https://www.noaa.gov/jetstream/tropical/enso",
+      "afirmacion": "El nombre El Niño viene de los pescadores del Perú, por el Niño Jesús, porque la corriente cálida se notaba después de Navidad"
+    },
+    {
+      "medio": "Revista Metro",
+      "titulo": "El Fenómeno de El Niño, Colombia y la Costa Caribe",
+      "fecha": "2026-06",
+      "url": "https://revistametro.co/2026/06/el-fenomeno-de-el-nino-colombia-y-la-costa-caribe/",
+      "afirmacion": "El aire asciende sobre el Pacífico y vuelve seco, con subsidencia de aire seco sobre América del Sur"
+    }
+  ]
+}

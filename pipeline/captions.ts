@@ -72,7 +72,9 @@ const MARCAS: Record<string, Marca> = {
 // Videos de IA de John (plantilla ia, 21-dic): sin el lema, el canal ni el buscador de marcas, ni #DeQuienEs
 const IA: Marca = { lema: "", canal: false, buscador: false, tagsFijos: [], relleno: "#InteligenciaArtificial", fotografo: "" };
 /** Los de IA van con la plantilla "ia" o, desde el 26-dic, con la de cine (pilar tecnologia). */
-const esIA = (g: Guion) => g.plantilla === "ia" || (g.plantilla === "cine" && g.pilar === "tecnologia");
+/** Tema del momento en cine que no es de IA (26-dic, el calor): "experimento": "tema". Lleva sus propios hashtags y no habla de IA. */
+const esTema = (g: Guion) => g.plantilla === "cine" && g.experimento === "tema";
+const esIA = (g: Guion) => g.plantilla === "ia" || (g.plantilla === "cine" && g.pilar === "tecnologia" && !esTema(g));
 const marcaDe = (g: Guion) => (esIA(g) ? IA : MARCAS[(g.narrador ?? "john").toLowerCase()] ?? MARCAS.john);
 const GENERICOS = new Set(["#negocios", "#colombia", "#fyp", "#parati", "#viral", "#emprendimiento"]);
 
@@ -177,7 +179,7 @@ function fuentesCortas(fuentes: string) {
 }
 
 /** Que se sepa qué es real y qué está recreado. */
-const notaImagenes = (g: Guion) => (esIA(g) ? "Las imágenes son una recreación en 3D." : g.plantilla === "cine" || g.escenas.some((e) => e.cine) ? "Escenas recreadas en 3D; las fotos son reales." : "");
+const notaImagenes = (g: Guion) => (esIA(g) || esTema(g) ? "Las imágenes son una recreación en 3D." : g.plantilla === "cine" || g.escenas.some((e) => e.cine) ? "Escenas recreadas en 3D; las fotos son reales." : "");
 export function captionTikTok(g: Guion) {
   const p = partes(g);
   if (!esJohn(g)) {
@@ -196,7 +198,7 @@ export function captionTikTok(g: Guion) {
   return [
     lineaDia(g),
     primeraLinea(g, p.titulo, p.gancho),
-    conBusqueda(g, cuerpoCorto(g, p.parrafos, ia ? 420 : 300)),
+    conBusqueda(g, cuerpoCorto(g, p.parrafos, ia || esTema(g) ? 420 : 300)),
     preguntaFinal(g, p.titulo, p.pregunta),
     llamadoMarca(g, "tiktok"),
     [seguirPor(g, "tiktok"), !ia && !g.dia && hayCanal(g) ? "Aviso por mi canal de WhatsApp (enlace en el perfil)." : ""].filter(Boolean).join(" "),
@@ -231,7 +233,7 @@ export function captionYouTube(g: Guion) {
   const p = partes(g), ia = esIA(g);
   return [
     primeraLinea(g, p.titulo, p.gancho),
-    conBusqueda(g, cuerpoCorto(g, p.parrafos, ia ? 420 : 300)),
+    conBusqueda(g, cuerpoCorto(g, p.parrafos, ia || esTema(g) ? 420 : 300)),
     preguntaFinal(g, p.titulo, p.pregunta),
     seguirPor(g, "youtube"),
     [fuentesCortas(p.fuentes), notaImagenes(g)].filter(Boolean).join(" "),
@@ -262,6 +264,7 @@ const REMATES = ["Está en el video 👀", "Lo digo en el video.", "La respuesta
 function seguirPor(g: Guion, red: Red, carrusel = false) {
   const verbo = red === "youtube" ? "🔔 Suscríbete" : "➕ Sígueme";
   if (esIA(g)) return `${verbo}: te explico la IA como ingeniero, sin humo.`;
+  if (esTema(g)) return `${verbo}: te explico lo que pasa en Colombia y quién está detrás.`;
   if (g.dia) return `${verbo} para ver qué marca dice que sí primero.`;
   const s = siguiente(g.id, red, new Date(), { carrusel });
   if (!s) return `${verbo}: ${LEMA[0].toLowerCase()}${LEMA.slice(1)}`;
@@ -280,6 +283,7 @@ const DE_SERIE = new Set(["#dequienes", "#guerrademarcas", "#hastalaentrevista",
  */
 export function etiquetas(g: Guion, red: Red) {
   const ia = esIA(g), max = red === "tiktok" ? 5 : 3;
+  if (esTema(g)) return g.hashtags.slice(0, max);
   const pegado = (t: string) => norm(t).replace(/ /g, "");
   // En los guiones viejos (sin `respuesta`), un hashtag que solo aparece en las frases que dicen de quién es la marca también la cuenta
   const delatan = sinRespuesta(g) ? pegado(g.caption.split(/(?<=[.!?])\s+/).filter((f) => !f.includes("?") && DE_QUIEN.test(f)).join(" ")) : "";
@@ -336,12 +340,12 @@ export function captionInstagram(g: Guion) {
   return [
     lineaDia(g),
     primeraLinea(g, p.titulo, p.gancho),
-    conBusqueda(g, cuerpoCorto(g, p.parrafos, ia ? 420 : 300)),
+    conBusqueda(g, cuerpoCorto(g, p.parrafos, ia || esTema(g) ? 420 : 300)),
     preguntaFinal(g, p.titulo, p.pregunta),
     llamadoMarca(g, "instagram"),
     [g.dia ? "" : `📤 Mándaselo ${envio}.`, seguirPor(g, "ig")].filter(Boolean).join("\n"),
     m.buscador ? `🔎 En el enlace del perfil: el dueño de cualquier marca${hayCanal(g) ? " y mi canal de WhatsApp" : ""}.` : "",
-    [fuentesCortas(p.fuentes), ia ? "" : fotosPropias(g) ? `Fotos: ${m.fotografo}.` : `Fotos: ${bancos(g)} (créditos en el video).`, notaImagenes(g)].filter(Boolean).join(" "),
+    [fuentesCortas(p.fuentes), ia || esTema(g) ? "" : fotosPropias(g) ? `Fotos: ${m.fotografo}.` : `Fotos: ${bancos(g)} (créditos en el video).`, notaImagenes(g)].filter(Boolean).join(" "),
     etiquetas(g, "ig").join(" "),
   ].filter(Boolean).join("\n\n");
 }

@@ -16,7 +16,7 @@
   "respuesta": [
     "quitó las nubes"
   ],
-  "caption": "¿Por qué hace tanto calor en Colombia si en diciembre el sol nos llega con menos fuerza? Por la inclinación de la Tierra, a las ciudades andinas les llega en diciembre cerca de 12 % menos energía del sol que en marzo. Y aun así, entre el 1 y el 19 de diciembre de 2026 el Ideam contó 53 récords diarios de temperatura máxima en 50 estaciones (datos preliminares). El más alto: 42,2 °C en Natagaima, Tolima, el 16 de diciembre; el anterior era 41,4 °C, de 2015. Bogotá llegó a 24,3 °C el 17 y pasó una marca de 1997.\n\nLo que cambió fue el Pacífico. Con El Niño los vientos alisios se debilitan y el agua caliente vuelve hacia América: en noviembre, frente a Ecuador y Perú, el mar estuvo 5 °C por encima de lo normal (NOAA). El aire sube sobre esa agua, baja seco sobre el norte de Suramérica y se forman menos nubes. Con menos lluvia, el suelo se seca y deja de refrescar al evaporarse.\n\nEl Niño no lo explica todo: también pesan la temporada seca, el asfalto de las ciudades y el calentamiento del planeta. Para la NOAA es un evento “muy fuerte”, su categoría más alta, y para el Ideam enero sería el mes más crítico. En días así: agua, sombra y nadie solo en un carro cerrado.\n\nLas imágenes son una recreación en 3D; la mancha del mar no es un mapa de datos.\n\nFuentes: Ideam (Infobae, 20 dic. 2026), El Tiempo (18 dic. 2026), NOAA (The Watchers, 10 dic. 2026), NOAA JetStream, Cuaderno de nubes, de Luis F. Molina (23 dic. 2026).",
+  "caption": "¿Por qué hace tanto calor en Colombia si en diciembre el sol nos llega con menos fuerza? Por la inclinación de la Tierra, a las ciudades andinas les llega en diciembre cerca de 12 % menos energía del sol que en marzo, sin contar las nubes. Y aun así, entre el 1 y el 19 de diciembre de 2026 el Ideam contó 53 récords diarios de temperatura máxima en 50 estaciones (datos preliminares). El más alto: 42,2 °C en Natagaima, Tolima, el 16 de diciembre; el anterior era 41,4 °C, de 2015. Bogotá llegó a 24,3 °C el 17 y pasó una marca de 1997.\n\nLo que cambió fue el Pacífico. Con El Niño los vientos alisios se debilitan y el agua caliente vuelve hacia América: en noviembre, frente a Ecuador y Perú, el mar estuvo 5 °C por encima de lo normal (NOAA). El aire sube sobre esa agua, baja seco sobre el norte de Suramérica y se forman menos nubes. Con menos lluvia, el suelo se seca y deja de refrescar al evaporarse.\n\nEl Niño no lo explica todo: también pesan la temporada seca, el asfalto de las ciudades y el calentamiento del planeta. Para la NOAA es un evento “muy fuerte”, su categoría más alta, y para el Ideam enero sería el mes más crítico. En días así: agua, sombra y nadie solo en un carro cerrado.\n\nLas imágenes son una recreación en 3D; la mancha del mar no es un mapa de datos.\n\nFuentes: Ideam (Infobae, 20 dic. 2026), El Tiempo (18 dic. 2026), NOAA (The Watchers, 10 dic. 2026), NOAA JetStream, Cuaderno de nubes, de Luis F. Molina (23 dic. 2026).",
   "hashtags": [
     "#Calor",
     "#Colombia",
@@ -31,6 +31,7 @@
     "pregunta": "¿A cuánto llegó el termómetro donde vives?",
     "busqueda": "¿Por qué hace tanto calor en Colombia?"
   },
+  "experimento": "tema",
   "fijado": "Ciudad y grados: ¿a cuánto llegó donde vives? 🌡️👇",
   "escenas": [
     {
@@ -47,7 +48,7 @@
             "haz": {
               "toma": "termometro",
               "p": {
-                "desde": 29,
+                "desde": 31,
                 "hasta": 42.2,
                 "t0": 0.1,
                 "tarda": 3.0

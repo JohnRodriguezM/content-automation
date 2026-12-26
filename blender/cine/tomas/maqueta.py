@@ -39,7 +39,9 @@ def agua():
 def tierra():
     m, n, b, _ = M.nuevo("monte"); g = n("ShaderNodeNewGeometry"); P = g.outputs["Position"]; z = n("ShaderNodeSeparateXYZ", {"Vector": P}).outputs[2]; up = n.v("DOT_PRODUCT", g.outputs["Normal"], (0, 0, 1)); r = n.ruido(P, 55, 6, 0.68); s = n("ShaderNodeValue"); ba = n.ruido(n("ShaderNodeMapping", {"Vector": P, "Scale": (5.0, 5.0, 62.0)}).outputs[0], 1.3, 6, 0.70, 0.9)
     bos = n.mezcla(n.rango(r, 0.35, 0.65), (0.016, 0.060, 0.012), (0.050, 0.120, 0.020)); seco = n.mezcla(n.rango(r, 0.35, 0.65), (0.240, 0.140, 0.052), (0.420, 0.270, 0.105)); ve = n.mezcla(n.m("MULTIPLY", s.outputs[0], n.rango(n.ruido(P, 9, 4), 0.25, 0.62, 0.72, 1.0)), bos, seco); ro = n.mezcla(n.rango(r, 0.3, 0.7), (0.080, 0.066, 0.055), (0.190, 0.160, 0.130)); c = n.mezcla(n.rango(up, 0.80, 0.55), ve, ro); c = n.mezcla(n.rango(n.m("ADD", z, n.m("MULTIPLY", r, 0.03)), 0.128, 0.146), c, (0.72, 0.74, 0.78))
-    cor = n.mezcla(n.rango(ba, 0.35, 0.65), (0.050, 0.032, 0.024), (0.255, 0.165, 0.098)); n.pon(b, "Base Color", n.mezcla(n.rango(up, 0.22, 0.10), c, cor)); n.pon(b, "Roughness", 0.86); n.pon(b, "Normal", n("ShaderNodeBump", {"Strength": 0.7, "Distance": 0.0030, "Height": n.ruido(P, 210, 5, 0.7)}).outputs[0]); return m, s.outputs[0]
+    zz = n.m("ADD", z, n.m("ADD", n.m("MULTIPLY", n.m("SUBTRACT", n.ruido(P, 11, 5, 0.6, 0.4), 0.5), 0.040), n.m("MULTIPLY", n.m("SUBTRACT", ba, 0.5), 0.022))); rc = n("ShaderNodeValToRGB", {"Fac": n.rango(zz, F, 0.045, suave=False)}); q_ = rc.color_ramp.elements; q_[0].color = (0.050, 0.047, 0.045, 1); q_[1].color = (0.040, 0.024, 0.014, 1)
+    for a_, c_ in ((0.20, (0.105, 0.098, 0.090)), (0.27, (0.060, 0.050, 0.043)), (0.40, (0.205, 0.128, 0.066)), (0.52, (0.270, 0.175, 0.092)), (0.57, (0.165, 0.062, 0.030)), (0.70, (0.215, 0.082, 0.038)), (0.76, (0.052, 0.031, 0.019))): y_ = q_.new(a_); y_.color = (*c_, 1)
+    pi = n.rango(n.ruido(P, 120, 3, 0.75), 0.60, 0.68); cor = n.mezcla(n.m("MULTIPLY", pi, 0.6), n.v("SCALE", rc.outputs[0], esc=n.rango(n.ruido(P, 60, 6, 0.7), 0.25, 0.75, 0.62, 1.35)), (0.25, 0.225, 0.195)); n.pon(b, "Base Color", n.mezcla(n.rango(up, 0.22, 0.10), c, cor)); n.pon(b, "Roughness", 0.86); n.pon(b, "Normal", n("ShaderNodeBump", {"Strength": 0.7, "Distance": 0.0030, "Height": n.ruido(P, 210, 5, 0.7)}).outputs[0]); return m, s.outputs[0]
 def algodon(seed):
     """Un copo: esfera deformada, con pelusa."""
     import bmesh
@@ -59,7 +61,7 @@ def arma(p):
     def nube(c, l, k0, tierra_):
         n_ = 15
         for k in range(n_):
-            u = (k + 0.5) / n_ * 2 - 1; r = l * (0.17 + 0.20 * (1 - u * u)) * rn.uniform(0.75, 1.2); d = Vector((u * l * 0.60 + rn.uniform(-.08, .08) * l, rn.uniform(-0.24, 0.24) * l, r * 0.55 + rn.uniform(0, 0.20) * l * (1 - u * u))); o = Z.copia("copo", me[rn.randrange(5)], tuple(Vector(c) + d), (rn.uniform(0, 6), rn.uniform(0, 6), rn.uniform(0, 6))); copos.append((o, Vector(c) + d, r, tn + k0 + rn.uniform(0, 0.75) if tierra_ else 99, rn.uniform(0, 6))); T.mov.append(o)
+            u = (k + 0.5) / n_ * 2 - 1; r = l * (0.17 + 0.20 * (1 - u * u)) * rn.uniform(0.75, 1.2); d = Vector((u * l * 0.60 + rn.uniform(-.08, .08) * l, rn.uniform(-0.24, 0.24) * l, r * 0.55 + rn.uniform(0, 0.20) * l * (1 - u * u))); o = Z.copia("copo", me[rn.randrange(5)], tuple(Vector(c) + d), (rn.uniform(0, 6), rn.uniform(0, 6), rn.uniform(0, 6))); copos.append((o, Vector(c) + d, r, tn + 0.7 * k0 + rn.uniform(0, 0.42) if tierra_ else 99, rn.uniform(0, 6))); T.mov.append(o)
     for c, l, k0 in (((0.070, -0.110, 0.150), 0.092, 0.00), ((0.185, -0.090, 0.182), 0.110, 0.14), ((0.262, 0.030, 0.205), 0.104, 0.34), ((0.120, 0.045, 0.176), 0.108, 0.22), ((0.035, 0.105, 0.150), 0.080, 0.10), ((0.245, -0.150, 0.168), 0.076, 0.30), ((0.215, 0.140, 0.212), 0.090, 0.42)): nube(c, l, k0, True)
     for c, l in (((-0.190, 0.050, 0.275), 0.135), ((-0.095, -0.055, 0.292), 0.112), ((-0.245, -0.085, 0.262), 0.095)): nube(c, l, 0, False)
     # el aire: hilos de luz, naranja al subir y azul al bajar
@@ -82,6 +84,6 @@ def arma(p):
     mv = T.camara(cam, ruta, DUR, curva=lambda k: lim(k), temblor=0.0020)
     def anima(q):
         mv(q); t.outputs[0].default_value = q; ra.default_value = q; k = suave((q - tn) / 2.4); sec.default_value = k; so.data.energy = 95 * suave((q - tn - 0.15) / 1.0)
-        for o, c, r, ti, f in copos: u = lim((q - ti) / 0.95); v = r * (1 - u) ** 0.75 * (1 + 0.10 * math.sin(math.pi * u)); o.scale = (max(v, 1e-5),) * 3; o.location = c + Vector((0.004 * math.sin(q * .5 + f), 0.003 * math.sin(q * .4 + f * 2), 0.004 * math.sin(q * .6 + f) + 0.045 * u * u))
+        for o, c, r, ti, f in copos: u = lim((q - ti) / 0.72); v = r * (1 - u) ** 0.75 * (1 + 0.10 * math.sin(math.pi * u)); o.scale = (max(v, 1e-5),) * 3; o.location = c + Vector((0.004 * math.sin(q * .5 + f), 0.003 * math.sin(q * .4 + f * 2), 0.004 * math.sin(q * .6 + f) + 0.045 * u * u))
     T.anima = anima
     return T

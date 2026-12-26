@@ -57,14 +57,14 @@ def arma(p):
         a = -1.25 + 2.5 * k / 16; l = 0.62 * (1 - 0.35 * abs(a) / 1.25); V, C = [], []
         for i in range(9): u = i / 8; w = 0.021 * math.sin(math.pi * min(1, u * 0.96 + 0.04)) ** 0.8; x, z = math.sin(a) * l * u, -math.cos(a) * l * u + 0.10 * u * u; V += [(x - w * math.cos(a), 0.05 * u * u, z - w * math.sin(a)), (x + w * math.cos(a), 0.05 * u * u, z + w * math.sin(a))]
         C = np.array([(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(8)]); o = M.malla_obj(f"hoja{k}", np.array(V), C, None, None, ho); o.parent = pal
-    s = bpy.data.lights.new("sol", "SUN"); s.energy = 6.4; s.angle = 0.012; s.color = M.temp(4300); so = bpy.data.objects.new("sol", s); bpy.context.scene.collection.objects.link(so); so.location = (-1.5, -2.0, 1.7); M.mirar(so, (0, 0, 0))
-    M.luz("cielo", (1.3, -1.6, 0.9), (0, 0, 0), 5.5, (1.6, 1.6), (0.36, 0.58, 1.0)); M.luz("filo", (0.55, -0.16, 0.10), (0, 0, 0.02), 1.6, (0.10, 0.7), (1.0, 0.62, 0.30)); M.luz("rebote", (0, -0.9, -1.2), (0, 0, 0), 1.6, (1.4, 0.8), (1.0, 0.66, 0.38))
+    s = bpy.data.lights.new("sol", "SUN"); s.energy = 7.4; s.angle = 0.012; s.color = M.temp(4300); so = bpy.data.objects.new("sol", s); bpy.context.scene.collection.objects.link(so); so.location = (-1.5, -2.0, 1.7); M.mirar(so, (0, 0, 0))
+    M.luz("cielo", (1.3, -1.6, 0.9), (0, 0, 0), 8.0, (1.6, 1.6), (0.36, 0.58, 1.0)); M.luz("filo", (0.55, -0.16, 0.10), (0, 0, 0.02), 1.6, (0.10, 0.7), (1.0, 0.62, 0.30)); M.luz("rebote", (0, -0.9, -1.2), (0, 0, 0), 1.6, (1.4, 0.8), (1.0, 0.66, 0.38))
     cam = base.camara((0, -0.5, 0), (0, 0, 0), 70, 4.5); cam.data.clip_start = 0.004
     def temp(t): k = lim((t - t0) / ta); return mix(g0, g1, 1 - (1 - k) ** 2.2) + 0.05 * math.sin(t * 9) * (1 if 0 < k < 1 else 0)
     from toma import pulso
     def anima(t):
         z = alt(temp(t)); col.scale = (1, 1, z - L0); men.location = (0, -0.0105, z); q = suave(lim((t - 0.35) / (DUR - 0.9))); zs = alt(temp(max(0, t - 0.10))); r = pulso(t, 0.0008, 2.0)
-        if cerca: d = mix(0.62, 0.245, q); zc = mix(0.196, zs + 0.012, q)   # arranca abierta (arriba queda la pared oscura para el título) y se acerca a la marca
+        if cerca: d = mix(0.70, 0.245, q); zc = mix(0.141, zs + 0.012, q)   # arranca abierta (arriba queda la pared oscura para el título) y se acerca a la marca
         else: d = mix(0.235, 0.300, q); zc = zs + 0.010
         cam.location = (mix(0.120, 0.042, q) + r[0], -d, zc - mix(0.085, 0.034, q) + r[1]); M.mirar(cam, (0.004 + r[2], -0.008, zc)); cam.data.lens = 64; cam.data.dof.focus_distance = (Vector((0, -0.012, zs)) - cam.location).length; pal.rotation_euler = (0, 0.10 * math.sin(t * 1.3) + 0.05 * math.sin(t * 2.9), 0.06 * math.sin(t * 0.9))
     T.mov.append(cam); T.props += [(cam.data, "lens"), (cam.data.dof, "focus_distance")]; T.anima = anima
