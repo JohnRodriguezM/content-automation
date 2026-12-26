@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-28-local-aviso-seis-meses",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Sin aviso de [[6 meses]], te quedas",
+    "dato": "Art. 520, Código de Comercio",
+    "foto": "1.1",
+    "serie": "Tu local · 3/7"
+  },
+  "tema": "Desahucio del local comercial (art. 520 del Código de Comercio): si el propietario quiere el local para sí o para obras, debe avisar con no menos de seis meses de anticipación; si no, el contrato se entiende renovado en las mismas condiciones y por el mismo término",
+  "pregunta_principal": "¿Te pueden pedir el local de un día para otro?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Te piden el local para el 31? Debían avisar seis meses antes.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "seis meses"
+      ],
+      "titulo": "Aviso: [[6 meses]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el desahucio del artículo 520. Protege a quien lleva dos años en el local.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "520"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2 años",
+          "etiqueta": "en el local para tener la protección",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Si el dueño lo quiere para él o para obras, debe avisarte seis meses antes, mínimo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "seis meses antes"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6 meses",
+          "etiqueta": "de aviso, como mínimo",
+          "icono": "reloj",
+          "progreso": 0.5
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] ¿Y si no avisó a tiempo? El contrato se entiende renovado.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "renovado"
+      ],
+      "segun": "según el Tribunal de Medellín",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Sin aviso",
+            "texto": "a tiempo",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "Renovado",
+            "texto": "mismas condiciones",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En las mismas condiciones y por el mismo término del contrato inicial.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mismo término"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Mismas condiciones, [[mismo término]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Ojo: no aplica si incumpliste, ni si una autoridad ordena desocupar.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "incumpliste"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Si incumpliste: no aplica"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Orden de autoridad: no aplica"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Guarda el aviso y revisa su fecha. Con dudas, consulta a un abogado.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la fecha"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Revisa [[la fecha]] del aviso",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Te han pedido el local alguna vez?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Cuando el propietario quiere el local para sí o para un establecimiento suyo distinto, o para reconstruirlo, repararlo o demolerlo (numerales 2 y 3 del artículo 518), el artículo 520 del Código de Comercio le exige desahuciar al arrendatario con no menos de seis meses de anticipación a la fecha de terminación del contrato. Aplica a quien tiene derecho de renovación: dos años consecutivos en el local con el mismo establecimiento.\n\nSi no avisa así, el contrato se considera renovado o prorrogado en las mismas condiciones y por el mismo término del contrato inicial, como recuerda el Tribunal Superior de Medellín en una sentencia de 2024. La excepción es que una autoridad ordene desocupar o demoler. Según Gerencie, para la causal de incumplimiento no hay desahucio legal. Revisa tu caso con tu abogado.\n\nFuentes: Código de Comercio art. 520, Tribunal Superior de Medellín (19 feb. 2024), Gerencie (4 sep. 2026).",
+  "hashtags": [
+    "#ArriendoLocal",
+    "#LocalComercial",
+    "#CodigoDeComercio",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 520: desahucio con no menos de seis meses en los casos 2 y 3 del art. 518; si no, se entiende renovado en las mismas condiciones y término; salvo orden de autoridad",
+      "url": "https://leyes.co/codigo_de_comercio/520.htm"
+    },
+    {
+      "afirmacion": "Tribunal Superior de Medellín, 19 feb. 2024: sin desahucio de seis meses el contrato se considera renovado en las mismas condiciones y por el mismo término",
+      "url": "https://tribunalmedellin.com/images/decisiones/civil/2023/05001310301620190011501.pdf"
+    },
+    {
+      "afirmacion": "Para la causal de incumplimiento no hay desahucio legal",
+      "url": "https://www.gerencie.com/renovacion-del-contrato-de-arrendamiento-de-local-comercial.html"
+    }
+  ]
+}

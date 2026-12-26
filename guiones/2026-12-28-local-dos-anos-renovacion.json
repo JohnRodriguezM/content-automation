@@ -1,0 +1,226 @@
+{
+  "id": "2026-12-28-local-dos-anos-renovacion",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "[[2 años]] en tu local: a renovar",
+    "dato": "Art. 518, Código de Comercio",
+    "foto": "1.1",
+    "serie": "Tu local · 2/7"
+  },
+  "tema": "Derecho de renovación del arriendo de local comercial (art. 518 del Código de Comercio): tras dos años consecutivos con el mismo establecimiento, el arrendatario puede exigir la renovación salvo incumplimiento, necesidad del propietario para un negocio sustancialmente distinto u obras; el art. 524 hace imperativas estas normas",
+  "pregunta_principal": "¿Sabías que dos años en el local te dan derecho a quedarte?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Dos años en el mismo local te dan un derecho.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Dos años"
+      ],
+      "titulo": "[[2 años]] = renovar"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo dice el artículo 518 del Código de Comercio. Dos años seguidos con el mismo establecimiento.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "518"
+      ],
+      "segun": "según el Código de Comercio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2 años",
+          "etiqueta": "seguidos, con el mismo negocio",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Cumplidos, al vencer el contrato puedes renovarlo. Aunque el dueño no quiera.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "renovarlo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Derecho a [[renovar]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero hay tres casos en que puede negarse.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres casos"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Si incumpliste el contrato"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Si lo necesita para él"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Si hay obra o demolición"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y si lo pide para él, tiene que ser para un negocio sustancialmente distinto al tuyo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "distinto"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Para un negocio [[distinto]]",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] No se renuncia en el contrato: el artículo 524 manda sobre lo firmado.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no se renuncia"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Cláusula en contra: [[no vale]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Paga al día y guarda la prueba de cuándo entraste. Incumplir te quita el derecho.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Paga al día"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Paga al día"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Guarda la fecha de entrada"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántos años llevas en tu local?",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 518 del Código de Comercio da al empresario que ha ocupado un local en arriendo no menos de dos años consecutivos con un mismo establecimiento de comercio el derecho a renovar el contrato cuando vence. Según Gerencie, los dos años se cuentan desde la ocupación y aplica también a oficinas, bodegas y consultorios.\n\nEl arrendador solo puede negarse en tres casos: si el arrendatario incumplió el contrato, si necesita el inmueble para su habitación o para un establecimiento suyo con una empresa sustancialmente distinta, o si debe reconstruirlo, repararlo con obras que exijan desocuparlo o demolerlo. El Tribunal Superior de Medellín recoge esa regla en una sentencia de 2024. Por el artículo 524, estas normas son imperativas: una cláusula que renuncie a la renovación no produce efectos, explica Gerencie. Revisa tu caso con tu abogado.\n\nFuentes: Código de Comercio art. 518 y 524, Gerencie (4 sep. 2026), Tribunal Superior de Medellín (19 feb. 2024).",
+  "hashtags": [
+    "#ArriendoLocal",
+    "#LocalComercial",
+    "#CodigoDeComercio",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 518: dos años consecutivos con el mismo establecimiento; tres excepciones",
+      "url": "https://leyes.co/codigo_de_comercio/518.htm"
+    },
+    {
+      "afirmacion": "Dos años desde la ocupación; aplica a oficinas, bodegas y consultorios; causales; art. 524 imperativo, la renuncia no produce efectos",
+      "url": "https://www.gerencie.com/renovacion-del-contrato-de-arrendamiento-de-local-comercial.html"
+    },
+    {
+      "afirmacion": "Tribunal Superior de Medellín, 19 feb. 2024: derecho de renovación tras no menos de dos años consecutivos",
+      "url": "https://tribunalmedellin.com/images/decisiones/civil/2023/05001310301620190011501.pdf"
+    }
+  ]
+}

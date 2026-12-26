@@ -1,0 +1,215 @@
+{
+  "id": "2026-12-28-local-subarriendo-mitad",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Subarrendar: hasta [[la mitad]]",
+    "dato": "Art. 523, Código de Comercio",
+    "foto": "1.1",
+    "serie": "Tu local · 5/7"
+  },
+  "tema": "Subarriendo y cesión del local comercial (art. 523 del Código de Comercio): sin autorización del arrendador no se puede subarrendar totalmente el local; hasta la mitad, sin lesionar sus derechos ni cambiar el uso pactado; subarrendar más de la mitad sin autorización es incumplimiento; la cesión del contrato requiere autorización",
+  "pregunta_principal": "¿Puedes subarrendar parte de tu local?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Te sobra espacio en el local? Puedes subarrendar, pero no todo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no todo"
+      ],
+      "titulo": "Hasta [[la mitad]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El artículo 523 dice que no puedes subarrendar todo el local sin autorización del dueño.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "523"
+      ],
+      "segun": "según el Código de Comercio",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Todo el local: [[con autorización]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hasta la mitad, sí. Sin perjudicar al dueño y sin cambiar el uso que pactaron.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "la mitad"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "50 %",
+          "etiqueta": "del local, como máximo",
+          "icono": "edificio",
+          "progreso": 0.5
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Más de la mitad sin permiso es incumplimiento. Y te quita el derecho a renovar.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "incumplimiento"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "≤ 50 %",
+            "texto": "sí, con condiciones",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "> 50 %",
+            "texto": "solo con autorización",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Y ceder el contrato completo a otro? Solo si el arrendador lo autoriza.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ceder"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ceder: [[si lo autoriza]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si vas a compartir el local, pide la autorización por escrito. Y lee qué dice tu contrato.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Autorización [[por escrito]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Así un ingreso extra no termina costándote el local.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ingreso extra"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ingreso extra, [[sin perder el local]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Compartirías tu local con otro negocio?",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 523 del Código de Comercio prohíbe al arrendatario subarrendar totalmente los locales sin autorización expresa o tácita del arrendador. Puede subarrendar hasta la mitad, siempre que no lesione los derechos del arrendador ni cambie el uso previsto en el contrato. Una guía sobre arriendo de locales publicada por Ámbito Jurídico lo resume así: se puede subarrendar hasta un 50 % sin el permiso del arrendador; para el 100 %, se necesita su consentimiento.\n\nSegún Gerencie, subarrendar más de la mitad o ceder el contrato sin autorización es incumplimiento, y el incumplimiento es una de las causales para que el dueño no renueve (artículo 518). La cesión del contrato es válida cuando la autoriza el arrendador. Revisa tu contrato con tu abogado.\n\nFuentes: Código de Comercio art. 523 y 518, Ámbito Jurídico (2025), Gerencie (4 sep. 2026).",
+  "hashtags": [
+    "#ArriendoLocal",
+    "#LocalComercial",
+    "#CodigoDeComercio",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 523: no subarrendar totalmente sin autorización; hasta la mitad sin lesionar derechos ni cambiar uso; cesión válida cuando la autorice el arrendador",
+      "url": "https://leyes.co/codigo_de_comercio/523.htm"
+    },
+    {
+      "afirmacion": "Guía: subarrendar hasta 50 % sin permiso; 100 % con consentimiento; subarrendar sin autorización es causal de restitución",
+      "url": "https://www.ambitojuridico.com/sites/default/files/2025-09/DOCUMENTO-Minjusticia-2025(Quedebohacersiquieroarrendarunlocalcomercial).pdf"
+    },
+    {
+      "afirmacion": "Subarrendar más de la mitad o ceder sin autorización es incumplimiento; incumplimiento es causal para no renovar",
+      "url": "https://www.gerencie.com/renovacion-del-contrato-de-arrendamiento-de-local-comercial.html"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "2026-12-28-local-preferencia-60-dias",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Local reconstruido: [[primero tú]]",
+    "dato": "Art. 521, Código de Comercio",
+    "foto": "1.1",
+    "serie": "Tu local · 6/7"
+  },
+  "tema": "Derecho de preferencia del arrendatario de local comercial (art. 521 del Código de Comercio): en los locales reparados, reconstruidos o nuevos, el arrendatario anterior es preferido en igualdad de condiciones y sin primas; el propietario avisa con 60 días de anticipación y el comerciante responde con no menos de 30 días",
+  "pregunta_principal": "¿Te sacaron del local por una obra? Tienes prioridad para volver",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Te sacaron por una obra. Cuando termine, tienes prioridad.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "prioridad"
+      ],
+      "titulo": "Prioridad: [[tú]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El artículo 521 te da preferencia en los locales reparados, reconstruidos o nuevos.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "preferencia"
+      ],
+      "segun": "según el Código de Comercio",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Reparados"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Reconstruidos"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "De nueva edificación"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En igualdad de condiciones, y sin pagar primas aparte del canon.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin pagar primas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sin [[primas]] extra",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] El dueño debe avisarte con al menos 60 días cuándo puede entregar el local.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "60 días"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "60 días",
+            "texto": "aviso del dueño",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "30 días",
+            "texto": "tu respuesta, antes",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y tú respondes, con no menos de 30 días antes de esa fecha, si lo tomas o no.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 días"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 días",
+          "etiqueta": "antes de la entrega para responder",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿No se ponen de acuerdo en el canon? Lo fijan peritos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "peritos"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Canon en disputa: [[peritos]]",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Al entregar, deja por escrito dónde avisarte. Si no te enteras, no alcanzas a responder.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Deja [[dónde avisarte]]",
+          "icono": "celular"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Volverías al mismo local o buscarías otro?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Cuando un local se desocupa para repararlo, reconstruirlo o levantar una nueva edificación, el artículo 521 del Código de Comercio da al arrendatario anterior preferencia para volver a arrendarlo, en igualdad de condiciones y sin pagar primas o valores especiales distintos del canon. Si no hay acuerdo sobre el canon, lo fijan peritos.\n\nEl parágrafo fija los plazos: el propietario debe avisar al comerciante, por lo menos con sesenta días de anticipación, la fecha en que puede entregar los locales, y el comerciante debe responder, con no menos de treinta días de anterioridad a esa fecha, si ejerce o no la preferencia. Si los locales nuevos son menos que los anteriores, se prefiere a los arrendatarios más antiguos. Gerencie recuerda que esa preferencia aplica cuando la renovación no se dio por remodelación o reconstrucción. Revisa tu caso con tu abogado.\n\nFuentes: Código de Comercio art. 521, Gerencie (4 sep. 2026), Ámbito Jurídico (2025).",
+  "hashtags": [
+    "#ArriendoLocal",
+    "#LocalComercial",
+    "#CodigoDeComercio",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 521: preferencia en igualdad de condiciones sin primas; canon por peritos; aviso de 60 días del propietario; respuesta con no menos de 30 días; preferencia a los más antiguos",
+      "url": "https://leyes.co/codigo_de_comercio/521.htm"
+    },
+    {
+      "afirmacion": "Preferencia del arrendatario cuando la renovación no se dio por remodelación o reconstrucción",
+      "url": "https://www.gerencie.com/renovacion-del-contrato-de-arrendamiento-de-local-comercial.html"
+    },
+    {
+      "afirmacion": "Guía: derecho a ser preferido para el arriendo tras reparaciones o construcciones",
+      "url": "https://www.ambitojuridico.com/sites/default/files/2025-09/DOCUMENTO-Minjusticia-2025(Quedebohacersiquieroarrendarunlocalcomercial).pdf"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": "2026-12-28-local-obra-tres-meses",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Sin obra en [[3 meses]]: te indemniza",
+    "dato": "Art. 522, Código de Comercio",
+    "foto": "1.1",
+    "serie": "Tu local · 4/7"
+  },
+  "tema": "Indemnización al arrendatario de local comercial (art. 522 del Código de Comercio): si el propietario no da al local el destino anunciado, no inicia las obras dentro de los tres meses siguientes a la entrega, o lo arrienda o usa para negocios similares, debe indemnizar lucro cesante, gastos de nueva instalación, indemnizaciones laborales y mejoras",
+  "pregunta_principal": "¿Qué pasa si te sacan por una obra que nunca empieza?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Te sacaron del local por una obra. Tres meses después, nada.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Tres meses"
+      ],
+      "titulo": "Obra en [[3 meses]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Puede no renovarte si va a reparar, reconstruir o demoler.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "reparar"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Reparar o reconstruir"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Demoler"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Usarlo para él"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El artículo 522 le da tres meses desde la entrega para empezar.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres meses"
+      ],
+      "segun": "según el Código de Comercio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "3 meses",
+          "etiqueta": "para empezar la obra",
+          "icono": "reloj",
+          "progreso": 0.25
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Si no cumple, o lo arrienda a otro, o monta un negocio parecido, te indemniza.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "indemniza"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Te debe [[indemnizar]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo estiman peritos: lo que dejaste de ganar y el costo de instalarte en otro lado.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "peritos"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Lo que dejaste de ganar"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Gastos de la nueva instalación"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "También indemnizaciones de trabajadores por el cierre y las mejoras que hiciste.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mejoras"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Indemnizaciones laborales"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Mejoras necesarias y útiles"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Anota la fecha de entrega. Y vuelve a mirar el local en tres meses.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "anota la fecha"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Anota [[la fecha]] de entrega",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Volverías a mirar tu antiguo local?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El propietario puede negarse a renovar el arriendo de un local si lo necesita para un establecimiento suyo distinto o si debe repararlo, reconstruirlo o demolerlo (artículo 518 del Código de Comercio). Pero el artículo 522 le exige cumplir: si no da a los locales el destino indicado o no inicia las obras dentro de los tres meses siguientes a la entrega, debe indemnizar al arrendatario según estimación de peritos. Lo mismo si arrienda los locales o los usa para negocios similares a los del arrendatario.\n\nLa indemnización incluye el lucro cesante, los gastos indispensables de la nueva instalación, las indemnizaciones de los trabajadores despedidos por el cierre o traslado y el valor actual de las mejoras necesarias y útiles. Según Gerencie, si el arrendador se negó sin invocar causal, la reclamación es por incumplimiento y se prueba en juicio. Revisa tu caso con tu abogado.\n\nFuentes: Código de Comercio art. 518 y 522, Gerencie (4 sep. 2026).",
+  "hashtags": [
+    "#ArriendoLocal",
+    "#LocalComercial",
+    "#CodigoDeComercio",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 522: tres meses desde la entrega para iniciar obras; indemnización por peritos: lucro cesante, gastos de nueva instalación, indemnizaciones laborales, mejoras; también si arrienda o usa para negocios similares",
+      "url": "https://leyes.co/codigo_de_comercio/522.htm"
+    },
+    {
+      "afirmacion": "Causales del art. 518 para no renovar",
+      "url": "https://leyes.co/codigo_de_comercio/518.htm"
+    },
+    {
+      "afirmacion": "Art. 522: tres meses siguientes a la entrega; indemnización según estimación de peritos; sin causal, reclamación por incumplimiento",
+      "url": "https://www.gerencie.com/renovacion-del-contrato-de-arrendamiento-de-local-comercial.html"
+    }
+  ]
+}

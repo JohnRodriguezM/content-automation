@@ -1,0 +1,220 @@
+{
+  "id": "2026-12-28-sismo-prorroga-arriendo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Sismo: prórroga de [[6 meses]]",
+    "dato": "Decreto 1423 de 2026",
+    "foto": "1.1",
+    "serie": "Tu local · 7/7"
+  },
+  "tema": "Decreto 1423 de 2026 de MinVivienda por el sismo del 10 de agosto: los contratos de arriendo de vivienda y locales con afectación directa acreditada que vencen entre el 10 de agosto y el 31 de diciembre de 2026 se prorrogan seis meses a pedido del arrendatario; el reajuste anual se aplaza seis meses sin intereses de mora y no se condonan deudas",
+  "pregunta_principal": "¿Tu local quedó afectado por el sismo y el contrato vence el 31?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Tu contrato vence el 31? Si te afectó el sismo, hay prórroga.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "prórroga"
+      ],
+      "titulo": "Prórroga: [[6 meses]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el Decreto 1423, por el sismo de agosto. Cubre vivienda y locales.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1423"
+      ],
+      "segun": "según MinVivienda",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1423",
+          "etiqueta": "decreto de 2026, por el sismo",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Contratos que vencen del 10 de agosto al 31 de diciembre: seis meses más, si los pides.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "seis meses más"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "10 ago.",
+            "texto": "desde",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "31 dic.",
+            "texto": "hasta: vencimientos",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Ojo: solo con afectación directa acreditada por gestión del riesgo.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "afectación directa"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Solo con [[afectación directa]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y el reajuste del canon se aplaza seis meses, sin intereses de mora.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "se aplaza"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6 meses",
+          "etiqueta": "de aplazamiento del reajuste",
+          "icono": "reloj",
+          "progreso": 0.5
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "No perdona deudas. Y tiene excepciones, como riesgo de colapso.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "No perdona deudas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "El canon se sigue debiendo"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Excepción: riesgo de colapso"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Pídela por escrito, con la prueba de la afectación. Revísalo con tu abogado.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Pídela [[por escrito]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio quedó en zona afectada?",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El Decreto 1423 del 17 de septiembre de 2026 del Ministerio de Vivienda tomó medidas para arriendos de vivienda y locales comerciales tras el sismo del 10 de agosto. Los contratos que venzan entre el 10 de agosto y el 31 de diciembre de 2026 se prorrogan seis meses si el arrendatario lo pide (art. 5), y el reajuste anual del canon se aplaza seis meses, para pagarse después en cuotas sin intereses de mora (art. 4).\n\nNo aplica a todo un municipio: solo a personas, contratos e inmuebles con afectación directa acreditada por el Sistema Nacional de Gestión del Riesgo, en los municipios del Decreto 1261 de 2026. No condona deudas, y la prórroga tiene excepciones, como los inmuebles totalmente inhabitables o con riesgo de colapso, según el decreto y Semana. Revisa tu caso con tu abogado.\n\nFuentes: Ministerio de Vivienda, Decreto 1423 (17 sep. 2026), Semana (15 oct. 2026).",
+  "hashtags": [
+    "#ArriendoLocal",
+    "#LocalComercial",
+    "#CodigoDeComercio",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Decreto 1423 de 2026: vivienda y locales; afectación directa acreditada; prórroga de seis meses para contratos que vencen entre el 10 ago. y el 31 dic. 2026 a solicitud del arrendatario; reajuste aplazado seis meses sin intereses de mora; no condona; excepciones por inhabitabilidad o riesgo de colapso",
+      "url": "https://www.minvivienda.gov.co/sites/default/files/normativa/decreto-no.-1423-del-17-de-septiembre-de-2026.pdf"
+    },
+    {
+      "afirmacion": "Medidas del Decreto 1423 de 2026 tras el sismo del 10 de agosto: aplazamiento de reajustes por seis meses, prórroga extraordinaria de seis meses, excepciones",
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/que-pasara-con-los-arriendos-tras-el-sismo-estas-son-las-medidas-para-propietarios-e-inquilinos/202619/"
+    }
+  ]
+}

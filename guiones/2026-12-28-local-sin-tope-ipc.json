@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-28-local-sin-tope-ipc",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tu local: [[sin tope]] del IPC",
+    "dato": "El de vivienda sí lo tiene",
+    "foto": "1.1",
+    "serie": "Tu local · 1/7"
+  },
+  "tema": "El arriendo de un local comercial no tiene el tope del IPC: la Ley 820 de 2003 (art. 20) limita el reajuste solo en vivienda urbana, al IPC de 2026 que el DANE publica el 8 de enero de 2027; en un local manda la cláusula del contrato y, sin cláusula, no hay alza exigible",
+  "pregunta_principal": "¿Sabes cuánto te pueden subir el arriendo del local en enero?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En enero sube el arriendo. El de tu local no tiene tope.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no tiene tope"
+      ],
+      "titulo": "Tu local: [[sin tope]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El tope del IPC es de la Ley 820. Y es solo para vivienda.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "solo para vivienda"
+      ],
+      "segun": "según El Espectador",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "IPC",
+            "texto": "vivienda: tope legal",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "Pactado",
+            "texto": "local: lo del contrato",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El DANE publica el IPC de 2026 el 8 de enero. Ese techo es para vivienda.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "8 de enero"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "8 ene.",
+          "etiqueta": "el DANE publica el IPC de 2026",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En un local, sube lo que firmaste: un porcentaje, el IPC o el IPC más puntos.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "lo que firmaste"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Un porcentaje fijo"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "El IPC"
+            },
+            {
+              "icono": "documentos",
+              "texto": "El IPC más puntos"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] ¿Y si el contrato no dice nada? Según Gerencie, no hay alza exigible.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no dice nada"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sin cláusula: [[no hay alza exigible]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Al renovar se negocia. Sin acuerdo, decide un juez con peritos.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un juez"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Se negocia al renovar"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Sin acuerdo: juez y peritos"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Busca hoy la cláusula de reajuste. Con dudas, revísala con tu abogado.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cláusula de reajuste"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Busca la [[cláusula de reajuste]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu contrato dice cuánto sube?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El tope del IPC para subir el arriendo sale de la Ley 820 de 2003 (art. 20), que solo regula la vivienda urbana. Para 2027 ese techo será el IPC de 2026, que el DANE publica el viernes 8 de enero de 2027; la inflación anual a noviembre fue de 6,62 %, pero no es el tope, explica El Espectador.\n\nEn un local comercial no aplica ese límite: el reajuste es el que pactaron las partes en el contrato (un porcentaje fijo, el IPC o el IPC más puntos), según Gerencie y Goyen Legal. Si el contrato no tiene cláusula de reajuste, Gerencie señala que no hay incremento exigible y que el arrendador no puede imponerlo solo; al renovar, las diferencias se resuelven por el proceso verbal con peritos (art. 519 del Código de Comercio). Hay una excepción para locales afectados por el sismo de agosto (Decreto 1423 de 2026). Revisa tu contrato con tu abogado.\n\nFuentes: El Espectador (12 dic. 2026), Gerencie (1 sep. 2026), Goyen Legal (9 nov. 2026), Código de Comercio art. 519.",
+  "hashtags": [
+    "#ArriendoLocal",
+    "#LocalComercial",
+    "#CodigoDeComercio",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 820 art. 20 (tope IPC) solo para vivienda urbana; IPC de dic. 2026 se publica el 8 ene. 2027; inflación nov. 2026 6,62 %; en locales manda lo pactado; excepción Decreto 1423 de 2026",
+      "url": "https://www.elespectador.com/economia/cuanto-puede-subir-el-arriendo-en-2027-y-que-hacer-si-le-piden-mas/"
+    },
+    {
+      "afirmacion": "Local comercial sin tope legal; reajuste pactado (porcentaje, IPC, IPC más puntos); sin cláusula no hay incremento exigible; art. 519 proceso verbal con peritos",
+      "url": "https://www.gerencie.com/incremento-del-arrendamiento-en-locales-comerciales.html"
+    },
+    {
+      "afirmacion": "Local comercial: el reajuste es el pactado; vivienda: tope IPC 2026",
+      "url": "https://www.goyenlegal.com/incremento-arriendo"
+    },
+    {
+      "afirmacion": "Art. 519: diferencias en la renovación, procedimiento verbal con peritos",
+      "url": "https://leyes.co/codigo_de_comercio/519.htm"
+    }
+  ]
+}
