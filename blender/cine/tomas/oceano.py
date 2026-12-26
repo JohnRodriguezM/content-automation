@@ -1,7 +1,7 @@
 """
 La superficie del mar. objeto "bote": noche, el bote de un pescador con su farol y una estrella grande (de ahí salió el nombre de El Niño).
 objeto "boya": atardecer, una de las boyas amarillas que miden qué tan caliente está el Pacífico. 1 unidad = 1 m.
-p: objeto; prende = segundo en que se enciende la luz de la boya.
+p: objeto; prende = segundo en que se enciende la luz de la boya; estrella = [x, z] de la estrella (con 46 m de fondo).
 """
 import bpy, math, random, numpy as np
 from mathutils import Vector
@@ -57,13 +57,13 @@ def cielo_tarde(elev=3.2, giro=0.0, fuerza=0.10, polvo=2.4, tinte=(1.0, 1.0, 1.0
 def arma(p):
     T = Toma(); rn = random.Random(8); noche = p.get("objeto", "bote") == "bote"; o, m, t = agua(noche, 0.30 if noche else 0.62, 5.0 if noche else 7.5); T.props += [(m, "time"), (t, "default_value")]
     if noche:
-        T.lente = dict(resplandor=0.70, umbral=0.75, tam=0.62, dispersion=0.012); cielo_noche(); fl = Flota(o, m, 0.6); raiz, _ = Bo.casco(4.2, 1.10, 0.48, 0.30, 0.25); farol(raiz, (-1.62, 0.0, 0.92)); carga(raiz); T.mov.append(raiz); ES = Vector((3.6, 46.0, 23.0))
+        T.lente = dict(resplandor=0.70, umbral=0.75, tam=0.62, dispersion=0.012); cielo_noche(); fl = Flota(o, m, 0.6); raiz, _ = Bo.casco(4.2, 1.10, 0.48, 0.30, 0.25); farol(raiz, (-1.62, 0.0, 0.92)); carga(raiz); T.mov.append(raiz); ex, ez = p.get("estrella", (3.6, 23.0)); ES = Vector((ex, 46.0, ez))
         es = Z.Junta(dict(e=M.emisor("est", (0.80, 0.88, 1.0), 3.0, lampara=False)));
         for _ in range(620): a, h = rn.uniform(-0.55, 0.55), rn.uniform(0.02, 0.95); d = Vector((math.sin(a), math.cos(a), h)).normalized() * 90; es.caja(tuple(d), (rn.choice([0.05, 0.06, 0.10]),) * 3, "e", 0)
         es.objeto("estrellas"); g = Z.Junta(dict(e=M.emisor("grande", (0.95, 0.97, 1.0), 300.0, lampara=False))); g.cil(tuple(ES), 0.17, 0.05, "e", "Y", 24, 0.0); g.objeto("estrella")
         # rayos finos en cruz
         mr = bpy.data.materials.new("rayos"); mr.node_tree.nodes.clear(); nr = M.Nodos(mr.node_tree); uv = nr("ShaderNodeSeparateXYZ", {"Vector": nr("ShaderNodeTexCoord").outputs["UV"]}); f = lambda c: nr.m("SUBTRACT", 1.0, nr.m("MULTIPLY", nr.m("ABSOLUTE", nr.m("SUBTRACT", c, 0.5)), 2.0)); q = nr.m("MULTIPLY", nr.m("POWER", f(uv.outputs[0]), 3.0), nr.m("POWER", f(uv.outputs[1]), 3.2)); nr("ShaderNodeOutputMaterial", {"Surface": nr("ShaderNodeAddShader", {0: nr("ShaderNodeBsdfTransparent"), 1: nr("ShaderNodeEmission", {"Color": (0.72, 0.85, 1.0), "Strength": nr.m("MULTIPLY", q, 5.0)})})}); M.sin_muestreo(mr); ry = [sets.plano("rayo", tuple(ES - Vector((0, 0.2, 0))), (w_, h_), mr, (math.pi / 2, 0, 0)) for w_, h_ in ((0.42, 11.0), (6.4, 0.36))]; [setattr(x, "visible_shadow", False) for x in ry]
-        l = M.luz("estrella", tuple(ES * 0.9), (0, 2, 0), 170, (0.35, 0.35), (0.72, 0.84, 1.0), tipo="AREA"); M.luz("luna", (-9, 13, 10), (0, 0, 0), 900, (3, 3), (0.42, 0.60, 1.0)); M.luz("frente", (3.5, -6.0, 3.0), (0, 0, 0.4), 150, (3, 3), (0.30, 0.45, 0.85))
+        l = M.luz("estrella", tuple(ES * 0.9), (0, 2, 0), 170, (0.35, 0.35), (0.72, 0.84, 1.0), tipo="AREA"); l.visible_glossy = False; M.luz("luna", (-9, 13, 10), (0, 0, 0), 900, (3, 3), (0.42, 0.60, 1.0)); M.luz("frente", (3.5, -6.0, 3.0), (0, 0, 0.4), 150, (3, 3), (0.30, 0.45, 0.85))
         cam = base.camara((0, -8, 1.4), (0, 0, 0.8), 42, 4.0); mv = T.camara(cam, [(0, (0.75, -9.4, 1.75), (-0.32, 2.0, 1.95), (0, 0, 0.6), 40), (1, (0.10, -7.9, 1.55), (-0.30, 2.0, 1.60), (0, 0, 0.6), 40)], DUR, temblor=0.014)
         def anima(q):
             mv(q); m.time = 2.0 + q * 0.95; t.default_value = q; gi = math.radians(47) + 0.02 * math.sin(q * 0.5); c, s = math.cos(gi), math.sin(gi); pr, po, ba, es = fl.en(m.time, ((1.6 * c, 1.6 * s), (-1.6 * c, -1.6 * s), (-0.7 * s, 0.7 * c), (0.7 * s, -0.7 * c))); raiz.location = (0, 0, (pr + po + ba + es) / 4 - 0.13); raiz.rotation_euler = (0.75 * math.atan2(ba - es, 1.4), -0.85 * math.atan2(pr - po, 3.2), gi)

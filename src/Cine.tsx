@@ -418,14 +418,22 @@ export const Grano: React.FC = () => {
   const f = useCurrentFrame();
   return <AbsoluteFill style={{ backgroundImage: `url(${staticFile("cine-grano.png")})`, backgroundPosition: `${Math.floor(random(`x${f}`) * 512)}px ${Math.floor(random(`y${f}`) * 512)}px`, mixBlendMode: "overlay", opacity: 0.20 }} />;
 };
+/** Cuadro en que se acaba una toma, contando los cortes a un encuadre más cerrado de la misma. */
+const finDe = <S extends { from: number; dur: number; sigue?: boolean }>(segs: S[], s: S) => { let b = segs.indexOf(s); while (segs[b + 1]?.sigue) b++; return segs[b] ? segs[b].from + segs[b].dur : s.from + s.dur; };
 // Los ambientes largos (tren, bus, lluvia…) bajan a la mitad mientras John habla; los golpes cortos suenan completos.
-const AMBIENTE = /^cine-(tren|bus|lluvia|espacio|oficina|servidores|costura|servir|carrito|datos|mezcla|alarma|persianas?)$/;
+const AMBIENTE = /^cine-(tren|bus|lluvia|espacio|oficina|servidores|costura|servir|carrito|datos|mezcla|alarma|persianas?|chicharras|mar|bote|viento)$/;
+// El sonido de un lugar se va con su toma: las chicharras no siguen sonando en el espacio.
+const LUGAR = /^cine-(chicharras|mar|bote|viento)$/;
 export const bajoVoz = (palabras: Palabra[], fps: number) => (f: number) => {
   const t = f / fps; let d = 1;
   for (const p of palabras) { if (t >= p.inicio && t <= p.fin) { d = 0; break; } d = Math.min(d, t < p.inicio ? p.inicio - t : t - p.fin); }
   return interpolate(d, [0.08, 0.35], [0.5, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 };
-export const Son: React.FC<{ n: string; v?: number; en: number; baja: (f: number) => number; cuida?: boolean }> = ({ n, v = 0.35, en, baja, cuida }) => { const de = Math.max(0, Math.round(en)); return <Sequence from={de} layout="none"><Audio src={staticFile(`sonidos/${n}.mp3`)} volume={AMBIENTE.test(n) ? (f) => v * baja(de + f) : cuida && baja(de + 4) < 0.8 ? v * 0.55 : v} /></Sequence>; }; // `cuida`: un golpe encima de una palabra suena más bajo
+export const Son: React.FC<{ n: string; v?: number; en: number; baja: (f: number) => number; cuida?: boolean; hasta?: number }> = ({ n, v = 0.35, en, baja, cuida, hasta }) => {
+  const de = Math.max(0, Math.round(en)), corta = hasta !== undefined && LUGAR.test(n) && hasta > de;
+  const vol = (f: number) => v * baja(de + f) * (corta ? interpolate(de + f, [de, de + 5, hasta! - 3, hasta! + 9], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 1);
+  return <Sequence from={de} durationInFrames={corta ? hasta! - de + 10 : undefined} layout="none"><Audio src={staticFile(`sonidos/${n}.mp3`)} volume={AMBIENTE.test(n) ? vol : cuida && baja(de + 4) < 0.8 ? v * 0.55 : v} /></Sequence>;
+}; // `cuida`: un golpe encima de una palabra suena más bajo
 
 /** John habla abajo y arriba va una escena del video con el título (el Día, E9). Al cerrar: a quién hay que etiquetar. */
 const PARTE = 960;
@@ -480,7 +488,7 @@ const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, 
         const ws = palabrasDe(timing, i), ini = timing.escenas[i].inicio, fin = i + 1 < g.escenas.length ? timing.escenas[i + 1].inicio : total / fps;
         const a = x.dato ? Math.round(((x.dato.al ? cuando(ws, x.dato.al) : null) ?? ini) * fps) - 2 : 0, zf = x.dato ? Math.round(((x.dato.hasta ? cuando(ws, x.dato.hasta) : null) ?? fin) * fps) - 3 : 0;
         const suyas = segs.filter((q) => q.esc === i), ult = suyas[suyas.length - 1], sig = segs[segs.indexOf(ult) + 1], tope = sig?.toma.entra === "negro" ? sig.from - NEGRO : 1e9, fa = i === 0 ? corte : Math.max(Math.round(ini * fps), ult?.from ?? 0), pie = (de: number, dur: number, t: string, tam: number) => (
-          <Sequence key={t} from={de} durationInFrames={Math.max(1, dur)}><div style={{ position: "absolute", left: 70, right: 70, top: 156, textAlign: "center", fontFamily: TEXTO, fontWeight: 600, fontSize: tam, lineHeight: 1.35, color: "rgba(255,255,255,.80)", textShadow: SOMBRA }}>{t}</div></Sequence>
+          <Sequence key={t} from={de} durationInFrames={Math.max(1, dur)}><div style={{ position: "absolute", left: 70, right: 70, top: 156, textAlign: "center", fontFamily: TEXTO, fontWeight: 600, fontSize: tam, lineHeight: 1.35, color: "rgba(255,255,255,.90)", textShadow: SOMBRA }}><span style={{ background: "rgba(6,8,12,.44)", borderRadius: 12, padding: "5px 16px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>{t}</span></div></Sequence>
         );
         const z = Math.min(zf, tope);
         return (
@@ -498,7 +506,7 @@ const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, 
       {efectos ? segs.map((s, i) => (
         <React.Fragment key={i}>
           {s.toma.entra === "empuje" ? <Son n="whoosh" v={0.22} baja={baja} en={s.from - 7} /> : null}
-          {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} baja={baja} en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)}
+          {(s.toma.sonidos ?? []).map((x, k) => <Son key={k} n={x.n} v={x.v} baja={baja} hasta={finDe(segs, s)} en={s.from + momento(x.en, timing.palabras.filter((p) => p.inicio >= s.from / fps - 0.2 && p.inicio < (s.from + s.dur) / fps), s.from / fps) * fps} />)}
         </React.Fragment>
       )) : null}
     </AbsoluteFill>

@@ -58,7 +58,7 @@
             "sonidos": [
               {
                 "n": "cine-chicharras",
-                "v": 0.55,
+                "v": 0.22,
                 "en": 0
               },
               {
@@ -177,7 +177,7 @@
             "sonidos": [
               {
                 "n": "cine-chicharras",
-                "v": 0.6,
+                "v": 0.22,
                 "en": 0
               },
               {
@@ -215,7 +215,7 @@
             "sonidos": [
               {
                 "n": "cine-mar",
-                "v": 0.6,
+                "v": 0.18,
                 "en": 0
               }
             ]
@@ -272,7 +272,7 @@
             "sonidos": [
               {
                 "n": "cine-mar",
-                "v": 0.6,
+                "v": 0.18,
                 "en": 0
               },
               {
@@ -315,7 +315,7 @@
             "sonidos": [
               {
                 "n": "cine-nubes",
-                "v": 0.7,
+                "v": 0.26,
                 "en": "@quitó-0.1"
               }
             ]
@@ -378,7 +378,7 @@
             "sonidos": [
               {
                 "n": "cine-viento",
-                "v": 0.6,
+                "v": 0.5,
                 "en": 0
               },
               {
@@ -402,7 +402,7 @@
             "sonidos": [
               {
                 "n": "cine-chicharras",
-                "v": 0.45,
+                "v": 0.2,
                 "en": 0
               }
             ]
@@ -426,14 +426,18 @@
             "haz": {
               "toma": "oceano",
               "p": {
-                "objeto": "bote"
+                "objeto": "bote",
+                "estrella": [
+                  3.2,
+                  20.2
+                ]
               }
             },
             "si_falta": "fondo-del-mar",
             "sonidos": [
               {
                 "n": "cine-bote",
-                "v": 0.75,
+                "v": 0.4,
                 "en": 0
               }
             ]
@@ -489,7 +493,7 @@
                 "lineas2": [
                   "ENERO"
                 ],
-                "t2": "@enero-0.6",
+                "t2": "@enero-0.95",
                 "paso": 0.055
               }
             },
@@ -503,7 +507,7 @@
               {
                 "n": "cine-paletas",
                 "v": 0.65,
-                "en": "@enero-0.6"
+                "en": "@enero-0.95"
               }
             ]
           }
@@ -526,7 +530,7 @@
             "sonidos": [
               {
                 "n": "cine-chicharras",
-                "v": 0.5,
+                "v": 0.24,
                 "en": 0
               }
             ]
