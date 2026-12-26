@@ -1,18 +1,4 @@
 {
- "calor-termometro": {
-  "toma": "termometro",
-  "dur": 5.56,
-  "p": {
-   "desde": 31,
-   "hasta": 42.2,
-   "t0": 0.1,
-   "tarda": 3
-  },
-  "para": "2026-12-26T21:45",
-  "guiones": [
-   "guiones/2026-12-26-por-que-hace-tanto-calor.json"
-  ]
- },
  "calor-limbo": {
   "toma": "pacifico",
   "dur": 3.54,
