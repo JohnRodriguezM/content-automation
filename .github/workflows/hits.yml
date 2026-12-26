@@ -1,0 +1,35 @@
+name: Lo que está pegando ahora (Instagram)
+
+# Reels de las últimas horas que van mucho más rápido de lo normal para la cuenta que los publicó (pipeline/hits.mjs).
+# Lee la lista de cuentas de Drive (nicho/cuentas.txt) y deja el resultado en Drive (nicho/hits-ig.json).
+# El log solo dice conteos: el repo es público.
+on:
+  workflow_dispatch:
+    inputs:
+      horas:
+        description: "Edad máxima del reel, en horas"
+        required: false
+        default: "72"
+
+permissions:
+  contents: read
+
+jobs:
+  hits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+      HORAS: ${{ inputs.horas || '72' }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Instalar rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Buscar
+        run: node pipeline/hits.mjs
