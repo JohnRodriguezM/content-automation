@@ -217,6 +217,13 @@ if (TIPO === "revision") {
         if (!prot.some(esta))
           throw new Error(`${id}: ninguna marca de "protagonistas" (${(nueva.protagonistas || []).join(", ") || "vacío"}) está en temas/marcas-primera-fila.json. Desde el 19-dic (John) el calendario y las noticias van solo con marcas de primera fila: escoge otra marca de esa lista (o una rivalidad entre dos de ellas) y pon su nombre tal cual en protagonistas.`);
       }
+      // Una franja, un guion: el día de una entrada es publicarEl si lo tiene (el 26-dic dos partes 2 quedaron a la misma hora porque una se había
+      // movido de día y la otra tarea solo miró la fecha del id). Las de 14:30 y 21:45 las escriben tres tareas distintas.
+      if (["14:30", "21:45"].includes(nueva.franja) && nueva.narrador === "john") {
+        const dia = nueva.publicarEl || id.slice(0, 10);
+        const otra = h.find((x) => x.id !== id && x.narrador === "john" && x.franja === nueva.franja && (x.publicarEl || x.id.slice(0, 10)) === dia);
+        if (otra) throw new Error(`${id}: la franja ${nueva.franja} del ${dia} ya es de ${otra.id}. Usa la otra (14:30 o 21:45) o el día siguiente.`);
+      }
       // el id primero, como en el resto del archivo
       const ordenada = { id, ...Object.fromEntries(Object.entries(nueva).filter(([k]) => k !== "id")) };
       if (i >= 0) h[i] = ordenada; else h.push(ordenada);

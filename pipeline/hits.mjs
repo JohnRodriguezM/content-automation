@@ -7,7 +7,7 @@
  *    TikTok no tiene una vía oficial para leer videos ajenos y pone una verificación cuando se busca seguido: lo que pega allá se
  *    ve por las mismas personas en Instagram, por las búsquedas en tendencia (Google Trends) y por las noticias de "se volvió viral".
  * 2. Qué tan cerca está de lo nuestro: probabilidad de hit (10.000 vistas en TikTok o 5.000 en Instagram) de cada marca y categoría,
- *    sacada de nuestros propios videos (METRICAS: la salida de metricas.mjs MODO=semana). Con pocos videos, una marca se acerca a su
+ *    sacada de nuestros propios videos (nicho/rendimiento.json, que se acumula). Con pocos videos, una marca se acerca a su
  *    categoría y una categoría al promedio del canal. Con los datos del 26-dic ordena bien 63 de cada 100 pares (al azar serían 50):
  *    sirve para escoger entre temas, no para prometer un resultado.
  * 3. puntaje = probabilidad × fuerza de la ola. La tarea "Radar de hits" escoge el tema con esto.
@@ -29,11 +29,18 @@ const mediana = (a) => { const s = [...a].sort((x, y) => x - y); return s.length
 const deDrive = (ruta) => execFileSync("rclone", ["cat", `drive:${ruta}`], { encoding: "utf8" })
   .split("\n").map((c) => c.trim().replace(/^@/, "")).filter((c) => /^[A-Za-z0-9._]{1,30}$/.test(c));
 const aDrive = (nombre, datos) => { writeFileSync(`/tmp/${nombre}`, JSON.stringify(datos, null, 1)); execFileSync("rclone", ["copyto", `/tmp/${nombre}`, `drive:nicho/${nombre}`]); };
+// El cupo por hora de la API (#4) es uno solo para toda la app: el publicador de Instagram y la tarea de comentarios usan el mismo. Meta dice en
+// cada respuesta cuánto va gastado (x-app-usage, en %): al llegar a TOPE se para y el radar trabaja con lo que alcanzó a leer.
+const TOPE = Number(process.env.TOPE || 60); let uso = 0;
 async function cuenta(c, campos) {
+  if (uso >= TOPE) return { error: { message: `cupo: paré en ${uso} %` } };
   const url = new URL(G);
   url.searchParams.set("fields", `business_discovery.username(${c}){${campos}}`);
   url.searchParams.set("access_token", TOKEN);
-  return (await fetch(url)).json().catch(() => ({}));
+  const r = await fetch(url), j = await r.json().catch(() => ({}));
+  try { uso = Math.max(...Object.values(JSON.parse(r.headers.get("x-app-usage") || "{}")).map(Number), 0); } catch {}
+  if (j.error?.code === 4) uso = 100;
+  return j;
 }
 
 if (process.env.MODO === "probar") {
@@ -62,14 +69,20 @@ const APARTE = { temu: "tiendas de internet", shein: "tiendas de internet", amaz
 const MARCAS = Object.entries(listas).flatMap(([k, v]) => v.map((m) => ({ nombre: m.replace(/\s*\(.*?\)/, ""), clave: norm(m), cat: APARTE[norm(m)] || k })));
 const CAT = Object.fromEntries(MARCAS.map((m) => [m.clave, m.cat]));
 const historial = Object.fromEntries(JSON.parse(readFileSync("temas/historial.json", "utf8")).map((e) => [e.id, e]));
-const nuestros = new Map();
+// Las vistas de nuestros videos se van acumulando en drive:nicho/rendimiento.json {guion: {tiktok, ig}}: cada corrida suma lo que traiga METRICAS
+// (la última salida de metricas.yml modo semana, que ya corre cada noche).
+let vistasDe = {}; try { vistasDe = JSON.parse(execFileSync("rclone", ["cat", "drive:nicho/rendimiento.json"], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] })); } catch {}
 if (existsSync(process.env.METRICAS || "")) for (const l of readFileSync(process.env.METRICAS, "utf8").split("\n")) {
   const i = l.indexOf("VIDEO {"); if (i < 0) continue;
   let v; try { v = JSON.parse(l.slice(i + 6)); } catch { continue; }
-  const e = historial[v.guion];
-  if (!e || e.narrador !== "john" || e.categoria === "ia" || e.serie === "dia" || !(v.horas >= 20) || v.vistas == null || !["tiktok", "ig"].includes(v.red)) continue;
-  const f = nuestros.get(v.guion) || { hit: false, marcas: [...new Set((e.protagonistas || []).map(norm).flatMap((p) => MARCAS.filter((m) => ` ${p} `.includes(` ${m.clave} `)).map((m) => m.clave)))], red: {} };
-  f.red[v.red] = Math.max(f.red[v.red] || 0, v.vistas); f.hit = (f.red.tiktok || 0) >= 10000 || (f.red.ig || 0) >= 5000; nuestros.set(v.guion, f);
+  if (!v.guion || !(v.horas >= 20) || v.vistas == null || !["tiktok", "ig"].includes(v.red)) continue;
+  const f = (vistasDe[v.guion] ||= {}); f[v.red] = Math.max(f[v.red] || 0, v.vistas);
+}
+aDrive("rendimiento.json", vistasDe);
+const nuestros = new Map();
+for (const [id, red] of Object.entries(vistasDe)) {
+  const e = historial[id]; if (!e || e.narrador !== "john" || e.categoria === "ia" || e.serie === "dia") continue;
+  nuestros.set(id, { hit: (red.tiktok || 0) >= 10000 || (red.ig || 0) >= 5000, marcas: [...new Set((e.protagonistas || []).map(norm).flatMap((p) => MARCAS.filter((m) => ` ${p} `.includes(` ${m.clave} `)).map((m) => m.clave)))] });
 }
 const N = [...nuestros.values()], tasa = (L, antes, k) => (L.filter((v) => v.hit).length + k * antes) / (L.length + k);
 const base = N.length ? N.filter((v) => v.hit).length / N.length : 0.14;
@@ -130,5 +143,5 @@ aDrive("hits.json", {
   olas: Object.entries(olas).map(([m, o]) => ({ marca: m, cuentas: o.cuentas.size, reels: o.reels, vistas: o.vistas, ...probMarca(m) })).filter((o) => o.cuentas > 1).sort((a, b) => b.cuentas - a.cuentas || b.vistas - a.vistas).slice(0, 25),
   tendencias, virales, fallas,
 });
-console.log(`${cuentas.length} cuentas (${fallas.length} no respondieron) · ${filas.length} reels de ${HORAS} h o menos · ${hits.length} por encima de lo normal, ${hits.filter((f) => f.marcas.length).length} con una marca de la lista`);
+console.log(`${cuentas.length} cuentas (${fallas.length} no respondieron) · ${filas.length} reels de ${HORAS} h o menos · ${hits.length} por encima de lo normal, ${hits.filter((f) => f.marcas.length).length} con una marca de la lista · cupo de la API gastado: ${uso} %`);
 console.log(`Nuestra historia: ${N.length} videos, ${(100 * base).toFixed(0)} % de hits · ${tendencias.length} tendencias, ${virales.length} noticias de virales → Drive nicho/hits.json`);

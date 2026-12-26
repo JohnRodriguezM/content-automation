@@ -21,6 +21,7 @@ concurrency:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   hits:
@@ -38,13 +39,15 @@ jobs:
         with: { node-version: 20 }
       - name: Instalar rclone
         run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
-      - name: Nuestros números (60 días), para la probabilidad por marca
+      - name: Nuestros números (la última corrida de métricas de la semana; no gasta cupo de la API)
         if: inputs.modo != 'probar'
         env:
-          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY_JOHN }}
-          MODO: semana
-          DIAS: "60"
-        run: node pipeline/metricas.mjs > /tmp/metricas.log || echo "sin métricas propias; sigo con el promedio"
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for id in $(gh run list -R "$GITHUB_REPOSITORY" --workflow metricas.yml --status success -L 14 --json databaseId -q '.[].databaseId'); do
+            gh run view "$id" -R "$GITHUB_REPOSITORY" --log > /tmp/m.log 2>/dev/null || continue
+            if grep -q 'CUENTA {' /tmp/m.log && [ "$(grep -c 'VIDEO {' /tmp/m.log)" -ge 150 ]; then mv /tmp/m.log /tmp/metricas.log; echo "métricas de la corrida $id"; break; fi
+          done
       - name: Buscar
         env:
           MODO: ${{ inputs.modo }}
