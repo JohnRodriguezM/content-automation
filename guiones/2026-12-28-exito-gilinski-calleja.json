@@ -1,0 +1,253 @@
+{
+ "id": "2026-12-28-exito-gilinski-calleja",
+ "pilar": "negocios",
+ "narrador": "john",
+ "portada": {
+  "texto": "¿Por qué el [[Éxito]] no es colombiano?",
+  "dato": "Dijeron que no dos veces",
+  "foto": "1.1",
+  "serie": "¿De quién es?"
+ },
+ "tema": "Éxito: en junio de 2023 Jaime Gilinski ofreció US$836 millones por el 96,5 % y en julio US$586,5 millones por el 51 % (US$0,89, unos $3.500 por acción, cuando en la bolsa valía más de $4.000); GPA dijo que no las dos veces. El 13 de octubre la acción estaba en $2.700 y los Calleja (El Salvador) ofrecieron US$0,9053 por acción (~$3.582): casi lo mismo, y se quedaron con el 86,84 %",
+ "pregunta_principal": "¿Tú le habrías vendido a Gilinski o a los Calleja?",
+ "respuesta": [
+  "tres meses antes"
+ ],
+ "escenas": [
+  {
+   "bloque": "gancho",
+   "narracion": "[curious] El Éxito casi vuelve a ser colombiano. Dos veces dijeron que no. ¿Por qué?",
+   "titulo": "Casi [[colombiano]]",
+   "destacar": [
+    "casi",
+    "Dos veces"
+   ],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Tienda éxito en parada Sena Btá.jpg"
+    },
+    {
+     "fuente": "commons",
+     "busqueda": "Puerta del Norte.JPG"
+    }
+   ]
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "En junio de 2023, Jaime Gilinski puso 836 millones de dólares. Respuesta: no.",
+   "fecha": "Junio de 2023",
+   "segun": "según La República",
+   "destacar": [
+    "836 millones",
+    "no"
+   ],
+   "motion": [
+    {
+     "tipo": "dato",
+     "valor": "US$836M",
+     "etiqueta": "la oferta de Gilinski por el Éxito",
+     "icono": "dinero"
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "maletín con dólares #6295019"
+    }
+   ]
+  },
+  {
+   "bloque": "decision",
+   "narracion": "En julio volvió. Daba unos 3.500 pesos por acción. En la bolsa valía más de 4.000. Otro no.",
+   "fecha": "Julio de 2023",
+   "segun": "según El Colombiano",
+   "destacar": [
+    "3.500",
+    "4.000"
+   ],
+   "motion": [
+    {
+     "tipo": "contraste",
+     "antes": {
+      "valor": "$3.502",
+      "texto": "ofrecía Gilinski por acción",
+      "icono": "dinero"
+     },
+     "despues": {
+      "valor": "$4.170",
+      "texto": "valía en la bolsa",
+      "icono": "edificio"
+     }
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "BVC 21-12-14.jpg"
+    }
+   ]
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "[serious] Tres meses después, esa misma acción había caído a 2.700.",
+   "fecha": "Octubre de 2023",
+   "segun": "según Portafolio",
+   "destacar": [
+    "2.700"
+   ],
+   "motion": [
+    {
+     "tipo": "dato",
+     "valor": "$2.700",
+     "etiqueta": "la acción del Éxito, 13 de octubre",
+     "icono": "grafica_baja"
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "gráfica roja de la bolsa #4937349"
+    }
+   ]
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "Y ahí llegaron los Calleja, de El Salvador. Ofrecieron casi 3.600.",
+   "destacar": [
+    "Calleja",
+    "3.600"
+   ],
+   "motion": [
+    {
+     "tipo": "globo",
+     "desde": "sansalvador",
+     "etiqueta": "Los Calleja · El Salvador"
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Super Selectos.jpg"
+    }
+   ]
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "[excited] A ellos sí les vendieron.",
+   "destacar": [
+    "sí"
+   ],
+   "motion": [
+    {
+     "tipo": "titulo",
+     "texto": "A ellos, [[sí]]",
+     "icono": "documentos"
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "apretón de manos #3298455"
+    }
+   ]
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "[pause] Era casi la misma plata. ¿Qué cambió? El momento: Gilinski llegó tres meses antes.",
+   "destacar": [
+    "misma plata",
+    "tres meses antes"
+   ],
+   "motion": [
+    {
+     "tipo": "contraste",
+     "antes": {
+      "valor": "US$0,89",
+      "texto": "Gilinski, julio",
+      "icono": "reloj"
+     },
+     "despues": {
+      "valor": "US$0,90",
+      "texto": "los Calleja, octubre",
+      "icono": "dinero"
+     }
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "reloj de arena #1990035"
+    }
+   ]
+  },
+  {
+   "bloque": "cierre",
+   "narracion": "¿Tú le habrías vendido a Gilinski o a los Calleja?",
+   "destacar": [
+    "Gilinski",
+    "Calleja"
+   ],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Tienda éxito en parada Sena Btá.jpg"
+    }
+   ]
+  }
+ ],
+ "caption": "El Éxito estuvo cerca de volver a tener un dueño colombiano. En junio de 2023 Jaime Gilinski ofreció US$836 millones por el 96,5 % de la cadena (La República; Bloomberg Línea). La junta de GPA, la filial brasileña de Casino que la controlaba, dijo que no: el precio no le pareció razonable.\n\nEn julio volvió con US$586,5 millones por el 51 %, a unos 88 u 89 centavos de dólar por acción: $3.502, cuando en la bolsa valía $4.170 (El Colombiano; La República la vio en $4.030). Otro no, y por unanimidad.\n\nEl 13 de octubre la acción cerró en $2.700 (Portafolio; La República). Ese día se aprobó el acuerdo con los Calleja, de El Salvador: US$0,9053 por acción, unos $3.582 con la tasa del día en que abrió la oferta (La República; La FM). También cambió lo que compraban: Gilinski pedía el 51 % y ellos ofrecieron por todo. Se quedaron con el 86,84 % (Valora Analitik).\n\nFuentes: La República (29 jun., 19 jul. y 18 dic. 2023), El Colombiano (20 jul. 2023), Bloomberg Línea (jul. 2023), Portafolio (17 oct. 2023), Vanguardia (16 oct. 2023), La FM (18 dic. 2023), Valora Analitik.",
+ "hashtags": [
+  "#AlmacenesExito",
+  "#Supermercados",
+  "#Gilinski",
+  "#DeQuienEs",
+  "#MarcasDeColombia"
+ ],
+ "copy": {
+  "gancho": "El Éxito estuvo a punto de volver a ser de un colombiano 🛒 Y dijeron que no dos veces.",
+  "cuerpo": "Jaime Gilinski puso cientos de millones de dólares sobre la mesa. Al poco tiempo se lo vendieron a otro, casi por la misma plata.",
+  "busqueda": "¿Por qué Gilinski no compró el Éxito?",
+  "pregunta": "¿Qué compras en el Éxito y en ninguna otra parte: ropa, electrodomésticos o mercado?",
+  "envio": "al que todavía jura que el Éxito es paisa"
+ },
+ "fijado": "Voto abierto: 1️⃣ Gilinski o 2️⃣ los Calleja. ¿A quién le vendías el Éxito? Escribe tu número 👇",
+ "fuentes": [
+  {
+   "afirmacion": "29 de junio de 2023: la junta de GPA rechazó por unanimidad la oferta de Gilinski de US$836 millones por el Éxito ($2.782 por acción); el precio no reflejaba parámetros adecuados de razonabilidad financiera",
+   "url": "https://www.larepublica.co/empresas/junta-directiva-del-gpa-accionista-mayoritario-de-grupo-exito-rechazo-oferta-de-gilinski-3648279"
+  },
+  {
+   "afirmacion": "Ofertas de Gilinski: US$836 millones por el 96,5 % y US$586,5 millones por el 51 %; razones de GPA: precio y garantías de ejecución; Gilinski, multimillonario colombiano",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/gpa-detalla-razones-para-rechazar-ofertas-de-adquisicion-del-colombiano-grupo-exito/"
+  },
+  {
+   "afirmacion": "20 de julio de 2023: segundo rechazo, por unanimidad; 88 centavos de dólar por acción, $3.502, frente a $4.170 en la Bolsa de Valores de Colombia",
+   "url": "https://www.elcolombiano.com/negocios/exito-gilinski-gpa-rechaza-segunda-oferta-BN21972377"
+  },
+  {
+   "afirmacion": "19 de julio de 2023: US$586,5 millones por el 51 %, US$0,89 (unos $3.556) por acción; la acción valía alrededor de $4.030 en la bolsa y los analistas veían la oferta por debajo del mercado",
+   "url": "https://www.larepublica.co/empresas/que-tan-atractiva-es-la-contraoferta-de-gilinski-por-exito-para-accionistas-de-gpa-3661623"
+  },
+  {
+   "afirmacion": "La acción de Éxito cerró en $2.700 el viernes 13 de octubre de 2023 y subió 33 % tras el anuncio de la venta a los Calleja",
+   "url": "https://www.portafolio.co/negocios/empresas/grupo-exito-ve-disparo-del-33-en-su-accion-en-la-bvc-590756"
+  },
+  {
+   "afirmacion": "Precio de la acción antes del anuncio: $2.700; OPA de los Calleja a US$0,9053 por acción, $3.582,05 con la tasa del 18 de diciembre de 2023",
+   "url": "https://www.larepublica.co/finanzas/la-accion-de-exito-ha-subido-30-desde-que-se-anuncio-compra-del-grupo-calleja-3769184"
+  },
+  {
+   "afirmacion": "OPA de los Calleja a US$0,9053 por acción, $3.582,05, por un mínimo de 51 % y hasta el 100 %",
+   "url": "https://www.lafm.com.co/economia/venta-de-almacenes-exito-se-abre-la-oferta-de-acciones-328968"
+  },
+  {
+   "afirmacion": "Preacuerdo aprobado el 13 de octubre de 2023: US$1.175 millones por el 100 %, US$0,9053 por acción; vendían Casino (34,05 %) y GPA (13,31 %)",
+   "url": "https://www.vanguardia.com/economia/nacional/2023/10/16/grupo-exito-tendra-nuevo-dueno-y-no-sera-gilinski-quien-es/"
+  },
+  {
+   "afirmacion": "Los Calleja quedaron con el 86,84 % de Grupo Éxito",
+   "url": "https://www.valoraanalitik.com/?p=352155"
+  }
+ ]
+}
