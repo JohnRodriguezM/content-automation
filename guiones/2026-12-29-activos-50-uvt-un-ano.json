@@ -1,0 +1,213 @@
+{
+  "id": "2026-12-29-activos-50-uvt-un-ano",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Activos de hasta [[$2,6 millones]]",
+    "dato": "Se deprecian en un solo año",
+    "foto": "1.1",
+    "serie": "Antes del 31 · 5/7"
+  },
+  "tema": "Activos de menor cuantía: los activos fijos depreciables adquiridos por un valor igual o inferior a 50 UVT ($2.618.700 en 2026) pueden depreciarse en el mismo año de adquisición (art. 1.2.1.18.5 del DUR 1625 de 2016, antes art. 6 del Decreto 3019 de 1989); tras la Ley 1819 de 2016 la DIAN cambió de criterio y en el Oficio 1416 dijo que la regla sigue vigente",
+  "pregunta_principal": "¿Sabes qué activos de tu negocio puedes depreciar completos en 2026?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Activos de hasta 2,6 millones de pesos: se deprecian en un año.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,6 millones"
+      ],
+      "titulo": "Hasta [[$2,6 millones]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Depreciar es restar como gasto, poco a poco, lo que se desgasta un equipo.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "restar como gasto"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Depreciar: [[gasto por desgaste]]",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Activos fijos de hasta 50 UVT se deprecian el mismo año de compra.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mismo año"
+      ],
+      "segun": "según Actualícese",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "50 UVT",
+          "etiqueta": "activo fijo de menor cuantía",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2026, 50 UVT son 2.618.700 pesos. Una impresora, una silla.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2.618.700 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$2.618.700",
+          "etiqueta": "50 UVT con la UVT de 2026",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Hubo dudas tras la reforma de 2016. La DIAN dijo que sigue vigente.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sigue vigente"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Asuntos Legales",
+          "fecha": "30 ene. 2018",
+          "titular": "Término para depreciar activos menores a 50 UVT",
+          "resaltar": "50 UVT"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si lo compras en enero, el gasto cuenta para 2027, no para esta renta.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2027"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Dic.",
+            "texto": "renta 2026",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "Ene.",
+            "texto": "renta 2027",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Compra solo lo que necesitas. Y revísalo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "necesitas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Compra lo que [[necesitas]]",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Lo compras este año o en enero?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Depreciar es restar como gasto, año a año, el desgaste de un activo. Los activos fijos depreciables adquiridos por un valor igual o inferior a 50 UVT pueden depreciarse completos en el mismo año en que se compran (art. 1.2.1.18.5 del Decreto 1625 de 2016). Con la UVT de 2026 ($52.374), el tope es de $2.618.700, según Actualícese.\n\nLa regla venía del artículo 6 del Decreto 3019 de 1989. Tras la reforma de la Ley 1819 de 2016 la DIAN cambió de criterio varias veces y, en el Oficio 1416, concluyó que el decreto sigue vigente y que procede la depreciación total en el año de adquisición, explicó Asuntos Legales. Un activo comprado en enero cuenta para 2027. Revisa tu caso con tu contador.\n\nFuentes: Actualícese (17 dic. 2025); Asuntos Legales (30 ene. 2018).",
+  "hashtags": [
+    "#Depreciacion",
+    "#ActivosFijos",
+    "#CierreFiscal",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "50 UVT en 2026 = $2.618.700; art. 1.2.1.18.5 del Decreto 1625 de 2016: activos fijos depreciables de hasta 50 UVT se deprecian en el mismo año",
+      "url": "https://actualicese.com/valor-de-activos-de-menor-cuantia-en-2026/"
+    },
+    {
+      "afirmacion": "Art. 6 Decreto 3019 de 1989 compilado en el DUR 1625; tras la Ley 1819 la DIAN cambió de criterio (conceptos 17548 y 21942 de 2017) y en el Oficio 1416 dijo que sigue vigente la depreciación total en el año de adquisición; titular 'Término para depreciar activos menores a 50 UVT', 30 ene. 2018",
+      "url": "https://www.asuntoslegales.com.co/analisis/alexandra-lopez-400111/termino-para-depreciar-activos-menores-a-50-uvt-2593894"
+    }
+  ]
+}

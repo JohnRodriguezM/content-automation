@@ -1,0 +1,228 @@
+{
+  "id": "2026-12-29-techo-deducciones-1340-uvt",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tus deducciones tienen [[techo]]",
+    "dato": "40 % y 1.340 UVT al año",
+    "foto": "1.1",
+    "serie": "Antes del 31 · 7/7"
+  },
+  "tema": "Límite general de rentas exentas y deducciones de las personas naturales en la cédula general (art. 336 num. 3 ET, Ley 2277 de 2022): no pueden superar el 40 % del ingreso neto ni 1.340 UVT al año ($70.181.160 con la UVT de 2026); dentro compiten la renta exenta laboral del 25 %, intereses de vivienda, medicina prepagada y aportes voluntarios; por fuera, el 1 % de facturas electrónicas y los dependientes de 72 UVT; la Ley 2646 de 2026 cambia la renta desde 2027",
+  "pregunta_principal": "¿Sabes cuál es el techo de las deducciones y rentas exentas en tu renta de 2026?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tus deducciones tienen techo: unos 70 millones de pesos al año.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "70 millones"
+      ],
+      "titulo": "Techo: [[1.340 UVT]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Rentas exentas y deducciones no pueden pasar del 40 % de tu ingreso neto.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40 %",
+          "etiqueta": "del ingreso neto, como máximo",
+          "icono": "documentos",
+          "progreso": 0.4
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ni de 1.340 UVT al año. Con la UVT de 2026, 70,2 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.340 UVT"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$70,2 M",
+          "etiqueta": "1.340 UVT con la UVT de 2026",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ahí compiten la exenta laboral, intereses de vivienda, prepagada y aportes voluntarios.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "compiten"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Exenta laboral del 25 %"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Intereses de vivienda"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Prepagada y aportes voluntarios"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Si ya llegaste al techo, más AFC puede no bajarte nada.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "techo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sobre el techo, [[no descuenta]]",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Por fuera quedan el 1 % de facturas electrónicas y, si eres asalariado, los dependientes.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Por fuera"
+      ],
+      "segun": "según El Centavo",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Dentro",
+            "texto": "40 % y 1.340 UVT",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "Fuera",
+            "texto": "facturas y dependientes",
+            "icono": "bombilla"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Para la renta de 2026 rigen estas reglas. Calcula antes del 31 con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "antes del 31"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Haz la cuenta [[antes del 31]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya llegaste al techo?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "En la cédula general, las rentas exentas y deducciones de una persona natural no pueden superar el 40 % del ingreso neto ni 1.340 UVT al año (art. 336, num. 3, del Estatuto Tributario, modificado por la Ley 2277 de 2022). Con la UVT de 2026 el techo es de $70.181.160, según El Centavo.\n\nDentro de ese tope compiten, entre otras, la renta exenta del 25 % de los pagos laborales, los intereses de vivienda, la medicina prepagada y los aportes voluntarios a pensión y AFC: si ya se llegó al techo, un aporte adicional puede no bajar el impuesto. Por fuera quedan la deducción del 1 % de compras con factura electrónica y la de 72 UVT por dependiente para quienes tienen ingresos laborales. Según Actualícese, los cambios de la Ley 2646 de 2026 en la renta de personas naturales rigen desde el año gravable 2027; la declaración de 2026 mantiene las reglas vigentes. Revisa tu caso con tu contador.\n\nFuentes: Ley 2277 de 2022 (Función Pública); El Centavo (11 dic. 2026); Actualícese (dic. 2026).",
+  "hashtags": [
+    "#DeclaracionDeRenta",
+    "#Deducciones",
+    "#DIAN",
+    "#UVT2026",
+    "#Pymes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 2277 de 2022 art. 7 (art. 336 num. 3 ET): rentas exentas y deducciones no exceden el 40 % y 1.340 UVT anuales; el 1 % de factura electrónica no está sujeto a ese límite",
+      "url": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=199883"
+    },
+    {
+      "afirmacion": "1.340 UVT = $70.181.160; dentro compiten exenta laboral 25 %, intereses de vivienda, prepagada, aportes voluntarios; dependientes 72 UVT (solo ingresos laborales) y 1 % factura por fuera del tope",
+      "url": "https://elcentavo.co/articulo/renta-2026-que-hacer-antes-del-31-de-diciembre-para-pagar-menos/48150/"
+    },
+    {
+      "afirmacion": "Los cambios de renta de la reforma rigen desde el año gravable 2027; la declaración de 2026 mantiene las reglas vigentes",
+      "url": "https://actualicese.com/modificaciones-del-proyecto-de-ley-de-rescate-economico-que-afectan-la-renta-de-personas-naturales/"
+    }
+  ]
+}

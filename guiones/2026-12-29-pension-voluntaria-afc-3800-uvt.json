@@ -1,0 +1,217 @@
+{
+  "id": "2026-12-29-pension-voluntaria-afc-3800-uvt",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Pensión voluntaria: [[hasta el 31]]",
+    "dato": "Tope: 30 % y 3.800 UVT",
+    "foto": "1.1",
+    "serie": "Antes del 31 · 2/7"
+  },
+  "tema": "Aportes voluntarios a fondos de pensiones y cuentas AFC como renta exenta del año gravable 2026 (arts. 126-1 y 126-4 ET): cuenta lo consignado hasta el 31 de diciembre; tope conjunto de 30 % del ingreso laboral o tributario y 3.800 UVT (unos $199 millones con la UVT de 2026); retiros antes de diez años pierden el beneficio salvo excepciones como vivienda; compiten dentro del límite general de 40 % y 1.340 UVT",
+  "pregunta_principal": "¿Sabes cuánto puedes ahorrar en pensión voluntaria o AFC antes del 31 para pagar menos renta?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Hasta el 31 puedes bajar tu renta ahorrando.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Hasta el 31"
+      ],
+      "titulo": "Ahorra [[antes del 31]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Los aportes voluntarios a pensión y a cuentas AFC son renta exenta.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "renta exenta"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Pensión voluntaria y AFC: [[renta exenta]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Solo cuenta lo que consignes hasta el 31.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "hasta el 31"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "31 dic.",
+          "etiqueta": "último día para que cuente en 2026",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El tope es 30 % de tu ingreso del año. Máximo 3.800 UVT, unos 199 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "30 %",
+        "199 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30 %",
+          "etiqueta": "del ingreso, máximo 3.800 UVT",
+          "icono": "dinero",
+          "progreso": 0.3
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero ojo. Si retiras antes de diez años, pierdes el beneficio, salvo excepciones como comprar vivienda.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "diez años"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "10 años",
+            "texto": "ahorro quieto: mantiene beneficio",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "Antes",
+            "texto": "retiro: pierde beneficio",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y compite con otras deducciones dentro de un techo general de 1.340 UVT.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.340 UVT"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1.340 UVT",
+          "etiqueta": "techo de exentas y deducciones",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Ahorra solo plata que no vas a necesitar pronto. Calcula el monto con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no vas a necesitar"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ahorra plata que [[no vas a necesitar]]",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ahorras para tu pensión o para tu negocio?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Los aportes voluntarios a fondos de pensiones y los depósitos en cuentas AFC son renta exenta para quien declara renta, según los artículos 126-1 y 126-4 del Estatuto Tributario. Para el año gravable 2026 solo cuenta lo consignado hasta el 31 de diciembre; lo que se haga el 1 o 2 de enero ya no afecta 2026, explica La FM.\n\nEl tope conjunto es el 30 % del ingreso laboral o tributario del año, hasta 3.800 UVT ($199.021.200 con la UVT de 2026), según la DIAN y El Centavo. Si los recursos se retiran antes de diez años se pierde el beneficio, salvo excepciones como la compra de vivienda en las AFC. Además, compiten con otras rentas exentas y deducciones dentro del límite general del 40 % del ingreso neto y 1.340 UVT. Revisa tu caso con tu contador.\n\nFuentes: DIAN, Oficio 908095 de 2021; El Centavo (11 dic. 2026); La FM (18 dic. 2026).",
+  "hashtags": [
+    "#PensionVoluntaria",
+    "#CuentaAFC",
+    "#DeclaracionDeRenta",
+    "#DIAN",
+    "#Pymes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 126-1 ET: aportes voluntarios renta exenta si no exceden el 30 % del ingreso laboral o tributario del año, hasta 3.800 UVT por año, sumados a los aportes AFC del art. 126-4",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_908095_2021.htm"
+    },
+    {
+      "afirmacion": "Año gravable 2026 cierra el 31 de diciembre; 3.800 UVT = $199.021.200; retiros antes de diez años pierden el beneficio salvo excepciones (vivienda en AFC); límite general 40 % y 1.340 UVT",
+      "url": "https://elcentavo.co/articulo/renta-2026-que-hacer-antes-del-31-de-diciembre-para-pagar-menos/48150/"
+    },
+    {
+      "afirmacion": "Pensión voluntaria y AFC reducen la base; lo que se haga el 1 o 2 de enero ya no afecta 2026",
+      "url": "https://www.lafm.com.co/economia/beneficios-tributarios-pago-impuestos-inversiones-dian-420688"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "2026-12-29-declarar-renta-patrimonio-31",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "¿Declaras renta? Lo decide [[el 31]]",
+    "dato": "Patrimonio: 4.500 UVT",
+    "foto": "1.1",
+    "serie": "Antes del 31 · 1/7"
+  },
+  "tema": "Quién declara renta en 2027 por el año gravable 2026: patrimonio bruto al 31 de diciembre de más de 4.500 UVT (unos $235,7 millones con la UVT de 2026 de $52.374) o ingresos brutos, compras y consumos, consumos con tarjeta o consignaciones de 1.400 UVT o más (unos $73,3 millones); basta una condición (Decreto 2229 de 2023, art. 1.6.1.13.2.7 del DUR 1625); la Ley 2646 de 2026 cambia los topes desde los ingresos de 2027",
+  "pregunta_principal": "¿Sabes si tu patrimonio del 31 de diciembre te obliga a declarar renta en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tu patrimonio del 31 de diciembre decide si declaras renta.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "31 de diciembre"
+      ],
+      "titulo": "Lo decide [[el 31]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La DIAN mide tu patrimonio bruto el último día del año.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "último día"
+      ],
+      "segun": "según la DIAN",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "31 dic.",
+          "etiqueta": "se mide el patrimonio bruto",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El tope es 4.500 UVT. Con la UVT de 2026, unos 235 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "235 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$235,7 M",
+          "etiqueta": "4.500 UVT de patrimonio bruto",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Si tus ingresos de 2026 llegan a 1.400 UVT, unos 73 millones de pesos, también declaras.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "73 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$73,3 M",
+          "etiqueta": "1.400 UVT de ingresos brutos",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero hay más. Compras, consumos con tarjeta o consignaciones de más de 1.400 UVT también obligan.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "también obligan"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Compras y consumos"
+            },
+            {
+              "icono": "celular",
+              "texto": "Consumos con tarjeta de crédito"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Consignaciones e inversiones"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Basta cumplir una sola condición. La declaración se presenta en 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "una sola"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Basta [[una condición]]",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Suma hoy lo que tienes a tu nombre, negocio incluido. Con dudas, revísalo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Suma hoy"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Suma lo que tienes [[al 31]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Este año pasas el tope?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Para saber si una persona natural debe declarar renta en 2027 por el año gravable 2026, la DIAN mira, entre otras cosas, el patrimonio bruto al último día del año: si supera 4.500 UVT, hay que declarar. Con la UVT de 2026 ($52.374) son unos $235,7 millones, según El Cronista. La regla está en el artículo 1.6.1.13.2.7 del Decreto 1625 de 2016, sustituido por el Decreto 2229 de 2023.\n\nTambién obliga tener ingresos brutos de 1.400 UVT o más (unos $73,3 millones), o compras y consumos, consumos con tarjeta de crédito o consignaciones e inversiones de más de 1.400 UVT en el año. Basta cumplir una sola condición. La Ley 2646 de 2026 cambia los topes de renta desde los ingresos de 2027, que se declaran en 2028, según Infobae; la declaración de 2027 sigue con las reglas actuales. Revisa tu caso con tu contador.\n\nFuentes: DIAN, Decreto 2229 de 2023; El Cronista (10 feb. 2026); Infobae (25 dic. 2026).",
+  "hashtags": [
+    "#DeclaracionDeRenta",
+    "#DIAN",
+    "#UVT2026",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 1.6.1.13.2.7 DUR 1625 (Decreto 2229 de 2023): no declaran si el patrimonio bruto al último día del año no excede 4.500 UVT, ingresos brutos menores a 1.400 UVT, consumos con tarjeta, compras y consumos, y consignaciones no superiores a 1.400 UVT",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/decreto_2229_2023.htm"
+    },
+    {
+      "afirmacion": "Año gravable 2026: ingresos de 1.400 UVT (unos $73 millones) o patrimonio de más de 4.500 UVT (unos $235 millones); basta una condición; UVT 2026 $52.374",
+      "url": "https://www.cronista.com/colombia/finanzas-y-economia/declaracion-de-renta-y-4x1000-la-dian-confirmo-los-topes-maximos-para-2026-y-como-consultar-si-debe-declarar/"
+    },
+    {
+      "afirmacion": "Ley 2646 de 2026: los cambios de renta empiezan desde el 1 de enero de 2027 (tope de 1.400 a 1.040 UVT)",
+      "url": "https://www.infobae.com/colombia/2026/12/25/el-calendario-de-la-ley-de-rescate-fiscal-sancionada-por-el-presidente-abelardo-de-la-espriella-asi-quedaron-las-fechas-de-los-cambios-tributarios/"
+    }
+  ]
+}

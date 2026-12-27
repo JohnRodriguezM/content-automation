@@ -1,0 +1,230 @@
+{
+  "id": "2026-12-29-cartera-vencida-deterioro-fiscal",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Cartera vencida: [[hasta 15 %]]",
+    "dato": "Se mide al 31 de diciembre",
+    "foto": "1.1",
+    "serie": "Antes del 31 · 6/7"
+  },
+  "tema": "Deterioro fiscal de cartera de dudoso cobro (art. 145 ET; arts. 1.2.1.18.20 y 1.2.1.18.21 del DUR 1625 de 2016) para obligados a llevar contabilidad: método general de 5 % (más de 3 hasta 6 meses vencida), 10 % (más de 6 meses hasta un año) y 15 % (más de un año), con la mora al último día del año; método individual de hasta 33 % anual por deuda de más de un año; no se combinan sobre la misma cartera; no aplica a deudas con socios o vinculados",
+  "pregunta_principal": "¿Sabes cuánto de la cartera vencida de tu negocio puedes deducir en la renta de 2026?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Te deben hace meses? El 31 eso pesa en tu renta.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "El 31"
+      ],
+      "titulo": "Cartera vencida: [[deducible]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Si llevas contabilidad, puedes deducir parte de la cartera vencida como deterioro.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "deterioro"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Lo que no te pagan: [[deterioro]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La mora se mide el último día del año.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "último día"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "31 dic.",
+          "etiqueta": "fecha de corte de la mora",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Método general: 5 % de tres a seis meses vencida. 10 % hasta un año. 15 % si pasa del año.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5 %",
+        "10 %",
+        "15 %"
+      ],
+      "segun": "según Gerencie",
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Deterioro según mora",
+          "items": [
+            {
+              "texto": "3 a 6 meses",
+              "valor": 5,
+              "etiqueta": "5 %"
+            },
+            {
+              "texto": "6 a 12 meses",
+              "valor": 10,
+              "etiqueta": "10 %"
+            },
+            {
+              "texto": "Más de 1 año",
+              "valor": 15,
+              "etiqueta": "15 %"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Otro método: hasta 33 % al año por cada deuda de más de un año.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "33 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "33 %",
+          "etiqueta": "al año por deuda de más de un año",
+          "icono": "grafica_baja",
+          "progreso": 0.33
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "No mezcles métodos en la misma cartera. Deudas de socios, no.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "No mezcles"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Un método por cartera"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Deudas de socios: no"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Ordena hoy tu cartera por días de mora. Y calcula con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "días de mora"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ordena la cartera [[por mora]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuánto te deben hace más de un año?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El artículo 145 del Estatuto Tributario permite deducir en la renta el deterioro de la cartera de dudoso o difícil cobro a quienes están obligados a llevar contabilidad. Según Gerencie y Siempre al Día, por el método general (art. 1.2.1.18.21 del Decreto 1625 de 2016) se aplica 5 % a la cartera vencida de más de tres meses y hasta seis, 10 % de seis meses a un año y 15 % a la de más de un año, con la mora medida al último día del año gravable.\n\nPor el método individual (art. 1.2.1.18.20) se puede deducir hasta el 33 % anual del valor de cada deuda con más de un año de vencida. Los dos métodos no se combinan sobre la misma cartera, la deuda debe venir de la actividad que produce la renta y no aplica a deudas con socios o vinculados económicos. Revisa tu caso con tu contador.\n\nFuentes: Gerencie (18 sep. 2026); Siempre al Día (4 dic. 2026).",
+  "hashtags": [
+    "#Cartera",
+    "#CierreFiscal",
+    "#DeclaracionDeRenta",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Método general art. 1.2.1.18.21 DUR 1625: 5 % (3 a 6 meses), 10 % (6 a 12 meses), 15 % (más de 12 meses), mora al cierre; individual hasta 33 % anual de deudas con más de un año (art. 1.2.1.18.20); art. 145 ET; solo obligados a llevar contabilidad; no vinculados ni socios",
+      "url": "https://www.gerencie.com/provision-de-cartera.html"
+    },
+    {
+      "afirmacion": "Porcentajes 5/10/15 % al último día del año gravable; individual hasta 33 %; no combinar los métodos sobre la misma cartera; cierre fiscal 2026",
+      "url": "https://siemprealdia.co/colombia/contabilidad/deterioro-de-cartera/"
+    }
+  ]
+}

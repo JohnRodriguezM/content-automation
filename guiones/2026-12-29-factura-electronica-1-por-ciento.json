@@ -1,0 +1,232 @@
+{
+  "id": "2026-12-29-factura-electronica-1-por-ciento",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tus facturas valen [[1 %]] en la renta",
+    "dato": "Tope: 240 UVT al año",
+    "foto": "1.1",
+    "serie": "Antes del 31 · 4/7"
+  },
+  "tema": "Deducción del 1 % de las compras con factura electrónica para personas naturales de la cédula general (art. 336 num. 5 ET, Ley 2277 de 2022): tope de 240 UVT al año ($12.569.760 con la UVT de 2026), factura electrónica a nombre del comprador, pagada con tarjeta o medio electrónico de una entidad vigilada dentro del año, expedida por un obligado a facturar, no usada como costo ni otro beneficio; va por fuera del límite general de 40 %",
+  "pregunta_principal": "¿Sabes cuánto te descuentan en la renta las facturas electrónicas con tu cédula?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tus compras con factura hasta el 31 te bajan la renta.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "hasta el 31"
+      ],
+      "titulo": "Factura = [[1 %]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Si declaras como persona natural, deduces el 1 % de lo que compraste con factura electrónica.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 %",
+          "etiqueta": "de tus compras con factura electrónica",
+          "icono": "documentos",
+          "progreso": 0.01
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El tope es 240 UVT al año. Unos 12,5 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12,5 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$12,57 M",
+          "etiqueta": "240 UVT, tope de la deducción",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Requisitos: factura con tu nombre y cédula, pagada con tarjeta o transferencia, a un vendedor obligado a facturar.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tu nombre y cédula"
+      ],
+      "segun": "según la DIAN",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Factura con tu nombre y cédula"
+            },
+            {
+              "icono": "celular",
+              "texto": "Pago con tarjeta o electrónico"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Vendedor obligado a facturar"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] ¿Pagaste en efectivo? Esa compra no cuenta.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "efectivo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "En efectivo: [[no cuenta]]",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo bueno: esta deducción va por fuera del límite general del 40 %.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por fuera"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "40 %",
+            "texto": "límite general",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "1 %",
+            "texto": "va por fuera",
+            "icono": "bombilla"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Ojo: lo que va como costo de tu negocio no se repite aquí. Revísalo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no se repite"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un gasto, [[un solo beneficio]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Pides factura con tu cédula?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Las personas naturales que declaran renta en la cédula general pueden deducir el 1 % del valor de sus compras de bienes y servicios con factura electrónica, hasta 240 UVT en el año (art. 336, num. 5, del Estatuto Tributario, modificado por la Ley 2277 de 2022). Con la UVT de 2026 el tope es de $12.569.760, según El Centavo.\n\nSegún la cartilla de la DIAN y El Espectador, la factura debe estar a nombre del comprador, con su número de identificación, expedida por alguien obligado a facturar y pagada en el mismo año con tarjeta débito, crédito u otro medio electrónico en el que intervenga una entidad vigilada por la Superfinanciera; el efectivo no cuenta. La compra no puede usarse además como costo, deducción, IVA descontable u otro beneficio. Esta deducción no está sujeta al límite general del 40 % y 1.340 UVT. Revisa tu caso con tu contador.\n\nFuentes: DIAN, cartilla de deducciones con factura electrónica; Ley 2277 de 2022 (Función Pública); El Espectador (26 sep. 2026); El Centavo (11 dic. 2026).",
+  "hashtags": [
+    "#FacturaElectronica",
+    "#DeclaracionDeRenta",
+    "#DIAN",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Deducción del 1 % de adquisiciones sin exceder 240 UVT; factura electrónica; pago con tarjeta débito, crédito o medio electrónico con entidad vigilada en el periodo; obligado a facturar; no usada como costo, deducción o IVA descontable",
+      "url": "https://www.dian.gov.co/impuestos/factura-electronica/Documents/Abece-Deducciones-FE.pdf"
+    },
+    {
+      "afirmacion": "Ley 2277 de 2022 art. 7 (art. 336 num. 5 ET): 1 % hasta 240 UVT; no sujeta al límite del numeral 3 (40 % y 1.340 UVT)",
+      "url": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=199883"
+    },
+    {
+      "afirmacion": "Requisitos: comprador identificado con nombre y número, pago electrónico (efectivo no cumple), cédula general",
+      "url": "https://www.elespectador.com/economia/finanzas-personales/declaracion-de-renta-2026-como-usar-las-facturas-electronicas-para-tener-beneficios/"
+    },
+    {
+      "afirmacion": "240 UVT = $12.569.760 con la UVT de 2026",
+      "url": "https://elcentavo.co/articulo/renta-2026-que-hacer-antes-del-31-de-diciembre-para-pagar-menos/48150/"
+    }
+  ]
+}
