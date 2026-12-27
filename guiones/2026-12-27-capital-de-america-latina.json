@@ -6,10 +6,10 @@
   "texto": "¿[[Bogotá]], capital de América Latina?",
   "dato": "Sin metro y gana en algo",
   "foto": "1.1",
-  "serie": "Guerra de ciudades"
+  "serie": "Cuatro ciudades"
  },
  "tema": "¿Cuál es la capital de América Latina? Bogotá pierde en gente (ONU 2025: São Paulo 18,9 millones, Ciudad de México 17,7, Buenos Aires 14, Bogotá 10,6), en metro (Buenos Aires desde 1913; Bogotá, previsto para marzo de 2028) y por poco en pasajeros de avión (2025: São Paulo 47,1 millones, Bogotá 45,4, Ciudad de México 44,6), pero gana en carga aérea: El Dorado movió 828.600 toneladas en 2025 y el segundo, São Paulo, 529.600 (ACI-LAC). Cerca del 80 % de la carga internacional que sale de El Dorado son flores (Asocolflores)",
- "pregunta_principal": "¿Cuál es la capital de América Latina: México, São Paulo, Buenos Aires o Bogotá?",
+ "pregunta_principal": "¿Cuál es la capital de América Latina?",
  "respuesta": [
   "De las flores, sí"
  ],
@@ -29,12 +29,24 @@
      "busqueda": "Bogotá, Santa Fe, 2023-06 CN-02.jpg"
     },
     {
+     "fuente": "commons",
+     "busqueda": "Viaducto Línea 1 en Portal Américas.jpg"
+    },
+    {
+     "fuente": "commons",
+     "busqueda": "Skyline downtown Bogota.jpg"
+    },
+    {
      "fuente": "pixabay",
      "busqueda": "Ángel de la Independencia, Ciudad de México #3997029"
     },
     {
      "fuente": "pixabay",
      "busqueda": "puente estaiado de São Paulo #2278497"
+    },
+    {
+     "fuente": "commons",
+     "busqueda": "Obelisk of Buenos Aires (Obelisco de Buenos Aires - Buenos Aires Argentina (5269211387).jpg"
     }
    ]
   },
@@ -48,7 +60,6 @@
    "motion": [
     {
      "tipo": "barras3d",
-     "titulo": "Habitantes en 2025",
      "items": [
       {
        "texto": "São Paulo",
