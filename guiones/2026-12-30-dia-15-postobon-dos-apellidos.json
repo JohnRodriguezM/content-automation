@@ -1,0 +1,236 @@
+{
+  "id": "2026-12-30-dia-15-postobon-dos-apellidos",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué gaseosa lleva [[dos apellidos]]?",
+    "dato": "14 marcas, 0 entrevistas",
+    "foto": "1.1",
+    "serie": "Día 15"
+  },
+  "dia": {
+    "n": 15,
+    "marca": "Postobón"
+  },
+  "tema": "Día 15 (recapitulación) de la serie 'hasta que una marca colombiana me dé una entrevista': 14 historias (Frisby, Kokoriko, Crepes & Waffles, Colombina, Silvia Tcherassi, Alpina, Juan Valdez, Álvaro Clavijo, Ramo, Bancolombia, Johanna Ortiz, Popsy, Colanta, Juan Manuel Barrientos), cero entrevistas todavía; hoy, Postobón: nació el 11 de octubre de 1904 en Medellín como la sociedad Posada Tobón, de Gabriel Posada y Valerio Tobón, un boticario de Guarne; su primera bebida fue la Kola Champaña; hoy llega a más de 453.000 puntos de venta",
+  "pregunta_principal": "¿Trabajas en Postobón o conoces a alguien? Etiquétalo: quiero entrevistarlos.",
+  "respuesta": [
+    "Postobón"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[laughs softly] Día 15. Catorce historias, cero entrevistas… todavía. Hoy, una gaseosa con dos apellidos. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "La feria. Medellín, 1910.jpg",
+          "filtro": "sepia"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Plaza de Cisneros. Medellín, 1910.jpg",
+          "filtro": "sepia"
+        }
+      ],
+      "destacar": [
+        "Día 15",
+        "cero"
+      ],
+      "titulo": "Día 15: [[cero]] entrevistas"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Frisby, Alpina, Juan Valdez, Bancolombia, Colanta y nueve más: escalón cero.",
+      "imagenes": [],
+      "destacar": [
+        "escalón cero"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "pregunta",
+              "texto": "Frisby, Alpina, Juan Valdez: 0"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Bancolombia, Popsy, Colanta: 0"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "Y 8 más: 0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Esta nació el 11 de octubre de 1904, en Medellín.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Barrio Colón. Medellín, 1910.jpg",
+          "filtro": "sepia"
+        }
+      ],
+      "destacar": [
+        "1904"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1904",
+          "etiqueta": "11 de octubre, Medellín",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "1904"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Un boticario de Guarne mezclaba jarabes en una droguería.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Guarne - Antioquia.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "pharmacy, old, bottles, medicinal products, remedies #4496633"
+        }
+      ],
+      "destacar": [
+        "Guarne",
+        "jarabes"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un boticario y sus [[jarabes]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El dueño de la droguería puso la plata. Así salió la Kola Champaña.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "glass-bottle, bottle, vintage, antique, embossed #3006387"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "bottle, glass, green, beverage, drink #3586888"
+        }
+      ],
+      "destacar": [
+        "Kola Champaña"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1904",
+          "etiqueta": "primera bebida: Kola Champaña",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Los apellidos eran Posada y Tobón. Es Postobón.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Postobon.soda.jpeg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Carro repartidor postobon en N de Btá.jpg"
+        }
+      ],
+      "destacar": [
+        "Postobón"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Posada + Tobón = [[Postobón]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "ffp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Hoy llega a más de 453.000 tiendas. Quiero oírla de ellos.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Carro Postobon abril 2017.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Postobon.jpg"
+        }
+      ],
+      "destacar": [
+        "453.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "453.000",
+          "etiqueta": "puntos de venta",
+          "icono": "edificio"
+        }
+      ],
+      "segun": "según Postobón"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Trabajas en Postobón o conoces a alguien? Etiquétalo: quiero entrevistarlos.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "La feria. Medellín, 1910.jpg",
+          "filtro": "sepia"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Día 15 del reto: catorce historias de marcas y personas colombianas (Frisby, Kokoriko, Crepes & Waffles, Colombina, Silvia Tcherassi, Alpina, Juan Valdez, Álvaro Clavijo, Ramo, Bancolombia, Johanna Ortiz, Popsy, Colanta y Juan Manuel Barrientos) y todavía ninguna entrevista. Seguimos.\n\nHoy, Postobón. La sociedad Posada Tobón se constituyó el 11 de octubre de 1904 en Medellín: Valerio Tobón, boticario de Guarne, hacía mezclas en la droguería de Gabriel Posada, que puso el capital (El Colombiano, 27 nov. 2022). El nombre junta los dos apellidos y su primera marca fue la Kola Champaña (La República, 15 oct. 2024; Postobón).\n\nHoy llega a más de 453.000 puntos de venta, el 74 % tiendas de barrio, y cubre el 90 % del país (Postobón; La República). Quiero que me cuenten cómo una botica se volvió eso. Si conoces a alguien ahí, etiquétalo.\n\nFuentes: El Colombiano (27 nov. 2022), La República (15 oct. 2024), Postobón (15 oct. 2024).",
+  "hashtags": [
+    "#Postobon",
+    "#MarcasColombianas",
+    "#DeQuienEs",
+    "#Gaseosas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Postobón nació el 11 de octubre de 1904 en Medellín; fundadores Gabriel Posada (estudió química en Londres) y Valerio Tobón (boticario de Guarne); primera marca Kola Champaña (1904); más de 453.000 clientes, 74 % pequeños comercios de barrio; cobertura del 90 %",
+      "url": "https://www.postobon.com/sites/default/files/20241015_com_de_prensa_120_an_os_postobon_vf.pdf"
+    },
+    {
+      "afirmacion": "Valerio Tobón, de Guarne, boticario en la droguería de Gabriel Posada, hacía mezclas y creó un jarabe; Gabriel aportó el capital; la sociedad Posada Tobón se constituyó el 11 de octubre de 1904 en Medellín; primera bebida, la Kola Champaña",
+      "url": "https://www.elcolombiano.com/forjadores/de-experimentar-con-jarabes-nacio-postobon-BJ19670067"
+    },
+    {
+      "afirmacion": "Postobón es un híbrido de los apellidos de Gabriel Posada y Valerio Tobón; 11 de octubre de 1904; primera marca Kola Champaña; más de 453.000 puntos de venta, 74 % tiendas pequeñas; 90 % del territorio",
+      "url": "https://www.larepublica.co/empresas/postobon-celebra-120-anos-de-existencia-y-una-presencia-en-90-de-los-departamentos-3975955"
+    },
+    {
+      "afirmacion": "Redes oficiales enlazadas desde postobon.com: Instagram postobonempresa, TikTok postobon.oficial, Facebook Postobon",
+      "url": "https://www.postobon.com/sala-prensa/noticias/celebramos-120-anos-historia"
+    }
+  ],
+  "copy": {
+    "gancho": "Catorce historias y cero entrevistas… todavía. Hoy va una gaseosa que lleva dos apellidos en el nombre 🥤",
+    "cuerpo": "Nació en 1904 en Medellín, de un boticario que mezclaba jarabes y del dueño de la droguería que puso la plata. Esa historia quiero que me la cuenten ellos."
+  },
+  "fijado": "¿Quién conoce a alguien en Postobón? Etiquétenlo: vamos por la primera entrevista 🥤👇"
+}

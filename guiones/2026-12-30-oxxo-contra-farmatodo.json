@@ -1,0 +1,239 @@
+{
+  "id": "2026-12-30-oxxo-contra-farmatodo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Oxxo]] o [[Farmatodo]]?",
+    "dato": "Una vende más con menos",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Oxxo contra Farmatodo: Oxxo (FEMSA, México) llegó a 700 tiendas en Colombia el 26-nov-2026, abre una cada tres días y vendió $1,36 billones en 2025; Farmatodo (Venezuela, 1918) tiene 139 tiendas y vendió $1,97 billones en 2025 (+25,3 %, el mayor crecimiento del top 20 del retail): vende más con cinco veces menos tiendas",
+  "pregunta_principal": "¿De noche, Oxxo o Farmatodo?",
+  "respuesta": [
+    "gana Farmatodo"
+  ],
+  "youtube": {
+    "titulo": "Oxxo contra Farmatodo en Colombia: una tiene 5 veces más tiendas, pero ¿cuál vendió más?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Oxxo tiene 700 tiendas en Colombia. Farmatodo, 139. ¿Cuál vendió más en 2025?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Oxxo, Loma Linda.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Farmatodo Bogotá.png"
+        }
+      ],
+      "destacar": [
+        "700",
+        "139"
+      ],
+      "titulo": "700 contra [[139]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Oxxo abre una tienda cada tres días. Es de FEMSA, de México.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Exterior de un Oxxo de la Ciudad de México.jpg"
+        }
+      ],
+      "destacar": [
+        "tres días",
+        "México"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 / 3 días",
+          "etiqueta": "tiendas nuevas de Oxxo en 2026",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Mall y Retail, en 2025 vendió 1,36 billones de pesos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "convenience-store, storefront, night, urban #2583628"
+        }
+      ],
+      "destacar": [
+        "1,36 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1,36B",
+          "etiqueta": "ventas de Oxxo en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según Mall y Retail"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Farmatodo nació en Venezuela, en 1918.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Farmatodo n Btá N.jpg"
+        }
+      ],
+      "destacar": [
+        "Venezuela",
+        "1918"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1918",
+          "etiqueta": "nace en Venezuela",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y tiene tiendas que abren las 24 horas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pills, supplement, medicine, treatment, dose #6127501"
+        }
+      ],
+      "destacar": [
+        "24 horas"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Abierto [[24 horas]]",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Vendió 1,97 billones: gana Farmatodo, con cinco veces menos tiendas.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Farmatodo.jpg"
+        }
+      ],
+      "destacar": [
+        "1,97 billones",
+        "gana Farmatodo"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · billones",
+          "items": [
+            {
+              "texto": "Farmatodo",
+              "valor": 1.97,
+              "etiqueta": "1,97"
+            },
+            {
+              "texto": "Oxxo",
+              "valor": 1.36,
+              "etiqueta": "1,36"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y creció 25 %: lo que más creció entre los grandes del retail.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "medicine, medication, tablet, pill, capsule #1853400"
+        }
+      ],
+      "destacar": [
+        "25 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+25,3 %",
+          "etiqueta": "crecimiento de Farmatodo",
+          "icono": "grafica_baja",
+          "progreso": 0.25
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿De noche, Oxxo o Farmatodo?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Oxxo, Loma Linda.jpg"
+        }
+      ],
+      "destacar": [
+        "Oxxo",
+        "Farmatodo"
+      ]
+    }
+  ],
+  "caption": "¿Oxxo o Farmatodo? Oxxo abrió su tienda 700 en Colombia el 26 de noviembre de 2026, en el norte de Bogotá; en 2026 abrió cerca de 120, una cada tres días, y espera vender más de $1,6 billones este año (Portafolio, 24 nov. 2026). Es del grupo mexicano FEMSA (Forbes Colombia).\n\nSegún el Mapa Nacional del Retail 2026 de Mall y Retail, Oxxo vendió $1,36 billones en 2025, 34 % más que en 2024 (Pulzo/Mall y Retail). Farmatodo vendió $1,97 billones, 25,3 % más, el mayor crecimiento del top 20 del retail, y tiene 139 tiendas en Colombia (El Colombiano, 17 jul. 2026; Portafolio, 5 jul. 2026).\n\nFarmatodo nació en Venezuela en 1918 como Farmacia Lara, de la familia Zubillaga (Forbes Colombia, 26 may. 2021), y tiene servicio 24 horas en algunas tiendas (América Retail). La cuenta de las tiendas es nuestra: 700 entre 139 da unas cinco veces.\n\nFuentes: Portafolio (24 nov. y 5 jul. 2026), Forbes Colombia (5 nov. 2025; 26 may. 2021), Pulzo/Mall y Retail (ago. 2026), El Colombiano (17 jul. 2026), América Retail.",
+  "hashtags": [
+    "#Oxxo",
+    "#Farmatodo",
+    "#Supermercados",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Oxxo inaugura su tienda 700 en Colombia el 26 de noviembre de 2026; cerca de 120 aperturas en 2026, una cada tres días; proyecta ingresos superiores a $1,6 billones en 2026 (~20 % más que en 2025)",
+      "url": "https://www.portafolio.co/negocios/comercio/colombia-protagonista-en-la-operacion-internacional-de-oxxo-que-proyecta-crecer-20-este-ano-en-el-pais-507009"
+    },
+    {
+      "afirmacion": "Oxxo Colombia: ingresos de $1,36 billones en 2025 (+34,0 %), según el Mapa Nacional del Retail 2026 de Mall y Retail",
+      "url": "https://www.pulzo.com/economia/oxxo-dislicores-miniso-aceleran-colombia-cuanto-venden-cuantas-tiendas-PP5268014A"
+    },
+    {
+      "afirmacion": "Oxxo pertenece al grupo FEMSA; 16 años en Colombia",
+      "url": "https://forbes.co/negocios/asi-es-como-oxxo-esta-conquistando-a-colombia-tienda-por-tienda-cierran-el-2025-con-mas-de-630"
+    },
+    {
+      "afirmacion": "Farmatodo: ingresos de $1,97 billones en 2025, crecimiento de 25,3 %, el mayor del top 20; 139 tiendas en Colombia",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    },
+    {
+      "afirmacion": "Farmatodo: $1,97 billones en 2025, +25,3 %, el mayor crecimiento del top 20; 139 tiendas",
+      "url": "https://www.portafolio.co/negocios/comercio/farmatodo-alkosto-frisby-y-ara-las-que-mas-suben-ventas-en-retail-estas-son-las-millonarias-cifras-del-sector-497463"
+    },
+    {
+      "afirmacion": "Farmatodo nació en Venezuela en 1918 como Farmacia Lara, de la familia Zubillaga",
+      "url": "https://forbes.co/2021/05/26/negocios/como-farmatodo-sobrevivio-al-exodo-venezolano-y-triunfo-en-colombia/"
+    },
+    {
+      "afirmacion": "Farmatodo: casa matriz en Venezuela con 107 años; servicio 24 horas en algunas tiendas",
+      "url": "https://america-retail.com/paises/colombia/la-evolucion-de-farmatodo-en-el-mercado-farmaceutico-colombiano/"
+    }
+  ],
+  "copy": {
+    "gancho": "Oxxo tiene cinco veces más tiendas que Farmatodo en Colombia 🏪 Pero cuando miras lo que vendieron, la cuenta se voltea.",
+    "cuerpo": "Una es mexicana y abre un local cada tres días. La otra nació en Venezuela hace más de cien años.",
+    "busqueda": "¿Quién vende más, Oxxo o Farmatodo?",
+    "envio": "al que siempre termina comprando mecato a medianoche"
+  },
+  "fijado": "Voto abierto: 1️⃣ Oxxo o 2️⃣ Farmatodo. Escribe tu número y te digo cómo va 👇"
+}

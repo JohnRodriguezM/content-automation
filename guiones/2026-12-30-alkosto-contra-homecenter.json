@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-30-alkosto-contra-homecenter",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Alkosto]] o [[Homecenter]]?",
+    "dato": "Uno vende más del doble",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Alkosto contra Homecenter: Sodimac Colombia (Homecenter, desde 1993, 42 tiendas; 51 % Corona y 49 % Falabella) facturó $6,94 billones en 2025; Colombiana de Comercio (Alkosto y Ktronix, del Grupo Corbeta de la familia Mejía, fundado en 1938) facturó $14,58 billones, +22,7 %: más del doble y el mayor aumento absoluto del top 20 del retail",
+  "pregunta_principal": "¿Tu nevera: Alkosto o Homecenter?",
+  "respuesta": [
+    "gana Alkosto"
+  ],
+  "youtube": {
+    "titulo": "Alkosto contra Homecenter en Colombia: uno vende más del doble. ¿Cuál?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Alkosto y Homecenter venden neveras y lavadoras. Uno vende más del doble. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto Suba Bog.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Home center colombia.JPG"
+        }
+      ],
+      "destacar": [
+        "más del doble"
+      ],
+      "titulo": "Uno vende [[el doble]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Homecenter abrió en Bogotá en 1993. Hoy tiene 42 tiendas.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Homecenter.jpg"
+        }
+      ],
+      "destacar": [
+        "1993",
+        "42"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "42",
+          "etiqueta": "tiendas de Homecenter",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "1993"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es 51 % de Corona, colombiana, y 49 % de Falabella, chilena.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Homecenter in Bogota.jpg"
+        }
+      ],
+      "destacar": [
+        "51 %",
+        "49 %"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Corona · 51 %"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Falabella · 49 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Supersociedades, vendió 6,94 billones en 2025.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cordless-drill, drill-driver, power-tool, tool #2239493"
+        }
+      ],
+      "destacar": [
+        "6,94 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$6,94B",
+          "etiqueta": "ventas de Homecenter en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según Supersociedades",
+      "fecha": "2025"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Alkosto es de Corbeta, el grupo que Santiago Mejía fundó en 1938.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda de Alkosto Suba, Bogotá.jpg"
+        }
+      ],
+      "destacar": [
+        "Corbeta",
+        "1938"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1938",
+          "etiqueta": "nace Corbeta, familia Mejía",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Con Ktronix, vendió 14,58 billones. Más del doble: gana Alkosto.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto Cll 10 Av 30 Btá.jpg"
+        }
+      ],
+      "destacar": [
+        "14,58 billones",
+        "gana Alkosto"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · billones",
+          "items": [
+            {
+              "texto": "Alkosto",
+              "valor": 14.58,
+              "etiqueta": "14,58"
+            },
+            {
+              "texto": "Homecenter",
+              "valor": 6.94,
+              "etiqueta": "6,94"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y creció 22,7 %. Ninguna cadena grande sumó más plata nueva.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "kitchen, orange, fridge, cook, bar #4384744"
+        }
+      ],
+      "destacar": [
+        "22,7 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+$2,7B",
+          "etiqueta": "más que en 2024",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu nevera: Alkosto o Homecenter?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto Suba Bog.jpg"
+        }
+      ],
+      "destacar": [
+        "Alkosto",
+        "Homecenter"
+      ]
+    }
+  ],
+  "caption": "¿Alkosto o Homecenter? Sodimac Colombia, la empresa de Homecenter, abrió su primera tienda en Bogotá en 1993, hoy tiene 42 y es 51 % de la Organización Corona y 49 % de Falabella (Homecenter; Valora Analitik; Portafolio, 15 ene. 2026). En 2025 facturó $6,94 billones, según datos de la Superintendencia de Sociedades (Valora Analitik, 1 jul. 2026).\n\nColombiana de Comercio, la empresa de Alkosto y Ktronix, facturó $14,58 billones en 2025, 22,7 % más que en 2024 (Valora Analitik; Pulzo, 22 dic. 2026). Fue el mayor aumento en pesos del top 20 del retail: +$2,7 billones (El Colombiano, 17 jul. 2026). Es del Grupo Corbeta, que Santiago Mejía Olarte fundó en 1938 y que encabeza su hijo Manuel Santiago Mejía (El Colombiano, 27 nov. 2022; Pulzo, 7 ene. 2024).\n\nFuentes: Valora Analitik (1 jul. 2026), Pulzo (22 dic. 2026; 7 ene. 2024), El Colombiano (17 jul. 2026; 27 nov. 2022), Portafolio (15 ene. 2026), Homecenter.",
+  "hashtags": [
+    "#Alkosto",
+    "#Homecenter",
+    "#Supermercados",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Supersociedades 2025: Colombiana de Comercio (Alkosto y Ktronix) $14,58 billones; Sodimac Colombia (Homecenter y Constructor) $6,94 billones",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "Alkosto y Ktronix: ventas de $14,58 billones en 2025, +22,7 %; Colombiana de Comercio es la propietaria",
+      "url": "https://www.pulzo.com/economia/alkosto-supero-14-billones-ventas-su-gerente-recibio-reconocimiento-PP5385904A"
+    },
+    {
+      "afirmacion": "Alkosto $14,6 billones en 2025 (+22,7 %), el mayor aumento absoluto del top 20 (+$2,7 billones)",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    },
+    {
+      "afirmacion": "Santiago Mejía Olarte fundó Corbeta en 1938; su hijo Manuel Santiago Mejía lleva las riendas; Alkosto, Alkomprar y Ktronix",
+      "url": "https://www.elcolombiano.com/forjadores/historia-grupo-corbeta-empresas-medellin-FJ19670252"
+    },
+    {
+      "afirmacion": "Corbeta pertenece a la familia Mejía; origen empresarial en 1938; Manuel Santiago Mejía encabeza el grupo",
+      "url": "https://www.pulzo.com/economia/dueno-alkosto-desconocidos-tiene-negociazos-que-vinculo-existio-con-exito-PP3356492"
+    },
+    {
+      "afirmacion": "Homecenter: 1993, primera tienda en Bogotá; Corona 51 % y Falabella 49 %",
+      "url": "https://www.homecenter.com.co/homecenter-co/mashomecenter/nuestra-empresa/de-donde-venimos"
+    },
+    {
+      "afirmacion": "Sodimac Colombia sigue 51 % Corona y 49 % Falabella",
+      "url": "https://www.portafolio.co/negocios/empresas/falabella-compro-participacion-de-corona-en-colombia-por-159-millones-de-dolares-486365"
+    },
+    {
+      "afirmacion": "Homecenter 42 tiendas en 2026",
+      "url": "https://www.pulzo.com/economia/asi-les-fue-ara-homecenter-otras-grandes-marcas-retail-PP5355348A"
+    }
+  ],
+  "copy": {
+    "gancho": "Alkosto y Homecenter se pelean la nevera nueva de tu casa 🧊 Y uno de los dos vende más del doble.",
+    "cuerpo": "Uno es de una familia paisa desde 1938. El otro tiene un socio chileno con casi la mitad.",
+    "busqueda": "¿Quién vende más, Alkosto o Homecenter?",
+    "envio": "al que va a cambiar la nevera con la prima"
+  },
+  "fijado": "Voto abierto: 1️⃣ Alkosto o 2️⃣ Homecenter. Escribe tu número y te digo cómo va 👇"
+}
