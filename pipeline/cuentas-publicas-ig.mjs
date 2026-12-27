@@ -2,7 +2,7 @@
 import { readFile } from "node:fs/promises";
 const G = "https://graph.facebook.com/v24.0", IG = process.env.IG_ID, T = process.env.META_TOKEN;
 const cuentas = [...new Set((await readFile("pipeline/cuentas-publicas-ig.txt", "utf8")).split(/\s+/).filter((x) => /^[\w.]+$/.test(x)))];
-const N = Number(process.env.POSTS || 50);
+const N = Number(process.env.POSTS || 90);
 const pedir = async (u, campos) => {
   const url = new URL(`${G}/${IG}`);
   url.searchParams.set("fields", `business_discovery.username(${u}){username,name,biography,followers_count,media_count,media.limit(${N}){${campos}}}`);
