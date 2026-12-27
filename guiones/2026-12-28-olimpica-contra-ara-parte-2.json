@@ -1,0 +1,207 @@
+{
+  "id": "2026-12-28-olimpica-contra-ara-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Dónde tiene [[Olímpica]] otra cadena?",
+    "dato": "Fuera de Colombia",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de Olímpica contra Ara: la única operación de Olímpica fuera de Colombia es Megasuper, cadena de supermercados de Costa Rica. Olímpica compró el 50 % en 2005 por unos US$20 millones y tomó el control total en agosto de 2010 (El Financiero CR, 12 may. 2013; Mall y Retail/Pulzo, 31 jul. 2026). La fundó la familia italiana Zingone. Hoy tiene 85 tiendas en las siete provincias (Mall y Retail/Pulzo, 2026); 80 según Forbes Colombia (28 feb. 2025)",
+  "pregunta_principal": "¿Dónde tiene Olímpica otra cadena de supermercados?",
+  "respuesta": [
+    "Costa Rica"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Olímpica gana plata y Ara no. Pero Olímpica tiene otra cadena de supermercados fuera de Colombia. ¿Dónde?",
+      "titulo": "Otra cadena [[afuera]]",
+      "destacar": [
+        "otra cadena",
+        "fuera"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Panorámica centro de Barranquilla 2026-04-07.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "supermarket, aisle, grocery, shelf, store #1350474"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es su única operación por fuera del país.",
+      "segun": "según Forbes Colombia",
+      "destacar": [
+        "única"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Su única apuesta [[afuera]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "supermarket, grocery, aisle, shelf, retail #3207058"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2005 compró la mitad de una cadena extranjera.",
+      "fecha": "2005",
+      "destacar": [
+        "2005",
+        "la mitad"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "50 %",
+          "etiqueta": "de la cadena, en 2005",
+          "progreso": 0.5,
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "shopping-cart, cart, trolley, supermarket, grocery #1275480"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pagó unos 20 millones de dólares.",
+      "segun": "según El Financiero",
+      "destacar": [
+        "20 millones de dólares"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$20M",
+          "etiqueta": "por la mitad (2005)",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] La había fundado una familia italiana, los Zingone.",
+      "destacar": [
+        "italiana",
+        "Zingone"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una familia [[italiana]]",
+          "icono": "pregunta"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "market, produce, vegetable, fruit, bell-pepper #3351156"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2010 se quedó con toda. Hoy tiene 85 tiendas.",
+      "fecha": "2010",
+      "destacar": [
+        "2010",
+        "85 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "85",
+          "etiqueta": "tiendas hoy",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "checkout, supermarket, retail, payment-terminal, checkout-display #810262"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Se llama Megasuper y está en Costa Rica, en sus siete provincias.",
+      "destacar": [
+        "Megasuper",
+        "Costa Rica"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "barranquilla",
+          "hasta": "sanjose",
+          "etiqueta": "Megasuper · Costa Rica"
+        }
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1 de Olímpica contra Ara.",
+      "destacar": [
+        "Olímpica"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "costa rica, flag, country, symbol, national #4059901"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Dónde tiene Olímpica otra cadena de supermercados? En Costa Rica. Su única operación internacional es Megasuper, la cadena costarricense de supermercados (Forbes Colombia, 28 feb. 2025).\n\nEn 2005, Supertiendas y Droguerías Olímpica compró el 50 % de Megasuper por unos US$20 millones, y en agosto de 2010 tomó el control total (El Financiero de Costa Rica, 12 may. 2013). La cadena la había fundado la familia italiana Zingone (El Financiero, 2013).\n\nHoy Megasuper tiene 85 tiendas, más de 70.000 m² y está en las siete provincias de Costa Rica (Mall y Retail en Pulzo, 31 jul. 2026). En Colombia, Olímpica cerró 2025 con 412 tiendas (La República, 15 abr. 2026).\n\nFuentes: Forbes Colombia (28 feb. 2025), El Financiero de Costa Rica (12 may. 2013), Mall y Retail en Pulzo (31 jul. 2026), La República (15 abr. 2026).",
+  "hashtags": [
+    "#Olimpica",
+    "#Megasuper",
+    "#Supermercados",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "La única operación internacional de Olímpica está en Costa Rica, donde son dueños de la cadena de supermercados Megasuper (80 tiendas, feb. 2025)",
+      "url": "https://forbes.co/2025/02/28/editors-picks/olimpica-jose-manuel-carbonell"
+    },
+    {
+      "afirmacion": "Olímpica compró el 50 % de Megasuper en 2005 por unos US$20 millones y tomó el control total en agosto de 2010; la fundó la familia italiana Zingone (12 may. 2013)",
+      "url": "https://www.elfinancierocr.com/negocios/cadena-megasuper-arrancara-en-junio-con-nuevo-plan-de-expansion/B2W5IF44LVGKNHBRAIGODWDKXA/story/"
+    },
+    {
+      "afirmacion": "Supertiendas y Droguerías Olímpica, de la familia Char, adquirió el 50 % de Megasuper en 2005 y el control total en agosto de 2010; hoy tiene 85 tiendas, más de 70.000 m² y está en las siete provincias de Costa Rica (31 jul. 2026)",
+      "url": "https://www.pulzo.com/economia/olimpica-isimo-megasuper-asi-crece-grupo-con-inversiones-millonarias-PP5262066A"
+    },
+    {
+      "afirmacion": "Olímpica cerró 2025 con 412 tiendas",
+      "url": "https://amp.larepublica.co/empresas/olimpica-reporto-ingresos-por-6-9-billones-y-su-utilidad-crecio-26-6-durante-2025-4371642"
+    }
+  ],
+  "copy": {
+    "gancho": "Olímpica no solo está en Colombia 🛒 Tiene otra cadena de supermercados en otro país, y lleva más de 20 años ahí.",
+    "cuerpo": "La compró por partes a una familia italiana. Hoy tiene 85 tiendas que casi ningún colombiano conoce.",
+    "busqueda": "¿Olímpica tiene supermercados en otro país?",
+    "pregunta": "¿Qué compras siempre en Olímpica: el mercado, la droguería o lo de la tarjeta?",
+    "envio": "a quien jura que Olímpica solo existe en la Costa"
+  },
+  "fijado": "¿En tu ciudad hay Olímpica? 1️⃣ Sí, cerquita 2️⃣ Sí, pero lejos 3️⃣ No hay. Escribe tu número 👇"
+}
