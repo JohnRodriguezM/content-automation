@@ -1,0 +1,188 @@
+{
+  "id": "2026-12-27-cerveza-40-pesos-por-grado",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Cerveza: [[40 pesos]] por grado",
+    "dato": "Desde el 1 de mayo de 2027",
+    "foto": "1.1",
+    "serie": "Ley de Rescate · 4/7"
+  },
+  "tema": "Corrección en pesos del video de la cerveza: con la Ley 2646 de 2026 (Ley de Rescate Económico), desde el 1 de mayo de 2027 la cerveza mantiene el impuesto al consumo de 48 % y suma 40 pesos colombianos por cada grado de alcohol en 330 cc: una lata de 4,2 grados paga unos 168 pesos más y un sixpack cerca de 1.000 pesos; las cervecerías artesanales independientes quedan excluidas",
+  "pregunta_principal": "¿Cuánto sube el impuesto a la cerveza con la Ley de Rescate?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Desde mayo, cada grado de tu cerveza paga 40 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 pesos"
+      ],
+      "titulo": "Cerveza: [[40 pesos]] por grado"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy la cerveza paga un impuesto al consumo de 48 %.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "48 %"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley de Rescate lo mantiene y suma 40 pesos por grado de alcohol, en cada 330 centímetros cúbicos.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "40 pesos"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40 pesos",
+          "etiqueta": "por grado de alcohol en 330 cc",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Una lata de 4,2 grados paga unos 168 pesos más.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "168 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+168 pesos",
+          "etiqueta": "por lata de 4,2 grados",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Un sixpack, cerca de 1.000 pesos. Arranca el 1 de mayo de 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.000 pesos",
+        "1 de mayo"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Las cervecerías artesanales independientes quedan por fuera.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá barrio La Concordia plaza de Mercado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "artesanales"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si vendes cerveza, calcula tu nuevo precio por unidad antes de mayo.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "precio por unidad"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Calcula el precio [[por unidad]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu cliente aguanta mil pesos más por sixpack?",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley de Rescate Económico, sancionada el 24 de diciembre de 2026 como Ley 2646, cambia el impuesto a la cerveza. Desde el 1 de mayo de 2027 se mantiene el impuesto al consumo de 48 % y se suma un componente de 40 pesos por cada grado de alcohol en unidades de 330 cc (El Tiempo, Portafolio; La República confirma el 48 % desde esa fecha).\n\nSegún Portafolio, una lata de 4,2 grados tendría unos 168 pesos adicionales y un sixpack, cerca de 1.000 pesos. Las cervecerías artesanales independientes quedan excluidas (El Tiempo, Portafolio). Las mezclas y refajos tendrán 20 % desde la misma fecha (La República).\n\nSi vendes cerveza, haz la cuenta por unidad con tu contador antes de mayo.\n\nFuentes: El Tiempo (21 y 24 dic. 2026), Portafolio (21 dic. 2026), La República (21 dic. 2026).",
+  "hashtags": [
+    "#LeyDeRescate",
+    "#Cerveza",
+    "#Impuestos",
+    "#Tenderos",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Desde el 1 de mayo de 2027 se mantiene el 48 % y se agregan $40 por grado en 330 cc; lata de 4,2° unos $168 más; artesanales independientes excluidas",
+      "url": "https://www.eltiempo.com/economia/sectores/estos-son-los-impuestos-que-trae-la-ley-de-rescate-fiscal-y-tributario-aprobada-por-el-congreso-todo-lo-que-debe-saber-3610836"
+    },
+    {
+      "afirmacion": "$40 por grado de alcohol en 330 cc desde el 1 de mayo de 2027; lata de 4,2 grados unos $168; sixpack cerca de $1.000; artesanales excluidas",
+      "url": "https://www.portafolio.co/economia/gobierno/estos-son-los-impuestos-que-llegan-con-la-aprobacion-de-la-ley-de-rescate-fiscal-que-cambia-508699"
+    },
+    {
+      "afirmacion": "Cerveza y sifones con impuesto al consumo de 48 % desde el 1 de mayo de 2027; mezclas y refajos 20 %",
+      "url": "https://www.larepublica.co/economia/asi-quedaron-los-nuevos-impuestos-para-cigarrillos-vapeadores-tabaco-licores-y-cervezas-4551277"
+    },
+    {
+      "afirmacion": "Sancionada el 24 de diciembre de 2026 como Ley 2646 de 2026, 166 artículos; rige a partir de su promulgación salvo reglas particulares; patrimonio derogado sin afectar obligaciones causadas antes de 2027",
+      "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-sanciono-la-reforma-tributaria-y-de-ajuste-fiscal-asi-funcionaran-los-recortes-y-cambios-que-aprobo-el-congreso-3611863"
+    }
+  ]
+}
