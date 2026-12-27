@@ -6513,10 +6513,12 @@
       "Postobón"
     ],
     "categoria": "marcas-colombia",
-    "franja": "21:45",
+    "franja": "14:30",
     "cierre": "envio",
     "tipo": "parte2",
-    "parte_de": "2026-12-25-cristal-contra-brisa"
+    "parte_de": "2026-12-25-cristal-contra-brisa",
+    "publicarEl": "2026-12-29",
+    "nota": "Pasó del 27 a las 21:45 al 29 a las 14:30 para abrirle espacio al tema que pidió John el 27-dic"
   },
   {
     "id": "2026-12-26-por-que-hace-tanto-calor",
@@ -6822,5 +6824,24 @@
     "cierre": "envio",
     "tipo": "parte2",
     "parte_de": "2026-12-26-olimpica-contra-ara"
+  },
+  {
+    "id": "2026-12-27-capital-de-america-latina",
+    "tema": "¿Cuál es la capital de América Latina? Bogotá pierde en gente (ONU 2025: São Paulo 18,9 millones, Ciudad de México 17,7, Buenos Aires 14, Bogotá 10,6), en metro (Buenos Aires desde 1913; Bogotá, previsto para marzo de 2028) y por poco en pasajeros de avión (2025: São Paulo 47,1 millones, Bogotá 45,4, Ciudad de México 44,6), pero gana en carga aérea: El Dorado movió 828.600 toneladas en 2025 y el segundo, São Paulo, 529.600 (ACI-LAC). Cerca del 80 % de la carga internacional que sale de El Dorado son flores (Asocolflores)",
+    "pilar": "negocios",
+    "narrador": "john",
+    "protagonistas": [
+      "El Dorado",
+      "Bogotá",
+      "Ciudad de México",
+      "São Paulo",
+      "Buenos Aires"
+    ],
+    "categoria": "marcas-colombia",
+    "franja": "21:45",
+    "cierre": "bando",
+    "tipo": "noticia",
+    "pedido": "John, 27-dic: \"hoy quiero que le hagas un espacio a este tema\" (publicación sobre la capital de América Latina con México); va a las 21:45 con fotos reales y ángulo propio: en qué gana Bogotá",
+    "experimento": "tema"
   }
 ]

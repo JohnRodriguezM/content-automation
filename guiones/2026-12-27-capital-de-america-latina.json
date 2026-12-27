@@ -1,0 +1,285 @@
+{
+ "id": "2026-12-27-capital-de-america-latina",
+ "pilar": "negocios",
+ "narrador": "john",
+ "portada": {
+  "texto": "¿[[Bogotá]], capital de América Latina?",
+  "dato": "Sin metro y gana en algo",
+  "foto": "1.1",
+  "serie": "Guerra de ciudades"
+ },
+ "tema": "¿Cuál es la capital de América Latina? Bogotá pierde en gente (ONU 2025: São Paulo 18,9 millones, Ciudad de México 17,7, Buenos Aires 14, Bogotá 10,6), en metro (Buenos Aires desde 1913; Bogotá, previsto para marzo de 2028) y por poco en pasajeros de avión (2025: São Paulo 47,1 millones, Bogotá 45,4, Ciudad de México 44,6), pero gana en carga aérea: El Dorado movió 828.600 toneladas en 2025 y el segundo, São Paulo, 529.600 (ACI-LAC). Cerca del 80 % de la carga internacional que sale de El Dorado son flores (Asocolflores)",
+ "pregunta_principal": "¿Cuál es la capital de América Latina: México, São Paulo, Buenos Aires o Bogotá?",
+ "respuesta": [
+  "De las flores, sí"
+ ],
+ "experimento": "tema",
+ "escenas": [
+  {
+   "bloque": "gancho",
+   "narracion": "[curious] Bogotá no tiene ni metro. Pero les gana a Ciudad de México, a São Paulo y a Buenos Aires. ¿En qué?",
+   "titulo": "Sin metro y [[les gana]]",
+   "destacar": [
+    "ni metro",
+    "les gana"
+   ],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Bogotá, Santa Fe, 2023-06 CN-02.jpg"
+    },
+    {
+     "fuente": "pixabay",
+     "busqueda": "Ángel de la Independencia, Ciudad de México #3997029"
+    },
+    {
+     "fuente": "pixabay",
+     "busqueda": "puente estaiado de São Paulo #2278497"
+    }
+   ]
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "En gente, no: São Paulo casi la dobla.",
+   "segun": "según la ONU",
+   "destacar": [
+    "casi la dobla"
+   ],
+   "motion": [
+    {
+     "tipo": "barras3d",
+     "titulo": "Habitantes en 2025",
+     "items": [
+      {
+       "texto": "São Paulo",
+       "valor": 18.9,
+       "etiqueta": "18,9 M"
+      },
+      {
+       "texto": "México",
+       "valor": 17.7,
+       "etiqueta": "17,7 M"
+      },
+      {
+       "texto": "Buenos Aires",
+       "valor": 14,
+       "etiqueta": "14 M"
+      },
+      {
+       "texto": "Bogotá",
+       "valor": 10.6,
+       "etiqueta": "10,6 M"
+      }
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "edificios de São Paulo #1842205"
+    }
+   ]
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "En metro, menos: Buenos Aires lo tiene desde 1913.",
+   "segun": "según Buenos Aires Ciudad",
+   "destacar": [
+    "1913"
+   ],
+   "motion": [
+    {
+     "tipo": "contraste",
+     "antes": {
+      "valor": "1913",
+      "texto": "el primer metro de Buenos Aires",
+      "icono": "reloj"
+     },
+     "despues": {
+      "valor": "2028",
+      "texto": "el de Bogotá, previsto",
+      "icono": "pregunta"
+     }
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Buenos Aires-Subte A-P2070026.jpg"
+    }
+   ]
+  },
+  {
+   "bloque": "decision",
+   "narracion": "En pasajeros de avión, casi: ganó São Paulo.",
+   "segun": "según ACI-LAC",
+   "destacar": [
+    "casi"
+   ],
+   "motion": [
+    {
+     "tipo": "contraste",
+     "antes": {
+      "valor": "45,4 M",
+      "texto": "pasajeros en Bogotá, 2025",
+      "icono": "edificio"
+     },
+     "despues": {
+      "valor": "47,1 M",
+      "texto": "en São Paulo",
+      "icono": "edificio"
+     }
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "El-dorado-from-air.jpg"
+    }
+   ]
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "[excited] Pero en carga no le gana nadie. El Dorado movió casi 830 mil toneladas. El segundo, 530 mil.",
+   "segun": "según ACI-LAC",
+   "destacar": [
+    "nadie",
+    "830 mil"
+   ],
+   "motion": [
+    {
+     "tipo": "barras3d",
+     "titulo": "Toneladas por avión en 2025",
+     "items": [
+      {
+       "texto": "Bogotá",
+       "valor": 828.6,
+       "etiqueta": "828.600"
+      },
+      {
+       "texto": "São Paulo",
+       "valor": 529.6,
+       "etiqueta": "529.600"
+      }
+     ]
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "avión de carga por dentro #3763501"
+    }
+   ]
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "[pause] ¿Y qué va en esos aviones? De cada diez kilos que salen al exterior, ocho son flores.",
+   "segun": "según Asocolflores",
+   "destacar": [
+    "ocho",
+    "flores"
+   ],
+   "motion": [
+    {
+     "tipo": "dato",
+     "valor": "8 de 10",
+     "etiqueta": "kilos que salen al exterior son flores",
+     "progreso": 0.8
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "rosa roja #9792176"
+    }
+   ]
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "¿Bogotá, capital de América Latina? De las flores, sí.",
+   "destacar": [
+    "flores",
+    "sí"
+   ],
+   "motion": [
+    {
+     "tipo": "titulo",
+     "texto": "De las flores, [[sí]]",
+     "icono": "bombilla"
+    }
+   ],
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "rosas en caja de madera #3158355"
+    }
+   ]
+  },
+  {
+   "bloque": "cierre",
+   "narracion": "¿Y la capital de todo? ¿México, São Paulo, Buenos Aires o Bogotá?",
+   "destacar": [
+    "México",
+    "São Paulo",
+    "Buenos Aires",
+    "Bogotá"
+   ],
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "centro de Bogotá #221345"
+    }
+   ]
+  }
+ ],
+ "caption": "¿Cuál es la capital de América Latina? Por gente, São Paulo: su área urbana tiene 18,9 millones de habitantes, contra 17,7 de Ciudad de México, 14 de Buenos Aires y 10,6 de Bogotá (ONU, World Urbanization Prospects 2025).\n\nPor metro, Buenos Aires: su Línea A abrió el 1 de diciembre de 1913 y fue la primera de América Latina (Gobierno de la Ciudad de Buenos Aires). La Línea 1 de Bogotá iba en 85,51 % el 30 de noviembre y su operación está prevista para marzo de 2028 (Alcaldía de Bogotá).\n\nPor aviones la cosa cambia. En pasajeros de 2025 ganó São Paulo con 47,1 millones; El Dorado quedó segundo con 45,4 y el Benito Juárez de Ciudad de México, tercero con 44,6. En carga, en cambio, El Dorado fue primero con 828.600 toneladas y el de São Paulo, segundo con 529.600. También fue el aeropuerto de la región con más despegues y aterrizajes: 362.400 (ACI-LAC, julio de 2026).\n\n¿Y qué va ahí? Cerca del 80 % de la carga internacional que sale de El Dorado son flores (Asocolflores; El Espectador). Colombia es el segundo exportador de flores del mundo.\n\nFuentes: ONU (nov. 2025), Emol y EFE (27 nov. 2025), ACI-LAC en Portal de América (21 jul. 2026), Aviación News (jul. 2026), Gobierno de Buenos Aires, Alcaldía de Bogotá (dic. 2026), El Espectador (20 sep. 2026), ALNNEWS (20 nov. 2026).",
+ "hashtags": [
+  "#Bogota",
+  "#AmericaLatina",
+  "#CiudadDeMexico",
+  "#SaoPaulo",
+  "#BuenosAires"
+ ],
+ "copy": {
+  "gancho": "Bogotá no tiene ni metro. Pero les gana a Ciudad de México, São Paulo y Buenos Aires en algo ✈️",
+  "cuerpo": "¿Capital de América Latina? En gente pierde. En metro, ni se diga. Pero hay una lista donde va de primera, y con ventaja.",
+  "busqueda": "¿En qué le gana Bogotá a Ciudad de México?",
+  "pregunta": "¿En cuál vivirías: Ciudad de México, São Paulo, Buenos Aires o Bogotá?",
+  "envio": "al rolo que hoy necesita una razón para sacar pecho"
+ },
+ "fijado": "Voto abierto: 1️⃣ México 2️⃣ São Paulo 3️⃣ Buenos Aires 4️⃣ Bogotá. ¿Cuál es la capital? Los de Medellín: ya sé lo que van a decir 👀",
+ "fuentes": [
+  {
+   "afirmacion": "Población urbana 2025: São Paulo 18.950.000 (puesto 13 del mundo), Ciudad de México 17.734.000 (15), Buenos Aires 14.018.000 (21) y Bogotá en el puesto 31",
+   "url": "https://www.emol.com/noticias/Internacional/2025/11/27/1184379/ranking-ciudades-mas-pobladas-mundo.html"
+  },
+  {
+   "afirmacion": "ONU, World Urbanization Prospects 2025: Bogotá 10.624.000 habitantes en 2025, puesto 31",
+   "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_data-booklet_world_cities_in_2025.pdf"
+  },
+  {
+   "afirmacion": "La Línea A del subte de Buenos Aires se inauguró el 1 de diciembre de 1913 y fue la primera de América Latina",
+   "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/el-subte-cumple-107-anos"
+  },
+  {
+   "afirmacion": "Línea 1 del Metro de Bogotá: 85,51 % de avance al 30 de noviembre de 2026; operación comercial prevista para marzo de 2028",
+   "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/fotos-del-8551-de-avance-de-la-linea-1-del-metro-de-bogota"
+  },
+  {
+   "afirmacion": "ACI-LAC, 2025: carga: El Dorado 828,6 mil toneladas (primero) y São Paulo/Guarulhos 529,6 mil (segundo); movimientos: El Dorado 362,4 mil (primero) y Ciudad de México 313,4 mil; pasajeros: Guarulhos 47,1 millones",
+   "url": "https://portaldeamerica.com/index.php/pda/otras-noticias/item/38726-aci-lac-publico-datos-del-trafico-aereo-en-america-latina-y-el-caribe-en-2025"
+  },
+  {
+   "afirmacion": "Pasajeros 2025 (ACI-LAC): São Paulo/Guarulhos 47,1 millones, El Dorado 45,4 millones y Benito Juárez de Ciudad de México 44,6 millones",
+   "url": "https://www.aviacionnews.com/2026/07/aci-lac-reporta-que-los-20-aeropuertos-mas-transitados-de-la-region-movieron-440-millones-de-pasajeros-en-2025/"
+  },
+  {
+   "afirmacion": "Las flores son cerca del 80 % de la carga aérea internacional que sale de El Dorado; Colombia fue el segundo exportador de flores del mundo en 2025",
+   "url": "https://www.elespectador.com/economia/la-floricultura-colombiana-afronta-retos-sin-precedentes-que-alternativas-tiene/"
+  },
+  {
+   "afirmacion": "Asocolflores (Laura Valdivieso, noviembre de 2026): las flores son el 80 % de la carga aérea de exportación que se mueve por El Dorado",
+   "url": "https://aerolatinnews.com/destacado/flores-colombianas-resaltan-el-valor-estrategico-de-la-carga-aerea-para-las-exportaciones/"
+  }
+ ]
+}
