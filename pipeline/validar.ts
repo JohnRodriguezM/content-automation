@@ -204,6 +204,21 @@ function revisarCine(g: Guion, errores: string[], avisos: string[], medio = fals
   if (!/\?/.test(g.escenas[g.escenas.length - 1]?.narracion ?? "")) avisos.push("cine: el cierre no es una pregunta");
 }
 
+/**
+ * Moneda en los guiones de Sebas (pedido suyo, 26-dic): el canal habla de Colombia y "$" son pesos, pero la voz puede leer
+ * "$40" como "cuarenta dólares". En la voz la moneda va en palabras, y los dólares solo entran si la fuente habla de dólares.
+ */
+const DESDE_MONEDA = "2026-12-27";
+function revisarMoneda(g: Guion, errores: string[]) {
+  const DOLAR = /d[oó]lar|\bUSD\b|US\s?\$/i;
+  g.escenas.forEach((e, i) => {
+    if (sinEtiquetas(e.narracion).includes("$")) errores.push(`escena ${i + 1}: "$" en la voz se puede leer como dólares; escribe la moneda en palabras ("40 pesos", "1,2 millones de pesos")`);
+  });
+  const { fuentes, ...visible } = g;
+  if (DOLAR.test(JSON.stringify(visible)) && !fuentes.some((f) => DOLAR.test(f.afirmacion)))
+    errores.push('el guion habla de dólares y ninguna fuente lo hace: en Colombia "$" son pesos. Si la cifra sí es en dólares, dilo en la "afirmacion" de su fuente');
+}
+
 async function main() {
   const archivos = process.argv.slice(2);
   const historial: { id: string; tema: string }[] = JSON.parse(await readFile(path.join(RAIZ, "temas/historial.json"), "utf8"));
@@ -340,6 +355,7 @@ async function main() {
       if (g.narrador === "john" && g.id.slice(0, 10) >= DESDE_IMAGENES) await revisarImagenes(g, errores, avisos);
       if (g.narrador === "john" && !g.marca && g.id.slice(0, 10) >= "2026-12-22") revisarImpacto(g, errores, avisos);
       if (g.dia) await revisarDia(g, errores, avisos);
+      if (g.narrador === "sebas" && !g.marca && g.id.slice(0, 10) >= DESDE_MONEDA) revisarMoneda(g, errores);
     }
     if (errores.length) fallos++;
     console.log(`${errores.length ? "✗" : "✓"} ${a}`);

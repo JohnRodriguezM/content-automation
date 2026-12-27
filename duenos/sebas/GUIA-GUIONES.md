@@ -28,6 +28,15 @@ Antes de escribir, lee [`personalidad.md`](personalidad.md) completo (línea edi
 7. **Temas políticos** (salario mínimo, reformas, proyectos de ley): solo hechos con fuente, tono neutral, sin opinar ni nombrar candidatos.
 8. No van los campos `respuesta`, `promesa` ni `youtube` (son de los videos de John), ni `"categoria": "marcas-colombia"`.
 
+## Moneda: pesos colombianos (Sebas, 26-dic)
+
+Estamos en Colombia: **"$" son pesos colombianos**. Pasó con la cerveza: el guion decía "$40 por grado" y se entendió "40 dólares", más de lo que vale la botella.
+
+- **En la voz (`narracion`) nunca va el signo "$"**: la voz lo puede leer como dólares. Escribe la moneda en palabras: "40 pesos", "1.000 pesos", "1,2 millones de pesos". El validador lo rechaza.
+- **En pantalla** (portada, `titulo`, `motion`) y en el `caption` sí puede ir "$40": ahí siempre son pesos. `destacar` lleva las mismas palabras de la voz ("40 pesos").
+- **Dólares solo si la noticia o la fuente habla de dólares** (exportaciones, compras en el exterior, inversión extranjera). Entonces dilo con todas las letras ("200 dólares"), en pantalla usa "US$200" y escribe "dólares" en la `afirmacion` de su fuente. Nunca conviertas a dólares una cifra que la fuente da en pesos.
+- **Prueba de sentido común antes de guardar:** compara cada cifra con el precio real de la cosa. Si un impuesto, un costo o un alza queda más caro que el producto, la moneda o la cifra está mal.
+
 ## Cómo elegir un tema [base, por definir]
 
 **Regla #1: algo que le toca la caja al dueño esta semana o este mes.** Pregunta de control antes de escribir: *¿un dueño de tienda o restaurante tiene que hacer algo con esto, o le cambia lo que paga o lo que vende?* Si no, descarta el tema o búscale ese ángulo.
@@ -47,7 +56,7 @@ Un buen tema tiene: una **regla o cambio concreto** con fecha o cifra, una **con
 - **80 a 100 palabras** de narración (≈35-40 s) para Sebastián; el validador avisa desde 106. **John: 78-100 palabras (30-38 s) y campo `respuesta`**, ver lineamientos arriba. **Tope duro: 1:30 con la tarjeta final** → máximo 210 palabras.
 - **Narración dinámica:** frases cortas (idealmente ≤12 palabras), un dato concreto por escena (cifra, fecha, nombre), nada de relleno. Cada frase debe aportar información nueva para que la gente siga pendiente.
 - **Gancho:** la primera frase tiene máximo 10 palabras, con un número o un contraste concreto, y deja una pregunta abierta. Nada de arrancar con contexto ("Una empresa peruana acaba de..."). Ej.: "Vendió 45% más. Y la bolsa lo castigó."
-- **Título del gancho:** sale arriba de la foto en el arranque, debajo del logo: 2-5 palabras, idealmente con el número ("De $140 a $9", "1.000 tiendas por $53M"). Obligatorio.
+- **Título del gancho:** sale arriba de la foto en el arranque, debajo del logo: 2-5 palabras, idealmente con el número ("De $4.446 a $9.500", "1.000 tiendas por US$53M"). Obligatorio.
 - **Cierre (corto, ≈3 s, máx. 15 palabras): UNA sola llamada, nunca dos.** En la serie de dueños de John, la pregunta por la próxima marca (ver lineamientos). Si no, una **pregunta con bando** que se contesta en una palabra y divide opiniones ("¿Tú le habrías vendido a Gilinski o a los Calleja?", "¿Equipo Adidas o equipo Puma?"), o un **envío dirigido** a una persona concreta ("Mándaselo a quien todavía cree que Totto es italiana"). Los envíos por DM son la señal que más alcance da. Prohibido "Te leo en los comentarios" (relleno) y "comenta SÍ si…" (cebo de interacción, lo castigan). Nada de "síguenos" en la voz: el `caption` termina con la pregunta y la línea "Síguenos: cada día contamos una decisión que cambió una empresa." La tarjeta final (foto + @ del narrador) la pone el render solo si existe `public/marca/<narrador>.jpg`.
 - **No uses frases fijas.** Prohibido "La lección es esta". Varía cómo llegas a la lección: una pregunta ("¿Qué falló?"), un contraste ("No fue el producto. Fue el precio."), una regla corta ("Volumen sin margen es frágil."). Varía también el arranque de cada bloque entre videos.
 
