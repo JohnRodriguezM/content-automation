@@ -382,13 +382,15 @@ async function descargar(url: string): Promise<Response> {
   return r;
 }
 
-export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () => Promise<void>): Promise<Guion> {
+export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () => Promise<void>, vuelta = 0): Promise<Guion> {
   const dir = path.join(RAIZ, "public", "img", g.id);
   await mkdir(dir, { recursive: true });
   const usadas = new Set(g.escenas.flatMap((e) => e.imagenes.flatMap((i) => [i.url, i.pagina]).filter(Boolean) as string[]));
   // Búsqueda repetida en el guion (p. ej. el cierre vuelve a la foto del gancho): si no hay otra foto, se reusa la misma
   const yaResueltas = new Map<string, Imagen>();
   const pendientes: { i: number; j: number; img: Imagen; rel: string }[] = [];
+  let ocupadas = 0; // búsquedas que Commons no contestó por estar ocupado (no es lo mismo que "no hay foto")
+  if (vuelta) for (const im of g.escenas.flatMap((e) => e.imagenes)) if (im.archivo) { yaResueltas.set(im.busqueda, im); if (im.pagina) yaResueltas.set(`pagina:${im.pagina}`, im); }
   for (const [i, e] of g.escenas.entries()) {
     for (const [j, img] of e.imagenes.entries()) {
       const rel = `img/${g.id}/${i + 1}-${j + 1}.jpg`;
@@ -457,8 +459,15 @@ export async function resolverImagenes(g: Guion, rehacer = false, guardar?: () =
       await esperar(900);
       } catch (err) {
         console.warn(`  ⚠ escena ${i + 1}.${j + 1} (${img.busqueda}): ${(err as Error).message}`);
+        if (/busy|ratelimit|maxlag|timeout|abort/i.test((err as Error).message)) ocupadas++;
       }
     }
+  }
+  // Commons ocupado un buen rato (28-dic: con ocho carruseles a la vez, varias portadas salieron sin foto): otra vuelta con pausa, solo por las que faltan.
+  if (ocupadas && !rehacer && vuelta < 2 && process.uptime() < 720) {
+    console.log(`  Commons estaba ocupado en ${ocupadas} búsquedas: se repiten en ${45 * (vuelta + 1)} segundos`);
+    await esperar(45_000 * (vuelta + 1));
+    return resolverImagenes(g, false, guardar, vuelta + 1);
   }
   // Segunda pasada para las fotos que no bajaron (429 de Commons): tras una pausa se reintenta LA MISMA foto, dos veces.
   // Si sigue fallando, la escena reusa una foto ya bajada de la misma búsqueda (o queda para el reemplazo con otra foto

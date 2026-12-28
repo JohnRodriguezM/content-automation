@@ -31,6 +31,10 @@ async function main() {
   for (const r of rutas) {
     const guion = guionSchema.parse(JSON.parse(await readFile(r, "utf8")));
     await resolverImagenes(guion);
+    // Sin foto en la portada no hay carrusel que valga: mejor que falle y se vea, a que salga una portada negra.
+    const [e, i] = (guion.portada?.foto ?? "1.1").split(".").map((n) => Number(n) - 1);
+    const portada = guion.escenas[e]?.imagenes[i] ?? guion.escenas[0].imagenes[0];
+    if (!portada?.archivo) throw new Error(`${guion.id}: la portada quedó sin foto ("${portada?.busqueda ?? "?"}")`);
     guiones.push(guion);
   }
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: path.join(RAIZ, "public") });
