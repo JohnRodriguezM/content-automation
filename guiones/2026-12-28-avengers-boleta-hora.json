@@ -1,0 +1,236 @@
+{
+  "id": "2026-12-28-avengers-boleta-hora",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[$10.000]] o [[$40.000]]?",
+    "dato": "Avengers: ¿de qué depende?",
+    "foto": "1.1",
+    "serie": "Guerra de precios"
+  },
+  "tema": "Ver Avengers: Doomsday en Cine Colombia costaba 10.000 pesos antes de las 3 p. m. y más de 40.000 el sábado por la tarde en 3D, en el mismo fin de semana del estreno (18 al 20-dic); en Cinemark Multiplaza, la misma sala XD iba de 11.500 a 30.000; Cinemark cobra 1.800 más por boleta en internet",
+  "pregunta_principal": "¿Tú cuánto pagaste por verla?",
+  "respuesta": [
+    "antes de las tres"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ver Avengers en Cine Colombia puede costar 10.000 pesos. O más de 40.000. ¿De qué depende?",
+      "titulo": "Cuatro veces [[más cara]]",
+      "destacar": [
+        "10.000 pesos",
+        "más de 40.000"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Cine Col cc Centro Mayor Bogotá S.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "crispetas y boletas de cine #1433326"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "sala de cine con pantalla #2502213"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Cine Colombia.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La misma película. El mismo fin de semana.",
+      "segun": "precios del 18 al 20 de diciembre",
+      "destacar": [
+        "misma película",
+        "mismo fin de semana"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "telón de cine iluminado #4609877"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La misma [[película]]",
+          "icono": "rollo"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] La cara: sábado por la tarde, en 3D y en sala gigante.",
+      "segun": "según Minuto60",
+      "destacar": [
+        "sábado por la tarde",
+        "3D"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "proyector de cine con luz #1869564"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$40.150",
+          "etiqueta": "Titán Plaza, silla general",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En Popayán, esa misma tarde, 19.650.",
+      "segun": "según Minuto60",
+      "destacar": [
+        "Popayán",
+        "19.650"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "sillas rojas de cine #4213756"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$19.650",
+          "etiqueta": "la general en Popayán",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En Cinemark pasa igual: 11.500 o 30.000, en la misma sala.",
+      "segun": "según Minuto60",
+      "destacar": [
+        "Cinemark",
+        "misma sala"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Cinemark cc Plaza imp Btá.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Cinemark Multiplaza · sala XD",
+          "items": [
+            {
+              "texto": "Con descuento",
+              "valor": 11.5,
+              "etiqueta": "$11.500"
+            },
+            {
+              "texto": "Normal",
+              "valor": 30,
+              "etiqueta": "$30.000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] El truco es la hora: antes de las tres de la tarde.",
+      "destacar": [
+        "la hora",
+        "antes de las tres"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Cine Colombia.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Antes de [[las 3 p. m.]]",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y en taquilla. Por internet, Cinemark cobra 1.800 más.",
+      "segun": "por cada boleta",
+      "destacar": [
+        "en taquilla",
+        "1.800 más"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "crispetas de cine #1085072"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1.800",
+          "etiqueta": "más por boleta en internet",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú cuánto pagaste por verla?",
+      "destacar": [
+        "cuánto pagaste"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "sala de cine con sillas rojas #1727890"
+        }
+      ]
+    }
+  ],
+  "caption": "El fin de semana del estreno de Avengers: Doomsday (18 al 20 de diciembre), la silla general costaba 10.000 pesos en Cine Colombia si la función empezaba antes de las 3:00 p. m., y 40.150 un sábado por la tarde en 3D, en salas grandes como la de Titán Plaza, en Bogotá (Minuto60, 17 dic. 2026). En el lanzamiento, las funciones 3D de la cadena llegaban a 40.800 (Enter.co, 16 dic. 2026).\n\nEn Popayán, la misma tarde, costaba 19.650. En Cinemark Multiplaza, la sala XD iba de 11.500 con la promoción a 30.000 en 2D; comprar en la página suma 1.800 pesos por boleta (Minuto60). Cinemark tuvo esas promociones en funciones que empezaban antes de las 3:00 p. m. (Publimetro; El Tiempo).\n\nLos precios cambian por ciudad, sala, día y función: confirma el de tu cine antes de comprar.\n\nFuentes: Minuto60 (17 dic. 2026), Enter.co (16 dic. 2026), Publimetro (18 dic. 2026), El Tiempo (dic. 2026).",
+  "hashtags": [
+    "#AvengersDoomsday",
+    "#Marvel",
+    "#CineColombia",
+    "#Cinemark",
+    "#Cine"
+  ],
+  "copy": {
+    "gancho": "Ver Avengers: Doomsday puede costar 10.000 pesos o más de 40.000 🍿 En la misma cadena.",
+    "cuerpo": "La misma película y el mismo fin de semana. No depende de la suerte: hay algo que puedes escoger antes de comprar.",
+    "busqueda": "¿Cuánto cuesta la boleta de Avengers Doomsday en Colombia?",
+    "envio": "a quien va a ir a verla esta semana"
+  },
+  "fijado": "¿Cuánto pagaste tú por la boleta? Dime la ciudad y el cine, a ver quién pagó más 👇",
+  "fuentes": [
+    {
+      "afirmacion": "Fin de semana del 18 al 20 de diciembre: silla general a 10.000 pesos en Cine Colombia si la función empieza antes de las 3:00 p. m.; 40.150 el sábado por la tarde en 3D (Titán Plaza, Unicali, Buenavista); 19.650 en Terra Plaza, Popayán; Cinemark Multiplaza XD: 11.500 con la promoción antes de las 3:00 p. m. y 30.000 en 2D; 1.800 pesos más por boleta en la página de Cinemark",
+      "url": "https://www.minuto60.com/entretenimiento-cultura/salas-infinity-vision-colombia-para-ver-avengers-doomsday-precios/21139"
+    },
+    {
+      "afirmacion": "Cine Colombia: 2D de 24.000 a 35.500 y 3D de 29.500 a 40.800 pesos; Cinemark Multiplaza 20.950 en 2D",
+      "url": "https://www.enter.co/cultura-digital/entretenimiento/avengers-doomsday-colombia-salas-precios-boletas/"
+    },
+    {
+      "afirmacion": "Cinemark: funciones desde las 8:00 a. m. y antes de las 3:00 p. m. con entradas desde 8.500 el 19 y 20 de diciembre",
+      "url": "https://www.publimetro.co/entretenimiento/2026/12/18/locura-por-avengers-doomsday-en-colombia-cinemark-habilito-nuevas-funciones-con-boletas-desde-8500/"
+    },
+    {
+      "afirmacion": "Cinemark ofreció boletas desde 8.500 para Avengers: Doomsday el fin de semana del 19 y 20 de diciembre",
+      "url": "https://www.eltiempo.com/cultura/gente/cine-desde-8-500-lanzan-promocion-de-boletas-para-este-fin-de-semana-para-ver-avengers-doomsday-hexe-y-dune-3610474"
+    }
+  ]
+}
