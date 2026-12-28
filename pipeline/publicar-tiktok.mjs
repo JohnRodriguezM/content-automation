@@ -231,11 +231,11 @@ async function avisarHuecos(e, ahora) {
 
 // ---------- carruseles de fotos (solo TikTok) ----------
 const CARRUSELES = DUENO !== "john" ? (D.carruseles?.tiktok || []) : [
-  // Desde el 28-dic (vía libre de John, 27-dic): el de las 12:00 es el de un hit reciente que no tuvo carrusel (los de las 12:30 y 21:45 nunca
-  // tenían), escogido por día en temas/carruseles-12.json. Los de la 07:30 bajaron de ~4.800 vistas (11-17 dic) a ~260 (22-27 dic). Un día sin
-  // hit en la lista usa el de la 07:30, como siempre.
-  { hora: "12:00", corto: "07:30", desde: "2026-12-11", lista: "temas/carruseles-12.json" },
-  { hora: "20:45", corto: "19:30", desde: "2026-12-11" },
+  // Desde el 28-dic (vía libre de John, 27-dic; prueba T1 de estrategia.md) los dos salen de temas/carruseles-12.json: hits de "¿de quién es?" que
+  // nunca tuvieron carrusel (existen desde el 10-dic), con dos diseños repartidos por día. Por qué: a las 12:00, los del 11 al 18-dic pasaron de
+  // 3.400 vistas 7 de 8 veces y los del 22 al 27-dic, 1 de 6; los de duelos (20:45) tienen mediana de ~1.000. Un día sin entrada = el del corto.
+  { hora: "12:00", corto: "07:30", desde: "2026-12-11", lista: "temas/carruseles-12.json", parte: "dias" },
+  { hora: "20:45", corto: "19:30", desde: "2026-12-11", lista: "temas/carruseles-12.json", parte: "noche" },
 ];
 
 /** Láminas y texto de TikTok del carrusel de un guion. */
@@ -327,7 +327,7 @@ async function carruselesTikTok(e, ahora) {
     // Uno por franja y por día: si el de hoy ya salió (o quedó programado), no se le suma otro
     if (Object.entries(e.posts.tiktok).some(([k, p]) => k.startsWith("carrusel:") && p?.franja === `carrusel ${c.hora}` && hecho(e, "tiktok", k) && (String(p.cuando).startsWith(hoy) || (p.en && fechaBogota(new Date(p.en)) === hoy)))) continue;
     let elegido = null;
-    if (c.lista) try { elegido = JSON.parse(await readFile(c.lista, "utf8")).dias?.[hoy] || null; } catch { /* sin lista: el de siempre */ }
+    if (c.lista) try { const y = JSON.parse(await readFile(c.lista, "utf8"))[c.parte]?.[hoy]; elegido = (typeof y === "string" ? y : y?.id) || null; } catch { /* sin lista: el de siempre */ }
     if (elegido && hecho(e, "tiktok", `carrusel:${elegido}`)) elegido = null; // ya había salido otro día: va el de siempre
     const corto = elegido ? { id: elegido } : h.find((x) => x.narrador === D.narrador && esDelDia(x, hoy) && x.franja === c.corto && x.publicado !== true);
     if (!corto) continue;

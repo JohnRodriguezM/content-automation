@@ -12,6 +12,10 @@ on:
         description: "Cuándo va a salir (2026-12-28T12:00, hora de Bogotá): la última lámina anuncia el video que sigue desde ahí. Vacío = ahora"
         required: false
         default: ""
+      diseno:
+        description: "color (láminas de color, desde el 22-dic) | sobrio (fondo oscuro, las de antes)"
+        required: false
+        default: "color"
 
 permissions:
   contents: read
@@ -34,6 +38,7 @@ jobs:
         env:
           GUIONES: ${{ inputs.guiones }}
           PARA: ${{ inputs.para }}
+          DISENO: ${{ inputs.diseno }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |

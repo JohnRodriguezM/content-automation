@@ -15,7 +15,7 @@ import { esImpacto } from "./plantillas";
  * gráfica si la escena la tiene) y un cierre con la pregunta, la marca y las fuentes. Una lámina por render
  * (pipeline/carrusel.ts la recorre con `lamina` = 1..N).
  */
-export type CarruselProps = { guion: Guion; lamina: number; usuario: string | null; proximo?: string }; // proximo: título del siguiente video (última lámina)
+export type CarruselProps = { guion: Guion; lamina: number; usuario: string | null; proximo?: string; diseno?: "color" | "sobrio" }; // proximo: título del siguiente video (última lámina); diseno: ver abajo
 
 const GRUESA = "Oswald, sans-serif";
 const MONO = "'IBM Plex Mono', monospace";
@@ -233,11 +233,13 @@ const Cierre: React.FC<{ g: Guion; usuario: string | null; lamina: number; total
   );
 };
 
-export const Carrusel: React.FC<CarruselProps> = ({ guion, lamina, usuario, proximo }) => {
+export const Carrusel: React.FC<CarruselProps> = ({ guion, lamina, usuario, proximo, diseno }) => {
   usarMarca(guion.marca);
   const total = laminasDe(guion);
   if (lamina <= 1) return <Portada g={guion} />;
-  if (esImpacto(guion)) return <LaminaImpacto g={guion} lamina={lamina} usuario={usuario} proximo={proximo} />; // John, desde el 22-dic
+  // John: láminas de color desde el 22-dic. Las sobrias de antes (Vive 100: 115.026 vistas y 107 seguidores en TikTok) vuelven con diseno="sobrio":
+  // prueba T1 de estrategia.md, 28-dic al 3-ene (temas/carruseles-12.json dice cuál lleva cada día).
+  if (esImpacto(guion) && diseno !== "sobrio") return <LaminaImpacto g={guion} lamina={lamina} usuario={usuario} proximo={proximo} />;
   if (lamina >= total) return <Cierre g={guion} usuario={usuario} lamina={total} total={total} />;
   return <LaminaEscena g={guion} e={escenasCarrusel(guion)[lamina - 2]} lamina={lamina} total={total} />;
 };

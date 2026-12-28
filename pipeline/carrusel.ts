@@ -16,6 +16,8 @@ import { siguiente } from "./agenda.mjs";
 const RAIZ = path.resolve(__dirname, "..");
 try { process.loadEnvFile(path.join(RAIZ, ".env")); } catch { /* en Actions vienen del entorno */ }
 const OUT = path.join(RAIZ, "out");
+/** Diseño de las láminas internas (DISENO): "color" (el de siempre desde el 22-dic) o "sobrio" (el de antes, fondo oscuro). La portada es la misma. */
+const DISENO = process.env.DISENO === "sobrio" ? ("sobrio" as const) : ("color" as const);
 /** Cuándo va a salir (PARA="2026-12-28T12:00", hora de Bogotá): la última lámina anuncia el video que sigue desde ahí. */
 const PARA = /^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(process.env.PARA ?? "") ? new Date(`${process.env.PARA}:00-05:00`) : new Date();
 
@@ -41,12 +43,12 @@ async function main() {
     const sigue = narrador === "john" ? siguiente(guion.id, "tiktok", PARA, { carrusel: true }) : null;
     const proximo = sigue?.dia ? `${sigue.titulo.replace(/^el | del reto$/g, "")} hasta que una marca me dé una entrevista` : sigue?.titulo;
     for (let lamina = 1; lamina <= total; lamina++) {
-      const inputProps = { guion, lamina, usuario, proximo };
+      const inputProps = { guion, lamina, usuario, proximo, diseno: DISENO };
       const composition = await selectComposition({ serveUrl, id: "Carrusel", inputProps, browserExecutable });
       const output = path.join(OUT, `${guion.id}-${narrador}-carrusel-${String(lamina).padStart(2, "0")}.jpg`);
       await renderStill({ composition, serveUrl, frame: 0, output, inputProps, browserExecutable, imageFormat: "jpeg", jpegQuality: 92 });
     }
-    console.log(`✓ ${guion.id}: ${total} láminas`);
+    console.log(`✓ ${guion.id}: ${total} láminas (${DISENO})`);
   }
 }
 

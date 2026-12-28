@@ -164,10 +164,10 @@
     },
     {
       "bloque": "aprendizaje",
-      "narracion": "[thoughtful] Carlos Slim, con una fortuna casi diez veces la del colombiano más rico.",
+      "narracion": "[thoughtful] Carlos Slim, el hombre más rico de América Latina.",
       "imagenes": [
         {
-          "busqueda": "Carlos Slim",
+          "busqueda": "Paseo de la Reforma Mexico City",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -175,15 +175,13 @@
       ],
       "destacar": [
         "Carlos Slim",
-        "diez veces"
+        "más rico"
       ],
-      "segun": "según Pulzo, con datos de Forbes",
+      "segun": "según Forbes (marzo de 2026)",
       "motion": [
         {
-          "tipo": "dato",
-          "valor": "10x",
-          "etiqueta": "la fortuna del colombiano más rico",
-          "icono": "dinero"
+          "tipo": "titulo",
+          "texto": "El más rico de [[América Latina]]"
         }
       ],
       "orden": "fp"
@@ -202,7 +200,7 @@
       "destacar": []
     }
   ],
-  "caption": "Claro llegó oficialmente a Colombia el 26 de junio de 2012, cuando se unieron Comcel (fundada en 1994, uno de los primeros operadores móviles del país) y Telmex Colombia, filial de la mexicana Telmex. Las dos ya eran de América Móvil, cuyo accionista mayoritario es el mexicano Carlos Slim. Según Pulzo, con datos de Forbes de 2024, su fortuna es casi diez veces la de David Vélez, el colombiano más rico.\n\nFuentes: Pulzo (sep. 2024), Vanguardia (28 jun. 2012).\n\n¿Tú eres de Claro, Movistar o Tigo?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
+  "caption": "Claro llegó oficialmente a Colombia el 26 de junio de 2012, cuando se unieron Comcel (fundada en 1994, uno de los primeros operadores móviles del país) y Telmex Colombia, filial de la mexicana Telmex. Las dos ya eran de América Móvil, cuyo accionista mayoritario es el mexicano Carlos Slim. Según Forbes (marzo de 2026), es la persona más rica de América Latina.\n\nFuentes: Pulzo (sep. 2024), Vanguardia (28 jun. 2012), Infobae con Forbes (11 mar. 2026).\n\n¿Tú eres de Claro, Movistar o Tigo?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
   "hashtags": [
     "#DeQuienEs",
     "#Claro",
@@ -213,12 +211,16 @@
   ],
   "fuentes": [
     {
-      "afirmacion": "El principal dueño de Claro es América Móvil, cuyo accionista mayoritario es Carlos Slim; Claro llegó el 26 de junio de 2012 al unir Comcel y Telmex Colombia, ambas de América Móvil; Comcel fundada en 1994, de los primeros operadores móviles; Slim tiene casi 10 veces la fortuna de David Vélez (Forbes 2024)",
+      "afirmacion": "El principal dueño de Claro es América Móvil, cuyo accionista mayoritario es Carlos Slim; Claro llegó el 26 de junio de 2012 al unir Comcel y Telmex Colombia, ambas de América Móvil; Comcel fundada en 1994, de los primeros operadores móviles",
       "url": "https://www.pulzo.com/economia/quien-es-dueno-claro-carlos-slim-cuanto-tiene-frente-rico-colombia-PP3908902"
     },
     {
       "afirmacion": "Comcel y Telmex se convierten en Claro (junio de 2012)",
       "url": "https://www.vanguardia.com/tecnologia/2012/06/28/comcel-y-telmex-se-convierten-en-claro/"
+    },
+    {
+      "afirmacion": "Carlos Slim es la persona más rica de América Latina en la lista de Forbes de 2026",
+      "url": "https://www.infobae.com/mexico/2026/03/11/el-millonario-salto-que-dio-la-fortuna-de-carlos-slim-en-un-ano-segun-la-lista-de-forbes/"
     }
   ]
 }
