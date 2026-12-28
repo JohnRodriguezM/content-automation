@@ -608,11 +608,11 @@ const ArranqueVersus: React.FC<{ g: Guion; dur: number; r: [string, string] }> =
       <div style={nombre(0)}>{r[0]}</div>
       <div style={nombre(1)}>{r[1]}</div>
       {franja && (
-        <div style={{ position: "absolute", left: -20, right: -20, top: cab ? 826 : 858, height: cab ? 254 : 190, background: "#fff", transform: "rotate(-5.2deg)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", boxShadow: "0 14px 0 rgba(10,10,14,0.55)", padding: "0 60px 0 260px" }}>
+        <div style={{ position: "absolute", left: -20, right: -20, top: cab ? 826 : 858, height: cab ? 254 : 190, background: "#fff", transform: "rotate(-5.2deg)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", boxShadow: "0 14px 0 rgba(10,10,14,0.55)", padding: "0 50px 0 300px" }}>
           {cab ? (<>
             <div style={{ fontFamily: GRANDE, fontSize: ajusta(cab[1], 720, 150, 146, 0.5, 1), lineHeight: 1.06, color: "#E5372B", textTransform: "uppercase", whiteSpace: "nowrap" }}>{cab[1]}</div>
             <div style={{ fontFamily: GRANDE, fontSize: ajusta(cab[2], 720, 72, 70, 0.48, 1), lineHeight: 1.06, color: "#101014", textTransform: "uppercase", whiteSpace: "nowrap" }}>{cab[2]}</div>
-          </>) : <div style={{ fontFamily: GRANDE, fontSize: ajusta(franja, 720, 165, 96, 0.48, 1.08), lineHeight: 1.06, color: "#101014", textTransform: "uppercase", textAlign: "center", textWrap: "balance" }}>{franja}</div>}
+          </>) : <div style={{ maxWidth: 720, fontFamily: GRANDE, fontSize: ajusta(franja, 700, 165, 96, 0.49, 1.08), lineHeight: 1.06, color: "#101014", textTransform: "uppercase", textAlign: "center", textWrap: "balance" }}>{franja}</div>}
         </div>
       )}
       <div style={{ position: "absolute", left: 46, top: 880, width: 214, height: 214, borderRadius: 120, background: "#101014", border: "14px solid #fff", display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${1.5 - 0.5 * vs}) rotate(${(1 - vs) * -28 - 8}deg)`, boxShadow: "10px 12px 0 rgba(10,10,14,0.5)" }}>
