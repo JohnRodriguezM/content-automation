@@ -1,0 +1,254 @@
+{
+  "id": "2027-01-02-ktronix-alkosto",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Ktronix]]?",
+    "dato": "24 tiendas en Colombia",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Ktronix (24 tiendas tras abrir en Cartagena en julio de 2026; nació en Bogotá como el formato de tecnología de Alkosto) es de Colombiana de Comercio (Grupo Corbeta, familia Mejía, Medellín, 1938), que también tiene Alkosto y Alkomprar y facturó $14,58 billones en 2025 (5.ª del comercio)",
+  "pregunta_principal": "¿Tu celular: Ktronix o Alkosto?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ktronix ya tiene 24 tiendas en Colombia. ¿Sabes quién es su dueño?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "computador, tableta y celular #583839"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "A flat-screen television",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "24 tiendas"
+      ],
+      "titulo": "[[24]] tiendas"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en Bogotá como el formato de tecnología de Alkosto.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto C170 Bog",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Alkosto"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Alkosto"
+            },
+            {
+              "icono": "tv",
+              "texto": "Ktronix: solo tecnología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En julio de 2026 abrió en Cartagena, su tienda 24.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "Cartagena de Indias #2695088"
+        }
+      ],
+      "destacar": [
+        "Cartagena",
+        "24"
+      ],
+      "fecha": "JUL. 2026",
+      "motion": [
+        {
+          "tipo": "mapa",
+          "ruta": true,
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá · origen"
+            },
+            {
+              "lugar": "cartagena",
+              "etiqueta": "Cartagena · tienda 24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero su dueña también maneja Alkosto y Alkomprar.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda de Alkosto Suba, Bogotá",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Alkosto",
+        "Alkomprar"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Mismo dueño que [[Alkosto]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Según Valora Analitik, facturó 14,58 billones de pesos en 2025.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "celular sobre computador #6801334"
+        }
+      ],
+      "destacar": [
+        "14,58 billones"
+      ],
+      "segun": "según Valora Analitik",
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$14,58 bn",
+          "etiqueta": "ingresos 2025 · 5.ª del comercio",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y todo empezó en Medellín, en 1938, vendiendo telas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "rollos de tela #1838210"
+        }
+      ],
+      "destacar": [
+        "1938",
+        "telas"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1938",
+          "etiqueta": "arrancó vendiendo telas",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es Colombiana de Comercio, el Grupo Corbeta, de la familia Mejía, de Medellín.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "Medellín #2722716"
+        }
+      ],
+      "destacar": [
+        "Corbeta",
+        "Mejía"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Grupo Corbeta · Medellín"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Desde 1938"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Familia Mejía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu celular: Ktronix o Alkosto?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "escritorio con computadores #2563737"
+        }
+      ],
+      "destacar": [
+        "Ktronix",
+        "Alkosto"
+      ]
+    }
+  ],
+  "caption": "¿Quién es el dueño de Ktronix? Es Colombiana de Comercio, el Grupo Corbeta, que Santiago Mejía Olarte fundó en Medellín en 1938 como distribuidor de telas y que hoy dirige su hijo Manuel Santiago Mejía, según El Colombiano. El mismo grupo es dueño de Alkosto y Alkomprar, según Pulzo.\n\nKtronix nació en Bogotá como el formato de Alkosto especializado en tecnología. En julio de 2026 abrió su primera tienda en Cartagena (Mall Plaza), con más de 2.300 referencias, y llegó a 24 tiendas en Colombia, según El Universal. Colombiana de Comercio (Alkosto y Ktronix) tuvo ingresos de $14,58 billones en 2025 y utilidad de $403.753 millones: quinta entre las empresas de comercio más grandes del país, según Valora Analitik. Portafolio reportó que Alkosto creció 22,7 % en ventas.\n\nFuentes: Valora Analitik (1 jul. 2026), El Universal (31 jul. 2026), Portafolio (5 jul. 2026), El Colombiano (27 nov. 2022), Pulzo (2 dic. 2024).",
+  "hashtags": [
+    "#DeQuienEs",
+    "#Ktronix",
+    "#Alkosto",
+    "#Tecnologia",
+    "#MarcasEnColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Colombiana de Comercio (Alkosto y Ktronix): ingresos 2025 de $14,58 billones, utilidad de $403.753 millones, 5.ª entre las 20 empresas de comercio más grandes",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "Ktronix abrió su primera tienda en Cartagena (julio 2026), llega a 24 tiendas, más de 2.300 referencias; nació en Bogotá como formato de tecnología de Alkosto",
+      "url": "https://www.eluniversal.com.co/informe-empresarial/2026/07/31/ktronix-ya-abrio-su-primera-tienda-en-cartagena-y-lanza-promociones-de-inauguracion/"
+    },
+    {
+      "afirmacion": "Colombiana de Comercio, conocida como Grupo Corbeta, fundada en 1938 en Medellín por Santiago Mejía Olarte; dueña de Alkosto, Alkomprar y Ktronix; la dirige Manuel Santiago Mejía",
+      "url": "https://www.elcolombiano.com/forjadores/historia-grupo-corbeta-empresas-medellin-FJ19670252"
+    },
+    {
+      "afirmacion": "Ktronix es del Grupo Corbeta, que también es dueño de Alkosto y Alkomprar",
+      "url": "https://www.pulzo.com/economia/quien-es-dueno-ktronix-empresa-tecnologia-cercana-con-alkosto-colombia-PP4134166"
+    },
+    {
+      "afirmacion": "Alkosto: ventas de $14,6 billones en 2025, +22,7 %",
+      "url": "https://www.portafolio.co/negocios/comercio/farmatodo-alkosto-frisby-y-ara-las-que-mas-suben-ventas-en-retail-estas-son-las-millonarias-cifras-del-sector-497463"
+    }
+  ],
+  "respuesta": [
+    "Corbeta",
+    "Mejía"
+  ],
+  "copy": {
+    "gancho": "Ktronix ya tiene 24 tiendas en Colombia 📱 Y su dueño también te vende el mercado.",
+    "cuerpo": "Nació en Bogotá para vender solo tecnología. El grupo que está detrás es de los cinco más grandes del comercio en el país.",
+    "envio": "al que compara precios en tres tiendas antes de comprar celular",
+    "pregunta": "¿Tu celular: Ktronix o Alkosto?",
+    "busqueda": "¿Quién es el dueño de Ktronix?"
+  },
+  "fijado": "¿Tu celular: Ktronix o Alkosto? 👇"
+}
