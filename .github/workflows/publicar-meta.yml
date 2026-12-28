@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "programado | ensayo (sube sin publicar) | ahora (publica ya el item) | portada (pone la portada en Facebook a un item ya publicado) | carrusel (publica ya los carruseles de los ids en item, separados por coma)"
+        description: "programado | archivo (solo lee: qué sigue en el archivo de las 21:30) | ensayo (sube sin publicar) | ahora (publica ya el item) | portada (pone la portada en Facebook a un item ya publicado) | carrusel (publica ya los carruseles de los ids en item, separados por coma)"
         required: false
         default: programado
       item:

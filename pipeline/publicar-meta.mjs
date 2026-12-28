@@ -19,6 +19,7 @@
  *   programado  publica la franja vencida más antigua que falte (una por corrida) y guarda el estado
  *   ensayo      sube el video a IG y FB SIN publicar (IG queda sin publicar, FB como borrador que se borra) para probar
  *   ahora       publica ya el ITEM indicado y lo anota en el estado
+ *   archivo     no publica nada: imprime qué videos siguen en el archivo de las 21:30, en orden (★ = de la lista)
  *   carrusel    publica ya el carrusel (láminas <id>-john-carrusel-NN.jpg de pipeline/carrusel.ts) de los guiones en ITEM
  *               ("<id>,<id>"), en IG como carrusel y en FB como publicación de varias fotos; queda en estado.carruseles
  * ITEM: "corto:<id>" | "archivo:<NNN>" | vacío = siguiente del archivo.   REDES: "ig,fb" (por defecto) | "ig" | "fb"
@@ -170,36 +171,39 @@ async function bajar(dir, nombre) {
   return dst;
 }
 
-// Temas que pasaron de 17.000 vistas en TikTok (TikTok Studio, 5-dic-2026), de más a menos.
-// Desde el 19-dic manda temas/archivo-prioridad.json (ids de guion ordenados por vistas en TikTok); esta lista queda de respaldo.
-const PRIORIDAD_VIEJA = ["carrefour-contra-exito", "bancolombia-sura", "oxxo-femsa", "avianca-abra", "falabella-compra-corona",
-  "coca-cola-femsa", "cencosud-makro", "claro-carlos-slim", "primax-uno-corp"];
-const PRIORIDAD = (() => { try { return JSON.parse(readFileSync("temas/archivo-prioridad.json", "utf8")).orden.map((id) => id.slice(11)); } catch { return PRIORIDAD_VIEJA; } })();
+// El orden del archivo lo manda temas/archivo-prioridad.json (ids de guion, del que más chance tiene al que menos).
+const ORDEN = (() => { try { return JSON.parse(readFileSync("temas/archivo-prioridad.json", "utf8")).orden; } catch { return []; } })();
 // 6-dic: no salen del archivo los que ya no sirven: resultados de una empresa que la gente no usa (Tecnoglass), una norma
 // que puede haber cambiado (IVA de Shein y Temu) y el Presto viejo (sale la versión nueva, presto-nutresa).
 const EXCLUIR = ["tecnoglass-aranceles", "shein-temu-iva", "presto-rescate"];
 // Cortos que salieron en TikTok pero no están en ig-john: van al archivo justo después de los de PRIORIDAD.
 const EXTRA = ["2026-12-06-pony-malta-espana", "2026-12-06-presto-nutresa", "2026-12-06-makro-contra-d1"];
 let _archivo = null;
-/** Claves del archivo en orden ("archivo:NNN" de ig-john y "corto:<id>" de EXTRA). */
+/**
+ * Claves del archivo en orden. Primero temas/archivo-prioridad.json, tal cual: el id que está en ig-john sale como "archivo:NNN" y el que no,
+ * como "corto:<id>" (27-dic: videos que salieron en TikTok y nunca en Instagram, como los de las 07:30 desde el 13-dic). Después, EXTRA y el
+ * resto de ig-john por número: si se llega ahí, la lista se acabó y hay que llenarla (el 25-dic pasó y nadie avisó; ahora lo dice el log).
+ */
 function listaArchivo() {
   if (!ARCHIVO) return [];
   if (!_archivo) {
     // 5-dic: primero los documentales (en Instagram sacan ~5 veces más vistas que los cortos); los de formatos viejos
     // (mixto, tablero: 008-017) quedan al final del archivo.
-    // Y antes que todos, los que ya pegaron en TikTok (más de 17.000 vistas), de más a menos vistas.
     const viejo = (n) => (/-john-(mixto|tablero)\.mp4$/.test(n) ? 1 : 0);
-    const p = (n) => { const i = PRIORIDAD.findIndex((s) => n.includes(s)); return i < 0 ? PRIORIDAD.length : i; };
-    const ig = lsf(`${ARCHIVO}/`, "*.mp4").filter((n) => /^\d{3}-/.test(n) && !EXCLUIR.some((x) => n.includes(x)))
-      .sort((a, b) => p(a) - p(b) || viejo(a) - viejo(b) || a.localeCompare(b));
-    const top = ig.filter((n) => p(n) < PRIORIDAD.length), resto = ig.filter((n) => p(n) >= PRIORIDAD.length);
-    _archivo = [...top.map((n) => `archivo:${n.slice(0, 3)}`), ...EXTRA.map((id) => `corto:${id}`), ...resto.map((n) => `archivo:${n.slice(0, 3)}`)];
+    const ig = lsf(`${ARCHIVO}/`, "*.mp4").filter((n) => /^\d{3}-/.test(n) && !EXCLUIR.some((x) => n.includes(x))).sort((a, b) => viejo(a) - viejo(b) || a.localeCompare(b));
+    const clave = (n) => `archivo:${n.slice(0, 3)}`;
+    const primero = ORDEN.map((id) => {
+      const n = ig.find((x) => x.includes(`${id}-john-`)) ?? ig.find((x) => x.includes(`-${id.slice(11)}-john-`));
+      return n ? clave(n) : existsSync(`guiones/${id}.json`) ? `corto:${id}` : null;
+    }).filter(Boolean);
+    _archivo = { orden: [...new Set([...primero, ...EXTRA.map((id) => `corto:${id}`), ...ig.map(clave)])], nombres: Object.fromEntries(ig.map((n) => [clave(n), n.slice(4).replace(/-john-[a-z]+\.mp4$/, "")])), lista: new Set(primero) };
   }
-  return _archivo;
+  return _archivo.orden;
 }
 function siguienteArchivo(e) {
-  const u = usados(e);
-  return listaArchivo().find((k) => !u.has(k)) || null;
+  const u = usados(e), k = listaArchivo().find((x) => !u.has(x)) || null;
+  if (k && _archivo.orden.filter((x) => _archivo.lista.has(x) && !u.has(x)).length < 3) log("  ⚠ archivo de Instagram: quedan menos de 3 videos en temas/archivo-prioridad.json; hay que llenarla");
+  return k;
 }
 
 /** El corto de John para esa fecha y franja (según temas/historial.json), si existe y no es de los largos ya publicados. */
@@ -659,6 +663,12 @@ async function decidir() {
 }
 
 async function publicar() {
+  if (MODO === "archivo") { // solo lee: qué sigue en el archivo de las 21:30, en orden
+    const u = usados(await leerEstado()), faltan = listaArchivo().filter((k) => !u.has(k));
+    log(`Archivo: quedan ${faltan.length} videos.`);
+    faltan.forEach((k, i) => log(`${String(i + 1).padStart(3)}  ${k}  ${_archivo.nombres[k] ?? ""}${_archivo.lista.has(k) ? "  ★" : ""}`));
+    return;
+  }
   if (!TOKEN) throw new Error(`Falta el token de Meta (secreto ${D.meta.secreto})`);
   await resolverCuentas();
   const e = await leerEstado();

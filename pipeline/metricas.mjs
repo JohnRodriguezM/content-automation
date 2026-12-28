@@ -194,7 +194,8 @@ async function filasMeta(desde, ahora) {
     const item = r.item || "";
     const id = item.startsWith("corto:") ? item.slice(6) : item.startsWith("archivo:") ? archivo[item.slice(8)] || "" : "";
     const base = id && guiones.has(id) ? datosGuion(id) : { guion: id };
-    const origen = item.startsWith("archivo:") ? "archivo" : "corto";
+    // Desde el 27-dic el archivo también saca videos que nunca salieron en Instagram ("corto:<id>" en la franja de las 21:30)
+    const origen = item.startsWith("archivo:") || (item.startsWith("corto:") && franja.endsWith(" 21:30") && franja >= "2026-12-08") ? "archivo" : "corto";
     const fp = /^\d{4}-\d{2}-\d{2} \d\d:\d\d$/.test(franja) ? franja.slice(11) : "manual";
     if (r.ig?.ok && r.ig.en && new Date(r.ig.en) >= desde) {
       const m = await metricasMeta(`${r.ig.id}/insights`, ["views", "reach", "likes", "comments", "shares", "saved", "ig_reels_avg_watch_time"], META);
