@@ -6431,10 +6431,11 @@
       "Fruco",
       "Postobón"
     ],
-    "franja": "07:30",
+    "franja": "pausado",
     "cierre": "promesa",
     "narrador": "john",
-    "categoria": "marcas-colombia"
+    "categoria": "marcas-colombia",
+    "nota": "27-dic (vía libre): la 07:30 pasa a aerolíneas y telefonía; este queda guardado. Para usarlo hay que cambiar el cierre (promete el Día 14)."
   },
   {
     "id": "2026-12-29-dia-14-juan-manuel-barrientos",
@@ -6655,8 +6656,9 @@
       "Mesafoods"
     ],
     "categoria": "marcas-colombia",
-    "franja": "07:30",
-    "cierre": "promesa"
+    "franja": "pausado",
+    "cierre": "promesa",
+    "nota": "27-dic (vía libre): la 07:30 pasa a aerolíneas y telefonía; este queda guardado. Para usarlo hay que cambiar el cierre (promete el Día 15)."
   },
   {
     "id": "2026-12-30-dia-15-postobon-dos-apellidos",
@@ -6843,5 +6845,35 @@
     "tipo": "noticia",
     "pedido": "John, 27-dic: \"hoy quiero que le hagas un espacio a este tema\" (publicación sobre la capital de América Latina con México); va a las 21:45 con fotos reales y ángulo propio: en qué gana Bogotá",
     "experimento": "tema"
+  },
+  {
+    "id": "2026-12-29-avianca-59-dias",
+    "tema": "Avianca (Barranquilla, 5-dic-1919, nacida como Scadta) es la segunda aerolínea más antigua del mundo que sigue volando; KLM le gana por 59 días; sus primeros aviones aterrizaban en el río Magdalena",
+    "pilar": "negocios",
+    "protagonistas": [
+      "Avianca",
+      "KLM"
+    ],
+    "franja": "07:30",
+    "cierre": "promesa",
+    "narrador": "john",
+    "categoria": "marcas-colombia",
+    "nota": "vía libre 27-dic: 07:30 con las categorías que pegan"
+  },
+  {
+    "id": "2026-12-30-movistar-quien-se-quedo",
+    "tema": "Movistar dejó de existir como marca en Colombia (oct-2026) y todo es Tigo: Millicom pagó US$214,4 millones por el 67,5 % de Telefónica y US$237 millones por el 32,5 % del Estado; el 49,5 % de Millicom es del francés Xavier Niel",
+    "pilar": "negocios",
+    "protagonistas": [
+      "Movistar",
+      "Tigo",
+      "Millicom",
+      "Xavier Niel"
+    ],
+    "franja": "07:30",
+    "cierre": "promesa",
+    "narrador": "john",
+    "categoria": "marcas-colombia",
+    "nota": "vía libre 27-dic: 07:30 con las categorías que pegan"
   }
 ]

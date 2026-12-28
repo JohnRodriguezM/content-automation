@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-30-movistar-quien-se-quedo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién se quedó con [[Movistar]]?",
+    "dato": "La marca ya no existe",
+    "foto": "1.1",
+    "foco": "69% 40%",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Movistar dejó de existir como marca en Colombia (anuncio del 15-oct-2026): ahora todo es Tigo. Millicom, la dueña de Tigo, pagó US$214,4 millones por el 67,5 % de Telefónica (feb-2026) y US$237 millones, $856.002 millones, por el 32,5 % de la Nación (abr-2026): más por la parte más chiquita. El 49,5 % de Millicom es de Xavier Niel, multimillonario francés",
+  "pregunta_principal": "¿Tú eras de Movistar, de Tigo o de Claro?",
+  "respuesta": [
+    "Xavier Niel"
+  ],
+  "promesa": "Día 15",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Movistar ya no existe en Colombia. ¿Sabes quién se quedó con ella?",
+      "titulo": "Movistar [[ya no existe]]",
+      "destacar": [
+        "ya no existe",
+        "quién"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Movistar centro Cúcuta.jpeg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda de Movista al norte de Bog .jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Movistar Arena, lugar de conciertos y eventos de todo tipo, en Bogotá.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "sim-card, microchip, gsm, mobile, telecommunication #71168"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Quién se [[quedó]] con ella?",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En octubre lo anunciaron: ahora todo se llama Tigo.",
+      "fecha": "OCT. 2026",
+      "destacar": [
+        "Tigo"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2018 jun Bá Cund - 11.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ahora es [[Tigo]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La dueña de Tigo le pagó a Telefónica 214 millones de dólares por dos terceras partes.",
+      "fecha": "FEB. 2026",
+      "destacar": [
+        "214 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Bog edf 2018 jun - 5.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$214M",
+          "etiqueta": "a Telefónica, por el 67,5 %",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y al Estado, 237 millones por la que faltaba.",
+      "fecha": "ABR. 2026",
+      "destacar": [
+        "Estado",
+        "237 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Edificio Florentino Vezga Sede Central de TELECOM Colombia hasta 2003.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$237M",
+          "etiqueta": "al Estado, por el 32,5 %",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] O sea: por la mitad de las acciones pagó más.",
+      "destacar": [
+        "pagó más"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "US$214M",
+            "texto": "67,5 % · Telefónica",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "US$237M",
+            "texto": "32,5 % · el Estado",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Y esa dueña de quién es? Casi la mitad, de un solo hombre.",
+      "destacar": [
+        "un solo hombre"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "49,5 %",
+          "etiqueta": "de Millicom, la dueña de Tigo",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Xavier Niel, un multimillonario francés.",
+      "destacar": [
+        "Xavier Niel"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "eiffel-tower, paris, france, landmark, architecture #3349075"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es [[Xavier Niel]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 15 del reto.",
+      "destacar": [
+        "Día 15"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Movistar Arena Bogotá agt 2019.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "El 15 de octubre de 2026, Millicom, la dueña de Tigo, anunció que Movistar deja de existir como marca en Colombia; desde noviembre los clientes ven el nombre Tigo y conservan su número, su SIM y su plan (El Heraldo; Infobae).\n\nLa compra se hizo en dos partes: en febrero, el 67,5 % que era de la española Telefónica, por 214,4 millones de dólares, y en abril, el 32,5 % que era de la Nación, por $856.002 millones, unos 237 millones de dólares (TeleSemana; El Espectador; Forbes Colombia). Por la parte de Telefónica pagó menos, pero con ella asumió una deuda de más de 1.000 millones de dólares (TeleSemana).\n\nEl mayor accionista de Millicom es Atlas Investissement, la sociedad del francés Xavier Niel, con el 49,5 % (reporte a la SEC, 29 jun. 2026).\n\nFuentes: El Heraldo (15 oct. 2026), Infobae (15 oct. 2026), TeleSemana (29 abr. 2026), El Espectador (abr. 2026), Forbes Colombia (abr. 2026), reporte a la SEC (29 jun. 2026).",
+  "hashtags": [
+    "#Movistar",
+    "#Tigo",
+    "#Celular",
+    "#Telefonia",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Movistar deja de existir en Colombia: anuncio del 15-oct-2026; desde noviembre los usuarios ven Tigo; conservan número, SIM y condiciones",
+      "url": "https://www.elheraldo.co/colombia/2026/10/15/movistar-dejara-de-existir-en-colombia-que-pasara-con-sus-clientes-desde-noviembre/"
+    },
+    {
+      "afirmacion": "Movistar deja de existir como marca comercial en Colombia: solo permanecerá Tigo",
+      "url": "https://www.infobae.com/tecno/2026/10/15/movistar-desaparece-en-colombia-y-ahora-es-tigo-85-billones-de-pesos-en-cuatro-anos-para-el-pais/"
+    },
+    {
+      "afirmacion": "Millicom pagó US$214,4 millones por el 67,5 % de Telefónica, más una deuda de más de US$1.000 millones, y US$237 millones ($856.002 millones) por el 32,5 % de la Nación: más por la parte más pequeña",
+      "url": "https://www.telesemana.com/blog/2026/04/29/millicom-se-queda-con-el-100-de-tigo-colombia-pago-mas-por-el-325-del-estado-que-por-el-control-de-telefonica/"
+    },
+    {
+      "afirmacion": "La Nación vendió el 32,5 % de Colombia Telecomunicaciones por $856.002 millones",
+      "url": "https://www.elespectador.com/economia/empresas/nacion-culmina-venta-de-coltel-por-cop-856000-millones-y-cierra-su-salida-del-negocio/"
+    },
+    {
+      "afirmacion": "Millicom, dueña de Tigo, compró el 32,5 % que quedaba y es la única propietaria de la empresa que operaba Movistar",
+      "url": "https://forbes.co/negocios/tigo-completa-compra-de-participacion-estatal-en-movistar-colombia-por-856-000-millones"
+    },
+    {
+      "afirmacion": "Atlas Investissement y la familia Niel reportan 82.982.244 acciones de Millicom, el 49,5 % (29-jun-2026)",
+      "url": "https://www.stocktitan.net/sec-filings/TIGO/schedule-13d-a-millicom-international-cellular-sa-amended-major-share-9642be999d7c.html"
+    },
+    {
+      "afirmacion": "El francés Xavier Niel, detrás de Millicom y de la compra de Movistar en Colombia",
+      "url": "https://www.las2orillas.co/el-empresario-frances-que-se-quiere-quedar-con-movistar-y-de-paso-con-tigo/"
+    }
+  ],
+  "copy": {
+    "gancho": "Movistar ya no existe en Colombia 📵 Y por la parte más chiquita pagaron más que por la grande.",
+    "cuerpo": "En febrero compraron la de los españoles. En abril, la del Estado. Y detrás de todo hay un solo hombre, que no es colombiano ni español.",
+    "busqueda": "¿Quién compró Movistar en Colombia?",
+    "pregunta": "¿Tú qué eres: Claro, Tigo, WOM o te quedaste huérfano de Movistar?",
+    "envio": "al que todavía dice que tiene Movistar"
+  },
+  "fijado": "¿Claro, Tigo o WOM? Con la verdad: ¿cuál coge señal en tu casa? 👇"
+}

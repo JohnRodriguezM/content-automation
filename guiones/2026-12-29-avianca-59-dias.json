@@ -1,0 +1,254 @@
+{
+  "id": "2026-12-29-avianca-59-dias",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué aerolínea es más vieja que [[Avianca]]?",
+    "dato": "Le gana por días",
+    "foto": "1.1",
+    "serie": "¿Quién fue primero?",
+    "foco": "36% 60%"
+  },
+  "tema": "Avianca nació en Barranquilla el 5-dic-1919 como SCADTA, fundada por cinco colombianos y tres alemanes, y es la segunda aerolínea más antigua del mundo de las que siguen volando; la primera es KLM, la holandesa, fundada el 7-oct-1919: 59 días antes. Es más vieja que American (1926), Iberia (1927) y Latam (1929)",
+  "pregunta_principal": "¿Cuál fue tu primer vuelo en Avianca?",
+  "respuesta": [
+    "KLM"
+  ],
+  "promesa": "Día 14",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Avianca es la segunda aerolínea más vieja del mundo. ¿Sabes cuál le gana?",
+      "titulo": "La [[segunda]] más vieja",
+      "destacar": [
+        "segunda",
+        "más vieja"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2018 Aeropuerto El Dorado de Bogotá - Cabina de avión de Avianca y pasarela de acceso.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Avianca Boeing 787-8 (N792AV) @ LHR, 2017-03-11.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Avianca 767-200 at El Dorado.JPG"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "SAS Junkers F 13 SE-AAC.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Fokker F.II van de KLM (2161 026452).jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Cuál le [[gana]]?",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en Barranquilla, el 5 de diciembre de 1919.",
+      "fecha": "1919",
+      "destacar": [
+        "Barranquilla",
+        "1919"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla · 5 dic. 1919"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La fundaron cinco colombianos y tres alemanes. Se llamaba Scadta.",
+      "destacar": [
+        "Scadta"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "5 colombianos"
+            },
+            {
+              "icono": "documentos",
+              "texto": "3 alemanes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y como no había pistas, sus aviones aterrizaban en el río Magdalena.",
+      "destacar": [
+        "río Magdalena"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Junkers-Larsen JL-6 on floats at NAS Anacostia in 1920.jpeg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Barranquilla - Río Magdalena - panoramio (5).jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La pista era [[el río]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero dos meses antes, en Europa, ya había nacido otra.",
+      "destacar": [
+        "dos meses antes"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Fokker F.II (H-NABC) in de lucht, RP-F-F01003-7.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Otra nació [[primero]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es KLM, la holandesa. Le gana por 59 días.",
+      "destacar": [
+        "KLM",
+        "59 días"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "KLM aircraft at terminal 1, Birmingham - geograph.org.uk - 5873491.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Berlin Brandenburg Airport KLM Cityhopper Embraer E195-E2 PH-NXC (DSC02878).jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "59",
+          "etiqueta": "días de diferencia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Igual, Avianca es más vieja que American, que Iberia y que Latam.",
+      "destacar": [
+        "más vieja"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "American · 1926"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Iberia · 1927"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Latam · 1929"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 14 del reto.",
+      "destacar": [
+        "Día 14"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Aviones Aeropuerto El Dorado de Bogotá jul 2017 (4).jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "Avianca nació en Barranquilla el 5 de diciembre de 1919 con el nombre de Scadta: la fundaron cinco colombianos y tres alemanes (Portafolio). Como casi no había aeropuertos, sus primeros aviones, unos Junkers F-13 con flotadores, usaban el río Magdalena de pista (El Espectador; El Heraldo).\n\nDe las aerolíneas que siguen volando es la segunda más antigua. La primera es la holandesa KLM, fundada el 7 de octubre de 1919: 59 días antes (CNN Travel; Aerocorner). KLM, eso sí, hizo su primer vuelo en mayo de 1920.\n\nEn la misma lista, American cuenta desde 1926, Iberia desde 1927 y Latam desde 1929 (Aerocorner). Avianca cumplió 107 años este 5 de diciembre (Forbes Colombia).\n\nFuentes: Portafolio (2019), El Espectador, El Heraldo (2019), Forbes Colombia (5 dic. 2026), CNN Travel, Aerocorner (2026).",
+  "hashtags": [
+    "#Avianca",
+    "#Aerolineas",
+    "#Barranquilla",
+    "#Aviones",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Avianca es la segunda aerolínea más antigua de las que existen; fundada en Barranquilla el 5 de diciembre de 1919 por cinco colombianos y tres alemanes; se llamó Scadta",
+      "url": "https://www.portafolio.co/negocios/empresas/los-100-anos-de-avianca-un-vuelo-lleno-de-historia-536260"
+    },
+    {
+      "afirmacion": "La Scadta usó el río Magdalena como una gigantesca pista de acuatizaje; hidroaviones Junkers F 13",
+      "url": "https://www.elespectador.com/?p=2990889"
+    },
+    {
+      "afirmacion": "No había pista de concreto: los Junkers F-13 de Scadta acuatizaban en el río Magdalena",
+      "url": "https://www.elheraldo.co/entretenimiento/2019/03/19/scadta-cuando-en-barranquilla-se-dio-origen-a-la-aviacion-comercial-609380/"
+    },
+    {
+      "afirmacion": "Lista de las aerolíneas más antiguas que siguen volando: KLM (7-oct-1919), Avianca (5-dic-1919, 59 días después), Qantas (1920), Delta (1925), American (1926), Iberia (1927), LATAM (1929); primer vuelo de KLM el 17-may-1920",
+      "url": "https://aerocorner.com/blog/oldest-airlines-in-the-world/"
+    },
+    {
+      "afirmacion": "KLM primera y Avianca segunda entre las aerolíneas más antiguas que siguen operando",
+      "url": "https://amp.cnn.com/cnn/travel/article/worlds-oldest-airlines"
+    },
+    {
+      "afirmacion": "Avianca cumplió 107 años el 5-dic-2026; fundada en Barranquilla en 1919",
+      "url": "https://forbes.co/2026/12/05/negocios/avianca-celebra-107-anos-de-historia-y-reporta-la-dimension-de-su-operacion-en-colombia/"
+    }
+  ],
+  "copy": {
+    "gancho": "Avianca es la segunda aerolínea más vieja del mundo ✈️ Y la que le gana nació apenas 59 días antes.",
+    "cuerpo": "Nació en Barranquilla en 1919, con otro nombre, y sus primeros aviones aterrizaban en el río Magdalena.",
+    "busqueda": "¿Cuál es la aerolínea más vieja del mundo?",
+    "pregunta": "¿A dónde fue tu primer vuelo en Avianca?",
+    "envio": "al que siempre pide ventana"
+  },
+  "fijado": "¿A dónde fue tu primer vuelo en avión? Yo leo todas 👇"
+}
