@@ -327,8 +327,8 @@ async function main() {
       if (/te leo en los comentarios/i.test(cierre)) errores.push('el cierre ya no lleva "Te leo en los comentarios": es relleno; usa una pregunta con bando o "Mándaselo a…"');
       if (g.promesa) {
         const n = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-        if (!n(cierre).includes(n(g.promesa)) || !/pr[oó]xim/i.test(cierre))
-          errores.push(`cierre de promesa: debe decir el próximo video con la marca (${g.promesa}), ej. "Sígueme: en el próximo, el dueño de ${g.promesa}."`);
+        if (!n(cierre).includes(n(g.promesa)) || !/pr[oó]xim|ya viene/i.test(cierre))
+          errores.push(`cierre de promesa: debe anunciar el video que viene (${g.promesa}), ej. "Sígueme, que ya viene ${g.promesa}."`);
       }
       if (g.youtube?.titulo !== undefined) {
         const t = String(g.youtube.titulo);

@@ -28,7 +28,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { Guion } from "../src/schema";
 import { sinEtiquetas } from "../src/timing";
-import { bandos, esRivalidad, siguiente, type Red } from "./agenda.mjs";
+import { agenda, bandos, esRivalidad, siguiente, type Red } from "./agenda.mjs";
 
 // Canal de WhatsApp "¿De quién es? · Marcas de Colombia" (creado el 2-dic-2026). CANAL_WHATSAPP=0 apaga la invitación.
 export const CANAL_WHATSAPP = "https://whatsapp.com/channel/0029Vb9euuD7oQhZ81wa3J0y";
@@ -270,6 +270,9 @@ function seguirPor(g: Guion, red: Red, carrusel = false) {
   if (esIA(g)) return `${verbo}: te explico la IA como ingeniero, sin humo.`;
   if (esTema(g)) return `${verbo}: te explico lo que pasa en Colombia y quién está detrás.`;
   if (g.dia) return `${verbo} para ver qué marca dice que sí primero.`;
+  // El texto anuncia lo mismo que la voz (28-dic): "Sígueme, que ya viene D1 contra Olímpica", mientras ese video no haya salido en esa red.
+  const voz = !carrusel && g.promesa ? agenda(red, DESDE, 2).find((y) => norm(y.titulo) === norm(g.promesa!)) : undefined;
+  if (voz) return `${verbo}, que ya viene ${voz.titulo}.`;
   const s = siguiente(g.id, red, DESDE, { carrusel });
   if (!s) return `${verbo}: ${LEMA[0].toLowerCase()}${LEMA.slice(1)}`;
   if (s.dia) return `${verbo}: lo próximo es ${s.titulo.replace(/ del reto$/, "")} hasta que una marca me dé una entrevista.`;
