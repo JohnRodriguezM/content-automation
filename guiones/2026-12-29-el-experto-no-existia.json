@@ -5,10 +5,18 @@
   "plantilla": "cine",
   "cine": {
     "musica": "cine",
-    "abre": { "id": "telefono", "desde": 0.6, "zoom": 1.1, "foco": [0.5, 0.3] }
+    "abre": {
+      "id": "telefono",
+      "desde": 0.6,
+      "zoom": 1.1,
+      "foco": [
+        0.5,
+        0.3
+      ]
+    }
   },
   "portada": {
-    "texto": "Hablaban con un [[experto]]\nque no existía",
+    "texto": "El [[experto]]\nno existía",
     "serie": "IA por dentro"
   },
   "tema": "Experimento publicado en PNAS Nexus (22-dic, Cornell, Toronto y otras): 1.730 personas chatearon 5 minutos sobre una creencia que la evidencia no respalda; les dijeron que hablaban con ChatGPT, con un experto o con alguien que pensaba distinto, y siempre era la misma IA (GPT-4o) con la orden de convencerlos; 29 de 100 cambiaron de idea, 33 cuando creían que era el experto, 25 con alguien común; solo se midió justo después",
@@ -28,8 +36,23 @@
       "cine": {
         "tomas": [
           {
+            "id": "telefono",
+            "desde": 0.6,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.24,
+                "en": 0
+              }
+            ],
+            "vivo": {
+              "tipo": "chat",
+              "respuesta": "Hola. Soy experto en el tema.",
+              "responde": "chatearon"
+            }
+          },
+          {
             "id": "muro-palabras",
-            "desde": 1.4,
             "zoom": 1.2,
             "foco": [
               0.5,
@@ -42,7 +65,7 @@
                 "Un experto en el tema"
               ],
               "al": [
-                "personas"
+                "experto"
               ],
               "borra": {
                 "al": "existía",
@@ -54,21 +77,17 @@
             },
             "sonidos": [
               {
-                "n": "cine-golpe",
-                "v": 0.24,
-                "en": 0
-              },
-              {
                 "n": "tic",
                 "v": 0.5,
-                "en": "@personas"
+                "en": "@experto"
               },
               {
                 "n": "cine-golpe",
                 "v": 0.3,
                 "en": "@existía+0.1"
               }
-            ]
+            ],
+            "al": "experto"
           },
           {
             "id": "red-dentro",

@@ -5,10 +5,13 @@
   "plantilla": "cine",
   "cine": {
     "musica": "cine",
-    "abre": { "id": "gondola-precio", "desde": 1.0 }
+    "abre": {
+      "id": "gondola-precio",
+      "desde": 1
+    }
   },
   "portada": {
-    "texto": "¿Se puede [[pagar]] para que\nla IA te recomiende?",
+    "texto": "¿Se puede [[pagar]]\nsalir en la IA?",
     "serie": "IA explicada"
   },
   "tema": "Cómo escoge ChatGPT lo que te recomienda: según OpenAI (ayuda publicada el 23-dic), relevancia, actualidad e intención, y con la memoria cambia lo que busca (vegetariano → recetas vegetarianas); y ya se vende salir ahí: People Inc. (Imprint) cobra a marcas por artículos patrocinados en las revistas que la IA más cita (según ellos, 3 citados en 7 días y los 3 nombraban la marca); Time puso anuncios que solo leían los agentes de IA y Perplexity los bloqueó por engañosos",
@@ -28,24 +31,11 @@
       "cine": {
         "tomas": [
           {
-            "id": "monitor-verde",
-            "desde": 0.8,
-            "zoom": 1.2,
-            "foco": [
-              0.5,
-              0.5
-            ],
+            "id": "telefono",
+            "desde": 0.6,
             "vivo": {
-              "tipo": "lineas",
-              "titulo": "TU PREGUNTA",
-              "lineas": [
-                "¿Qué crema para el sol",
-                "me recomiendas?"
-              ],
-              "al": [
-                "preguntas",
-                "crema"
-              ]
+              "tipo": "chat",
+              "pregunta": "¿Qué crema para el sol compro?"
             },
             "sello": {
               "texto": "¿PAGADO?",
@@ -57,11 +47,6 @@
                 "n": "cine-golpe",
                 "v": 0.24,
                 "en": 0
-              },
-              {
-                "n": "tic",
-                "v": 0.5,
-                "en": "@preguntas"
               },
               {
                 "n": "cine-golpe",
@@ -486,8 +471,8 @@
       "cine": {
         "tomas": [
           {
-            "id": "monitor-verde",
-            "desde": 0.8,
+            "id": "robot-retrato",
+            "desde": 2.6,
             "entra": "empuje",
             "sonidos": [
               {
