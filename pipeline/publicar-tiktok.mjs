@@ -193,11 +193,11 @@ async function revisar(e) {
 
 /** Cortos de hoy (de las franjas) que les falta alguna red. */
 // Menos volumen (John, 19-dic): desde el 20-dic John publica 6 videos de calendario en TikTok (más las partes 2 de los
-// hits, 14:30 y 21:45) y 2 en YouTube, sin archivo de YouTube. Los carruseles de TikTok siguen (son lo más visto del día
+// hits, 14:30 y 21:45); en YouTube, ver abajo, sin archivo. Los carruseles de TikTok siguen (son lo más visto del día
 // y reusan el guion de su video: no cuestan producción). guardar.mjs ya no acepta guiones de John en las otras franjas.
-const LIMITE = DUENO === "john" ? { desde: "2026-12-20", tiktok: ["07:30", "10:30", "12:30", "14:30", "16:30", "19:30", "21:00", "21:45"], youtube: ["12:30", "19:30"] } : null;
-// Los de IA (prueba hasta el 4-ene, 16:30 y 21:00) van también a YouTube: allá el 82 % del público no es de Colombia y el
-// primero (GPT-Ada, 21-dic) fue lo más visto del canal desde el 14-dic.
+const LIMITE = DUENO === "john" ? { desde: "2026-12-20", tiktok: ["07:30", "10:30", "12:30", "14:30", "16:30", "19:30", "21:00", "21:45"], youtube: ["12:30"] } : null;
+// YouTube va enfocado en IA (John, 28-dic): los 2 de IA (16:30 y 21:00) y 1 de marcas, 3 al día. Allá el 82 % del público no es de Colombia y los cuatro
+// de ChatGPT (26 y 27-dic) pasaron de 1.000 vistas. De las dos franjas de marcas se quedó la de las 12:30: del 22 al 27-dic, mediana 503 contra 226 de la 19:30.
 const permitido = (red, x, hoy) => !LIMITE || hoy < LIMITE.desde || LIMITE[red]?.includes(x.franja) || (red === "youtube" && x.categoria === "ia");
 async function cortosDeHoy(e, ahora) {
   const hoy = fechaBogota(ahora);

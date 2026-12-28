@@ -31,7 +31,7 @@ export const recargar = () => { _h = null; _g.clear(); };
 // Hora de cada franja del calendario por red (las mismas de publicar-tiktok.mjs y publicar-meta.mjs). null = ahí no sale.
 const HORAS = {
   tiktok: { "07:30": "07:30", "10:30": "10:30", "12:30": "12:30", "14:30": "14:30", "16:30": "16:30", "19:30": "19:30", "21:00": "21:00", "21:45": "21:45" },
-  youtube: { "12:30": "12:30", "19:30": "19:30" },
+  youtube: { "12:30": "12:30" }, // y los de IA (John, 28-dic: 3 al día)
   ig: { "10:30": "10:30", "12:30": "13:30", "14:30": "14:30", "16:30": "17:30", "19:30": "19:30", "21:00": "20:30", "21:45": "22:30" },
 };
 HORAS.fb = HORAS.ig;

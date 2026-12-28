@@ -86,9 +86,23 @@ la historia.
 
 ## Un video de IA, de la idea al guion
 
-1. **Tema.** De los dos del día, uno es una **historia que pasó** (una prueba, un error, un experimento, con alguien adentro y un giro) y el otro
-   **explica algo que la gente usa** y que no cuadra ("ChatGPT no se acuerda de ti"). Una noticia sirve si se entiende sin saber de IA y cabe en
-   un minuto. Si hay una fecha que ayude de verdad, se usa (Día de los Inocentes: la IA que inventa).
+1. **Tema: de ahora y de lo que la gente usa (John, 28-dic: "temas muy actualizados, como de cómo funciona el ChatGPT"; desde los del 30-dic).** Los
+   dos del día son de ChatGPT o de algo igual de conocido (Gemini, WhatsApp, Siri, Alexa, los mapas, el banco del celular), y al menos uno es de ChatGPT:
+   - **Por dentro** (`"nota": "IA-dentro"`): cómo hace algo que la gente le pide todos los días y que no cuadra ("ChatGPT no se acuerda de ti").
+   - **De esta semana** (`"nota": "IA-semana"`): algo que salió, cambió o se descubrió en los **últimos 10 días** en esos mismos productos, contado por lo
+     que pasa por dentro. La fecha se dice o se ve en pantalla. Una historia que pasó (una prueba, un error, un experimento) entra aquí si es reciente.
+   - El de esta semana va a las 16:30 los días pares y a las 21:00 los impares, para no confundir el tema con la hora.
+   - **Quedan fuera** las noticias de laboratorio, chips, plata, regulación o peleas entre empresas que no cambien algo que la gente usa. En YouTube, los
+     ocho largos de noticias (22 al 25-dic) tienen mediana de 340 vistas y los cuatro de ChatGPT (26 y 27-dic), 1.087; en Instagram, 409 contra 1.030. Ojo:
+     esos cuatro también estrenaron el cine y duran un minuto, así que no se sabe cuánto es el tema y cuánto el formato.
+   - Se escribe para toda América Latina (en YouTube el 82 % no es de Colombia): se aterriza con cosas de acá, pero el tema no puede depender de Colombia.
+   - **Temas que esperan** (verificar cada uno con 2 fuentes; borrar el que se use). De esta semana: ¿por qué ChatGPT no da risa? (perdió contra los
+     finalistas humanos de un concurso de chistes; The Decoder, 27-dic) · ¿qué ve ChatGPT cuando le prendes la cámara? (voz con video, 18-dic) · ¿por qué
+     unas veces contesta de una y otras se queda pensando? (escoge solo cuánto razonar, 14-dic) · ChatGPT ya le escribe correos a otra persona por ti
+     (15-dic). Por dentro: ¿por qué escribe palabra por palabra? · ¿por qué la misma pregunta da dos respuestas distintas? · ¿cómo te entiende cuando
+     escribes con errores? · ¿qué hace con la foto que le mandas? · ¿aprende de lo que tú le escribes? · ¿quién le enseñó a ser tan amable? · ¿cómo sabe
+     en qué idioma contestarte? · ¿cómo hace una imagen de la nada?
+   Si hay una fecha que ayude de verdad, se usa (Día de los Inocentes: la IA que inventa).
 2. **Texto: 9 o 10 escenas, 140 a 175 palabras (50-60 s).** Escena 1: el choque en máximo 10 palabras y la pregunta. Una pista temprana que se
    paga después ("ya no sabe cómo te llamas" → "ahí estaba tu nombre"). La respuesta en la 6 o la 7. Una comparación de la vida de acá (el Icfes, el
    almuerzo, el primo). Al final, el matiz honesto contado como giro ("con un detalle: pudieron haber leído sobre la prueba").

@@ -425,11 +425,11 @@ async function main() {
 
   // Estrategia por red (11-dic): versión de YouTube con otro gancho (voz y título en pantalla) para su público, que es
   // sobre todo de fuera de Colombia. Mismo video desde la segunda escena; YouTube sube esta, las demás redes la normal.
-  // Solo si ese video va a YouTube (desde el 20-dic: 12:30 y 19:30): la voz y el segundo render de los demás no los veía nadie.
+  // Solo si ese video va a YouTube (desde el 28-dic: 12:30): la voz y el segundo render de los demás no los veía nadie.
   const vaAYouTube = await (async () => {
     try {
       const x = (JSON.parse(await readFile(path.join(RAIZ, "temas/historial.json"), "utf8")) as { id: string; franja?: string }[]).find((v) => v.id === guion.id);
-      return !x?.franja || guion.narrador !== "john" || guion.id < "2026-12-20" || ["12:30", "19:30"].includes(x.franja);
+      return !x?.franja || guion.narrador !== "john" || guion.id < "2026-12-20" || x.franja === "12:30";
     } catch { return true; }
   })();
   if ((comp === "Documental" || comp === "Impacto") && vaAYouTube && guion.youtube?.gancho && !guion.marca && !flag("sin-voz") && !flag("sin-youtube")) {

@@ -277,8 +277,8 @@ export const guionSchema = z.object({
   // Lo que el gancho pregunta y el video revela al final (1-3 palabras clave: dueño, país, giro). John desde el 6-dic:
   // no puede salir en el gancho ni en la primera mitad de las escenas (pipeline/validar.ts).
   respuesta: z.array(z.string().min(2)).min(1).max(3).optional(),
-  // Prueba del 6-dic: cierre que promete el siguiente video ("Sígueme: en el próximo, el dueño de X"). Es la marca X,
-  // que tiene que ser el guion de la franja siguiente del calendario.
+  // Cierre que anuncia un video que viene. Desde el 29-dic, la rivalidad de las 12:30 de ese día, con su título ("D1 contra Olímpica"):
+  // "Sígueme, que ya viene D1 contra Olímpica." (antes: "Sígueme: en el próximo, el dueño de X").
   promesa: z.string().min(2).max(40).optional(),
   // E9 (John, 15-dic): serie diaria "Día N hablando de marcas colombianas hasta que una me dé una entrevista". Un video por día,
   // de una marca colombiana; `marca` es la clave en temas/cuentas-marcas.json (de ahí salen sus @ y el collab de
