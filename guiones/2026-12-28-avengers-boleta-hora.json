@@ -3,10 +3,10 @@
   "pilar": "negocios",
   "narrador": "john",
   "portada": {
-    "texto": "¿[[$10.000]] o [[$40.000]]?",
-    "dato": "Avengers: ¿de qué depende?",
+    "texto": "[[Avengers]] a $10.000 o a $40.000",
+    "dato": "La misma película",
     "foto": "1.1",
-    "serie": "Guerra de precios"
+    "serie": "Cine Colombia"
   },
   "tema": "Ver Avengers: Doomsday en Cine Colombia costaba 10.000 pesos antes de las 3 p. m. y más de 40.000 el sábado por la tarde en 3D, en el mismo fin de semana del estreno (18 al 20-dic); en Cinemark Multiplaza, la misma sala XD iba de 11.500 a 30.000; Cinemark cobra 1.800 más por boleta en internet",
   "pregunta_principal": "¿Tú cuánto pagaste por verla?",
@@ -33,11 +33,15 @@
         },
         {
           "fuente": "pixabay",
+          "busqueda": "billetes colombianos #5288140"
+        },
+        {
+          "fuente": "pixabay",
           "busqueda": "sala de cine con pantalla #2502213"
         },
         {
-          "fuente": "commons",
-          "busqueda": "Cine Colombia.jpg"
+          "fuente": "pixabay",
+          "busqueda": "proyector de cine con luz #1869564"
         }
       ]
     },
@@ -152,13 +156,13 @@
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "Cine Colombia.jpg"
+          "busqueda": "Cine Col cc Centro Mayor Bogotá S.jpg"
         }
       ],
       "motion": [
         {
           "tipo": "titulo",
-          "texto": "Antes de [[las 3 p. m.]]",
+          "texto": "Antes de [[las tres]]",
           "icono": "reloj"
         }
       ]
