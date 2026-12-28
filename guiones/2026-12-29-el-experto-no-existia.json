@@ -7,7 +7,7 @@
     "musica": "cine"
   },
   "portada": {
-    "texto": "Creían hablar con un\n[[experto]]. Era una IA",
+    "texto": "Hablaban con un [[experto]]\nque no existía",
     "serie": "IA por dentro"
   },
   "tema": "Experimento publicado en PNAS Nexus (22-dic, Cornell, Toronto y otras): 1.730 personas chatearon 5 minutos sobre una creencia que la evidencia no respalda; les dijeron que hablaban con ChatGPT, con un experto o con alguien que pensaba distinto, y siempre era la misma IA (GPT-4o) con la orden de convencerlos; 29 de 100 cambiaron de idea, 33 cuando creían que era el experto, 25 con alguien común; solo se midió justo después",
@@ -466,7 +466,13 @@
                 "v": 0.6,
                 "en": "@chateando"
               }
-            ]
+            ],
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Con quién hablo?",
+              "respuesta": "Con un experto.",
+              "responde": "chateando"
+            }
           }
         ]
       }
