@@ -295,18 +295,19 @@ const Contraste: React.FC<{ v: Extract<Motion, { tipo: "contraste" }>; seed: str
 const Barras: React.FC<{ v: Extract<Motion, { tipo: "barras3d" }>; seed: string; c: Color }> = ({ v, seed, c }) => {
   const f = useCurrentFrame();
   const max = Math.max(...v.items.map((x) => x.valor), 1);
-  const alto = v.items.length > 3 ? 120 : 160;
+  // Con cuatro filas y título no cabía: el título se montaba en la etiqueta y la última barra en los subtítulos (27-dic)
+  const cuatro = v.items.length > 3, lleno = cuatro && !!v.titulo, alto = lleno ? 84 : cuatro ? 120 : 160;
   return (
     <AbsoluteFill>
       <Fondo c={c} seed={seed} />
-      <div style={{ position: "absolute", left: 80, right: 80, top: 330, height: 860, display: "flex", flexDirection: "column", justifyContent: "center", gap: v.items.length > 3 ? 26 : 40 }}>
+      <div style={{ position: "absolute", left: 80, right: 80, top: 330, height: 860, display: "flex", flexDirection: "column", justifyContent: "center", gap: lleno ? 18 : cuatro ? 26 : 40 }}>
         {v.titulo && <div style={{ marginBottom: 10 }}><Pegatina fondo={c.tinta} tinta={c.fondo} tam={52} rot={-1.5}>{v.titulo}</Pegatina></div>}
         {v.items.map((x, i) => {
           const p = salida((f - 4 - i * 6) / 20);
           const gana = x.valor === max;
           return (
             <div key={i} style={{ opacity: Math.min(1, p * 4) }}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", fontFamily: GRANDE, fontSize: 66, lineHeight: 1.2, color: c.tinta, textTransform: "uppercase" }}>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", fontFamily: GRANDE, fontSize: lleno ? 56 : 66, lineHeight: 1.2, color: c.tinta, textTransform: "uppercase" }}>
                 <span>{x.texto}</span><span>{x.etiqueta}</span>
               </div>
               <div style={{ width: `${Math.max(5, (x.valor / max) * 100) * p}%`, height: alto, background: gana ? c.acento : c.tinta, boxShadow: "12px 14px 0 rgba(10,10,14,0.35)" }} />
@@ -716,7 +717,10 @@ export const BotonSeguir: React.FC<{ usuario: string; desde: number; efectos?: b
 /** Última toma: la pregunta es la protagonista. Rivalidad → dos botones para votar; promesa → el reto; Día → etiquétalos. */
 const Cierre: React.FC<{ g: Guion; dur: number; img?: Imagen; usuario: string | null; efectos?: boolean }> = ({ g, dur, img, usuario, efectos }) => {
   const f = useCurrentFrame();
-  const r = esRivalidad(g) ?? (/ o (?:en|con|de|por|el|la)?\s?/.test(g.pregunta_principal) ? rivales({ ...g, portada: undefined, tema: "", escenas: [{ ...g.escenas[0], titulo: undefined }] }) : null);
+  // Botones para votar sin ser rivalidad: solo si la pregunta tiene dos opciones ("¿Arepa o pan?"). Con tres opciones, o si el video cierra con
+  // una promesa ("el Día 15"), no: hasta el 27-dic una pregunta como "¿de Movistar, de Tigo o de Claro?" tapaba la promesa que se oye.
+  const q = g.pregunta_principal, dos = !g.promesa && !q.includes(",") && (q.match(/ o /g) ?? []).length === 1;
+  const r = esRivalidad(g) ?? (dos && / o (?:en|con|de|por|el|la)?\s?/.test(q) ? rivales({ ...g, portada: undefined, tema: "", escenas: [{ ...g.escenas[0], titulo: undefined }] }) : null);
   const e0 = useResorte(2, 200, 13), e1 = useResorte(8, 200, 13);
   const promesa = g.promesa && !g.dia;
   const voz = limpio(g.escenas[g.escenas.length - 1].narracion.replace(/\[[^\]]*\]/g, "")).trim();
