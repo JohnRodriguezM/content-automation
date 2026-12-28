@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-29-d1-premium-contra-ara-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué otra cadena tiene el dueño de [[Ara]]?",
+    "dato": "Casi 8 veces más grande",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de D1 Premium contra Ara: el dueño de Ara, el grupo portugués Jerónimo Martins, tiene Biedronka en Polonia: en 2025 vendió 25.343 millones de euros con 3.882 tiendas, contra 3.228 millones y 1.653 tiendas de Ara en Colombia (casi 8 veces más, cálculo propio); desde marzo de 2025 está también en Eslovaquia (15 tiendas)",
+  "pregunta_principal": "¿Sabías que Ara tiene una hermana mayor en Polonia?",
+  "respuesta": [
+    "Biedronka"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que D1 se puso elegante. Pero el dueño de Ara tiene otra cadena casi ocho veces más grande. ¿Cuál?",
+      "titulo": "Casi [[8 veces]] más grande",
+      "destacar": [
+        "ocho veces"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas Ara Bogotá S Col.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "x8",
+          "etiqueta": "lo que vende la otra cadena del dueño de Ara",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara es de Jerónimo Martins, un grupo portugués.",
+      "destacar": [
+        "Jerónimo Martins"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "View of Lisbon Tejo"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Dueño: [[Jerónimo Martins]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, Ara vendió 3.228 millones de euros en Colombia, con 1.653 tiendas.",
+      "destacar": [
+        "1.653 tiendas"
+      ],
+      "fecha": "2025",
+      "segun": "según Jerónimo Martins",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Ara Cúcuta jn 2021.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1.653",
+          "etiqueta": "tiendas Ara en Colombia, 2025",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero ese mismo dueño tiene 3.882 tiendas.",
+      "destacar": [
+        "3.882 tiendas"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "supermarket, aisle, grocery, shelf, store #1350474"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1.653",
+            "texto": "Ara",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "3.882",
+            "texto": "la otra",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y vendieron 25.343 millones de euros.",
+      "destacar": [
+        "25.343 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "shopping-cart, cart, trolley, supermarket, grocery #1275480"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "€25.343 M",
+          "etiqueta": "ventas en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Biedronka, la cadena de descuento de Polonia.",
+      "destacar": [
+        "Biedronka",
+        "Polonia"
+      ],
+      "segun": "según Jerónimo Martins",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2016 Sklep Biedronka"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Biedronka]] · Polonia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y en marzo de 2025 abrió sus primeras tiendas en Eslovaquia.",
+      "destacar": [
+        "Eslovaquia"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Biedronka"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "15",
+          "etiqueta": "tiendas en Eslovaquia al cierre de 2025",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien cree que Ara es la grande.",
+      "destacar": [
+        "Ara"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas Ara Bogotá S Col.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "Ara, la cadena con la que D1 pelea en los barrios, es del grupo portugués Jerónimo Martins. En 2025, Ara vendió 3.228 millones de euros en Colombia (17,4 % más en pesos) y cerró el año con 1.653 tiendas (Jerónimo Martins, Informe anual 2025; ESM Magazine, 14 ene. 2026).\n\nPero la joya del grupo está en Polonia: Biedronka vendió 25.343 millones de euros en 2025 (7,5 % más) y terminó el año con 3.882 tiendas (Jerónimo Martins, Informe anual 2025; ESM Magazine, 14 ene. 2026). Es casi 8 veces lo que vende Ara (cálculo propio). En marzo de 2025 abrió su primera tienda en Eslovaquia, cerca de Bratislava, y cerró el año con 15 allá (Jerónimo Martins, Informe anual 2025; Merca2, 25 ene. 2026).\n\nFuentes: Jerónimo Martins, Informe anual 2025; ESM Magazine (14 ene. 2026); Merca2 (25 ene. 2026).",
+  "hashtags": [
+    "#TiendasAra",
+    "#Biedronka",
+    "#JeronimoMartins",
+    "#Supermercados",
+    "#Negocios"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ara 2025: ventas de 3.228 millones de euros (+17,4 % en moneda local) y 1.653 tiendas al cierre del año",
+      "url": "https://reports.jeronimomartins.com/annual-report/2025/management-report/performance-of-the-business-areas/food-distribution/ara.html"
+    },
+    {
+      "afirmacion": "Biedronka 2025: ventas de 25.343 millones de euros (+7,5 %) y 3.882 tiendas al cierre del año",
+      "url": "https://www.reports.jeronimomartins.com/annual-report/2025/management-report/performance-of-the-business-areas/food-distribution/biedronka.html"
+    },
+    {
+      "afirmacion": "Biedronka 25,3 mil millones de euros y Ara 3,2 mil millones de euros con 1.653 tiendas en 2025; grupo 36 mil millones",
+      "url": "https://www.esmmagazine.com/retail/jeronimo-martins-2025-sales-up-7-6-to-e36bn-304016"
+    },
+    {
+      "afirmacion": "Biedronka Eslovaquia: primera tienda en marzo de 2025 en Miloslavov, cerca de Bratislava; 15 tiendas al cierre de 2025",
+      "url": "https://reports.jeronimomartins.com/annual-report/2025/management-report/performance-of-the-business-areas/food-distribution/biedronka-slovakia.html"
+    },
+    {
+      "afirmacion": "Biedronka llegó a Eslovaquia en 2025 con 15 tiendas y un centro de distribución",
+      "url": "https://www.merca2.es/2026/01/25/jeronimo-martins-expansion-2343322/"
+    }
+  ],
+  "copy": {
+    "gancho": "El dueño de Ara tiene otra cadena casi 8 veces más grande 🛒 Y casi ningún colombiano la conoce.",
+    "cuerpo": "Ara cerró 2025 con 1.653 tiendas en Colombia. La hermana mayor tiene 3.882 en otro país.",
+    "busqueda": "¿Quién es el dueño de Tiendas Ara?",
+    "envio": "a quien cree que Ara es la grande"
+  },
+  "fijado": "¿Sabías que Ara era portuguesa? 1️⃣ Sí 2️⃣ No, pensaba que era colombiana. Escribe tu número 👇"
+}
