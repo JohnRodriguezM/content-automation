@@ -5,8 +5,8 @@
  * había antes bajaban el % que lo termina), no hay que volver a renderizar nada y el archivo de Drive queda limpio. Sirve igual para los de
  * marcas, los de IA, el Día y el archivo de Instagram. Si algo falla, el video sale sin firma: nunca frena una publicación.
  *
- * Qué redes: publicar/firma.json. En TikTok va apagada hasta que John decida: allá, lo que promueve una marca propia tiene que llevar la
- * etiqueta "Contenido promocional" (support.tiktok.com, "Promoting a brand, product, or service"), y con ella puede parecer que pagó la marca del video.
+ * Qué redes: publicar/firma.json (las cuatro desde el 28-dic). En TikTok va sin la etiqueta "Contenido promocional", por decisión de John. La regla de allá
+ * (support.tiktok.com, "Promoting a brand, product, or service") no hace excepción por tamaño: si TikTok marca un video, se apaga ahí.
  *
  * Muy discreta y solo al final (John, 28-dic: "debe salir solamente al final. No debe salir en ninguna otra parte"; "necesito que sea aun mas discreta la
  * marca"): del tamaño de un crédito, de un solo color, a media opacidad y siempre en la misma esquina, la del crédito de la foto. Nada de Vuupy en el texto,

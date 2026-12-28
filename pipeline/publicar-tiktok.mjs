@@ -147,7 +147,7 @@ async function subir(v) {
 
 /** Crea el post en una red. cuando = "AAAA-MM-DDTHH:MM" (Bogotá) | "ahora" | "borrador". */
 async function crear(v, cuando, red) {
-  // Con firma "by Vuupy" (pipeline/firma.mjs) sube una copia aparte: las dos redes comparten el archivo y TikTok va sin ella mientras John no decida
+  // Con firma "by Vuupy" (pipeline/firma.mjs) sube una copia aparte: el archivo de Drive queda limpio
   const base = red === "youtube" && v.yt ? v.yt : v;
   const url = await subir(conFirma(red) ? (base.firmado ||= { video: firmar(base.video, red, log), nombre: base.nombre }) : base);
   if (red === "youtube" && v.yt) log(`  YT usa la versión de YouTube: ${v.yt.nombre}`);

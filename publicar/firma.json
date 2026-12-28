@@ -1,5 +1,10 @@
 {
  "activa": true,
- "nota": "Firma \"by Vuupy\", discreta, solo en los últimos 2 segundos y en ninguna otra parte (John, 28-dic; pipeline/firma.mjs). TikTok queda en false hasta que John decida: allá lo que promueve una marca propia tiene que llevar la etiqueta \"Contenido promocional\".",
- "redes": { "ig": true, "fb": true, "youtube": true, "tiktok": false }
+ "nota": "Firma \"by Vuupy\", muy discreta, solo en los últimos 2 segundos y en ninguna otra parte (John, 28-dic; pipeline/firma.mjs). En TikTok desde el 28-dic a las 5 p. m. y sin la etiqueta \"Contenido promocional\", por decisión de John (\"con esa marca tan pequeña, no va a haber problema de nada\"). Si TikTok marca un video por contenido comercial, poner \"tiktok\": false y avisarle.",
+ "redes": {
+  "ig": true,
+  "fb": true,
+  "youtube": true,
+  "tiktok": true
+ }
 }
