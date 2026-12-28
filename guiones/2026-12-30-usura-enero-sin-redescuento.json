@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-30-usura-enero-sin-redescuento",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Usura de enero: [[nuevo cálculo]]",
+    "dato": "Sin créditos de redescuento",
+    "foto": "1.1",
+    "serie": "Tu crédito 2027 · 3/7"
+  },
+  "tema": "La Superfinanciera excluyó los créditos de redescuento (Bancóldex, Finagro) del cálculo del interés bancario corriente, base de la usura: en diciembre de 2026 fue transición 50/50 (Resolución 1908) y desde enero de 2027 se aplica completo; el efecto en las líneas productivas no se cuantificó",
+  "pregunta_principal": "¿Vas a pedir crédito para tu negocio en enero?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La usura de enero será la primera con un cálculo nuevo.",
+      "imagenes": [
+        {
+          "busqueda": "Alumbrados 2011 - Rio Medellin-04",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cálculo nuevo"
+      ],
+      "titulo": "Usura: [[nuevo cálculo]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La usura es el máximo legal de interés: 1,5 veces el interés bancario corriente.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,5 veces"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1,5 veces",
+          "etiqueta": "el interés bancario corriente",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Desde abril de 2024, el cálculo incluía créditos de redescuento, de Bancóldex o Finagro.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "redescuento"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Superfinanciera los sacó: dice que esas tasas de fomento no son de mercado.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no son de mercado"
+      ],
+      "segun": "según la Superfinanciera"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Diciembre fue la transición: mitad método viejo, mitad nuevo.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "transición"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "50/50",
+            "texto": "diciembre: transición",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "100 %",
+            "texto": "enero: método nuevo",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En enero se aplica completo. El efecto en las líneas productivas no se ha cuantificado.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "completo"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de pedir crédito, revisa el tope que se certifique para enero.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tope"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Revisa el [[tope de enero]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Sube o baja en enero?",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Superintendencia Financiera cambió la forma de calcular el interés bancario corriente, la base de la tasa de usura (que es 1,5 veces ese interés). Desde abril de 2024 el cálculo incluía los créditos de redescuento, prestados con recursos de Bancóldex o Finagro; la Superfinanciera decidió excluirlos porque, según la entidad, esas tasas de fomento no reflejan condiciones de mercado (Bloomberg Línea, Pymenoticias).\n\nPara diciembre de 2026 (Resolución 1908 del 30 de noviembre) la tasa ponderó 50 % el método anterior y 50 % el nuevo. Desde enero de 2027 se aplica completo, así que enero será el primer mes calculado sin redescuento. La entidad dijo que el efecto en consumo es menor y no cuantificó el de las modalidades productivas, las que usan muchas pymes.\n\nFuentes: Bloomberg Línea (3 dic. 2026), Pymenoticias (dic. 2026), IFM Noticias (4 dic. 2026).",
+  "hashtags": [
+    "#TasaDeUsura",
+    "#Superfinanciera",
+    "#Credito",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Resolución 1908 del 30 de noviembre; se excluyen los créditos de redescuento, incluidos desde abril de 2024; diciembre 50 % método anterior y 50 % nuevo; desde enero se aplica íntegramente",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/superfinanciera-cambia-el-calculo-de-la-tasa-de-usura-como-funcionara-y-que-cambia-en-sus-creditos/"
+    },
+    {
+      "afirmacion": "Redescuento: fondos de Bancóldex o Finagro; según la SFC sus tasas no corresponden a tasas de mercado; efecto en consumo menor; no cuantifica el efecto en las modalidades productivas",
+      "url": "https://www.pymenoticias.com/post/usura-diciembre-redescuento-metodologia-credito-pymes"
+    },
+    {
+      "afirmacion": "La tasa de usura equivale a 1,5 veces el interés bancario corriente",
+      "url": "https://www.infobae.com/colombia/2026/12/24/usuarios-de-tarjetas-de-credito-verian-cambios-en-2027-a-la-hora-de-pagar-ante-propuesta-del-gobierno-para-modificar-la-tasa-de-usura/"
+    },
+    {
+      "afirmacion": "Exclusión del redescuento y transición: diciembre de 2026 50/50, desde enero de 2027 cálculo completo",
+      "url": "https://ifmnoticias.com/gobierno/superfinanciera-cambia-la-forma-de-calcular-la-tasa-de-usura-y-la-fija-en-29-27-/"
+    }
+  ]
+}

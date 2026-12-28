@@ -1,0 +1,184 @@
+{
+  "id": "2026-12-30-productivo-urbano-64-67",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Crédito para tu negocio: [[64,67 %]]",
+    "dato": "Tope productivo urbano, dic.",
+    "foto": "1.1",
+    "serie": "Tu crédito 2027 · 4/7"
+  },
+  "tema": "Topes de usura de diciembre de 2026 por modalidad para crédito de negocio: productivo urbano (más de 6 y hasta 25 salarios mínimos, Decreto 455 de 2023) 64,67 %, productivo de mayor monto (más de 25 y hasta 120 mínimos) 43,73 %, frente a 29,27 % en consumo y tarjetas",
+  "pregunta_principal": "¿Sabes en qué modalidad te clasificaron el crédito de tu negocio?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tu crédito de negocio puede cobrar más del doble que tu tarjeta.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más del doble"
+      ],
+      "titulo": "Tope: [[64,67 %]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En diciembre, el máximo para consumo y tarjetas es 29,27 %.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "29,27 %"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pero el crédito productivo urbano tiene otro techo: 64,67 % efectivo anual.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "64,67 %"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Tope de usura, diciembre (E. A.)",
+          "items": [
+            {
+              "texto": "Consumo",
+              "valor": 29.27,
+              "etiqueta": "29,27 %"
+            },
+            {
+              "texto": "Mayor monto",
+              "valor": 43.73,
+              "etiqueta": "43,73 %"
+            },
+            {
+              "texto": "Prod. urbano",
+              "valor": 64.67,
+              "etiqueta": "64,67 %"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "¿Cuál es el tuyo? Productivo urbano es para cualquier actividad en la ciudad, de más de 6 y hasta 25 salarios mínimos.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25 salarios mínimos"
+      ],
+      "segun": "según el Decreto 455",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6 a 25",
+          "etiqueta": "salarios mínimos: productivo urbano",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Si pides más de 25 y hasta 120 mínimos, es productivo de mayor monto. Su tope baja a 43,73 %.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "43,73 %"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El monto define la modalidad, y la modalidad define el techo. Pregunta en cuál te clasifican.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "modalidad"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El monto define [[el techo]]",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Sabes en qué modalidad está tu crédito?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Los topes de interés para crédito de negocio son distintos a los de consumo. Con la Resolución 1908 de 2026 de la Superintendencia Financiera, en diciembre la usura de consumo y ordinario (que incluye tarjetas) es 29,27 % efectivo anual, la del crédito productivo urbano 64,67 % y la del productivo de mayor monto 43,73 % (Bloomberg Línea, Pymenoticias).\n\nLa modalidad depende del monto. Según el Decreto 455 de 2023, el productivo urbano es para cualquier actividad económica en zonas urbanas, de más de 6 y hasta 25 salarios mínimos al momento de la aprobación; el de mayor monto, de más de 25 y hasta 120 salarios mínimos, sin distinción de zona. Antes de firmar, pregunta en qué modalidad te clasifican y compara la tasa efectiva anual con el tope del mes.\n\nFuentes: Bloomberg Línea (3 dic. 2026), Pymenoticias (dic. 2026), Decreto 455 de 2023 (Función Pública).",
+  "hashtags": [
+    "#TasaDeUsura",
+    "#CreditoProductivo",
+    "#Pymes",
+    "#Superfinanciera",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Usura diciembre 2026: consumo y ordinario 29,27 %; productivo urbano 64,67 %; productivo de mayor monto 43,73 % (Resolución 1908)",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/superfinanciera-cambia-el-calculo-de-la-tasa-de-usura-como-funcionara-y-que-cambia-en-sus-creditos/"
+    },
+    {
+      "afirmacion": "Mismos topes por modalidad de diciembre de 2026 (IBC / usura)",
+      "url": "https://www.pymenoticias.com/post/usura-diciembre-redescuento-metodologia-credito-pymes"
+    },
+    {
+      "afirmacion": "Decreto 455 de 2023: productivo urbano, cualquier actividad económica en zonas urbanas, más de 6 y hasta 25 SMLMV; productivo de mayor monto, más de 25 y hasta 120 SMLMV",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=205884"
+    }
+  ]
+}

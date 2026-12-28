@@ -1,0 +1,197 @@
+{
+  "id": "2026-12-30-popular-productivo-91-91",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Préstamo chico: tope de [[91,91 %]]",
+    "dato": "Hasta 6 salarios mínimos",
+    "foto": "1.1",
+    "serie": "Tu crédito 2027 · 5/7"
+  },
+  "tema": "Crédito popular productivo (hasta 6 salarios mínimos, Decreto 455 de 2023): en diciembre de 2026 su tope de usura es 91,91 % en zona urbana (interés bancario corriente de 61,27 %) y 76,17 % en zona rural; con el mínimo de 2027, seis salarios suman unos $11,5 millones",
+  "pregunta_principal": "¿Has pedido un préstamo pequeño para tu negocio?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El préstamo más pequeño para tu negocio tiene el tope más alto.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tope más alto"
+      ],
+      "titulo": "Tope: [[91,91 %]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el crédito popular productivo: hasta 6 salarios mínimos, para cualquier actividad económica.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6 salarios mínimos"
+      ],
+      "segun": "según el Decreto 455"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En diciembre, su tasa máxima en zona urbana es 91,91 % efectivo anual.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "91,91 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "91,91 %",
+          "etiqueta": "tope popular productivo urbano",
+          "icono": "grafica_baja",
+          "progreso": 0.9191
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En zona rural, el tope es 76,17 %.",
+      "imagenes": [
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "76,17 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "76,17 %",
+            "texto": "popular productivo rural",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "91,91 %",
+            "texto": "popular productivo urbano",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] El tope sale de multiplicar por 1,5 el interés bancario corriente de esa modalidad: 61,27 %.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "61,27 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Con el mínimo de 2027, seis salarios suman unos 11,5 millones de pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "11,5 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$11,5 M",
+          "etiqueta": "6 salarios mínimos de 2027",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de firmar, pide la tasa efectiva anual por escrito. Y compárala con el tope del mes.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Has pedido un préstamo así para tu negocio?",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El crédito popular productivo es la modalidad para préstamos de hasta 6 salarios mínimos al momento de la aprobación, destinados a cualquier actividad económica, según el Decreto 455 de 2023. Con el salario mínimo de 2027 ($1.927.746, según El Tiempo), seis salarios suman unos $11,5 millones.\n\nEs la modalidad con el tope más alto. Con la Resolución 1908 de 2026, en diciembre el interés bancario corriente del popular productivo urbano es 61,27 % y su usura (1,5 veces) 91,91 % efectivo anual; en zona rural, 50,78 % y 76,17 % (Bloomberg Línea, Pymenoticias). Antes de firmar, pide la tasa efectiva anual por escrito y compárala con el tope vigente del mes.\n\nFuentes: Decreto 455 de 2023 (Función Pública), Bloomberg Línea (3 dic. 2026), Pymenoticias (dic. 2026), El Tiempo (15 dic. 2026).",
+  "hashtags": [
+    "#TasaDeUsura",
+    "#Microcredito",
+    "#Emprendimiento",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Decreto 455 de 2023: popular productivo rural y urbano, cualquier actividad económica, monto no superior a 6 SMLMV al momento de la aprobación",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=205884"
+    },
+    {
+      "afirmacion": "Diciembre 2026: popular productivo urbano IBC 61,27 %, usura 91,91 %; popular productivo rural IBC 50,78 %, usura 76,17 %; usura = 1,5 veces el IBC",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/superfinanciera-cambia-el-calculo-de-la-tasa-de-usura-como-funcionara-y-que-cambia-en-sus-creditos/"
+    },
+    {
+      "afirmacion": "Mismas tasas de diciembre por modalidad (Resolución 1908 de 2026)",
+      "url": "https://www.pymenoticias.com/post/usura-diciembre-redescuento-metodologia-credito-pymes"
+    },
+    {
+      "afirmacion": "Salario mínimo de 2027: $1.927.746 (6 × = $11.566.476)",
+      "url": "https://www.eltiempo.com/economia/salario-minimo-2027-queda-en-1927746-por-ciento-ministerio-del-trabajo-anuncia-la-cifra-definitiva-despues-de-tres-anos-sin-consenso-en-la-negociacion-3609537"
+    }
+  ]
+}

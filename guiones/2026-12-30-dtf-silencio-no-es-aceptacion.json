@@ -1,0 +1,215 @@
+{
+  "id": "2026-12-30-dtf-silencio-no-es-aceptacion",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tu silencio [[no es un sí]]",
+    "dato": "Carta Circular 065 de 2026",
+    "foto": "1.1",
+    "serie": "Tu crédito 2027 · 2/7"
+  },
+  "tema": "Cambio de la DTF al IBR en los créditos: la Superfinanciera (Carta Circular 065 de octubre de 2026) recuerda que las entidades no pueden modificar unilateralmente lo que requiere acuerdo y que el silencio del cliente no es aceptación; si no hay respuesta al 1 de enero, el banco puede aplicar el IBR a tres meses de forma provisional",
+  "pregunta_principal": "¿Tu banco ya te habló del cambio de la DTF?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Tu banco no puede cambiarte la DTF sin tu sí.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin tu sí"
+      ],
+      "titulo": "Silencio [[no es un sí]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Los créditos atados a la DTF necesitan otro índice desde enero.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otro índice"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La Superfinanciera lo dejó claro en la Carta Circular 065 de octubre.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "065"
+      ],
+      "segun": "según la Superfinanciera",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "065",
+          "etiqueta": "Carta Circular de 2026",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Si hace falta un nuevo acuerdo, tu silencio no cuenta como aceptación.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no cuenta"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El silencio [[no acepta]]",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero si no respondes antes del 1 de enero, el banco puede aplicar el IBR a tres meses, de forma provisional.",
+      "imagenes": [
+        {
+          "busqueda": "Av 7 Edificio Banco de la República Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "provisional"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Silencio",
+            "texto": "sin respuesta al 1 de enero",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "IBR",
+            "texto": "provisional, a tres meses",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El cambio no tiene costo ni toca tu saldo ni tus garantías.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no tiene costo"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Pide por escrito tu nueva tasa y tu cuota. Pregunta si hay tasa fija.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Nueva tasa por escrito"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Cuota con el IBR"
+            },
+            {
+              "icono": "pregunta",
+              "texto": "¿Puedo pasar a tasa fija?"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya te llamó tu banco?",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Como la DTF deja de publicarse el 31 de diciembre de 2026, los créditos, leasing y otros productos atados a ella necesitan otro índice. La Superintendencia Financiera recordó en la Carta Circular 065 del 7 de octubre de 2026 que el parágrafo del artículo 314 de la Ley 2294 de 2023 no permite a las entidades modificar unilateralmente lo que requiere acuerdo, y que el silencio del consumidor no equivale a aceptación (Centro de Estudios Regulatorios, IFM Noticias).\n\nSegún La República, si el cliente no responde antes del 1 de enero de 2027, la entidad puede aplicar el IBR a tres meses de forma provisional mientras se formaliza el acuerdo; el cambio no tiene costo ni modifica el saldo ni las garantías. Pymenoticias recomienda pedir por escrito cómo quedará la tasa y la cuota, y preguntar si se puede pasar a tasa fija. Atiende solo los canales oficiales de tu banco.\n\nFuentes: Superfinanciera, Carta Circular 065 (7 oct. 2026) vía CER; IFM Noticias (23 nov. 2026); La República (24 dic. 2026); Pymenoticias (10 oct. 2026).",
+  "hashtags": [
+    "#DTF",
+    "#IBR",
+    "#Superfinanciera",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Carta Circular 065 del 7 de octubre de 2026: el parágrafo del art. 314 de la Ley 2294 no permite modificar unilateralmente condiciones que requieran acuerdo; el silencio del consumidor no equivale a aceptación",
+      "url": "https://www.cerlatam.com/normatividad/superfinanciera-carta-circular-065-de-2026-07-oct-26/"
+    },
+    {
+      "afirmacion": "Superfinanciera fijó las pautas en la Carta Circular 0065 de 2026; el silencio del usuario no puede interpretarse como aceptación",
+      "url": "https://ifmnoticias.com/gobierno/fin-de-la-dtf-superfinanciera-recuerda-que-los-bancos-no-pueden-cambiar-la-tasa-/"
+    },
+    {
+      "afirmacion": "Si no hay respuesta al 1 de enero de 2027 el banco puede aplicar el IBR a tres meses de forma provisional; el cambio no tiene costo y no modifica saldo ni garantías",
+      "url": "https://www.larepublica.co/finanzas/la-dtf-se-acaba-el-31-de-diciembre-asi-funciona-su-reemplazo-y-el-impacto-en-creditos-4553773"
+    },
+    {
+      "afirmacion": "Recomendación: pedir por escrito cómo se calculará la tasa y la cuota con el IBR; preguntar si es posible pasar a tasa fija",
+      "url": "https://www.pymenoticias.com/post/fin-dtf-transicion-ibr-creditos-pymes"
+    }
+  ]
+}

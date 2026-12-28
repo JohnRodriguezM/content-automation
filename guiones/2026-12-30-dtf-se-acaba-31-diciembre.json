@@ -1,0 +1,200 @@
+{
+  "id": "2026-12-30-dtf-se-acaba-31-diciembre",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "La DTF se acaba [[el 31]]",
+    "dato": "Desde el 1 de enero: IBR",
+    "foto": "1.1",
+    "serie": "Tu crédito 2027 · 1/7"
+  },
+  "tema": "La DTF deja de calcularse y publicarse el 31 de diciembre de 2026 (art. 314 de la Ley 2294 de 2023): desde el 1 de enero de 2027 las referencias a la DTF se entienden hechas al IBR a tres meses; solo cambia en créditos de tasa variable que vencen después de 2026",
+  "pregunta_principal": "¿Tu crédito está atado a la DTF?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Si tu crédito va atado a la DTF, el 31 cambia.",
+      "imagenes": [
+        {
+          "busqueda": "Bog Parque Independencia Navidad",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "el 31"
+      ],
+      "titulo": "DTF: fin [[el 31]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Muchos créditos de tasa variable se calculan con la DTF.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tasa variable"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Por ley, el Banco de la República la publica solo hasta el 31 de diciembre.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República en Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "31 de diciembre"
+      ],
+      "segun": "según la Ley 2294",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "31 dic.",
+          "etiqueta": "última DTF publicada",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Desde el 1 de enero, su reemplazo es el IBR a tres meses.",
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Edificio Banco de la República",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "IBR"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "DTF",
+            "texto": "hasta el 31 de dic. de 2026",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "IBR",
+            "texto": "desde el 1 de ene. de 2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Un análisis de Precia midió una diferencia promedio de 0,06 % entre las dos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "0,06 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "0,06 %",
+          "etiqueta": "diferencia promedio DTF vs. IBR",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Los créditos de tasa fija no cambian. Solo los variables que vencen después de 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tasa fija"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Saca hoy tu pagaré o tu extracto. Busca la palabra DTF.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "DTF"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Busca [[DTF]] en tu pagaré",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu crédito es de tasa fija o variable?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La DTF, la tasa de referencia de muchos créditos y CDT de tasa variable, se calcula y publica solo hasta el 31 de diciembre de 2026. Lo ordena el artículo 314 de la Ley 2294 de 2023 (Plan Nacional de Desarrollo): desde el 1 de enero de 2027, las referencias a la DTF en leyes y actos administrativos se entienden hechas al IBR a tres meses, en términos efectivos anuales, y las partes de un contrato pueden pactar otro índice.\n\nSegún La República, el cambio solo toca los productos de tasa variable atados a la DTF que vencen después de 2026; los de tasa fija no cambian. Un análisis de Precia citado por IFM Noticias estima una diferencia promedio de 0,06 % entre las dos tasas. Revisa tu pagaré o tu extracto y, si tienes dudas, pregúntale a tu entidad por sus canales oficiales.\n\nFuentes: Ley 2294 de 2023, art. 314; La República (24 dic. 2026); IFM Noticias (25 dic. 2026).",
+  "hashtags": [
+    "#DTF",
+    "#IBR",
+    "#Credito",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 314 Ley 2294 de 2023: el Banco de la República calcula y publica la DTF hasta el 31 de diciembre de 2026; desde el 1 de enero de 2027 las referencias a la DTF se entienden hechas al IBR a tres meses efectivo anual; las partes pueden pactar otro índice",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_2294_2023.htm"
+    },
+    {
+      "afirmacion": "Fin de la DTF el 31 de diciembre; reemplazo IBR a tres meses; aplica solo a productos de tasa variable atados a la DTF que vencen después del 31 de diciembre de 2026; tasa fija sin cambios",
+      "url": "https://www.larepublica.co/finanzas/la-dtf-se-acaba-el-31-de-diciembre-asi-funciona-su-reemplazo-y-el-impacto-en-creditos-4553773"
+    },
+    {
+      "afirmacion": "DTF basada en CDT a 90 días; análisis de Precia (2012 a marzo de 2026): diferencia promedio de 0,06 % entre DTF e IBR",
+      "url": "https://ifmnoticias.com/economicas/la-dtf-desaparece-el-31-de-diciembre-el-ibr-toma-el-relevo-y-cambia-la-referenci/"
+    }
+  ]
+}

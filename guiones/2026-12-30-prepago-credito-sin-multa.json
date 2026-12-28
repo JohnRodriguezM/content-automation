@@ -1,0 +1,188 @@
+{
+  "id": "2026-12-30-prepago-credito-sin-multa",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Pagar antes: [[sin multa]]",
+    "dato": "Ley 1555 de 2012",
+    "foto": "1.1",
+    "serie": "Tu crédito 2027 · 6/7"
+  },
+  "tema": "Pago anticipado de créditos sin penalidad (Ley 1555 de 2012, literal g del art. 5 de la Ley 1328 de 2009): aplica a créditos en moneda nacional con saldo de hasta 880 salarios mínimos; el deudor decide si el abono reduce plazo o cuota; la Superfinanciera señala que los créditos anteriores a julio de 2012 también se pueden prepagar sin penalidad (Sentencia C-313 de 2013)",
+  "pregunta_principal": "¿Sabías que puedes abonar a tu crédito sin pagar multa?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Te sobró plata? Abonar antes a tu crédito no tiene multa.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no tiene multa"
+      ],
+      "titulo": "Prepago: [[sin multa]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo dice la Ley 1555 de 2012, para créditos en pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Ley 1555"
+      ],
+      "segun": "según la Ley 1555"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El banco no te puede cobrar penalidad ni compensación por los intereses que deja de recibir.",
+      "imagenes": [
+        {
+          "busqueda": "Banco de la República en Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "penalidad"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y tú decides si el abono baja el plazo o baja la cuota.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tú decides"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Menos plazo"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Cuota más baja"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Hay un límite: no aplica a saldos de más de 880 salarios mínimos.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "880"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "880",
+          "etiqueta": "salarios mínimos de saldo: el límite",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y para créditos anteriores a julio de 2012, la Superfinanciera dice que tampoco hay penalidad.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "julio de 2012"
+      ],
+      "segun": "según la Superfinanciera"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si tu caja lo permite, abonar a capital baja los intereses que pagas después.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "abonar a capital"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Abona a [[capital]]",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú bajarías el plazo o la cuota?",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 1555 de 2012 agregó a la Ley 1328 de 2009 el derecho a hacer pagos anticipados en toda operación de crédito en moneda nacional, sin ningún tipo de penalización ni compensación por lucro cesante, con los intereses liquidados al día del pago. El deudor decide si el abono a capital reduce el plazo o el valor de la cuota (Función Pública).\n\nHay límites: el derecho no aplica cuando el saldo supera 880 salarios mínimos; ahí rigen las cláusulas pactadas. Según la Superintendencia Financiera, los créditos desembolsados antes del 9 de julio de 2012 también se pueden prepagar sin penalidad por la Sentencia C-313 de 2013, y se puede pedir la devolución de penalidades ya cobradas. Los créditos hipotecarios tienen su propia regla. Si dudas sobre tu caso, revísalo con tu contador.\n\nFuentes: Ley 1555 de 2012 (Función Pública); Superintendencia Financiera, El pago anticipado de un crédito comercial o de consumo.",
+  "hashtags": [
+    "#Credito",
+    "#PagoAnticipado",
+    "#FinanzasPymes",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 1555 de 2012: pagos anticipados en toda operación de crédito en moneda nacional sin penalización ni compensación por lucro cesante; el deudor decide si el abono reduce plazo o cuota; no aplica a saldos de más de 880 SMMLV; hipotecarios excluidos de este artículo",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=48301"
+    },
+    {
+      "afirmacion": "Superfinanciera: créditos desde el 9 de julio de 2012 sin penalidad hasta 880 SMMLV; los anteriores también, por la Sentencia C-313 de 2013; se puede pedir devolución de penalidades cobradas",
+      "url": "https://www.superfinanciera.gov.co/publicaciones/11284/consumidor-financieroinformacion-generalinformacion-al-consumidor-financierolo-que-usted-debe-sabercreditosel-pago-anticipado-de-un-credito-comercial-o-de-consumo-11284/"
+    }
+  ]
+}
