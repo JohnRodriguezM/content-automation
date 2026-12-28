@@ -1,0 +1,550 @@
+{
+  "id": "2026-12-29-la-ia-te-recomienda-pagado",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "cine"
+  },
+  "portada": {
+    "texto": "¿Se puede [[pagar]] para que\nla IA te recomiende?",
+    "serie": "IA explicada"
+  },
+  "tema": "Cómo escoge ChatGPT lo que te recomienda: según OpenAI (ayuda publicada el 23-dic), relevancia, actualidad e intención, y con la memoria cambia lo que busca (vegetariano → recetas vegetarianas); y ya se vende salir ahí: People Inc. (Imprint) cobra a marcas por artículos patrocinados en las revistas que la IA más cita (según ellos, 3 citados en 7 días y los 3 nombraban la marca); Time puso anuncios que solo leían los agentes de IA y Perplexity los bloqueó por engañosos",
+  "pregunta_principal": "¿Tú le preguntas a la IA antes de comprar?",
+  "respuesta": [
+    "artículos patrocinados"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Le preguntas a la IA qué crema comprar… y una marca pudo pagar para salir ahí. ¿Cómo?",
+      "imagenes": [],
+      "destacar": [
+        "crema",
+        "pagar"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monitor-verde",
+            "desde": 0.8,
+            "zoom": 1.2,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "TU PREGUNTA",
+              "lineas": [
+                "¿Qué crema para el sol",
+                "me recomiendas?"
+              ],
+              "al": [
+                "preguntas",
+                "crema"
+              ]
+            },
+            "sello": {
+              "texto": "¿PAGADO?",
+              "al": "pagar",
+              "tras": 0.34
+            },
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.24,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@preguntas"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@pagar+0.4"
+              }
+            ]
+          },
+          {
+            "id": "retrato-duda",
+            "al": "Cómo",
+            "desde": 0.5,
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.35,
+                "en": 0.2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Para recomendarte algo, ChatGPT puede buscar en internet y responder con lo que lee.",
+      "imagenes": [],
+      "destacar": [
+        "buscar",
+        "lee"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "cables",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "datacenter",
+            "al": "responder",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según OpenAI, escoge lo que habla de tu pregunta, lo reciente y lo que sirve para lo que quieres.",
+      "imagenes": [],
+      "destacar": [
+        "OpenAI",
+        "reciente"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "desde": 1.8,
+            "zoom": 1.24,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "CÓMO ESCOGE, SEGÚN OPENAI",
+              "lineas": [
+                "1. Que hable de tu pregunta",
+                "2. Que sea reciente",
+                "3. Que sirva para lo que quieres"
+              ],
+              "al": [
+                "habla",
+                "reciente",
+                "sirve"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@habla"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@reciente"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@sirve"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "quieres",
+            "zoom": 1.3,
+            "foco": [
+              0.5,
+              0.55
+            ]
+          }
+        ],
+        "fuente": "OpenAI, ayuda de ChatGPT, diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y con memoria, cambia lo que busca: si sabe que no comes carne y preguntas qué cocinar, busca recetas vegetarianas.",
+      "imagenes": [],
+      "destacar": [
+        "memoria",
+        "vegetarianas"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "neuronal-aprende",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "celular-chat",
+            "al": "sabe",
+            "desde": 0.7,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Qué cocino hoy?",
+              "respuesta": "Busqué: recetas vegetarianas",
+              "responde": "vegetarianas"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@vegetarianas"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo de OpenAI"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero si la IA cree lo que lee… ¿quién escribe lo que lee?",
+      "imagenes": [],
+      "destacar": [
+        "escribe"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "neuronal-dentro",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@escribe+0.1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Una gran editorial de Estados Unidos ya lo vende: la marca paga y ellos publican artículos patrocinados en revistas que la IA cita.",
+      "imagenes": [],
+      "destacar": [
+        "paga",
+        "patrocinados"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "imprint-contrato",
+            "entra": "empuje",
+            "haz": {
+              "toma": "contrato",
+              "p": {
+                "titulo": "ACUERDO DE PUBLICIDAD",
+                "sello": "PATROCINADO",
+                "tc": "@patrocinados+0.2",
+                "lineas": [
+                  "Editorial: People Inc.",
+                  "Servicio: Imprint",
+                  "Meta: salir en la IA"
+                ]
+              }
+            },
+            "si_falta": "contrato-vendido",
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              },
+              {
+                "n": "impacto",
+                "v": 0.45,
+                "en": "@patrocinados+0.3"
+              }
+            ]
+          },
+          {
+            "id": "agentes",
+            "al": "revistas",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-oficina",
+                "v": 0.35,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Digiday y EMARKETER, diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y miden si sirve: según ellos, tres artículos así salieron citados en siete días. Y los tres nombraban la marca.",
+      "imagenes": [],
+      "destacar": [
+        "siete",
+        "marca"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "desde": 1.8,
+            "zoom": 1.24,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "EN 7 DÍAS, SEGÚN PEOPLE INC.",
+              "lineas": [
+                "Artículo 1: citado",
+                "Artículo 2: citado",
+                "Artículo 3: citado"
+              ],
+              "al": [
+                "tres",
+                "citados",
+                "siete"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@tres"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@citados"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@siete"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "nombraban",
+            "zoom": 1.3,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.4,
+                "en": "@marca"
+              }
+            ]
+          }
+        ],
+        "fuente": "People Inc., en Digiday, 15 de diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y una revista fue más lejos: puso anuncios que solo leía la IA. Perplexity los bloqueó y los llamó engañosos.",
+      "imagenes": [],
+      "destacar": [
+        "solo",
+        "engañosos"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "agentes-fila",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "datacenter-alerta",
+            "al": "Perplexity",
+            "entra": "empuje",
+            "sello": {
+              "texto": "BLOQUEADO",
+              "al": "bloqueó",
+              "tras": 0.3
+            },
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.4,
+                "en": "@bloqueó+0.3"
+              }
+            ]
+          }
+        ],
+        "fuente": "Digiday, agosto de 2026 · la revista era Time"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Con un detalle: en la revista sí van marcados como patrocinados.",
+      "imagenes": [],
+      "destacar": [
+        "detalle",
+        "marcados"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "robot-retrato",
+            "desde": 2.7,
+            "vel": 0.8,
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.2
+              }
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "detalle",
+            "zoom": 1.4,
+            "foco": [
+              0.5,
+              0.02
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.4,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú le preguntas a la IA antes de comprar?",
+      "imagenes": [],
+      "destacar": [
+        "comprar"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monitor-verde",
+            "desde": 0.8,
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.25,
+                "en": 0.2
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caption": "¿Cómo escoge ChatGPT lo que te recomienda? En una página de ayuda publicada esta semana, OpenAI dice que en sus búsquedas pesan tres cosas: qué tanto habla la página de lo que preguntaste, qué tan reciente es y si sirve para lo que quieres hacer. Con la memoria prendida, también puede cambiar lo que busca: su ejemplo es alguien vegetariano que pregunta qué cocinar. La página no dice nada sobre si pagar cambia el orden.\n\nMientras tanto, salir en esas respuestas ya es un negocio. People Inc., una de las editoriales más grandes de EE. UU., vende Imprint: la marca paga, ellos publican artículos patrocinados en las revistas que las IA ya citan y miden si aparecen. Según la editorial, en un caso tres artículos salieron citados en siete días y todos nombraban la marca; son cifras de ellos, no de un tercero. Dicen que los artículos van marcados como patrocinados y que los ve igual la gente.\n\nEn agosto, la revista Time puso anuncios en versiones de sus páginas hechas para agentes de IA, no para personas, y Perplexity los bloqueó y los llamó engañosos. La pregunta de la crema es un ejemplo ilustrativo.\n\nLas imágenes son una recreación en 3D.\n\nFuentes: OpenAI (ayuda de ChatGPT, «Search recommendation, ranking and personalization»), Digiday (15 dic. y 11 ago. 2026), EMARKETER (17 dic. 2026).",
+  "hashtags": [
+    "#InteligenciaArtificial",
+    "#IA",
+    "#ChatGPT",
+    "#Marketing",
+    "#Tecnologia"
+  ],
+  "copy": {
+    "gancho": "Le preguntas a la IA qué crema comprar, y una marca pudo pagar para salir ahí.",
+    "cuerpo": "OpenAI explicó esta semana cómo escoge ChatGPT lo que te muestra. Pero la IA cree lo que lee, y ya hay editoriales que cobran por escribir justo lo que ella va a leer.",
+    "envio": "a quien le pregunta todo a ChatGPT antes de comprar",
+    "pregunta": "¿Tú le preguntas a la IA antes de comprar?",
+    "busqueda": "¿Cómo escoge ChatGPT lo que recomienda?"
+  },
+  "fijado": "¿Qué fue lo último que compraste porque te lo recomendó una IA? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "OpenAI",
+      "titulo": "ChatGPT search recommendation, ranking and personalization",
+      "fecha": "2026-12-23",
+      "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+      "afirmacion": "La búsqueda de ChatGPT ordena por relevancia, actualidad e intención; con la memoria prendida puede usar lo que recuerda para decidir qué buscar (vegetariano → recetas vegetarianas); no dice si el pago influye"
+    },
+    {
+      "medio": "Digiday",
+      "titulo": "People Inc. is turning its publisher authority into an AI visibility business",
+      "fecha": "2026-12-15",
+      "url": "https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/",
+      "afirmacion": "Imprint de People Inc. ayuda a marcas a salir en respuestas de IA con contenido patrocinado marcado; en el ejemplo de Byrdie, tres historias patrocinadas fueron citadas en siete días y cada una nombraba la marca (cifras de People Inc.)"
+    },
+    {
+      "medio": "EMARKETER",
+      "titulo": "Publishers tailor sponsored content to sway AI chatbots",
+      "fecha": "2026-12-17",
+      "url": "https://www.emarketer.com/content/publishers-repackage-sponsored-content-sway-ai-chatbots",
+      "afirmacion": "Las marcas pagan a People y su equipo escribe artículos patrocinados marcados en el título que los modelos de IA consideran confiable en el tema"
+    },
+    {
+      "medio": "Digiday",
+      "titulo": "Perplexity blocks Time’s ads served to AI agents, calling them ‘deceptive’",
+      "fecha": "2026-08-11",
+      "url": "https://digiday.com/media/perplexity-blocks-times-ads-served-to-ai-agents-calling-them-deceptive/",
+      "afirmacion": "Time puso anuncios en las versiones markdown de sus páginas dirigidas a agentes de IA y no a lectores; Perplexity los bloqueó y habló de «publicidad engañosa»"
+    }
+  ]
+}

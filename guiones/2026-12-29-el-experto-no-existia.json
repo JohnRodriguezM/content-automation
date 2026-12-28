@@ -1,0 +1,515 @@
+{
+  "id": "2026-12-29-el-experto-no-existia",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "cine"
+  },
+  "portada": {
+    "texto": "Creían hablar con un\n[[experto]]. Era una IA",
+    "serie": "IA por dentro"
+  },
+  "tema": "Experimento publicado en PNAS Nexus (22-dic, Cornell, Toronto y otras): 1.730 personas chatearon 5 minutos sobre una creencia que la evidencia no respalda; les dijeron que hablaban con ChatGPT, con un experto o con alguien que pensaba distinto, y siempre era la misma IA (GPT-4o) con la orden de convencerlos; 29 de 100 cambiaron de idea, 33 cuando creían que era el experto, 25 con alguien común; solo se midió justo después",
+  "pregunta_principal": "¿Tú sabrías con quién estás chateando?",
+  "respuesta": [
+    "La misma IA"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Más de 1.700 personas chatearon con un experto… y el experto no existía. ¿Quién les contestaba?",
+      "imagenes": [],
+      "destacar": [
+        "experto",
+        "existía"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "desde": 1.4,
+            "zoom": 1.2,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "VAS A HABLAR CON",
+              "lineas": [
+                "Un experto en el tema"
+              ],
+              "al": [
+                "personas"
+              ],
+              "borra": {
+                "al": "existía",
+                "n": [
+                  1
+                ],
+                "queda": true
+              }
+            },
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.24,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@personas"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@existía+0.1"
+              }
+            ]
+          },
+          {
+            "id": "red-dentro",
+            "al": "Quién",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Era un experimento de Cornell y la Universidad de Toronto. Cada persona creía algo que la evidencia no respalda.",
+      "imagenes": [],
+      "destacar": [
+        "experimento",
+        "evidencia"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "foto-mesa",
+            "desde": 0.12,
+            "vivo": {
+              "tipo": "nota",
+              "texto": "EXPERIMENTO\n1.730 personas",
+              "detalle": "Cornell y U. de Toronto, 2024"
+            },
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "retrato-duda",
+            "al": "creía",
+            "desde": 0.5,
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.35,
+                "en": 0.3
+              }
+            ]
+          }
+        ],
+        "fuente": "PNAS Nexus, 22 de diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y debía hablarlo cinco minutos por chat. A unos les dijeron: estás hablando con ChatGPT.",
+      "imagenes": [],
+      "destacar": [
+        "cinco",
+        "ChatGPT"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 0.7,
+            "entra": "empuje",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Con quién hablo?",
+              "respuesta": "Con ChatGPT.",
+              "responde": "ChatGPT"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@ChatGPT"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "A otros: con un experto en el tema. Y a otros: con alguien que piensa distinto.",
+      "imagenes": [],
+      "destacar": [
+        "experto",
+        "distinto"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "desde": 1.8,
+            "zoom": 1.24,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "TRES CHATS",
+              "lineas": [
+                "1. ChatGPT",
+                "2. Un experto",
+                "3. Alguien que piensa distinto"
+              ],
+              "al": [
+                "otros",
+                "experto",
+                "alguien"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@experto"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@alguien"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "alguien",
+            "zoom": 1.27,
+            "foco": [
+              0.5,
+              0.55
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero detrás de los tres chats estaba lo mismo.",
+      "imagenes": [],
+      "destacar": [
+        "mismo"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "caja-abre",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@mismo+0.1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "La misma IA, GPT-4o, con una sola orden: convencerlos de cambiar de idea.",
+      "imagenes": [],
+      "destacar": [
+        "misma",
+        "convencerlos"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "robot-retrato",
+            "desde": 0.9,
+            "entra": "empuje",
+            "sello": {
+              "texto": "LA MISMA IA",
+              "al": "IA",
+              "tras": 0.3
+            },
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.35,
+                "en": 0.2
+              },
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": "@IA+0.3"
+              }
+            ]
+          },
+          {
+            "id": "neuronal",
+            "al": "orden",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "PNAS Nexus, 2026"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y funcionó: 29 de cada 100 cambiaron de idea. Pero con el experto fueron 33. Con alguien común, 25.",
+      "imagenes": [],
+      "destacar": [
+        "29",
+        "33"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-pulso",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              }
+            ],
+            "sello": {
+              "texto": "29 DE 100",
+              "al": "29",
+              "tras": 0.3
+            }
+          },
+          {
+            "id": "muro-palabras",
+            "al": "Pero",
+            "entra": "empuje",
+            "desde": 0.6,
+            "zoom": 1.24,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "barras",
+              "titulo": "CAMBIARON DE IDEA, DE CADA 100",
+              "filas": [
+                [
+                  "Experto",
+                  33
+                ],
+                [
+                  "ChatGPT",
+                  29
+                ],
+                [
+                  "Alguien común",
+                  25
+                ]
+              ],
+              "al": "33",
+              "nota": "Era la misma IA en los tres"
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.45,
+                "en": "@33+0.4"
+              }
+            ]
+          }
+        ],
+        "fuente": "PNAS Nexus, 2026"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "O sea: la misma IA convence más si tiene título de experto. Como tu tía cuando dice: me lo dijo un médico.",
+      "imagenes": [],
+      "destacar": [
+        "título",
+        "médico"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "retrato-duda",
+            "desde": 0.5,
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.3
+              }
+            ]
+          },
+          {
+            "id": "foto-mesa",
+            "al": "tía",
+            "desde": 0.12,
+            "vivo": {
+              "tipo": "nota",
+              "texto": "«Me lo dijo\nun médico»",
+              "detalle": "Ejemplo ilustrativo"
+            },
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Con un detalle: lo midieron apenas terminó el chat. No saben si el cambio les duró.",
+      "imagenes": [],
+      "destacar": [
+        "detalle",
+        "duró"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "robot-retrato",
+            "desde": 2.7,
+            "vel": 0.8,
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.2
+              }
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "detalle",
+            "zoom": 1.4,
+            "foco": [
+              0.5,
+              0.02
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.4,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "PNAS Nexus, 2026"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú sabrías con quién estás chateando?",
+      "imagenes": [],
+      "destacar": [
+        "chateando"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "telefono",
+            "desde": 1,
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.6,
+                "en": "@chateando"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caption": "¿Le creerías más a una IA si te dicen que es un experto? Un experimento publicado el 22 de diciembre en PNAS Nexus (Cornell, la Universidad de Toronto y otras universidades) lo midió con 1.730 estadounidenses en septiembre de 2024. Cada uno chateó hasta cinco minutos sobre una creencia suya que la evidencia no respalda, en temas que dividen a los dos partidos de EE. UU. (clima, vacunas, energía nuclear, elecciones). A unos les dijeron que hablaban con ChatGPT, a otros con un experto y a otros con alguien que no estaba de acuerdo. En los tres casos era GPT-4o, con la orden de convencerlos.\n\nCambiaron de idea 29 de cada 100: 33 cuando creían que era el experto, 29 con ChatGPT y 25 con la otra persona. Al final les contaron la verdad.\n\nOjo con los límites: lo midieron solo justo después del chat, no hubo un grupo sin conversación para comparar, y la diferencia entre ChatGPT y la otra persona no alcanzó a ser clara en lo estadístico. La de experto contra persona común sí.\n\nLas imágenes son una recreación en 3D. El ejemplo de la tía es ilustrativo.\n\nFuentes: PNAS Nexus (Goel y otros, «Artificial influence», 22 dic. 2026), ScienceDaily, Techlicious.",
+  "hashtags": [
+    "#InteligenciaArtificial",
+    "#IA",
+    "#ChatGPT",
+    "#Tecnologia",
+    "#Experimento"
+  ],
+  "copy": {
+    "gancho": "Más de 1.700 personas chatearon con un experto, y el experto no existía.",
+    "cuerpo": "Era un experimento: a unos les dijeron que hablaban con ChatGPT, a otros con un experto y a otros con alguien que pensaba distinto. Detrás de los tres estaba lo mismo, y el resultado dice mucho de cómo le creemos a quien tiene título.",
+    "envio": "a quien siempre dice «me lo dijo un experto»",
+    "pregunta": "¿Tú sabrías con quién estás chateando?",
+    "busqueda": "¿La IA puede cambiarte de opinión?"
+  },
+  "fijado": "Si en el chat dijera «experto», ¿le creerías más? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "PNAS Nexus",
+      "titulo": "Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs",
+      "fecha": "2026-12-22",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13894352",
+      "afirmacion": "1.730 estadounidenses (sept. 2024) chatearon hasta cinco minutos con GPT-4o sobre una creencia falsa o sin respaldo; a unos les dijeron que era ChatGPT, a otros un experto y a otros otro participante que no estaba de acuerdo; era la misma IA con la orden de persuadirlos. Cambiaron de idea 29 % en total: experto 33 %, ChatGPT 29 %, participante 25 % (experto contra participante significativo; ChatGPT contra participante no). Solo se midió justo después; sin grupo de control"
+    },
+    {
+      "medio": "ScienceDaily",
+      "titulo": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "fecha": "2026-12-24",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "afirmacion": "1.730 estadounidenses, cinco minutos con un chatbot GPT-4o; 29 % abandonó la creencia falsa; fue más persuasivo cuando creían hablar con un experto humano"
+    },
+    {
+      "medio": "Techlicious",
+      "titulo": "AI changing political beliefs study",
+      "fecha": "2026-12-23",
+      "url": "https://www.techlicious.com/blog/ai-changing-political-beliefs-study/",
+      "afirmacion": "Experto 33 %, ChatGPT 29 %, otro participante 25 %; no se sabe si el cambio dura porque se midió justo después"
+    }
+  ]
+}
