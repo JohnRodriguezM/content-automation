@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-28-avengers-escena-cines",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Cine Colombia]] o [[Cinemark]]?",
+    "dato": "Avengers: ¿te faltó el final?",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "La escena poscréditos de Avengers: Doomsday solo salía en funciones con el sello Infinity Vision de Disney: en el fin de semana de estreno, Cinemark la daba en 23 cines, Cine Colombia en 19 y Cinépolis en 5 (Minuto60, según sus carteleras). Tras las quejas, Disney la autorizó para todas las salas el 21-dic y Cine Colombia la da en todas sus funciones desde el 22-dic",
+  "pregunta_principal": "¿Tú la viste en Cine Colombia o en Cinemark?",
+  "respuesta": [
+    "fue Cinemark"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Si ya viste Avengers Doomsday, de pronto te faltó una escena. ¿Quién la daba en más cines: Cine Colombia o Cinemark?",
+      "titulo": "¿Te faltó [[una escena?]]",
+      "destacar": [
+        "Avengers",
+        "te faltó",
+        "más cines"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Cine Col cc Centro Mayor Bogotá S.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "sala de cine con pantalla #2502213"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "crispetas y boletas de cine #1433326"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Cine Colombia.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Cinemark cc Plaza imp Btá.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Sin spoilers: sale al final de los créditos.",
+      "destacar": [
+        "Sin spoilers",
+        "créditos"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "telón de cine iluminado #4609877"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Tranquilo: [[sin spoilers]]",
+          "icono": "rollo"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Disney la guardó para salas con un sello especial: pantalla gigante.",
+      "destacar": [
+        "sello especial",
+        "pantalla gigante"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "proyector de cine con luz #1869564"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "13,7 m",
+          "etiqueta": "de pantalla pide el sello",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Hasta en un mismo cine: una función sí, otra no.",
+      "destacar": [
+        "una función sí",
+        "otra no"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "sillas rojas de cine #4213756"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una función sí, [[otra no]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Cinépolis la daba en 5 cines. Cine Colombia, en 19.",
+      "segun": "según Minuto60",
+      "destacar": [
+        "5 cines",
+        "19"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "CC Calima Btá.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "19",
+          "etiqueta": "cines de Cine Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Y el que más fue Cinemark: 23.",
+      "segun": "según Minuto60",
+      "destacar": [
+        "Cinemark",
+        "23"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Cines con la escena · estreno",
+          "items": [
+            {
+              "texto": "Cinemark",
+              "valor": 23,
+              "etiqueta": "23"
+            },
+            {
+              "texto": "Cine Colombia",
+              "valor": 19,
+              "etiqueta": "19"
+            },
+            {
+              "texto": "Cinépolis",
+              "valor": 5,
+              "etiqueta": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La gente reclamó y Disney la soltó para todos. En Cine Colombia, desde el 22.",
+      "destacar": [
+        "reclamó",
+        "para todos",
+        "desde el 22"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "crispetas de cine #1085072"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "22 dic",
+          "etiqueta": "en todas las de Cine Colombia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú la viste en Cine Colombia o en Cinemark?",
+      "destacar": [
+        "Cine Colombia",
+        "Cinemark"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Cine Col cc Centro Mayor Bogotá S.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Te salió la escena del final de Avengers: Doomsday? En el fin de semana de estreno no la daban en todas las salas: Disney la reservó para las funciones con su sello Infinity Vision, que en general pide pantallas de 13,7 metros o más, sonido envolvente y un brillo mínimo (Enter.co, 16 dic. 2026; Minuto60, 18 dic. 2026).\n\nEn Colombia, según las carteleras que revisó Minuto60, eran 47 cines entre tres cadenas: Cinemark 23, Cine Colombia 19 y Cinépolis 5. El Colombiano también reporta salas con el sello en Cineprox, en el área de Medellín. El sello va por función, no por cine.\n\nTras las quejas, Disney avisó el 21 de diciembre que la escena quedaba disponible para todas las salas (Infobae, 23 dic. 2026), y Cine Colombia la anunció en todas sus funciones, 2D y 3D, desde el 22 de diciembre (Noticias RCN).\n\nFuentes: Minuto60 (18 dic. 2026), Enter.co (16 dic. 2026), El Colombiano (16 dic. 2026), Noticias RCN (23 dic. 2026), Infobae (23 dic. 2026), El Espectador (23 dic. 2026).",
+  "copy": {
+    "gancho": "Si ya viste Avengers: Doomsday, de pronto te faltó una escena 👀 (sin spoilers)",
+    "cuerpo": "No la daban en todas las salas, ni siquiera en todas las funciones del mismo cine. Entre Cine Colombia y Cinemark, uno la tuvo en más partes.",
+    "busqueda": "¿En qué cines sale la escena poscréditos de Avengers Doomsday en Colombia?",
+    "envio": "a quien se paró apenas empezaron los créditos"
+  },
+  "fijado": "Voto abierto: 1️⃣ Cine Colombia o 2️⃣ Cinemark. ¿En cuál la viste y te salió la escena? 👇",
+  "hashtags": [
+    "#AvengersDoomsday",
+    "#Marvel",
+    "#CineColombia",
+    "#Cinemark",
+    "#Cine"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Fin de semana de estreno: 47 cines de 21 municipios con funciones Infinity Vision según las carteleras de Cine Colombia (19), Cinemark (23) y Cinépolis (5); el sello aplica por función",
+      "url": "https://www.minuto60.com/entretenimiento-cultura/salas-infinity-vision-colombia-para-ver-avengers-doomsday-precios/21139"
+    },
+    {
+      "afirmacion": "La escena poscréditos solo iba en funciones con sello Infinity Vision (pantallas de al menos 13,7 m, sonido inmersivo, brillo mínimo); un mismo complejo puede tener funciones con y sin sello",
+      "url": "https://www.enter.co/cultura-digital/entretenimiento/avengers-doomsday-colombia-salas-precios-boletas/"
+    },
+    {
+      "afirmacion": "En Colombia la escena solo podía verse en 47 cines de 21 municipios; Disney dio marcha atrás por las quejas",
+      "url": "https://www.elespectador.com/revista-vea/peliculas-series-y-novelas/la-inesperada-decision-que-marvel-tomo-con-avengers-doomsday-de-que-se-trata/"
+    },
+    {
+      "afirmacion": "Cine Colombia: desde el 22 de diciembre, todas las funciones, incluidas 2D y 3D, tienen la escena",
+      "url": "https://www.noticiasrcn.com/tendencias/escena-postcreditos-avengers-doomsday-disponible-en-colombia-1094529"
+    },
+    {
+      "afirmacion": "Disney avisó a los exhibidores el 21 de diciembre que la escena quedaba disponible para todas las salas tras los reclamos del público",
+      "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-escena-poscreditos-de-avengers-doomsday-tambien-llegara-a-las-pantallas-estandar-de-los-cines/"
+    },
+    {
+      "afirmacion": "Cineprox también tuvo salas con el sello en el área metropolitana de Medellín",
+      "url": "https://www.elcolombiano.com/cultura/cine/que-es-infinity-vision-avengers-doomsday-KK44939425"
+    }
+  ]
+}
