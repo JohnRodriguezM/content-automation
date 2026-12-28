@@ -501,13 +501,12 @@ const Globo: React.FC<{ v: Extract<Motion, { tipo: "globo" }>; dur: number; seed
 export const rivales = (g: Guion): [string, string] | null => {
   const textos = [g.portada?.texto, g.escenas[0]?.titulo, g.portada?.dato, g.pregunta_principal, g.tema].filter(Boolean).map((t) => limpio(t!));
   const N = "([\\p{Lu}\\d][\\p{L}\\d&'.\\-]*(?: [\\p{Lu}\\d][\\p{L}\\d&'.\\-]*){0,2})";
-  for (const t of textos) {
-    const m = t.match(new RegExp(`${N}\\s+(?:contra|vs\\.?)\\s+(?:el |la |los |las )?${N}`, "u"));
-    if (m) return [m[1], m[2]];
-  }
-  for (const t of textos) {
-    const m = t.match(new RegExp(`${N},?\\s+[ou]\\s+(?:en |con |de |por )?(?:el |la |los |las )?${N}\\s*\\?`, "u"));
-    if (m) return [m[1], m[2]];
+  // Texto por texto, con la portada primero ("¿[[D1]] u [[Olímpica]]?"), y solo nombres con letras: hasta el 28-dic se buscaba "contra" en todos antes
+  // que "o", y un gancho "2.745 contra 412" dejaba la portada y los botones de D1 contra Olímpica con los números en vez de las marcas.
+  const formas = [`${N}\\s+(?:contra|vs\\.?)\\s+(?:el |la |los |las )?${N}`, `${N},?\\s+[ou]\\s+(?:en |con |de |por )?(?:el |la |los |las )?${N}\\s*\\?`];
+  for (const t of textos) for (const f of formas) {
+    const m = t.match(new RegExp(f, "u"));
+    if (m && /\p{L}/u.test(m[1]) && /\p{L}/u.test(m[2])) return [m[1], m[2]];
   }
   return null;
 };

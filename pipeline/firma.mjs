@@ -8,10 +8,11 @@
  * Qué redes: publicar/firma.json. En TikTok va apagada hasta que John decida: allá, lo que promueve una marca propia tiene que llevar la
  * etiqueta "Contenido promocional" (support.tiktok.com, "Promoting a brand, product, or service"), y con ella puede parecer que pagó la marca del video.
  *
- * El logotipo (public/marca/vuupy/) está trazado de las tres publicaciones fijas de @get_vuupy; el "by" usa sus mismas letras. Tres versiones:
- *   pastilla  crema, para el cierre de color de los de marcas (debajo del botón de seguir)
- *   limpia    blanca con sombra, para los de IA y los documentales del archivo
- *   tinta     oscura, para el panel amarillo donde John cierra el Día con su cara
+ * Discreta y solo al final (John, 28-dic: "debe salir solamente al final. No debe salir en ninguna otra parte" y "debe ser mucho mas discreto"):
+ * pequeña, sin fondo y translúcida. Nada de Vuupy en el texto, la portada, los carruseles ni la voz.
+ *
+ * El logotipo (public/marca/vuupy/) está trazado de las tres publicaciones fijas de @get_vuupy; el "by" usa sus mismas letras. Dos versiones, hechas
+ * por scripts/firma-logo.py: "clara" (blanca) y "tinta" (oscura, para el panel amarillo donde John cierra el Día con su cara).
  *
  * Uso: import { conFirma, firmar } from "./firma.mjs"   ·   node pipeline/firma.mjs <video.mp4> <salida.mp4> [nombre original]
  * ffmpeg: la variable FFMPEG (scripts/ffmpeg-firma.sh la deja puesta en GitHub) o el del sistema.
@@ -52,18 +53,18 @@ const parte = (px, x0, x1, y0, y1, cumple) => { let n = 0, si = 0; for (let y = 
 
 /** Versión y centro (y) según cómo termina el video. */
 export function lugar(nombre, px) {
-  if (/-cine(-yt)?(\.liviana)?\.mp4$/.test(nombre)) return { version: "limpia", y: 1545 }; // debajo del subtítulo
+  if (/-cine(-yt)?(\.liviana)?\.mp4$/.test(nombre)) return { version: "clara", y: 1530 }; // debajo del subtítulo
   // El Día cierra con John en pantalla partida: panel amarillo arriba
   if (parte(px, 60, 1020, 790, 880, ([r, g, b]) => r > 200 && g > 150 && b < 90) > 0.8) return { version: "tinta", y: 846 };
   const fecha = nombre.match(/20\d\d-\d\d-\d\d/)?.[0] ?? "";
-  if (fecha >= "2026-12-22") return { version: "pastilla", y: 1364 }; // debajo del botón de seguir
+  if (fecha >= "2026-12-22") return { version: "clara", y: 1322 }; // debajo del botón de seguir
   // Documentales de antes: si abajo va el crédito de la foto, encima de él; si termina en la tarjeta o el sello, debajo del @
   // (letras grises sobre fondo oscuro: se buscan puntos más claros que el promedio de esa franja; la tarjeta y el sello son negros y lisos ahí)
   const luz = ([r, g, b]) => (r + g + b) / 3;
   let suma = 0, n = 0;
   for (let y = 1562; y < 1592; y += 3) for (let x = 44; x < 560; x += 3) { suma += luz(px(x, y)); n++; }
   const credito = parte(px, 44, 560, 1562, 1592, (c) => luz(c) > suma / n + 16) > 0.02;
-  return { version: "limpia", y: credito ? 1462 : 1588 };
+  return { version: "clara", y: credito ? 1458 : 1556 };
 }
 
 /** Deja en `salida` el video con la firma en los últimos segundos. Devuelve qué versión usó. */
@@ -74,8 +75,8 @@ export function ponerFirma(video, salida, nombre = path.basename(video)) {
   const png = path.join(RAIZ, `public/marca/vuupy/firma-${version}.png`), k = ancho / W, t = Math.max(0, dur - SEGUNDOS).toFixed(3);
   // Rango y matriz de color iguales a los del video (Remotion entrega yuvj420p: rango completo, bt601): así la crema y el naranja salen exactos
   const rango = /^yuvj/.test(pix) ? "full" : "limited";
-  const f = `[1:v]scale=iw*${k.toFixed(4)}:-1:out_color_matrix=bt601:out_range=${rango},format=yuva420p,fade=t=in:st=0:d=0.2:alpha=1,setpts=PTS+${t}/TB[f];`
-    + `[0:v][f]overlay=x=(W-w)/2:y='${(y * k).toFixed(1)}-h/2+${(34 * k).toFixed(1)}*pow(1-clip((t-${t})/0.3\\,0\\,1)\\,3)':eof_action=pass:enable='gte(t\\,${t})'[v]`;
+  const f = `[1:v]scale=iw*${k.toFixed(4)}:-1:out_color_matrix=bt601:out_range=${rango},format=yuva420p,fade=t=in:st=0:d=0.3:alpha=1,setpts=PTS+${t}/TB[f];`
+    + `[0:v][f]overlay=x=(W-w)/2:y='${(y * k).toFixed(1)}-h/2+${(14 * k).toFixed(1)}*pow(1-clip((t-${t})/0.3\\,0\\,1)\\,3)':eof_action=pass:enable='gte(t\\,${t})'[v]`;
   ff(["-v", "error", "-y", "-i", video, "-loop", "1", "-framerate", "30", "-t", String(SEGUNDOS + 0.5), "-i", png, "-filter_complex", f, "-map", "[v]", "-map", "0:a?",
     "-c:v", "libx264", "-preset", "fast", "-crf", "15", "-pix_fmt", pix, "-c:a", "copy", "-t", dur.toFixed(3), "-movflags", "+faststart", salida]);
   const r = datos(salida);
