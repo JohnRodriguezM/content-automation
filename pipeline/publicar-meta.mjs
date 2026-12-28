@@ -40,6 +40,7 @@ import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { D, DUENO, carpetasDe, esDelDia, etiquetaIA, vaEn } from "./duenos.mjs";
 import { textosAlDia } from "./textos.mjs";
+import { firmar } from "./firma.mjs";
 
 const V = "v24.0";
 const G = `https://graph.facebook.com/${V}`;
@@ -507,7 +508,11 @@ function conCanal(caption, red) {
   return partes.join("\n\n");
 }
 
-const PUBLICAR = { ig: (v, e) => publicarIG({ ...v, caption: conCanal(v.caption, "ig") }, e), fb: (v, e) => publicarFB({ ...v, caption: conCanal(v.caption, "fb") }, e) };
+// La firma "by Vuupy" se pone aquí, sobre una copia: el archivo de Drive queda limpio (pipeline/firma.mjs)
+const PUBLICAR = {
+  ig: (v, e) => publicarIG({ ...v, mp4: firmar(v.mp4, "ig", log), caption: conCanal(v.caption, "ig") }, e),
+  fb: (v, e) => publicarFB({ ...v, mp4: firmar(v.mp4, "fb", log), caption: conCanal(v.caption, "fb") }, e),
+};
 
 /** Publica un item en las redes pendientes de `reg` (un registro de franja) y actualiza `reg`. */
 async function publicarEn(reg, v, ensayo) {

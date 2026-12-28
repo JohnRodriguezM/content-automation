@@ -21,6 +21,11 @@ on:
         required: false
         default: ""
 
+      firma:
+        description: "si = le pone antes la firma \"by Vuupy\" (pipeline/firma.mjs), para verla sin publicar; la hoja y la liviana quedan como <nombre>.firma.*"
+        required: false
+        default: ""
+
 permissions:
   contents: read
 
@@ -33,11 +38,17 @@ jobs:
       CUADROS: ${{ inputs.cuadros }}
       ULTIMOS: ${{ inputs.ultimos }}
       LIVIANA: ${{ inputs.liviana }}
+      FIRMAR: ${{ inputs.firma }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
       RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
     steps:
+      - uses: actions/checkout@v4
+        if: inputs.firma == 'si'
+      - name: ffmpeg para la firma
+        if: inputs.firma == 'si'
+        run: bash scripts/ffmpeg-firma.sh
       - name: Instalar rclone y ffmpeg
         run: |
           curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
@@ -48,6 +59,7 @@ jobs:
           for r in $RUTAS; do
             [[ "$r" =~ ^[A-Za-z0-9_./-]+\.(mp4|mov)$ && "$r" != *..* ]] || { echo "ruta inválida"; exit 1; }
             rclone copyto "drive:$r" v.mp4
+            if [ "$FIRMAR" = "si" ]; then node pipeline/firma.mjs v.mp4 f.mp4 "$(basename "$r")" && mv f.mp4 v.mp4 && r="${r%.*}.firma.mp4"; fi
             d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 v.mp4)
             ini=()
             if [ -n "$ULTIMOS" ]; then [[ "$ULTIMOS" =~ ^[0-9]+$ ]] || exit 1; ini=(-sseof "-$ULTIMOS"); d=$ULTIMOS; fi

@@ -81,6 +81,12 @@ jobs:
         if: steps.decidir.outputs.hay == '1'
         run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
 
+      - name: ffmpeg para la firma "by Vuupy"
+        if: steps.decidir.outputs.hay == '1' && matrix.dueno == 'john'
+        continue-on-error: true # sin ffmpeg el video sale igual, sin firma
+        timeout-minutes: 3
+        run: bash scripts/ffmpeg-firma.sh
+
       - name: Publicar
         if: steps.decidir.outputs.hay == '1'
         run: node pipeline/publicar-meta.mjs publicar

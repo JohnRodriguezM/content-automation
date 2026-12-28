@@ -33,6 +33,7 @@ import { randomUUID } from "node:crypto";
 import path from "node:path";
 import { D, DUENO, esDelDueno, esDelDia, etiquetaIA, vaEn, carpetasDe } from "./duenos.mjs";
 import { textosAlDia } from "./textos.mjs";
+import { conFirma, firmar } from "./firma.mjs";
 
 const API = "https://zernio.com/api/v1";
 const KEY = process.env.ZERNIO_API_KEY || "";
@@ -146,7 +147,9 @@ async function subir(v) {
 
 /** Crea el post en una red. cuando = "AAAA-MM-DDTHH:MM" (Bogotá) | "ahora" | "borrador". */
 async function crear(v, cuando, red) {
-  const url = await subir(red === "youtube" && v.yt ? v.yt : v);
+  // Con firma "by Vuupy" (pipeline/firma.mjs) sube una copia aparte: las dos redes comparten el archivo y TikTok va sin ella mientras John no decida
+  const base = red === "youtube" && v.yt ? v.yt : v;
+  const url = await subir(conFirma(red) ? (base.firmado ||= { video: firmar(base.video, red, log), nombre: base.nombre }) : base);
   if (red === "youtube" && v.yt) log(`  YT usa la versión de YouTube: ${v.yt.nombre}`);
   const body = { content: red === "youtube" ? v.textoYouTube || v.texto : v.texto, mediaItems: [{ type: "video", url }], platforms: [{ platform: red, accountId: CUENTAS[red] }] };
   if (red === "tiktok") body.tiktokSettings = {

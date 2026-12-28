@@ -72,6 +72,12 @@ jobs:
         if: env.ZERNIO_API_KEY != ''
         run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
 
+      - name: ffmpeg para la firma "by Vuupy"
+        if: env.ZERNIO_API_KEY != '' && matrix.dueno == 'john'
+        continue-on-error: true # sin ffmpeg el video sale igual, sin firma
+        timeout-minutes: 3
+        run: bash scripts/ffmpeg-firma.sh
+
       - name: Publicar
         run: node pipeline/publicar-tiktok.mjs
 
