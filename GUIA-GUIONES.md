@@ -79,6 +79,10 @@ John (21-dic): "quiero que nuestras animaciones, videos, respuestas a comentario
 7. **`copy` y `fijado`** se escriben a mano (ver "Texto para publicar").
 8. **Nada de licores, cervezas, loterías, apuestas, tabaco ni vapeadores** en el calendario ni en noticias (22-dic): TikTok quitó o dejó sin publicar los tres que salieron en diciembre (Baloto, Gato Negro y el carrusel de Águila). El validador los rechaza.
 
+9. **Las fotos del gancho van en el orden en que se nombran (27-dic).** Después de la portada (~1,2 s) hay un corte cada ~0,75 s: usa las `imagenes` del gancho en orden (máximo 6) y después presta de otras escenas. Va la de la portada y 3 a 5 más, cada una donde se oye su nombre. Si el aviso o el logo queda por fuera del recorte vertical, `portada.foco` lo centra ("69% 40%").
+10. **Duelo solo si es duelo.** `portada.serie` con la palabra "Guerra" arma la portada partida con VS y los dos botones del cierre. Para lo demás, otra serie ("¿De quién es?", "¿Quién fue primero?"). Fuera de las rivalidades, los botones solo salen con una pregunta de dos opciones y sin promesa.
+11. **La 07:30, desde el 29-dic, es una aerolínea, una empresa de telefonía o el transporte que usa todo el mundo** (reglas 3 y 6 de `estrategia.md`). La fórmula que más ha pegado ahí: "[Marca] nació aquí o tiene sede aquí. Pero su dueño es de otro país. ¿Cuál?" (Avianca 62.477 vistas, JetSMART 36.207, Claro 26.649, Wingo 10.381). Ejemplos nuevos: `guiones/2026-12-29-avianca-59-dias.json` y `guiones/2026-12-30-movistar-quien-se-quedo.json`.
+
 **Lo que más pegó, para copiar el ángulo:** "¿Quién es el dueño de VIVE 100?" + "Le ganó a Red Bull" (carrusel, 113.000), "Carrefour contra Éxito" (69.000), "Éxito contra ARA, parte 2" (70.000), Arroz Diana. Fórmula: marca que todo el mundo tiene en la casa + un dato que no cuadra + una pregunta que se contesta en una palabra.
 
 ## Estructura y longitud
