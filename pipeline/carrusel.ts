@@ -16,8 +16,8 @@ import { siguiente } from "./agenda.mjs";
 const RAIZ = path.resolve(__dirname, "..");
 try { process.loadEnvFile(path.join(RAIZ, ".env")); } catch { /* en Actions vienen del entorno */ }
 const OUT = path.join(RAIZ, "out");
-/** Diseño de las láminas internas (DISENO): "color" (el de siempre desde el 22-dic) o "sobrio" (el de antes, fondo oscuro). La portada es la misma. */
-const DISENO = process.env.DISENO === "sobrio" ? ("sobrio" as const) : ("color" as const);
+/** Diseño de las láminas internas (DISENO): "color", "sobrio" (fondo oscuro, las de antes) o vacío = el que le toca por fecha (color desde el 22-dic). */
+const DISENO = (["color", "sobrio"] as const).find((d) => d === process.env.DISENO);
 /** Cuándo va a salir (PARA="2026-12-28T12:00", hora de Bogotá): la última lámina anuncia el video que sigue desde ahí. */
 const PARA = /^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(process.env.PARA ?? "") ? new Date(`${process.env.PARA}:00-05:00`) : new Date();
 
@@ -48,7 +48,7 @@ async function main() {
       const output = path.join(OUT, `${guion.id}-${narrador}-carrusel-${String(lamina).padStart(2, "0")}.jpg`);
       await renderStill({ composition, serveUrl, frame: 0, output, inputProps, browserExecutable, imageFormat: "jpeg", jpegQuality: 92 });
     }
-    console.log(`✓ ${guion.id}: ${total} láminas (${DISENO})`);
+    console.log(`✓ ${guion.id}: ${total} láminas (${DISENO ?? "diseño por fecha"})`);
   }
 }
 

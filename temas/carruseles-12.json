@@ -1,5 +1,5 @@
 {
- "nota": "Carruseles de TikTok por día: \"dias\" = el de las 12:00, \"noche\" = el de las 20:45. Van hits de \"¿de quién es?\" que nunca tuvieron carrusel (los hay desde el 10-dic). \"diseno\": color = láminas de color (desde el 22-dic); sobrio = fondo oscuro, las de antes (Vive 100: 115.026 vistas y 107 seguidores). Prueba T1 de estrategia.md, 28-dic (20:45) al 3-ene: 7 sobrios y 6 de color, repartidos entre las dos horas y con hits parejos. Antes de cambiar uno hay que renderizar sus láminas: carrusel.yml con guiones=guiones/<id>.json, para=<día>T12:00 (o T20:45) y el mismo diseno. Día sin entrada = el del corto de las 07:30 o de las 19:30.",
+ "nota": "Carruseles de TikTok por día: \"dias\" = el de las 12:00, \"noche\" = el de las 20:45. Van hits de \"¿de quién es?\" que nunca tuvieron carrusel (los hay desde el 10-dic). \"diseno\": color = láminas de color (desde el 22-dic); sobrio = fondo oscuro, las de antes (Vive 100: 115.026 vistas y 107 seguidores). Prueba T1 de estrategia.md, 28-dic (20:45) al 3-ene: 7 sobrios y 6 de color, repartidos entre las dos horas y con hits parejos (mediana de su video: ~30.000 en los dos grupos). Antes de cambiar uno hay que renderizar sus láminas: carrusel.yml con guiones=guiones/<id>.json, para=<día>T12:00 (o T20:45) y el mismo diseno. Día sin entrada = el del corto de las 07:30 o de las 19:30.",
  "dias": {
   "2026-12-28": "2026-12-22-transmilenio-buses-privados",
   "2026-12-29": {
@@ -11,15 +11,15 @@
    "diseno": "sobrio"
   },
   "2026-12-31": {
-   "id": "2026-11-26-cencosud-makro",
+   "id": "2026-11-26-claro-carlos-slim",
    "diseno": "color"
   },
   "2027-01-01": {
-   "id": "2026-12-03-primax-uno-corp",
+   "id": "2026-11-26-cencosud-makro",
    "diseno": "sobrio"
   },
   "2027-01-02": {
-   "id": "2026-12-13-d1-quien-fabrica",
+   "id": "2026-11-23-wingo-copa",
    "diseno": "color"
   },
   "2027-01-03": {
@@ -33,7 +33,7 @@
    "diseno": "sobrio"
   },
   "2026-12-29": {
-   "id": "2026-11-26-claro-carlos-slim",
+   "id": "2026-12-03-primax-uno-corp",
    "diseno": "sobrio"
   },
   "2026-12-30": {
@@ -49,7 +49,7 @@
    "diseno": "color"
   },
   "2027-01-02": {
-   "id": "2026-11-23-wingo-copa",
+   "id": "2026-12-13-d1-quien-fabrica",
    "diseno": "sobrio"
   },
   "2027-01-03": {

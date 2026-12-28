@@ -237,9 +237,10 @@ export const Carrusel: React.FC<CarruselProps> = ({ guion, lamina, usuario, prox
   usarMarca(guion.marca);
   const total = laminasDe(guion);
   if (lamina <= 1) return <Portada g={guion} />;
-  // John: láminas de color desde el 22-dic. Las sobrias de antes (Vive 100: 115.026 vistas y 107 seguidores en TikTok) vuelven con diseno="sobrio":
-  // prueba T1 de estrategia.md, 28-dic al 3-ene (temas/carruseles-12.json dice cuál lleva cada día).
-  if (esImpacto(guion) && diseno !== "sobrio") return <LaminaImpacto g={guion} lamina={lamina} usuario={usuario} proximo={proximo} />;
+  // John: láminas de color para los guiones desde el 22-dic. `diseno` lo cambia: "sobrio" trae las de antes (Vive 100: 115.026 vistas y 107
+  // seguidores en TikTok) y "color" se las pone a un guion viejo (que necesita `respuesta`). Prueba T1 de estrategia.md, 28-dic al 3-ene.
+  const color = diseno === "color" ? guion.narrador === "john" && !guion.marca && !guion.plantilla : diseno !== "sobrio" && esImpacto(guion);
+  if (color) return <LaminaImpacto g={guion} lamina={lamina} usuario={usuario} proximo={proximo} />;
   if (lamina >= total) return <Cierre g={guion} usuario={usuario} lamina={total} total={total} />;
   return <LaminaEscena g={guion} e={escenasCarrusel(guion)[lamina - 2]} lamina={lamina} total={total} />;
 };

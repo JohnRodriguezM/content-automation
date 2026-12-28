@@ -13,9 +13,9 @@ on:
         required: false
         default: ""
       diseno:
-        description: "color (láminas de color, desde el 22-dic) | sobrio (fondo oscuro, las de antes)"
+        description: "color | sobrio (fondo oscuro, las de antes) | vacío = por fecha del guion (color desde el 22-dic). Con color, un guion viejo necesita el campo respuesta"
         required: false
-        default: "color"
+        default: ""
 
 permissions:
   contents: read
