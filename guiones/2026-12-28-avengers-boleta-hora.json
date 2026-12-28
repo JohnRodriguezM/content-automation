@@ -38,10 +38,6 @@
         {
           "fuente": "pixabay",
           "busqueda": "sala de cine con pantalla #2502213"
-        },
-        {
-          "fuente": "pixabay",
-          "busqueda": "proyector de cine con luz #1869564"
         }
       ]
     },
@@ -153,12 +149,7 @@
         "la hora",
         "antes de las tres"
       ],
-      "imagenes": [
-        {
-          "fuente": "commons",
-          "busqueda": "Cine Col cc Centro Mayor Bogotá S.jpg"
-        }
-      ],
+      "imagenes": [],
       "motion": [
         {
           "tipo": "titulo",
@@ -216,7 +207,8 @@
     "gancho": "Ver Avengers: Doomsday puede costar 10.000 pesos o más de 40.000 🍿 En la misma cadena.",
     "cuerpo": "La misma película y el mismo fin de semana. No depende de la suerte: hay algo que puedes escoger antes de comprar.",
     "busqueda": "¿Cuánto cuesta la boleta de Avengers Doomsday en Colombia?",
-    "envio": "a quien va a ir a verla esta semana"
+    "envio": "a quien va a ir a verla esta semana",
+    "pregunta": "¿Cuánto pagaste tú: menos de 15.000, más de 30.000 o te esperas a verla en la casa?"
   },
   "fijado": "¿Cuánto pagaste tú por la boleta? Dime la ciudad y el cine, a ver quién pagó más 👇",
   "fuentes": [
