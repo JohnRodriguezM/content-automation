@@ -131,7 +131,7 @@
       "narracion": "[pause] Pero hay un accionista más grande que todos.",
       "imagenes": [
         {
-          "busqueda": "Medellín skyline",
+          "busqueda": "Edificio Bancolombia - luces",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -147,7 +147,7 @@
       "narracion": "En 2023 ya tenía casi la mitad de las acciones ordinarias del banco.",
       "imagenes": [
         {
-          "busqueda": "stock exchange board",
+          "busqueda": "Bancolombia headquarters",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -225,5 +225,8 @@
       "afirmacion": "Grupo Sura tenía el 46,2 % de las acciones ordinarias de Bancolombia (2023)",
       "url": "https://www.larepublica.co/finanzas/con-mas-de-24-de-dividendos-sura-es-el-accionista-que-mas-gana-en-bancolombia-3634638"
     }
-  ]
+  ],
+  "copy": {
+    "pregunta": "¿Bancolombia o Davivienda?"
+  }
 }

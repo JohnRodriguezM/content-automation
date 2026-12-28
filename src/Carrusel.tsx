@@ -214,7 +214,7 @@ const LaminaEscena: React.FC<{ g: Guion; e: Escena; lamina: number; total: numbe
 
 const Cierre: React.FC<{ g: Guion; usuario: string | null; lamina: number; total: number }> = ({ g, usuario, lamina, total }) => {
   const fuentes = (g.caption ?? "").split("\n").find((l) => l.startsWith("Fuentes:"));
-  const pregunta = g.pregunta_principal && g.pregunta_principal !== "-" ? g.pregunta_principal : limpiar(g.escenas[g.escenas.length - 1].narracion);
+  const pregunta = g.copy?.pregunta ?? (g.pregunta_principal && g.pregunta_principal !== "-" ? g.pregunta_principal : limpiar(g.escenas[g.escenas.length - 1].narracion));
   return (
     <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 30%, #18243a 0%, ${FONDO} 70%)` }}>
       <div style={{ position: "absolute", left: 70, right: 70, top: 170, textAlign: "center" }}>
