@@ -233,7 +233,7 @@ async function avisarHuecos(e, ahora) {
 const CARRUSELES = DUENO !== "john" ? (D.carruseles?.tiktok || []) : [
   // Desde el 28-dic (vía libre de John, 27-dic; prueba T1 de estrategia.md) los dos salen de temas/carruseles-12.json: hits de "¿de quién es?" que
   // nunca tuvieron carrusel (existen desde el 10-dic), con dos diseños repartidos por día. Por qué: a las 12:00, los del 11 al 18-dic pasaron de
-  // 3.400 vistas 7 de 8 veces y los del 22 al 27-dic, 1 de 6; los de duelos (20:45) tienen mediana de ~1.000. Un día sin entrada = el del corto.
+  // 3.400 vistas 7 de 8 veces y los del 22 al 27-dic, 1 de 6; los de duelos (20:45), mediana de ~770. Un día sin entrada = el del corto.
   { hora: "12:00", corto: "07:30", desde: "2026-12-11", lista: "temas/carruseles-12.json", parte: "dias" },
   { hora: "20:45", corto: "19:30", desde: "2026-12-11", lista: "temas/carruseles-12.json", parte: "noche" },
 ];

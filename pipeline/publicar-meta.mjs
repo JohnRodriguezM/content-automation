@@ -90,6 +90,9 @@ const FRANJAS_JOHN = [
   { hora: "17:30", corto: "16:30", desde: "2026-12-20" },
   { hora: "19:30", corto: "19:30", desde: "2026-12-20" },
   { hora: "21:30", desde: "2026-12-20" }, // archivo
+  // Uno más de archivo en Instagram (John, 28-dic: "vale si hazlo"): videos que pegaron en TikTok y allá nunca salieron. Solo Instagram (en Facebook
+  // el archivo saca 0-1 vistas) y solo hasta el 3-ene; ese día se mide contra las 21:30 y si la mediana de los demás reels bajó.
+  { hora: "07:30", desde: "2026-12-29", hasta: "2027-01-03", redes: ["ig"] }, // archivo
   { hora: "14:30", corto: "14:30", soloCorto: true, desde: "2026-12-20" }, // parte 2 (solo si hubo hit)
   { hora: "22:30", corto: "21:45", soloCorto: true, desde: "2026-12-20" }, // parte 2 (solo si hubo hit)
   // Prueba de IA (John, 21-dic: 16:30 y 21:00 hasta el 4-ene, se decide por seguidores por video en cada red). El de 16:30 ya
@@ -174,6 +177,9 @@ async function bajar(dir, nombre) {
 
 // El orden del archivo lo manda temas/archivo-prioridad.json (ids de guion, del que más chance tiene al que menos).
 const ORDEN = (() => { try { return JSON.parse(readFileSync("temas/archivo-prioridad.json", "utf8")).orden; } catch { return []; } })();
+// "fijos": { "2027-01-01 07:30": "<id>" } = el que va en esa franja de ese día (28-dic). Los que tienen franja no se adelantan a otra; si el fijo ya salió o
+// no está, la franja usa el orden de siempre.
+const FIJOS = (() => { try { return JSON.parse(readFileSync("temas/archivo-prioridad.json", "utf8")).fijos || {}; } catch { return {}; } })();
 // 6-dic: no salen del archivo los que ya no sirven: resultados de una empresa que la gente no usa (Tecnoglass), una norma
 // que puede haber cambiado (IVA de Shein y Temu) y el Presto viejo (sale la versión nueva, presto-nutresa).
 const EXCLUIR = ["tecnoglass-aranceles", "shein-temu-iva", "presto-rescate"];
@@ -193,16 +199,21 @@ function listaArchivo() {
     const viejo = (n) => (/-john-(mixto|tablero)\.mp4$/.test(n) ? 1 : 0);
     const ig = lsf(`${ARCHIVO}/`, "*.mp4").filter((n) => /^\d{3}-/.test(n) && !EXCLUIR.some((x) => n.includes(x))).sort((a, b) => viejo(a) - viejo(b) || a.localeCompare(b));
     const clave = (n) => `archivo:${n.slice(0, 3)}`;
-    const primero = ORDEN.map((id) => {
+    const claveDe = (id) => {
       const n = ig.find((x) => x.includes(`${id}-john-`)) ?? ig.find((x) => x.includes(`-${id.slice(11)}-john-`));
       return n ? clave(n) : existsSync(`guiones/${id}.json`) ? `corto:${id}` : null;
-    }).filter(Boolean);
-    _archivo = { orden: [...new Set([...primero, ...EXTRA.map((id) => `corto:${id}`), ...ig.map(clave)])], nombres: Object.fromEntries(ig.map((n) => [clave(n), n.slice(4).replace(/-john-[a-z]+\.mp4$/, "")])), lista: new Set(primero) };
+    };
+    const primero = ORDEN.map(claveDe).filter(Boolean);
+    _archivo = { orden: [...new Set([...primero, ...EXTRA.map((id) => `corto:${id}`), ...ig.map(clave)])], nombres: Object.fromEntries(ig.map((n) => [clave(n), n.slice(4).replace(/-john-[a-z]+\.mp4$/, "")])), lista: new Set(primero), fijos: Object.fromEntries(Object.entries(FIJOS).map(([k, id]) => [k, claveDe(id)])) };
   }
   return _archivo.orden;
 }
-function siguienteArchivo(e) {
-  const u = usados(e), k = listaArchivo().find((x) => !u.has(x)) || null;
+const ahoraBogota = () => new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 16).replace("T", " ");
+function siguienteArchivo(e, franja = "") {
+  const u = usados(e), lista = listaArchivo(), fijos = _archivo?.fijos || {};
+  if (fijos[franja] && !u.has(fijos[franja])) return fijos[franja];
+  const apartados = new Set(Object.entries(fijos).filter(([k]) => k !== franja && k > ahoraBogota()).map(([, x]) => x));
+  const k = lista.find((x) => !u.has(x) && !apartados.has(x)) || null;
   if (k && _archivo.orden.filter((x) => _archivo.lista.has(x) && !u.has(x)).length < 3) log("  ⚠ archivo de Instagram: quedan menos de 3 videos en temas/archivo-prioridad.json; hay que llenarla");
   return k;
 }
@@ -671,6 +682,7 @@ async function publicar() {
   if (MODO === "archivo") { // solo lee: qué sigue en el archivo de las 21:30, en orden
     const u = usados(await leerEstado()), faltan = listaArchivo().filter((k) => !u.has(k));
     log(`Archivo: quedan ${faltan.length} videos.`);
+    for (const [k, x] of Object.entries(_archivo?.fijos || {}).sort()) log(`${k}  ${x ?? "✘ no está ni en ig-john ni en guiones/"}  ${FIJOS[k]}${u.has(x) ? "  (ya salió)" : ""}`);
     faltan.forEach((k, i) => log(`${String(i + 1).padStart(3)}  ${k}  ${_archivo.nombres[k] ?? ""}${_archivo.lista.has(k) ? "  ★" : ""}`));
     return;
   }
@@ -774,7 +786,8 @@ async function publicarSiguienteVideo(e) {
         await guardarEstado(e);
         continue;
       }
-      reg.item = item || siguienteArchivo(e) || "vacio";
+      reg.item = item || siguienteArchivo(e, f.clave) || "vacio";
+      if (f.redes) for (const red of REDES) if (!f.redes.includes(red)) reg[red] = { omitido: `esta franja es solo para ${f.redes.join(", ")}` };
     }
     break;
   }
