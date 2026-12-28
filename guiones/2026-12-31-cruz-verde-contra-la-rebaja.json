@@ -1,0 +1,236 @@
+{
+  "id": "2026-12-31-cruz-verde-contra-la-rebaja",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Cruz Verde]] o [[La Rebaja]]?",
+    "dato": "Un dueño que no esperas",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Cruz Verde contra La Rebaja: Cruz Verde (de FEMSA, la mexicana de Oxxo) facturó $6,2 billones en 2025, la que más en el mercado farmacéutico; Copservir, la cooperativa de La Rebaja, $1,37 billones; La Rebaja tiene 880 droguerías, en 2016 se declaró la extinción de dominio y en agosto de 2025 la SAE se la entregó gratis y en destinación definitiva al Ministerio de Salud: es del Estado",
+  "pregunta_principal": "¿Tus remedios: Cruz Verde o La Rebaja?",
+  "respuesta": [
+    "La Rebaja es del Estado"
+  ],
+  "youtube": {
+    "titulo": "Cruz Verde contra La Rebaja en Colombia: una tiene un dueño que no esperas. ¿Cuál?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Cruz Verde y La Rebaja venden remedios en todo el país. Pero una tiene un dueño que no esperas. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Droguería cruz verde Usaquén Btá.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "La Rebaja... -1deMayo -Bogota (17147533149).jpg"
+        }
+      ],
+      "destacar": [
+        "un dueño"
+      ],
+      "titulo": "Un dueño [[inesperado]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, Cruz Verde facturó 6,2 billones: la que más del sector.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "medicine, medication, tablet, pill, capsule #1853400"
+        }
+      ],
+      "destacar": [
+        "6,2 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$6,2B",
+          "etiqueta": "ventas de Cruz Verde en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "segun": "según La República",
+      "fecha": "2025"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es de FEMSA, la mexicana de Oxxo.",
+      "imagenes": [],
+      "destacar": [
+        "FEMSA"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "cdmx",
+          "etiqueta": "Cruz Verde · FEMSA"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Copservir, la cooperativa de La Rebaja, facturó 1,37 billones.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "apothecary, pharmacy, medicine, bottle, glass #1729445"
+        }
+      ],
+      "destacar": [
+        "1,37 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · billones",
+          "items": [
+            {
+              "texto": "Cruz Verde",
+              "valor": 6.2,
+              "etiqueta": "6,2"
+            },
+            {
+              "texto": "La Rebaja",
+              "valor": 1.37,
+              "etiqueta": "1,37"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Rebaja tiene 880 droguerías. En 2016 le declararon extinción de dominio.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tablet, pill, medication, medicine, blister-pack #257349"
+        }
+      ],
+      "destacar": [
+        "880",
+        "2016"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "880",
+          "etiqueta": "droguerías de La Rebaja",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "2016"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] En 2025 pasó al Ministerio de Salud. La Rebaja es del Estado.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "La Rebaja... -1deMayo -Bogota (17147533149).jpg"
+        }
+      ],
+      "destacar": [
+        "La Rebaja es del Estado"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Su dueño: [[el Estado]]",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] La SAE se la entregó gratis.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "medicine, tablet, pill, blister, packaging #3087596"
+        }
+      ],
+      "destacar": [
+        "gratis"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$0",
+          "etiqueta": "lo que pagó el Ministerio",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tus remedios: Cruz Verde o La Rebaja?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "medicine, pill, tablet, medication, pharmacy #257344"
+        }
+      ],
+      "destacar": [
+        "Cruz Verde",
+        "La Rebaja"
+      ]
+    }
+  ],
+  "caption": "¿Cruz Verde o La Rebaja? En 2025, Droguerías y Farmacias Cruz Verde facturó $6,2 billones, la que más en el mercado farmacéutico nacional, con una utilidad de $4.297 millones (La República, 7 nov. 2026; Valora Analitik, 1 jul. 2026). Es de FEMSA, la mexicana dueña de Oxxo (FEMSA; El Tiempo).\n\nCopservir, la cooperativa que opera La Rebaja, facturó $1,37 billones (La República, 7 nov. 2026). La Rebaja tiene 880 establecimientos. En 2016 se declaró la extinción de dominio sobre sus sociedades y el 25 de agosto de 2025 la Sociedad de Activos Especiales se los entregó al Ministerio de Salud, a título gratuito y en destinación definitiva (Valora Analitik y La República, 25 ago. 2025; Publimetro, 26 ago. 2025).\n\nFuentes: La República (7 nov. 2026; 25 ago. 2025), Valora Analitik (1 jul. 2026; 25 ago. 2025), Publimetro (26 ago. 2025), El Tiempo, FEMSA, Semana.",
+  "hashtags": [
+    "#CruzVerde",
+    "#DrogasLaRebaja",
+    "#Droguerias",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ingresos 2025: Cruz Verde $6,2 billones (primera del listado); Copservir $1,37 billones (+1,95 %)",
+      "url": "https://www.larepublica.co/empresas/estas-son-las-companias-que-mas-facturan-en-el-mercado-nacional-farmaceutico-4518547"
+    },
+    {
+      "afirmacion": "Supersociedades 2025: Droguerías y Farmacias Cruz Verde, ingresos de $6,20 billones y utilidades de $4.297 millones",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "Cruz Verde es de FEMSA (Socofar)",
+      "url": "https://www.eltiempo.com/economia/quienes-son-los-duenos-de-la-farmacia-cruz-verde-754631"
+    },
+    {
+      "afirmacion": "FEMSA se vuelve el único accionista de Grupo Socofar (Cruz Verde)",
+      "url": "https://www.femsa.com/en/press-room/press-release/femsa-becomes-sole-shareholder-of-grupo-socofar/"
+    },
+    {
+      "afirmacion": "La SAE entregó al Ministerio de Salud 880 establecimientos de Drogas La Rebaja, en destinación definitiva y a título gratuito (25 de agosto de 2025); en 2016 se declaró la extinción de dominio",
+      "url": "https://www.valoraanalitik.com/drogas-la-rebaja-paso-manos-gobierno-petro/"
+    },
+    {
+      "afirmacion": "El Ministerio de Salud recibió oficialmente Drogas La Rebaja (880 establecimientos) tras la extinción de dominio",
+      "url": "https://www.larepublica.co/empresas/ministerio-de-salud-recibio-oficialmente-la-cadena-de-farmacias-drogas-la-rebaja-4209766"
+    },
+    {
+      "afirmacion": "Drogas La Rebaja pasa al Estado: 880 locales; extinción de dominio iniciada en 2016 y confirmada en 2022",
+      "url": "https://www.publimetro.co/noticias/2025/08/26/drogas-la-rebaja-ahora-es-del-estado-que-viene-para-las-famosas-droguerias/"
+    },
+    {
+      "afirmacion": "Copservir, la cooperativa de los trabajadores, opera Drogas La Rebaja",
+      "url": "https://www.semana.com/economia/articulo/la-batalla-final-de-drogas-la-rebaja/202044/"
+    }
+  ],
+  "copy": {
+    "gancho": "Cruz Verde y La Rebaja venden remedios en todo el país 💊 Y una de las dos tiene un dueño que no esperas.",
+    "cuerpo": "Una vende más de cuatro veces lo de la otra. La otra no le costó un peso a quien se quedó con ella.",
+    "busqueda": "¿Quién es el dueño de Drogas La Rebaja?",
+    "envio": "a quien siempre compra el acetaminofén en la misma droguería"
+  },
+  "fijado": "Voto abierto: 1️⃣ Cruz Verde o 2️⃣ La Rebaja. Escribe tu número y te digo cómo va 👇"
+}

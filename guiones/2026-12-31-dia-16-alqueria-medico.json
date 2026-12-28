@@ -1,0 +1,222 @@
+{
+  "id": "2026-12-31-dia-16-alqueria-medico",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué marca fundó [[un médico]]?",
+    "dato": "Contra la leche cruda",
+    "foto": "1.1",
+    "serie": "Día 16"
+  },
+  "dia": {
+    "n": 16,
+    "marca": "Alquería"
+  },
+  "tema": "Día 16 de la serie 'hasta que una marca colombiana me dé una entrevista': Alquería. La fundaron en 1959 el urólogo Jorge Cavelier Jiménez y su hijo Enrique Cavelier Gaviria, para que la gente dejara de tomar leche cruda; compraron las máquinas usadas de una pasteurizadora quebrada en Rionegro (Antioquia) y montaron la planta en Cajicá; su lema: 'una botella de leche, una botella de salud'; repartían botellas en Bogotá con dos camionetas; hoy le compra leche a más de 11.000 productores",
+  "pregunta_principal": "¿Alguien de Alquería por aquí? Etiquétalo: quiero entrevistarlos.",
+  "respuesta": [
+    "Alquería"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un urólogo no quería que la gente tomara leche cruda. Y fundó una marca que está en tu nevera. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "milk, glass, pouring, splash, dairy #1379822"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "milk, bottle, milk-bottle, glass, glass-bottle #2740848"
+        }
+      ],
+      "destacar": [
+        "leche cruda"
+      ],
+      "titulo": "Un médico contra [[la leche cruda]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 1959, con su hijo, compró las máquinas de una pasteurizadora quebrada.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "IGLESIA CAJICA AÑOS 50.jpg",
+          "filtro": "sepia"
+        }
+      ],
+      "destacar": [
+        "1959"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1959",
+          "etiqueta": "padre e hijo",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "1959"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Las llevaron a Cajicá, en la sabana.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Estación del ferrocarril de Cajica.JPG"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Vía Cajicá-Zipaquirá.jpg"
+        }
+      ],
+      "destacar": [
+        "Cajicá"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "bogota",
+              "etiqueta": "Cajicá · sabana de Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Su lema: una botella de leche, una botella de salud.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "milk, glass, bottle, pitcher, dairy #1887234"
+        }
+      ],
+      "destacar": [
+        "una botella de salud"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una botella de [[salud]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Repartían botellas en Bogotá, con dos camionetas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "milk, glass-bottle, bottle, mug, cup #642734"
+        }
+      ],
+      "destacar": [
+        "dos camionetas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2",
+          "etiqueta": "camionetas para repartir",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Se llamaba Jorge Cavelier. Y la marca es Alquería.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Carro Rojo Alquería Bog S.jpg"
+        }
+      ],
+      "destacar": [
+        "Jorge Cavelier",
+        "Alquería"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es [[Alquería]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Hoy le compra leche a más de 11.000 productores.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cow, cattle, Holstein, livestock, pasture #10556097"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "cows, farm, agriculture, pasture, nature #4383468"
+        }
+      ],
+      "destacar": [
+        "11.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "11.000",
+          "etiqueta": "productores de leche",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Alguien de Alquería por aquí? Etiquétalo: quiero entrevistarlos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "milk, glass, pouring, splash, dairy #1379822"
+        }
+      ],
+      "destacar": [
+        "Alquería"
+      ]
+    }
+  ],
+  "caption": "Alquería la fundaron en 1959 el urólogo Jorge Cavelier Jiménez y su hijo, Enrique Cavelier Gaviria. El médico quería que la gente dejara de tomar leche cruda, que podía traer gérmenes, y creía en la pasteurización (Portafolio; Cambio, 13 jul. 2024; Alquería).\n\nCompraron la maquinaria usada de una pasteurizadora que había quebrado en Rionegro, Antioquia, y montaron la planta en Cajicá, en la sabana de Bogotá. Su lema: \"una botella de leche, una botella de salud\". Las botellas se repartían en Bogotá con dos camionetas (Cambio, 13 jul. 2024; Portafolio). Hoy trabaja con más de 11.000 productores de leche (Portafolio; Cambio).\n\nFuentes: Portafolio, Cambio (13 jul. 2024), Alquería (historia oficial).",
+  "hashtags": [
+    "#Alqueria",
+    "#Leche",
+    "#HistoriasDeMarcas",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Alquería: fundada en 1959 por el doctor Jorge Cavelier Jiménez y su hijo Enrique Cavelier Gaviria; visión 'una botella de leche, una botella de salud'",
+      "url": "https://alqueria.com.co/conocenos/nosotros/historia-alqueria-origen"
+    },
+    {
+      "afirmacion": "Jorge Cavelier Jiménez, uno de los primeros urólogos de Colombia, y su hijo fundaron Alquería en 1959 para que la gente no tomara leche cruda; compraron equipos usados de una pasteurizadora quebrada en Rionegro y montaron la planta en la Hacienda La Fagua, en Cajicá; botellas de vidrio repartidas en Bogotá; más de 11.400 proveedores",
+      "url": "https://www.portafolio.co/negocios/empresas/la-historia-detras-del-origen-de-la-lecheria-alqueria-569523"
+    },
+    {
+      "afirmacion": "1959: el urólogo Jorge Cavelier Jiménez y su hijo fundan La Alquería; maquinaria usada de una pasteurizadora quebrada de Rionegro llevada a Cajicá; 'una botella de leche es una botella de salud'; dos camionetas Volkswagen para distribuir en Bogotá; 11.238 productores",
+      "url": "https://cambiocolombia.com/empresas/articulo/2024/7/alqueria-de-un-vaso-de-leche-mas-de-360-millones-de-litros-por-ano"
+    },
+    {
+      "afirmacion": "La familia Cavelier conserva el 65 % de Alquería (2019)",
+      "url": "https://www.semana.com/empresas/articulo/quien-es-el-nuevo-socio-de-alqueria/273175/"
+    }
+  ],
+  "copy": {
+    "gancho": "Un médico se cansó de ver a la gente tomando leche cruda 🥛 Y armó una marca que hoy está en tu nevera.",
+    "cuerpo": "Empezó en 1959 con unas máquinas usadas de una empresa quebrada.",
+    "busqueda": "¿Quién fundó Alquería?"
+  },
+  "fijado": "¿En tu casa la leche era de bolsa o de caja? No se vale decir las dos 👇"
+}

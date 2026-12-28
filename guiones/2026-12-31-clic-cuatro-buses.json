@@ -1,0 +1,272 @@
+{
+  "id": "2026-12-31-clic-cuatro-buses",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién armó la aerolínea [[Clic]]?",
+    "dato": "Empezó con cuatro buses",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Clic (antes Easyfly, renombrada en agosto de 2023 tras perder un pleito con EasyGroup, la dueña de la marca easyJet) vuela a más de 20 destinos en Colombia; en diciembre de 2016 Henry Cubides, empresario de Moniquirá (Boyacá) que empezó con cuatro buses, compró el 40 % y después tomó el control; fundó Coltanques en 1974 (transporte de petróleo), Envía (paquetes) y Metrobus (operador de TransMilenio); murió en enero de 2024",
+  "pregunta_principal": "¿Ya volaste en Clic o sigues fiel a Avianca?",
+  "respuesta": [
+    "el dueño de Envía"
+  ],
+  "promesa": "Día 16",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Clic vuela a más de 20 destinos. Y la armó alguien que empezó con cuatro buses. ¿Quién?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Vuelo inaugural Clic.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "ATR 42 EasyFly.jpg"
+        }
+      ],
+      "destacar": [
+        "20 destinos",
+        "cuatro buses"
+      ],
+      "titulo": "Empezó con [[4 buses]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Antes se llamaba Easyfly. Un pleito con easyJet le cambió el nombre.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "ATR EASYFLY.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Easyfly.JPG"
+        }
+      ],
+      "destacar": [
+        "Easyfly"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Easyfly",
+            "texto": "hasta 2023",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "Clic",
+            "texto": "desde agosto de 2023",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "fecha": "2023"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2016, un empresario boyacense compró el 40 %.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Basilica-moniquira.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Montañas en Boyacá Colombia.jpg"
+        }
+      ],
+      "destacar": [
+        "2016",
+        "40 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "40 %",
+          "etiqueta": "de la aerolínea, en 2016",
+          "progreso": 0.4
+        }
+      ],
+      "fecha": "2016"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Su plata venía de las tractomulas de petróleo.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tanker-truck, tank-truck, truck, semi-trailer, tractor-unit #1388933"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "tanker, truck, tank-truck, highway, road #1181063"
+        }
+      ],
+      "destacar": [
+        "tractomulas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1974",
+          "etiqueta": "nace Coltanques",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Después fundó Envía. Y Metrobus, que opera buses de TransMilenio.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "package, parcel, cardboard, box, delivery #1511683"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "TransMilenio Ave El Dorado BOG 03 2018 7260.jpg"
+        }
+      ],
+      "destacar": [
+        "Envía",
+        "TransMilenio"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Envía · paquetes"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Metrobus · TransMilenio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Era Henry Cubides, el dueño de Envía. Llegó a tener el control de Clic.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "BSC-Avion Easyfly.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "boxes, parcels, deliver, cardboard, package #3883980"
+        }
+      ],
+      "destacar": [
+        "Henry Cubides",
+        "el dueño de Envía"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El dueño de [[Envía]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Murió en enero de 2024.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Aeropuerto Olaya Herrera-Medellin.JPG"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Panorámica del Aeropuerto Olaya Herrera. Medellín. Colombia.JPG"
+        }
+      ],
+      "destacar": [
+        "2024"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "De la carretera [[al aire]]",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme: en el próximo, el Día 16 del reto.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Vuelo inaugural Clic.jpg"
+        }
+      ],
+      "destacar": [
+        "Día 16"
+      ]
+    }
+  ],
+  "caption": "Clic se llamaba Easyfly hasta agosto de 2023, cuando cambió de nombre tras perder un pleito con EasyGroup, la dueña de la marca easyJet (El Colombiano, 20 feb. 2024; Las2orillas, 13 dic. 2023). Hoy tiene más de 20 aviones ATR y vuela a más de 20 destinos en 30 rutas del país (La República, 23 feb. 2026; Aviacionline, 18 feb. 2026).\n\nEn diciembre de 2016, el empresario boyacense Henry Cubides compró, a través de su holding Volant, el 40 % de las acciones de Easyfly (El Tiempo, 8 dic. 2016); después subió su participación y quedó como su principal accionista (Las2orillas, 11 feb. 2018; Portafolio, 20 ene. 2024). Había empezado con cuatro buses, fundó Coltanques en 1974 para transportar petróleo, después Envía y Metrobus, operador de TransMilenio (Valora Analitik e Infobae, 20 ene. 2024). Murió en Bogotá el 19 de enero de 2024.\n\nFuentes: El Tiempo (8 dic. 2016), Las2orillas (11 feb. 2018; 13 dic. 2023), Portafolio (20 ene. 2024), Valora Analitik (20 ene. 2024), Infobae (20 ene. 2024), El Colombiano (20 feb. 2024), La República (23 feb. 2026), Aviacionline (18 feb. 2026).",
+  "hashtags": [
+    "#Clic",
+    "#Aerolineas",
+    "#Envia",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Clic: más de 20 destinos nacionales y 30 rutas; flota de 22 aviones en 2026",
+      "url": "https://www.larepublica.co/empresas/la-aerolinea-clic-incorporo-dos-nuevos-aviones-atr-72-600-para-operaciones-de-2026-4332661"
+    },
+    {
+      "afirmacion": "Clic integró su avión número 21 (febrero de 2026); más de 20 destinos y 30 rutas",
+      "url": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/colombia/clic-incorpora-su-aeronave-numero-21-y-proyecta-llegar-a-22-este-semestre_a699519781e7e6768e88e61c0"
+    },
+    {
+      "afirmacion": "Easyfly cambió su nombre a Clic en agosto de 2023 por una disputa de marca con Easygroup, dueña de EasyJet",
+      "url": "https://www.elcolombiano.com/negocios/aerolinea-clic-comprara-nuevo-aviones-cuantos-aviones-tiene-de-cuanto-es-la-flota-competencia-con-jestmart-KP23792855"
+    },
+    {
+      "afirmacion": "Cubides compró el 40 % de Easyfly en 2016 y luego el 85 %; tras perder el pleito con EasyGroup se llamó Clic desde agosto de 2023; Cubides creó Envía y Metrobus, operador de TransMilenio",
+      "url": "https://www.las2orillas.co/henry-cubides-se-hizo-rico-con-envia-y-transmilenio-y-ahora-le-pelea-a-avianca-con-su-aerolinea-clic/"
+    },
+    {
+      "afirmacion": "Diciembre de 2016: Henry Cubides adquiere, a través de Volant, el 40 % de las acciones ordinarias de Easyfly; es dueño de Coltanques, Colvanes (Envía) y Metrobús",
+      "url": "https://www.eltiempo.com/archivo/documento/CMS-16768801"
+    },
+    {
+      "afirmacion": "Cubides pasó del 40 % al 85 % de Easyfly; fundó Envía en 1996 y compró Metrobus, operador de TransMilenio",
+      "url": "https://www.las2orillas.co/la-movida-de-henry-cubides-para-quedarse-con-easyfly/"
+    },
+    {
+      "afirmacion": "Murió Henry Cubides (19 de enero de 2024), dueño de Envía y Coltanques y principal accionista de Clic",
+      "url": "https://www.portafolio.co/negocios/empresas/murio-henry-cubides-dueno-de-envia-coltanques-y-accionista-de-aerolinea-clic-596482"
+    },
+    {
+      "afirmacion": "Henry Cubides: empezó con cuatro buses; fundó Coltanques en 1974 (transporte de petróleo); después Envía y Metrobus, operador de TransMilenio; adquirió Easyfly y la convirtió en Clic",
+      "url": "https://www.valoraanalitik.com/fallecio-el-empresario-colombiano-henry-cubides-dueno-de-envia-y-coltanques/"
+    },
+    {
+      "afirmacion": "Henry Cubides, de Moniquirá (Boyacá), empezó con cuatro buses; dueño de Envía, Coltanques y Metrobus; dirigía la aerolínea Clic",
+      "url": "https://www.infobae.com/colombia/2024/01/20/fallecio-henry-cubides-empresario-creador-de-envia-y-uno-de-los-referentes-de-la-industria-del-transporte-en-colombia/"
+    }
+  ],
+  "copy": {
+    "gancho": "Clic vuela a más de 20 destinos de Colombia ✈️ Y el que la armó empezó con cuatro buses.",
+    "cuerpo": "Antes se llamaba Easyfly. Al que se quedó con ella lo conoces sin saberlo: seguro le has mandado un paquete.",
+    "busqueda": "¿Quién es el dueño de la aerolínea Clic?",
+    "pregunta": "¿Cuál fue tu primer vuelo: en Avianca, en Clic o en otra?",
+    "envio": "al que siempre manda los regalos de Navidad por encomienda"
+  },
+  "fijado": "¿Vuelo nacional: Avianca, Clic o JetSmart? Dime cuál y por qué 👇"
+}

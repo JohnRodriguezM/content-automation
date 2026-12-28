@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-31-jumbo-contra-ara-quien-llego",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Jumbo]] o [[Ara]]?",
+    "dato": "Uno llegó primero",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Jumbo contra Ara: los dos llegaron a Colombia en 2013. Ara (Jerónimo Martins, Portugal) abrió sus tres primeras tiendas el 13 de marzo de 2013 en el Eje Cafetero (Pereira); Jumbo (Cencosud, Chile) compró las tiendas de Carrefour en octubre de 2012 y en enero de 2013 ya cambiaba letreros en Bogotá (Hayuelos y Calle 170): ganó Jumbo por unos dos meses. Ara arrancó de cero y hoy pasa de 1.700 tiendas",
+  "pregunta_principal": "¿Tú mercas en Jumbo o en Ara?",
+  "respuesta": [
+    "Ganó Jumbo"
+  ],
+  "youtube": {
+    "titulo": "Jumbo contra Ara en Colombia: llegaron el mismo año y uno ganó por dos meses. ¿Cuál?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Jumbo y Ara llegaron a Colombia el mismo año. Uno ganó por dos meses. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Jumbo Suba Btá.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Ara Bog 1mayo.jpg"
+        }
+      ],
+      "destacar": [
+        "el mismo año",
+        "dos meses"
+      ],
+      "titulo": "Ganó por [[dos meses]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara es de Jerónimo Martins, de Portugal.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Jerónimo Martins Grand Auditorium.jpg"
+        }
+      ],
+      "destacar": [
+        "Portugal"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "lisboa",
+          "etiqueta": "Ara · Jerónimo Martins"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Abrió las tres primeras el 13 de marzo de 2013.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Pereira desde La Alquería (norte de la ciudad) (15007054268).jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas ara Cll 80 Bogotá.jpg"
+        }
+      ],
+      "destacar": [
+        "13 de marzo"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "13 MAR",
+          "etiqueta": "2013 · Eje Cafetero",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "MAR. 2013"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Jumbo es de Cencosud, de Chile. Y no empezó de cero.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Oficinas centrales Cencosud, Las Condes, Santiago 20260731.jpg"
+        }
+      ],
+      "destacar": [
+        "Cencosud"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "No empezó [[de cero]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Le compró a Carrefour sus tiendas en Colombia, a finales de 2012.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Carrefour de la 19.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Entrada Carrefour Sogamoso.jpg"
+        }
+      ],
+      "destacar": [
+        "Carrefour"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Carrefour",
+            "texto": "hasta 2012",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "Jumbo",
+            "texto": "desde 2013",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "fecha": "2012"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] En enero de 2013 ya cambiaba letreros en Bogotá. Ganó Jumbo.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Jumbo Plaza imp Btá.jpg"
+        }
+      ],
+      "destacar": [
+        "enero de 2013",
+        "Ganó Jumbo"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "ENE",
+          "etiqueta": "2013 · Hayuelos y Calle 170",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "ENE. 2013"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Ara arrancó de cero. Hoy pasa de 1.700 tiendas.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas Ara Cúcuta my 2021.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Ara Cúcuta feb 2022.jpg"
+        }
+      ],
+      "destacar": [
+        "1.700"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1.700",
+          "etiqueta": "tiendas Ara en 2026",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú mercas en Jumbo o en Ara?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Jumbo Suba Btá.jpg"
+        }
+      ],
+      "destacar": [
+        "Jumbo",
+        "Ara"
+      ]
+    }
+  ],
+  "caption": "¿Jumbo o Ara? Los dos llegaron a Colombia en 2013. Cencosud, la chilena dueña de Jumbo, le compró a Carrefour sus tiendas en el país en octubre de 2012, y a mediados de enero de 2013 ya había cambiado los letreros de Hayuelos y la Calle 170, en Bogotá (La República, 19 ene. 2013; Diario Financiero, 22 ene. 2013).\n\nAra, de la portuguesa Jerónimo Martins, abrió sus tres primeras tiendas el 13 de marzo de 2013 en el Eje Cafetero, la primera en Pereira (Jerónimo Martins; Noticias RCN, 20 ago. 2026). Arrancó sin tiendas compradas y a septiembre de 2026 tenía 1.721 (Pulzo, 18 nov. 2026).\n\nFuentes: La República (19 ene. 2013), Diario Financiero (22 ene. 2013), Jerónimo Martins, Noticias RCN (20 ago. 2026), Pulzo (18 nov. 2026).",
+  "hashtags": [
+    "#Jumbo",
+    "#TiendasAra",
+    "#Supermercados",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cencosud inició el cambio de Carrefour a Jumbo: remodelaciones de Hayuelos y la Calle 170 en Bogotá (19 de enero de 2013); compró los puntos de venta de Carrefour en octubre de 2012",
+      "url": "https://www.larepublica.co/empresas/cencosud-inicio-el-cambio-de-carrefour-a-jumbo-con-politicas-de-mejor-servicio-2029631"
+    },
+    {
+      "afirmacion": "Cencosud inició cambio de marca Carrefour a Jumbo en Colombia desde la semana anterior (22 de enero de 2013): Hayuelos y Calle 170",
+      "url": "https://www.df.cl/empresas/cencosud-inicio-cambio-de-marca-carrefour-a-jumbo-en-colombia"
+    },
+    {
+      "afirmacion": "Las tres primeras tiendas Ara abrieron el 13 de marzo de 2013, en la región cafetera",
+      "url": "https://feed.jeronimomartins.com/business/our-business/ara-ten-years-of-spreading-wings"
+    },
+    {
+      "afirmacion": "La primera tienda Ara abrió en marzo de 2013 en Pereira; Jerónimo Martins, grupo portugués de Lisboa; más de 1.700 tiendas",
+      "url": "https://www.noticiasrcn.com/economia/tiendas-ara-dueno-quien-es-1052487"
+    },
+    {
+      "afirmacion": "Ara: 1.721 tiendas a septiembre de 2026",
+      "url": "https://www.pulzo.com/economia/tiendas-ara-aporto-128--ventas-mundiales-jeronimo-martins-crece-PP5355371A"
+    },
+    {
+      "afirmacion": "Cencosud oficializó la compra de las tiendas de Carrefour en Colombia (octubre de 2012)",
+      "url": "https://cooperativa.cl/noticias/economia/retail/supermercados/cencosud-oficializo-compra-de-hipermercados-carrefour-en-colombia/2012-10-18/210943.html"
+    },
+    {
+      "afirmacion": "Cencosud, de la familia Paulmann (Chile), opera Jumbo, Metro y Easy en Colombia",
+      "url": "https://www.portafolio.co/negocios/empresas/estas-tiendas-cerro-cencosud-duenos-de-jumbo-en-colombia-636666"
+    }
+  ],
+  "copy": {
+    "gancho": "Jumbo y Ara llegaron a Colombia el mismo año 🛒 Y uno le ganó al otro por apenas dos meses.",
+    "cuerpo": "Uno compró tiendas ya hechas. El otro empezó de cero en una ciudad intermedia.",
+    "busqueda": "¿Qué llegó primero a Colombia, Jumbo o Ara?",
+    "envio": "al que hace mercado en Ara de semana y en Jumbo de quincena"
+  },
+  "fijado": "Voto abierto: 1️⃣ Jumbo o 2️⃣ Ara. Escribe tu número y te digo cómo va 👇"
+}
