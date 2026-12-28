@@ -306,7 +306,7 @@ async function crearCarrusel(v, cuando) {
       description: v.texto, auto_add_music: true, content_preview_confirmed: true, express_consent_given: true,
     },
   };
-  const cancion = await musicaCarrusel(v.id);
+  const cancion = v.cancion || await musicaCarrusel(v.id);
   if (cancion) body.tiktokSettings.musicSoundInfo = { musicSoundId: cancion };
   if (cuando === "ahora") body.publishNow = true;
   else { body.scheduledFor = `${cuando}:00`; body.timezone = "America/Bogota"; }
@@ -449,6 +449,18 @@ async function main() {
   await resolverCuentas();
   if (!REDES.length) { log("Ninguna red con cuenta: no se publica nada."); return; }
   const e = await leerEstado();
+
+  // 28-dic: un post de fotos por fuera del calendario, cuando John lo pide (post-suelto.yml): SUELTO = carpeta con post.json y las fotos
+  if (MODO === "suelto") {
+    const dir = process.env.SUELTO, p = JSON.parse(await readFile(path.join(dir, "post.json"), "utf8")).tiktok, clave = `suelto:${ITEM}`;
+    if (hecho(e, "tiktok", clave)) { log(`  TT: ${clave} ya está en el estado; no lo publico dos veces`); return; }
+    const post = await crearCarrusel({ id: ITEM, laminas: p.fotos.map((f) => path.join(dir, path.basename(f))), titulo: p.titulo, texto: p.texto, cancion: p.cancion }, "ahora");
+    e.posts.tiktok[clave] = { postId: post?._id, franja: "suelto", cuando: "ahora", estado: post?.status, url: entrada(post, "tiktok").platformPostUrl || "", en: new Date().toISOString() };
+    log(`  TT ${post?.status === "published" ? "✔" : "→"} ${clave} ${post?.status} ${e.posts.tiktok[clave].url}`);
+    await guardarEstado(e);
+    if (post?.status === "failed") throw new Error(`TikTok: ${JSON.stringify(entrada(post, "tiktok")).slice(0, 300)}`);
+    return;
+  }
 
   if (MODO === "carrusel") {
     for (const id of ITEM.split(",").map((x) => x.trim().replace(/^carrusel:/, "")).filter(Boolean)) {

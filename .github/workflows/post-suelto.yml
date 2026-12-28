@@ -1,0 +1,64 @@
+name: Post suelto
+
+# Un post por fuera del calendario, cuando John lo pide ("sube los de ig y tiktok ya mismo", 28-dic). Lo que se va a publicar viaja en la rama
+# suelto/<nombre>, carpeta _suelto/: post.json, las fotos de TikTok (JPG) y el video de Instagram con su portada. Al final se borra la rama.
+#   post.json: {"tiktok": {"titulo", "texto", "fotos": ["1.jpg", …], "cancion": "<clip.id de la Commercial Music Library>"},
+#               "ig": {"texto", "video": "reel.mp4", "portada": "portada.jpg"}}
+# TikTok no deja fotos sin canción de esa biblioteca, e Instagram no deja ponerle música a un carrusel por la API: por eso allá va en video.
+on:
+  workflow_dispatch:
+    inputs:
+      nombre: { description: "La rama es suelto/<nombre>", required: true }
+      redes: { description: "tiktok,ig", required: false, default: "tiktok,ig" }
+
+permissions:
+  contents: write
+
+jobs:
+  tiktok:
+    if: contains(inputs.redes, 'tiktok')
+    concurrency: { group: publicar-tiktok-john, cancel-in-progress: false }
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env: { DUENO: john, ZERNIO_API_KEY: "${{ secrets.ZERNIO_API_KEY_JOHN }}", MODO: suelto, ITEM: "${{ inputs.nombre }}", SUELTO: _rama/_suelto }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: "suelto/${{ inputs.nombre }}", path: _rama }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node pipeline/publicar-tiktok.mjs
+      - name: Guardar estado
+        if: always()
+        run: |
+          [ -z "$(git status --porcelain publicar/)" ] && exit 0
+          git config user.name "publicador-john"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publicar/; git commit -q -m "Post suelto en TikTok [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+  ig:
+    if: contains(inputs.redes, 'ig')
+    concurrency: { group: publicar-meta-john, cancel-in-progress: false }
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { DUENO: john, META_TOKEN: "${{ secrets.META_TOKEN }}", GH_TOKEN: "${{ github.token }}", ETIQUETA_IA: "${{ vars.ETIQUETA_IA }}", REDES: ig, MODO: suelto, ITEM: "${{ inputs.nombre }}", SUELTO: _rama/_suelto }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: "suelto/${{ inputs.nombre }}", path: _rama }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node pipeline/publicar-meta.mjs publicar
+      - name: Guardar estado
+        if: always()
+        run: |
+          [ -z "$(git status --porcelain publicar/)" ] && exit 0
+          git config user.name "publicador-john"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publicar/; git commit -q -m "Post suelto en Instagram [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+  limpiar:
+    needs: [tiktok, ig]
+    if: always() && !failure() && !cancelled()
+    runs-on: ubuntu-latest
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - run: gh api -X DELETE "repos/${{ github.repository }}/git/refs/heads/suelto/${{ inputs.nombre }}" || true

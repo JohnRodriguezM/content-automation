@@ -696,6 +696,19 @@ async function publicar() {
     return guardarEstado(e);
   }
 
+  // 28-dic: un reel por fuera del calendario, cuando John lo pide (post-suelto.yml): SUELTO = carpeta con post.json, el video y la portada
+  if (MODO === "suelto") {
+    await mkdir(TMP, { recursive: true });
+    const dir = process.env.SUELTO, p = JSON.parse(await readFile(path.join(dir, "post.json"), "utf8")).ig, item = `suelto:${ITEM}`;
+    if (Object.values(e.franjas).some((f) => f.item === item && f.ig?.ok)) { log(`${item} ya está en el estado; no lo publico dos veces`); return; }
+    const reg = { item };
+    await publicarEn(reg, { item, nombre: p.video, mp4: path.join(dir, path.basename(p.video)), portada: path.join(dir, path.basename(p.portada)), caption: p.texto }, false);
+    e.franjas[`manual ${new Date().toISOString().slice(0, 16)}`] = reg;
+    await guardarEstado(e);
+    if (!reg.ig?.ok) throw new Error(`Instagram: ${reg.ig?.error || "no salió"}`);
+    return;
+  }
+
   if (MODO === "carrusel") {
     const ids = ITEM.split(",").map((x) => x.trim().replace(/^carrusel:/, "")).filter(Boolean);
     if (!ids.length) throw new Error("ITEM: ids de guion separados por coma");

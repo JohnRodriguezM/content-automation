@@ -63,7 +63,7 @@ jobs:
       COLLAB: ${{ inputs.collab }}
       ETIQUETA_IA: ${{ matrix.dueno == 'sebas' && (vars.ETIQUETA_IA_SEBAS || 'no') || vars.ETIQUETA_IA }}
       REDES: ${{ inputs.redes || (matrix.dueno == 'sebas' && vars.REDES_META_SEBAS) || 'ig,fb' }}
-      ZERNIO_API_KEY: ${{ matrix.dueno != 'sebas' && secrets.ZERNIO_API_KEY || '' }} # mensajes por comentario (pipeline/mensajes.mjs)
+      ZERNIO_API_KEY: ${{ matrix.dueno != 'sebas' && secrets.ZERNIO_API_KEY_JOHN || '' }} # mensajes por comentario (pipeline/mensajes.mjs)
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
       RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
