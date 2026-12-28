@@ -319,6 +319,9 @@ const preguntaFinal = (g: Guion, titulo: string, pregunta: string) => {
   return `${limpia(q)} 👇`;
 };
 
+/** Los mensajes por comentario solo se ofrecen cuando ya funcionan de verdad (publicar/mensajes.json, `activo`). */
+const mensajesListos = () => { try { return JSON.parse(readFileSync(path.join(process.cwd(), "publicar/mensajes.json"), "utf8")).activo === true; } catch { return false; } };
+
 export function captionInstagram(g: Guion) {
   const p = partes(g);
   const m = marcaDe(g);
@@ -346,6 +349,7 @@ export function captionInstagram(g: Guion) {
     primeraLinea(g, p.titulo, p.gancho),
     conBusqueda(g, cuerpoCorto(g, p.parrafos, ia || esTema(g) ? 420 : 300)),
     preguntaFinal(g, p.titulo, p.pregunta),
+    g.dm && mensajesListos() ? `💬 Comenta ${g.dm.palabra.toUpperCase()} y te mando por privado ${g.dm.promesa}.` : "",
     llamadoMarca(g, "instagram"),
     [g.dia ? "" : `📤 Mándaselo ${envio}.`, seguirPor(g, "ig")].filter(Boolean).join("\n"),
     m.buscador ? `🔎 En el enlace del perfil: el dueño de cualquier marca${hayCanal(g) ? " y mi canal de WhatsApp" : ""}.` : "",

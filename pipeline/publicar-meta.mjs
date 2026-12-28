@@ -33,6 +33,7 @@
  * Nunca imprime tokens.
  */
 import { readFileSync } from "node:fs";
+import { crearMensaje } from "./mensajes.mjs";
 import { readFile, writeFile, mkdir, appendFile, rm, readdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -506,6 +507,7 @@ async function publicarEn(reg, v, ensayo) {
       const r = await PUBLICAR[red](v, ensayo);
       reg[red] = { ok: !ensayo, ...r, en: new Date().toISOString() };
       log(`  ${red.toUpperCase()} ✔ ${r.permalink || JSON.stringify(r)} (${Math.round((Date.now() - t0) / 1000)} s)`);
+      if (red === "ig" && !ensayo && r.id && v.item?.startsWith("corto:") && DUENO === "john") reg.ig.mensaje = (await crearMensaje({ id: v.item.slice(6), post: r.id, log })) || undefined;
       await resumen(`- ${red.toUpperCase()} ✔ ${v.item} ${r.permalink ? `[ver](${r.permalink})` : "(ensayo)"}`);
     } catch (e) {
       if (e.omitir) {

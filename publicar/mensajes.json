@@ -1,0 +1,5 @@
+{
+ "activo": false,
+ "nota": "Mensajes privados de Instagram al que comenta la palabra de cada video (campo `dm` del guion; pipeline/mensajes.mjs). Pasa a true cuando la cuenta de Instagram esté conectada en Zernio y una prueba real haya llegado. Con false no se ofrece nada en los textos ni se crea nada.",
+ "perfil": "6a38483ec054962b4c4be15c"
+}

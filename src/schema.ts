@@ -304,6 +304,15 @@ export const guionSchema = z.object({
   caption: z.string().max(1800), // + crédito + hashtags debe quedar bajo 2.200 (Instagram)
   // Comentario que la cuenta fija en TikTok (anunciar.mjs): un dato que no cabía en el video o la opinión de John, y una pregunta
   fijado: z.string().max(145).optional(),
+  // Mensaje privado de Instagram al que comente la palabra de ESTE video (John, 28-dic: "va a cambiar para todos los videos"; pipeline/mensajes.mjs).
+  // Solo si hay algo real que mandar. TikTok no deja mandar privados al que comenta desde Colombia: el video no lo dice en voz alta, va en el texto de Instagram.
+  //   palabra: "truco" · promesa: lo que recibe ("las 3 frases para que ChatGPT admita que no sabe") · mensaje: el privado · boton: el enlace
+  dm: z.object({
+    palabra: z.string().regex(/^[\p{L}\d]{3,14}$/u, "una sola palabra de 3 a 14 letras"),
+    promesa: z.string().max(90),
+    mensaje: z.string().min(10).max(600),
+    boton: z.object({ texto: z.string().max(20), url: z.string().url() }).optional(),
+  }).optional(),
   // Texto para publicar, escrito a mano (22-dic): sin la respuesta, que está en el video. Sin `copy`, captions.ts lo arma
   // con el caption quitando las frases que la revelan.
   //   gancho: lo único que se ve antes del "más" (con el nombre de la marca) · cuerpo: 1-3 frases que dan ganas de ver
