@@ -1,0 +1,216 @@
+{
+  "id": "2026-12-30-millonarios-amber-capital-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué más controla el dueño de [[Millonarios]]?",
+    "dato": "Lo oyes a diario",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de Millonarios: Joseph Oughourlian, que controla Millonarios con Amber Capital, es presidente de Prisa (presidente no ejecutivo desde feb. 2021, La República; sigue presidente en dic. 2026, El Independiente). Amber tiene el 29,72 % de Prisa y es su principal accionista desde al menos 2018 (Maldita.es, 2026). Prisa es dueña de El País y de Caracol Radio y W Radio en Colombia (Valora Analitik, feb. 2025); en enero de 2026 W Radio y Caracol Radio se fusionaron (Valora Analitik, 9 ene. 2026)",
+  "pregunta_principal": "¿Qué más controla el dueño de Millonarios en Colombia?",
+  "respuesta": [
+    "Caracol Radio"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que un francés controla Millonarios. Pero también manda en algo que oyes. ¿Qué?",
+      "titulo": "Algo que [[oyes]]",
+      "destacar": [
+        "francés",
+        "oyes"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Estadio El Campin vacío.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "microphone, broadcast, radio, on-air, studio #3153963"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "radio, transistor-radio, portable-radio, vintage, retro #4333412"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Joseph Oughourlian preside un grupo de medios español.",
+      "segun": "según El Independiente",
+      "fecha": "DIC. 2026",
+      "destacar": [
+        "preside"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Presidente de un [[grupo de medios]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Su fondo, Amber Capital, tiene casi el 30 % de ese grupo.",
+      "segun": "según Maldita.es",
+      "destacar": [
+        "30 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "29,7 %",
+          "etiqueta": "del grupo es de Amber",
+          "progreso": 0.297,
+          "icono": "documentos"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "microphone, mic, condenser, studio, recording #2130806"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Es su mayor accionista desde, al menos, 2018.",
+      "fecha": "2018",
+      "destacar": [
+        "mayor accionista"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El [[mayor]] accionista",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Ese grupo es Prisa, el dueño de El País, en España.",
+      "destacar": [
+        "Prisa",
+        "El País"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Se llama [[Prisa]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Sede de El País en Madrid.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en enero fusionó sus dos grandes emisoras de Colombia.",
+      "segun": "según Valora Analitik",
+      "fecha": "ENE. 2026",
+      "destacar": [
+        "fusionó",
+        "Colombia"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "Valora Analitik",
+          "fecha": "9 ene. 2026",
+          "titular": "W Radio y Caracol Radio se fusionan",
+          "resaltar": "se fusionan"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "radio, tube-radio, vintage-radio, wooden-cabinet, retro #1954856"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Una es Caracol Radio. El de Millonarios también manda en tu radio.",
+      "destacar": [
+        "Caracol Radio"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Prisa es dueña de [[Caracol Radio]]",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Caracol Radio Bogotá jul 2019.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Estadio Nemesio Campin 2024.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo al hincha de Millonarios que oye Caracol.",
+      "destacar": [],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Estadio El Campin vacío.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Qué más controla el dueño de Millonarios? Joseph Oughourlian, el francés que controla el club a través de Amber Capital, es presidente de Prisa: el consejo lo nombró presidente no ejecutivo en febrero de 2021 (La República, 23 feb. 2021) y en diciembre de 2026 sigue en el cargo (El Independiente, 18 dic. 2026).\n\nAmber Capital tiene el 29,72 % de Prisa y es su principal accionista desde, al menos, 2018 (Maldita.es, 2026). Prisa es la dueña de El País en España y de Caracol Radio y W Radio en Colombia (Valora Analitik, 16 feb. 2025).\n\nEn enero de 2026, W Radio y Caracol Radio se fusionaron (Valora Analitik, 9 ene. 2026). En la medición ECAR que cita ese medio, Caracol Radio tenía 705.452 oyentes y W Radio 704.730.\n\nFuentes: La República (23 feb. 2021), El Independiente (18 dic. 2026), Maldita.es (28 may. 2026), Valora Analitik (16 feb. 2025 y 9 ene. 2026).",
+  "copy": {
+    "gancho": "El francés que controla Millonarios no solo manda en El Campín 📻 También está detrás de algo que suena en millones de casas.",
+    "cuerpo": "Su fondo es el mayor accionista de un grupo de medios español que tiene negocios grandes en Colombia.",
+    "busqueda": "¿Quién es el dueño de Millonarios y qué más tiene?",
+    "pregunta": "¿Dónde oyes radio: en el carro, en la casa o en el trabajo?",
+    "envio": "al hincha de Millonarios que no se pierde la radio"
+  },
+  "fijado": "¿Tú todavía oyes radio? 1️⃣ Todos los días 2️⃣ Solo en el carro 3️⃣ Ya no. Escribe tu número 👇",
+  "hashtags": [
+    "#Millonarios",
+    "#Prisa",
+    "#Radio",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Oughourlian, dueño de Amber Capital, nombrado presidente no ejecutivo de Prisa en feb. 2021; Amber tenía 29,8 %; Amber es dueña de Millonarios",
+      "url": "https://www.larepublica.co/empresas/grupo-prisa-tiene-nuevo-presidente-joseph-oughourlian-dueno-de-amber-capital-3130150"
+    },
+    {
+      "afirmacion": "Oughourlian sigue como presidente de Prisa (18 dic. 2026)",
+      "url": "https://www.elindependiente.com/economia/2026/12/18/prisa-joseph-oughourlian-indra/"
+    },
+    {
+      "afirmacion": "Amber Capital tiene el 29,72 % de Prisa y es principal accionista desde al menos 2018; Oughourlian fundó Amber en 2005 y preside Prisa",
+      "url": "https://maldita.es/desinfo/20260528/el-fondo-amber-de-capital-judio-ha-comprado-el-grupo-prisa-cadena-ser-y-el-pais-por-eso-no-publican-nada-sobre-gaza-y-la-informacion-sobre-zapatero-es-igual-que-en-el-mundo-abc-y-la-razon/"
+    },
+    {
+      "afirmacion": "Grupo Prisa, dueño de Caracol Radio, W Radio y El País",
+      "url": "https://www.valoraanalitik.com/grupo-prisa-buscara-dividir-sus-negocios-en-latinoamerica/"
+    },
+    {
+      "afirmacion": "W Radio y Caracol Radio se fusionan desde enero de 2026; oyentes ECAR; titular",
+      "url": "https://www.valoraanalitik.com/?p=542918"
+    }
+  ]
+}
