@@ -3,7 +3,7 @@
   "pilar": "biografias",
   "narrador": "john",
   "portada": {
-    "texto": "¿Quién armó la aerolínea [[Clic]]?",
+    "texto": "¿Quién se quedó con [[Clic]]?",
     "dato": "Empezó con cuatro buses",
     "foto": "1.1",
     "serie": "¿De quién es?"
@@ -17,7 +17,7 @@
   "escenas": [
     {
       "bloque": "gancho",
-      "narracion": "[curious] Clic vuela a más de 20 destinos. Y la armó alguien que empezó con cuatro buses. ¿Quién?",
+      "narracion": "[curious] Clic vuela a más de 20 destinos. Y se la quedó alguien que empezó con cuatro buses. ¿Quién?",
       "imagenes": [
         {
           "fuente": "commons",
@@ -26,6 +26,14 @@
         {
           "fuente": "commons",
           "busqueda": "ATR 42 EasyFly.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "bus, interior, seat, aisle, passenger #1282252"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "bus, model, miniature, toy, vehicle #1738135"
         }
       ],
       "destacar": [
@@ -215,7 +223,7 @@
       ]
     }
   ],
-  "caption": "Clic se llamaba Easyfly hasta agosto de 2023, cuando cambió de nombre tras perder un pleito con EasyGroup, la dueña de la marca easyJet (El Colombiano, 20 feb. 2024; Las2orillas, 13 dic. 2023). Hoy tiene más de 20 aviones ATR y vuela a más de 20 destinos en 30 rutas del país (La República, 23 feb. 2026; Aviacionline, 18 feb. 2026).\n\nEn diciembre de 2016, el empresario boyacense Henry Cubides compró, a través de su holding Volant, el 40 % de las acciones de Easyfly (El Tiempo, 8 dic. 2016); después subió su participación y quedó como su principal accionista (Las2orillas, 11 feb. 2018; Portafolio, 20 ene. 2024). Había empezado con cuatro buses, fundó Coltanques en 1974 para transportar petróleo, después Envía y Metrobus, operador de TransMilenio (Valora Analitik e Infobae, 20 ene. 2024). Murió en Bogotá el 19 de enero de 2024.\n\nFuentes: El Tiempo (8 dic. 2016), Las2orillas (11 feb. 2018; 13 dic. 2023), Portafolio (20 ene. 2024), Valora Analitik (20 ene. 2024), Infobae (20 ene. 2024), El Colombiano (20 feb. 2024), La República (23 feb. 2026), Aviacionline (18 feb. 2026).",
+  "caption": "La aerolínea la fundó Alfonso Ávila como Easyfly y vuela desde 2008 (Portafolio, 13 jul. 2022). Se llamó así hasta agosto de 2023, cuando cambió de nombre tras perder un pleito con EasyGroup, la dueña de la marca easyJet (El Colombiano, 20 feb. 2024; Las2orillas, 13 dic. 2023). Hoy tiene más de 20 aviones ATR y vuela a más de 20 destinos en 30 rutas del país (La República, 23 feb. 2026; Aviacionline, 18 feb. 2026).\n\nEn diciembre de 2016, el empresario boyacense Henry Cubides compró, a través de su holding Volant, el 40 % de las acciones de Easyfly (El Tiempo, 8 dic. 2016); después subió su participación y quedó como su principal accionista (Las2orillas, 11 feb. 2018; Portafolio, 20 ene. 2024). Había empezado con cuatro buses, fundó Coltanques en 1974 para transportar petróleo, después Envía y Metrobus, operador de TransMilenio (Valora Analitik e Infobae, 20 ene. 2024). Murió en Bogotá el 19 de enero de 2024.\n\nFuentes: El Tiempo (8 dic. 2016), Las2orillas (11 feb. 2018; 13 dic. 2023), Portafolio (20 ene. 2024), Valora Analitik (20 ene. 2024), Infobae (20 ene. 2024), El Colombiano (20 feb. 2024), La República (23 feb. 2026), Aviacionline (18 feb. 2026).",
   "hashtags": [
     "#Clic",
     "#Aerolineas",
@@ -224,6 +232,10 @@
     "#MarcasDeColombia"
   ],
   "fuentes": [
+    {
+      "afirmacion": "Easyfly la concibió Alfonso Ávila, su fundador y presidente por más de 15 años; inició operaciones regulares en enero de 2008",
+      "url": "https://www.portafolio.co/negocios/empresas/alfonso-avila-fundador-y-presidente-de-easyfly-sale-de-la-empresa-568034"
+    },
     {
       "afirmacion": "Clic: más de 20 destinos nacionales y 30 rutas; flota de 22 aviones en 2026",
       "url": "https://www.larepublica.co/empresas/la-aerolinea-clic-incorporo-dos-nuevos-aviones-atr-72-600-para-operaciones-de-2026-4332661"
@@ -262,8 +274,8 @@
     }
   ],
   "copy": {
-    "gancho": "Clic vuela a más de 20 destinos de Colombia ✈️ Y el que la armó empezó con cuatro buses.",
-    "cuerpo": "Antes se llamaba Easyfly. Al que se quedó con ella lo conoces sin saberlo: seguro le has mandado un paquete.",
+    "gancho": "Clic vuela a más de 20 destinos de Colombia ✈️ Y el que se quedó con ella empezó con cuatro buses.",
+    "cuerpo": "Antes se llamaba Easyfly. Al que la compró lo conoces sin saberlo: seguro has mandado un paquete con otra de sus empresas.",
     "busqueda": "¿Quién es el dueño de la aerolínea Clic?",
     "pregunta": "¿Cuál fue tu primer vuelo: en Avianca, en Clic o en otra?",
     "envio": "al que siempre manda los regalos de Navidad por encomienda"
