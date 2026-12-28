@@ -262,13 +262,15 @@ function conBusqueda(g: Guion, cuerpo: string) {
 // Cierto siempre: la respuesta va en la segunda mitad del video (lo exige el validador)
 const REMATES = ["Está en el video 👀", "Lo digo en el video.", "La respuesta sale cerca del final 👀", "Te lo cuento en el video."];
 
+/** Desde cuándo se cuenta "lo próximo": ahora, o la hora en que va a salir (TEXTO_PARA, hora de Bogotá; la manda textos.mjs). */
+const DESDE = /^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(process.env.TEXTO_PARA ?? "") ? new Date(`${process.env.TEXTO_PARA}:00-05:00`) : new Date();
 /** Por qué seguir: el próximo video de esa red, con su título (nunca su respuesta). Si no hay uno cerca, la promesa de siempre. */
 function seguirPor(g: Guion, red: Red, carrusel = false) {
   const verbo = red === "youtube" ? "🔔 Suscríbete" : "➕ Sígueme";
   if (esIA(g)) return `${verbo}: te explico la IA como ingeniero, sin humo.`;
   if (esTema(g)) return `${verbo}: te explico lo que pasa en Colombia y quién está detrás.`;
   if (g.dia) return `${verbo} para ver qué marca dice que sí primero.`;
-  const s = siguiente(g.id, red, new Date(), { carrusel });
+  const s = siguiente(g.id, red, DESDE, { carrusel });
   if (!s) return `${verbo}: ${LEMA[0].toLowerCase()}${LEMA.slice(1)}`;
   if (s.dia) return `${verbo}: lo próximo es ${s.titulo.replace(/ del reto$/, "")} hasta que una marca me dé una entrevista.`;
   return / contra /.test(s.titulo) && !s.titulo.includes("?") ? `${verbo}: la próxima pelea es ${s.titulo}.` : `${verbo}, que lo próximo es: ${s.titulo}`;

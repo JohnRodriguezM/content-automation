@@ -8,6 +8,10 @@ on:
       guiones:
         description: "Guiones separados por espacio (ej. guiones/2026-12-10-arriendo-local-2027.json)"
         required: true
+      para:
+        description: "Cuándo va a salir (2026-12-28T12:00, hora de Bogotá): la última lámina anuncia el video que sigue desde ahí. Vacío = ahora"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -29,6 +33,7 @@ jobs:
       - name: Láminas
         env:
           GUIONES: ${{ inputs.guiones }}
+          PARA: ${{ inputs.para }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |

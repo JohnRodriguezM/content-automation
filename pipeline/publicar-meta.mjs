@@ -254,6 +254,9 @@ async function preparar(item) {
       rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${ref}-${D.narrador}*`, "--filter", `+ ${ref}-portada.jpg`, "--filter", "- **")
         .split("\n").filter(Boolean);
     }
+    // Los de antes del 2-dic que no son de marcas colombianas (Lamborghini…) quedaron solo en las otras carpetas de ig-john, con número adelante
+    if (!rutas.some((x) => x.endsWith(".mp4")))
+      rutas = rclone("lsf", "drive:ig-john/", "-R", "--files-only", "--include", `*${ref}-${D.narrador}*`, "--include", `*${ref}-portada.jpg`).split("\n").filter(Boolean).map((n) => `ig-john/${n}`);
     // Copias de revisión (.liviana.mp4 de hoja-video.yml, .crudo.mp4) nunca se publican: solo el render final.
     // Si hay versión de cine y la de antes (respaldo), sale la de cine.
     const finales = rutas.filter((x) => x.endsWith(".mp4") && !x.endsWith("-yt.mp4") && !/\.(liviana|crudo)\.mp4$/.test(x)), n = finales.find((x) => x.endsWith("-cine.mp4")) ?? finales[0];

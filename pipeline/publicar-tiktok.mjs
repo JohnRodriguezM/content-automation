@@ -231,12 +231,15 @@ async function avisarHuecos(e, ahora) {
 
 // ---------- carruseles de fotos (solo TikTok) ----------
 const CARRUSELES = DUENO !== "john" ? (D.carruseles?.tiktok || []) : [
-  { hora: "12:00", corto: "07:30", desde: "2026-12-11" },
+  // Desde el 28-dic (vía libre de John, 27-dic): el de las 12:00 es el de un hit reciente que no tuvo carrusel (los de las 12:30 y 21:45 nunca
+  // tenían), escogido por día en temas/carruseles-12.json. Los de la 07:30 bajaron de ~4.800 vistas (11-17 dic) a ~260 (22-27 dic). Un día sin
+  // hit en la lista usa el de la 07:30, como siempre.
+  { hora: "12:00", corto: "07:30", desde: "2026-12-11", lista: "temas/carruseles-12.json" },
   { hora: "20:45", corto: "19:30", desde: "2026-12-11" },
 ];
 
 /** Láminas y texto de TikTok del carrusel de un guion. */
-async function prepararCarrusel(id) {
+async function prepararCarrusel(id, para = "") {
   const fecha = id.slice(0, 10);
   let rutas = [];
   for (const carpeta of carpetasDe(fecha)) {
@@ -247,7 +250,7 @@ async function prepararCarrusel(id) {
     rutas = rclone("lsf", "drive:", "-R", "--files-only", "--filter", "- ig-john/**", "--filter", `+ ${id}-${D.narrador}*`, "--filter", "- **").split("\n").filter(Boolean);
   const laminas = rutas.filter((x) => /-carrusel-\d+\.jpg$/.test(x)).sort();
   const txt = rutas.find((x) => x.endsWith(".descripcion.txt") && !x.includes("sin-voz")) ?? rutas.find((x) => x.endsWith(".descripcion.txt"));
-  const fresco = D.narrador === "john" ? textosAlDia(id, log) : null; // el del carrusel no es una copia del texto del video
+  const fresco = D.narrador === "john" ? textosAlDia(id, log, "", para) : null; // el del carrusel no es una copia del texto del video
   if (laminas.length < 2 || (!txt && !fresco)) throw new Error(`no está el carrusel en Drive (${id}-${D.narrador}-carrusel-*.jpg: ${laminas.length}, texto: ${txt ? "sí" : "no"})`);
   let texto = fresco?.carrusel;
   if (!texto) {
@@ -321,14 +324,19 @@ async function carruselesTikTok(e, ahora) {
     const horas = (horaFranja(hoy, c.hora) - ahora) / 3600e3;
     // Ventana de 4 h, como el archivo de YouTube: la corrida de las 17:47 ya deja programado el de las 20:45.
     if (horas > VENTANA_ARCHIVO || horas < -TARDE) continue;
-    const corto = h.find((x) => x.narrador === D.narrador && esDelDia(x, hoy) && x.franja === c.corto && x.publicado !== true);
+    // Uno por franja y por día: si el de hoy ya salió (o quedó programado), no se le suma otro
+    if (Object.entries(e.posts.tiktok).some(([k, p]) => k.startsWith("carrusel:") && p?.franja === `carrusel ${c.hora}` && hecho(e, "tiktok", k) && (String(p.cuando).startsWith(hoy) || (p.en && fechaBogota(new Date(p.en)) === hoy)))) continue;
+    let elegido = null;
+    if (c.lista) try { elegido = JSON.parse(await readFile(c.lista, "utf8")).dias?.[hoy] || null; } catch { /* sin lista: el de siempre */ }
+    if (elegido && hecho(e, "tiktok", `carrusel:${elegido}`)) elegido = null; // ya había salido otro día: va el de siempre
+    const corto = elegido ? { id: elegido } : h.find((x) => x.narrador === D.narrador && esDelDia(x, hoy) && x.franja === c.corto && x.publicado !== true);
     if (!corto) continue;
     const clave = `carrusel:${corto.id}`;
     if (hecho(e, "tiktok", clave)) continue;
     const cuando = horas < 0 ? "ahora" : `${hoy}T${c.hora}`;
     log(`${c.hora} carrusel TT → ${corto.id}`);
     try {
-      const v = await prepararCarrusel(corto.id);
+      const v = await prepararCarrusel(corto.id, elegido ? `${hoy}T${c.hora}` : "");
       const post = await crearCarrusel(v, cuando);
       e.posts.tiktok[clave] = { postId: post?._id, franja: `carrusel ${c.hora}`, cuando, estado: post?.status, url: entrada(post, "tiktok").platformPostUrl || "", en: ahora.toISOString() };
       log(`  TT ✔ carrusel ${cuando === "ahora" ? "publicado ya" : `programado para las ${c.hora}`}: ${corto.id} (${v.laminas.length} fotos, ${post?.status})`);

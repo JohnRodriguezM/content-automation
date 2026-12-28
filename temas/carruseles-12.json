@@ -1,0 +1,9 @@
+{
+ "nota": "Carrusel de TikTok de las 12:00, por día: el id de un hit reciente que no tuvo carrusel (los de 12:30, 14:30 y 21:45 no tienen). Día sin entrada = el de la 07:30, como antes. Antes de agregar uno, se vuelven a renderizar sus láminas con carrusel.yml y para=<día>T12:00: la última anuncia el video que sigue. Prueba desde el 28-dic (vía libre de John): contra las 12:00 del 22 al 27-dic (mediana ~260).",
+ "dias": {
+  "2026-12-28": "2026-12-22-transmilenio-buses-privados",
+  "2026-12-29": "2026-12-23-ara-contra-exito",
+  "2026-12-30": "2026-12-25-cristal-contra-brisa",
+  "2026-12-31": "2026-12-26-transmilenio-contra-metro-de-medellin"
+ }
+}

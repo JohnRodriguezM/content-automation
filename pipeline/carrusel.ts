@@ -16,6 +16,8 @@ import { siguiente } from "./agenda.mjs";
 const RAIZ = path.resolve(__dirname, "..");
 try { process.loadEnvFile(path.join(RAIZ, ".env")); } catch { /* en Actions vienen del entorno */ }
 const OUT = path.join(RAIZ, "out");
+/** Cuándo va a salir (PARA="2026-12-28T12:00", hora de Bogotá): la última lámina anuncia el video que sigue desde ahí. */
+const PARA = /^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(process.env.PARA ?? "") ? new Date(`${process.env.PARA}:00-05:00`) : new Date();
 
 async function main() {
   const rutas = process.argv.slice(2);
@@ -36,7 +38,7 @@ async function main() {
     const usuario = USUARIOS[narrador] ?? null;
     const total = laminasDe(guion);
     // Última lámina de John: el próximo video de TikTok, según el calendario ("el Día 8 del reto", "D1 contra Oxxo")
-    const sigue = narrador === "john" ? siguiente(guion.id, "tiktok", new Date(), { carrusel: true }) : null;
+    const sigue = narrador === "john" ? siguiente(guion.id, "tiktok", PARA, { carrusel: true }) : null;
     const proximo = sigue?.dia ? `${sigue.titulo.replace(/^el | del reto$/g, "")} hasta que una marca me dé una entrevista` : sigue?.titulo;
     for (let lamina = 1; lamina <= total; lamina++) {
       const inputProps = { guion, lamina, usuario, proximo };
