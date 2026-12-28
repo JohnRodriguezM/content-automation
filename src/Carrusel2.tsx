@@ -78,14 +78,14 @@ const Pieza: React.FC<{ m: Motion; c: Color; img?: Imagen }> = ({ m, c, img }) =
       );
     }
     case "barras3d": {
-      const max = Math.max(...m.items.map((x) => x.valor), 1);
+      const max = Math.max(...m.items.map((x) => x.valor), 1), k = m.items.length > 3 ? 0.68 : 1; // con cuatro filas, más pequeñas: se montaban sobre el encabezado (28-dic)
       return (
         <div>
-          {m.titulo && <div style={{ marginBottom: 34 }}><Pegatina fondo={NEGRO} tinta="#fff" tam={42} rot={-1} quieta>{m.titulo}</Pegatina></div>}
+          {m.titulo && <div style={{ marginBottom: 34 * k }}><Pegatina fondo={NEGRO} tinta="#fff" tam={42} rot={-1} quieta>{m.titulo}</Pegatina></div>}
           {m.items.map((x, i) => (
-            <div key={i} style={{ marginBottom: 30 }}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", fontFamily: GRANDE, fontSize: 62, lineHeight: 1.2, color: c.tinta, textTransform: "uppercase" }}><span>{x.texto}</span><span style={{ fontSize: x.valor === max ? 92 : 62 }}>{x.etiqueta}</span></div>
-              <div style={{ width: `${Math.max(5, (100 * x.valor) / max)}%`, height: 96, background: x.valor === max ? c.acento : c.tinta, boxShadow: "12px 14px 0 rgba(10,10,14,0.3)" }} />
+            <div key={i} style={{ marginBottom: 30 * k }}>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", fontFamily: GRANDE, fontSize: 62 * k, lineHeight: 1.2, color: c.tinta, textTransform: "uppercase" }}><span>{x.texto}</span><span style={{ fontSize: x.valor === max ? 92 * k : 62 * k }}>{x.etiqueta}</span></div>
+              <div style={{ width: `${Math.max(5, (100 * x.valor) / max)}%`, height: 96 * k, background: x.valor === max ? c.acento : c.tinta, boxShadow: "12px 14px 0 rgba(10,10,14,0.3)" }} />
             </div>
           ))}
         </div>
