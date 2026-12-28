@@ -20,7 +20,12 @@ los primeros 2-3 explicados se mide el % que lo ve completo y los seguidores por
 3. Que tenga cifras concretas (mensajes, parámetros, dólares, días, usuarios).
 4. Prioridad: incidentes y comportamientos raros de agentes o modelos > lanzamientos que cambian el día a día >
    plata grande (rondas, valuaciones, chips) > peleas entre empresas > regulación.
-5. Nada de rumores sin fuente seria. Mínimo 2 fuentes leídas completas; si hay fuente primaria (blog o informe de la
+5. **Desde el 30-dic, uno de los dos del día toca algo que la gente de aquí ya usa** (John, 28-dic: "ver cómo cambiar un poquitico el formato"; el
+   público llegó por marcas de Colombia y en Instagram los de uso propio llevan 2.362 y 1.400 vistas contra 457 y 658 de los otros). Dos moldes: (a) **duelo**, "ChatGPT contra Gemini:
+   ¿cuál…?", dos nombres y una sola pregunta que se contesta con un dato; (b) **la IA en una marca, un banco, un trámite o un recibo de Colombia**, con
+   fuente. Va a las 16:30 los días pares y a las 21:00 los impares, para no confundir el tema con la hora; en el historial, `"nota": "IA-cercana"`. El
+   otro del día sigue la lista de arriba. Se lee el 4-ene con la prueba de IA.
+6. Nada de rumores sin fuente seria. Mínimo 2 fuentes leídas completas; si hay fuente primaria (blog o informe de la
    empresa, paper), úsala y léela. Si algo es preliminar, dilo.
 
 ## Cómo se narra (lo más importante)

@@ -153,6 +153,8 @@ function revisarImpacto(g: Guion, errores: string[], avisos: string[]) {
  * Plantilla cine (GUIA-CINE.md): que cada toma exista o se pueda hacer, que entre con una palabra que sí se dice y que la historia tenga
  * con qué moverse. El ritmo real de John es de unas 2,8 palabras por segundo.
  */
+/** Tomas oscuras: sirven adentro del video, no de portada (28-dic, brillo medido en toda la biblioteca). */
+const NO_ABRE = /^(muro-|monitor-|balanza|tierra|agentes|caja-encerrado|neuronal$|neuronal-aprende|valla)/;
 function revisarCine(g: Guion, errores: string[], avisos: string[], medio = false) {
   const B = biblioteca(), hechas = new Set<string>(), usos = new Map<string, number>(); let previa = "";
   if (medio) { // punto medio (GUIA-CINE.md): escenas de cine solo en el gancho y la respuesta; lo demás, como siempre
@@ -201,6 +203,17 @@ function revisarCine(g: Guion, errores: string[], avisos: string[], medio = fals
   const primera = g.escenas[0]?.cine?.tomas ?? [];
   if (medio) return;
   if (primera.length < 2) avisos.push("cine: la primera frase con una sola toma: ahí se va la mitad de la gente (van 2 o 3)");
+  // La entrada de los de IA (28-dic, src/EntradaIA.tsx): portada clara con la palabra gigante, cortes cada 0,75 s y el "?" del canal
+  if (!medio && g.pilar === "tecnologia" && !g.dia && g.id >= "2026-12-28" && g.cine?.entrada !== "suave") {
+    const abre = g.cine?.abre?.id ?? primera[0]?.id ?? "", conLetras = !g.cine?.abre && !!primera[0]?.vivo;
+    if (g.cine?.abre && !biblioteca()[g.cine.abre.id]) errores.push(`cine.abre: "${g.cine.abre.id}" no está en la biblioteca (blender/cine/plan.json)`);
+    if (NO_ABRE.test(abre)) errores.push(`cine: la portada saldría de "${abre}", que es oscura: pon cine.abre con una clara (lista en GUIA-CINE.md, "La entrada")`);
+    else if (conLetras) avisos.push(`cine: la primera toma ("${abre}") ya trae letras: pon cine.abre con una escena limpia y clara para la portada`);
+    if (!/\[\[[^\]]+\]\]/.test(g.portada?.texto ?? "")) avisos.push("cine: portada.texto sin [[palabra]]: es la que va en el bloque amarillo");
+    const preg = (g.escenas[0]?.narracion.match(/¿[^¿?]*\?\s*$/) ?? [""])[0].trim().split(/\s+/).filter(Boolean).length;
+    if (!preg) avisos.push('cine: el gancho no termina en pregunta: ahí sale el "?" del canal');
+    else if (preg > 5) avisos.push(`cine: la pregunta del gancho tiene ${preg} palabras: con 1 a 4 el "?" cae entero ("¿Cómo?", "¿Sabes por qué?")`);
+  }
   if (!/\?/.test(g.escenas[g.escenas.length - 1]?.narracion ?? "")) avisos.push("cine: el cierre no es una pregunta");
 }
 

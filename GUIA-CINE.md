@@ -27,6 +27,31 @@ código sigue ahí, apagado: `src/impactoTiempos.ts` y `muestras/mixto/`.)
 - Los que menos (9-13 %): el dato cerrado, que no deja nada por saber. "El logo de Nike costó 35 dólares."
 - En la mitad del video, las frases que empiezan con "Pero" o "Y" (un giro) son las que menos gente pierden.
 
+## La entrada: igual a la de los videos de marcas (John, 28-dic)
+
+"Los de IA no han pegado tanto, creo que tenemos que ver cómo cambiar un poquitico el formato". Los cuatro primeros en cine (26 y 27-dic) dejaron en
+TikTok al 41-58 % de la gente en el segundo 2; los de marcas, al 65-75 %. Abrían oscuros, con letra mediana y una toma de 2 a 4 segundos. Desde el
+28-dic el gancho (toda la escena 1) se ve como el de marcas y desde la escena 2 sigue el cine de siempre. Lo hace solo `src/EntradaIA.tsx`:
+
+- 0 a 1,15 s: portada clara con `portada.texto` gigante, la `[[palabra]]` en bloque amarillo y la serie en la pegatina de arriba.
+- El resto del gancho: un corte cada 0,75 s sobre las tomas de la escena 1, más claras, y subtítulos grandes de dos o tres palabras.
+- La pregunta final: el "?" rojo del canal sobre amarillo, máximo 1,35 s.
+
+Lo que decide quien escribe:
+
+- **`cine.abre` = la escena de la portada**: `"cine": {"musica": "cine", "abre": {"id": "gondola-precio", "desde": 1.0}}` (`zoom` 1 a 2 y `foco` son
+  opcionales). Clara, con color, sin letras adentro y con lo importante en la mitad de arriba, porque abajo va el título. Si se puede, que muestre
+  **de qué va el tema en la vida de la gente** (una góndola, un celular, un vaso, plata), no otra vez el robot: ya abrió los dos del 28-dic. No se repite la de
+  los últimos 4 videos.
+  - Abren bien: gondola-precio, gondola-pasillo, vaso-naranja, fabrica, cables, costura-flores, costura-lisa, lab-limon, lab-polvo, datacenter-pulso,
+    datacenter-alerta, red-dentro, neuronal-dentro, ensamble-despierta, ensamble-manos, ensamble-alarma, telefono, robot-bebe, entrena, persiana-1938-2,
+    chip-model8, duelo-carritos, versus, monedas-caen-2 (oscura, pero el video que abrió con monedas es el que más retuvo).
+  - No abren (el validador no deja): muro-*, monitor-*, balanza*, tierra*, agentes*, valla*, caja-encerrado, neuronal, neuronal-aprende.
+- **`portada.texto`**: dos líneas de máximo 18 letras y una sola `[[palabra]]`, la que hace parar.
+- **El gancho termina en una pregunta de 1 a 4 palabras** ("¿Cómo?", "¿Quién le enseñó eso?"): ahí cae el "?".
+- La primera toma después de la portada no es un muro con letras por más de 1,5 s.
+- `"entrada": "suave"` en `cine` devuelve la entrada de antes (solo si John la pide).
+
 ## La historia, segundo a segundo
 
 1. **0-3 s · El choque.** La escena más fuerte del video, ya en movimiento, y una frase que no cuadra con lo que la gente cree.
@@ -74,7 +99,7 @@ la historia.
 
 Lo que hubo que corregir en los primeros seis (para no repetirlo):
 
-- La primera imagen es la portada: la escena arranca ya prendida (`desde`), con el título sobre algo oscuro.
+- La primera imagen es la portada: ya prendida y clara (`cine.abre`; ver "La entrada").
 - Una pantalla vacía más de 1 segundo se siente como un error: algo se escribe mientras llega la palabra.
 - En `chat`, sin `respuesta`, la pregunta se demora 1,5 s en salir. Si tiene que verse de una, van `respuesta` y `responde`.
 - Acercarse mucho a un texto lo corta por los lados o lo tapa con los subtítulos: el muro va con `zoom` 1.2 a 1.27.
@@ -124,7 +149,8 @@ lugar (`cine-chicharras`, `cine-mar`, `cine-bote`, `cine-viento`) van con `v` de
 
 ## Cómo se escribe
 
-`"plantilla": "cine"`, `"cine": {"musica": "cine" | "tension" | …, "portada": 1.6}` (`portada` = segundo del video que queda en el perfil),
+`"plantilla": "cine"`, `"cine": {"musica": "cine" | "tension" | …, "abre": {"id": "gondola-precio"}}` (`abre` = la escena de la portada, ver "La entrada"; la
+miniatura del perfil sale sola del segundo 0,4),
 `portada.texto` con `\n` entre líneas (dos líneas; cada una llena el ancho) y en cada escena `"imagenes": []` (o la foto real) y su `cine`:
 
 ```json
