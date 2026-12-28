@@ -83,6 +83,8 @@ John (21-dic): "quiero que nuestras animaciones, videos, respuestas a comentario
 10. **Duelo solo si es duelo.** `portada.serie` con la palabra "Guerra" arma la portada partida con VS y los dos botones del cierre. Para lo demás, otra serie ("¿De quién es?", "¿Quién fue primero?"). Fuera de las rivalidades, los botones solo salen con una pregunta de dos opciones y sin promesa.
 11. **La 07:30, desde el 29-dic, es una aerolínea, una empresa de telefonía o el transporte que usa todo el mundo** (reglas 3 y 6 de `estrategia.md`). La fórmula que más ha pegado ahí: "[Marca] nació aquí o tiene sede aquí. Pero su dueño es de otro país. ¿Cuál?" (Avianca 62.477 vistas, JetSMART 36.207, Claro 26.649, Wingo 10.381). Ejemplos nuevos: `guiones/2026-12-29-avianca-59-dias.json` y `guiones/2026-12-30-movistar-quien-se-quedo.json`.
 
+12. **Duelo colgado de un tema del momento (27-dic).** Si las dos marcas tienen que ver con algo de lo que todo el mundo habla (un estreno, un partido, un paro), `portada.dato` va como "Tema: pregunta corta" ("Avengers: ¿te faltó el final?"): lo que va antes de los dos puntos (3 a 14 letras) sale gigante y en rojo en la franja del VS. Las historias de un solo cine murieron (189 a 242 vistas) y Cine Colombia contra Cinemark hizo 8.802. Cada cifra en su propia escena, y la escena de la respuesta con la foto de la marca que gana. Ejemplo: `guiones/2026-12-28-avengers-escena-cines.json`.
+
 **Lo que más pegó, para copiar el ángulo:** "¿Quién es el dueño de VIVE 100?" + "Le ganó a Red Bull" (carrusel, 113.000), "Carrefour contra Éxito" (69.000), "Éxito contra ARA, parte 2" (70.000), Arroz Diana. Fórmula: marca que todo el mundo tiene en la casa + un dato que no cuadra + una pregunta que se contesta en una palabra.
 
 ## Estructura y longitud
