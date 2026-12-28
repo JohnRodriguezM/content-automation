@@ -360,7 +360,9 @@ async function main() {
       const sinMotion = g.escenas.filter((e) => !e.motion).length;
       if (sinMotion > 1 && !cine && g.plantilla !== "ia") avisos.push(`${sinMotion} escenas sin gráficos (motion)`);
       if (!g.narrador) errores.push("falta narrador (sebas | john)");
-      const repetido = historial.find((h) => h.id !== g.id && (h.id.slice(11) === g.id.slice(11) || h.tema.toLowerCase() === g.tema.toLowerCase()));
+      // Una versión nueva a propósito (28-dic: hits de TikTok que se rehacen para el archivo de Instagram) lo dice en el historial: "versionDe": "<id>"
+      const original = (historial.find((h) => h.id === g.id) as { versionDe?: string } | undefined)?.versionDe;
+      const repetido = historial.find((h) => h.id !== g.id && h.id !== original && (h.id.slice(11) === g.id.slice(11) || h.tema.toLowerCase() === g.tema.toLowerCase()));
       if (repetido) errores.push(`tema ya hecho: ${repetido.id}`);
       for (const [i, e] of g.escenas.entries())
         if (e.rotulo && !e.imagenes.some((im) => im.busqueda.toLowerCase().includes(e.rotulo!.toLowerCase().split(" ")[0])))
