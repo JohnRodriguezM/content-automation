@@ -106,7 +106,7 @@ const Pieza: React.FC<{ m: Motion; c: Color; img?: Imagen }> = ({ m, c, img }) =
       const conFoto = Boolean(fotoDe(img));
       return (
         <div>
-          {conFoto && <div style={{ display: "flex", justifyContent: "center", marginBottom: 40 }}><Foto img={img} w={800} h={390} rot={-2} /></div>}
+          {conFoto && <div style={{ display: "flex", justifyContent: "center", marginBottom: 40 }}><Foto img={img} w={800} h={m.texto.length > 28 ? 310 : 390} rot={-2} /></div>}{/* un título de tres renglones empujaba la foto encima del encabezado (28-dic) */}
           <div style={{ fontFamily: GRANDE, fontSize: ajusta(m.texto, 900, conFoto ? 250 : 520, conFoto ? 150 : 190, 0.5, 1.16), lineHeight: 1.16, color: c.tinta, textTransform: "uppercase", textAlign: "center" }}>
             {m.texto.split(/(\[\[[^\]]+\]\])/).filter(Boolean).map((t, i) => (t.startsWith("[[") ? <span key={i} style={{ display: "inline-block", lineHeight: 1.06, background: c.acento, color: c.sobre, padding: "0 20px 14px", margin: "4px 0" }}>{t.slice(2, -2)}</span> : <React.Fragment key={i}>{t}</React.Fragment>))}
           </div>
