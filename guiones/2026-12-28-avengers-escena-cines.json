@@ -11,7 +11,7 @@
   "tema": "La escena poscréditos de Avengers: Doomsday solo salía en funciones con el sello Infinity Vision de Disney: en el fin de semana de estreno, Cinemark la daba en 23 cines, Cine Colombia en 19 y Cinépolis en 5 (Minuto60, según sus carteleras). Tras las quejas, Disney la autorizó para todas las salas el 21-dic y Cine Colombia la da en todas sus funciones desde el 22-dic",
   "pregunta_principal": "¿Tú la viste en Cine Colombia o en Cinemark?",
   "respuesta": [
-    "fue Cinemark"
+    "Cinemark: 23 cines"
   ],
   "escenas": [
     {
@@ -35,10 +35,6 @@
         {
           "fuente": "pixabay",
           "busqueda": "crispetas y boletas de cine #1433326"
-        },
-        {
-          "fuente": "commons",
-          "busqueda": "Cine Colombia.jpg"
         },
         {
           "fuente": "commons",
@@ -112,16 +108,32 @@
     },
     {
       "bloque": "consecuencia",
-      "narracion": "Cinépolis la daba en 5 cines. Cine Colombia, en 19.",
+      "narracion": "Cinépolis la daba en 5 cines.",
       "segun": "según Minuto60",
       "destacar": [
-        "5 cines",
+        "5 cines"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "5",
+          "etiqueta": "cines de Cinépolis",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Cine Colombia, en 19.",
+      "segun": "según Minuto60",
+      "destacar": [
         "19"
       ],
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "CC Calima Btá.jpg"
+          "busqueda": "Cine Colombia.jpg"
         }
       ],
       "motion": [
@@ -135,34 +147,16 @@
     },
     {
       "bloque": "consecuencia",
-      "narracion": "[excited] Y el que más fue Cinemark: 23.",
+      "narracion": "[excited] Y el que más, Cinemark: 23 cines.",
       "segun": "según Minuto60",
       "destacar": [
         "Cinemark",
-        "23"
+        "23 cines"
       ],
-      "imagenes": [],
-      "motion": [
+      "imagenes": [
         {
-          "tipo": "barras3d",
-          "titulo": "Cines con la escena · estreno",
-          "items": [
-            {
-              "texto": "Cinemark",
-              "valor": 23,
-              "etiqueta": "23"
-            },
-            {
-              "texto": "Cine Colombia",
-              "valor": 19,
-              "etiqueta": "19"
-            },
-            {
-              "texto": "Cinépolis",
-              "valor": 5,
-              "etiqueta": "5"
-            }
-          ]
+          "fuente": "commons",
+          "busqueda": "Cinemark cc Plaza imp Btá.jpg"
         }
       ]
     },
@@ -198,8 +192,8 @@
       ],
       "imagenes": [
         {
-          "fuente": "commons",
-          "busqueda": "Cine Col cc Centro Mayor Bogotá S.jpg"
+          "fuente": "pixabay",
+          "busqueda": "sala de cine con sillas rojas #1727890"
         }
       ]
     }
