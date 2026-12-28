@@ -74,12 +74,14 @@ const norm = (s) => String(s || "").replace(/\[\[|\]\]/g, "").replace(/\[[a-z ]+
 /** Texto del post → id del guion (para lo que John subió a mano, que no está en el estado del publicador). El mismo índice de los comentarios. */
 const guionPorTexto = indiceGuiones();
 // Lo que publicó el publicador de TikTok y YouTube: id del video en la red → id del guion.
-const porVideo = new Map();
+const porVideo = new Map(), carruseles = new Map();
 if (existsSync("publicar/estado-tiktok.json")) {
   const e = JSON.parse(await readFile("publicar/estado-tiktok.json", "utf8"));
+  // Los carruseles van en el estado como "carrusel:<id>": son del mismo guion que su video, pero se miden aparte (formato "carrusel")
   for (const posts of Object.values(e.posts || {})) for (const [id, p] of Object.entries(posts)) {
-    const v = videoId(p.url);
-    if (v && guiones.has(id)) porVideo.set(v, id);
+    const v = videoId(p.url), g = id.replace(/^carrusel:/, "");
+    if (v && guiones.has(g)) porVideo.set(v, g);
+    if (v && g !== id) carruseles.set(v, p.franja || "carrusel");
   }
 }
 function videoId(url = "") {
@@ -138,6 +140,7 @@ function filaZernio(red, p, ahora) {
     red,
     post: p._id,
     url: red === "youtube" ? (videoId(url) ? `https://www.youtube.com/watch?v=${videoId(url)}` : url) : url.split("?")[0],
+    ...(carruseles.has(videoId(url)) ? { formato: "carrusel", franja_publicacion: carruseles.get(videoId(url)) } : {}),
     publicado: bogota(p.publishedAt),
     horas: Math.round(((ahora - new Date(p.publishedAt)) / 3600e3) * 10) / 10,
     vistas,
