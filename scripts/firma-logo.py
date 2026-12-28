@@ -8,18 +8,19 @@ def by(x,base,esc,tinta,op):
 def logo(x,base,esc,tinta,punto): 
     return f'<g transform="translate({x:.1f} {base:.1f}) scale({esc:.4f}) translate(0 {-BASE})"><path d="{L["d"]}" fill="{tinta}" fill-rule="evenodd"/><circle cx="{L["cx"]}" cy="{L["cy"]}" r="{L["r"]}" fill="{punto}"/></g>'
 def svg(w,h,c): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{c}</svg>'
-# Discreta (John, 28-dic: "me gusta pero siento que el by Vuupy debe ser mucho mas discreto"): la primera versión era una pastilla crema con el
-# logotipo a 300 px; esta va sin fondo, a la mitad del tamaño y translúcida.
+# Muy discreta (John, 28-dic: primero "debe ser mucho mas discreto" y a las 4:49 p. m. "necesito que sea aun mas discreta la marca"). Versiones: pastilla crema
+# con el logotipo a 300 px; sin fondo a 156 px y 74 %, con el punto naranja, centrada bajo el botón; y esta: 104 px, de un solo color, a la mitad de opacidad,
+# en la esquina de los créditos. Más pequeña ya no se lee en un celular.
 from PIL import Image, ImageFilter
-AN=156; k=AN/1000; kb=k*0.62; wb=329*kb; gap=10; m=14
+AN=104; k=AN/1000; kb=k*0.66; wb=329*kb; gap=8; m=10
 W=round(wb+gap+AN)+2*m; h=round(H*k)+2*m; bl=m+BASE*k
-def arma(nombre,tinta,punto,op,sombra):
-    letras=by(m,bl,kb,tinta,.9)+logo(m+wb+gap,bl,k,tinta,punto)
+def arma(nombre,tinta,op,sombra):
+    letras=by(m,bl,kb,tinta,1)+logo(m+wb+gap,bl,k,tinta,tinta)
     open(f'{sal}/{nombre}.svg','w').write(svg(W,h,f'<g opacity="{op}">{letras}</g>'))
     cairosvg.svg2png(bytestring=svg(W,h,letras).encode(),write_to='/tmp/firma0.png')
     a=Image.open('/tmp/firma0.png').convert('RGBA'); al=a.getchannel('A'); o=Image.new('RGBA',a.size,(6,8,12,0))
-    if sombra: o.putalpha(al.filter(ImageFilter.GaussianBlur(5)).point(lambda v:min(255,int(v*sombra))))
+    if sombra: o.putalpha(al.filter(ImageFilter.GaussianBlur(3)).point(lambda v:min(255,int(v*sombra))))
     o.alpha_composite(a); o.putalpha(o.getchannel('A').point(lambda v:int(v*op))); o.save(f'{sal}/{nombre}.png')
-arma('firma-clara','#FFFFFF',L['naranja'],.74,.55)   # fondos de color, escenas de IA y documentales del archivo
-arma('firma-tinta',L['tinta'],L['naranja'],.74,0)     # panel amarillo donde cierra el Día con la cara de John
+arma('firma-clara','#FFFFFF',.52,.4)    # sobre fondos oscuros o de color
+arma('firma-tinta',L['tinta'],.5,0)      # sobre fondos claros
 print(W,h)
