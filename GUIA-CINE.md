@@ -43,9 +43,11 @@ Lo que decide quien escribe:
   opcionales). Clara, con color, sin letras adentro y con lo importante en la mitad de arriba, porque abajo va el título. Si se puede, que muestre
   **de qué va el tema en la vida de la gente** (una góndola, un celular, un vaso, plata), no otra vez el robot: ya abrió los dos del 28-dic. No se repite la de
   los últimos 4 videos.
-  - Abren bien: gondola-precio, gondola-pasillo, vaso-naranja, fabrica, cables, costura-flores, costura-lisa, lab-limon, lab-polvo, datacenter-pulso,
-    datacenter-alerta, red-dentro, neuronal-dentro, ensamble-despierta, ensamble-manos, ensamble-alarma, telefono, robot-bebe, entrena, persiana-1938-2,
-    chip-model8, duelo-carritos, versus, monedas-caen-2 (oscura, pero el video que abrió con monedas es el que más retuvo).
+  - Abren bien y ya están hechas: gondola-precio, cables, datacenter-pulso, datacenter-alerta, red-dentro, neuronal-dentro, ensamble-despierta,
+    ensamble-manos, ensamble-alarma, telefono, robot-bebe, entrena, persiana-1938-2, versus, monedas-caen-2 (oscura, pero el video que abrió con
+    monedas es el que más retuvo).
+  - Abren bien, pero el Mac todavía tiene que hacerlas (20 a 30 minutos cada una, con el Mac prendido): gondola-pasillo, vaso-naranja, fabrica,
+    costura-flores, costura-lisa, lab-limon, lab-polvo, chip-model8, duelo-carritos. Máximo una por día. Qué hay hecho: `blender/cine/hechas.json`.
   - No abren (el validador no deja): muro-*, monitor-*, balanza*, tierra*, agentes*, valla*, caja-encerrado, neuronal, neuronal-aprende.
 - **`portada.texto`**: dos líneas de máximo 18 letras y una sola `[[palabra]]`, la que hace parar.
 - **El gancho termina en una pregunta de 1 a 4 palabras** ("¿Cómo?", "¿Quién le enseñó eso?"): ahí cae el "?".

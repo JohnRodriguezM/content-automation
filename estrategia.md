@@ -56,6 +56,9 @@ Actualizada: 2026-12-27 (22:17, Aprendizaje diario; vía libre de John: Límite 
    - 27-dic · TikTok: T1, el carrusel de las 12:00 con un hit reciente (sección TikTok), desde el 28-dic; se dice el 29-dic.
    - 28-dic · IA: la entrada de los videos de cine queda como la de marcas (portada clara con la palabra gigante, un corte cada 0,75 s y el "?"; GUIA-CINE.md, "La entrada"), a pedido de John. Desde el de las 16:30 del 28. Se espera pasar de 41-58 % a 60 % o más en el segundo 2 de TikTok; se dice el 30-dic con los cuatro del 28 y 29. **Para la lectura del 4-ene: los del 26 y 27 (entrada vieja) y los del 28 en adelante se cuentan aparte.**
    - 28-dic · IA: desde el 30-dic, uno de los dos del día es "IA cercana" (duelo o IA en algo de Colombia; GUIA-IA.md, "Qué noticia escoger", punto 5). Se lee el 4-ene.
+   - 28-dic · Instagram, archivo con hits de TikTok: **sirvió el primer día.** Millonarios (27-dic, 21:30) lleva 14.144 vistas a las 12 h; lo esperado era 3.000 (n=1; sigue con Yupi y Lamborghini).
+   - 28-dic · Instagram, por estrenar: mensaje privado al que comenta la palabra de cada video (campo `dm`, GUIA-GUIONES.md, punto 13). Apagado hasta que John conecte Instagram en Zernio y pase la prueba. TikTok no lo permite desde Colombia.
+   - 28-dic · Dato corregido por la revisión de la mañana: el de Clic (31-dic, 07:30) decía que la "armó" Henry Cubides; la fundó Alfonso Ávila y Cubides la compró. En "¿de quién es?", antes de escribir "armó", "creó" o "fundó" se busca quién la fundó, con fuente.
    - Siguen, una por día (sesión de mejora): la marca del Día, desde el Día 16, de las categorías que pegan si la historia la deja bien; una segunda franja de archivo en Instagram.
 
 **Experimentos de producción activos:**

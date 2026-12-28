@@ -85,6 +85,13 @@ John (21-dic): "quiero que nuestras animaciones, videos, respuestas a comentario
 
 12. **Duelo colgado de un tema del momento (27-dic).** Si las dos marcas tienen que ver con algo de lo que todo el mundo habla (un estreno, un partido, un paro), `portada.dato` va como "Tema: pregunta corta" ("Avengers: ¿te faltó el final?"): lo que va antes de los dos puntos (3 a 14 letras) sale gigante y en rojo en la franja del VS. Las historias de un solo cine murieron (189 a 242 vistas) y Cine Colombia contra Cinemark hizo 8.802. Cada cifra en su propia escena, y la escena de la respuesta con la foto de la marca que gana. Ejemplo: `guiones/2026-12-28-avengers-escena-cines.json`.
 
+13. **Mensaje privado al que comenta, con una palabra distinta en cada video (`dm`; John, 28-dic: "va a cambiar para todos los videos").** Solo Instagram y
+   solo si `publicar/mensajes.json` tiene `"activo": true`; si está en `false`, no se escribe nada de esto. Máximo un video al día y solo cuando hay algo
+   real que mandar: la parte 2, una lista, una plantilla, el buscador de dueños. `"dm": {"palabra": "truco", "promesa": "las 3 frases para que ChatGPT
+   admita que no sabe", "mensaje": "¡Hola! Aquí van: …", "boton": {"texto": "Ver la parte 2", "url": "https://…"}}`. La palabra sale del tema (una sola, de 3 a
+   14 letras) y `promesa` completa la frase "Comenta TRUCO y te mando por privado…". El video no lo dice en voz alta, porque el mismo archivo va a TikTok y allá no se puede
+   mandar el privado: va en el texto de Instagram. Lo demás (crear la respuesta en Zernio cuando sale el reel) lo hace `pipeline/mensajes.mjs`.
+
 **Lo que más pegó, para copiar el ángulo:** "¿Quién es el dueño de VIVE 100?" + "Le ganó a Red Bull" (carrusel, 113.000), "Carrefour contra Éxito" (69.000), "Éxito contra ARA, parte 2" (70.000), Arroz Diana. Fórmula: marca que todo el mundo tiene en la casa + un dato que no cuadra + una pregunta que se contesta en una palabra.
 
 ## Estructura y longitud
