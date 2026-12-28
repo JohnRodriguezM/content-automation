@@ -4,7 +4,8 @@
   "narrador": "john",
   "plantilla": "cine",
   "cine": {
-    "musica": "cine"
+    "musica": "cine",
+    "abre": { "id": "gondola-precio", "desde": 1.0 }
   },
   "portada": {
     "texto": "¿Se puede [[pagar]] para que\nla IA te recomiende?",

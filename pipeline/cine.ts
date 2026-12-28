@@ -111,11 +111,13 @@ if (require.main === module && process.argv[2] === "sustituir") {
     }
     previa = t.id; ids.add(t.id);
   }
+  const ab = (x.props.guion as Guion).cine?.abre; if (ab && faltan[ab.id]) delete (x.props.guion as Guion).cine!.abre; else if (ab) ids.add(ab.id); // la escena de la portada (EntradaIA.tsx)
   writeFileSync(props, JSON.stringify(x) + "\n"); writeFileSync(planArchivo, "{}"); writeFileSync(path.join(path.dirname(planArchivo), "tomas.txt"), [...ids].join("\n") + "\n");
 } else if (require.main === module) {
   const [modo, archivo, tiempos, drive] = process.argv.slice(2);
   if (modo !== "plan") throw new Error("Uso: cine.ts plan <guion> <timing> [carpeta con lo de Drive] | sustituir <props> <plan> <carpeta con lo de Drive>");
   const g = guionSchema.parse(JSON.parse(readFileSync(archivo, "utf8"))), timing = JSON.parse(readFileSync(tiempos, "utf8")) as Timing, { plan, ids } = planDe(g, timing);
+  const ab = g.cine?.abre?.id; if (ab && !ids.includes(ab)) { const b = biblioteca()[ab]; if (!b) throw new Error(`cine.abre: la toma "${ab}" no está en blender/cine/plan.json`); ids.push(ab); plan[ab] = b; }
   const hay = new Set(drive && existsSync(path.join(drive, "lista.txt")) ? readFileSync(path.join(drive, "lista.txt"), "utf8").split("\n").map((x) => x.trim()) : []);
   const igual = (id: string) => { const f = drive && path.join(drive, `${id}.plan.json`); return Boolean(f && existsSync(f) && huella(JSON.parse(readFileSync(f, "utf8"))) === huella(plan[id])); };
   const B = biblioteca(), falta = ids.filter((id) => !hay.has(`${id}.mp4`) || (!B[id] && !igual(id)));

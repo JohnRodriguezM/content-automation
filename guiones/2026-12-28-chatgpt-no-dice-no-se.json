@@ -4,7 +4,8 @@
  "narrador": "john",
  "plantilla": "cine",
  "cine": {
-  "musica": "cine"
+  "musica": "cine",
+  "abre": { "id": "robot-retrato", "desde": 1.0, "zoom": 1.12, "foco": [0.5, 0.2] }
  },
  "portada": {
   "texto": "ChatGPT casi nunca\ndice [[no sé]]",

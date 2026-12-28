@@ -22,6 +22,7 @@ import { volumenMusica } from "./Efectos";
 import { ANTES, COLA_CINE, FPS_CINE, cuando, llave, momento, palabrasDe, segmentos, type Seg } from "./cineTiempos";
 import type { Guion, Palabra, Timing, VideoProps, Vivo } from "./schema";
 
+import { encuadreGancho, entraPregunta, PORTADA_S, PortadaIA, PreguntaIA, SubtitulosGancho } from "./EntradaIA";
 export { COLA_CINE, FPS_CINE };
 const W = 1080, H = 1920;
 const ORO = "#FFC247", ROJO = "#FF5B47";
@@ -468,6 +469,8 @@ export const CineVideo: React.FC<VideoProps> = (x) => {
     </AbsoluteFill>
   );
 };
+/** Las tomas del gancho, más claras y con un corte cada ~0,75 s (EntradaIA.tsx). */
+const Gancho: React.FC<{ desde: number; letras: boolean; children: React.ReactNode }> = ({ desde, letras, children }) => { const f = useCurrentFrame() + desde, { fps } = useVideoConfig(); return <AbsoluteFill style={encuadreGancho(f, fps, desde, letras)}>{children}</AbsoluteFill>; };
 const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, timing, audio, musica, efectos, sinTitulo }) => {
   const { fps, durationInFrames: total } = useVideoConfig();
   const segs = React.useMemo(() => segmentos(g, timing, fps, total), [g, timing, fps, total]);
@@ -475,14 +478,19 @@ const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, 
   const destacar = React.useMemo(() => new Set(g.escenas.flatMap((e) => e.destacar.map(llave))), [g]);
   const baja = React.useMemo(() => bajoVoz(timing.palabras, fps), [timing, fps]);
   const volumen = React.useMemo(() => volumenMusica(timing.palabras, fps, total, MUSICA[musica ?? ""]?.[1] ?? 0.2), [timing, fps, total, musica]);
+  const clara = g.plantilla === "cine" && g.pilar === "tecnologia" && !g.dia && !!g.portada?.texto && !sinTitulo && g.cine?.entrada !== "suave"; // los de IA abren como los de marcas (EntradaIA.tsx)
   const titulo = g.portada?.texto, corte = segs.find((s) => s.from >= 1.9 * fps)?.from ?? Math.round(2.4 * fps); // si el primer corte es muy rápido, el título aguanta hasta el siguiente para que se alcance a leer
+  // la portada nunca va sobre una toma que ya trae letras: sale de `cine.abre` o de la primera toma limpia del video
+  const limpia = segs.find((q) => !q.toma.vivo && !q.toma.vivo2)?.toma, abre = !clara ? null : g.cine?.abre ?? (segs[0]?.toma.vivo && limpia ? { id: limpia.id, desde: limpia.desde, zoom: limpia.zoom, foco: limpia.foco as [number, number] | undefined } : null);
   if (!d) return <AbsoluteFill style={{ background: "#000" }} />;
+  const nGancho = clara ? Math.round((timing.escenas[1]?.inicio ?? timing.escenas[0].fin) * fps) : 0, wsG = palabrasDe(timing, 0), preg = clara ? entraPregunta(wsG, nGancho / fps) : null;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      {segs.map((s, i) => { const pre = s.toma.entra === "fundido" ? FUN : 0; return <Sequence key={i} from={s.from - pre} durationInFrames={s.dur + pre}><Plano s={s} k={i} segs={segs} sig={segs[i + 1]} d={d} g={g} timing={timing} /></Sequence>; })}
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.34) 0%, rgba(0,0,0,0) 24%, rgba(0,0,0,0) 56%, rgba(0,0,0,.42) 74%, rgba(0,0,0,.50) 100%)" }} />
+      {segs.map((s, i) => { const pre = s.toma.entra === "fundido" ? FUN : 0, plano = <Plano s={s} k={i} segs={segs} sig={segs[i + 1]} d={d} g={g} timing={timing} />; return <Sequence key={i} from={s.from - pre} durationInFrames={s.dur + pre}>{clara && s.esc === 0 ? <Gancho desde={s.from - pre} letras={!!s.toma.vivo}>{plano}</Gancho> : plano}</Sequence>; })}
+      <Sequence from={nGancho}><AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.34) 0%, rgba(0,0,0,0) 24%, rgba(0,0,0,0) 56%, rgba(0,0,0,.42) 74%, rgba(0,0,0,.50) 100%)" }} /></Sequence>
       <Grano />
-      {titulo && !sinTitulo ? <Titulo texto={titulo} dia={g.dia?.n} hasta={Math.min(corte, Math.round(2.9 * fps))} /> : null}
+      {clara && preg !== null ? <Sequence from={Math.round(preg * fps)} durationInFrames={Math.max(1, nGancho - Math.round(preg * fps))}><PreguntaIA /></Sequence> : null}
+      {clara ? <PortadaIA texto={titulo!} serie={g.portada?.serie} abre={abre} /> : titulo && !sinTitulo ? <Titulo texto={titulo} dia={g.dia?.n} hasta={Math.min(corte, Math.round(2.9 * fps))} /> : null}
       {g.escenas.map((e, i) => {
         const x = e.cine; if (!x) return null;
         const ws = palabrasDe(timing, i), ini = timing.escenas[i].inicio, fin = i + 1 < g.escenas.length ? timing.escenas[i + 1].inicio : total / fps;
@@ -500,9 +508,11 @@ const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, 
           </React.Fragment>
         );
       })}
-      <Subtitulos palabras={timing.palabras} destacar={destacar} negros={segs.filter((q) => q.toma.entra === "negro").map((q) => q.from)} />
+      {clara ? <SubtitulosGancho palabras={wsG} destaca={(t) => destacar.has(llave(t))} hasta={nGancho / fps} /> : null}
+      <Subtitulos palabras={clara ? timing.palabras.filter((p) => p.inicio >= nGancho / fps - 0.02) : timing.palabras} destacar={destacar} negros={segs.filter((q) => q.toma.entra === "negro").map((q) => q.from)} />
       {audio ? <Audio src={staticFile(audio)} /> : null}
       {musica ? <Audio loop src={staticFile(musica)} startFrom={Math.round((MUSICA[musica]?.[0] ?? 0) * fps)} volume={volumen} /> : null}
+      {efectos && clara ? <><Son n="impacto" v={0.3} baja={baja} cuida en={0} /><Son n="whoosh" v={0.2} baja={baja} cuida en={Math.round(PORTADA_S * fps) - 5} />{preg !== null ? <Son n="revelar" v={0.24} baja={baja} cuida en={Math.round(preg * fps)} /> : null}</> : null}
       {efectos ? segs.map((s, i) => (
         <React.Fragment key={i}>
           {s.toma.entra === "empuje" ? <Son n="whoosh" v={0.22} baja={baja} en={s.from - 7} /> : null}
