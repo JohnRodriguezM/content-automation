@@ -1,0 +1,207 @@
+{
+  "id": "2026-12-31-no-facturar-multa-5",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "No facturar: [[multa]], no cierre",
+    "dato": "5 % de tus ingresos del mes",
+    "foto": "1.1",
+    "serie": "Letra menuda · 2/7"
+  },
+  "tema": "Sanción por no facturar con la Ley 2646 de 2026 (art. 129, art. 652-1 ET): la omisión de factura deja de castigarse con el cierre del establecimiento por tres días y pasa a multa del 5 % del mayor valor entre los ingresos netos del mes anterior y la mediana de ingresos de la actividad; 7 % si reincide en dos años; rige desde la promulgación (24-dic-2026)",
+  "pregunta_principal": "¿Qué pasa ahora si no facturas?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Si no das factura, la DIAN ya no te cierra el local.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "closed shop shutter",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no te cierra"
+      ],
+      "titulo": "Ya no hay [[cierre]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hasta ahora, no facturar costaba tres días de local cerrado.",
+      "imagenes": [
+        {
+          "busqueda": "padlock door",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tres días"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "3 días",
+          "etiqueta": "de cierre, la regla anterior",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley 2646 cambió ese cierre por una multa.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "multa"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Es el 5 % de tus ingresos netos del mes anterior.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5 %"
+      ],
+      "segun": "según la Ley 2646",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "5 %",
+          "etiqueta": "de los ingresos netos del mes anterior",
+          "progreso": 0.05,
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Se compara con el ingreso típico de tu actividad, y se cobra la cifra mayor.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cifra mayor"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Si reincides en los dos años siguientes, sube al 7 %.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "7 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "5 %",
+            "texto": "primera vez",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "7 %",
+            "texto": "si reincides en dos años",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Ya rige desde el 24 de diciembre. Factura cada venta, aunque sea pequeña.",
+      "imagenes": [
+        {
+          "busqueda": "receipt paper",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cada venta"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Factura [[cada venta]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En tu negocio se factura hasta el tinto?",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 2646 de 2026 cambió la sanción por no expedir factura. Antes, la DIAN podía cerrar el establecimiento por tres días (art. 657 del Estatuto Tributario). Según Siempre al Día y Pyme Noticias, el artículo 129 de la ley reescribió el 652-1: ahora la sanción es una multa del 5 % sobre el mayor valor entre los ingresos netos del mes anterior y la mediana de ingresos de la actividad económica (código CIIU), que la DIAN publicará cada año.\n\nSi el negocio reincide dentro de los dos años siguientes a la firmeza de la primera sanción, la tarifa sube al 7 %. El cambio rige desde la promulgación de la ley, el 24 de diciembre de 2026. El cierre queda para otras conductas. Si tienes dudas sobre tu caso, revísalo con tu contador.\n\nFuentes: Siempre al Día (28 dic. 2026); Pyme Noticias (29 dic. 2026); Brigard Urrutia (21 dic. 2026).",
+  "hashtags": [
+    "#FacturaElectronica",
+    "#DIAN",
+    "#Ley2646",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 652-1 ET modificado por el art. 129 de la Ley 2646: multa del 5 % sobre el mayor valor entre ingresos netos del mes anterior y la mediana de ingresos de la actividad CIIU; reincidencia en dos años 7 %; ya no hay cierre por no facturar; rige desde la promulgación, 24 dic. 2026; antes, clausura por tres días (art. 657)",
+      "url": "https://siemprealdia.co/colombia/impuestos/sancion-por-no-facturar/"
+    },
+    {
+      "afirmacion": "Art. 129 sustituye el 652-1: la mayor entre el 5 % de ingresos netos del mes anterior y el 5 % de la mediana de la actividad; el art. 131 quita la omisión de factura de las causales de cierre; reincidencia 7 % dentro de dos años; rige desde la promulgación",
+      "url": "https://www.pymenoticias.com/post/ley-rescate-sancion-no-facturar-cierre-pos"
+    },
+    {
+      "afirmacion": "No facturar tendría multa del 5 % de los ingresos netos mensuales en lugar del cierre del establecimiento",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    }
+  ]
+}

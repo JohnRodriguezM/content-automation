@@ -1,0 +1,209 @@
+{
+  "id": "2026-12-31-iva-ventas-credito-microempresa",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Vendes a crédito: el IVA [[espera]]",
+    "dato": "Solo micro y falta decreto",
+    "foto": "1.1",
+    "serie": "Letra menuda · 5/7"
+  },
+  "tema": "Pago diferido del IVA en ventas a plazo para microempresas (art. 142 Ley 2646 de 2026): podrán pagar el IVA en el período en que reciban el pago, sin pasar de un período adicional; requisitos concurrentes (factura electrónica validada, eventos de pago registrados, sin vinculados, declaraciones al día, plazo máximo legal de 45 días); el Gobierno tiene 6 meses para reglamentar y la DIAN 6 meses más para sus sistemas",
+  "pregunta_principal": "¿Puede una microempresa pagar el IVA cuando le paguen la venta a crédito?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Vendes a 45 días, pero el IVA lo pagas antes de cobrar.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "calendar pages",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "45 días"
+      ],
+      "titulo": "El IVA [[antes]] del pago",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El IVA se declara cuando facturas, no cuando te pagan.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuando facturas"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley 2646 deja que las microempresas difieran ese pago.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "microempresas"
+      ],
+      "segun": "según Alegra"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Lo pagan cuando les paguen, máximo un período después.",
+      "imagenes": [
+        {
+          "busqueda": "hourglass",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un período"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+1",
+          "etiqueta": "período máximo de espera",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Con condiciones: factura electrónica, pago registrado, sin vinculados y declaraciones al día.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "condiciones"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Factura electrónica validada"
+            },
+            {
+              "icono": "celular",
+              "texto": "Pago registrado en la factura"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Declaraciones al día"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Pero todavía no se puede usar. El Gobierno tiene seis meses para reglamentarlo.",
+      "imagenes": [
+        {
+          "busqueda": "Casa-narino-1-fachada",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "todavía no"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "6 meses",
+            "texto": "para el decreto",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "+6",
+            "texto": "meses para ajustar la DIAN",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Mientras tanto, revisa con tu contador si tu negocio clasifica como micro.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "micro"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuánto de lo que vendes es a crédito?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Ley 2646 de 2026 abre una puerta para las microempresas que venden a plazo. Según Alegra, el artículo 142 les permite diferir el pago del IVA generado en ventas a crédito hasta el período en que reciban el pago de la factura, sin exceder un período gravable adicional. No cambia la causación ni la obligación de declarar.\n\nLos requisitos van juntos en cada venta: factura electrónica validada, eventos de pago registrados por el cliente, que no sea con vinculados económicos, declaraciones al día y un plazo que no supere el máximo legal (45 días). Todavía no se puede aplicar: el Gobierno tiene seis meses para reglamentarlo y la DIAN, mínimo seis meses más para ajustar sus sistemas. Brigard Urrutia y Gerencie coinciden en el alcance. Revisa con tu contador si tu negocio clasifica.\n\nFuentes: Alegra (28 dic. 2026); Brigard Urrutia (21 dic. 2026); Gerencie (26 dic. 2026).",
+  "hashtags": [
+    "#IVA",
+    "#Microempresas",
+    "#FacturaElectronica",
+    "#Ley2646",
+    "#Pymes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Art. 142: microempresas responsables de IVA pueden diferir el pago del IVA de ventas a plazo hasta el período en que reciben el pago, sin exceder un período adicional; cinco requisitos concurrentes (factura electrónica validada, eventos de pago, sin vinculados, declaraciones al día, plazo máximo 45 días por Ley 2024 de 2020); reglamentación en 6 meses y DIAN mínimo 6 meses más; todavía no puede aplicarse",
+      "url": "https://blog.alegra.com/colombia/pago-diferido-iva-microempresas/"
+    },
+    {
+      "afirmacion": "Microempresas podrían diferir el pago del IVA de ventas a plazo hasta el período en que reciban el pago, con máximo un período adicional",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    },
+    {
+      "afirmacion": "Microempresas pueden diferir el IVA en ventas a crédito (art. 142)",
+      "url": "https://www.gerencie.com/reforma-tributaria-2026.html"
+    }
+  ]
+}

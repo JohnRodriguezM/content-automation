@@ -1,0 +1,197 @@
+{
+  "id": "2026-12-31-impuesto-consumo-vehiculos-10",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Carro para el negocio: [[10 %]]",
+    "dato": "Impuesto al consumo: +2 puntos",
+    "foto": "1.1",
+    "serie": "Letra menuda · 7/7"
+  },
+  "tema": "Impuesto nacional al consumo de vehículos desde el 1 de enero de 2027 (Ley 2646 de 2026, arts. 62-65): carros, camperos y pick-up de menos de USD 30.000 FOB y motos de más de 200 c.c. pasan de 8 % a 10 %; de USD 30.000 FOB o más, de 16 % a 18 %; se cobra además del IVA",
+  "pregunta_principal": "¿Cuánto sube el impuesto al consumo de carros y motos en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Vas a comprar carro o moto grande? Desde el 1 sube.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "car dashboard",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sube"
+      ],
+      "titulo": "De 8 % a [[10 %]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Además del IVA, los vehículos nuevos pagan impuesto al consumo.",
+      "imagenes": [
+        {
+          "busqueda": "car keys",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "impuesto al consumo"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Con la Ley 2646, pasa de 8 % a 10 % desde el 1 de enero.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 %"
+      ],
+      "segun": "según Blu Radio",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "8 %",
+            "texto": "hasta el 31 de dic. de 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "10 %",
+            "texto": "desde el 1 de ene. de 2027",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Aplica a carros, camperos y pick-up de menos de 30.000 dólares de valor FOB.",
+      "imagenes": [
+        {
+          "busqueda": "pickup truck",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "pick-up"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$30.000",
+          "etiqueta": "valor FOB: el umbral",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y a las motos de más de 200 centímetros cúbicos.",
+      "imagenes": [
+        {
+          "busqueda": "motorcycle parked",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "200"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Los de 30.000 dólares o más pasan de 16 % a 18 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18 %"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si vas a renovar el vehículo del negocio, pide la cotización con la tarifa nueva.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cotización"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Cotiza con la [[tarifa nueva]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿El próximo vehículo de tu negocio es carro o moto?",
+      "imagenes": [
+        {
+          "busqueda": "TransMilenio Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Comprar vehículo nuevo sale más caro desde el 1 de enero de 2027. Según Blu Radio, el impuesto nacional al consumo, que se cobra además del IVA, sube dos puntos: pasa del 8 % al 10 % para carros familiares, camperos y pick-up con valor FOB inferior a 30.000 dólares, para motos de más de 200 c.c. y para yates y embarcaciones de recreo.\n\nLos carros, camperos y pick-up de 30.000 dólares FOB o más, y las aeronaves privadas, pasan del 16 % al 18 %. Brigard Urrutia y Alegra coinciden en las tarifas y la fecha. El impuesto al consumo de restaurantes y bares sigue en 8 %. Si vas a renovar el vehículo de tu negocio, pide la cotización con la tarifa nueva.\n\nFuentes: Blu Radio (21 dic. 2026); Brigard Urrutia (21 dic. 2026); Alegra (29 dic. 2026).",
+  "hashtags": [
+    "#ImpuestoAlConsumo",
+    "#Vehiculos",
+    "#Motos",
+    "#Ley2646",
+    "#Pymes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Desde el 1 de enero de 2027 el impuesto nacional al consumo sube del 8 % al 10 % para carros, camperos y pick-up con valor FOB inferior a 30.000 dólares, motos de más de 200 c.c. y yates; de 16 % a 18 % para los de 30.000 dólares o más y aeronaves privadas; se cobra además del IVA",
+      "url": "https://www.bluradio.com/motor/comprar-carro-en-colombia-sera-mas-caro-desde-2027-esto-se-aprobo-en-la-ley-de-rescate-economico-so35"
+    },
+    {
+      "afirmacion": "Motos de más de 200 c.c. y vehículos de menos de 30.000 dólares pasan a 10 % desde 2027 (hoy 8 %); los de 30.000 dólares o más a 18 % (hoy 16 %)",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    },
+    {
+      "afirmacion": "Desde el 1 de enero de 2027 el impuesto nacional al consumo de vehículos y motos de más de 200 cc pasa de 8 % a 10 % y de 16 % a 18 %; restaurantes y bares se mantienen en 8 %",
+      "url": "https://blog.alegra.com/colombia/reforma-tributaria-en-colombia-guia-para-empresas/"
+    }
+  ]
+}

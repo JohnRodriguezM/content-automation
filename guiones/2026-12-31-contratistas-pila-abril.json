@@ -1,0 +1,205 @@
+{
+  "id": "2026-12-31-contratistas-pila-abril",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Contratistas: tú pagas su [[PILA]]",
+    "dato": "Desde el 1 de abril de 2027",
+    "foto": "1.1",
+    "serie": "Letra menuda · 4/7"
+  },
+  "tema": "Retención de aportes de contratistas (art. 161 Ley 2646 de 2026): desde el 1 de abril de 2027 el contratante descuenta de los honorarios salud, pensión y riesgos laborales y los paga por PILA; aplica a contratos vigentes; el contratante responde por lo que no retenga o gire; no crea relación laboral",
+  "pregunta_principal": "¿Qué cambia desde abril si tienes contratistas?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Desde abril, la seguridad social de tus contratistas pasa por ti.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Avenida carrera Séptima en el Parque del Chicó",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "signing contract pen",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "abril"
+      ],
+      "titulo": "Desde el [[1 de abril]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy el contratista adelanta su salud y su pensión antes de cobrarte.",
+      "imagenes": [
+        {
+          "busqueda": "Logotipo del Ministerio de Trabajo de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "adelanta"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Con la Ley 2646, el que contrata descuenta esos aportes de los honorarios.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "descuenta"
+      ],
+      "segun": "según El País"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y los paga por la PILA: salud, pensión y riesgos laborales.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "PILA"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Salud"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Pensión"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Riesgos laborales"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Aplica también a los contratos que ya firmaste.",
+      "imagenes": [
+        {
+          "busqueda": "folder documents office",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "ya firmaste"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Si no retienes o no giras, respondes por esos aportes y sus intereses.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "respondes"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1 abr.",
+          "etiqueta": "arranca la retención por PILA",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de abril, haz la lista de quién te pasa cuenta de cobro. Eso no lo vuelve tu empleado.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuenta de cobro"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Lista de [[contratistas]] antes de abril",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántos contratistas tiene tu negocio?",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Desde el 1 de abril de 2027 cambia cómo se pagan los aportes de los contratistas. Según El País y Alegra, el artículo 161 de la Ley 2646 de 2026 obliga al contratante a descontar de los honorarios la parte del contratista para salud, pensión y riesgos laborales, y a girarla por la PILA. El contratista presenta su cuenta de cobro, el contratante revisa los datos, calcula y paga.\n\nAplica también a los contratos que ya estaban firmados, sin tener que modificarlos, y el contratante responde por los aportes que no retenga o no gire, con intereses de mora. Según Gerencie, la obligación es de empresas, consorcios y personas naturales obligadas a llevar contabilidad, y no crea una relación laboral. Revisa tu caso con tu contador.\n\nFuentes: El País Cali (dic. 2026); Alegra (29 dic. 2026); Gerencie (26 dic. 2026); Brigard Urrutia (21 dic. 2026).",
+  "hashtags": [
+    "#Contratistas",
+    "#SeguridadSocial",
+    "#PILA",
+    "#Ley2646",
+    "#Pymes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Desde el 1 de abril de 2027 la entidad contratante descuenta de los honorarios salud, pensión y riesgos laborales y paga por PILA; aplica a contratos vigentes; responde por aportes no retenidos o no girados con intereses; art. 161",
+      "url": "https://www.elpais.com.co/economia/contratistas-ya-no-tendran-que-adelantar-el-pago-de-su-seguridad-social-asi-cambiara-el-proceso-desde-abril-de-2027-2200.html"
+    },
+    {
+      "afirmacion": "Desde el 1 de abril de 2027, el contratante de personas naturales debe descontar de los honorarios salud, pensión y riesgos laborales y girarla por la PILA",
+      "url": "https://blog.alegra.com/colombia/reforma-tributaria-en-colombia-guia-para-empresas/"
+    },
+    {
+      "afirmacion": "Art. 161, desde el 1 de abril de 2027: empresas, patrimonios autónomos, consorcios y personas naturales obligadas a llevar contabilidad descuentan y pagan por PILA los aportes del contratista; no crea relación laboral",
+      "url": "https://www.gerencie.com/reforma-tributaria-2026.html"
+    },
+    {
+      "afirmacion": "Retención de aportes de contratistas desde el 1 de abril de 2027; el contratante retiene y gira vía PILA; aplica a contratos vigentes",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    }
+  ]
+}

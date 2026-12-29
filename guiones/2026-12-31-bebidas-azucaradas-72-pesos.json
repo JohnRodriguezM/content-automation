@@ -1,0 +1,217 @@
+{
+  "id": "2026-12-31-bebidas-azucaradas-72-pesos",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Bebidas azucaradas: [[72 pesos]]",
+    "dato": "Por cada 100 ml, desde enero",
+    "foto": "1.1",
+    "serie": "Letra menuda · 1/7"
+  },
+  "tema": "Impuesto a las bebidas ultraprocesadas azucaradas 2027 (art. 61 Ley 2646 de 2026): por cada 100 ml, $0 con menos de 5 g de azúcar añadido, $43 entre 5 y menos de 9 g y $72 con 9 g o más (2026: $40 y $68, Resolución DIAN 000247 de 2025); lo pagan productor e importador, a la tienda le llega en el precio de compra",
+  "pregunta_principal": "¿Cuánto sube el impuesto a las bebidas azucaradas en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El 1 de enero sube el impuesto de las bebidas azucaradas.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "soft drink bottles shelf",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 de enero"
+      ],
+      "titulo": "Sube el [[1 de enero]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Se cobra por cada 100 mililitros, según el azúcar añadido.",
+      "imagenes": [
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 mililitros"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100 ml",
+          "etiqueta": "la base del impuesto",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Este año, con nueve gramos o más, son 68 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "sugar cubes",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "68 pesos"
+      ],
+      "segun": "según la DIAN"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley 2646 lo sube a 72 pesos en 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "72 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$68",
+            "texto": "2026 · 9 g o más por 100 ml",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$72",
+            "texto": "2027 · 9 g o más por 100 ml",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Entre cinco y nueve gramos, pasa de 40 a 43 pesos. Con menos de cinco, sigue en cero.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "43 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$40",
+            "texto": "2026 · de 5 a 9 g",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$43",
+            "texto": "2027 · de 5 a 9 g",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Tú no lo declaras: lo paga el productor o el importador. Pero te llega en el precio de compra.",
+      "imagenes": [
+        {
+          "busqueda": "Warehouse distribution-center-1136510",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "precio de compra"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Revisa tu primera factura de enero y recalcula tu margen.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "margen"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Revisa tu [[factura]] de enero",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Subes el precio o te comes la diferencia?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá barrio La Concordia plaza de Mercado",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El impuesto a las bebidas ultraprocesadas azucaradas cambia el 1 de enero de 2027. Según el resumen de la Ley 2646 de Brigard Urrutia y Infobae, por cada 100 ml se cobran $43 si la bebida tiene entre 5 y menos de 9 gramos de azúcar añadido y $72 si tiene 9 gramos o más; con menos de 5 gramos, la tarifa es cero. Los concentrados y polvos pagan $4 por cada 100 ml preparados.\n\nEn 2026 esas tarifas eran $40 y $68, fijadas por la DIAN en la Resolución 000247 de 2025, según Gerencie. El impuesto lo pagan el productor y el importador: la tienda que revende no lo declara, pero le llega incluido en el precio de compra. Según El Colombiano, en 2028 las tarifas vuelven a subir, a $45 y $76.\n\nFuentes: Brigard Urrutia (21 dic. 2026); Infobae (25 dic. 2026); El Colombiano (22 dic. 2026); Gerencie.",
+  "hashtags": [
+    "#ImpuestosSaludables",
+    "#Ley2646",
+    "#Tenderos",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Bebidas ultraprocesadas azucaradas desde el 1 de enero de 2027: $43 por 100 ml entre 5 y menos de 9 g de azúcar añadido; $72 con 9 g o más; concentrados y polvos $4 por 100 ml preparados",
+      "url": "https://www.infobae.com/colombia/2026/12/25/el-calendario-de-la-ley-de-rescate-fiscal-sancionada-por-el-presidente-abelardo-de-la-espriella-asi-quedaron-las-fechas-de-los-cambios-tributarios/"
+    },
+    {
+      "afirmacion": "Bebidas azucaradas: $43 o $72 por 100 ml en 2027 y $45 o $76 en 2028; solo grava el azúcar añadido",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    },
+    {
+      "afirmacion": "2027: menos de 5 g sin cobro, 5 a menos de 9 g $43, 9 g o más $72; 2028 desde 4,5 g, $45 y $76",
+      "url": "https://www.elcolombiano.com/negocios/impuesto-electrolit-gatorade-hidralyte-sueros-iva-ley-rescate-economico-KG45162228"
+    },
+    {
+      "afirmacion": "Tarifas 2026 (Resolución DIAN 000247 de 2025): menos de 5 g $0; 5 a menos de 9 g $40; 9 g o más $68. Responsables: productor e importador; tiendas que revenden no son responsables y el impuesto viene en el precio de compra",
+      "url": "https://www.gerencie.com/impuestos-saludables.html"
+    }
+  ]
+}

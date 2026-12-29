@@ -1,0 +1,198 @@
+{
+  "id": "2026-12-31-factura-sin-requisitos-5",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Factura mal hecha: del 1 al [[5 %]]",
+    "dato": "Tope: $194,9 millones",
+    "foto": "1.1",
+    "serie": "Letra menuda · 3/7"
+  },
+  "tema": "Sanción por facturar sin requisitos con la Ley 2646 de 2026 (art. 128, art. 652 ET): pasa del 1 % al 5 % del valor de las operaciones mal facturadas, con tope de 3.500 UVT (unos $194,9 millones con la UVT 2027); en reincidencia 7 % y sin tope",
+  "pregunta_principal": "¿Cuánto cuesta ahora una factura sin requisitos?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Una factura mal hecha ahora te cuesta cinco veces más.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "invoice paper desk",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cinco veces"
+      ],
+      "titulo": "Del 1 % al [[5 %]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Facturar sin los requisitos de ley tenía una multa del 1 %.",
+      "imagenes": [
+        {
+          "busqueda": "stack of papers",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 %"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley 2646 la subió al 5 % del valor mal facturado.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5 %"
+      ],
+      "segun": "según la Ley 2646",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1 %",
+            "texto": "multa anterior",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "5 %",
+            "texto": "con la Ley 2646",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "El tope es de 3.500 UVT: unos 194,9 millones de pesos en 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "194,9 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$194,9 M",
+          "etiqueta": "tope: 3.500 UVT de 2027",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Si reincides, sube al 7 % y ya no hay tope.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin tope",
+        "7 %"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Pide a tu proveedor de facturación que revise cada campo de tus facturas.",
+      "imagenes": [
+        {
+          "busqueda": "laptop keyboard",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cada campo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Revisa [[cada campo]]",
+          "icono": "celular"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y si una ya salió mal, revísalo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "contador"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Alguna vez te devolvieron una factura?",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Expedir facturas sin los requisitos de ley sale más caro desde la Ley 2646 de 2026. Según Minuto60 y Pyme Noticias, el artículo 128 modificó el 652 del Estatuto Tributario: la multa pasa del 1 % al 5 % del valor de las operaciones facturadas de forma incorrecta, sin exceder 3.500 UVT. Con la UVT de 2027, ese tope es de unos $194,9 millones, según el resumen de Brigard Urrutia.\n\nSi hay reincidencia, la sanción sube al 7 % y deja de aplicar el tope. Revisa con tu proveedor de facturación electrónica que cada factura salga completa y, si alguna tiene errores, revísalo con tu contador.\n\nFuentes: Minuto60 (28 dic. 2026); Pyme Noticias (29 dic. 2026); Brigard Urrutia (21 dic. 2026).",
+  "hashtags": [
+    "#FacturaElectronica",
+    "#DIAN",
+    "#Ley2646",
+    "#Pymes",
+    "#NegociosColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "La sanción pasa del 1 % al 5 % del valor de las operaciones facturadas sin requisitos, con tope general de 3.500 UVT",
+      "url": "https://minuto60.com/economia/nuevas-multas-reglas-tributarias-para-las-pymes-2027/21786"
+    },
+    {
+      "afirmacion": "Art. 128 (art. 652 ET): multa del 5 % del valor de las operaciones facturadas de forma incorrecta, sin exceder 3.500 UVT; en reincidencia hasta 7 % y sin tope",
+      "url": "https://www.pymenoticias.com/post/ley-rescate-sancion-no-facturar-cierre-pos"
+    },
+    {
+      "afirmacion": "Facturar sin requisitos costaría 5 % de las operaciones, con tope de $194,9 millones (7 % y sin tope si hay reincidencia)",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "2026-12-31-veterinaria-sin-iva",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Veterinaria: consulta [[sin IVA]]",
+    "dato": "Solo para perros y gatos",
+    "foto": "1.1",
+    "serie": "Letra menuda · 6/7"
+  },
+  "tema": "Servicios veterinarios para perros y gatos excluidos de IVA (art. 43 Ley 2646 de 2026, parágrafo 3 art. 476 ET): consulta, urgencias, cirugía, esterilización, vacunas, desparasitación, laboratorio, imagenología y hospitalización prestados por médico veterinario; no cubre baño, peluquería, estética ni guardería; la venta de medicamentos en mostrador sigue igual",
+  "pregunta_principal": "¿Qué servicios veterinarios quedaron sin IVA?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La consulta veterinaria de perros y gatos ya no lleva 19 %.",
+      "imagenes": [
+        {
+          "busqueda": "dog lying",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "cat sleeping",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "19 %"
+      ],
+      "titulo": "Veterinaria [[sin IVA]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hasta ahora, esos servicios pagaban IVA del 19 %.",
+      "imagenes": [
+        {
+          "busqueda": "stethoscope",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "19 %"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La Ley 2646 los dejó excluidos de IVA.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "excluidos"
+      ],
+      "segun": "según Brigard Urrutia",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "19 %",
+            "texto": "IVA de la consulta antes",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "0",
+            "texto": "excluida con la Ley 2646",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Entra la consulta, la urgencia, la cirugía y la esterilización. También vacunas y laboratorio.",
+      "imagenes": [
+        {
+          "busqueda": "syringe vaccine vial",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "esterilización"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Consulta y urgencias"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Cirugía y esterilización"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Vacunas y laboratorio"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Solo si lo presta un veterinario con matrícula. No entran el baño, la peluquería ni la guardería.",
+      "imagenes": [
+        {
+          "busqueda": "dog grooming scissors",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "peluquería"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y los medicamentos que vendes en mostrador siguen igual.",
+      "imagenes": [
+        {
+          "busqueda": "medicine bottles shelf",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "mostrador"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si tienes veterinaria, separa cada concepto en la factura.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "separa"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Separa [[cada concepto]] en la factura",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu veterinaria ya separa la consulta del baño?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Los servicios veterinarios para perros y gatos quedaron excluidos de IVA. Según Brigard Urrutia, pasan del 19 % a excluidos al entrar en vigencia la Ley 2646 de 2026, y Alegra explica que el artículo 43 adicionó un parágrafo al artículo 476 del Estatuto Tributario.\n\nLa exclusión cubre, si los presta un médico veterinario con matrícula vigente: consulta clínica, urgencias, cirugía, esterilización, vacunas y desparasitación con fin sanitario, y laboratorio, imagenología y hospitalización prescritos. No cubre baño, peluquería, estética, guardería ni adiestramiento, y la venta de medicamentos en mostrador sigue con su tratamiento normal. Si una factura mezcla conceptos, cada uno va por separado. Revisa tu caso con tu contador.\n\nFuentes: Brigard Urrutia (21 dic. 2026); Alegra (25 dic. 2026); Gerencie (26 dic. 2026).",
+  "hashtags": [
+    "#Veterinaria",
+    "#IVA",
+    "#Mascotas",
+    "#Ley2646",
+    "#Pymes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Veterinarios: servicios a perros y gatos pasan de IVA del 19 % a excluidos al entrar en vigencia la ley",
+      "url": "https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf"
+    },
+    {
+      "afirmacion": "Art. 43 Ley 2646 (parágrafo 3 art. 476 ET): excluidos consulta, urgencias, cirugía, esterilización, vacunas y desparasitación sanitaria, laboratorio, imagenología y hospitalización por MV o MVZ con matrícula; solo perros y gatos; no cubre baño, peluquería, estética, guardería, adiestramiento; medicamentos en mostrador sin cambio; discriminar conceptos en la factura",
+      "url": "https://blog.alegra.com/colombia/iva-servicios-veterinarios/"
+    },
+    {
+      "afirmacion": "Nuevas exclusiones de IVA: servicios veterinarios para perros y gatos (art. 43)",
+      "url": "https://www.gerencie.com/reforma-tributaria-2026.html"
+    }
+  ]
+}
