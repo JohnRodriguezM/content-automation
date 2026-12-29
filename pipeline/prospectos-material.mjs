@@ -16,7 +16,9 @@ if (FOTOS.length) {
   let n = 0;
   for (const f of FOTOS) {
     const [c, a] = f.split("/"), nombre = a.endsWith(".jpg") ? a : `${a}.jpg`;
-    try { execFileSync("rclone", ["copyto", `drive:clientes/${c}/material/instagram/${nombre}`, `.pm/salida/${c}__${nombre}`], { stdio: "ignore" }); n++; } catch { console.log(`una foto no está (${n + 1})`); }
+    try { execFileSync("rclone", ["copyto", `drive:clientes/${c}/material/instagram/${nombre}`, `.pm/salida/${c}__${nombre}`], { stdio: "ignore" }); n++;
+      // Hasta 1600 px: alcanza para una lámina de 1080 y el zip cabe en la descarga
+      try { execFileSync("convert", [`.pm/salida/${c}__${nombre}`, "-resize", "1600x1920>", "-quality", "86", `.pm/salida/${c}__${nombre}`], { stdio: "ignore" }); } catch {} } catch { console.log(`una foto no está (${n + 1})`); }
   }
   execFileSync("bash", ["-c", `cd .pm/salida && zip -q ../material-${NOMBRE}.zip *`]);
   execFileSync("rclone", ["copyto", `.pm/material-${NOMBRE}.zip`, `drive:clientes/_prospectos/material-${NOMBRE}.zip`]);
