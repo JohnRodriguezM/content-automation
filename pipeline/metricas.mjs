@@ -18,6 +18,7 @@
  */
 import { readFile, readdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
+import { franjaSeguir } from "./agenda.mjs";
 import { indiceGuiones } from "./contexto.mjs";
 
 const API = "https://zernio.com/api/v1";
@@ -75,11 +76,15 @@ const norm = (s) => String(s || "").replace(/\[\[|\]\]/g, "").replace(/\[[a-z ]+
 const guionPorTexto = indiceGuiones();
 // Lo que publicó el publicador de TikTok y YouTube: id del video en la red → id del guion.
 const porVideo = new Map(), carruseles = new Map();
+// Recién publicado, el estado todavía no tiene el enlace: ese se reconoce por la hora programada. Antes se adivinaba por el texto, y el 28-dic le
+// puso el guion de Avianca a Olímpica contra Ara parte 2.
+const sinEnlace = []; // { red, id, t, franja, carrusel }
 if (existsSync("publicar/estado-tiktok.json")) {
   const e = JSON.parse(await readFile("publicar/estado-tiktok.json", "utf8"));
   // Los carruseles van en el estado como "carrusel:<id>": son del mismo guion que su video, pero se miden aparte (formato "carrusel")
-  for (const posts of Object.values(e.posts || {})) for (const [id, p] of Object.entries(posts)) {
+  for (const [red, posts] of Object.entries(e.posts || {})) for (const [id, p] of Object.entries(posts)) {
     const v = videoId(p.url), g = id.replace(/^carrusel:/, "");
+    if (!v && guiones.has(g) && /^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(p.cuando || "")) sinEnlace.push({ red, id: g, t: Date.parse(`${p.cuando}:00-05:00`), franja: p.franja, carrusel: g !== id });
     if (v && guiones.has(g)) porVideo.set(v, g);
     if (v && g !== id) carruseles.set(v, p.franja || "carrusel");
   }
@@ -97,6 +102,7 @@ function datosGuion(id) {
     categoria: h.categoria || "",
     tipo: h.tipo || "",
     cierre: h.cierre || "",
+    ...(franjaSeguir(h) ? { seguir: true } : {}), // prueba E13: lleva la franja de seguir después de la respuesta
     parte_de: h.parte_de || "",
     parte2: continuacion.get(id) || "",
   };
@@ -134,7 +140,10 @@ async function alertas(desde) {
 function filaZernio(red, p, ahora) {
   const a = p.analytics || {};
   const url = p.platformPostUrl || p.platforms?.[0]?.platformPostUrl || "";
-  const id = porVideo.get(videoId(url)) || guionPorTexto(p.content);
+  const cerca = porVideo.has(videoId(url)) ? [] : sinEnlace.filter((x) => x.red === red && Math.abs(x.t - Date.parse(p.publishedAt)) < 8 * 60e3);
+  const suyo = cerca.length === 1 ? cerca[0] : null;
+  if (suyo?.carrusel && videoId(url)) carruseles.set(videoId(url), suyo.franja || "carrusel");
+  const id = porVideo.get(videoId(url)) || suyo?.id || guionPorTexto(p.content);
   const vistas = a.views ?? null;
   return {
     red,

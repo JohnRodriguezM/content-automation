@@ -1,6 +1,6 @@
 /**
  * Hoja de cuadros de un guion sin gastar voz ni red: para revisar el diseño antes de lanzar el render de verdad.
- *   npx tsx scripts/cuadros.ts guiones/<id>.json <salida.jpg> [comp=Impacto] [cada=0.5] [desde=0] [hasta=fin] [cara=1]
+ *   npx tsx scripts/cuadros.ts guiones/<id>.json <salida.jpg> [comp=Impacto] [cada=0.5] [desde=0] [hasta=fin] [cara=1] [seguir=1]
  * Con comp=Carrusel saca las láminas del carrusel en vez de los cuadros. Sin las fotos descargadas usa las de public/prueba/*.jpg como relleno. Necesita REMOTION_BROWSER (Chrome).
  */
 import { mkdir, readFile, readdir, rm } from "node:fs/promises";
@@ -32,7 +32,7 @@ const op = (n: string, d: string) => process.argv.find((a) => a.startsWith(`${n}
   const timing = estimarTiming(guion, Number(op("wps", "3.1")));
   const comp = op("comp", "Impacto");
   const cara = op("cara", "0") !== "0" && existsSync(path.join(RAIZ, "public/prueba/cara.mp4"));
-  const props = { guion, timing, audio: null, musica: null, efectos: false, perfil: null, usuario: "@johnjrodriguez_",
+  const props = { guion, timing, audio: null, musica: null, efectos: false, perfil: null, usuario: "@johnjrodriguez_", seguir: op("seguir", "0") !== "0",
     apertura: cara ? { src: "prueba/cara.mp4", duracion: 2.6, texto: "Estoy seguro que esto muy pocos colombianos lo saben." } : null,
     cierre: cara && guion.dia ? { src: "prueba/cara.mp4", duracion: 2.4, texto: "Si conoces a alguien ahí, etiquétalo." } : null };
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: path.join(RAIZ, "public") });

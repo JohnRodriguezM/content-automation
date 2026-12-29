@@ -7,6 +7,7 @@ export function guion(id: string): Record<string, unknown> | null;
 export function entrada(id: string): Record<string, unknown> | null;
 export function recargar(): void;
 export function esRivalidad(id: string): boolean;
+export function franjaSeguir(x: Record<string, unknown> | null): boolean;
 export function bandos(id: string): string[];
 export function titulo(id: string): string;
 export function agenda(red: Red, ahora?: Date, dias?: number): EnAgenda[];

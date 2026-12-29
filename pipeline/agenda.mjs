@@ -69,6 +69,20 @@ export function titulo(id) {
   return limpio(g.portada?.texto) || limpio(g.pregunta_principal);
 }
 
+/**
+ * Prueba E13 (29-dic): ¿este video lleva la franja de seguir después de la respuesta (FranjaSeguir en src/Impacto.tsx)?
+ * De las dos rivalidades del día la lleva una sola, para comparar en las mismas fechas: la de las 12:30 los días impares y la de las 19:30 los
+ * pares. Las partes 2, noticias y hits (14:30 y 21:45) la llevan siempre. La 07:30 no (ya pide seguir con la voz y se mide aparte el 3-ene), ni
+ * el Día ni los de IA. `"franjaSeguir": true|false` en el historial manda sobre la regla.
+ */
+export function franjaSeguir(x) {
+  if (!x || x.narrador !== "john" || x.categoria !== "marcas-colombia" || x.serie === "dia") return false;
+  if (typeof x.franjaSeguir === "boolean") return x.franjaSeguir;
+  const dia = diaDe(x), par = Number(dia.slice(8)) % 2 === 0;
+  if (dia === "2026-12-29") return x.franja === "21:45"; // los demás de ese día ya estaban hechos
+  return dia > "2026-12-29" && ["14:30", "21:45", par ? "19:30" : "12:30"].includes(x.franja);
+}
+
 /** Lo que sale en esa red desde `ahora`, en orden: [{ id, cuando: Date, titulo, marcas, ia, dia }]. */
 export function agenda(red, ahora = new Date(), dias = 3) {
   const fin = new Date(ahora.getTime() + dias * 864e5);

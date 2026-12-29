@@ -354,4 +354,4 @@ export const COLA_TARJETA = 3;
 // apertura: clip de John (2-4 s, en public/) que va antes del video; texto = la frase que dice, como subtítulo
 // cierre: clip de John que va después de la tarjeta final (video del Día, E9, desde el 16-dic)
 export type Apertura = { src: string; duracion: number; texto: string };
-export type VideoProps = { cine?: boolean; guion: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; perfil?: string | null; usuario?: string | null; apertura?: Apertura | null; cierre?: Apertura | null };
+export type VideoProps = { cine?: boolean; guion: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; perfil?: string | null; usuario?: string | null; apertura?: Apertura | null; cierre?: Apertura | null; seguir?: boolean };

@@ -30,6 +30,7 @@ import { COLA_IMPACTO, esImpacto, esIA2, musicaDe, musicaIA } from "../src/plant
 import { conAcentosCine } from "../src/impactoTiempos";
 import { resolverImagenes } from "./imagenes";
 import { captionInstagram, captionTikTok } from "./captions";
+import { entrada, franjaSeguir } from "./agenda.mjs";
 import { estimarTiming, sinEtiquetas, textoNarracion, timingDesdeAlineacion, timingSinVoz, type Alineacion } from "../src/timing";
 
 const RAIZ = path.resolve(__dirname, "..");
@@ -400,13 +401,15 @@ async function main() {
   }
   // Diseño nuevo: el cuadro 0 ya es la portada (con cara o sin ella). El publicador usa este milisegundo en TikTok.
   if ((impacto || ia2 || cine) && !apertura) await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: 0, portadaMs: cine ? Math.round((guion.cine?.portada ?? 0.4) * 1000) : 400 }) + "\n");
+  const seguir = comp === "Impacto" && !guion.dia && franjaSeguir(entrada(guion.id)); // prueba E13: la razón para seguir, justo después de la respuesta
+  if (comp === "Impacto") console.log(`  franja de seguir después de la respuesta: ${seguir ? "sí" : "no"}`);
   // Videos largos (formato "explicado", hasta 3:00): el render de un solo job no alcanza (3D por software, ~45 s de
   // render por segundo de video). Con RENDER_EXTERNO=1 se guardan las props y producir-largo.yml lo renderiza por tramos
   // en paralelo (pipeline/tramo.ts) y los une.
   if (process.env.RENDER_EXTERNO === "1") {
     // Punto medio (John, 23-dic): la versión con escenas de cine en el gancho y la respuesta la arma producir-cine.yml (CINE=1);
     // la de producir-video.yml sale sin ellas y queda de respaldo
-    const props = { guion, timing, audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara, ...(process.env.CINE === "1" && (impacto || ia2) && conAcentosCine(guion) ? { cine: true } : {}) };
+    const props = { guion, timing, audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara, seguir, ...(process.env.CINE === "1" && (impacto || ia2) && conAcentosCine(guion) ? { cine: true } : {}) };
     await writeFile(path.join(OUT, `${guion.id}-${sufijo}.props.json`), JSON.stringify({ comp, video: path.basename(video), props }) + "\n");
     console.log(`  render externo: props en out/${guion.id}-${sufijo}.props.json (composición ${comp})`);
     return;
@@ -420,7 +423,7 @@ async function main() {
     // Sin la música de tensión del documental ni efectos; la cola del cierre (COLA_TARJETA) la da `usuario`
     console.log("  plantilla: editorial (fondo blanco, diseño de la marca)");
     await render({ guion, timing, audio, musica: null, efectos: false, perfil: null, usuario: guion.marca?.contacto ?? "marca", apertura: null }, video, comp);
-  } else await render({ guion, timing, audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara }, video, comp);
+  } else await render({ guion, timing, audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara, seguir }, video, comp);
   await normalizarVolumen(video);
 
   // Estrategia por red (11-dic): versión de YouTube con otro gancho (voz y título en pantalla) para su público, que es
@@ -446,7 +449,7 @@ async function main() {
       const vy = acelerar(oy.audio, oy.timing);
       console.log(`  ${vy.timing.duracion.toFixed(1)} s (la normal: ${timing.duracion.toFixed(1)} s)`);
       const videoYt = path.join(OUT, `${guion.id}-${sufijo}-${estilo}-yt.mp4`);
-      await render({ guion: { ...gy, id: guion.id }, timing: vy.timing, audio: vy.audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara }, videoYt, comp);
+      await render({ guion: { ...gy, id: guion.id }, timing: vy.timing, audio: vy.audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara, seguir }, videoYt, comp);
       await normalizarVolumen(videoYt);
       console.log(`✓ ${videoYt}`);
     } catch (err) {

@@ -703,10 +703,10 @@ const RespuestaCine: React.FC<{ texto: string; etiqueta: string; desde: number; 
 
 /* ───────────────────────────── Cierre ───────────────────────────── */
 
-export const BotonSeguir: React.FC<{ usuario: string; desde: number; efectos?: boolean }> = ({ usuario, desde, efectos }) => {
+export const BotonSeguir: React.FC<{ usuario: string; desde: number; efectos?: boolean; toque?: number }> = ({ usuario, desde, efectos, toque = desde + 14 }) => {
   const f = useCurrentFrame();
   const e = useResorte(desde, 220, 14);
-  const toque = desde + 14, ya = f >= toque;
+  const ya = f >= toque;
   const pop = ya ? 1 + 0.14 * Math.max(0, 1 - (f - toque) / 7) : 1;
   return (
     <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 24, transform: `translateY(${(1 - e) * 260}px)`, opacity: e > 0.02 ? 1 : 0 }}>
@@ -718,8 +718,34 @@ export const BotonSeguir: React.FC<{ usuario: string; desde: number; efectos?: b
   );
 };
 
+/**
+ * Franja de seguir (29-dic, prueba E13): la razón para seguir la cuenta y el botón, en el encabezado, desde que se da la respuesta. Ahí
+ * todavía está la gente (al final llega el 9-15 %) y la pregunta de arriba ya se contestó, así que su lugar queda libre y nada más se mueve.
+ * Por qué: hasta el 21-dic los videos cerraban 3 s con "Quién es el dueño de las marcas que usas" y el botón; el rediseño del 22-dic lo dejó en
+ * ~1 s y sin razón, y los seguidores por cada 1.000 vistas en TikTok pasaron de 1,3-1,5 a 0,8. Quién la lleva: franjaSeguir() en pipeline/agenda.mjs.
+ */
+export const RAZON = { chica: "Cada día te cuento", grande: "de quién es lo que compras" };
+/** Cuadro en que el botón pasa a "Siguiendo": la mayor parte del tiempo dice "+ Seguir", que es lo que se pide. */
+const toqueDe = (desde: number, fin: number) => desde + Math.max(24, Math.round((fin - desde) * 0.62));
+const FranjaSeguir: React.FC<{ desde: number; fin: number }> = ({ desde, fin }) => {
+  const f = useCurrentFrame();
+  const e = useResorte(desde, 230, 16);
+  const toque = toqueDe(desde, fin), ya = f >= toque;
+  const pop = ya ? 1 + 0.14 * Math.max(0, 1 - (f - toque) / 8) : 1 + 0.035 * Math.sin((f - desde) / 2.6);
+  return (
+    <div style={{ display: "flex", alignItems: "center", gap: 18, marginTop: 12, height: 112, boxSizing: "border-box", background: "#101014", border: "5px solid #fff", boxShadow: "8px 10px 0 rgba(10,10,14,0.45)", padding: "0 14px 0 16px", transform: `translateX(${(1 - e) * -1120}px)` }}>
+      <div style={{ flex: "none", width: 74, height: 74, borderRadius: 40, background: "#FFD21F", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: GRANDE, fontSize: 54, color: "#101014" }}>?</div>
+      <div style={{ flex: 1, minWidth: 0 }}>
+        <div style={{ fontFamily: MEDIA, fontWeight: 500, fontSize: 32, lineHeight: 1.1, color: "#FFD21F", whiteSpace: "nowrap" }}>{RAZON.chica}</div>
+        <div style={{ fontFamily: GRANDE, fontSize: 45, lineHeight: 1.16, color: "#fff", textTransform: "uppercase", whiteSpace: "nowrap" }}>{RAZON.grande}</div>
+      </div>
+      <div style={{ flex: "none", width: 254, boxSizing: "border-box", textAlign: "center", background: ya ? "#2A2D35" : "#E5372B", color: "#fff", fontFamily: GRANDE, fontSize: 43, lineHeight: 1.1, padding: "11px 0 15px", textTransform: "uppercase", whiteSpace: "nowrap", transform: `scale(${pop})` }}>{ya ? "✓ Siguiendo" : <><span style={{ fontFamily: MEDIA, fontWeight: 700, fontSize: 60, lineHeight: 0.6, marginRight: 10, position: "relative", top: 4 }}>+</span>Seguir</>}</div>
+    </div>
+  );
+};
+
 /** Última toma: la pregunta es la protagonista. Rivalidad → dos botones para votar; promesa → el reto; Día → etiquétalos. */
-const Cierre: React.FC<{ g: Guion; dur: number; img?: Imagen; usuario: string | null; efectos?: boolean }> = ({ g, dur, img, usuario, efectos }) => {
+const Cierre: React.FC<{ g: Guion; dur: number; img?: Imagen; usuario: string | null; efectos?: boolean; seguir?: boolean }> = ({ g, dur, img, usuario, efectos, seguir }) => {
   const f = useCurrentFrame();
   // Botones para votar sin ser rivalidad: solo si la pregunta tiene dos opciones ("¿Arepa o pan?"). Con tres opciones, o si el video cierra con
   // una promesa ("el Día 15"), no: hasta el 27-dic una pregunta como "¿de Movistar, de Tigo o de Claro?" tapaba la promesa que se oye.
@@ -757,7 +783,8 @@ const Cierre: React.FC<{ g: Guion; dur: number; img?: Imagen; usuario: string | 
         <div style={{ position: "absolute", inset: 0, opacity: 0.28, mixBlendMode: "luminosity" }}><Relleno img={img} w={W} h={H} dur={dur} seed={`cierre-${g.id}`} /></div>
       )}
       {centro}
-      {usuario && <div style={{ position: "absolute", left: 0, right: 0, top: r || promesa ? 1120 : 1130 }}><BotonSeguir usuario={usuario} desde={Math.max(12, Math.round(dur * 0.4))} efectos={efectos} /></div>}
+      {usuario && <div style={{ position: "absolute", left: 0, right: 0, top: r || promesa ? (seguir ? 1140 : 1120) : 1130 }}><BotonSeguir usuario={usuario} desde={seguir ? 10 : Math.max(12, Math.round(dur * 0.4))} toque={seguir ? Math.max(28, Math.round(dur * 0.6)) : undefined} efectos={efectos} /></div>}
+      {usuario && seguir && <div style={{ position: "absolute", left: 40, right: 40, top: 1276, textAlign: "center", fontFamily: MEDIA, fontWeight: 700, fontSize: 44, color: "#FFD21F", textShadow: "0 4px 0 rgba(10,10,14,0.6)", opacity: Math.min(1, Math.max(0, (f - 14) / 6)) }}>{RAZON.chica} {RAZON.grande}</div>}
       <Sfx n="swish" v={0.35} on={efectos} />{r && <Sfx n="impacto" v={0.35} on={efectos} desde={7} />}
     </AbsoluteFill>
   );
@@ -767,7 +794,7 @@ const Cierre: React.FC<{ g: Guion; dur: number; img?: Imagen; usuario: string | 
 
 type Capitulo = { from: number; hasta: number; texto: string; clase: "pista" | "respuesta" | "extra" };
 
-const Encabezado: React.FC<{ g: Guion; caps: Capitulo[]; inicio: number; fin: number }> = ({ g, caps, inicio, fin }) => {
+const Encabezado: React.FC<{ g: Guion; caps: Capitulo[]; inicio: number; fin: number; seguir?: number }> = ({ g, caps, inicio, fin, seguir }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (f < inicio || f >= fin || !caps.length) return null;
@@ -790,10 +817,10 @@ const Encabezado: React.FC<{ g: Guion; caps: Capitulo[]; inicio: number; fin: nu
           );
         })}
       </div>
-      <div style={{ display: "flex", alignItems: "center", gap: 0, marginTop: 14 }}>
+      {seguir !== undefined && f >= seguir ? <FranjaSeguir desde={seguir} fin={fin} /> : <div style={{ display: "flex", alignItems: "center", gap: 0, marginTop: 14 }}>
         {cap.texto && <div style={{ background: color, color: tinta, fontFamily: GRANDE, fontSize: 46, lineHeight: 1.1, padding: "5px 20px 9px", textTransform: "uppercase", border: "4px solid #101014", transform: `scale(${0.8 + 0.2 * e})`, transformOrigin: "0% 50%", whiteSpace: "nowrap" }}>{cap.texto}</div>}
         <div style={{ background: "#101014", color: "#fff", fontFamily: MEDIA, fontWeight: 700, fontSize: pregunta.length > 44 ? 27 : pregunta.length > 34 ? 30 : 38, lineHeight: 1.1, padding: pregunta.length > 44 ? "3px 18px" : "14px 18px", whiteSpace: pregunta.length > 44 ? "normal" : "nowrap", overflow: "hidden", textOverflow: "ellipsis", maxWidth: cap.texto ? 640 : 940 }}>{pregunta}</div>
-      </div>
+      </div>}
     </div>
   );
 };
@@ -898,7 +925,7 @@ const ordenDe = (e: Escena): ("f" | "p")[] => {
   return out;
 };
 
-export const ImpactoVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica, efectos, usuario, apertura, cierre, cine }) => {
+export const ImpactoVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica, efectos, usuario, apertura, cierre, cine, seguir }) => {
   const { fps, durationInFrames: total } = useVideoConfig();
   const nA = apertura ? Math.round(apertura.duracion * fps) : 0;
   const nC = cierre ? Math.round(cierre.duracion * fps) : 0;
@@ -912,7 +939,7 @@ export const ImpactoVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, mu
         </Sequence>
       )}
       <Sequence from={nA} durationInFrames={cuerpo}>
-        <Cuerpo g={g} timing={timing} audio={audio} musica={musica} efectos={efectos} usuario={usuario ?? null} total={cuerpo} conCara={nA > 0} cine={cine} />
+        <Cuerpo g={g} timing={timing} audio={audio} musica={musica} efectos={efectos} usuario={usuario ?? null} total={cuerpo} conCara={nA > 0} cine={cine} seguir={seguir} />
       </Sequence>
       {cierre && (
         <Sequence from={total - nC} durationInFrames={nC}>
@@ -947,7 +974,7 @@ export const CaraPartida: React.FC<{ src: string; texto: string; dur: number; ch
   );
 };
 
-const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; usuario: string | null; total: number; conCara: boolean; cine?: boolean }> = ({ g, timing, audio, musica, efectos, usuario, total, conCara, cine }) => {
+const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; usuario: string | null; total: number; conCara: boolean; cine?: boolean; seguir?: boolean }> = ({ g, timing, audio, musica, efectos, usuario, total, conCara, cine, seguir }) => {
   const { fps } = useVideoConfig();
   const paleta = React.useMemo(() => paletaDe(g), [g]);
   const versus = React.useMemo(() => esRivalidad(g), [g]);
@@ -1044,7 +1071,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
       const a = ini(i), b = fin(i);
       const palabra = e.destacar.find((d) => d.length > 2 && d.length < 14) ?? undefined;
       if (i === n - 1) {
-        out.push({ from: a, dur: b - a, esc: i, entra: "cortina", el: (d) => <Cierre g={g} dur={d} img={e.imagenes[0] ?? fotoPortada(g)} usuario={usuario} efectos={efectos} />, credito: e.imagenes[0]?.credito });
+        out.push({ from: a, dur: b - a, esc: i, entra: "cortina", el: (d) => <Cierre g={g} dur={d} img={e.imagenes[0] ?? fotoPortada(g)} usuario={usuario} efectos={efectos} seguir={seguir} />, credito: e.imagenes[0]?.credito });
         return;
       }
       const piezas = e.motion ?? [];
@@ -1110,10 +1137,17 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
       caps.push({ from: ini(i), hasta: fin(i), clase: esR ? "respuesta" : primera >= 0 && i > primera ? "extra" : "pista", texto: recap ? `Día ${g.dia!.n}` : primera < 0 ? "" : esR ? (rev.length > 1 ? "¡Aquí está!" : "Respuesta") : i > primera ? "Y ojo" : `Pista ${i}` });
     }
     return { tomas: out, caps, portadaFin };
-  }, [g, timing, fps, total, paleta, rev, versus, efectos, usuario, conCara, n, cines, dCine]);
+  }, [g, timing, fps, total, paleta, rev, versus, efectos, usuario, conCara, n, cines, dCine, seguir]);
 
   const ventanaDe = (esc: number) => ventanasCine(g, timing, fps, total, conCara).find((x) => x.esc === esc);
   const finHistoria = tomas[tomas.length - 1].from;
+  // Franja de seguir: apenas termina el cartel de la (última) respuesta, y por lo menos 2,4 s antes del cierre
+  const desdeSeguir = React.useMemo(() => {
+    const r = rev[rev.length - 1];
+    if (!seguir || !r) return undefined;
+    const { f0, largo } = destape(r.f, iniDe(timing, fps, r.esc), iniDe(timing, fps, r.esc + 1), fps);
+    return Math.max(f0 + Math.round(0.8 * fps), Math.min(f0 + largo, finHistoria - Math.round(2.4 * fps)));
+  }, [seguir, rev, timing, fps, finHistoria]);
   const volumen = React.useMemo(() => volumenMusica(timing.palabras, fps, total, 0.18), [timing.palabras, fps, total]);
   const ganancia = GANANCIA[musica ?? ""] ?? 1;
   const subida = rev[0] ? rev[0].f - Math.round(2 * fps) : -1;
@@ -1146,7 +1180,8 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         return cap && (e.fecha || e.segun || e.rotulo) ? <Sequence key={i} from={cap.from + 4} durationInFrames={Math.max(1, cap.hasta - cap.from - 4)}><Sellos e={e} dur={cap.hasta - cap.from - 4} /></Sequence> : null;
       })}
       {caps.map((c, k) => (c.clase === "pista" && c.texto && k > 0 ? <Sfx key={k} n="tic" v={0.35} on={efectos} desde={c.from + 2} /> : null))}
-      <Encabezado g={g} caps={caps} inicio={Math.max(portadaFin, caps[0]?.from ?? 0)} fin={finHistoria} />
+      <Encabezado g={g} caps={caps} inicio={Math.max(portadaFin, caps[0]?.from ?? 0)} fin={finHistoria} seguir={desdeSeguir} />
+      {desdeSeguir !== undefined && <><Sfx n="swish" v={0.3} on={efectos} desde={desdeSeguir} /><Sfx n="tic" v={0.6} on={efectos} desde={toqueDe(desdeSeguir, finHistoria)} /></>}
       <Subtitulos palabras={timing.palabras} destacar={destacar} mudo={[...mudo, [finHistoria, total]]} />
     </AbsoluteFill>
   );
