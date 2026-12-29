@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-30-makro-contra-pricesmart-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Dónde está el otro [[Makro]] de Cencosud?",
+    "dato": "No es el primero",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de Makro contra PriceSmart: Makro Colombia no es el primer Makro que compra Cencosud. En enero de 2025 compró el 100 % de Makro Argentina y de la mayorista Basualdo por US$122,5 millones (28 tiendas entre las dos; Makro tenía 24 y llegó a Argentina en 1988, cuando era del grupo holandés SHV). Allá la marca sigue: en diciembre de 2026 Cencosud abrió el formato Makro GIGA en Olivos y San Martín. Por Makro Colombia acordó pagar US$158 millones (pendiente de la SIC)",
+  "pregunta_principal": "¿Dónde está el otro Makro que compró Cencosud?",
+  "respuesta": [
+    "Argentina"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Cencosud, la dueña de Jumbo, acordó comprar Makro en Colombia. Pero no es el primer Makro que compra. ¿Dónde está el otro?",
+      "titulo": "No es el [[primero]]",
+      "destacar": [
+        "Cencosud",
+        "primer Makro"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Jumbo Suba Btá.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Makro Cúcuta my 2021.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ese otro Makro también era del grupo holandés SHV.",
+      "destacar": [
+        "SHV"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "amsterdam",
+          "etiqueta": "Makro · SHV, Holanda"
+        }
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Abrió su primera tienda en 1988.",
+      "fecha": "1988",
+      "destacar": [
+        "1988"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1988",
+          "etiqueta": "primera tienda",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "market, wholesale, produce, vegetable, fruit #2626658"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2025, Cencosud lo compró con otra mayorista.",
+      "fecha": "2025",
+      "destacar": [
+        "2025",
+        "otra mayorista"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "28",
+          "etiqueta": "tiendas entre las dos",
+          "icono": "edificio"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "rice, bags of rice, food, packaging, agriculture #5223893"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pagó 122,5 millones de dólares por las dos.",
+      "segun": "según Forbes",
+      "destacar": [
+        "122,5 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Lo que paga Cencosud · US$ millones",
+          "items": [
+            {
+              "texto": "El otro Makro",
+              "valor": 122.5,
+              "etiqueta": "122,5"
+            },
+            {
+              "texto": "Makro Colombia",
+              "valor": 158,
+              "etiqueta": "158"
+            }
+          ]
+        }
+      ],
+      "imagenes": []
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Por el de Colombia acordó pagar 158 millones.",
+      "destacar": [
+        "158 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "US$158M",
+          "etiqueta": "Makro Colombia, falta la SIC",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "onion, sack, mesh, pallet, crate #2726346"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] El otro Makro está en Argentina. Y allá sigue llamándose Makro.",
+      "destacar": [
+        "Argentina"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "santiago",
+          "hasta": "buenosaires",
+          "etiqueta": "Cencosud · Makro Argentina"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Makro sucursal munro.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Makro munro lado sur.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1 de Makro contra PriceSmart.",
+      "destacar": [
+        "Makro"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Makro Cúcuta my 2021.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Dónde está el otro Makro que compró Cencosud? En Argentina. El 30 de enero de 2025, la chilena Cencosud, dueña de Jumbo, compró el 100 % de los supermercados mayoristas Makro y Basualdo por US$122,5 millones: 28 tiendas en 12 ciudades y 10 provincias (Forbes Argentina; Cencosud en Business Wire, 30 ene. 2025).\n\nMakro llegó a Argentina en 1988, con su primera tienda en Olivos, y tenía 24 sucursales. En 2009, cuando era del grupo holandés SHV, compró a Basualdo (El Cronista, 30 ene. 2025). Allá la marca sigue: en diciembre de 2026 Cencosud estrenó el formato Makro GIGA en Olivos y San Martín (Informe Norte, 4 dic. 2026).\n\nEn Colombia, Cencosud acordó en junio comprar el 100 % de Makro por unos US$158 millones; la operación está pendiente de la Superintendencia de Industria y Comercio (Forbes Colombia, 10 sep. 2026; Portafolio, 2 jul. 2026).\n\nFuentes: Forbes Argentina (30 ene. 2025), Business Wire (30 ene. 2025), El Cronista (30 ene. 2025), Informe Norte (4 dic. 2026), Forbes Colombia (10 sep. 2026), Portafolio (2 jul. 2026).",
+  "hashtags": [
+    "#Makro",
+    "#Cencosud",
+    "#Supermercados",
+    "#Negocios",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cencosud compró el 100 % de Makro y Basualdo en Argentina por US$122,5 millones el 30 de enero de 2025; 28 tiendas en 12 ciudades y 10 provincias",
+      "url": "https://www.forbesargentina.com/negocios/cencosud-compra-makro-us-122-millones-planes-competir-segmento-mayorista-n66833"
+    },
+    {
+      "afirmacion": "Cencosud anuncia la compra de Supermercados Mayoristas Makro S.A. y Roberto Basualdo S.A. por US$122,5 millones; 28 tiendas",
+      "url": "https://www.businesswire.com/news/home/20250130562504/en/Cencosud-Expands-in-Argentina-After-Acquiring-the-Operations-of-Makro-and-Basualdo-Supermarkets"
+    },
+    {
+      "afirmacion": "Makro llegó a Argentina en 1988 (primera sucursal en Olivos), tiene 24 sucursales; en 2009, siendo de SHV Holdings, compró Basualdo; precio US$122,5 millones",
+      "url": "https://www.cronista.com/negocios/cencosud-compro-los-super-mayoristas-makro-y-basualdo-por-us-1225-millones/"
+    },
+    {
+      "afirmacion": "Diciembre de 2026: Cencosud lanza Makro GIGA en Olivos y San Martín; la marca Makro sigue en Argentina",
+      "url": "https://informenorte.com.ar/makro-giga-olivos-san-martin/"
+    },
+    {
+      "afirmacion": "Cencosud compra Makro Colombia por US$158 millones; transacción pendiente de aprobación de la SIC",
+      "url": "https://forbes.co/negocios/cencosud-compro-makro-colombia"
+    },
+    {
+      "afirmacion": "Makro sigue como competidor independiente hasta las aprobaciones regulatorias, incluida la SIC (2 jul. 2026)",
+      "url": "https://www.portafolio.co/negocios/comercio/que-cambia-para-los-clientes-y-proveedores-de-makro-tras-el-acuerdo-con-cencosud-dueno-de-jumbo-easy-y-metro-497376"
+    }
+  ],
+  "copy": {
+    "gancho": "Cencosud, la dueña de Jumbo, va por Makro en Colombia 🛒 Pero no es el primer Makro que se queda.",
+    "cuerpo": "El otro también era de los holandeses de SHV, y lo compró junto con otra cadena mayorista.",
+    "busqueda": "¿Cencosud compró Makro en otro país?",
+    "pregunta": "¿Qué compras por paca en Makro: el papel higiénico, el aceite o el arroz?",
+    "envio": "a quien vio la parte 1 de Makro contra PriceSmart"
+  },
+  "fijado": "Si Makro cambia de nombre en Colombia, ¿lo seguirías llamando Makro? 1️⃣ Sí, siempre 2️⃣ No 👇"
+}
