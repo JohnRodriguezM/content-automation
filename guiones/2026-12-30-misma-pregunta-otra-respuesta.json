@@ -278,14 +278,19 @@
                 "temperature = 0"
               ],
               "al": [
-                "cero"
+                "programan"
               ]
             },
             "sonidos": [
               {
                 "n": "tic",
                 "v": 0.5,
-                "en": "@cero"
+                "en": "@programan"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.25,
+                "en": "@cero+0.1"
               }
             ]
           },
@@ -386,7 +391,7 @@
                   ]
                 }
               ],
-              "nota": "De 1.000 respuestas"
+              "nota": "80 distintas, de 1.000 respuestas"
             },
             "sonidos": [
               {
@@ -411,11 +416,6 @@
             ]
           }
         ],
-        "dato": {
-          "valor": "80",
-          "etiqueta": "respuestas distintas, de 1.000 iguales",
-          "al": "80"
-        },
         "fuente": "Thinking Machines Lab, 2025 · la IA era Qwen3"
       }
     },

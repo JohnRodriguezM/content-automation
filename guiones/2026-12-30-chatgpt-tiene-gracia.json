@@ -101,7 +101,7 @@
           },
           {
             "id": "celular-chat",
-            "al": "ChatGPT",
+            "al": "escribir",
             "desde": 0.7,
             "entra": "empuje",
             "vivo": {
@@ -145,10 +145,12 @@
               "tipo": "lineas",
               "titulo": "CADA SEMANA",
               "lineas": [
+                "The New Yorker",
                 "4.000 chistes",
                 "3 finalistas"
               ],
               "al": [
+                "concurso",
                 "4.000",
                 "tres"
               ]
