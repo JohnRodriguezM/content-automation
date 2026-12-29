@@ -1,0 +1,40 @@
+name: Desempacar un paquete en las carpetas de clientes
+
+# Sube de una vez los archivos de varios clientes (guiones, logos, marcas): lee el zip
+# drive:clientes/_prospectos/<nombre>.zip y copia su contenido dentro de drive:clientes/ respetando las carpetas
+# (p. ej. <cliente>/guiones/<id>.json, <cliente>/material/logo-cierre.png). No borra nada. El log solo dice cuántos van.
+on:
+  workflow_dispatch:
+    inputs:
+      nombre:
+        description: "Nombre del zip en clientes/_prospectos, sin .zip"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  desempacar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NOMBRE: ${{ inputs.nombre }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - name: Copiar
+        run: |
+          [[ "$NOMBRE" =~ ^[a-z0-9-]+$ ]] || { echo "nombre inválido"; exit 1; }
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+          rclone copyto "drive:clientes/_prospectos/$NOMBRE.zip" p.zip
+          python3 -I - <<'P'
+          import re, sys, zipfile
+          z = zipfile.ZipFile("p.zip"); bien = re.compile(r"^[a-z0-9_-]+(/[A-Za-z0-9_-]+)*/[A-Za-z0-9_.-]+\.(json|png|jpg|txt|mp4)$")
+          n = [i for i in z.infolist() if not i.is_dir()]
+          if any(not bien.match(i.filename) or ".." in i.filename for i in n): sys.exit("el paquete trae una ruta rara")
+          for i in n: z.extract(i, "d")
+          print(f"Archivos: {len(n)}")
+          P
+          rclone copy d "drive:clientes" --transfers 8 && echo "Listo"
