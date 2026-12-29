@@ -721,8 +721,9 @@ export const BotonSeguir: React.FC<{ usuario: string; desde: number; efectos?: b
 /**
  * Franja de seguir (29-dic, prueba E13): la razón para seguir la cuenta y el botón, en el encabezado, desde que se da la respuesta. Ahí
  * todavía está la gente (al final llega el 9-15 %) y la pregunta de arriba ya se contestó, así que su lugar queda libre y nada más se mueve.
- * Por qué: hasta el 21-dic los videos cerraban 3 s con "Quién es el dueño de las marcas que usas" y el botón; el rediseño del 22-dic lo dejó en
- * ~1 s y sin razón, y los seguidores por cada 1.000 vistas en TikTok pasaron de 1,3-1,5 a 0,8. Quién la lleva: franjaSeguir() en pipeline/agenda.mjs.
+ * Por qué: hasta el 9-dic los videos cerraban 3 s con "Quién es el dueño de las marcas que usas" y el botón, y del 10 al 21 con el sello y "Una
+ * marca nueva cada día"; el rediseño del 22-dic dejó un botón de ~1 s sin razón, y los seguidores por cada 1.000 vistas en TikTok pasaron de
+ * 1,3-1,5 a 0,8. Quién la lleva: franjaSeguir() en pipeline/agenda.mjs.
  */
 export const RAZON = { chica: "Cada día te cuento", grande: "de quién es lo que compras" };
 /** Cuadro en que el botón pasa a "Siguiendo": la mayor parte del tiempo dice "+ Seguir", que es lo que se pide. */
