@@ -1,0 +1,565 @@
+{
+  "id": "2026-12-30-chatgpt-tiene-gracia",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "cine",
+    "abre": {
+      "id": "versus",
+      "desde": 1,
+      "zoom": 1.1,
+      "foco": [
+        0.5,
+        0.3
+      ]
+    }
+  },
+  "portada": {
+    "texto": "¿ChatGPT tiene\n[[gracia]]?",
+    "serie": "IA por dentro"
+  },
+  "tema": "Prueba de Mercor (22-dic): GPT-6.2 Astra, modelo de ChatGPT de pago, escribió chistes para 141 caricaturas del concurso de The New Yorker (~4.000 por semana, 3 finalistas); 40 finalistas y ganadores, sin saber cuál era cuál, prefirieron el humano en 74 de cada 100 duelos (gente común 62); perdió por largo y poco claro; como jueces, las IA escogieron el de la IA: GPT-6.3 Astra 81, Gemini 4 Neon 69, Claude Opus 5.5 53; Mercor cree que es porque las entrenan con notas de otras IA, y vende expertos humanos",
+  "pregunta_principal": "¿Tú te ríes con los chistes de ChatGPT?",
+  "respuesta": [
+    "muy largos"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Los chistes de ChatGPT ya hacen reír… a las máquinas. A la gente, no. ¿Por qué?",
+      "imagenes": [],
+      "destacar": [
+        "chistes",
+        "máquinas"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "versus",
+            "desde": 1,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "retrato-duda",
+            "al": "máquinas",
+            "desde": 2.2,
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.35,
+                "en": 0.2
+              }
+            ]
+          },
+          {
+            "id": "red-dentro",
+            "al": "Por",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.28,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fue una prueba de este mes: Mercor puso a ChatGPT a escribir chistes para caricaturas.",
+      "imagenes": [],
+      "destacar": [
+        "prueba",
+        "chistes"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "foto-mesa",
+            "desde": 0.12,
+            "vivo": {
+              "tipo": "nota",
+              "texto": "PRUEBA DE HUMOR\n141 caricaturas",
+              "detalle": "Mercor, 22 de diciembre"
+            },
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "celular-chat",
+            "al": "ChatGPT",
+            "desde": 0.7,
+            "entra": "empuje",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Escribe un chiste ganador para esta caricatura",
+              "respuesta": "Aquí va uno…",
+              "responde": "escribir"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.7,
+                "en": "@escribir"
+              }
+            ]
+          }
+        ],
+        "fuente": "Mercor, 22 de diciembre de 2026 · GPT-6.2 Astra"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pero no cualquier concurso: el de The New Yorker. Cada semana le llegan unos 4.000 chistes. A la final pasan tres.",
+      "imagenes": [],
+      "destacar": [
+        "4.000",
+        "tres"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "desde": 1.4,
+            "zoom": 1.24,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "CADA SEMANA",
+              "lineas": [
+                "4.000 chistes",
+                "3 finalistas"
+              ],
+              "al": [
+                "4.000",
+                "tres"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@4.000"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@tres+0.1"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "final",
+            "zoom": 1.27,
+            "foco": [
+              0.5,
+              0.55
+            ]
+          }
+        ],
+        "fuente": "Mercor, 2026"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "A cada chiste de la máquina lo pusieron contra uno de esos finalistas. Sin decir cuál era de quién.",
+      "imagenes": [],
+      "destacar": [
+        "contra",
+        "quién"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "versus",
+            "entra": "empuje",
+            "desde": 0.4,
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.3
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@contra"
+              }
+            ]
+          },
+          {
+            "id": "versus",
+            "al": "Sin",
+            "zoom": 1.3,
+            "foco": [
+              0.5,
+              0.4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Los jueces: 40 personas que ya habían llegado a esa final, o la habían ganado.",
+      "imagenes": [],
+      "destacar": [
+        "jueces",
+        "ganado"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "foto-mesa",
+            "desde": 0.12,
+            "vivo": {
+              "tipo": "nota",
+              "texto": "40 JUECES\nfinalistas y ganadores",
+              "detalle": "No sabían cuál era la IA"
+            },
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "foto-mesa",
+            "al": "final",
+            "zoom": 1.3,
+            "foco": [
+              0.5,
+              0.45
+            ]
+          }
+        ],
+        "fuente": "Mercor, 2026"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y la máquina perdió. Los humanos ganaron 74 de cada 100 duelos.",
+      "imagenes": [],
+      "destacar": [
+        "perdió",
+        "74"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monedas-caen-2",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": "@perdió+0.2"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "humanos",
+            "entra": "empuje",
+            "desde": 0.6,
+            "zoom": 1.24,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "barras",
+              "titulo": "DUELOS GANADOS, DE CADA 100",
+              "filas": [
+                [
+                  "Humanos",
+                  74
+                ],
+                [
+                  "ChatGPT",
+                  26
+                ]
+              ],
+              "al": "74",
+              "nota": "Jueces: finalistas del concurso"
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@74+0.4"
+              }
+            ]
+          }
+        ],
+        "fuente": "Mercor, 2026 · GPT-6.2 Astra"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Por qué? Los jueces dijeron que eran ingeniosos… pero muy largos. Y un chiste que hay que explicar ya no da risa.",
+      "imagenes": [],
+      "destacar": [
+        "ingeniosos",
+        "largos"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "retrato-duda",
+            "desde": 0.5,
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.3
+              }
+            ]
+          },
+          {
+            "id": "celular-chat",
+            "al": "ingeniosos",
+            "desde": 0.7,
+            "entra": "empuje",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Cuéntame un chiste",
+              "respuesta": "Claro. Imagina que estás en una reunión familiar el domingo, ya es tarde, alguien empieza a hablar del clima y entonces…",
+              "responde": "ingeniosos"
+            },
+            "sello": {
+              "texto": "MUY LARGO",
+              "al": "largos",
+              "tras": 0.3
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.6,
+                "en": "@ingeniosos"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@largos+0.3"
+              }
+            ]
+          }
+        ],
+        "fuente": "Mercor, 2026"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Pero luego pusieron de jueces a otras IA. Y la de OpenAI escogió el de la máquina 81 de cada 100 veces.",
+      "imagenes": [],
+      "destacar": [
+        "IA",
+        "81"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-pulso",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "escogió",
+            "entra": "empuje",
+            "desde": 0.6,
+            "zoom": 1.24,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "barras",
+              "titulo": "ESCOGIERON EL CHISTE DE LA IA",
+              "filas": [
+                [
+                  "Jueces humanos",
+                  26
+                ],
+                [
+                  "Gemini",
+                  69
+                ],
+                [
+                  "IA de OpenAI",
+                  81
+                ]
+              ],
+              "al": "81",
+              "nota": "De cada 100 duelos"
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.45,
+                "en": "@81+0.4"
+              }
+            ]
+          }
+        ],
+        "fuente": "Mercor, 2026 · GPT-6.3 Astra y Gemini 4 Neon"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Mercor cree que es porque ya entrenan a las IA con notas de otras IA. Con un detalle: Mercor vende jueces humanos.",
+      "imagenes": [],
+      "destacar": [
+        "otras",
+        "humanos"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "entrena",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "cine-espacio",
+                "v": 0.2,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "detalle",
+            "desde": 2.7,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Mercor, 2026"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú te ríes con los chistes de ChatGPT?",
+      "imagenes": [],
+      "destacar": [
+        "ríes"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "versus",
+            "desde": 3,
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.25,
+                "en": 0.2
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caption": "¿ChatGPT tiene gracia? La empresa Mercor lo midió y lo publicó el 22 de diciembre: puso a GPT-6.2 Astra (uno de los modelos de ChatGPT para planes de pago, desde noviembre), en su máximo esfuerzo, a escribir chistes para 141 caricaturas del concurso semanal de The New Yorker, que recibe unos 4.000 y deja tres finalistas. Cada chiste de la IA se puso contra uno de un finalista real, en 1.919 duelos.\n\nCuarenta jueces que ya habían sido finalistas o ganadores, sin saber cuál era de la máquina, escogieron el humano 74 de cada 100 veces; un grupo de gente común, 62. Le reconocieron originalidad e ingenio, pero dijeron que sus chistes eran largos y poco claros. Cuando los jueces fueron IA, la cosa cambió: GPT-6.3 Astra escogió el de la IA en 81 de cada 100, Gemini 4 Neon en 69 y Claude Opus 5.5 en 53.\n\nOjo con los matices: es el humor de una sola revista, Mercor no explica cómo les dio las instrucciones a las IA jueces, su explicación (que a los modelos los entrenan con notas de otras IA) es una hipótesis que no probó, y Mercor les vende expertos humanos a los laboratorios de IA.\n\nLas imágenes son una recreación en 3D. El chat del celular es un ejemplo ilustrativo.\n\nFuentes: Mercor, «AI still can't win a caption contest» (22 dic. 2026); The Decoder (27 dic. 2026); Memeburn (dic. 2026); 9to5Mac (17 nov. 2026).",
+  "hashtags": [
+    "#ChatGPT",
+    "#InteligenciaArtificial",
+    "#IA",
+    "#Humor",
+    "#Tecnologia"
+  ],
+  "copy": {
+    "gancho": "Los chistes de ChatGPT ya hacen reír… a las máquinas. A la gente, no.",
+    "cuerpo": "Lo pusieron a competir contra los finalistas del concurso de caricaturas de The New Yorker, y 40 jueces humanos escogieron al humano 74 de cada 100 veces. Pero cuando los jueces fueron otras IA, el resultado se volteó.",
+    "envio": "a quien le pide chistes a ChatGPT",
+    "pregunta": "¿Tú te ríes con los chistes de ChatGPT?",
+    "busqueda": "¿ChatGPT es gracioso?"
+  },
+  "fijado": "¿Te ha hecho reír alguna vez ChatGPT o te toca explicarle el chiste? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "Mercor",
+      "titulo": "AI still can't win a caption contest",
+      "fecha": "2026-12-22",
+      "url": "https://www.mercor.com/blog/ai-still-cant-win-a-caption-contest/",
+      "afirmacion": "GPT-6.2 Astra en máximo esfuerzo, 141 caricaturas, 1.919 pares; 40 finalistas o ganadores prefirieron el humano 74 %, generalistas 62 %; perdió por brevedad y claridad, ganó en originalidad; como jueces, GPT-6.3 Astra 81 %, Gemini 4 Neon 69 %, Claude Opus 5.5 53 % a favor de la IA; hipótesis: entrenamiento con jueces de IA"
+    },
+    {
+      "medio": "The Decoder",
+      "titulo": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "fecha": "2026-12-27",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "afirmacion": "El concurso recibe unos 4.000 chistes por semana y solo tres llegan a la final; jueces sin saber que había IA; humanos 74 %, IA 26 %"
+    },
+    {
+      "medio": "Memeburn",
+      "titulo": "GPT-6.2 Astra Lost 74% of New Yorker Caption Matchups. An AI Judge Picked the AI 81% of the Time",
+      "fecha": "2026-12-29",
+      "url": "https://memeburn.com/gpt-6-2-astra-new-yorker-caption-contest/",
+      "afirmacion": "Matiza: una sola revista, Mercor no explica cómo instruyó a las IA jueces y vende expertos humanos a las empresas de IA"
+    },
+    {
+      "medio": "9to5Mac",
+      "titulo": "OpenAI upgrades ChatGPT and Codex with new GPT-6.2 Astra and Sol models",
+      "fecha": "2026-11-17",
+      "url": "https://9to5mac.com/2026/11/17/openai-upgrades-chatgpt-and-codex-with-new-gpt-6-2-astra-and-sol-models/",
+      "afirmacion": "GPT-6.2 Astra está en ChatGPT para usuarios Plus, Pro, Enterprise y Edu"
+    }
+  ]
+}

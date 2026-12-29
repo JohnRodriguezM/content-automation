@@ -1,0 +1,609 @@
+{
+  "id": "2026-12-30-misma-pregunta-otra-respuesta",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "cine",
+    "abre": {
+      "id": "neuronal-dentro",
+      "desde": 1
+    }
+  },
+  "portada": {
+    "texto": "Misma pregunta,\n[[otra]] respuesta",
+    "serie": "IA explicada"
+  },
+  "tema": "Por qué la misma pregunta a ChatGPT da respuestas distintas: el modelo no escoge siempre la palabra más probable sino que sortea entre candidatas (temperatura; OpenAI: valores altos más al azar); con el azar en cero debería repetir, pero Thinking Machines (sep-2025) le pidió 1.000 veces a Qwen3 que hablara de Richard Feynman con temperatura 0 y salieron 80 respuestas distintas (992 'Queens, New York', 8 'New York City'); la causa: cuántas preguntas atiende el servidor al mismo tiempo cambia el orden de las cuentas; con su arreglo, 1.000 idénticas pero más lento (26 s contra 42-55 s)",
+  "pregunta_principal": "¿Tú le preguntas dos veces para estar seguro?",
+  "respuesta": [
+    "al mismo tiempo"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Misma pregunta, dos veces… y ChatGPT te contesta distinto. ¿Por qué?",
+      "imagenes": [],
+      "destacar": [
+        "Misma",
+        "distinto"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "neuronal-dentro",
+            "desde": 1,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "celular-chat",
+            "al": "dos",
+            "desde": 0.7,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Cuál es el mejor café?",
+              "respuesta": "El de Colombia.",
+              "responde": "dos"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.6,
+                "en": "@dos"
+              }
+            ]
+          },
+          {
+            "id": "telefono",
+            "al": "distinto",
+            "desde": 0.6,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Cuál es el mejor café?",
+              "respuesta": "El del Huila.",
+              "responde": "distinto"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.6,
+                "en": "@distinto"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "No es que se le olvide. Es que no siempre escoge la palabra más probable: muchas veces la sortea.",
+      "imagenes": [],
+      "destacar": [
+        "olvide",
+        "sortea"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "red-dentro",
+            "entra": "empuje",
+            "sello": {
+              "texto": "AL AZAR",
+              "al": "sortea",
+              "tras": 0.3
+            },
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.25,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@sortea+0.3"
+              }
+            ]
+          },
+          {
+            "id": "red-dentro",
+            "al": "probable",
+            "zoom": 1.3,
+            "foco": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En cada palabra tiene varias candidatas. El mejor café es el de… Colombia, 60 por ciento. Huila, 25.",
+      "imagenes": [],
+      "destacar": [
+        "candidatas",
+        "Huila"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "desde": 1.4,
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "palabras",
+              "inicio": "El mejor café es el de",
+              "pasos": [
+                {
+                  "al": "Colombia",
+                  "op": [
+                    [
+                      "Colombia",
+                      60
+                    ],
+                    [
+                      "Huila",
+                      25
+                    ],
+                    [
+                      "mi mamá",
+                      15
+                    ]
+                  ]
+                }
+              ],
+              "nota": "Ejemplo ilustrativo"
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@Colombia"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "Huila",
+            "zoom": 1.3,
+            "foco": [
+              0.5,
+              0.55
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y a veces le sale la segunda. Cambia una palabra, y el resto se va por otro camino.",
+      "imagenes": [],
+      "destacar": [
+        "segunda",
+        "camino"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "desde": 1.4,
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "palabras",
+              "inicio": "El mejor café es el de",
+              "pasos": [
+                {
+                  "al": "segunda",
+                  "op": [
+                    [
+                      "Huila",
+                      25
+                    ],
+                    [
+                      "Colombia",
+                      60
+                    ],
+                    [
+                      "mi mamá",
+                      15
+                    ]
+                  ]
+                }
+              ],
+              "nota": "Ejemplo ilustrativo"
+            },
+            "sonidos": [
+              {
+                "n": "revelar",
+                "v": 0.4,
+                "en": "@segunda"
+              }
+            ]
+          },
+          {
+            "id": "cables",
+            "al": "resto",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.22,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Los que programan le pueden bajar ese azar a cero. Y ahí debería contestar siempre igual.",
+      "imagenes": [],
+      "destacar": [
+        "cero",
+        "igual"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monitor-verde",
+            "entra": "empuje",
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "AZAR",
+              "lineas": [
+                "temperature = 0"
+              ],
+              "al": [
+                "cero"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@cero"
+              }
+            ]
+          },
+          {
+            "id": "monitor-verde",
+            "al": "igual",
+            "zoom": 1.25,
+            "foco": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "fuente": "OpenAI, documentación de la API"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero no. Un laboratorio le pidió mil veces a otra IA, con el azar en cero, que le hablara del físico Richard Feynman.",
+      "imagenes": [],
+      "destacar": [
+        "mil",
+        "Feynman"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-pulso",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@no+0.1"
+              }
+            ]
+          },
+          {
+            "id": "foto-mesa",
+            "al": "mil",
+            "desde": 0.12,
+            "vivo": {
+              "tipo": "nota",
+              "texto": "1.000 VECES\nla misma pregunta",
+              "detalle": "Thinking Machines, 2025"
+            },
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              }
+            ]
+          }
+        ],
+        "fuente": "Thinking Machines Lab, septiembre de 2025"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Salieron 80 respuestas distintas. Todas iban igual hasta: Feynman nació en… Y ahí 992 dijeron Queens. Y 8, Nueva York.",
+      "imagenes": [],
+      "destacar": [
+        "80",
+        "Queens"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "desde": 1.4,
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "palabras",
+              "inicio": "Feynman nació en",
+              "pasos": [
+                {
+                  "al": "992",
+                  "op": [
+                    [
+                      "Queens",
+                      99.2
+                    ],
+                    [
+                      "Nueva York",
+                      0.8
+                    ]
+                  ]
+                }
+              ],
+              "nota": "De 1.000 respuestas"
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": "@992"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "Nueva",
+            "zoom": 1.3,
+            "foco": [
+              0.5,
+              0.55
+            ]
+          }
+        ],
+        "dato": {
+          "valor": "80",
+          "etiqueta": "respuestas distintas, de 1.000 iguales",
+          "al": "80"
+        },
+        "fuente": "Thinking Machines Lab, 2025 · la IA era Qwen3"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "¿La razón? La gente que está preguntando al mismo tiempo. El servidor junta las preguntas y, según cuántas haya, hace las cuentas en otro orden.",
+      "imagenes": [],
+      "destacar": [
+        "mismo",
+        "orden"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-alto",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@tiempo+0.1"
+              }
+            ]
+          },
+          {
+            "id": "agentes-fila",
+            "al": "junta",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "chip-oro",
+            "al": "cuentas",
+            "desde": 1.2,
+            "sonidos": [
+              {
+                "n": "cine-encendido",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Thinking Machines Lab, 2025"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Lo arreglaron, y salieron mil respuestas idénticas. Con un detalle: así contesta más lento.",
+      "imagenes": [],
+      "destacar": [
+        "idénticas",
+        "lento"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "desde": 0.6,
+            "zoom": 1.24,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "barras",
+              "titulo": "RESPUESTAS DISTINTAS, DE 1.000",
+              "filas": [
+                [
+                  "Antes",
+                  80
+                ],
+                [
+                  "Arreglado",
+                  1
+                ]
+              ],
+              "al": "idénticas",
+              "rojo": true
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "revelar",
+                "v": 0.4,
+                "en": "@idénticas"
+              }
+            ]
+          },
+          {
+            "id": "chip-oro",
+            "al": "detalle",
+            "desde": 2,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Thinking Machines Lab, 2025"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú le preguntas dos veces para estar seguro?",
+      "imagenes": [],
+      "destacar": [
+        "dos"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 0.7,
+            "entra": "empuje",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Cuál es el mejor café?"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.5,
+                "en": "@seguro"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caption": "¿Por qué ChatGPT te contesta distinto si le haces la misma pregunta? Porque estas IA arman la respuesta palabra por palabra y, en cada paso, no siempre escogen la más probable: la sortean entre las candidatas. Quienes programan con la API de OpenAI controlan ese azar con la «temperatura»: según la documentación, valores altos dan respuestas más al azar y valores bajos, más enfocadas y repetibles. OpenAI no publica con qué ajustes funciona la app de ChatGPT.\n\nLo raro es que con el azar en cero tampoco repiten siempre. En septiembre de 2025, Thinking Machines Lab le pidió 1.000 veces a la IA Qwen3-235B, con temperatura 0, «Tell me about Richard Feynman»: salieron 80 respuestas distintas. Las primeras 102 piezas de texto eran iguales; después de «Feynman nació el 11 de mayo de 1918 en», 992 siguieron con «Queens, New York» y 8 con «New York City». Según el laboratorio, la causa principal es la carga del servidor: cuántas preguntas procesa junto con la tuya cambia el orden de las cuentas y los resultados cambian por un pelito.\n\nCon su arreglo, las 1.000 salieron idénticas, pero más lento: en su prueba, 42 segundos contra 26 de lo normal (55 en la primera versión). La prueba no fue con ChatGPT, y en ChatGPT también pesan la memoria y las instrucciones que le hayas dado.\n\nLas imágenes son una recreación en 3D. Lo del café es un ejemplo ilustrativo.\n\nFuentes: Thinking Machines Lab, «Defeating Nondeterminism in LLM Inference» (Horace He, 10 sep. 2025); Simon Willison (11 sep. 2025); OpenAI, documentación de la API (parámetro temperature).",
+  "hashtags": [
+    "#ChatGPT",
+    "#InteligenciaArtificial",
+    "#IA",
+    "#Tecnologia",
+    "#ComoFunciona"
+  ],
+  "copy": {
+    "gancho": "Misma pregunta, dos veces, y ChatGPT te contesta distinto.",
+    "cuerpo": "No es que se le olvide: en cada palabra sortea entre varias candidatas. Y lo más raro: un laboratorio le quitó el azar a otra IA, le hizo la misma pregunta mil veces y le salieron 80 respuestas distintas.",
+    "envio": "a quien le pregunta todo dos veces a ChatGPT",
+    "pregunta": "¿Tú le preguntas dos veces para estar seguro?",
+    "busqueda": "¿Por qué ChatGPT da respuestas diferentes?"
+  },
+  "fijado": "¿A ti te ha cambiado la respuesta ChatGPT de una vez a otra? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "Thinking Machines Lab",
+      "titulo": "Defeating Nondeterminism in LLM Inference",
+      "fecha": "2025-09-10",
+      "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/",
+      "afirmacion": "Qwen3-235B-A22B-Instruct-2507, 1.000 respuestas a temperatura 0 a 'Tell me about Richard Feynman': 80 distintas; iguales los primeros 102 tokens, luego 992 'Queens, New York' y 8 'New York City'; la causa es que la carga del servidor cambia el tamaño del lote; con kernels invariantes al lote, 1.000 idénticas; 26 s normal, 55 s sin optimizar, 42 s optimizado"
+    },
+    {
+      "medio": "Simon Willison",
+      "titulo": "Defeating Nondeterminism in LLM Inference (link blog)",
+      "fecha": "2025-09-11",
+      "url": "https://simonwillison.net/2025/Sep/11/defeating-nondeterminism",
+      "afirmacion": "Resume que la causa principal es la carga del servidor (tamaño del lote), no solo la concurrencia y el punto flotante"
+    },
+    {
+      "medio": "OpenAI",
+      "titulo": "Create chat completion (API reference)",
+      "fecha": "2026",
+      "url": "https://developers.openai.com/api/reference/java/resources/chat/subresources/completions/methods/create",
+      "afirmacion": "Temperature entre 0 y 2: valores altos como 0,8 hacen la salida más aleatoria; bajos como 0,2, más enfocada y determinista; el determinismo no está garantizado"
+    }
+  ]
+}

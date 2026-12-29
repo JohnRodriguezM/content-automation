@@ -7307,5 +7307,40 @@
     "cierre": "envio",
     "tipo": "parte2",
     "parte_de": "2026-12-28-makro-contra-pricesmart"
+  },
+  {
+    "id": "2026-12-30-chatgpt-tiene-gracia",
+    "tema": "Prueba de Mercor (22-dic): GPT-6.2 Astra, modelo de ChatGPT de pago, escribió chistes para 141 caricaturas del concurso de The New Yorker (~4.000 por semana, 3 finalistas); 40 finalistas y ganadores, sin saber cuál era cuál, prefirieron el humano en 74 de cada 100 duelos (gente común 62); perdió por largo y poco claro; como jueces, las IA escogieron el de la IA: GPT-6.3 Astra 81, Gemini 4 Neon 69, Claude Opus 5.5 53; Mercor cree que es porque las entrenan con notas de otras IA, y vende expertos humanos",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "ChatGPT",
+      "OpenAI",
+      "Mercor",
+      "Gemini"
+    ],
+    "categoria": "ia",
+    "franja": "16:30",
+    "cierre": "pregunta",
+    "experimento": "IA-cine",
+    "formato": "cine",
+    "nota": "IA-semana"
+  },
+  {
+    "id": "2026-12-30-misma-pregunta-otra-respuesta",
+    "tema": "Por qué la misma pregunta a ChatGPT da respuestas distintas: el modelo no escoge siempre la palabra más probable sino que sortea entre candidatas (temperatura; OpenAI: valores altos más al azar); con el azar en cero debería repetir, pero Thinking Machines (sep-2025) le pidió 1.000 veces a Qwen3 que hablara de Richard Feynman con temperatura 0 y salieron 80 respuestas distintas (992 'Queens, New York', 8 'New York City'); la causa: cuántas preguntas atiende el servidor al mismo tiempo cambia el orden de las cuentas; con su arreglo, 1.000 idénticas pero más lento (26 s contra 42-55 s)",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "ChatGPT",
+      "OpenAI",
+      "Thinking Machines Lab"
+    ],
+    "categoria": "ia",
+    "franja": "21:00",
+    "cierre": "pregunta",
+    "experimento": "IA-cine",
+    "formato": "cine",
+    "nota": "IA-dentro"
   }
 ]
