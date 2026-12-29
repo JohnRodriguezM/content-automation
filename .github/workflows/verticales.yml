@@ -1,0 +1,62 @@
+name: Fotos verticales de varios clientes
+
+# Como cliente-vertical.yml, pero en una sola corrida para varios clientes y con recorte por foto.
+# Cada foto: cliente/archivo[@arriba,abajo,izquierda,derecha][*brillo], separadas por espacio. Los recortes van en
+# porcentaje y el brillo también (100 = igual). Saca 1080x1920 (la foto al centro sobre su copia desenfocada) y la guarda
+# al lado como v-<archivo>. Deja una hoja para revisar en clientes/_prospectos/verticales-<nombre>.jpg.
+# Nada del cliente queda en el repo ni en el log.
+on:
+  workflow_dispatch:
+    inputs:
+      fotos:
+        description: "cliente/archivo[@arriba,abajo,izq,der][*brillo] separadas por espacio"
+        required: true
+      nombre:
+        description: "Nombre de la hoja para revisar"
+        required: false
+        default: "hoja"
+
+permissions:
+  contents: read
+
+jobs:
+  vertical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      FOTOS: ${{ inputs.fotos }}
+      NOMBRE: ${{ inputs.nombre }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - name: Instalar rclone e ImageMagick
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick >/dev/null
+      - name: Armar las verticales
+        run: |
+          [[ "$NOMBRE" =~ ^[a-z0-9-]+$ ]] || { echo "nombre inválido"; exit 1; }
+          mkdir -p m v
+          una() {
+            [[ "$1" =~ ^([a-z0-9-]+)/([A-Za-z0-9_.-]+)(@([0-9]{1,2}),([0-9]{1,2}),([0-9]{1,2}),([0-9]{1,2}))?(\*([0-9]{2,3}))?$ ]] || { echo "una foto viene mal escrita"; return 0; }
+            c="${BASH_REMATCH[1]}"; f="${BASH_REMATCH[2]}"; ar="${BASH_REMATCH[4]:-0}"; ab="${BASH_REMATCH[5]:-0}"; iz="${BASH_REMATCH[6]:-0}"; de="${BASH_REMATCH[7]:-0}"; br="${BASH_REMATCH[9]:-100}"
+            [[ "$f" == *.jpg ]] || f="$f.jpg"
+            o="m/${c}__$f"; t="v/${c}__v-$f"
+            rclone copyto "drive:clientes/$c/material/instagram/$f" "$o" 2>/dev/null || { echo "falta una foto"; return 0; }
+            w=$(identify -format '%w' "$o"); h=$(identify -format '%h' "$o")
+            x0=$(( w*iz/100 )); y0=$(( h*ar/100 )); ww=$(( w - x0 - w*de/100 )); hh=$(( h - y0 - h*ab/100 ))
+            convert "$o" -crop "${ww}x${hh}+${x0}+${y0}" +repage -modulate "$br" "$o.c.png"
+            convert "$o.c.png" -resize 1080x1920^ -gravity center -extent 1080x1920 -blur 0x28 -fill black -colorize 45% "$o.f.png"
+            convert "$o.c.png" -resize 1080x1920 "$o.p.png"
+            convert "$o.f.png" "$o.p.png" -gravity center -composite -quality 90 "$t"
+            rm -f "$o".*.png
+            rclone copyto "$t" "drive:clientes/$c/material/instagram/v-$f"
+          }
+          export -f una
+          printf '%s\n' $FOTOS | xargs -P 6 -I{} bash -c 'una "$1"' _ {}
+          n=$(ls v | wc -l); echo "Verticales: $n de $(echo $FOTOS | wc -w)"
+          [ "$n" -gt 0 ] || exit 1
+          montage v/*.jpg -resize 240x427 -geometry +4+4 -tile 9x -quality 82 hoja.jpg
+          rclone copyto hoja.jpg "drive:clientes/_prospectos/verticales-$NOMBRE.jpg"
