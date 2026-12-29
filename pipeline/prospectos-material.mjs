@@ -33,6 +33,8 @@ CLIENTES.forEach((c, i) => {
     textos[c] = { nombre: p.nombre, bio: p.bio, web: p.web, seguidores: p.seguidores, total: p.publicaciones_total, bajado: p.bajado,
       publicaciones: (p.publicaciones || []).map((x) => ({ f: x.fecha, c: (x.url || "").split("/").filter(Boolean).pop(), t: x.tipo, l: x.likes, k: x.comentarios, n: (x.fotos || []).length, x: x.texto })) };
     const fotos = readdirSync(dir).filter((f) => f.endsWith(".jpg") && f !== "perfil.jpg").sort();
+    // Primero en chiquito y de a una: con fotos muy grandes montage se queda sin memoria y no sale la hoja
+    for (const f of fotos) { try { execFileSync("convert", ["-define", "jpeg:size=600x600", `${dir}/${f}`, "-resize", "420x420", `${dir}/${f}`], { stdio: "ignore" }); } catch {} }
     if (fotos.length) execFileSync("montage", ["-label", "%t", ...fotos.map((f) => `${dir}/${f}`), "-font", "DejaVu-Sans", "-pointsize", "11", "-tile", "8x", "-geometry", "210x210+5+5", "-background", "white", `.pm/salida/${c}.png`]);
     if (fotos.length) execFileSync("convert", [`.pm/salida/${c}.png`, "-resize", "1800x2600>", "-quality", "68", `.pm/salida/${c}.jpg`]);
     execFileSync("cp", [`${dir}/perfil.jpg`, `.pm/salida/logo-${c}.jpg`]);
