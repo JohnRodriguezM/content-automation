@@ -12,6 +12,12 @@ const dia = 864e5, hoy = Math.floor(Date.now() / 1000);
 const hace = d => Math.floor((Date.now() - d * dia) / 1000);
 const c = await api(IG_ID, { fields: "followers_count,follows_count,media_count" });
 console.log("CUENTA", JSON.stringify({ seguidores: c.followers_count, seguidos: c.follows_count, publicaciones: c.media_count }));
+// Lo que ve quien entra al perfil (29-dic: de cada 100 visitas siguen 42). Sin usuarios, números ni enlaces completos: el registro es público.
+try {
+  const p = await api(IG_ID, { fields: "name,biography,website" });
+  const tapar = (t) => String(t || "").replace(/@[\w.]+/g, "@…").replace(/https?:\/\/([^/\s]+)\S*/g, "[enlace a $1]").replace(/\S+@\S+\.\w+/g, "[correo]").replace(/\d{4,}/g, "####");
+  console.log("PERFIL", JSON.stringify({ nombre: tapar(p.name), bio: tapar(p.biography), enlace: tapar(p.website) }));
+} catch (e) { console.log("PERFIL no disponible:", e.message); }
 // Series diarias (la API solo da hasta 30 días)
 for (const metric of ["follower_count", "reach"]) {
   try {
