@@ -1,0 +1,55 @@
+name: Material de varios prospectos en un solo archivo
+
+# Textos y hojas de miniaturas de varios prospectos en un solo .zip (pipeline/prospectos-material.mjs), para escribir
+# sus guiones sin bajar carpeta por carpeta. Con bajar=si primero trae su Instagram (cliente-ig.mjs).
+# Nada de los negocios queda en el repo ni en el log.
+on:
+  workflow_dispatch:
+    inputs:
+      clientes:
+        description: "Carpetas de clientes en Drive (clientes/<cliente>), separadas por espacio"
+        required: true
+      nombre:
+        description: "Nombre del archivo: material-<nombre>.zip (minúsculas, números y guiones)"
+        required: false
+        default: ""
+      bajar:
+        description: "si = antes baja otra vez su Instagram"
+        required: false
+        default: "no"
+
+permissions:
+  contents: read
+
+jobs:
+  material:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CLIENTES: ${{ inputs.clientes }}
+      NOMBRE: ${{ inputs.nombre }}
+      BAJAR: ${{ inputs.bajar }}
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Instalar rclone e ImageMagick
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          bash scripts/apt.sh imagemagick zip
+      - name: Bajar de Instagram
+        if: inputs.bajar == 'si'
+        run: |
+          n=0
+          for c in $CLIENTES; do
+            n=$((n+1)); [[ "$c" =~ ^[a-z0-9-]+$ ]] || continue
+            rm -rf .cliente-ig
+            if CLIENTE="$c" node pipeline/cliente-ig.mjs >/dev/null 2>&1; then rclone copy .cliente-ig "drive:clientes/$c/material/instagram" && echo "bajado $n"; else echo "no se pudo $n"; fi
+          done
+      - name: Juntar
+        run: node pipeline/prospectos-material.mjs

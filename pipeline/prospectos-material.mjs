@@ -1,0 +1,32 @@
+/**
+ * Junta en un solo archivo lo que hace falta para escribir los guiones de varios prospectos: los textos de sus
+ * publicaciones (perfil.json) y una hoja con las miniaturas de sus fotos. Así no hay que bajar cliente por cliente.
+ * Lee drive:clientes/<cliente>/material/instagram y deja drive:clientes/_prospectos/material-<nombre>.zip.
+ * El log solo dice cuántas fotos hay por turno: nada de nombres, textos ni enlaces (el repo y sus logs son públicos).
+ */
+import { execFileSync } from "node:child_process";
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+
+const CLIENTES = (process.env.CLIENTES || "").split(/[\s,]+/).filter((c) => /^[a-z0-9-]+$/.test(c));
+const NOMBRE = (process.env.NOMBRE || new Date().toISOString().slice(0, 16).replace(/[:T]/g, "-")).replace(/[^a-z0-9-]/g, "");
+if (!CLIENTES.length) throw new Error("Falta CLIENTES");
+mkdirSync(".pm/salida", { recursive: true });
+const textos = {};
+CLIENTES.forEach((c, i) => {
+  try {
+    const dir = `.pm/${c}`;
+    execFileSync("rclone", ["copy", `drive:clientes/${c}/material/instagram`, dir, "--include", "*.jpg", "--include", "perfil.json", "--transfers", "12"], { stdio: "ignore" });
+    const p = JSON.parse(readFileSync(`${dir}/perfil.json`, "utf8"));
+    textos[c] = { nombre: p.nombre, bio: p.bio, web: p.web, seguidores: p.seguidores, total: p.publicaciones_total, bajado: p.bajado,
+      publicaciones: (p.publicaciones || []).map((x) => ({ f: x.fecha, c: (x.url || "").split("/").filter(Boolean).pop(), t: x.tipo, l: x.likes, k: x.comentarios, n: (x.fotos || []).length, x: x.texto })) };
+    const fotos = readdirSync(dir).filter((f) => f.endsWith(".jpg") && f !== "perfil.jpg").sort();
+    if (fotos.length) execFileSync("montage", ["-label", "%t", ...fotos.map((f) => `${dir}/${f}`), "-font", "DejaVu-Sans", "-pointsize", "11", "-tile", "8x", "-geometry", "210x210+5+5", "-background", "white", `.pm/salida/${c}.png`]);
+    if (fotos.length) execFileSync("convert", [`.pm/salida/${c}.png`, "-resize", "1800x2600>", "-quality", "68", `.pm/salida/${c}.jpg`]);
+    execFileSync("cp", [`${dir}/perfil.jpg`, `.pm/salida/logo-${c}.jpg`]);
+    console.log(`${i + 1} de ${CLIENTES.length}: ${fotos.length} fotos, ${textos[c].publicaciones.length} publicaciones`);
+  } catch (e) { console.log(`${i + 1} de ${CLIENTES.length}: no se pudo`); }
+});
+writeFileSync(".pm/salida/textos.json", JSON.stringify(textos));
+execFileSync("bash", ["-c", `cd .pm/salida && rm -f *.png && zip -q ../material-${NOMBRE}.zip *`]);
+execFileSync("rclone", ["copyto", `.pm/material-${NOMBRE}.zip`, `drive:clientes/_prospectos/material-${NOMBRE}.zip`]);
+console.log("Listo");
