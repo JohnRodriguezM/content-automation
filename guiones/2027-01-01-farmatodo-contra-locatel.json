@@ -1,0 +1,251 @@
+{
+  "id": "2027-01-01-farmatodo-contra-locatel",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Farmatodo]] o [[Locatel]]?",
+    "dato": "Una llegó primero",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Farmatodo contra Locatel: las dos son de origen venezolano. Locatel llegó a Colombia en 2005 con dos tiendas en Bogotá, como un supermercado de la salud, y tuvo que recomprar sus franquicias para crecer; hoy tiene unas 20 tiendas. Farmatodo (familia Zubillaga) empezó a internacionalizarse en 2007 y abrió su primera farmacia en Bogotá en 2008; hoy pasa de 100 tiendas en Colombia",
+  "pregunta_principal": "¿Tus remedios: Farmatodo o Locatel?",
+  "respuesta": [
+    "es Locatel"
+  ],
+  "youtube": {
+    "titulo": "Farmatodo contra Locatel en Colombia: vienen del mismo país y una llegó primero. ¿Cuál?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Farmatodo y Locatel vienen del mismo país vecino. Pero una llegó primero a Colombia. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Farmatodo en Suba Btá.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Centro Comercial Locatel.jpg"
+        }
+      ],
+      "destacar": [
+        "mismo país",
+        "primero"
+      ],
+      "titulo": "Una llegó [[primero]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Las dos nacieron en Venezuela.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Farmatodo La Trinidad 2013 001.JPG"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Torre América, Caracas, Venezuela.jpg"
+        }
+      ],
+      "destacar": [
+        "Venezuela"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "caracas",
+          "etiqueta": "Farmatodo y Locatel"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Farmatodo es de la familia Zubillaga. Hoy pasa de 100 tiendas en el país.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Farmatodo Bogotá.png"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Farmatodo La Trinidad 2013 000.JPG"
+        }
+      ],
+      "destacar": [
+        "Zubillaga",
+        "100 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+100",
+          "etiqueta": "tiendas Farmatodo en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Locatel es mucho más pequeña: unas 20 tiendas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pharmacy, apothecary, counter, cabinet, shelf #1507122"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "pharmacy, drugstore, supplement, vitamin, mineral #218692"
+        }
+      ],
+      "destacar": [
+        "20 tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "20",
+          "etiqueta": "tiendas Locatel en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y para crecer tuvo que recomprar sus propias franquicias.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "medicine, medication, tablet, pill, capsule #1853400"
+        }
+      ],
+      "destacar": [
+        "recomprar"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Recompró sus [[franquicias]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] La que llegó primero es Locatel: abrió en Bogotá en 2005.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pills, supplement, medicine, treatment, dose #6127501"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "medication, tablet, pill, capsule, blister-pack #1851178"
+        }
+      ],
+      "destacar": [
+        "es Locatel",
+        "2005"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2005",
+          "etiqueta": "Locatel llega a Bogotá",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "2005"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Farmatodo llegó años después. Y hoy tiene más de cinco veces sus tiendas. Llegar primero no basta.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Farmatodo.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "tablet, pill, medicine, medication, pharmaceutical #5620566"
+        }
+      ],
+      "destacar": [
+        "años después",
+        "cinco veces"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "20",
+            "texto": "Locatel · 2005",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "+100",
+            "texto": "Farmatodo · 2008",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "fecha": "2008"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tus remedios: Farmatodo o Locatel?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Farmatodo en Suba Btá.jpg"
+        }
+      ],
+      "destacar": [
+        "Farmatodo",
+        "Locatel"
+      ]
+    }
+  ],
+  "caption": "¿Farmatodo o Locatel? Las dos son de origen venezolano (La República, 22 abr. 2024; Cambio, 2 may. 2025; El Colombiano, 8 ene. 2026). Locatel llegó a Colombia en 2005 como un supermercado de la salud, con dos tiendas en Bogotá, y su primera franquicia abrió en 2006 (La República, 22 abr. 2024); años después recompró sus franquicias y se quedó con tiendas propias: hoy tiene unas 20 (Cambio, 2 may. 2025; La República, 19 ago. 2022).\n\nFarmatodo, de la familia Zubillaga, empezó su internacionalización en 2007 (El Colombiano, 8 ene. 2026) y su primera farmacia en Colombia abrió en 2008, en Britalia Norte, Bogotá (La República, 22 abr. 2024). Tenía 109 tiendas en el país en 2024 (La República) y 139 en 2025 (El Colombiano; Portafolio).\n\nFuentes: La República (19 ago. 2022; 22 abr. 2024), Cambio (2 may. 2025), El Colombiano (8 ene. 2026), Portafolio.",
+  "hashtags": [
+    "#Farmatodo",
+    "#Locatel",
+    "#Droguerias",
+    "#GuerraDeMarcas",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Locatel, de origen venezolano, llegó a Colombia en 2005 como 'un supermercado de la salud', con dos tiendas en Bogotá; primera franquicia en 2006; 20 puntos físicos. Farmatodo, de origen venezolano, llegó en 2008 (primera farmacia en Britalia Norte, Bogotá); 109 puntos en Colombia",
+      "url": "https://www.larepublica.co/empresas/estas-son-las-empresas-venezolanas-que-continuan-con-su-consolidacion-en-colombia-3844684"
+    },
+    {
+      "afirmacion": "Locatel, compañía venezolana, llegó a Colombia a principios de siglo; tuvo que recomprar sus franquicias para crecer; 20 tiendas propias",
+      "url": "https://cambiocolombia.com/empresas/locatel-historia-retail-salud-recomprar-franquicias-colombia"
+    },
+    {
+      "afirmacion": "Locatel, de origen venezolano, 18 años en el mercado (2022); 20 tiendas en Colombia; unas 14.000 referencias",
+      "url": "https://www.larepublica.co/empresas/llegamos-a-medellin-con-un-portafolio-de-14-000-productos-para-todas-las-lineas-3428034"
+    },
+    {
+      "afirmacion": "Farmatodo, de la familia Zubillaga (Venezuela); su internacionalización comenzó en 2007 con la compra de Farmacity, que ya operaba en Bogotá",
+      "url": "https://www.elcolombiano.com/negocios/historia-farmatodo-duenos-familia-zubillaga-venezuela-IE32362974"
+    },
+    {
+      "afirmacion": "Farmatodo: 139 tiendas en Colombia (2025)",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    },
+    {
+      "afirmacion": "Farmatodo: 139 tiendas (2025)",
+      "url": "https://www.portafolio.co/negocios/comercio/farmatodo-alkosto-frisby-y-ara-las-que-mas-suben-ventas-en-retail-estas-son-las-millonarias-cifras-del-sector-497463"
+    }
+  ],
+  "copy": {
+    "gancho": "Farmatodo y Locatel vienen del mismo país 💊 Y una le sacó años de ventaja a la otra en Colombia.",
+    "cuerpo": "Una es mucho más grande. La otra tuvo que recomprar sus propias franquicias para seguir creciendo.",
+    "busqueda": "¿Qué llegó primero a Colombia, Farmatodo o Locatel?",
+    "envio": "al que siempre compra las vitaminas a medianoche"
+  },
+  "fijado": "Voto abierto: 1️⃣ Farmatodo o 2️⃣ Locatel. Escribe tu número y te digo cómo va 👇"
+}

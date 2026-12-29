@@ -1,0 +1,276 @@
+{
+  "id": "2027-01-01-dia-17-kika-vargas",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué bogotana terminó vendiendo en [[Target]]?",
+    "dato": "Llegó a la final de LVMH",
+    "foto": "1.1",
+    "serie": "Día 17"
+  },
+  "dia": {
+    "n": 17,
+    "marca": "Kika Vargas",
+    "tipo": "persona"
+  },
+  "tema": "Día 17 (persona) de la serie 'hasta que una marca colombiana me dé una entrevista': Kika Vargas, diseñadora nacida en Bogotá. Estudió artes en The School of the Art Institute de Chicago y diseño de modas en el Istituto Marangoni de Milán; trabajó en Missoni; en 2011 lanzó la marca con su nombre; en 2021 fue una de los 9 finalistas del Premio LVMH; la venden tiendas de lujo como Saks, Bergdorf Goodman, Harrods y Matches; en 2022 hizo la colección de diseñador de otoño de Target",
+  "pregunta_principal": "¿Conoces a Kika Vargas? Etiquétala: quiero entrevistarla.",
+  "respuesta": [
+    "Kika Vargas"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Una bogotana terminó vendiendo su ropa en Target. En Estados Unidos. ¿Sabes quién?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "clothing, fashion, boutique, dress, mannequin #8792691"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "mannequin, storefront, shopwindow, fashion, clothing #1316787"
+        }
+      ],
+      "destacar": [
+        "Bogotá",
+        "Target"
+      ],
+      "titulo": "De Bogotá a [[Target]]",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Bogotá",
+            "texto": "donde nació",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "Target",
+            "texto": "Estados Unidos",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Estudió arte en Chicago y diseño de modas en Milán.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tailoring, tailor, dress-form, mannequin, sewing-machine #2575930"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "mannequin, dress-form, tailor, sewing, fashion #2566559"
+        }
+      ],
+      "destacar": [
+        "Chicago",
+        "Milán"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "bombilla",
+              "texto": "Arte · Chicago"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Moda · Milán"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Trabajó en Missoni, la casa italiana de los estampados.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "fabric, textile, fabric pattern, floral pattern, geometric pattern #7740715"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "fabric, textile, pattern, print, colorful #222851"
+        }
+      ],
+      "destacar": [
+        "Missoni"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Escuela de [[estampados]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2011 lanzó su propia marca, con su nombre en la etiqueta.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "clothing, hanger, garment, apparel, rack #1850082"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "boutique, clothing, apparel, fashion, garment #6796399"
+        }
+      ],
+      "destacar": [
+        "2011",
+        "su nombre"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2011",
+          "etiqueta": "lanza su marca",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "2011"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2021 fue finalista del Premio LVMH, el de los dueños de Louis Vuitton.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "dress, fashion, flower background, pattern, floral #7146336"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "fabric, textile, cloth, pattern, floral #657005"
+        }
+      ],
+      "destacar": [
+        "2021",
+        "LVMH"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "9",
+          "etiqueta": "finalistas del Premio LVMH 2021",
+          "icono": "bombilla"
+        }
+      ],
+      "fecha": "2021"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Su ropa ha llegado a tiendas de lujo de Nueva York y Londres.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Harrods (London).jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Harrods Brompton Road 02.JPG"
+        }
+      ],
+      "destacar": [
+        "Nueva York",
+        "Londres"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Saks · Nueva York"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Harrods · Londres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Kika Vargas. Y su colección para Target salió en 2022.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "clothing, apparel, fashion, retail, boutique #1338629"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "sewing machine, sewing, fabric, needle, thread #4978205"
+        }
+      ],
+      "destacar": [
+        "Kika Vargas",
+        "2022"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Kika Vargas]]",
+          "icono": "bombilla"
+        }
+      ],
+      "fecha": "2022"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a Kika Vargas? Etiquétala: quiero entrevistarla.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "dress, fashion, roses, floral, pattern #7203970"
+        }
+      ],
+      "destacar": [
+        "Etiquétala"
+      ]
+    }
+  ],
+  "caption": "Kika Vargas nació en Bogotá. Estudió artes en The School of the Art Institute de Chicago y diseño de modas en el Istituto Marangoni de Milán, y trabajó en la casa italiana Missoni (Forbes Colombia, 29 sep. 2022; FashionUnited, 28 abr. 2021; SheerLuxe, 31 mar. 2021). En 2011 lanzó la marca que lleva su nombre (Forbes Colombia; FashionUnited; SheerLuxe).\n\nEn 2021 fue una de los nueve finalistas del Premio LVMH para jóvenes diseñadores (FashionUnited, 28 abr. 2021). Sus prendas se venden en tiendas de lujo como Saks Fifth Avenue, Bergdorf Goodman, Harrods y Matches (Refinery29; SheerLuxe), y en 2022 hizo la colección de diseñador de otoño de Target, en Estados Unidos (Forbes Colombia, 29 sep. 2022; Refinery29, sep. 2022).\n\nFuentes: Forbes Colombia (29 sep. 2022), Refinery29 (sep. 2022), FashionUnited (28 abr. 2021), SheerLuxe (31 mar. 2021).",
+  "hashtags": [
+    "#KikaVargas",
+    "#ModaColombiana",
+    "#DisenoColombiano",
+    "#HastaLaEntrevista",
+    "#MarcasColombianas"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Kika Vargas estudió artes en The School of the Art Institute de Chicago y diseño de modas en el Instituto Marangoni de Milán; lanzó su primera colección en 2011; colección de diseñador de otoño con Target (2022)",
+      "url": "https://forbes.co/forbes-women/disenadora-colombiana-estrena-coleccion-con-target"
+    },
+    {
+      "afirmacion": "Kika Vargas, nacida en Bogotá, estudió en Chicago y en el Instituto Marangoni de Milán, trabajó en Missoni; fue finalista del Premio LVMH 2021; colaboración de diseñador de Target; vende en Saks Fifth Avenue y Bergdorf Goodman",
+      "url": "https://www.refinery29.com/en-us/2022/09/11135096/kika-vargas-colombian-designer-interview"
+    },
+    {
+      "afirmacion": "Kika Vargas, de Bogotá, pasó a la final del Premio LVMH 2021 (9 finalistas); marca fundada en 2011; estudió en Chicago y Marangoni; trabajó para Missoni en 2008",
+      "url": "https://fashionunited.es/noticias/moda/la-colombiana-kika-vargas-paso-a-la-final-del-premio-lvmh-2021/2021042835336"
+    },
+    {
+      "afirmacion": "Kika Vargas nació en Bogotá, estudió arte en Chicago y moda en el Instituto Marangoni, trabajó como diseñadora en Missoni y lanzó su marca con su nombre en 2011; se vende en Harrods y Matches",
+      "url": "https://sheerluxe.com/fashion/brand-know-kika-vargas"
+    },
+    {
+      "afirmacion": "Cuenta oficial de Instagram enlazada desde la web de la marca: @kikavargas_; contacto info@kikavargas.com",
+      "url": "https://kikavargas.com/pages/about"
+    }
+  ],
+  "copy": {
+    "gancho": "Nació en Bogotá, aprendió en Milán y terminó con una colección en Target 👗 Y su nombre está en la etiqueta.",
+    "cuerpo": "Llegó a la final del premio de los dueños de Louis Vuitton. Hoy la venden tiendas de lujo de Nueva York y Londres.",
+    "busqueda": "¿Qué diseñadora colombiana hizo una colección para Target?"
+  },
+  "fijado": "Día 17 del reto. ¿Qué diseñador o marca colombiana quieres que entreviste después? Escríbela 👇"
+}

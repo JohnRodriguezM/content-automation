@@ -1,0 +1,265 @@
+{
+  "id": "2027-01-01-satena-sin-duenos-privados",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Satena]]?",
+    "dato": "Ni un accionista privado",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Satena, la aerolínea que vuela sobre todo a la Orinoquía, la Amazonía, el Pacífico y el Caribe, no tiene dueños privados: es del Estado colombiano y la opera la Fuerza Aeroespacial. Nació el 12 de abril de 1962 por decreto de Alberto Lleras Camargo; su nombre es la sigla de Servicio Aéreo a Territorios Nacionales; la preside el mayor general Óscar Zuluaga; pasó de 88 rutas en 2022 a 172 en 2025 y movió 1.478.127 pasajeros en 2025",
+  "pregunta_principal": "¿Ya volaste en Satena?",
+  "respuesta": [
+    "del Estado"
+  ],
+  "promesa": "Farmatodo contra Locatel",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Satena movió casi un millón y medio de pasajeros en 2025. Y no tiene dueños privados. ¿De quién es?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Colombia - Satena ATR ATR-42-500 FAC-1183 (21492392165).jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Satena ATR 42-500, HK-4949, as 9R 8605 EOH-BOG (15575986033).jpg"
+        }
+      ],
+      "destacar": [
+        "millón y medio",
+        "dueños privados"
+      ],
+      "titulo": "Sin dueños [[privados]]",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1,47 M",
+          "etiqueta": "pasajeros en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Vuela, sobre todo, a la Amazonía, la Orinoquía y el Pacífico.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "rainforest, tropical, river, jungle, aerial-view #7500096"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "tropical, rainforest, jungle, river, winding river #7500055"
+        }
+      ],
+      "destacar": [
+        "Amazonía",
+        "Pacífico"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Amazonía y Orinoquía"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Pacífico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su nombre es una pista: Servicio Aéreo a Territorios Nacionales.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "HK-4748 - FAC-1183 ATR.42 SATENA Es Colombia (7501444098).jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Satena en Aeropuerto Gustavo Artunduaga.jpg"
+        }
+      ],
+      "destacar": [
+        "Territorios Nacionales"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "SATENA = [[Territorios Nacionales]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Nació en 1962, por decreto del presidente Alberto Lleras Camargo.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Satena E-170.JPG"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "ATR 42-500 -- Satena -- SKLG.jpg"
+        }
+      ],
+      "destacar": [
+        "1962",
+        "decreto"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1962",
+          "etiqueta": "nace por decreto",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "1962"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y su presidente no es un ejecutivo. Es un mayor general.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "HK-4747 - FAC-1182 ATR.42 SATENA Es Colombia (7501539996).jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "19-FEB-2023 - 9R8766 - EOH-BOG (ATR42 - HK4979 (FAC-1191)) (02).jpg"
+        }
+      ],
+      "destacar": [
+        "mayor general"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Lo preside un [[general]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2022 tenía 88 rutas. En 2025, ya 172.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Colombia - Satena Embraer ERJ-145LR (EMB-145LR) HK-4535 (21304331270).jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "ATR42-florencia-caqueta-colombia-jan-2022.jpg"
+        }
+      ],
+      "destacar": [
+        "88",
+        "172"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "88",
+            "texto": "rutas en 2022",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "172",
+            "texto": "rutas en 2025",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es del Estado colombiano. Y la opera la Fuerza Aeroespacial.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Aquí remolcando un Atr 72-600 de Aerolinea Satena en El Caraño.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Satena ATR 42-500, HK-4862, as 9R 8736 BOG-SJE (16193860501).jpg"
+        }
+      ],
+      "destacar": [
+        "del Estado",
+        "Fuerza Aeroespacial"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es [[del Estado]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme, que ya viene Farmatodo contra Locatel.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Satena ATR 42-500, HK-4949, as 9R 8605 EOH-BOG (16009726449).jpg"
+        }
+      ],
+      "destacar": [
+        "Farmatodo",
+        "Locatel"
+      ]
+    }
+  ],
+  "caption": "Satena nació el 12 de abril de 1962 por decreto del presidente Alberto Lleras Camargo; su nombre es la sigla de Servicio Aéreo a Territorios Nacionales (Satena; Wikipedia). Es una aerolínea del Estado colombiano, que opera bajo el control de la Fuerza Aeroespacial Colombiana (Satena; Valora Analitik, 24 dic. 2025).\n\nEn 2025 movilizó 1.478.127 pasajeros y para 2026 proyectó más de 1,8 millones, con rutas concentradas en la Orinoquía, la Amazonía, el Pacífico y el Caribe (La República y Valora Analitik, 26 ene. 2026). Pasó de 88 rutas en 2022 a 172 rutas nacionales en 2025 (Valora Analitik, 24 dic. 2025). La preside el mayor general Óscar Zuluaga (La República; Valora Analitik).\n\nFuentes: Satena, Wikipedia, Valora Analitik (24 dic. 2025; 26 ene. 2026), La República (26 ene. 2026).",
+  "hashtags": [
+    "#Satena",
+    "#Aerolineas",
+    "#VuelosColombia",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Satena fue creada el 12 de abril de 1962 por decreto del presidente Alberto Lleras Camargo; SATENA = Servicio Aéreo a Territorios Nacionales; aerolínea que pertenece al Estado colombiano, bajo control de la Fuerza Aérea",
+      "url": "https://satena.com/en/sobre-satena"
+    },
+    {
+      "afirmacion": "Satena: fundada el 12 de abril de 1962 por decreto de Alberto Lleras Camargo; sigla de Servicio Aéreo a Territorios Nacionales; propiedad total del Gobierno de Colombia; su mandato lo ejecuta la Fuerza Aeroespacial",
+      "url": "https://en.wikipedia.org/wiki/SATENA"
+    },
+    {
+      "afirmacion": "Satena, creada en 1962 por el Estado y adscrita a la Fuerza Aeroespacial Colombiana, operó 172 rutas nacionales en 2025 (88 en 2022, 108 en 2023, 144 en 2024); presidente: general Óscar Zuluaga",
+      "url": "https://www.valoraanalitik.com/satena-cierra-2025-con-mas-de-172-rutas-y-flota-renovada/"
+    },
+    {
+      "afirmacion": "Satena movilizó 1.478.127 pasajeros en 2025 y proyecta 1.822.039 en 2026; rutas concentradas en Orinoquía, Amazonía, Pacífico y Caribe; aerolínea estatal; presidente: mayor general Óscar Zuluaga",
+      "url": "https://www.larepublica.co/empresas/satena-proyecta-movilizar-1-8-millones-de-pasajeros-en-2026-y-aumentar-sus-rutas-4312393"
+    },
+    {
+      "afirmacion": "Satena movilizó más de 1,47 millones de pasajeros en 2025; 172 rutas en 2025; preside el mayor general Óscar Zuluaga Castaño; operador estratégico del Estado",
+      "url": "https://www.valoraanalitik.com/?p=547104"
+    }
+  ],
+  "copy": {
+    "gancho": "Satena llevó casi un millón y medio de pasajeros en 2025 ✈️ Y no tiene ni un solo dueño privado.",
+    "cuerpo": "Vuela a donde casi nadie más llega. Y el que manda ahí no es un ejecutivo de corbata.",
+    "busqueda": "¿Quién es el dueño de Satena?",
+    "pregunta": "¿A qué rincón de Colombia te gustaría volar: Amazonía, Pacífico o Llanos?",
+    "envio": "al amigo que siempre dice que quiere conocer el Amazonas"
+  },
+  "fijado": "¿Tu vuelo nacional de siempre: Avianca, Satena o JetSmart? Dime cuál 👇"
+}

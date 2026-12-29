@@ -1,0 +1,258 @@
+{
+  "id": "2027-01-01-carulla-contra-olimpica",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Carulla]] u [[Olímpica]]?",
+    "dato": "Una vendía remedios",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Carulla contra Olímpica: Carulla es la más vieja (1905, Bogotá, fundada por el español José Carulla Vidal; primer autoservicio en 1953 en la calle 57, cerca de El Campín; hoy del Grupo Éxito). Olímpica nació en Barranquilla con Ricardo Char y Erlinda Abdala, de origen sirio-libanés, como una botica o droguería; en los años 60 pasó a los víveres y el 31 de julio de 1968 abrió su primera supertienda",
+  "pregunta_principal": "¿Tu mercado: Carulla u Olímpica?",
+  "respuesta": [
+    "es Olímpica"
+  ],
+  "youtube": {
+    "titulo": "Carulla contra Olímpica en Colombia: uno de los dos supermercados empezó vendiendo remedios. ¿Cuál?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Carulla y Olímpica te venden el mercado. Pero una empezó vendiendo remedios. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Carulla de Btá, Suba.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Olímpica Chía sep 2018.jpg"
+        }
+      ],
+      "destacar": [
+        "remedios"
+      ],
+      "titulo": "Una vendía [[remedios]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Carulla es la más vieja: abrió en Bogotá en 1905.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Carulla Bogotá N este.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Frutas y verduras a la venta en un supermercado Carulla de Bogotá 2.jpg"
+        }
+      ],
+      "destacar": [
+        "1905"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1905",
+          "etiqueta": "nace Carulla en Bogotá",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "1905"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La fundó José Carulla, un inmigrante español.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Frutas y verduras a la venta en un supermercado Carulla de Bogotá 6.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Frutas y verduras a la venta en un supermercado Carulla de Bogotá 3.jpg"
+        }
+      ],
+      "destacar": [
+        "José Carulla"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un [[inmigrante]] español",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 1953 abrió su primer autoservicio, cerca de El Campín. Hoy es del Grupo Éxito.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "shopping-cart, cart, trolley, supermarket, grocery #1275480"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "supermarket, grocery, aisle, shelf, retail #3105629"
+        }
+      ],
+      "destacar": [
+        "1953",
+        "autoservicio"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1953",
+          "etiqueta": "primer autoservicio",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "1953"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Olímpica nació en Barranquilla, con una familia de origen sirio-libanés.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Postal Barranquilla - Paseo Bolívar.jpg",
+          "filtro": "sepia"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Barranquilla - Paseo de Bolívar.jpg"
+        }
+      ],
+      "destacar": [
+        "Barranquilla"
+      ],
+      "motion": [
+        {
+          "tipo": "mapa",
+          "puntos": [
+            {
+              "lugar": "barranquilla",
+              "etiqueta": "Barranquilla · Olímpica"
+            },
+            {
+              "lugar": "bogota",
+              "etiqueta": "Bogotá · Carulla"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] La de los remedios es Olímpica. Empezó como una droguería.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pharmacy, old, bottles, medicinal products, remedies #4496633"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "apothecary, pharmacy, medicine, medicinal, remedy #3377670"
+        }
+      ],
+      "destacar": [
+        "es Olímpica",
+        "droguería"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Empezó como [[droguería]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Su primera supertienda llegó en 1968, también en Barranquilla.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Olimpica Cúcuta feb 2022.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Olímpica Av 7 Bog 2018.jpg"
+        }
+      ],
+      "destacar": [
+        "1968"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Droguería",
+            "texto": "el comienzo",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "1968",
+            "texto": "primera supertienda",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "fecha": "1968"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu mercado: Carulla u Olímpica?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Carulla de Btá, Suba.jpg"
+        }
+      ],
+      "destacar": [
+        "Carulla",
+        "Olímpica"
+      ]
+    }
+  ],
+  "caption": "¿Carulla u Olímpica? Carulla es la más antigua: el español José Carulla Vidal la fundó en Bogotá en 1905, y en 1953 abrió su primer autoservicio en la calle 57, cerca de El Campín (Valora Analitik, 4 ago. 2025; Portafolio, 12 dic. 2024; El Tiempo, 24 jul. 2024). Desde 2007 es del Grupo Éxito (Valora Analitik; Portafolio).\n\nOlímpica nació en Barranquilla con Ricardo Char y Erlinda Abdala, una familia de origen sirio-libanés: su primer negocio fue una botica, que se volvió una cadena de droguerías (Portafolio, 26 mar. 2023; El Heraldo, 2 nov. 2015). En los años 60 pasó a los víveres, y su primera supertienda abrió el 31 de julio de 1968 en la calle 30 con carrera 43 (El Heraldo; Portafolio).\n\nFuentes: Valora Analitik (4 ago. 2025), Portafolio (12 dic. 2024; 26 mar. 2023), El Tiempo (24 jul. 2024), El Heraldo (2 nov. 2015).",
+  "hashtags": [
+    "#Carulla",
+    "#Olimpica",
+    "#Supermercados",
+    "#GuerraDeMarcas",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Carulla: fundada en 1905 en Bogotá por el español José Carulla Vidal; primer autoservicio en 1953 en la calle 57; Grupo Éxito adquirió Carulla-Vivero en 2007",
+      "url": "https://www.valoraanalitik.com/evolucion-carulla-120-anos-historia/"
+    },
+    {
+      "afirmacion": "Carulla nació en 1905 en Bogotá, fundada por el empresario español José Carulla Vidal; hoy hace parte de Grupo Éxito",
+      "url": "https://www.portafolio.co/negocios/empresas/como-se-llamaba-carulla-antes-en-colombia-y-quien-es-el-dueno-619461"
+    },
+    {
+      "afirmacion": "El primer autoservicio de Carulla abrió en 1953, aproximadamente en la calle 57 con carrera 20, barrio El Campín; fundador José Carulla Vidal, de Cataluña",
+      "url": "https://www.eltiempo.com/cultura/gente/la-historia-del-primer-supermercado-que-existio-en-colombia-se-encontraba-cerca-de-el-campin-de-bogota-3365310"
+    },
+    {
+      "afirmacion": "Ricardo Char, inmigrante de origen sirio-libanés, se trasladó a Barranquilla; su primer punto de venta fue una botica; en los años 60 los Char diversificaron hacia víveres con la primera Supertienda Olímpica",
+      "url": "https://www.portafolio.co/negocios/empresas/el-origen-de-los-duenos-de-almacenes-olimpica-quienes-son-580460"
+    },
+    {
+      "afirmacion": "Ricardo Char y Erlinda Abdala, matrimonio sirio-libanés; el negocio de droguería sumó 6 locales en menos de un año; la primera supertienda Olímpica abrió el 31 de julio de 1968 en la calle 30 con carrera 43, Barranquilla",
+      "url": "https://www.elheraldo.co/economia/asi-inicio-la-cadena-de-tiendas-de-los-precios-bajos-224079"
+    }
+  ],
+  "copy": {
+    "gancho": "Carulla y Olímpica te venden el mercado 🛒 Pero una de las dos arrancó con un mostrador de remedios.",
+    "cuerpo": "Una nació en Bogotá hace más de un siglo. La otra, en Barranquilla, en un local muy distinto a un supermercado.",
+    "busqueda": "¿Cómo empezó Olímpica y cómo empezó Carulla?",
+    "envio": "al que hace el mercado en Carulla pero compra el arroz en Olímpica"
+  },
+  "fijado": "Voto abierto: 1️⃣ Carulla o 2️⃣ Olímpica. Escribe tu número y te digo cómo va 👇"
+}
