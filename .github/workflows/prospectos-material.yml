@@ -8,7 +8,12 @@ on:
     inputs:
       clientes:
         description: "Carpetas de clientes en Drive (clientes/<cliente>), separadas por espacio"
-        required: true
+        required: false
+        default: ""
+      fotos:
+        description: "Opcional: solo estas fotos en su tamaño original (cliente/archivo cliente/archivo)"
+        required: false
+        default: ""
       nombre:
         description: "Nombre del archivo: material-<nombre>.zip (minúsculas, números y guiones)"
         required: false
@@ -27,6 +32,7 @@ jobs:
     timeout-minutes: 25
     env:
       CLIENTES: ${{ inputs.clientes }}
+      FOTOS: ${{ inputs.fotos }}
       NOMBRE: ${{ inputs.nombre }}
       BAJAR: ${{ inputs.bajar }}
       META_TOKEN: ${{ secrets.META_TOKEN }}

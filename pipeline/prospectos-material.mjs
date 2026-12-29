@@ -9,8 +9,21 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const CLIENTES = (process.env.CLIENTES || "").split(/[\s,]+/).filter((c) => /^[a-z0-9-]+$/.test(c));
 const NOMBRE = (process.env.NOMBRE || new Date().toISOString().slice(0, 16).replace(/[:T]/g, "-")).replace(/[^a-z0-9-]/g, "");
-if (!CLIENTES.length) throw new Error("Falta CLIENTES");
 mkdirSync(".pm/salida", { recursive: true });
+// FOTOS="cliente/archivo cliente/archivo": en vez de las hojas, esas fotos en su tamaño original (para los carruseles)
+const FOTOS = (process.env.FOTOS || "").split(/[\s,]+/).filter((f) => /^[a-z0-9-]+\/[A-Za-z0-9_.-]+$/.test(f));
+if (FOTOS.length) {
+  let n = 0;
+  for (const f of FOTOS) {
+    const [c, a] = f.split("/"), nombre = a.endsWith(".jpg") ? a : `${a}.jpg`;
+    try { execFileSync("rclone", ["copyto", `drive:clientes/${c}/material/instagram/${nombre}`, `.pm/salida/${c}__${nombre}`], { stdio: "ignore" }); n++; } catch { console.log(`una foto no está (${n + 1})`); }
+  }
+  execFileSync("bash", ["-c", `cd .pm/salida && zip -q ../material-${NOMBRE}.zip *`]);
+  execFileSync("rclone", ["copyto", `.pm/material-${NOMBRE}.zip`, `drive:clientes/_prospectos/material-${NOMBRE}.zip`]);
+  console.log(`Listo: ${n} de ${FOTOS.length} fotos`);
+  process.exit(0);
+}
+if (!CLIENTES.length) throw new Error("Falta CLIENTES");
 const textos = {};
 CLIENTES.forEach((c, i) => {
   try {
