@@ -37,6 +37,7 @@
  */
 import { createHmac } from "node:crypto";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { entrada, norm } from "./agenda.mjs";
 import { YA_SALIO, contestable, contexto, indiceGuiones, salidosEn, sinUsuarios } from "./contexto.mjs";
 
 const API = "https://zernio.com/api/v1";
@@ -63,7 +64,7 @@ try {
 } catch { /* sin archivo: no hay marcas que vigilar */ }
 const NOMBRES_MARCA = new Map([...new Set(MARCAS.values())].map((m) => [m.toLowerCase(), m]));
 /** { marca, segura }: segura si coincide el usuario; si solo coincide el nombre visible, puede ser cualquiera. */
-function marcaDe(from) {
+function coincide(from) {
   if (!from) return null;
   if ("marca" in from) return from.marca; // comentario guardado entre corridas (ver "caché")
   for (const k of [from.username, from.handle, from.userName, from.uniqueId]) {
@@ -72,6 +73,16 @@ function marcaDe(from) {
   }
   const n = NOMBRES_MARCA.get(String(from.name || from.displayName || "").toLowerCase().trim());
   return n ? { marca: n, segura: false } : null;
+}
+const TODAS = Symbol("también las dudosas");
+/**
+ * La marca que comentó, o null. Con el usuario exacto, siempre. Si solo coincide el nombre visible, cuenta únicamente en un video de esa marca:
+ * del 24 al 29-dic una persona de nombre "Ramo" dio 33 avisos falsos al día en el video de Vanti y se quedó sin respuesta.
+ */
+function marcaDe(from, guion) {
+  const m = coincide(from);
+  if (!m || m.segura || guion === TODAS) return m;
+  return guion && [...(entrada(guion)?.protagonistas || [])].some((p) => norm(p) === norm(m.marca)) ? m : null;
 }
 
 // Comentarios que ya respondimos aunque TikTok ya no muestre la respuesta (la oculta su filtro de spam).
@@ -159,7 +170,7 @@ const REPASO = 8; // videos viejos que se releen por corrida, aunque no hayan ca
 let guardado = { v: 3, posts: {} };
 try { const c = JSON.parse(await readFile(CACHE, "utf8")); if (c.v === 3) guardado = c; } catch {}
 const persona = (f) => { const k = String(f?.id || f?.username || f?.name || ""); return k ? createHmac("sha256", KEY || "x").update(k).digest("hex").slice(0, 16) : ""; };
-const quien = (f) => ({ id: persona(f), isOwner: !!f?.isOwner, marca: f?.isOwner ? null : marcaDe(f) });
+const quien = (f) => ({ id: persona(f), isOwner: !!f?.isOwner, marca: f?.isOwner ? null : marcaDe(f, TODAS) });
 const ligero = (c) => ({ id: c.id, from: quien(c.from), message: sinUsuarios(c.message || ""), createdTime: c.createdTime, likeCount: c.likeCount || 0, ...(c.isHidden ? { isHidden: true } : {}), ...(c.isPinned ? { isPinned: true } : {}),
   ...(c.replyCount ? { replyCount: c.replyCount } : {}), ...(c.replies?.length ? { replies: c.replies.map(ligero) } : {}) });
 let pedidosApi = 0;
@@ -249,14 +260,14 @@ async function main() {
                 cx.anotar({ post: p.id, guion, persona: r.from?.id || r.from?.username, texto: r.message || "", fecha: r.createdTime, likes: r.likeCount || 0 }); // cuenta como voto y como visita
                 if (respondidos.has(r.id)) continue;
                 if (!reciente(r.createdTime)) continue;
-                const mr = marcaDe(r.from);
+                const mr = marcaDe(r.from, guion);
                 if (mr) { console.log(`MARCA ${JSON.stringify({ red, marca: mr.marca, segura: mr.segura, post: p.id, id: r.id, hilo: c.id, guion, texto: sinUsuarios(r.message || ""), fecha: r.createdTime })}`); continue; }
                 lista.push({ red, post: p.id, id: r.id, en_pregunta: true, hilo: c.id, guion, video: String(p.content || "").slice(0, 120),
                   texto: r.message || "", original: c.message || "", fecha: r.createdTime, likes: r.likeCount || 0, _p: r.from?.id || r.from?.username });
               }
               continue;
             }
-            const mc = marcaDe(c.from);
+            const mc = marcaDe(c.from, guion);
             if (mc) console.log(`MARCA ${JSON.stringify({ red, marca: mc.marca, segura: mc.segura, post: p.id, id: c.id, guion, texto: sinUsuarios(c.message || ""), fecha: c.createdTime, respondido: respondido(c) })}`);
             const _p = c.from?.id || c.from?.username;
             if (!respondido(c)) {
@@ -275,7 +286,7 @@ async function main() {
             }
             // Otra persona se metió en un hilo donde ya contestamos (22-dic: 189 en 30 días y nadie les respondía).
             for (const t of tercerosDe(c, reps)) {
-              if (respondidos.has(t.id) || marcaDe(t.from)) continue;
+              if (respondidos.has(t.id) || marcaDe(t.from, guion)) continue;
               lista.push({ red, post: p.id, id: t.id, en_hilo: true, hilo: c.id, guion, video: String(p.content || "").slice(0, 120), texto: t.message || "", original: c.message || "",
                 conversacion: conversacion(c, reps), fecha: t.createdTime, likes: t.likeCount || 0, _p: t.from?.id || t.from?.username });
             }
@@ -456,7 +467,7 @@ async function main() {
       if (!o.post || !o.id || !["spam", "estafa", "enlace", "odio"].includes(motivo)) { console.log(`✘ inválido: ${JSON.stringify({ red: o.red, id: o.id, motivo })}`); continue; }
       try {
         const c = (await comentarios(o.post, CUENTAS.tiktok)).find((x) => x.id === o.id);
-        if (c && marcaDe(c.from)) { console.log(`= tiktok ${o.id}: es de la marca ${marcaDe(c.from).marca}; no se oculta`); continue; }
+        if (c && marcaDe(c.from, TODAS)) { console.log(`= tiktok ${o.id}: es de la marca ${marcaDe(c.from, TODAS).marca}; no se oculta`); continue; }
         await z("POST", `/inbox/comments/${o.post}/${o.id}/hide`, { accountId: CUENTAS.tiktok }); n++; console.log(`⊘ tiktok ${o.id} (${motivo})`);
       }
       catch (e) { console.log(`✘ ocultar tiktok ${o.id}: ${e.message}`); }

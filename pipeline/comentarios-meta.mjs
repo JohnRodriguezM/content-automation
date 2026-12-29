@@ -61,6 +61,9 @@ try {
   for (const [marca, x] of Object.entries(c)) if (x?.instagram) MARCAS_IG.set(String(x.instagram).toLowerCase().replace(/^@/, ""), marca);
 } catch { /* sin archivo */ }
 const marcaIG = (usuario) => MARCAS_IG.get(String(usuario || "").toLowerCase()) || "";
+// Comentarios que Meta no deja contestar (el error se repite en cada corrida: uno solo dio 43 al día el 27 y el 28-dic). Ni se listan ni se intentan.
+let NO_SE_PUEDE = new Set();
+try { NO_SE_PUEDE = new Set(JSON.parse(await readFile("publicar/comentarios-no-se-puede.json", "utf8")).ids.map(String)); } catch { /* sin lista */ }
 const pausa = (min, max) => new Promise((ok) => setTimeout(ok, (min + Math.random() * (max - min)) * 1000));
 const NO_LIKE = /https?:\/\/|www\.|\.com\b|direct|dirесt|te ayudamos|cancelar tu servicio|ladr[oó]n|ladrones|ratas?\b|porquer[ií]a|\bkk\b|cafres?|hp\b|hijueputa|malparid|gonorrea|estafa|mierda/i;
 
@@ -236,7 +239,7 @@ async function main() {
       try {
         const hilos = [], cx = contexto(red, sinUsuarios, salidosEn(red)); // quién es la persona, qué dice el video, qué sigue (contexto.mjs)
         const lista = await f(guiones, cx, hilos);
-        lista.splice(0, lista.length, ...lista.filter((c) => contestable(c.texto, c.fecha)));
+        lista.splice(0, lista.length, ...lista.filter((c) => !NO_SE_PUEDE.has(String(c.id)) && contestable(c.texto, c.fecha)));
         const n = (g) => lista.filter(g).length;
         console.log(`== ${red}: ${n((x) => !x.seguimiento && !x.en_pregunta && !x.en_hilo)} comentario(s) sin respuesta, ${n((x) => x.seguimiento)} seguimiento(s), ${n((x) => x.en_pregunta)} respuesta(s) a nuestra pregunta y ${n((x) => x.en_hilo)} de otras personas en hilos nuestros`);
         const cumplidos = cx.cumplidos(hilos);
@@ -331,6 +334,7 @@ async function main() {
     for (const r of lista) {
       const texto = String(r.texto || "").trim();
       if (!["ig", "fb"].includes(r.red) || !r.id || !texto) { console.log(`✘ respuesta inválida: ${JSON.stringify(r).slice(0, 120)}`); continue; }
+      if (NO_SE_PUEDE.has(String(r.id))) { console.log(`= ${r.red} ${r.id}: Meta no deja contestarlo; se salta`); continue; }
       if (texto.length > 500 || /https?:\/\//i.test(texto)) { console.log(`✘ ${r.red} ${r.id}: texto muy largo o con enlace; no se publica`); continue; }
       try {
         const seg = r.seguimiento === true, cumplido = r.cumplido === true;
