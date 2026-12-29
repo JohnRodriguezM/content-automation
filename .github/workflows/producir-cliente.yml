@@ -45,6 +45,8 @@ jobs:
             ids=$(comm -23 <(echo "$todos" | sort -u) <(echo "$hechos" | sort -u) | tr '\n' ' ')
           fi
           echo "Guiones: $(echo $ids | wc -w)"
+          # La carpeta del día se crea aquí, una sola vez: si la crean dos videos a la vez, Drive deja dos con el mismo nombre
+          rclone mkdir "drive:clientes/$CLIENTE/entregas/$(TZ=America/Bogota date +%F)"
           echo "matriz=$(printf '%s\n' $ids | jq -R . | jq -sc 'map(select(length>0))')" >> "$GITHUB_OUTPUT"
 
   producir:

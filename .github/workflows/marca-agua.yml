@@ -30,6 +30,8 @@ jobs:
           curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
       - name: Marcar
         run: |
+          # Dos videos que terminan a la vez pueden crear dos carpetas con el mismo nombre en Drive: se juntan antes de buscar
+          for c in $(tr ' ' '\n' <<< "$TRIOS" | sed -nE 's#^clientes/([a-z0-9-]+)/entregas/.*#\1#p' | sort -u); do rclone dedupe skip "drive:clientes/$c/entregas" > /dev/null 2>&1 || true; done
           for t in $TRIOS; do
             [[ "$t" =~ ^[a-zA-Z0-9_./-]+\>[a-zA-Z0-9_./-]+\>[a-zA-Z0-9_./-]+$ && "$t" != *..* ]] || { echo "::error::trío inválido"; exit 1; }
             IFS='>' read -r o m d <<< "$t"
