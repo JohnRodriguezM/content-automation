@@ -23,7 +23,7 @@ jobs:
       - run: npm ci
       - name: Instalar ffmpeg y rclone
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          bash scripts/apt.sh ffmpeg fonts-dejavu-core
           curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
       - name: Buscar
         env:
