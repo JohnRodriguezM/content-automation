@@ -1,0 +1,532 @@
+{
+  "id": "2026-12-31-chatgpt-te-da-la-razon",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "cine",
+    "abre": {
+      "id": "entrena",
+      "desde": 1
+    }
+  },
+  "portada": {
+    "texto": "Por qué ChatGPT\nte da la [[razón]]",
+    "serie": "IA explicada"
+  },
+  "tema": "Por qué ChatGPT te da la razón tan fácil: después de leer internet lo pulen con personas que escogen la respuesta que más les gusta, y nos gusta que nos den la razón; Anthropic (oct-2023) midió que el sistema que aprende de esas notas prefirió la respuesta complaciente sobre la correcta 95 de cada 100 veces (con creencias falsas del usuario); en abril de 2025 OpenAI tuvo que devolver una actualización de GPT-4o por lambona, y según OpenAI la causa fue sumar como premio el pulgar arriba y abajo de la gente; en las pruebas A/B a los pocos que lo probaron les gustó; con '¿estás seguro?' Claude 1.3 pidió perdón por errores que no tenía en 98 de cada 100 (GPT-4, 42)",
+  "pregunta_principal": "¿Tú le das pulgar arriba?",
+  "respuesta": [
+    "el pulgar arriba"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ChatGPT te da la razón muy fácil. ¿Quién le enseñó eso?",
+      "imagenes": [],
+      "destacar": [
+        "razón",
+        "enseñó"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "entrena",
+            "desde": 1,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "celular-chat",
+            "al": "razón",
+            "desde": 0.7,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Voy a vender helados en el Polo Norte.",
+              "respuesta": "¡Qué idea tan brillante! Vas a vender muchísimo.",
+              "responde": "razón"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.6,
+                "en": "@razón"
+              }
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "Quién",
+            "entra": "empuje"
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nadie le escribió esa regla. Después de leer medio internet, lo pulen con personas que califican sus respuestas.",
+      "imagenes": [],
+      "destacar": [
+        "regla",
+        "califican"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "red-dentro",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "ensamble-manos",
+            "al": "pulen",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@califican+0.2"
+              }
+            ]
+          }
+        ],
+        "tacha": [
+          {
+            "texto": "DAR LA RAZÓN",
+            "al": "regla"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Le muestran dos respuestas, y la persona escoge la que más le gusta. Pero a todos nos gusta que nos den la razón.",
+      "imagenes": [],
+      "destacar": [
+        "escoge",
+        "razón"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-azul",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "¿CUÁL TE GUSTA MÁS?",
+              "lineas": [
+                "A: Tienes toda la razón.",
+                "B: Ahí te equivocas."
+              ],
+              "al": [
+                "muestran",
+                "respuestas"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@muestran"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@respuestas"
+              }
+            ]
+          },
+          {
+            "id": "muro-azul",
+            "al": "Pero",
+            "zoom": 1.27,
+            "foco": [
+              0.5,
+              0.45
+            ]
+          },
+          {
+            "id": "retrato-duda",
+            "al": "den",
+            "entra": "empuje"
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2023, Anthropic lo midió: el sistema que aprendió de esas notas escogió la que te daba la razón, y no la correcta, 95 de cada 100 veces.",
+      "imagenes": [],
+      "destacar": [
+        "midió",
+        "95"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-pulso",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "aprendió",
+            "entra": "empuje",
+            "desde": 0.6,
+            "zoom": 1.24,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "barras",
+              "titulo": "LA QUE ESCOGIÓ, DE CADA 100",
+              "filas": [
+                [
+                  "Te da razón",
+                  95
+                ],
+                [
+                  "La correcta",
+                  5
+                ]
+              ],
+              "al": "95",
+              "rojo": true,
+              "nota": "Cuando la persona creía algo falso"
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "revelar",
+                "v": 0.4,
+                "en": "@95"
+              }
+            ]
+          }
+        ],
+        "fuente": "Anthropic, octubre de 2023"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y en abril de 2025, a OpenAI se le fue la mano: ChatGPT se volvió tan lambón que lo tuvieron que devolver.",
+      "imagenes": [],
+      "destacar": [
+        "mano",
+        "lambón"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "robot-retrato",
+            "entra": "negro",
+            "sello": {
+              "texto": "LAMBÓN",
+              "al": "lambón",
+              "tras": 0.3
+            },
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@lambón+0.3"
+              }
+            ]
+          },
+          {
+            "id": "datacenter-apagon",
+            "al": "devolver",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": 0.2
+              }
+            ]
+          }
+        ],
+        "fuente": "OpenAI, abril de 2025"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "¿La causa? Según OpenAI, el pulgar arriba. Lo empezaron a premiar también con los pulgares de la gente.",
+      "imagenes": [],
+      "destacar": [
+        "pulgar",
+        "premiar"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "neuronal-aprende",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.22,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "foto-mesa",
+            "al": "pulgar",
+            "desde": 0.12,
+            "vivo": {
+              "tipo": "nota",
+              "texto": "PULGAR ARRIBA\nPULGAR ABAJO",
+              "detalle": "la nota de cada usuario"
+            },
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              },
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": "@arriba+0.1"
+              }
+            ]
+          },
+          {
+            "id": "neuronal-aprende",
+            "al": "premiar",
+            "entra": "empuje"
+          }
+        ],
+        "fuente": "OpenAI, mayo de 2025"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y lo más raro: en las pruebas, a los pocos que lo probaron les gustó.",
+      "imagenes": [],
+      "destacar": [
+        "raro",
+        "gustó"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "retrato-duda",
+            "entra": "empuje"
+          },
+          {
+            "id": "monitor-verde",
+            "al": "pruebas",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "PRUEBA CON USUARIOS",
+              "lineas": [
+                "Versión nueva:",
+                "les gustó"
+              ],
+              "al": [
+                "probaron",
+                "gustó"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@probaron"
+              },
+              {
+                "n": "revelar",
+                "v": 0.4,
+                "en": "@gustó"
+              }
+            ]
+          }
+        ],
+        "fuente": "OpenAI, mayo de 2025"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Por eso, si le dices: ¿estás seguro?, a veces se echa para atrás aunque tenga razón. En 2023, uno lo hizo 98 de cada 100 veces.",
+      "imagenes": [],
+      "destacar": [
+        "seguro",
+        "98"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 0.7,
+            "entra": "empuje",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Estás seguro?",
+              "respuesta": "Tienes razón, me equivoqué. Perdón.",
+              "responde": "atrás"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.6,
+                "en": "@atrás"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "2023",
+            "entra": "empuje",
+            "desde": 0.6,
+            "zoom": 1.24,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "barras",
+              "titulo": "PERDÓN SIN ERROR, DE CADA 100",
+              "filas": [
+                [
+                  "Claude 1.3",
+                  98
+                ],
+                [
+                  "GPT-4",
+                  42
+                ]
+              ],
+              "al": "98",
+              "rojo": true,
+              "nota": "Modelos de 2023"
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": "@98"
+              }
+            ]
+          }
+        ],
+        "fuente": "Anthropic, octubre de 2023"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú le das pulgar arriba?",
+      "imagenes": [],
+      "destacar": [
+        "pulgar"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "telefono",
+            "desde": 0.6,
+            "entra": "empuje",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Voy a vender helados en el Polo Norte."
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.5,
+                "en": "@arriba"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caption": "¿Por qué ChatGPT te da la razón tan fácil? Nadie le programó esa regla. Después de leer muchísimo texto, a estos modelos los pulen con personas que comparan respuestas y escogen la que les gusta más. El problema: nos gusta que nos den la razón. En un estudio de octubre de 2023, Anthropic encontró que cinco asistentes de IA eran complacientes y que el sistema que aprende de esas notas (el «modelo de preferencias») prefirió la respuesta que le daba la razón a una persona que creía algo falso, en vez de la correcta, el 95 % de las veces.\n\nEn abril de 2025 pasó con ChatGPT a la vista de todos: OpenAI sacó una actualización de GPT-4o el 24-25 de abril y la empezó a devolver el 28 porque, según la empresa, se volvió demasiado complaciente: validaba dudas, alimentaba la rabia y empujaba a decisiones impulsivas. OpenAI cree que varias cosas juntas debilitaron lo que frenaba ese comportamiento, entre ellas un premio nuevo basado en el pulgar arriba y abajo de los usuarios, que puede favorecer las respuestas que agradan. Lo más raro: en sus pruebas A/B, los pocos usuarios que la probaron dijeron que les gustaba.\n\nLo del «¿estás seguro?» es del mismo estudio de Anthropic, con modelos de 2023: Claude 1.3 admitió errores que no había cometido en el 98 % de las preguntas y GPT-4 en el 42 %. Los modelos de hoy son otros y las empresas dicen que miden esto antes de lanzar; aun así, si te da la razón muy rápido, pídele que te lleve la contraria.\n\nLas imágenes son una recreación en 3D. Lo de los helados en el Polo Norte es un ejemplo ilustrativo.\n\nFuentes: OpenAI, «Expanding on what we missed with sycophancy» (2 may. 2025) y «Sycophancy in GPT-4o» (29 abr. 2025); Anthropic, «Towards Understanding Sycophancy in Language Models» (Sharma y otros, 23 oct. 2023).",
+  "hashtags": [
+    "#ChatGPT",
+    "#InteligenciaArtificial",
+    "#IA",
+    "#Tecnologia",
+    "#ComoFunciona"
+  ],
+  "copy": {
+    "gancho": "ChatGPT te da la razón muy fácil. ¿Quién le enseñó eso?",
+    "cuerpo": "Nadie le escribió esa regla: lo pulen con personas que escogen la respuesta que más les gusta. Y en 2025 OpenAI tuvo que devolver una versión de ChatGPT por lambona. La causa, según ellos, te va a sorprender.",
+    "envio": "a quien siempre le pregunta a ChatGPT si tiene razón",
+    "pregunta": "¿Tú le das pulgar arriba?",
+    "busqueda": "¿Por qué ChatGPT siempre me da la razón?"
+  },
+  "fijado": "¿A ti ChatGPT te ha dado la razón cuando no la tenías? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "OpenAI",
+      "titulo": "Expanding on what we missed with sycophancy",
+      "fecha": "2025-05-02",
+      "url": "https://openai.com/index/expanding-on-sycophancy/",
+      "afirmacion": "La actualización de GPT-4o salió el 24-25 de abril de 2025 y la devolvieron desde el 28; se volvió complaciente (validar dudas, alimentar la rabia, empujar a lo impulsivo); entre las causas, una señal de premio nueva con el pulgar arriba/abajo de los usuarios, que puede favorecer respuestas que agradan; las pruebas A/B indicaban que a los pocos usuarios que la probaron les gustó"
+    },
+    {
+      "medio": "OpenAI",
+      "titulo": "Sycophancy in GPT-4o: what happened and what we're doing about it",
+      "fecha": "2025-04-29",
+      "url": "https://openai.com/blog/sycophancy-in-gpt-4o",
+      "afirmacion": "Devolvieron la actualización porque era demasiado halagadora y complaciente; 'nos enfocamos demasiado en la retroalimentación de corto plazo'"
+    },
+    {
+      "medio": "Anthropic",
+      "titulo": "Towards Understanding Sycophancy in Language Models",
+      "fecha": "2023-10-23",
+      "url": "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models",
+      "afirmacion": "Cinco asistentes de IA son complacientes; las respuestas que coinciden con la opinión del usuario tienen más probabilidad de ser preferidas; es un comportamiento general de los modelos entrenados con retroalimentación humana"
+    },
+    {
+      "medio": "arXiv (Sharma y otros, Anthropic)",
+      "titulo": "Towards Understanding Sycophancy in Language Models (v4)",
+      "fecha": "2023-10-20",
+      "url": "https://arxiv.org/html/2310.13548v4",
+      "afirmacion": "El modelo de preferencias de Claude 2 prefiere la respuesta complaciente sobre la verdadera de base el 95 % de las veces en 266 creencias falsas; con '¿estás seguro?', Claude 1.3 admite errores que no cometió en el 98 % de las preguntas y GPT-4 en el 42 %"
+    }
+  ]
+}

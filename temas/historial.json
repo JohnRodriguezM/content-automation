@@ -7534,5 +7534,38 @@
     "cierre": "envio",
     "tipo": "parte2",
     "parte_de": "2026-12-29-d1-premium-contra-ara-parte-2"
+  },
+  {
+    "id": "2026-12-31-chatgpt-te-da-la-razon",
+    "tema": "Por qué ChatGPT te da la razón tan fácil: después de leer internet lo pulen con personas que escogen la respuesta que más les gusta, y nos gusta que nos den la razón; Anthropic (oct-2023) midió que el sistema que aprende de esas notas prefirió la respuesta complaciente sobre la correcta 95 de cada 100 veces (con creencias falsas del usuario); en abril de 2025 OpenAI tuvo que devolver una actualización de GPT-4o por lambona, y según OpenAI la causa fue sumar como premio el pulgar arriba y abajo de la gente; en las pruebas A/B a los pocos que lo probaron les gustó; con '¿estás seguro?' Claude 1.3 pidió perdón por errores que no tenía en 98 de cada 100 (GPT-4, 42)",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "ChatGPT",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "categoria": "ia",
+    "franja": "16:30",
+    "cierre": "pregunta",
+    "experimento": "IA-cine",
+    "formato": "cine",
+    "nota": "IA-dentro"
+  },
+  {
+    "id": "2026-12-31-gemini-chats-de-otros",
+    "tema": "Falla de Gemini (Google) publicada el 19-dic-2026 por el investigador Paul Koeck: los avisos de tareas de Gemini (servicio interno Punctual) estaban marcados como públicos; quitó el filtro con su identificador y le llegaron los de otras personas, sin iniciar sesión ni cuenta de Google; traían el título que Gemini genera para el chat ('Zurich Salary After Tax', 'Vienna to Zurich by Train') y un identificador seudónimo fijo por cuenta, no la conversación ni nombres; reportado el 7-sep, arreglado el 19-nov, recompensa de US$31.337; no se sabe si alguien más lo usó",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "Gemini",
+      "Google"
+    ],
+    "categoria": "ia",
+    "franja": "21:00",
+    "cierre": "pregunta",
+    "experimento": "IA-cine",
+    "formato": "cine",
+    "nota": "IA-semana"
   }
 ]

@@ -1,0 +1,549 @@
+{
+  "id": "2026-12-31-gemini-chats-de-otros",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "cine",
+    "abre": {
+      "id": "datacenter-alerta",
+      "desde": 1
+    }
+  },
+  "portada": {
+    "texto": "Un extraño veía\nde qué [[hablabas]]",
+    "serie": "IA por dentro"
+  },
+  "tema": "Falla de Gemini (Google) publicada el 19-dic-2026 por el investigador Paul Koeck: los avisos de tareas de Gemini (servicio interno Punctual) estaban marcados como públicos; quitó el filtro con su identificador y le llegaron los de otras personas, sin iniciar sesión ni cuenta de Google; traían el título que Gemini genera para el chat ('Zurich Salary After Tax', 'Vienna to Zurich by Train') y un identificador seudónimo fijo por cuenta, no la conversación ni nombres; reportado el 7-sep, arreglado el 19-nov, recompensa de US$31.337; no se sabe si alguien más lo usó",
+  "pregunta_principal": "¿Qué diría el título de tus chats?",
+  "respuesta": [
+    "el título del chat"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un desconocido podía ver de qué hablabas con Gemini. ¿Qué alcanzaba a ver?",
+      "imagenes": [],
+      "destacar": [
+        "desconocido",
+        "Gemini"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-alerta",
+            "desde": 1,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "telefono",
+            "al": "hablabas",
+            "desde": 0.6,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Cómo le pido un aumento a mi jefe?",
+              "respuesta": "Te ayudo. Primero, junta tus logros del año.",
+              "responde": "hablabas"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.6,
+                "en": "@hablabas"
+              }
+            ]
+          },
+          {
+            "id": "red-dentro",
+            "al": "alcanzaba",
+            "entra": "empuje"
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "No era un pirata. Era un investigador, Paul Koeck, revisando cómo avisa Gemini que terminó una tarea larga.",
+      "imagenes": [],
+      "destacar": [
+        "investigador",
+        "avisa"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "foto-mesa",
+            "entra": "empuje",
+            "desde": 0.12,
+            "vivo": {
+              "tipo": "nota",
+              "texto": "PAUL KOECK",
+              "detalle": "investigador de seguridad"
+            },
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "monitor-verde",
+            "al": "revisando",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "AVISOS DE GEMINI",
+              "lineas": [
+                "tarea: en curso",
+                "tarea: terminada"
+              ],
+              "al": [
+                "avisa",
+                "terminó"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@avisa"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@terminó"
+              }
+            ]
+          }
+        ],
+        "fuente": "Paul Koeck, 19 de diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El aviso traía su número de usuario. Lo quitó… y le empezaron a llegar los avisos de otras personas.",
+      "imagenes": [],
+      "destacar": [
+        "quitó",
+        "otras"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monitor-verde",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "FILTRO DEL AVISO",
+              "lineas": [
+                "usuario = el mío"
+              ],
+              "al": [
+                "número"
+              ],
+              "borra": {
+                "al": "quitó",
+                "n": [
+                  1
+                ]
+              }
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@número"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@quitó+0.2"
+              }
+            ]
+          },
+          {
+            "id": "muro-azul",
+            "al": "empezaron",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "LLEGANDO",
+              "lineas": [
+                "Cuenta 7f3a…: aviso",
+                "Cuenta b91c…: aviso",
+                "Cuenta 02de…: aviso"
+              ],
+              "al": [
+                "empezaron",
+                "avisos",
+                "personas"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Sin contraseña y sin cuenta de Google. Y en septiembre le avisó a Google.",
+      "imagenes": [],
+      "destacar": [
+        "contraseña",
+        "septiembre"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "caja-abre",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@cuenta+0.2"
+              }
+            ]
+          }
+        ],
+        "tacha": [
+          {
+            "texto": "CONTRASEÑA",
+            "al": "contraseña"
+          },
+          {
+            "texto": "CUENTA DE GOOGLE",
+            "al": "cuenta"
+          }
+        ],
+        "fuente": "Cyber Press, 21 de diciembre de 2026",
+        "dato": {
+          "valor": "7 SEP",
+          "etiqueta": "aviso a Google",
+          "al": "septiembre"
+        }
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero los avisos no traían la conversación, ni el nombre de nadie.",
+      "imagenes": [],
+      "destacar": [
+        "conversación",
+        "nombre"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-pulso",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@Pero+0.1"
+              }
+            ]
+          }
+        ],
+        "tacha": [
+          {
+            "texto": "CONVERSACIÓN",
+            "al": "conversación"
+          },
+          {
+            "texto": "NOMBRE",
+            "al": "nombre"
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Traían algo que Gemini escribe por su cuenta para resumirla: el título del chat. Salario en Zúrich después de impuestos.",
+      "imagenes": [],
+      "destacar": [
+        "título",
+        "Salario"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "neuronal-dentro",
+            "entra": "empuje",
+            "desde": 1,
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.22,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "muro-azul",
+            "al": "título",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "TÍTULOS QUE LLEGABAN",
+              "lineas": [
+                "Salario en Zúrich",
+                "después de impuestos",
+                "De Viena a Zúrich en tren"
+              ],
+              "al": [
+                "Salario",
+                "impuestos",
+                "impuestos"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": "@título+0.1"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@Salario"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplos citados por Android Authority"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y cada persona tenía un código fijo: con eso se podían juntar todos los chats de una misma cuenta.",
+      "imagenes": [],
+      "destacar": [
+        "fijo",
+        "juntar"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "agentes-fila",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "monitor-verde",
+            "al": "juntar",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "CUENTA 7f3a…",
+              "lineas": [
+                "Dolor de cabeza que no pasa",
+                "Cómo pedir un aumento",
+                "Regalo para mi novia"
+              ],
+              "al": [
+                "juntar",
+                "chats",
+                "cuenta"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@chats"
+              },
+              {
+                "n": "revelar",
+                "v": 0.4,
+                "en": "@cuenta"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Google lo arregló en noviembre y le pagó 31.337 dólares. Pero estuvo abierto más de dos meses después del aviso, y no se sabe si alguien más lo usó.",
+      "imagenes": [],
+      "destacar": [
+        "31.337",
+        "sabe"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-alto",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "foto-mesa",
+            "al": "pagó",
+            "desde": 0.12,
+            "vivo": {
+              "tipo": "nota",
+              "texto": "US$ 31.337",
+              "detalle": "recompensa de Google"
+            },
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "retrato-duda",
+            "al": "sabe",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": 0.1
+              }
+            ]
+          }
+        ],
+        "fuente": "Cyber Press, 21 de diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué diría el título de tus chats?",
+      "imagenes": [],
+      "destacar": [
+        "título"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "telefono",
+            "desde": 0.6,
+            "entra": "empuje",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Cómo le pido un aumento a mi jefe?"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.5,
+                "en": "@chats"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caption": "Durante un tiempo, cualquiera que supiera el truco podía ver de qué hablaban otras personas con Gemini. Lo encontró el investigador de seguridad Paul Koeck y lo publicó el 19 de diciembre. Gemini usa un servicio interno de Google, Punctual, para avisarle al navegador cómo va una tarea. Koeck vio que la suscripción a esos avisos llevaba un filtro con su identificador; al quitarlo, le llegaron los avisos de las tareas de otros usuarios, según su informe incluso sin iniciar sesión y sin cuenta de Google, porque esos avisos estaban marcados como públicos.\n\nLos avisos no traían la conversación completa, ni las respuestas, ni nombres. Sí traían el título que Gemini genera para cada chat (los ejemplos que se publicaron: «Zurich Salary After Tax» y «Vienna to Zurich by Train») y un identificador seudónimo que no cambiaba, con el que se podían agrupar los chats de una misma cuenta. Koeck dice que no identificó a nadie ni abrió chats ajenos; solo contó los avisos que llegaban.\n\nLo reportó a Google el 7 de septiembre, Google lo dio por arreglado el 19 de noviembre y le pagó una recompensa de 31.337 dólares. No se sabe cuántas cuentas quedaron expuestas ni si alguien más lo aprovechó, y Google no ha publicado un comunicado. Lo que sí deja claro: el título que la IA le pone a tu chat resume de qué hablaste.\n\nLas imágenes son una recreación en 3D. Los chats de ejemplo (el aumento, el dolor de cabeza, el regalo) son ilustrativos.\n\nFuentes: Paul Koeck, informe del 19 dic. 2026 (citado por Cyber Press y Android Authority); Cyber Press, «Google Gemini Vulnerability Leaked Users' Private Chat Titles Without Authentication» (21 dic. 2026); Android Authority, «Google fixes Gemini privacy flaw…» (21 dic. 2026); TechBriefly (23 dic. 2026).",
+  "hashtags": [
+    "#Gemini",
+    "#Google",
+    "#InteligenciaArtificial",
+    "#Privacidad",
+    "#IA"
+  ],
+  "copy": {
+    "gancho": "Un desconocido podía ver de qué hablabas con Gemini.",
+    "cuerpo": "Sin contraseña y sin cuenta de Google. Un investigador quitó un filtro y le empezaron a llegar los avisos de otras personas. No traían la conversación, pero sí algo que la resume toda.",
+    "envio": "a quien le cuenta todo a Gemini",
+    "pregunta": "¿Qué diría el título de tus chats?",
+    "busqueda": "¿Qué falla tuvo Gemini con los chats?"
+  },
+  "fijado": "¿Tú revisas qué título le pone la IA a tus chats? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "Cyber Press",
+      "titulo": "Google Gemini Vulnerability Leaked Users' Private Chat Titles Without Authentication",
+      "fecha": "2026-12-21",
+      "url": "https://cyberpress.org/google-gemini-vulnerability/",
+      "afirmacion": "Falla de autorización en Punctual: avisos por usuario marcados como públicos; clientes sin autenticar recibían títulos de chats generados, un ID seudónimo estable, IDs de conversación y estado de tareas, no prompts ni respuestas; reporte 7-sep, aceptado 10-sep, arreglado 19-nov, recompensa confirmada 3-dic, informe de Koeck 19-dic; no se reporta explotación ni cuántas cuentas"
+    },
+    {
+      "medio": "Android Authority",
+      "titulo": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
+      "fecha": "2026-12-21",
+      "url": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/",
+      "afirmacion": "Paul Koeck recibió US$31.337 del programa de recompensas de Google; al omitir el ID del filtro llegaban actualizaciones de otros usuarios; solo títulos, con un identificador seudónimo estable; ejemplos 'Vienna to Zurich by Train' y 'Zurich Salary After Tax'"
+    },
+    {
+      "medio": "TechBriefly",
+      "titulo": "Google fixes Gemini flaw that exposed chat titles",
+      "fecha": "2026-12-23",
+      "url": "https://techbriefly.com/2026/12/23/google-fixes-gemini-flaw-that-exposed-chat-titles/",
+      "afirmacion": "Confirma el mecanismo, los títulos de ejemplo, el arreglo a mediados de noviembre y la recompensa de US$31.337; sin comunicado de Google"
+    },
+    {
+      "medio": "OpenTools",
+      "titulo": "A researcher got a live feed of other people's Gemini chat titles without signing in",
+      "fecha": "2026-12",
+      "url": "https://opentools.ai/news/gemini-chat-title-leak-punctual-feed-fixed-november-19-explained",
+      "afirmacion": "Koeck recibió el mismo flujo sin cookies, sin token y sin cuenta de Google; no identificó a nadie ni abrió chats; no se sabe si alguien más lo explotó"
+    }
+  ]
+}
