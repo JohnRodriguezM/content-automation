@@ -1,0 +1,231 @@
+{
+  "id": "2026-12-31-d1-premium-contra-ara-parte-3",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué cadena tiene el dueño de Ara en [[Portugal]]?",
+    "dato": "Menos tiendas, más ventas",
+    "foto": "1.1",
+    "serie": "Parte 3"
+  },
+  "tema": "Parte 3 de D1 Premium contra Ara: en Portugal, el dueño de Ara (Jerónimo Martins) tiene Pingo Doce: 497 tiendas (menos de un tercio de las 1.653 de Ara) y 5.342 millones de euros de ventas en 2025, contra 3.228 millones de Ara; además tiene la mayorista Recheio (1.398 millones)",
+  "pregunta_principal": "¿Cómo se llama la cadena del dueño de Ara en su propio país?",
+  "respuesta": [
+    "Pingo Doce"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que el dueño de Ara manda en Polonia. Pero en su propio país tiene otra cadena. ¿Cuál?",
+      "titulo": "La de [[su casa]]",
+      "destacar": [
+        "su propio país"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas Ara Cúcuta my 2021.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "portugal flag"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Dueño de Ara: [[otra cadena]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara es de Jerónimo Martins, un grupo de Portugal.",
+      "destacar": [
+        "Jerónimo Martins"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas ara Cll 80 Bogotá.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Grupo [[portugués]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2025, Ara cerró con 1.653 tiendas en Colombia.",
+      "destacar": [
+        "1.653 tiendas"
+      ],
+      "fecha": "2025",
+      "segun": "según Jerónimo Martins",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Col tiendas ara Btá jul 2018.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1.653",
+          "etiqueta": "tiendas Ara en Colombia, 2025",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] La otra cadena tiene apenas 497 tiendas. Menos de un tercio.",
+      "destacar": [
+        "497 tiendas"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Pingo Doce Santana (Sesimbra).jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1.653",
+            "texto": "Ara",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "497",
+            "texto": "la otra",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero vendió 5.342 millones de euros. Ara, 3.228 millones.",
+      "destacar": [
+        "5.342 millones"
+      ],
+      "fecha": "2025",
+      "segun": "según Jerónimo Martins",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2017-12-02¬ Inside Pingo Doce in Albufeira (1).JPG"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "€3.228M",
+            "texto": "Ara",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "€5.342M",
+            "texto": "la otra",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Pingo Doce, sus supermercados en Portugal.",
+      "destacar": [
+        "Pingo Doce"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Pingo Doce Advertising 11 September 2015.JPG"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Pingo Doce]] · Portugal",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y allá tiene otra más: Recheio, una mayorista.",
+      "destacar": [
+        "Recheio"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Recheio Cash & Carry, Vale de Paraíso Retail Park, Albufeira, 9 March 2016 (1).JPG"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "€1.398M",
+          "etiqueta": "ventas de Recheio en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien hace mercado en Ara.",
+      "destacar": [
+        "Ara"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas Ara Cúcuta my 2021.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "Ara, la cadena que pelea con D1 en los barrios, es del grupo portugués Jerónimo Martins. En 2025 vendió 3.228 millones de euros en Colombia y cerró el año con 1.653 tiendas (Jerónimo Martins, Informe anual 2025; ESM Magazine, 14 ene. 2026).\n\nEn Portugal, el mismo grupo tiene Pingo Doce: 497 tiendas al cierre de 2025, menos de un tercio de las de Ara, y ventas de 5.342 millones de euros, 5,3 % más que en 2024 (la cifra incluye combustible) (Jerónimo Martins, Informe anual 2025; RTP, 13 ene. 2026). Allá también tiene Recheio, una mayorista (cash and carry), que vendió 1.398 millones de euros (RTP, 13 ene. 2026; ESM Magazine, 14 ene. 2026). La más grande del grupo sigue siendo Biedronka, en Polonia.\n\nFuentes: Jerónimo Martins, Informe anual 2025; RTP (13 ene. 2026); ESM Magazine (14 ene. 2026).",
+  "hashtags": [
+    "#TiendasAra",
+    "#PingoDoce",
+    "#JeronimoMartins",
+    "#Supermercados",
+    "#Negocios"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ara 2025: ventas de 3.228 millones de euros y 1.653 tiendas al cierre del año",
+      "url": "https://reports.jeronimomartins.com/annual-report/2025/management-report/performance-of-the-business-areas/food-distribution/ara.html"
+    },
+    {
+      "afirmacion": "Pingo Doce 2025: ventas de 5.342 millones de euros (+5,3 %, incluye combustible) y 497 tiendas al cierre del año",
+      "url": "https://reports.jeronimomartins.com/annual-report/2025/management-report/performance-of-the-business-areas/food-distribution/pingo-doce.html"
+    },
+    {
+      "afirmacion": "Pingo Doce 5.342 millones de euros (+5,3 %), Recheio 1.398 millones (+3 %), Ara 3.228 millones en 2025",
+      "url": "https://www.rtp.pt/noticias/economia/vendas-da-jeronimo-martins-sobem-76-para-quase-36000-milhoes-de-euros-em-2025_n1709999"
+    },
+    {
+      "afirmacion": "Pingo Doce 5.300 millones de euros en 2025; Recheio (cash and carry) 1.400 millones; Ara 3.200 millones con 1.653 tiendas",
+      "url": "https://www.esmmagazine.com/retail/jeronimo-martins-2025-sales-up-7-6-to-e36bn-304016"
+    }
+  ],
+  "copy": {
+    "gancho": "El dueño de Ara tiene en Portugal una cadena con menos de un tercio de las tiendas 🛒 Y vende más que Ara.",
+    "cuerpo": "Ara cerró 2025 con 1.653 tiendas en Colombia. La de Portugal tiene 497 y aun así le gana en ventas.",
+    "busqueda": "¿Quién es el dueño de Tiendas Ara?",
+    "envio": "a quien hace mercado en Ara"
+  },
+  "fijado": "¿En tu barrio hay más Ara o más D1? Escribe cuál 👇"
+}
