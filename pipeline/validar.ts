@@ -132,6 +132,14 @@ function revisarImpacto(g: Guion, errores: string[], avisos: string[]) {
     else if (foto.fuente !== "commons" && !/#\d{4,}\s*$/.test(foto.busqueda)) avisos.push(`la portada sale de una búsqueda suelta de Pixabay ("${foto.busqueda}"): escógela viéndola con fotos.yml y ponla con su número (#…)`);
     const sueltas = g.escenas.flatMap((x) => x.imagenes).filter((x) => x.fuente !== "commons" && !/#\d{4,}\s*$/.test(x.busqueda));
     if (sueltas.length > 2) avisos.push(`${sueltas.length} fotos de Pixabay sin número (${sueltas.slice(0, 3).map((x) => `"${x.busqueda}"`).join(", ")}…): míralas antes con fotos.yml`);
+    // La foto con su palabra (30-dic): en el gancho, `al` dice en qué palabra entra. La de la portada no la necesita: está desde el cuadro 0
+    const dichas = sinEtiquetas(g.escenas[0]?.narracion ?? "").split(/\s+/).filter(Boolean).map((t, k) => ({ texto: t, inicio: k, fin: k + 1 }));
+    g.escenas.forEach((x, a) => x.imagenes.forEach((im, k) => {
+      if (im.al && a > 0) avisos.push(`escena ${a + 1}, foto ${k + 1}: \`al\` solo mueve las fotos del gancho`);
+      else if (im.al && cuando(dichas, im.al) === null) errores.push(`gancho, foto ${k + 1}: \`al\` "${im.al}" no se dice en el gancho (una sola palabra, tal cual)`);
+    }));
+    const enGancho = (g.escenas[0]?.imagenes ?? []).filter((im) => im !== foto);
+    if (g.id >= "2027-01-02" && enGancho.length > 1 && !enGancho.some((im) => im.al)) avisos.push("gancho: ninguna foto trae `al` (la palabra en la que entra): sin eso cae donde toque (Diseño Impacto, punto 9)");
   }
   if (!g.copy?.gancho || !g.copy?.cuerpo) avisos.push("sin `copy` (gancho y cuerpo): el texto se arma solo con el caption y queda más plano");
   else if (!g.dia) {
@@ -211,6 +219,9 @@ function revisarCine(g: Guion, errores: string[], avisos: string[], medio = fals
     else if (conLetras) avisos.push(`cine: la primera toma ("${abre}") ya trae letras: pon cine.abre con una escena limpia y clara para la portada`);
     if (!/\[\[[^\]]+\]\]/.test(g.portada?.texto ?? "")) avisos.push("cine: portada.texto sin [[palabra]]: es la que va en el bloque amarillo");
     const preg = (g.escenas[0]?.narracion.match(/¿[^¿?]*\?\s*$/) ?? [""])[0].trim().split(/\s+/).filter(Boolean).length;
+    // YouTube (30-dic): con "ChatGPT" en el título, 5 de 5 pasaron de 1.000 vistas; de los cortos que no lo nombran, ninguno llegó a 500
+    const yt = (g.youtube?.titulo ?? g.portada?.texto ?? "").replace(/\[\[|\]\]/g, "").replace(/\s+/g, " ");
+    if (g.id >= "2026-12-30" && !/chat\s?gpt|gemini|claude|copilot|grok|meta ai|siri|alexa|deepseek/i.test(yt)) avisos.push(`YouTube: el título ("${yt}") no dice de qué IA habla: escribe youtube.titulo como lo buscaría la gente ("¿Por qué ChatGPT…?")`);
     if (!preg) avisos.push('cine: el gancho no termina en pregunta: ahí sale el "?" del canal');
     else if (preg > 5) avisos.push(`cine: la pregunta del gancho tiene ${preg} palabras: con 1 a 4 el "?" cae entero ("¿Cómo?", "¿Sabes por qué?")`);
   }

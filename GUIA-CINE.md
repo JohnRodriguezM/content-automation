@@ -103,6 +103,9 @@ la historia.
      escribes con errores? · ¿qué hace con la foto que le mandas? · ¿aprende de lo que tú le escribes? · ¿quién le enseñó a ser tan amable? · ¿cómo sabe
      en qué idioma contestarte? · ¿cómo hace una imagen de la nada?
    Si hay una fecha que ayude de verdad, se usa (Día de los Inocentes: la IA que inventa).
+   - **Título de YouTube (30-dic): siempre dice de qué IA habla.** Si `portada.texto` no la nombra, va `"youtube": {"titulo": "¿Por qué ChatGPT te contesta distinto si le
+     preguntas lo mismo?"}` (máximo 100 letras, sin la respuesta). Con ChatGPT en el título, 5 de 5 pasaron de 1.000 vistas; de los cortos que no la nombran, 0 de 4 llegaron
+     a 500 (dos de esos llevaban menos de 20 horas). No cambia el video ni las otras redes. Se mira el 4-ene.
 2. **Texto: 9 o 10 escenas, 140 a 175 palabras (50-60 s).** Escena 1: el choque en máximo 10 palabras y la pregunta. Una pista temprana que se
    paga después ("ya no sabe cómo te llamas" → "ahí estaba tu nombre"). La respuesta en la 6 o la 7. Una comparación de la vida de acá (el Icfes, el
    almuerzo, el primo). Al final, el matiz honesto contado como giro ("con un detalle: pudieron haber leído sobre la prueba").

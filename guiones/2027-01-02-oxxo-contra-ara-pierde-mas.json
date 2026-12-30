@@ -14,12 +14,12 @@
     "pierde más Oxxo"
   ],
   "youtube": {
-    "titulo": "Oxxo contra Ara en Colombia: las dos pierden plata, pero ¿cuál pierde más por cada peso que vende?"
+    "titulo": "Oxxo contra Ara en Colombia: las dos pierden plata, pero ¿cuál pierde más por cada 100 pesos?"
   },
   "escenas": [
     {
       "bloque": "gancho",
-      "narracion": "[serious] Ara perdió plata en Colombia en 2025. Oxxo también. ¿Cuál pierde más por peso vendido?",
+      "narracion": "[serious] Ara perdió plata en Colombia. Oxxo también. ¿Cuál pierde más por cada 100 pesos que vende?",
       "imagenes": [
         {
           "fuente": "commons",
@@ -31,11 +31,12 @@
         },
         {
           "fuente": "commons",
-          "busqueda": "OXXO en Armenia, Quindío.jpg"
+          "busqueda": "Tienda d naranja ara Bog - 1.jpg"
         },
         {
           "fuente": "commons",
-          "busqueda": "Tiendas ara Cll 80 Bogotá.jpg"
+          "busqueda": "OXXO en Armenia, Quindío.jpg",
+          "al": "Oxxo"
         }
       ],
       "destacar": [
@@ -76,16 +77,16 @@
     },
     {
       "bloque": "contexto",
-      "narracion": "Según Supersociedades, Ara facturó 16,4 billones en 2025 y perdió 579.417 millones.",
+      "narracion": "Según Supersociedades, Ara facturó 16,4 billones en 2025 y perdió casi 580.000 millones.",
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "Tiendas Ara Cúcuta my 2021.jpg"
+          "busqueda": "Tienda Ara 170 Bog sep 2018.jpg"
         }
       ],
       "destacar": [
         "16,4 billones",
-        "579.417 millones"
+        "580.000 millones"
       ],
       "motion": [
         {
@@ -100,7 +101,7 @@
     },
     {
       "bloque": "contexto",
-      "narracion": "Oxxo facturó casi 1,4 billones y perdió 157.606 millones.",
+      "narracion": "Oxxo facturó casi 1,4 billones y perdió unos 158.000 millones.",
       "imagenes": [
         {
           "fuente": "commons",
@@ -109,7 +110,7 @@
       ],
       "destacar": [
         "1,4 billones",
-        "157.606 millones"
+        "158.000 millones"
       ],
       "motion": [
         {
@@ -176,11 +177,11 @@
     },
     {
       "bloque": "aprendizaje",
-      "narracion": "[thoughtful] Y no frena: ya pasa de 700 tiendas.",
+      "narracion": "[thoughtful] Y no frena: ya llegó a 700 tiendas.",
       "imagenes": [
         {
-          "fuente": "pixabay",
-          "busqueda": "shopping-basket, basket, crate, plastic, colorful #3077294"
+          "fuente": "commons",
+          "busqueda": "XC2V1522 FACHADA OXXO CERCA andatti.jpg"
         }
       ],
       "destacar": [
@@ -188,12 +189,13 @@
       ],
       "motion": [
         {
-          "tipo": "titulo",
-          "texto": "Pierde, pero [[abre]]",
+          "tipo": "dato",
+          "valor": "700",
+          "etiqueta": "tiendas Oxxo en Colombia",
           "icono": "edificio"
         }
       ],
-      "fecha": "2026"
+      "fecha": "NOV. 2026"
     },
     {
       "bloque": "cierre",

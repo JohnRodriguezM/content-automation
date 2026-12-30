@@ -4,7 +4,7 @@
   "narrador": "john",
   "portada": {
     "texto": "¿[[D1]] o [[Jumbo]]?",
-    "dato": "Metro ya no es Metro",
+    "dato": "Tres Metro ahora son Jumbo",
     "foto": "1.1",
     "serie": "Guerra de marcas"
   },
@@ -16,7 +16,7 @@
   "escenas": [
     {
       "bloque": "gancho",
-      "narracion": "[curious] Tres Metro ya no son Metro: ahora son Jumbo. ¿Quién gana plata, Jumbo o D1?",
+      "narracion": "[curious] Tres supermercados Metro ya no son Metro: ahora son Jumbo. ¿Quién gana plata, Jumbo o D1?",
       "imagenes": [
         {
           "fuente": "commons",
@@ -25,6 +25,19 @@
         {
           "fuente": "commons",
           "busqueda": "D1 SM feb 2021.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Metro Minka.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "The Super Market 1.JPG",
+          "al": "Jumbo"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Cund Bog N Col jun 2018 - 6.jpg"
         }
       ],
       "destacar": [
@@ -32,7 +45,7 @@
         "Jumbo",
         "D1"
       ],
-      "titulo": "Metro ya no es [[Metro]]"
+      "titulo": "Ya no son [[Metro]]"
     },
     {
       "bloque": "contexto",
@@ -121,7 +134,7 @@
     },
     {
       "bloque": "decision",
-      "narracion": "[pause] Según Supersociedades, Cencosud perdió 138.037 millones aquí.",
+      "narracion": "[pause] Según Supersociedades, Cencosud perdió 138.000 millones aquí.",
       "imagenes": [
         {
           "fuente": "pixabay",
@@ -129,7 +142,7 @@
         }
       ],
       "destacar": [
-        "138.037 millones"
+        "138.000 millones"
       ],
       "motion": [
         {
@@ -143,7 +156,7 @@
     },
     {
       "bloque": "consecuencia",
-      "narracion": "[excited] D1 ganó 418.933 millones. Gana D1, y por mucho.",
+      "narracion": "[excited] D1 ganó casi 419.000 millones. Gana D1, y por mucho.",
       "imagenes": [
         {
           "fuente": "commons",
@@ -151,7 +164,7 @@
         }
       ],
       "destacar": [
-        "418.933",
+        "419.000",
         "Gana D1"
       ],
       "motion": [
@@ -172,7 +185,7 @@
     },
     {
       "bloque": "aprendizaje",
-      "narracion": "[thoughtful] El cambio no suma tiendas: suma 6.000 productos en las mismas.",
+      "narracion": "[thoughtful] Y cambiar de Metro a Jumbo no suma tiendas: suma 6.000 productos.",
       "imagenes": [
         {
           "fuente": "pixabay",

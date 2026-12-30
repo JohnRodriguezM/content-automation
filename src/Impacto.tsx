@@ -30,8 +30,8 @@ import { Recorte, leerNumero } from "./Documental";
 import { volumenMusica } from "./Efectos";
 import { esGuerra, GANANCIA } from "./plantillas";
 import { Grano, Plano, Son, bajoVoz, creditoVivo, useDatos } from "./Cine";
-import { momento, type Seg } from "./cineTiempos";
-import { destape, finPortada, iniDe, primera, revelaciones, segmentosImpacto, ventanasCine } from "./impactoTiempos";
+import { momento, palabrasDe, type Seg } from "./cineTiempos";
+import { destape, finPortada, iniDe, primera, rafagaGancho, revelaciones, segmentosImpacto, ventanasCine } from "./impactoTiempos";
 import type { Escena, Guion, Imagen, Motion, Palabra, Timing, VideoProps } from "./schema";
 
 const W = 1080;
@@ -999,7 +999,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
     const foto = (img: Imagen, seed: string, palabra?: string, forma?: "completa" | "tarjeta" | "mitad"): Pick<Toma, "el" | "sonido" | "credito" | "propia"> => {
       const horizontal = img.ancho && img.alto ? img.ancho / img.alto > 1.15 : false;
       const r = random(seed + "forma");
-      const f = forma ?? (img.clip ? (r < 0.75 ? "completa" : "mitad") : horizontal ? (r < 0.3 ? "completa" : r < 0.72 ? "tarjeta" : "mitad") : r < 0.55 ? "completa" : r < 0.85 ? "tarjeta" : "mitad");
+      const f = img.forma ?? forma ?? (img.clip ? (r < 0.75 ? "completa" : "mitad") : horizontal ? (r < 0.3 ? "completa" : r < 0.72 ? "tarjeta" : "mitad") : r < 0.55 ? "completa" : r < 0.85 ? "tarjeta" : "mitad");
       const c = f === "completa" ? paleta[0] : sig();
       return {
         el: (d) => (f === "completa" ? <Completa img={img} dur={d} seed={seed} /> : f === "tarjeta" ? <Tarjeta img={img} dur={d} seed={seed} c={c} palabra={palabra} /> : <Mitad img={img} dur={d} seed={seed} c={c} />),
@@ -1093,27 +1093,35 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         }
         // Ráfaga del gancho: un corte cada ~0,75 s (lo que se decide en los primeros 3 s). Primero lo suyo y después un
         // adelanto de las pistas (nunca de la escena de la respuesta en adelante); cierra con el "?" mientras se hace la pregunta.
+        // Una foto con `al` entra justo cuando se dice esa palabra (rafagaGancho).
         const p = versus ? undefined : fotoPortada(g);
         const vistas = new Set([p?.busqueda, ...(versus ?? []).map((m, k) => fotoDeMarca(g, m, versus![1 - k])?.busqueda)]);
         const hastaPista = rev[0]?.esc ?? Math.ceil(n / 2);
         const propias = e.imagenes.filter((x) => !vistas.has(x.busqueda));
         const adelanto = g.escenas.slice(1, hastaPista).flatMap((x) => x.imagenes.slice(0, 1)).filter((x) => !vistas.has(x.busqueda) && !propias.some((y) => y.busqueda === x.busqueda));
-        const huecos = Math.max(1, Math.round((b - portadaFin) / (0.75 * fps)) - 1);
         const formas = ["completa", "tarjeta", "mitad"] as const;
-        const rafaga = [...propias, ...adelanto].slice(0, huecos).map((img, j) => ({ t: { ...foto(img, `${g.id}-r${j}`, undefined, img.clip ? "completa" : formas[(j + 1) % 3]), sonido: ["swish", 0.3] as [string, number] }, peso: 1 }));
-        const cq = sig();
-        rafaga.push({ t: { el: () => <Interrogante g={g} seed={`${g.id}q`} c={cq} versus={versus} />, sonido: ["impacto", 0.35], credito: undefined }, peso: 1.35 });
-        repartir(0, portadaFin, b, rafaga);
+        const tramos = rafagaGancho(propias, adelanto, palabrasDe(timing, 0), portadaFin, b, fps);
+        let j = 0;
+        tramos.forEach((t, k) => {
+          const rafaga = t.fotos.map((img) => { const h = j++; return { t: { ...foto(img, `${g.id}-r${h}`, undefined, img.clip ? "completa" : formas[(h + 1) % 3]), sonido: ["swish", 0.3] as [string, number] }, peso: 1 }; });
+          if (k === tramos.length - 1) {
+            const cq = sig();
+            rafaga.push({ t: { el: () => <Interrogante g={g} seed={`${g.id}q`} c={cq} versus={versus} />, sonido: ["impacto", 0.35], credito: undefined }, peso: 1.35 });
+          }
+          repartir(0, t.a, t.b, rafaga);
+        });
         return;
       }
       const r = rev.find((x) => x.esc === i);
       if (r) {
-        const { f0, largo } = destape(r.f, a, b, fps);
+        const d0 = destape(r.f, a, b, fps), pegada = d0.f0 - a <= Math.round(0.4 * fps);
+        // Si la respuesta se dice apenas arranca la frase, el cartel entra con la escena: antes quedaban hasta 5 cuadros en negro (30-dic)
+        const f0 = pegada ? a : d0.f0, largo = pegada ? d0.largo + d0.f0 - a : d0.largo;
         const fotos = todas.filter((x) => x.f), datos = todas.filter((x) => !x.f);
         const etiqueta = rev.length === 1 ? "La respuesta" : rev[0] === r ? "Primero" : "Y el otro";
         if (conCine(i, a, b, datos, fotos, r, etiqueta)) return;
         const primero = g.escenas[i].cine?.al ? datos.splice(0, 1) : []; // punto medio con `al`, sin las escenas de cine: antes del nombre va el primer dato, no la foto que lo delata
-        if (f0 - a > Math.round(0.4 * fps)) repartir(i, a, f0, primero.length ? primero : fotos.slice(0, 1).length ? fotos.slice(0, 1) : todas.slice(0, 1));
+        if (!pegada) repartir(i, a, f0, primero.length ? primero : fotos.slice(0, 1).length ? fotos.slice(0, 1) : todas.slice(0, 1));
         const quedan = [...fotos.slice(1), ...datos];
         const sigue = f0 + largo < b - Math.round(0.6 * fps) && quedan.length > 0;
         out.push({ from: f0, dur: (sigue ? f0 + largo : b) - f0, esc: i, entra: "corte", el: (d) => <Respuesta texto={r.texto} etiqueta={etiqueta} seed={`${g.id}r${i}`} img={fotos[0]?.img ?? fotoPortada(g)} dur={d} efectos={efectos} />, credito: fotos[0]?.img?.credito });

@@ -8,7 +8,7 @@
  * el campo `cine` de esas escenas; si la escena de cine no está lista, sale lo de siempre.
  */
 import { ANTES, cuando, palabrasDe, type Seg } from "./cineTiempos";
-import type { Guion, Timing } from "./schema";
+import type { Guion, Palabra, Timing } from "./schema";
 
 export const FPS_IMPACTO = 30;
 export const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}]/gu, "");
@@ -44,6 +44,33 @@ export const finPortada = (fin0: number, fps: number, conCara: boolean) => (conC
 export const destape = (f: number, a: number, b: number, fps: number, segundos = 1.7) => {
   const f0 = Math.min(Math.max(f, a), b - Math.round(0.9 * fps));
   return { f0, largo: Math.min(Math.round(segundos * fps), b - f0) };
+};
+
+/**
+ * Ráfaga del gancho: qué fotos van y en qué tramo, desde que termina la portada (`a`) hasta el final de la escena (`b`), en cuadros. Un corte cada
+ * ~0,75 s: primero las suyas y después un adelanto de las pistas; el último tramo cierra con el "?". Una foto con `al` abre su propio tramo
+ * cuando se dice esa palabra (30-dic: en Clic, "buses" caía sobre un avión) y las demás se reparten alrededor. Sin ningún `al` queda igual que antes.
+ */
+export const rafagaGancho = <T extends { al?: string }>(propias: T[], adelanto: T[], ws: Palabra[], a: number, b: number, fps: number): { a: number; b: number; fotos: T[] }[] => {
+  const corto = Math.round(0.55 * fps), cola = Math.round(1.3 * fps), sobran = [...adelanto];
+  const tramos: { a: number; fotos: T[] }[] = [{ a, fotos: [] }];
+  for (const x of propias) {
+    const u = tramos[tramos.length - 1], s = x.al ? cuando(ws, x.al) : null, c = s === null ? null : Math.round(s * fps) - 3;
+    if (c !== null && c >= u.a + corto && c <= b - cola) tramos.push({ a: c, fotos: [x] });
+    else u.fotos.push(x); // muy pegada a la portada, a la anterior o al "?": va en su turno
+  }
+  const out: { a: number; b: number; fotos: T[] }[] = [];
+  let desde = a;
+  tramos.forEach((t, k) => {
+    const ultimo = k === tramos.length - 1, hasta = ultimo ? b : tramos[k + 1].a;
+    const caben = (hasta - desde) / (0.75 * fps); // la que entra con su palabra se queda un poco más: solo se le mete otra detrás si caben enteras
+    const huecos = Math.max(1, (k ? Math.floor(caben) : Math.round(caben)) - (ultimo ? 1 : 0)), fotos = t.fotos.slice(0, huecos);
+    while (fotos.length < huecos && sobran.length) fotos.push(sobran.shift()!);
+    if (!fotos.length && !ultimo) return; // nada para este tramo: la foto que sigue entra antes
+    out.push({ a: desde, b: hasta, fotos });
+    desde = hasta;
+  });
+  return out;
 };
 
 export type VentanaCine = { esc: number; a: number; b: number; f0?: number };

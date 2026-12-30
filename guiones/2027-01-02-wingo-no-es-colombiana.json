@@ -6,7 +6,8 @@
     "texto": "¿Quién es el dueño de [[Wingo]]?",
     "dato": "Tiene otra aerolínea",
     "foto": "1.1",
-    "serie": "¿De quién es?"
+    "serie": "¿De quién es?",
+    "foco": "14% 45%"
   },
   "promesa": "Oxxo contra Ara",
   "tema": "Wingo, la aerolínea de bajo costo con sede en Bogotá, no es de dueños colombianos: legalmente es AeroRepública, que en 2005 era de las aerolíneas nacionales más grandes de Colombia y compró Copa Holdings (Panamá: 85,6 % en abril y 99,9 % a fin de año); en 2016 Copa lanzó Wingo. En 2026 abrió 10 rutas, 7 sin escala en Bogotá (Bucaramanga a Medellín, Cartagena, Barranquilla y Aruba) y espera 4,2 millones de pasajeros (+16 %)",
@@ -21,22 +22,32 @@
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "Wingo Boeing 737-700 sitting at the gate at Cali Airport.jpg"
-        },
-        {
-          "fuente": "commons",
           "busqueda": "Wingo HP-1524CMP, Jan 2017.jpg"
         },
         {
           "fuente": "commons",
+          "busqueda": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala 13.jpg",
+          "al": "colombianos"
+        },
+        {
+          "fuente": "commons",
           "busqueda": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala 3.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala 20.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala.jpg",
+          "al": "aerolínea"
         }
       ],
       "destacar": [
         "Wingo",
         "otra aerolínea"
       ],
-      "titulo": "Wingo no es [[colombiana]]"
+      "titulo": "Su dueño [[no es de aquí]]"
     },
     {
       "bloque": "contexto",
@@ -117,22 +128,21 @@
     },
     {
       "bloque": "decision",
-      "narracion": "[pause] Pero legalmente no se llama Wingo: se llama AeroRepública.",
+      "narracion": "[pause] Mira la trompa del avión: ahí dice operado por AeroRepública.",
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "HK-3870X Boeing 727-41 Aero Republica BOG 190294 (50955705798).jpg"
+          "busqueda": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala 9.jpg",
+          "forma": "mitad"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala 10.jpg",
+          "forma": "completa"
         }
       ],
       "destacar": [
         "AeroRepública"
-      ],
-      "motion": [
-        {
-          "tipo": "titulo",
-          "texto": "Su nombre legal: [[AeroRepública]]",
-          "icono": "documentos"
-        }
       ]
     },
     {
@@ -160,25 +170,22 @@
     },
     {
       "bloque": "aprendizaje",
-      "narracion": "[serious] Es Copa, de Panamá: el de Copa Airlines. En 2016 creó Wingo.",
+      "narracion": "[serious] Es Copa, de Panamá. Y también está pintado: una aerolínea Copa Holdings.",
       "imagenes": [
         {
           "fuente": "commons",
           "busqueda": "Copa Airlines Boeing 737.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala 4.jpg",
+          "forma": "tarjeta"
         }
       ],
       "destacar": [
         "Copa",
         "Panamá"
-      ],
-      "motion": [
-        {
-          "tipo": "titulo",
-          "texto": "El dueño: [[Copa]]",
-          "icono": "edificio"
-        }
-      ],
-      "fecha": "2016"
+      ]
     },
     {
       "bloque": "cierre",
@@ -186,7 +193,7 @@
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "Wingo Boeing 737-700 sitting at the gate at Cali Airport.jpg"
+          "busqueda": "Wingo HP-1524CMP, Jan 2017.jpg"
         }
       ],
       "destacar": [
@@ -195,7 +202,7 @@
       ]
     }
   ],
-  "caption": "Wingo tiene sede en Bogotá, pero no es de dueños colombianos. Legalmente opera como AeroRepública, que en 2005 era una de las aerolíneas nacionales más grandes de Colombia: ese año Copa Holdings, de Panamá, compró un 85,6 % inicial y terminó el año con el 99,9 % (Copa Holdings, informe a inversionistas). En diciembre de 2016 Copa lanzó Wingo como su marca de bajo costo (Copa Holdings; Wikipedia).\n\nEn 2026 Wingo abrió diez rutas, siete de ellas sin escala en Bogotá, como Bucaramanga a Medellín, Cartagena, Barranquilla y Aruba, y espera cerrar el año con 4,2 millones de pasajeros, cerca de 16 % más que en 2025 (Portafolio, 17 dic. 2026; Forbes Colombia, 21 dic. 2026).\n\nFuentes: Portafolio (dic. 2026), Forbes Colombia (21 dic. 2026), Copa Holdings, Wikipedia.",
+  "caption": "Wingo tiene sede en Bogotá, pero no es de dueños colombianos. En la trompa de sus aviones dice \"Operado por Aero República\", que en 2005 era una de las aerolíneas nacionales más grandes de Colombia: ese año Copa Holdings, de Panamá, compró un 85,6 % inicial y terminó el año con el 99,9 % (Copa Holdings, informe a inversionistas). En diciembre de 2016 Copa lanzó Wingo como su marca de bajo costo (Copa Holdings; Wikipedia).\n\nEn 2026 Wingo abrió diez rutas, siete de ellas sin escala en Bogotá, como Bucaramanga a Medellín, Cartagena, Barranquilla y Aruba, y espera cerrar el año con 4,2 millones de pasajeros, cerca de 16 % más que en 2025 (Portafolio, 17 dic. 2026; Forbes Colombia, 21 dic. 2026).\n\nFuentes: Portafolio (dic. 2026), Forbes Colombia (21 dic. 2026), Copa Holdings, Wikipedia.",
   "hashtags": [
     "#Wingo",
     "#Aerolineas",

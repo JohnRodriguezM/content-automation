@@ -17,6 +17,10 @@ export const imagenSchema = z.object({
   filtro: z.enum(["ninguno", "bn", "sepia"]).default("ninguno"),
   // Estilo documental: si la foto es de una persona, su nombre y cargo en un rótulo (ej. "Michel Olmi" / "cofundador de D1")
   persona: z.object({ nombre: z.string().max(40), cargo: z.string().max(40) }).optional(),
+  // Gancho de los videos de marcas (30-dic): la palabra en la que entra la foto ("buses"; "Ara#2" = la segunda vez). Sin `al`, entra en su turno
+  al: z.string().max(30).optional(),
+  // Cómo sale la foto en los videos de marcas: si el recorte vertical corta el aviso, "tarjeta" la muestra entera. Sin `forma`, la escoge el render
+  forma: z.enum(["completa", "tarjeta", "mitad"]).optional(),
   // Se completan solos al resolver:
   url: z.string().url().optional(),
   archivo: z.string().optional(), // siempre una imagen (en los clips, su póster: lo usan la portada y el carrusel)

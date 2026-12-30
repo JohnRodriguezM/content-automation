@@ -12,7 +12,7 @@
     "n": 18,
     "marca": "Mimo's"
   },
-  "tema": "Día 18 de la serie 'hasta que una marca colombiana me dé una entrevista': Mimo's. Nació en octubre de 1971 en Medellín, de una familia paisa; su primer local fue en La 70 (Laureles); en 1979 importó una máquina de helado suave; hoy tiene 235 puntos de venta en 23 departamentos, vende más de 15 millones de helados al año, facturó unos $75.000 millones en 2024 y su planta de Medellín procesa cerca de 2 millones de litros al año",
+  "tema": "Día 18 de la serie 'hasta que una marca colombiana me dé una entrevista': Mimo's. Nació en octubre de 1971 en Medellín, de una familia paisa; su primer local fue en La 70 (Laureles); en 1979 importó una máquina de helado suave; hoy tiene 235 puntos de venta en 23 departamentos, vende más de 15 millones de helados al año, facturó unos $75.000 millones en 2024 y su planta de Medellín procesa cerca de 2 millones de litros al año. En mayo de 2026 Grupo Nutresa cerró la compra del 100 %",
   "pregunta_principal": "¿Conoces a alguien en Mimo's? Etiquétalo: quiero entrevistarlos.",
   "respuesta": [
     "Mimo's"
@@ -28,7 +28,8 @@
         },
         {
           "fuente": "pixabay",
-          "busqueda": "ice-cream, gelato, display-case, ice-cream-parlor, dessert #272437"
+          "busqueda": "ice-cream, gelato, display-case, ice-cream-parlor, dessert #272437",
+          "al": "heladería"
         }
       ],
       "destacar": [
@@ -156,7 +157,7 @@
     },
     {
       "bloque": "aprendizaje",
-      "narracion": "[excited] Es Mimo's. 55 años después, sigue siendo de Medellín.",
+      "narracion": "[excited] Es Mimo's. Y en 2026 pasó a manos de Grupo Nutresa.",
       "imagenes": [
         {
           "fuente": "pixabay",
@@ -165,7 +166,7 @@
       ],
       "destacar": [
         "Mimo's",
-        "Medellín"
+        "Nutresa"
       ],
       "motion": [
         {
@@ -173,7 +174,8 @@
           "texto": "Es [[Mimo's]]",
           "icono": "edificio"
         }
-      ]
+      ],
+      "fecha": "MAYO 2026"
     },
     {
       "bloque": "cierre",
@@ -189,7 +191,7 @@
       ]
     }
   ],
-  "caption": "Hoy, Mimo's.\n\nNació en octubre de 1971 en Medellín, de una familia paisa (Mimo's; Infobae, 9 ago. 2025). Su primer local estaba en La 70, en el sector de Laureles, y en 1979 importó una máquina de helado suave (El Colombiano, 9 dic. 2022; Mimo's).\n\nHoy tiene 235 puntos de venta en 23 departamentos, vende más de 15 millones de helados al año y facturó unos $75.000 millones en 2024; su planta de Medellín procesa cerca de 2 millones de litros al año (Forbes Colombia, 9 ago. 2025; Infobae, 9 ago. 2025).\n\nFuentes: Mimo's (mimos.com.co), El Colombiano (9 dic. 2022), Forbes Colombia (9 ago. 2025), Infobae (9 ago. 2025), Las2orillas.",
+  "caption": "Hoy, Mimo's.\n\nNació en octubre de 1971 en Medellín, de una familia paisa (Mimo's; Infobae, 9 ago. 2025). Su primer local estaba en La 70, en el sector de Laureles, y en 1979 importó una máquina de helado suave (El Colombiano, 9 dic. 2022; Mimo's).\n\nHoy tiene 235 puntos de venta en 23 departamentos, vende más de 15 millones de helados al año y facturó unos $75.000 millones en 2024; su planta de Medellín procesa cerca de 2 millones de litros al año (Forbes Colombia, 9 ago. 2025; Infobae, 9 ago. 2025).\n\nDesde mayo de 2026 es de Grupo Nutresa, que cerró la compra del 100 % por unos $50.000 millones (Portafolio; Forbes Colombia, 29 oct. 2026).\n\nFuentes: Portafolio, Forbes Colombia (29 oct. 2026), Mimo's (mimos.com.co), El Colombiano (9 dic. 2022), Forbes Colombia (9 ago. 2025), Infobae (9 ago. 2025), Las2orillas.",
   "hashtags": [
     "#Mimos",
     "#Helados",
@@ -217,6 +219,14 @@
     {
       "afirmacion": "Mimo's vende 15 millones de helados al año",
       "url": "https://www.las2orillas.co/en-un-garaje-en-medellin-2-hermanos-crearon-mimos-la-gigante-que-vende-15-millones-de-helados-al-ano/"
+    },
+    {
+      "afirmacion": "Grupo Nutresa cerró la compra de Mimo's el 15 de mayo de 2026 y asumió el control; operación por $50.000 millones",
+      "url": "https://www.portafolio.co/negocios/empresas/grupo-nutresa-adquirio-a-tio-rico-empresa-lider-del-mercado-de-helados-en-venezuela-498638"
+    },
+    {
+      "afirmacion": "El cierre de la compra de Mimo's por Grupo Nutresa se concretó en el primer semestre de 2026",
+      "url": "https://forbes.co/2026/10/29/empresas/nutresa-toma-el-control-de-tio-rico-y-suma-otra-adquisicion-a-su-estrategia-de-crecimiento/"
     }
   ],
   "copy": {

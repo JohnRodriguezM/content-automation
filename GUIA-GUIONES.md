@@ -80,6 +80,12 @@ John (21-dic): "quiero que nuestras animaciones, videos, respuestas a comentario
 8. **Nada de licores, cervezas, loterías, apuestas, tabaco ni vapeadores** en el calendario ni en noticias (22-dic): TikTok quitó o dejó sin publicar los tres que salieron en diciembre (Baloto, Gato Negro y el carrusel de Águila). El validador los rechaza.
 
 9. **Las fotos del gancho van en el orden en que se nombran (27-dic).** Después de la portada (~1,2 s) hay un corte cada ~0,75 s: usa las `imagenes` del gancho en orden (máximo 6) y después presta de otras escenas. Va la de la portada y 3 a 5 más, cada una donde se oye su nombre. Si el aviso o el logo queda por fuera del recorte vertical, `portada.foco` lo centra ("69% 40%").
+   **`al` amarra la foto a su palabra (30-dic):** `{"fuente": "commons", "busqueda": "…", "al": "buses"}` entra justo cuando se dice "buses" (una sola palabra, tal
+   cual; "Metro#2" = la segunda vez que se dice). Va en 1 a 3 fotos: el objeto del dato, la ciudad, la otra marca. La de lo que se nombra en el primer segundo no lo
+   necesita. Antes caían donde tocara: en Clic, "empezó con cuatro buses" salía sobre un avión. **`forma`** ("tarjeta", "mitad" o "completa", en cualquier escena)
+   dice cómo sale una foto: "tarjeta" la muestra casi entera cuando el recorte vertical le corta el aviso.
+   **La mejor foto es la que prueba el dato.** En Wingo (2-ene) la trompa del avión dice "Operado por Aero República" y otro sello, "una Aerolínea Copa Holdings": son la
+   pista y la respuesta. Antes de poner otra fachada, busca la placa, el empaque o el aviso donde está escrito.
 10. **Duelo solo si es duelo.** `portada.serie` con la palabra "Guerra" arma la portada partida con VS y los dos botones del cierre. Para lo demás, otra serie ("¿De quién es?", "¿Quién fue primero?"). Fuera de las rivalidades, los botones solo salen con una pregunta de dos opciones y sin promesa.
 11. **La 07:30, desde el 29-dic, es una aerolínea, una empresa de telefonía o el transporte que usa todo el mundo** (reglas 3 y 6 de `estrategia.md`). La fórmula que más ha pegado ahí: "[Marca] nació aquí o tiene sede aquí. Pero su dueño es de otro país. ¿Cuál?" (Avianca 62.477 vistas, JetSMART 36.207, Claro 26.649, Wingo 10.381). Ejemplos nuevos: `guiones/2026-12-29-avianca-59-dias.json` y `guiones/2026-12-30-movistar-quien-se-quedo.json`.
 

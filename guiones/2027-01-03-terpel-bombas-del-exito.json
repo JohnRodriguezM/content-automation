@@ -1,0 +1,258 @@
+{
+  "id": "2027-01-03-terpel-bombas-del-exito",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Terpel]]?",
+    "dato": "Va por las del Éxito",
+    "foto": "1.1",
+    "serie": "¿De quién es?",
+    "foco": "12% 40%"
+  },
+  "tema": "Terpel firmó el 4-dic-2026 la compra de los activos de las 21 estaciones de servicio de Almacenes Éxito (falta la autorización de la SIC); nació en Bucaramanga en 1968 con 20 estaciones por la escasez de gasolina en Santander; cerró 2025 con 2.004 estaciones en Colombia, casi una de cada tres; Copec (Chile) tomó el control de su matriz en 2010 y en 2012 llegó al 98,24 %",
+  "pregunta_principal": "¿Tú tanqueas en Terpel o en Primax?",
+  "respuesta": [
+    "Copec"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Terpel va por las 21 bombas del Éxito. Nació en Bucaramanga, pero su dueño es de otro país. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Gasolinera Terpel Aguachica Cs feb 2021.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Gasolinera Terpel Pailitas feb 2021.jpg",
+          "al": "bombas"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Bucaramanga v cu.JPG",
+          "al": "Bucaramanga"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Terpel area de Servicio.jpg",
+          "al": "dueño"
+        }
+      ],
+      "destacar": [
+        "Terpel",
+        "21 bombas",
+        "otro país"
+      ],
+      "titulo": "Va por [[21 bombas]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ya firmaron. Falta que la Superintendencia de Industria lo autorice.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "fuel, gas station, car wallpapers, refueling, gas #6999650"
+        }
+      ],
+      "destacar": [
+        "Falta"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Falta el [[permiso]]",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "DIC. 2026"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Terpel arrancó en 1968 con 20 bombas, porque en Santander escaseaba la gasolina.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Gasolinera Terpel Sder.jpg"
+        }
+      ],
+      "destacar": [
+        "1968",
+        "20 bombas",
+        "Santander"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "20",
+          "etiqueta": "estaciones para empezar",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "1968"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hoy pasa de 2.000: casi una de cada tres del país.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Gasolinera El Carmen del Viboral.jpg"
+        }
+      ],
+      "destacar": [
+        "2.000",
+        "una de cada tres"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2.004",
+          "etiqueta": "estaciones al cierre de 2025",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2010, un grupo extranjero compró el control de su matriz.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "fuel, gasoline, diesel, petrol, pump #1596622"
+        }
+      ],
+      "destacar": [
+        "2010",
+        "extranjero"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Llega un grupo [[extranjero]]",
+          "icono": "dinero"
+        }
+      ],
+      "fecha": "2010"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Dos años después ya tenía el 98 %.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Gasolinera 2 Terpel Pailitas feb 2021.jpg"
+        }
+      ],
+      "destacar": [
+        "98 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "98 %",
+          "etiqueta": "de la matriz de Terpel, en 2012",
+          "progreso": 0.98
+        }
+      ],
+      "fecha": "2012"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Copec, de Chile. Allá tiene 700 bombas con su nombre.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "COPEC Maipú.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Copec, Ñuñoa, Santiago 20230930.jpg",
+          "forma": "tarjeta"
+        }
+      ],
+      "destacar": [
+        "Copec",
+        "Chile",
+        "700 bombas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "700",
+          "etiqueta": "estaciones Copec en Chile",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú tanqueas en Terpel o en Primax?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Gasolinera Terpel Aguachica Cs feb 2021.jpg"
+        }
+      ],
+      "destacar": [
+        "Terpel",
+        "Primax"
+      ]
+    }
+  ],
+  "caption": "Terpel firmó el 4 de diciembre de 2026 la compra de los equipos y activos de las 21 estaciones de servicio de Almacenes Éxito. No compra los inmuebles, que toma en arriendo, y falta la autorización de la Superintendencia de Industria y Comercio (La República, 4 dic. 2026; El Colombiano; Diario Financiero, 7 dic. 2026).\n\nNació en Bucaramanga en 1968, con 20 estaciones afiliadas, para responder a la escasez de gasolina en Santander (ANDI; Wikipedia). Cerró 2025 con 2.004 estaciones en Colombia, cerca del 31 % del país contando las del Éxito (La República, 9 dic. 2026).\n\nEn 2010 la chilena Copec tomó el control de Proenergía Internacional, la matriz de Terpel, y en marzo de 2012 llegó al 98,24 % (Diario Financiero; Semana). Terpel cotiza en la Bolsa de Colombia, así que tiene otros accionistas. En Chile, Copec opera unas 700 estaciones con su propia marca (Forbes Chile, jun. 2026).\n\nFuentes: La República, El Colombiano, Diario Financiero, Semana, ANDI, Forbes Chile, Wikipedia.",
+  "hashtags": [
+    "#Terpel",
+    "#Gasolina",
+    "#Bucaramanga",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Terpel firmó la compra de los activos de 21 estaciones de servicio de Almacenes Éxito; no incluye los inmuebles y falta la autorización de la SIC (4 dic. 2026)",
+      "url": "https://www.larepublica.co/empresas/terpel-comprara-los-activos-de-21-estaciones-de-combustibles-que-tiene-almacenes-exito-4541415"
+    },
+    {
+      "afirmacion": "Terpel comprará los activos de 21 estaciones de servicio de Almacenes Éxito; el negocio requiere aval de la SIC",
+      "url": "https://www.elcolombiano.com/negocios/terpel-comprara-21-estaciones-de-servicio-de-almacenes-exito-IF44502280"
+    },
+    {
+      "afirmacion": "Terpel, filial de Empresas Copec (grupo Angelini), acordó comprar los activos de 21 estaciones de Almacenes Éxito (7 dic. 2026)",
+      "url": "https://www.df.cl/df-sud/terpel-del-grupo-angelini-acuerda-compra-de-activos-de-21-estaciones-de"
+    },
+    {
+      "afirmacion": "Terpel cerró 2025 con 2.004 estaciones; con las 21 del Éxito llegaría a unas 2.025 y a cerca del 31 % de las del país (9 dic. 2026)",
+      "url": "https://www.larepublica.co/empresas/terpel-y-uno-corp-los-gigantes-que-se-disputan-el-negocio-de-los-combustibles-4542688"
+    },
+    {
+      "afirmacion": "Terpel empezó en 1968 en Bucaramanga con 20 estaciones de servicio afiliadas para responder al desabastecimiento de Santander",
+      "url": "https://www.andi.com.co/Home/Noticia/3308-terpel-cinco-decadas-creciendo-entre-gig"
+    },
+    {
+      "afirmacion": "Terpel fue fundada en 1968 para aliviar la escasez de gasolina en Santander; empezó con 20 estaciones",
+      "url": "https://en.wikipedia.org/wiki/Terpel"
+    },
+    {
+      "afirmacion": "En diciembre de 2010 Copec llegó al 56,15 % de Proenergía Internacional, matriz de Terpel",
+      "url": "https://www.df.cl/empresas/copec-concreta-toma-de-control-de-terpel"
+    },
+    {
+      "afirmacion": "En marzo de 2012 Copec quedó con el 98,24 % de Proenergía Internacional, matriz de Terpel",
+      "url": "https://www.df.cl/empresas/energia/copec-adquiere-el-98-24-de-colombiana-proenergia-internacional-matriz"
+    },
+    {
+      "afirmacion": "Copec tiene unas 700 estaciones de servicio en Chile (jun. 2026)",
+      "url": "https://forbes.cl/negocios/2026-06-23/copec-y-sus-22-millones-de-tazas-de-cafe-la-apuesta-por-liderar-el-ecosistema-de-consumo-y-conveniencia/"
+    }
+  ],
+  "copy": {
+    "gancho": "Terpel firmó para quedarse con las 21 bombas del Éxito ⛽ Y el dueño de Terpel tampoco es de aquí.",
+    "cuerpo": "Nació en Bucaramanga en 1968 con 20 estaciones, porque en Santander escaseaba la gasolina. Hoy pasa de 2.000.",
+    "busqueda": "¿Quién es el dueño de Terpel?",
+    "pregunta": "¿Dónde tanqueas: Terpel, Primax, Texaco o la que esté más barata?",
+    "envio": "al que siempre anda en reserva"
+  },
+  "fijado": "¿Terpel, Primax, Texaco o la que esté más barata? 👇"
+}

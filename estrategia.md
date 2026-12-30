@@ -61,7 +61,10 @@ Actualizada: 2026-12-29 (22:17, Aprendizaje diario; vía libre de John: Límite 
    - 28-dic · Instagram, por estrenar: mensaje privado al que comenta la palabra de cada video (campo `dm`). Apagado hasta que John conecte Instagram en Zernio. TikTok no lo permite desde Colombia.
    - 28-dic · Antes de "fundó", "creó" o "armó", se busca con fuente quién la fundó (Clic la fundó Alfonso Ávila; Cubides la compró).
    - **29-dic · Producción (sesión de mejora): franja de seguir después de la respuesta (E13, abajo),** en vez de alargar el cierre de las rivalidades: la voz y el voto quedan igual. Se espera pasar de 0,8 a 1,1 seguidores por 1.000 sin bajar el % visto; primera lectura el 3-ene (con menos no alcanza la muestra).
-   - 29-dic · Revisión: Makro parte 2 sin foto con personas; Satena con fuente (economía mixta, del Estado).
+   - **30-dic · Producción (sesión de mejora): la foto del gancho entra con su palabra (`al`, GUIA-GUIONES, punto 9),** desde Clic (31-dic), en los dos grupos de E12. Se espera que suba el % del segundo 3; se dice el 4-ene. También se quitó un hueco negro de hasta 0,17 s antes de la respuesta.
+   - 30-dic · YouTube: el título de los de IA dice de qué IA habla (`youtube.titulo`). Con ChatGPT en el título 5 de 5 pasan de 1.000; cortos sin nombrarla, 0 de 4 llegan a 500. Se dice el 4-ene.
+   - 30-dic · T1: el 2-ene a las 12:00, Terpel (color) por Wingo, que ese día es el video de las 07:30; gasolineras, 2 de 2 en carrusel.
+   - 30-dic · Revisión del 2-ene: Mimo's es de Nutresa desde mayo de 2026; en la voz, cifras redondas; en pantalla, la exacta.
 
 **Experimentos de producción activos:**
 - **E11 · Precio en el gancho: DESCARTADO el 29-dic.** TikTok, 20 h, 6 contra 6 (07:30, 12:30 y 19:30 del 25 y 27 contra 26 y 28-dic): con precio 30,3 % visto, 7,8 % lo termina, 0,42 seguidores por 1.000, mediana 5.368, 1 hit; sin precio 38,0 %, 13,8 %, 0,68, 3.296, 1 hit. Instagram (4 y 4): 3.644 contra 4.448. Las vistas las sube un solo hit por grupo; el % visto y los seguidores van en contra.
@@ -116,7 +119,7 @@ Actualizada: 2026-12-29 (22:17, Aprendizaje diario; vía libre de John: Límite 
 
 ## Facebook
 
-**Papel:** mantenimiento. Sale solo con lo mismo de Instagram; sin metas, experimentos ni esfuerzo extra. **Métrica:** solo que publique. 38 seguidores (+8 el 29-dic, su mejor día; La IA que chantajeó 709 vistas). Publicó a tiempo del 20 al 29-dic (3-5 min). El archivo de las 21:30 y lo de las 22:30 siguen en 0-2 vistas: va a "Cambios".
+**Papel:** mantenimiento. Sale solo con lo mismo de Instagram; sin metas, experimentos ni esfuerzo extra. **Métrica:** solo que publique. 38 seguidores. **Solo reparte los 6 primeros del día, sea la hora que sea** (26 días: mediana ~215; del séptimo en adelante, 63 de 64 con menos de 25 vistas): va a "Cambios".
 
 ## Ideas por probar (en orden)
 
@@ -132,8 +135,8 @@ Actualizada: 2026-12-29 (22:17, Aprendizaje diario; vía libre de John: Límite 
 - (John, E9) **Cuando una marca o persona de la serie comente o acepte el collab, contestar en persona**. **Mandar cada día el mensaje privado a la marca o persona del Día** (el Radar deja el borrador en su mensaje).
 - Etiqueta de IA encendida (John, 22-dic) en las 3 redes; no se apaga.
 - (Código) **Partes 2 atrasadas se omiten** (19-dic): que salgan en la siguiente franja libre.
-- (Código) **Facebook: el archivo de las 21:30 y la parte 2 o noticia de las 22:30 marcan 0-2 vistas** (21 al 29-dic; Millonarios 1, Copetran 5) aunque `estado-john.json` dice publicado: propuesta para el 2-ene, bajar Facebook a los 5 reels de calendario.
-- (Código) **YouTube: Shorts de marcas con 39-243 vistas** (D1 Premium contra Ara 127; en TikTok 50.529) mientras los de IA hacen 367-1.198: revisar si salen bloqueados o sin indexar (música, título).
+- (John, 2-ene) **Facebook a 6 reels al día:** del séptimo en adelante no los reparte (arriba, "Facebook").
+- (Código) **YouTube: Shorts de marcas con 39-243 vistas** (en 26 días, mediana 87, n=158): revisar si salen bloqueados o sin indexar (música, título).
 - (Código) **Instagram: otro comentario falla en cada corrida** (12 errores el 29-dic: es respuesta a una respuesta): sumarlo a `publicar/comentarios-no-se-puede.json` o saltar las respuestas de segundo nivel. "Ramo" en el de Vanti sigue saliendo como MARCA (8 el 29-dic), ya con `"segura": false`.
 - (Código) Un post manual del 28-dic, 10:22 (TikTok 221, Instagram 558), sale en las métricas sin guion.
 - (John, en enero; no antes) Aliado: 2-3 reels Collab por semana (doc "Colaboraciones para crecer · John").
