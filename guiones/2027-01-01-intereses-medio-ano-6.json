@@ -1,0 +1,210 @@
+{
+  "id": "2027-01-01-intereses-medio-ano-6",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Medio año: intereses del [[6 %]]",
+    "dato": "No siempre es 12 %",
+    "foto": "1.1",
+    "serie": "Cesantías 2027 · 6/7"
+  },
+  "tema": "Intereses a las cesantías proporcionales al tiempo trabajado (Decreto 116 de 1976): fórmula cesantías × días × 0,12 ÷ 360; con base de $2.000.000 y 180 días, cesantías de $1.000.000 e intereses de $60.000, un 6 % de esas cesantías",
+  "pregunta_principal": "¿Cuánto son los intereses de las cesantías si el empleado no trabajó todo el año?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Si tu empleado entró en julio, sus intereses no son 12 %.",
+      "imagenes": [
+        {
+          "busqueda": "calendar pages",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no son 12 %"
+      ],
+      "titulo": "No siempre [[12 %]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El 12 % es anual. Si trabajó menos, se paga en proporción.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "en proporción"
+      ],
+      "segun": "según el Decreto 116"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La fórmula: cesantías por días trabajados, por 0,12, dividido entre 360.",
+      "imagenes": [
+        {
+          "busqueda": "stack of papers",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "0,12"
+      ],
+      "segun": "según El Colombiano",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Cesantías × días"
+            },
+            {
+              "icono": "reloj",
+              "texto": "× 0,12 ÷ 360"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Con una base de 2 millones y 180 días, las cesantías son un millón.",
+      "imagenes": [
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un millón"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1.000.000",
+          "etiqueta": "cesantías por 180 días",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y los intereses dan 60.000 pesos. Es un 6 % de esas cesantías, no un 12.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "60.000 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "12 %",
+            "texto": "año completo",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "6 %",
+            "texto": "medio año",
+            "icono": "reloj"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Usa los días reales de cada persona. Un error se repite en toda la nómina.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "días reales"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Si la cuenta no te cuadra, revísala con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "folder documents office",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "contador"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú calculas a mano o con software de nómina?",
+      "imagenes": [
+        {
+          "busqueda": "Skyline downtown Bogota",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Los intereses de las cesantías son del 12 % anual, pero el Decreto 116 de 1976 los ordena en proporción al tiempo cuando el trabajador no completó el año. El Colombiano publica la fórmula: intereses = cesantías × días trabajados × 0,12 ÷ 360, con cesantías = base × días ÷ 360.\n\nEjemplo con la fórmula: base de $2.000.000 (mínimo más auxilio de 2026) y 180 días trabajados. Las cesantías son $1.000.000 y los intereses, $60.000: un 6 % de esas cesantías. Con un año completo serían $2.000.000 y $240.000. Revisa tu caso con tu contador.\n\nFuentes: Función Pública, Decreto 116 de 1976; El Colombiano (29 dic. 2026); Infobae (15 dic. 2026); La República (2026).",
+  "hashtags": [
+    "#Cesantias",
+    "#InteresesDeCesantias",
+    "#Nomina",
+    "#Pymes",
+    "#Contabilidad"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Decreto 116 de 1976: intereses del 12 % anual sobre el saldo de cesantías al 31 de diciembre, pagaderos en el mes de enero; proporcionales al tiempo; si no se pagan en plazo, suma adicional igual a los intereses (art. 5)",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3285"
+    },
+    {
+      "afirmacion": "Intereses 2027: a más tardar el 31 de enero, al trabajador (no al fondo); 12 % anual, proporcional a días; fórmulas cesantías = base × días ÷ 360 e intereses = cesantías × días × 0,12 ÷ 360; ejemplo base $2.000.000 y 360 días: intereses $240.000; consignación a más tardar 14 de febrero de 2027; sanción de un día de salario por día de retraso",
+      "url": "https://www.elcolombiano.com/negocios/intereses-cesantias-2027-fecha-limite-pago-como-calcular-OG45341816"
+    },
+    {
+      "afirmacion": "Salario mínimo 2026: $1.750.905 (2027: $1.927.746)",
+      "url": "https://www.infobae.com/colombia/2026/12/15/hubo-acuerdo-para-el-salario-minimo-de-2027-el-monto-definitivo-sera-de-mas-de-2000000/"
+    },
+    {
+      "afirmacion": "Auxilio de transporte 2026: $249.095; lo reciben quienes ganan hasta dos salarios mínimos",
+      "url": "https://www.larepublica.co/economia/aumentos-al-auxilio-de-transporte-superan-al-salario-minimo-en-los-ultimos-10-anos-4543890"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "2027-01-01-cesantias-un-dia-por-dia",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Cesantías tarde: [[un día]] por día",
+    "dato": "Ley 50 de 1990, art. 99",
+    "foto": "1.1",
+    "serie": "Cesantías 2027 · 4/7"
+  },
+  "tema": "Sanción moratoria por consignar tarde las cesantías: un día de salario por cada día de retardo (art. 99 num. 3 Ley 50 de 1990); con el mínimo de 2027, un día de salario son $64.258 y diez días, $642.580; la jurisprudencia evalúa la buena fe",
+  "pregunta_principal": "¿Cuánto cuesta consignar tarde las cesantías?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Cesantías tarde: cada día te cuesta un día de salario.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un día de salario"
+      ],
+      "titulo": "[[Un día]] por día",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El plazo para consignarlas al fondo es antes del 15 de febrero.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "15 de febrero"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Si no cumples, la Ley 50 de 1990 ordena pagar un día de salario por cada día de retardo.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cada día"
+      ],
+      "segun": "según la Ley 50 de 1990"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Con alguien que gana el mínimo de 2027, cada día son 64.258 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "64.258 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$64.258",
+          "etiqueta": "un día de salario mínimo 2027",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Diez días tarde, ya van 642.580 pesos. Por un solo trabajador.",
+      "imagenes": [
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "642.580 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1 día",
+            "texto": "$64.258",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "10 días",
+            "texto": "$642.580",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Un juez revisa la buena fe antes de imponerla.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "buena fe"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Agenda la consignación desde ya. Es plata que igual tienes que pagar.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Agenda"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Agenda]] la consignación",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio consigna con tiempo o a última hora?",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Las cesantías de 2026 se consignan al fondo antes del 15 de febrero. Si el empleador no cumple, el artículo 99 de la Ley 50 de 1990 lo obliga a pagar un día de salario por cada día de retardo. El Colombiano y Buk recuerdan la misma sanción para la consignación de 2027.\n\nCon el mínimo de 2027, un día de salario son $64.258, según Valora Analitik: diez días de retraso con un solo trabajador suman $642.580. Buk aclara que la jurisprudencia revisa la buena o mala fe del empleador antes de imponerla. Revisa tu caso con tu contador.\n\nFuentes: Ley 50 de 1990, art. 99 (Cancillería, normograma); El Colombiano (29 dic. 2026); Buk (15 dic. 2026); Valora Analitik (dic. 2026).",
+  "hashtags": [
+    "#Cesantias",
+    "#SancionMoratoria",
+    "#Nomina",
+    "#Pymes",
+    "#DerechoLaboral"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 50 de 1990, art. 99: liquidación al 31 de diciembre; consignación antes del 15 de febrero en el fondo que elija el trabajador; un día de salario por cada día de retardo. Art. 18 (art. 132 CST): el salario integral compensa de antemano las cesantías y sus intereses, se pacta por escrito y quien se acoge recibe la liquidación de cesantías causadas hasta esa fecha",
+      "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0050_1990.htm"
+    },
+    {
+      "afirmacion": "Intereses 2027: a más tardar el 31 de enero, al trabajador (no al fondo); 12 % anual, proporcional a días; fórmulas cesantías = base × días ÷ 360 e intereses = cesantías × días × 0,12 ÷ 360; ejemplo base $2.000.000 y 360 días: intereses $240.000; consignación a más tardar 14 de febrero de 2027; sanción de un día de salario por día de retraso",
+      "url": "https://www.elcolombiano.com/negocios/intereses-cesantias-2027-fecha-limite-pago-como-calcular-OG45341816"
+    },
+    {
+      "afirmacion": "Intereses a más tardar el 31 de enero de 2027; sanción por no pagarlos: 100 % adicional; consignación hasta el 14 de febrero de 2027 (cae domingo); sanción moratoria de un día de salario por día de retraso y la jurisprudencia evalúa la buena fe; auxilio de transporte en la base si gana hasta 2 SMMLV; salario integral no recibe cesantías",
+      "url": "https://www.buk.co/blog/pago-cesantias"
+    },
+    {
+      "afirmacion": "Un día de salario mínimo de 2027: $64.258",
+      "url": "https://www.valoraanalitik.com/estas-multas-en-colombia-van-a-ser-mas-caras-en-2027-con-el-nuevo-salario-minimo/"
+    }
+  ]
+}

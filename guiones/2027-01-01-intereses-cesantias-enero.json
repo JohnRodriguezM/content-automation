@@ -1,0 +1,207 @@
+{
+  "id": "2027-01-01-intereses-cesantias-enero",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Intereses de cesantías: [[12 %]]",
+    "dato": "Se pagan en enero",
+    "foto": "1.1",
+    "serie": "Cesantías 2027 · 1/7"
+  },
+  "tema": "Intereses a las cesantías de 2026: 12 % anual sobre el saldo al 31 de diciembre (Decreto 116 de 1976), se pagan directamente al trabajador en el mes de enero de 2027, no al fondo; el 31 de enero de 2027 cae domingo",
+  "pregunta_principal": "¿Cuándo y a quién se pagan los intereses de las cesantías?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En enero le debes a cada empleado un 12 %.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12 %"
+      ],
+      "titulo": "Intereses: [[12 %]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Son los intereses de las cesantías que acumuló en 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cesantías"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El Decreto 116 de 1976 los fija en 12 % al año, sobre el saldo al 31 de diciembre.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "12 %"
+      ],
+      "segun": "según el Decreto 116",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "12 %",
+          "etiqueta": "anual sobre el saldo al 31 de diciembre",
+          "icono": "dinero",
+          "progreso": 0.12
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y aquí está el detalle: se pagan al trabajador, no al fondo.",
+      "imagenes": [
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "al trabajador"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Al trabajador, en nómina"
+            },
+            {
+              "icono": "documentos",
+              "texto": "No se consignan al fondo"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Tienen que salir en el mes de enero. Y el 31 cae domingo.",
+      "imagenes": [
+        {
+          "busqueda": "calendar pages",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "domingo"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "31 ENE.",
+          "etiqueta": "cae domingo en 2027",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Lo seguro es pagarlos a más tardar el viernes 29.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "viernes 29"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Ponlos en una línea aparte del desprendible. Así queda la prueba del pago.",
+      "imagenes": [
+        {
+          "busqueda": "stack of papers",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "línea aparte"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Págalos en [[línea aparte]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú los pagas en la primera quincena o en la segunda?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Este mes de enero se pagan los intereses de las cesantías que cada trabajador acumuló en 2026. El Decreto 116 de 1976 los fija en el 12 % anual sobre el saldo de cesantías al 31 de diciembre y ordena pagarlos en el mes de enero del año siguiente. Según El Colombiano, se pagan directamente al trabajador, normalmente en la nómina, y no se reemplazan consignando en el fondo.\n\nEn 2027 el 31 de enero cae domingo, así que conviene no dejar la transferencia para el último día. Si el trabajador no completó el año, los intereses son proporcionales a los días trabajados. Revisa tu caso con tu contador.\n\nFuentes: Función Pública, Decreto 116 de 1976; El Colombiano (29 dic. 2026); Buk (15 dic. 2026).",
+  "hashtags": [
+    "#Cesantias",
+    "#InteresesDeCesantias",
+    "#Nomina",
+    "#Pymes",
+    "#Empleadores"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Decreto 116 de 1976: intereses del 12 % anual sobre el saldo de cesantías al 31 de diciembre, pagaderos en el mes de enero; proporcionales al tiempo; si no se pagan en plazo, suma adicional igual a los intereses (art. 5)",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3285"
+    },
+    {
+      "afirmacion": "Intereses 2027: a más tardar el 31 de enero, al trabajador (no al fondo); 12 % anual, proporcional a días; fórmulas cesantías = base × días ÷ 360 e intereses = cesantías × días × 0,12 ÷ 360; ejemplo base $2.000.000 y 360 días: intereses $240.000; consignación a más tardar 14 de febrero de 2027; sanción de un día de salario por día de retraso",
+      "url": "https://www.elcolombiano.com/negocios/intereses-cesantias-2027-fecha-limite-pago-como-calcular-OG45341816"
+    },
+    {
+      "afirmacion": "Intereses a más tardar el 31 de enero de 2027; sanción por no pagarlos: 100 % adicional; consignación hasta el 14 de febrero de 2027 (cae domingo); sanción moratoria de un día de salario por día de retraso y la jurisprudencia evalúa la buena fe; auxilio de transporte en la base si gana hasta 2 SMMLV; salario integral no recibe cesantías",
+      "url": "https://www.buk.co/blog/pago-cesantias"
+    }
+  ]
+}

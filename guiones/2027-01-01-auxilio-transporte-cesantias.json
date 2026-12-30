@@ -1,0 +1,205 @@
+{
+  "id": "2027-01-01-auxilio-transporte-cesantias",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "El auxilio [[sí cuenta]]",
+    "dato": "En cesantías e intereses",
+    "foto": "1.1",
+    "serie": "Cesantías 2027 · 5/7"
+  },
+  "tema": "El auxilio de transporte no es salario, pero se incorpora a la base para liquidar cesantías e intereses de quien gana hasta dos mínimos: en 2026, $1.750.905 de mínimo más $249.095 de auxilio dan una base de $2.000.000",
+  "pregunta_principal": "¿El auxilio de transporte entra en las cesantías?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El auxilio de transporte no es salario. Pero sí suma en cesantías.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sí suma"
+      ],
+      "titulo": "El auxilio [[sí suma]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Aplica a quien gana hasta dos salarios mínimos y tiene derecho al auxilio.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos salarios mínimos"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La ley lo incorpora para liquidar las prestaciones sociales. Así lo explica Porvenir.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "prestaciones"
+      ],
+      "segun": "según Porvenir"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 2026 el mínimo fue 1.750.905 pesos y el auxilio, 249.095.",
+      "imagenes": [
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "249.095"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "Mínimo 2026: $1.750.905"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Auxilio 2026: $249.095"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Sumados, la base da 2 millones exactos.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$2.000.000",
+          "etiqueta": "base de cesantías, mínimo 2026",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si lo dejas por fuera, liquidas casi 250.000 pesos menos de cesantías por un año. Y menos intereses.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "250.000 pesos"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Revisa la base antes de consignar. Y si tienes dudas, míralo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "stack of papers",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "base"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Revisa [[la base]] antes de consignar",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu liquidación de cesantías incluye el auxilio?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El auxilio de transporte no es salario, pero cuenta para liquidar prestaciones. Porvenir explica que, cuando el trabajador tiene derecho a él, se incorpora a la liquidación de sus prestaciones sociales, y Buk precisa que se suma a la base de quien gana hasta dos salarios mínimos.\n\nEn 2026 el mínimo fue $1.750.905, según Infobae, y el auxilio de transporte $249.095, según La República. Sumados dan una base de $2.000.000: con un año completo, esas son las cesantías del trabajador. Dejar el auxilio por fuera reduce las cesantías en $249.095 por un año y también los intereses. Revisa tu caso con tu contador.\n\nFuentes: Porvenir; Buk (15 dic. 2026); Infobae (15 dic. 2026); La República (2026).",
+  "hashtags": [
+    "#Cesantias",
+    "#AuxilioDeTransporte",
+    "#Nomina",
+    "#Pymes",
+    "#Empleadores"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cuando el trabajador tiene derecho al auxilio de transporte, se incorpora para liquidar sus prestaciones sociales aunque no sea salario",
+      "url": "https://www.porvenir.com.co/web/porvenir/cesantias/liquidacion-cesantias-auxilio-transporte"
+    },
+    {
+      "afirmacion": "Intereses a más tardar el 31 de enero de 2027; sanción por no pagarlos: 100 % adicional; consignación hasta el 14 de febrero de 2027 (cae domingo); sanción moratoria de un día de salario por día de retraso y la jurisprudencia evalúa la buena fe; auxilio de transporte en la base si gana hasta 2 SMMLV; salario integral no recibe cesantías",
+      "url": "https://www.buk.co/blog/pago-cesantias"
+    },
+    {
+      "afirmacion": "Salario mínimo 2026: $1.750.905 (2027: $1.927.746)",
+      "url": "https://www.infobae.com/colombia/2026/12/15/hubo-acuerdo-para-el-salario-minimo-de-2027-el-monto-definitivo-sera-de-mas-de-2000000/"
+    },
+    {
+      "afirmacion": "Auxilio de transporte 2026: $249.095; lo reciben quienes ganan hasta dos salarios mínimos",
+      "url": "https://www.larepublica.co/economia/aumentos-al-auxilio-de-transporte-superan-al-salario-minimo-en-los-ultimos-10-anos-4543890"
+    },
+    {
+      "afirmacion": "Intereses 2027: a más tardar el 31 de enero, al trabajador (no al fondo); 12 % anual, proporcional a días; fórmulas cesantías = base × días ÷ 360 e intereses = cesantías × días × 0,12 ÷ 360; ejemplo base $2.000.000 y 360 días: intereses $240.000; consignación a más tardar 14 de febrero de 2027; sanción de un día de salario por día de retraso",
+      "url": "https://www.elcolombiano.com/negocios/intereses-cesantias-2027-fecha-limite-pago-como-calcular-OG45341816"
+    }
+  ]
+}

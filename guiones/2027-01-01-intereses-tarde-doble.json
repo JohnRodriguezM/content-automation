@@ -1,0 +1,214 @@
+{
+  "id": "2027-01-01-intereses-tarde-doble",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Intereses tarde: [[el doble]]",
+    "dato": "Decreto 116 de 1976",
+    "foto": "1.1",
+    "serie": "Cesantías 2027 · 2/7"
+  },
+  "tema": "Si el empleador no paga en enero los intereses a las cesantías, debe pagar al trabajador una suma adicional igual (art. 5 Decreto 116 de 1976): con base de $2.000.000 en 2026 (mínimo más auxilio), $240.000 a tiempo y $480.000 tarde",
+  "pregunta_principal": "¿Qué pasa si pagas tarde los intereses de las cesantías?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Si pagas tarde este 12 %, lo pagas dos veces.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "dos veces"
+      ],
+      "titulo": "Pagas [[el doble]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hablo de los intereses de las cesantías de 2026. Vencen este mes de enero.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "enero"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El Decreto 116 de 1976 dice que, si no se pagan a tiempo, el empleador paga otra suma igual.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "otra suma igual"
+      ],
+      "segun": "según el Decreto 116",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "12 %",
+            "texto": "intereses pagados a tiempo",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "24 %",
+            "texto": "con la suma adicional",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Toma a alguien que ganó el mínimo y auxilio todo 2026. Sus intereses son 240.000 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "240.000 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$240.000",
+          "etiqueta": "intereses a tiempo, mínimo 2026",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Tarde, la cuenta llega a 480.000 por trabajador.",
+      "imagenes": [
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "480.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$480.000",
+          "etiqueta": "si se pagan tarde",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Esa sanción no es automática: se reclama, y un juez la estudia.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "juez"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Es plata que igual debes. Pagarla en enero evita el riesgo.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "enero"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Paga en [[enero]]",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Los intereses de tu equipo ya están listos?",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Los intereses de las cesantías de 2026 se pagan en enero. Si no se pagan a tiempo, el artículo 5 del Decreto 116 de 1976 obliga al empleador a pagarle al trabajador una suma adicional igual a esos intereses. La República lo resume como el mismo valor doblado, y aclara que esa sanción no es automática: se discute ante un juez.\n\nEjemplo: un trabajador con el mínimo de 2026 ($1.750.905) más el auxilio de transporte ($249.095) todo el año tiene una base de $2.000.000. Según la fórmula que publica El Colombiano, sus intereses son $240.000; con la suma adicional, serían $480.000. Revisa tu caso con tu contador.\n\nFuentes: Función Pública, Decreto 116 de 1976; La República (23 ene. 2024); El Colombiano (29 dic. 2026); Infobae (15 dic. 2026); La República (2026).",
+  "hashtags": [
+    "#Cesantias",
+    "#InteresesDeCesantias",
+    "#Nomina",
+    "#Pymes",
+    "#DerechoLaboral"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Decreto 116 de 1976: intereses del 12 % anual sobre el saldo de cesantías al 31 de diciembre, pagaderos en el mes de enero; proporcionales al tiempo; si no se pagan en plazo, suma adicional igual a los intereses (art. 5)",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3285"
+    },
+    {
+      "afirmacion": "Intereses de cesantías: 12 % anual, se pagan directamente al trabajador; la sanción por no pagarlos es el mismo valor doblado y no es automática (la decide un juez)",
+      "url": "https://www.larepublica.co/finanzas/intereses-de-cesantias-que-le-corresponden-3786163"
+    },
+    {
+      "afirmacion": "Intereses 2027: a más tardar el 31 de enero, al trabajador (no al fondo); 12 % anual, proporcional a días; fórmulas cesantías = base × días ÷ 360 e intereses = cesantías × días × 0,12 ÷ 360; ejemplo base $2.000.000 y 360 días: intereses $240.000; consignación a más tardar 14 de febrero de 2027; sanción de un día de salario por día de retraso",
+      "url": "https://www.elcolombiano.com/negocios/intereses-cesantias-2027-fecha-limite-pago-como-calcular-OG45341816"
+    },
+    {
+      "afirmacion": "Salario mínimo 2026: $1.750.905 (2027: $1.927.746)",
+      "url": "https://www.infobae.com/colombia/2026/12/15/hubo-acuerdo-para-el-salario-minimo-de-2027-el-monto-definitivo-sera-de-mas-de-2000000/"
+    },
+    {
+      "afirmacion": "Auxilio de transporte 2026: $249.095; lo reciben quienes ganan hasta dos salarios mínimos",
+      "url": "https://www.larepublica.co/economia/aumentos-al-auxilio-de-transporte-superan-al-salario-minimo-en-los-ultimos-10-anos-4543890"
+    }
+  ]
+}

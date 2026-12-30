@@ -1,0 +1,182 @@
+{
+  "id": "2027-01-01-salario-integral-sin-cesantias",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Salario integral: [[sin cesantías]]",
+    "dato": "Piso 2027: $25.060.698",
+    "foto": "1.1",
+    "serie": "Cesantías 2027 · 7/7"
+  },
+  "tema": "El salario integral (art. 132 CST, modificado por el art. 18 Ley 50 de 1990) compensa de antemano las cesantías y sus intereses, se pacta por escrito y en 2027 tiene un piso de 13 mínimos ($25.060.698); quien pasa a integral recibe la liquidación de las cesantías causadas hasta esa fecha",
+  "pregunta_principal": "¿Por qué algunos empleados no reciben cesantías?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Hay empleados que no reciben cesantías en febrero. Y es legal.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "es legal"
+      ],
+      "titulo": "[[Sin cesantías]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Son los que ganan salario integral. En 2027 el piso es de 13 mínimos: 25.060.698 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "25.060.698 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "13",
+          "etiqueta": "salarios mínimos: piso del integral 2027",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Ese salario ya paga por adelantado las cesantías y sus intereses. Lo dice el artículo 132 del Código del Trabajo.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por adelantado"
+      ],
+      "segun": "según el Código del Trabajo"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero hay condiciones. Tiene que pactarse por escrito.",
+      "imagenes": [
+        {
+          "busqueda": "signing contract pen",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por escrito"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Pacto por escrito"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Liquidar cesantías antes"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y si alguien pasa a integral, primero le liquidas las cesantías que lleva hasta ese día.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "liquidas"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de proponer el cambio, haz la cuenta completa con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "stack of papers",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cuenta completa"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Haz [[la cuenta]] antes del cambio",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿En tu empresa alguien gana salario integral?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "No todos los empleados reciben cesantías en febrero. Quien gana salario integral ya las tiene incluidas: el artículo 132 del Código Sustantivo del Trabajo, modificado por el artículo 18 de la Ley 50 de 1990, dice que ese salario compensa de antemano las prestaciones, entre ellas las cesantías y sus intereses. Buk lo confirma: quien lo devenga no recibe cesantías por separado.\n\nEn 2027 el piso es de 13 salarios mínimos, $25.060.698, según Noticias RCN. Tiene que pactarse por escrito, y quien se pasa a salario integral recibe la liquidación definitiva de las cesantías causadas hasta esa fecha. Revisa tu caso con tu contador.\n\nFuentes: Ley 50 de 1990, art. 18 (Cancillería, normograma); Buk (15 dic. 2026); Noticias RCN (dic. 2026).",
+  "hashtags": [
+    "#SalarioIntegral",
+    "#Cesantias",
+    "#Nomina",
+    "#Pymes",
+    "#DerechoLaboral"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ley 50 de 1990, art. 99: liquidación al 31 de diciembre; consignación antes del 15 de febrero en el fondo que elija el trabajador; un día de salario por cada día de retardo. Art. 18 (art. 132 CST): el salario integral compensa de antemano las cesantías y sus intereses, se pacta por escrito y quien se acoge recibe la liquidación de cesantías causadas hasta esa fecha",
+      "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0050_1990.htm"
+    },
+    {
+      "afirmacion": "Intereses a más tardar el 31 de enero de 2027; sanción por no pagarlos: 100 % adicional; consignación hasta el 14 de febrero de 2027 (cae domingo); sanción moratoria de un día de salario por día de retraso y la jurisprudencia evalúa la buena fe; auxilio de transporte en la base si gana hasta 2 SMMLV; salario integral no recibe cesantías",
+      "url": "https://www.buk.co/blog/pago-cesantias"
+    },
+    {
+      "afirmacion": "Salario integral: piso de 13 salarios mínimos (10 de base y 3 de factor prestacional); con el mínimo de 2027 de $1.927.746 son $25.060.698",
+      "url": "https://www.noticiasrcn.com/economia/salario-integral-2027-asi-cambia-con-el-nuevo-salario-minimo-1090117"
+    }
+  ]
+}
