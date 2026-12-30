@@ -69,7 +69,7 @@ const Portada: React.FC<{ g: Guion }> = ({ g }) => {
   const tam = largo <= 16 ? 150 : largo <= 26 ? 128 : largo <= 40 ? 104 : 88;
   return (
     <AbsoluteFill style={{ background: FONDO }}>
-      {fotoDe(img) && <Img src={src(fotoDe(img)!)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "saturate(0.9) contrast(1.08)" }} />}
+      {fotoDe(img) && <Img src={src(fotoDe(img)!)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: p.foco ?? img?.foco ?? "50% 50%", filter: "saturate(0.9) contrast(1.08)" }} />}
       <AbsoluteFill style={{ background: "linear-gradient(to bottom, rgba(5,8,14,0.7) 0%, rgba(5,8,14,0) 26%, rgba(5,8,14,0) 38%, rgba(5,8,14,0.9) 72%, rgba(5,8,14,0.97) 100%)" }} />
       <div style={{ position: "absolute", top: 56, left: 56, right: 56, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <Marca narrador={g.narrador} />

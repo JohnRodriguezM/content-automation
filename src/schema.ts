@@ -21,6 +21,8 @@ export const imagenSchema = z.object({
   al: z.string().max(30).optional(),
   // Cómo sale la foto en los videos de marcas: si el recorte vertical corta el aviso, "tarjeta" la muestra entera. Sin `forma`, la escoge el render
   forma: z.enum(["completa", "tarjeta", "mitad"]).optional(),
+  // Qué parte se ve cuando se recorta ("14% 45%" = a la izquierda, casi en la mitad), en el video y en el carrusel
+  foco: z.string().regex(/^\d{1,3}% \d{1,3}%$/).optional(),
   // Se completan solos al resolver:
   url: z.string().url().optional(),
   archivo: z.string().optional(), // siempre una imagen (en los clips, su póster: lo usan la portada y el carrusel)
@@ -272,6 +274,7 @@ export const guionSchema = z.object({
   portada: z.object({
     texto: z.string().max(60).optional(),
     dato: z.string().max(30).optional(),
+    foco: z.string().regex(/^\d{1,3}% \d{1,3}%$/).optional(), // qué parte de la foto queda en la portada (el aviso de la marca). La guía lo ofrecía desde el 27-dic y hasta el 30 no hacía nada
     // Etiqueta de serie arriba a la derecha (ej. "¿De quién es?"); se repite en todos los videos de la serie
     serie: z.string().max(22).optional(),
     foto: z.string().regex(/^\d+\.\d+$/).optional(),

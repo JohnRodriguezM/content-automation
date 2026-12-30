@@ -27,8 +27,10 @@ const plano = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").
 const voz = (t: string) => t.replace(/\[[a-z ]+\]\s*/gi, "").trim();
 
 /** Frase con las palabras de `destacar` en caja de color. */
-const Frase: React.FC<{ texto: string; destacar: string[]; c: Color; tam: number }> = ({ texto, destacar, c, tam }) => {
-  const frases = destacar.filter((d) => d && texto.toLowerCase().includes(d.toLowerCase())).sort((a, b) => b.length - a.length);
+const Frase: React.FC<{ texto: string; destacar: string[]; c: Color; tam: number }> = ({ texto: crudo, destacar, c, tam }) => {
+  const junto = (t: string) => t.replace(/(\d) %/g, "$1\u00a0%"); // "98 %" nunca se parte en dos renglones
+  const texto = junto(crudo);
+  const frases = destacar.map(junto).filter((d) => d && texto.toLowerCase().includes(d.toLowerCase())).sort((a, b) => b.length - a.length);
   const partes = frases.length ? texto.split(new RegExp(`(${frases.map((f) => f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "gi")) : [texto];
   return (
     <div style={{ fontFamily: "Inter, sans-serif", fontWeight: 800, fontSize: tam, lineHeight: 1.28, color: c.tinta, letterSpacing: -0.5 }}>
@@ -41,7 +43,7 @@ const Frase: React.FC<{ texto: string; destacar: string[]; c: Color; tam: number
 
 const Foto: React.FC<{ img?: Imagen; w: number; h: number; rot: number }> = ({ img, w, h, rot }) => (fotoDe(img) ? (
   <div style={{ width: w, height: h, border: "14px solid #fff", boxShadow: "16px 20px 0 rgba(10,10,14,0.55)", transform: `rotate(${rot}deg)`, overflow: "hidden", background: "#222" }}>
-    <Img src={src(fotoDe(img)!)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <Img src={src(fotoDe(img)!)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: img?.foco ?? "50% 50%" }} />
   </div>
 ) : null);
 

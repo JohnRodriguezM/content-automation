@@ -135,7 +135,7 @@ export const Fondo: React.FC<{ c: Color; seed: string; palabra?: string; rayos?:
 };
 
 /** Foto o clip que llena una caja w×h: las horizontales se recorren de lado a lado, las demás con zoom. */
-const Relleno: React.FC<{ img?: Imagen; w: number; h: number; dur: number; seed: string; fuerza?: number }> = ({ img, w, h, dur, seed, fuerza = 1 }) => {
+const Relleno: React.FC<{ img?: Imagen; w: number; h: number; dur: number; seed: string; fuerza?: number; foco?: string }> = ({ img, w, h, dur, seed, fuerza = 1, foco }) => {
   const f = useCurrentFrame();
   const p = Math.min(1, f / Math.max(1, dur));
   if (!img || (!img.archivo && !img.url && !img.clip)) return <div style={{ position: "absolute", inset: 0, background: "#2a2a33" }} />;
@@ -150,11 +150,12 @@ const Relleno: React.FC<{ img?: Imagen; w: number; h: number; dur: number; seed:
   if (prop > (w / h) * 1.15) {
     const ancho = h * prop;
     const sobra = ancho - w;
-    const der = random(seed + "p") > 0.5;
-    const a = der ? 0.32 : 0.68, b = der ? 0.68 : 0.32;
+    const der = random(seed + "p") > 0.5, x = parseFloat(foco ?? img.foco ?? ""); // con foco, el paneo es corto y alrededor de ese punto
+    const [i, d] = Number.isFinite(x) ? [Math.max(0, x - 6) / 100, Math.min(100, x + 6) / 100] : [0.32, 0.68];
+    const a = der ? i : d, b = der ? d : i;
     return <Img src={s} style={{ position: "absolute", top: 0, left: 0, height: h, width: ancho, maxWidth: "none", transform: `translateX(${-sobra * interpolate(salida(p), [0, 1], [a, b])}px) scale(${1 + 0.05 * p})`, filter: filtro }} />;
   }
-  return <Img src={s} style={{ position: "absolute", width: w, height: h, objectFit: "cover", transform: `scale(${z})`, filter: filtro }} />;
+  return <Img src={s} style={{ position: "absolute", width: w, height: h, objectFit: "cover", objectPosition: foco ?? img.foco ?? "50% 50%", transform: `scale(${z})`, filter: filtro }} />;
 };
 
 /** Etiqueta pegada con borde blanco y sombra dura; entra con rebote. */
@@ -553,7 +554,7 @@ const Arranque: React.FC<{ g: Guion; dur: number; caja?: number }> = ({ g, dur, 
   return (
     <AbsoluteFill style={{ height: caja, overflow: "hidden", background: "#121217" }}>
       <div style={{ position: "absolute", inset: 0, transform: `scale(${z}) translate(${temblor * (random(`tx${f}`) - 0.5) * 2}px, ${temblor * (random(`ty${f}`) - 0.5) * 2}px)` }}>
-        <Relleno img={img} w={W} h={caja} dur={dur * 2} seed={`arr-${g.id}`} fuerza={0.4} />
+        <Relleno img={img} w={W} h={caja} dur={dur * 2} seed={`arr-${g.id}`} fuerza={0.4} foco={g.portada?.foco} />
       </div>
       <AbsoluteFill style={{ background: "linear-gradient(to bottom, rgba(8,8,12,0.35) 0%, rgba(8,8,12,0) 25%, rgba(8,8,12,0.05) 40%, rgba(8,8,12,0.82) 74%, rgba(8,8,12,0.94) 100%)" }} />
       <EtiquetaSerie g={g} />
