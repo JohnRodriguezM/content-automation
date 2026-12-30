@@ -1028,6 +1028,14 @@
         "estado": "scheduled",
         "url": "",
         "en": "2026-12-29T22:50:52.636Z"
+      },
+      "2026-12-29-techo-deducciones-1340-uvt": {
+        "postId": "6b34508da586cf9ce4a7fd7e",
+        "franja": "21:00",
+        "cuando": "2026-12-29T21:00",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-30T00:29:08.975Z"
       }
     },
     "youtube": {
@@ -1835,9 +1843,17 @@
         "postId": "6b3439902d42e77fe16de732",
         "franja": "19:30",
         "cuando": "2026-12-29T19:30",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=EgaO3B2SKTw",
+        "en": "2026-12-29T22:50:52.636Z"
+      },
+      "2026-12-29-techo-deducciones-1340-uvt": {
+        "postId": "6b345090979c3a46360079d3",
+        "franja": "21:00",
+        "cuando": "2026-12-29T21:00",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-29T22:50:52.636Z"
+        "en": "2026-12-30T00:29:08.975Z"
       }
     }
   },
