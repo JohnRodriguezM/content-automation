@@ -157,7 +157,7 @@
                 "usuario = el mío"
               ],
               "al": [
-                "número"
+                "aviso"
               ],
               "borra": {
                 "al": "quitó",
@@ -170,7 +170,7 @@
               {
                 "n": "tic",
                 "v": 0.5,
-                "en": "@número"
+                "en": "@aviso"
               },
               {
                 "n": "cine-golpe",
@@ -246,12 +246,7 @@
             "al": "cuenta"
           }
         ],
-        "fuente": "Cyber Press, 21 de diciembre de 2026",
-        "dato": {
-          "valor": "7 SEP",
-          "etiqueta": "aviso a Google",
-          "al": "septiembre"
-        }
+        "fuente": "Cyber Press, 21 de diciembre de 2026"
       }
     },
     {
