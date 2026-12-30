@@ -79,7 +79,8 @@ John (21-dic): "quiero que nuestras animaciones, videos, respuestas a comentario
 7. **`copy` y `fijado`** se escriben a mano (ver "Texto para publicar").
 8. **Nada de licores, cervezas, loterías, apuestas, tabaco ni vapeadores** en el calendario ni en noticias (22-dic): TikTok quitó o dejó sin publicar los tres que salieron en diciembre (Baloto, Gato Negro y el carrusel de Águila). El validador los rechaza.
 
-9. **Las fotos del gancho van en el orden en que se nombran (27-dic).** Después de la portada (~1,2 s) hay un corte cada ~0,75 s: usa las `imagenes` del gancho en orden (máximo 6) y después presta de otras escenas. Va la de la portada y 3 a 5 más, cada una donde se oye su nombre. Si el aviso o el logo queda por fuera del recorte vertical, `portada.foco` lo centra ("69% 40%").
+9. **Las fotos del gancho van en el orden en que se nombran (27-dic).** Después de la portada (~1,2 s) hay un corte cada ~0,75 s: usa las `imagenes` del gancho en orden (máximo 6) y después presta de otras escenas. Va la de la portada y 3 a 5 más, cada una donde se oye su nombre. Si el aviso o el logo queda por fuera del recorte vertical, `portada.foco` lo centra ("69% 40%";
+   de izquierda a derecha y de arriba abajo; también en la portada del carrusel). Hasta el 30-dic no hacía nada: ya funciona. Cualquier foto puede llevar su propio `foco`.
    **`al` amarra la foto a su palabra (30-dic):** `{"fuente": "commons", "busqueda": "…", "al": "buses"}` entra justo cuando se dice "buses" (una sola palabra, tal
    cual; "Metro#2" = la segunda vez que se dice). Va en 1 a 3 fotos: el objeto del dato, la ciudad, la otra marca. La de lo que se nombra en el primer segundo no lo
    necesita. Antes caían donde tocara: en Clic, "empezó con cuatro buses" salía sobre un avión. **`forma`** ("tarjeta", "mitad" o "completa", en cualquier escena)
