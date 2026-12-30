@@ -1,0 +1,259 @@
+{
+  "id": "2027-01-02-d1-contra-jumbo-metro",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[D1]] o [[Jumbo]]?",
+    "dato": "Metro ya no es Metro",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "D1 contra Jumbo: en diciembre de 2026 Cencosud (Chile) convirtió tres supermercados Metro (Duitama, Neiva y Zipaquirá) en Jumbo y llegó a 50 tiendas Jumbo en Colombia. En 2025 Cencosud Colombia facturó $4,43 billones y perdió $138.037 millones; D1 (Valorem, familia Santo Domingo, 60,25 %) facturó $21,6 billones y ganó $418.933 millones (Supersociedades): vende casi cinco veces más y gana plata",
+  "pregunta_principal": "¿Tú mercas en D1 o en Jumbo?",
+  "respuesta": [
+    "Gana D1"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tres Metro ya no son Metro: ahora son Jumbo. ¿Quién gana plata, Jumbo o D1?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Jumbo Portal La Dehesa, Lo Barnechea, Santiago 20231222.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "D1 SM feb 2021.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Jumbo Lo Castillo, Vitacura, Santiago 20231209.jpg"
+        }
+      ],
+      "destacar": [
+        "Metro",
+        "Jumbo",
+        "D1"
+      ],
+      "titulo": "Metro ya no es [[Metro]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Pasó en Duitama, Neiva y Zipaquirá. Jumbo ya tiene 50 tiendas.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Zipaquirá City.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Neiva panoramica.jpg"
+        }
+      ],
+      "destacar": [
+        "Duitama",
+        "Neiva",
+        "Zipaquirá",
+        "50"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "50",
+          "etiqueta": "tiendas Jumbo en Colombia",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "DIC. 2026"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Jumbo y Metro son de Cencosud, chilena. Aquí facturó 4,4 billones en 2025.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Oficinas centrales Cencosud, Las Condes, Santiago 20260731.jpg"
+        }
+      ],
+      "destacar": [
+        "Cencosud",
+        "Chile",
+        "4,4 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$4,4B",
+          "etiqueta": "ventas de Cencosud en Colombia, 2025",
+          "icono": "dinero"
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "D1 es de los Santo Domingo. Vendió 21,6 billones.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda D1 Los Santos sder ene 2022.jpg"
+        }
+      ],
+      "destacar": [
+        "Santo Domingo",
+        "21,6 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Ventas 2025 · billones",
+          "items": [
+            {
+              "texto": "D1",
+              "valor": 21.6,
+              "etiqueta": "21,6"
+            },
+            {
+              "texto": "Cencosud",
+              "valor": 4.43,
+              "etiqueta": "4,43"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Según Supersociedades, Cencosud perdió 138.037 millones aquí.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cash register, printer, receipt, store, sale #5610295"
+        }
+      ],
+      "destacar": [
+        "138.037 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-$138.037M",
+          "etiqueta": "resultado de Cencosud en Colombia, 2025",
+          "icono": "grafica_baja"
+        }
+      ],
+      "segun": "según Supersociedades"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] D1 ganó 418.933 millones. Gana D1, y por mucho.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "TiendasD1.jpg"
+        }
+      ],
+      "destacar": [
+        "418.933",
+        "Gana D1"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "-$138.037M",
+            "texto": "Cencosud perdió",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "+$418.933M",
+            "texto": "D1 ganó",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El cambio no suma tiendas: suma 6.000 productos en las mismas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "shopping-cart, supermarket, grocery, retail, shopping #1165437"
+        }
+      ],
+      "destacar": [
+        "no suma tiendas",
+        "6.000 productos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+6.000",
+          "etiqueta": "productos en las mismas tiendas",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú mercas en D1 o en Jumbo?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Jumbo Portal La Dehesa, Lo Barnechea, Santiago 20231222.jpg"
+        }
+      ],
+      "destacar": [
+        "D1",
+        "Jumbo"
+      ]
+    }
+  ],
+  "caption": "Cencosud, la chilena dueña de Jumbo, Metro y Easy, convirtió en diciembre de 2026 tres supermercados Metro en Jumbo, en Duitama, Neiva y Zipaquirá: sumaron más de 6.000 productos y la marca llegó a 50 tiendas en Colombia, sin aumentar el total de supermercados del grupo (La República, 23 dic. 2026; Portafolio, 24 dic. 2026).\n\nEn 2025 Cencosud Colombia facturó $4,43 billones y perdió $138.037 millones. Tiendas D1, en un 60,25 % de Valorem (familia Santo Domingo), facturó $21,6 billones y ganó $418.933 millones (Valora Analitik con datos de Supersociedades, 1 jul. 2026; Portafolio, 23 jul. 2026). D1 vendió casi cinco veces más (cálculo propio).\n\nFuentes: La República (23 dic. 2026), Portafolio (24 dic. y 23 jul. 2026), Valora Analitik (1 jul. 2026), Forbes Colombia (10 sep. 2026), La República (D1).",
+  "hashtags": [
+    "#TiendasD1",
+    "#SupermercadosJumbo",
+    "#Supermercados",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cencosud transformó tres supermercados Metro en Jumbo (Duitama, Neiva y Zipaquirá) y llegó a 50 tiendas de la marca; más de 6.000 productos adicionales; la conversión no aumenta el número total de supermercados de Cencosud en Colombia (23 dic. 2026)",
+      "url": "https://www.larepublica.co/empresas/cencosud-transformo-tres-supermercados-metro-en-jumbo-y-llego-a-50-tiendas-de-la-marca-4553701"
+    },
+    {
+      "afirmacion": "Jumbo llega a 50 supermercados en Colombia tras transformar tres tiendas Metro en Duitama, Neiva y Zipaquirá (24 dic. 2026)",
+      "url": "https://www.portafolio.co/negocios/empresas/jumbo-llega-a-50-supermercados-en-colombia-tras-transformar-tres-tiendas-metro-estas-son-las-ciudades-508952"
+    },
+    {
+      "afirmacion": "2025 (Supersociedades): D1 ingresos $21,60 billones y utilidades $418.933 millones; Cencosud Colombia ingresos $4,43 billones y pérdidas $138.037 millones",
+      "url": "https://es-us.noticias.yahoo.com/20-empresas-sector-comercio-colombia-100000924.html"
+    },
+    {
+      "afirmacion": "D1: ingresos de $21,6 billones y utilidad neta de $418.933 millones en 2025",
+      "url": "https://www.larepublica.co/empresas/quien-es-quien-entre-los-retails-que-tienen-mayor-facturacion-en-el-mercado-4443616"
+    },
+    {
+      "afirmacion": "Jumbo y Metro (Cencosud Colombia S.A.): pérdida de $138.038 millones en 2025",
+      "url": "https://www.portafolio.co/negocios/empresas/estas-son-las-empresas-que-tuvieron-las-mayores-perdidas-en-colombia-en-498802"
+    },
+    {
+      "afirmacion": "Cencosud (Jumbo, Easy, Metro), firma chilena: ingresos de unos $4,4 billones en Colombia en 2025",
+      "url": "https://forbes.co/negocios/cencosud-compro-makro-colombia"
+    },
+    {
+      "afirmacion": "Valorem (grupo Santo Domingo) tiene el 60,25 % de D1",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-el-dueno-de-tiendas-d1-y-como-obtuvo-la-empresa-en-colombia-633834"
+    }
+  ],
+  "copy": {
+    "gancho": "Tres supermercados Metro amanecieron con otro letrero 🛒 Y las cuentas de su dueño no se parecen a las del D1.",
+    "cuerpo": "Uno es chileno y el otro de los Santo Domingo. Los dos le reportaron sus números de 2025 a Supersociedades.",
+    "busqueda": "¿Quién gana más plata, D1 o Jumbo?",
+    "envio": "al que todavía le dice Carrefour al Jumbo"
+  },
+  "fijado": "Voto abierto: 1️⃣ D1 o 2️⃣ Jumbo. Escribe tu número y te digo cómo va 👇"
+}

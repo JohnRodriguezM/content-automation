@@ -1,0 +1,236 @@
+{
+  "id": "2027-01-02-wingo-no-es-colombiana",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Wingo]]?",
+    "dato": "Tiene otra aerolínea",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "promesa": "Oxxo contra Ara",
+  "tema": "Wingo, la aerolínea de bajo costo con sede en Bogotá, no es de dueños colombianos: legalmente es AeroRepública, que en 2005 era de las aerolíneas nacionales más grandes de Colombia y compró Copa Holdings (Panamá: 85,6 % en abril y 99,9 % a fin de año); en 2016 Copa lanzó Wingo. En 2026 abrió 10 rutas, 7 sin escala en Bogotá (Bucaramanga a Medellín, Cartagena, Barranquilla y Aruba) y espera 4,2 millones de pasajeros (+16 %)",
+  "pregunta_principal": "¿Tú vuelas en Wingo o prefieres pagar más por otra?",
+  "respuesta": [
+    "Copa"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Wingo no es de dueños colombianos. Y su dueño tiene otra aerolínea. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Wingo Boeing 737-700 sitting at the gate at Cali Airport.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Wingo HP-1524CMP, Jan 2017.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala 3.jpg"
+        }
+      ],
+      "destacar": [
+        "Wingo",
+        "otra aerolínea"
+      ],
+      "titulo": "Wingo no es [[colombiana]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2026 abrió diez rutas, y siete no pasan por Bogotá.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Aeropuerto Palonegro Exterior.jpg"
+        }
+      ],
+      "destacar": [
+        "diez rutas",
+        "siete"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7 de 10",
+          "etiqueta": "rutas nuevas sin pasar por Bogotá",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Desde Bucaramanga abrió vuelos directos a Medellín, Cartagena, Barranquilla y Aruba.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Sign at Aruba Airport (Aeropuerto Internacional Reina Beatrix).jpg"
+        }
+      ],
+      "destacar": [
+        "Bucaramanga",
+        "Aruba"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Medellín"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Cartagena y Barranquilla"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Aruba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[excited] Y calculaba cerrar 2026 con 4,2 millones de pasajeros.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "airplane, aircraft, wing, window-seat, flight #221526"
+        }
+      ],
+      "destacar": [
+        "4,2 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "4,2 M",
+          "etiqueta": "pasajeros en 2026 (proyección)",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "2026"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero legalmente no se llama Wingo: se llama AeroRepública.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "HK-3870X Boeing 727-41 Aero Republica BOG 190294 (50955705798).jpg"
+        }
+      ],
+      "destacar": [
+        "AeroRepública"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Su nombre legal: [[AeroRepública]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2005 era de las grandes del país, y la compró un grupo extranjero.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "HK-3841X Aerorepublica Boeing 727-46 Cali CLO 160294 (50956514462).jpg"
+        }
+      ],
+      "destacar": [
+        "2005",
+        "extranjero"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "99,9 %",
+          "etiqueta": "comprado en 2005",
+          "icono": "dinero"
+        }
+      ],
+      "fecha": "2005"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[serious] Es Copa, de Panamá: el de Copa Airlines. En 2016 creó Wingo.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Copa Airlines Boeing 737.jpg"
+        }
+      ],
+      "destacar": [
+        "Copa",
+        "Panamá"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El dueño: [[Copa]]",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "2016"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme, que ya viene Oxxo contra Ara.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Wingo Boeing 737-700 sitting at the gate at Cali Airport.jpg"
+        }
+      ],
+      "destacar": [
+        "Oxxo",
+        "Ara"
+      ]
+    }
+  ],
+  "caption": "Wingo tiene sede en Bogotá, pero no es de dueños colombianos. Legalmente opera como AeroRepública, que en 2005 era una de las aerolíneas nacionales más grandes de Colombia: ese año Copa Holdings, de Panamá, compró un 85,6 % inicial y terminó el año con el 99,9 % (Copa Holdings, informe a inversionistas). En diciembre de 2016 Copa lanzó Wingo como su marca de bajo costo (Copa Holdings; Wikipedia).\n\nEn 2026 Wingo abrió diez rutas, siete de ellas sin escala en Bogotá, como Bucaramanga a Medellín, Cartagena, Barranquilla y Aruba, y espera cerrar el año con 4,2 millones de pasajeros, cerca de 16 % más que en 2025 (Portafolio, 17 dic. 2026; Forbes Colombia, 21 dic. 2026).\n\nFuentes: Portafolio (dic. 2026), Forbes Colombia (21 dic. 2026), Copa Holdings, Wikipedia.",
+  "hashtags": [
+    "#Wingo",
+    "#Aerolineas",
+    "#DeQuienEs",
+    "#VuelosBaratos",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Wingo, filial de Copa Holdings, abrió 10 rutas en 2026 (3 nacionales, 7 internacionales; 7 sin escala en Bogotá); Bucaramanga a Medellín, Cartagena y Barranquilla en marzo y a Aruba en junio; proyecta 4,2 millones de pasajeros en 2026 (+16 %); más de 3,6 millones en 2025",
+      "url": "https://www.portafolio.co/economia/balance-de-wingo-en-2026-siete-de-sus-diez-rutas-nuevas-conectan-regiones-con-otros-destinos-sin-escala-en-bogota-508615"
+    },
+    {
+      "afirmacion": "Wingo es filial de Copa Holdings; 10 rutas nuevas en 2026, 7 sin tocar Bogotá; 4,2 millones de pasajeros proyectados (16 %)",
+      "url": "https://forbes.co/2026/12/21/negocios/wingo-cierra-el-ano-con-diez-nuevas-rutas-en-2026-siete-de-ellas-sin-escala-en-bogota/"
+    },
+    {
+      "afirmacion": "El 22 de abril de 2005 Copa adquirió un 85,6 % inicial de AeroRepública, una de las mayores aerolíneas domésticas de Colombia, y llegó al 99,9 % al final de ese año; en diciembre de 2016 lanzó Wingo; AeroRepública opera Wingo; sede de Copa Holdings en Ciudad de Panamá",
+      "url": "https://copa.gcs-web.com/node/13921"
+    },
+    {
+      "afirmacion": "Copa adquirió el 90 % de AeroRepública en 2005; en 2010 la renombró Copa Airlines Colombia; Wingo se anunció el 20 de octubre de 2016 y opera bajo esa unidad",
+      "url": "https://en.wikipedia.org/wiki/Copa_Airlines_Colombia"
+    },
+    {
+      "afirmacion": "Wingo: razón social AeroRepública S.A.; dueño Copa Holdings; sede en Bogotá; primer vuelo el 1 de diciembre de 2016",
+      "url": "https://en.wikipedia.org/wiki/Wingo_(airline)"
+    }
+  ],
+  "copy": {
+    "gancho": "Wingo tiene sede en Bogotá ✈️ Pero en los papeles ni siquiera se llama Wingo.",
+    "cuerpo": "En 2026 abrió diez rutas y siete no pasan por Bogotá. Y su dueño tiene otra aerolínea que seguro ya viste en El Dorado.",
+    "busqueda": "¿Quién es el dueño de Wingo?",
+    "pregunta": "¿Qué pagas primero en un vuelo barato: la maleta, la silla o nada y viajas con morral?",
+    "envio": "al que siempre busca el tiquete más barato"
+  },
+  "fijado": "¿Wingo, Avianca o JetSMART? Cuál fue tu último vuelo 👇"
+}

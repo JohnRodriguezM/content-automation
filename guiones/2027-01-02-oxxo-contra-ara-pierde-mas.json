@@ -1,0 +1,266 @@
+{
+  "id": "2027-01-02-oxxo-contra-ara-pierde-mas",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Oxxo]] o [[Ara]]?",
+    "dato": "Las dos pierden plata",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Oxxo contra Ara: las dos perdieron plata en Colombia en 2025 (Supersociedades). Ara (Jerónimo Martins, Portugal) facturó $16,37 billones y perdió $579.417 millones; Oxxo (FEMSA, México) facturó $1,37 billones y perdió $157.606 millones. Por cada $100 vendidos, Ara pierde unos $3,5 y Oxxo más de $11 (cálculo propio): más del triple. Oxxo llegó a 700 tiendas en nov-2026 y abre una cada tres días",
+  "pregunta_principal": "¿Tú compras en Oxxo o en Ara?",
+  "respuesta": [
+    "pierde más Oxxo"
+  ],
+  "youtube": {
+    "titulo": "Oxxo contra Ara en Colombia: las dos pierden plata, pero ¿cuál pierde más por cada peso que vende?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Ara perdió plata en Colombia en 2025. Oxxo también. ¿Cuál pierde más por peso vendido?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Oxxo Suba Bogotá.png"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda d naranja ara Bog - 2.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "OXXO en Armenia, Quindío.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas ara Cll 80 Bogotá.jpg"
+        }
+      ],
+      "destacar": [
+        "Ara",
+        "Oxxo",
+        "pierde más"
+      ],
+      "titulo": "Las dos [[en rojo]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ara es de Jerónimo Martins, de Portugal. Oxxo, de FEMSA, de México.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Ara Bog 1mayo.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "OxxoPlayadelCarmen.jpg"
+        }
+      ],
+      "destacar": [
+        "Portugal",
+        "México"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Ara · Portugal"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Oxxo · México"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Supersociedades, Ara facturó 16,4 billones en 2025 y perdió 579.417 millones.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas Ara Cúcuta my 2021.jpg"
+        }
+      ],
+      "destacar": [
+        "16,4 billones",
+        "579.417 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-$579.417M",
+          "etiqueta": "pérdida de Ara en 2025",
+          "icono": "grafica_baja"
+        }
+      ],
+      "segun": "según Supersociedades",
+      "fecha": "2025"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Oxxo facturó casi 1,4 billones y perdió 157.606 millones.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Oxxo en Tuxtla Gutiérrez 2021.jpg"
+        }
+      ],
+      "destacar": [
+        "1,4 billones",
+        "157.606 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "-$157.606M",
+          "etiqueta": "pérdida de Oxxo en 2025",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Ahora divide: por cada 100 pesos que vende, Ara pierde unos 3,50.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "calculator, coin, finance, accounting, budget #343067"
+        }
+      ],
+      "destacar": [
+        "100 pesos",
+        "3,50"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$3,5",
+          "etiqueta": "pierde Ara por cada $100 (cálculo)",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Oxxo pierde más de 11. Más del triple: pierde más Oxxo.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Oxxo en Avenida Revolución y calle Fernando Villalpando.jpg"
+        }
+      ],
+      "destacar": [
+        "11",
+        "pierde más Oxxo"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Pérdida por cada $100 vendidos",
+          "items": [
+            {
+              "texto": "Oxxo",
+              "valor": 11.5,
+              "etiqueta": "$11,5"
+            },
+            {
+              "texto": "Ara",
+              "valor": 3.5,
+              "etiqueta": "$3,5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y no frena: ya pasa de 700 tiendas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "convenience-store, storefront, night, urban, japan #2583628"
+        }
+      ],
+      "destacar": [
+        "700"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Pierde, pero [[abre]]",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "2026"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras en Oxxo o en Ara?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Oxxo Suba Bogotá.png"
+        }
+      ],
+      "destacar": [
+        "Oxxo",
+        "Ara"
+      ]
+    }
+  ],
+  "caption": "Las dos perdieron plata en Colombia en 2025, según los estados financieros que reportaron a la Superintendencia de Sociedades. Ara (Jerónimo Martins Colombia, del grupo portugués) facturó $16,37 billones y perdió $579.417 millones (Revista C-Level, 7 sep. 2026; Portafolio, 23 jul. 2026). Oxxo (Cadena Comercial Oxxo Colombia, de la mexicana FEMSA) facturó $1,37 billones y perdió $157.606 millones (Portafolio, 23 jul. 2026; Capitalia, con datos de Supersociedades).\n\nPor cada $100 vendidos, Ara perdió unos $3,5 y Oxxo más de $11: más del triple (cálculo propio con esas cifras). Aun así, Oxxo abrió su tienda 700 el 26 de noviembre de 2026 y abre una cada tres días (Portafolio; Valora Analitik).\n\nFuentes: Revista C-Level (7 sep. 2026), Portafolio (23 jul. 2026 y nov. 2026), Capitalia, Valora Analitik.",
+  "hashtags": [
+    "#Oxxo",
+    "#TiendasAra",
+    "#Supermercados",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Ara (Jerónimo Martins Colombia): ingresos de $16,37 billones y pérdida de $579.417 millones en 2025, con corte al 31 de diciembre de 2025",
+      "url": "https://revistaclevel.com/d1-exito-y-ara-los-supermercados-mas-grandes-de-colombia-por-ingresos-en-2025"
+    },
+    {
+      "afirmacion": "Mayores pérdidas de 2025: Tiendas Ara (Jerónimo Martins Colombia) $579.417 millones; Oxxo Colombia (Cadena Comercial Oxxo Colombia, Femsa) $157.606 millones",
+      "url": "https://www.portafolio.co/negocios/empresas/estas-son-las-empresas-que-tuvieron-las-mayores-perdidas-en-colombia-en-498802"
+    },
+    {
+      "afirmacion": "Ara: ingresos de $16,34 billones y pérdida de $579.417 millones en 2025 (estados financieros a Supersociedades)",
+      "url": "https://wisedataco.com/analisis/ara-d1-descuento-duro/"
+    },
+    {
+      "afirmacion": "Cadena Comercial Oxxo Colombia: ingresos de $1.368,3 mil millones y pérdida neta de $157,6 mil millones en 2025 (Supersociedades)",
+      "url": "https://capitalia.ai/empresas/cadena-comercial-oxxo-colombia-s-a-s-900236520"
+    },
+    {
+      "afirmacion": "Ara: ingresos $16,37 billones, pérdidas $579.417 millones (2025, Supersociedades)",
+      "url": "https://es-us.noticias.yahoo.com/20-empresas-sector-comercio-colombia-100000924.html"
+    },
+    {
+      "afirmacion": "Oxxo, de Femsa (México), inauguró su tienda 700 en Colombia el 26-nov-2026; abre una tienda cada tres días",
+      "url": "https://www.portafolio.co/negocios/comercio/colombia-protagonista-en-la-operacion-internacional-de-oxxo-que-proyecta-crecer-20-este-ano-en-el-pais-507009"
+    },
+    {
+      "afirmacion": "Oxxo alcanzó 700 tiendas en 2026 y abre una cada tres días",
+      "url": "https://www.valoraanalitik.com/oxxo-apuntaria-abrir-una-tienda-cada-dos-dias-en-colombia/"
+    },
+    {
+      "afirmacion": "Ara es del grupo portugués Jerónimo Martins",
+      "url": "https://www.noticiasrcn.com/economia/tiendas-ara-dueno-quien-es-1052487"
+    }
+  ],
+  "copy": {
+    "gancho": "Ara y Oxxo perdieron plata en Colombia en 2025 📉 Pero una pierde mucho más por cada peso que vende.",
+    "cuerpo": "Una es portuguesa y la otra mexicana. Y la que más pierde es la que más rápido está abriendo tiendas.",
+    "busqueda": "¿Cuánto perdió Oxxo en Colombia y cuánto Ara?",
+    "envio": "al que siempre compra el tinto en el Oxxo"
+  },
+  "fijado": "Voto abierto: 1️⃣ Oxxo o 2️⃣ Ara. Escribe tu número y te digo cómo va 👇"
+}

@@ -1,0 +1,228 @@
+{
+  "id": "2027-01-02-dia-18-mimos-la-70",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué heladería nació en [[La 70]]?",
+    "dato": "15 millones de helados al año",
+    "foto": "1.1",
+    "serie": "Día 18"
+  },
+  "dia": {
+    "n": 18,
+    "marca": "Mimo's"
+  },
+  "tema": "Día 18 de la serie 'hasta que una marca colombiana me dé una entrevista': Mimo's. Nació en octubre de 1971 en Medellín, de una familia paisa; su primer local fue en La 70 (Laureles); en 1979 importó una máquina de helado suave; hoy tiene 235 puntos de venta en 23 departamentos, vende más de 15 millones de helados al año, facturó unos $75.000 millones en 2024 y su planta de Medellín procesa cerca de 2 millones de litros al año",
+  "pregunta_principal": "¿Conoces a alguien en Mimo's? Etiquétalo: quiero entrevistarlos.",
+  "respuesta": [
+    "Mimo's"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Medellín, 1971. Una familia paisa abre una heladería que hoy vende 15 millones de helados al año. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "ice-cream, soft-serve, waffle-cone, cone, dessert #1271986"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "ice-cream, gelato, display-case, ice-cream-parlor, dessert #272437"
+        }
+      ],
+      "destacar": [
+        "1971",
+        "15 millones"
+      ],
+      "titulo": "15 millones [[al año]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El primer local quedaba en La 70, en Laureles.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Laureles - Estadio, Medellín, Antioquia, Colombia - panoramio (6).jpg"
+        }
+      ],
+      "destacar": [
+        "La 70",
+        "Laureles"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1971",
+          "etiqueta": "primer local, La 70",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "1971"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 1979 se la jugó: importó una máquina de helado suave.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "soft-serve, ice-cream, chocolate, vanilla, cone #3485154"
+        }
+      ],
+      "destacar": [
+        "1979",
+        "helado suave"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La apuesta: [[helado suave]]",
+          "icono": "bombilla"
+        }
+      ],
+      "fecha": "1979"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2024 vendió unos 75.000 millones de pesos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "ice-cream, cone, soft-serve, dessert, sweet #1579124"
+        }
+      ],
+      "destacar": [
+        "75.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$75.000M",
+          "etiqueta": "ventas en 2024",
+          "icono": "dinero"
+        }
+      ],
+      "fecha": "2024"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy tiene 235 puntos de venta en 23 departamentos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "ice cream, ice cream cone, dessert, soft serve, waffle cone #6358164"
+        }
+      ],
+      "destacar": [
+        "235",
+        "23 departamentos"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "1",
+            "texto": "local en 1971",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "235",
+            "texto": "puntos en 23 departamentos",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[thoughtful] Y su planta en Medellín hace cerca de dos millones de litros al año.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Medellín desde Los Colores, 2017.jpg"
+        }
+      ],
+      "destacar": [
+        "dos millones de litros"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2 M",
+          "etiqueta": "litros al año, planta de Medellín",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es Mimo's. 55 años después, sigue siendo de Medellín.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "ice cream, sundae, soft-serve, ice-cream-cone, vanilla #7423799"
+        }
+      ],
+      "destacar": [
+        "Mimo's",
+        "Medellín"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es [[Mimo's]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a alguien en Mimo's? Etiquétalo: quiero entrevistarlos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "ice-cream, soft-serve, waffle-cone, cone, dessert #1271986"
+        }
+      ],
+      "destacar": [
+        "Mimo's"
+      ]
+    }
+  ],
+  "caption": "Hoy, Mimo's.\n\nNació en octubre de 1971 en Medellín, de una familia paisa (Mimo's; Infobae, 9 ago. 2025). Su primer local estaba en La 70, en el sector de Laureles, y en 1979 importó una máquina de helado suave (El Colombiano, 9 dic. 2022; Mimo's).\n\nHoy tiene 235 puntos de venta en 23 departamentos, vende más de 15 millones de helados al año y facturó unos $75.000 millones en 2024; su planta de Medellín procesa cerca de 2 millones de litros al año (Forbes Colombia, 9 ago. 2025; Infobae, 9 ago. 2025).\n\nFuentes: Mimo's (mimos.com.co), El Colombiano (9 dic. 2022), Forbes Colombia (9 ago. 2025), Infobae (9 ago. 2025), Las2orillas.",
+  "hashtags": [
+    "#Mimos",
+    "#Helados",
+    "#Medellin",
+    "#MarcasColombianas",
+    "#Emprendimiento"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Mimo's nació en octubre de 1971 en Medellín, de una familia paisa; importó maquinaria en 1979; Mimo's de la 70",
+      "url": "https://www.mimos.com.co/"
+    },
+    {
+      "afirmacion": "Mimo's: fundada en 1971 en Medellín por la familia Saldarriaga; primer local en La 70, barrio San Joaquín (Laureles); en 1979 importaron una máquina de helado de textura suave",
+      "url": "https://www.elcolombiano.com/colombia/helados-mimos-historia-de-la-heledaria-del-helado-blando-que-nacio-en-medellin-EP19617355"
+    },
+    {
+      "afirmacion": "Mimo's: 54 años en el mercado (2025), sede en Medellín, 235 puntos de venta en 23 departamentos, planta de 1,9 a 2 millones de litros al año, ventas de unos $75.000 millones en 2024 y más de 15 millones de unidades vendidas",
+      "url": "https://forbes.co/2025/08/09/negocios/grupo-nutresa-adquiere-mimos-y-apuesta-por-la-expansion-en-el-mercado-de-helados/"
+    },
+    {
+      "afirmacion": "Mimo's nació en octubre de 1971 en Medellín, de una familia antioqueña; más de 200 locales (235 puntos); planta en Medellín de 1,9 a 2 millones de litros al año; ingresos de $75.543 millones en 2024",
+      "url": "https://www.infobae.com/colombia/2025/08/09/grupo-nutresa-anuncia-la-compra-de-mimos-por-50000-millones-y-refuerza-su-liderazgo-en-el-negocio-de-helados-en-colombia/"
+    },
+    {
+      "afirmacion": "Mimo's vende 15 millones de helados al año",
+      "url": "https://www.las2orillas.co/en-un-garaje-en-medellin-2-hermanos-crearon-mimos-la-gigante-que-vende-15-millones-de-helados-al-ano/"
+    }
+  ],
+  "copy": {
+    "gancho": "Día 18: en 1971 una familia de Medellín abrió una heladería en La 70 🍦 Y en 1979 se jugó todo por una máquina.",
+    "cuerpo": "Hoy tiene 235 puntos en 23 departamentos y vende más de 15 millones de helados al año.",
+    "busqueda": "¿Quién fundó Mimo's?"
+  },
+  "fijado": "¿Cono, vaso o malteada? Con la verdad: ¿qué pedías de niño? 👇"
+}
