@@ -6,6 +6,7 @@
     "texto": "¿Quién cobra más por tu [[perro]]?",
     "dato": "Policía en un avión LATAM",
     "foto": "1.1",
+    "foco": "74% 50%",
     "serie": "Lo que te cobran"
   },
   "tema": "El caso del perro en el vuelo de LATAM Bogotá-Ibagué (29-dic-2026) y cuánto cobra cada aerolínea por llevar mascota en cabina en vuelos nacionales: LATAM desde $85.000, Avianca desde $80.000, Wingo desde $70.000 y Clic $122.353 + IVA por trayecto (unos $145.600), también para el de apoyo emocional; en LATAM el de apoyo emocional va gratis, con bozal o en guacal",
@@ -30,12 +31,15 @@
         },
         {
           "fuente": "pixabay",
-          "busqueda": "dog, pet, domestic, canine, collar #5482171",
-          "al": "perro"
+          "busqueda": "dog, pet, domestic, canine, collar #5482171"
         },
         {
           "fuente": "pixabay",
           "busqueda": "airplane, aircraft, cabin, interior, passenger #70165"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "airplane, aircraft, plane, wing, window #6867678"
         },
         {
           "fuente": "pixabay",
@@ -56,7 +60,7 @@
       "motion": [
         {
           "tipo": "titulo",
-          "texto": "La salvó [[un guacal]]",
+          "texto": "Lo salvó [[un guacal]]",
           "icono": "bombilla"
         }
       ],
