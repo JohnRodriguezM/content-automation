@@ -478,7 +478,7 @@ const CuerpoCine: React.FC<VideoProps & { sinTitulo?: boolean }> = ({ guion: g, 
   const destacar = React.useMemo(() => new Set(g.escenas.flatMap((e) => e.destacar.map(llave))), [g]);
   const baja = React.useMemo(() => bajoVoz(timing.palabras, fps), [timing, fps]);
   const volumen = React.useMemo(() => volumenMusica(timing.palabras, fps, total, MUSICA[musica ?? ""]?.[1] ?? 0.2), [timing, fps, total, musica]);
-  const clara = g.plantilla === "cine" && g.pilar === "tecnologia" && !g.dia && !!g.portada?.texto && !sinTitulo && g.cine?.entrada !== "suave"; // los de IA abren como los de marcas (EntradaIA.tsx)
+  const clara = g.plantilla === "cine" && g.pilar === "tecnologia" && !g.dia && !!g.portada?.texto && !sinTitulo && g.cine?.entrada === "clara"; // la entrada como la de marcas (EntradaIA.tsx) se probó del 28 al 30-dic y no sirvió: solo si el guion la pide
   const titulo = g.portada?.texto, corte = segs.find((s) => s.from >= 1.9 * fps)?.from ?? Math.round(2.4 * fps); // si el primer corte es muy rápido, el título aguanta hasta el siguiente para que se alcance a leer
   // la portada nunca va sobre una toma que ya trae letras: sale de `cine.abre` o de la primera toma limpia del video
   const limpia = segs.find((q) => !q.toma.vivo && !q.toma.vivo2)?.toma, abre = !clara ? null : g.cine?.abre ?? (segs[0]?.toma.vivo && limpia ? { id: limpia.id, desde: limpia.desde, zoom: limpia.zoom, foco: limpia.foco as [number, number] | undefined } : null);

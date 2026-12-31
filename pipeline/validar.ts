@@ -211,17 +211,19 @@ function revisarCine(g: Guion, errores: string[], avisos: string[], medio = fals
   const primera = g.escenas[0]?.cine?.tomas ?? [];
   if (medio) return;
   if (primera.length < 2) avisos.push("cine: la primera frase con una sola toma: ahí se va la mitad de la gente (van 2 o 3)");
-  // La entrada de los de IA (28-dic, src/EntradaIA.tsx): portada clara con la palabra gigante, cortes cada 0,75 s y el "?" del canal
-  if (!medio && g.pilar === "tecnologia" && !g.dia && g.id >= "2026-12-28" && g.cine?.entrada !== "suave") {
+  if (!medio && g.pilar === "tecnologia" && !g.dia && g.id >= "2026-12-30") {
+    // YouTube (30-dic): con "ChatGPT" en el título, 5 de 5 pasaron de 1.000 vistas; de los cortos que no lo nombran, ninguno llegó a 500
+    const yt = (g.youtube?.titulo ?? g.portada?.texto ?? "").replace(/\[\[|\]\]/g, "").replace(/\s+/g, " ");
+    if (!/chat\s?gpt|gemini|claude|copilot|grok|meta ai|siri|alexa|deepseek/i.test(yt)) avisos.push(`YouTube: el título ("${yt}") no dice de qué IA habla: escribe youtube.titulo como lo buscaría la gente ("¿Por qué ChatGPT…?")`);
+  }
+  // La entrada como la de marcas (src/EntradaIA.tsx): se probó del 28 al 30-dic y no subió el segundo 2. Solo si el guion la pide con "entrada": "clara"
+  if (!medio && g.pilar === "tecnologia" && !g.dia && g.cine?.entrada === "clara") {
     const abre = g.cine?.abre?.id ?? primera[0]?.id ?? "", conLetras = !g.cine?.abre && !!primera[0]?.vivo;
     if (g.cine?.abre && !biblioteca()[g.cine.abre.id]) errores.push(`cine.abre: "${g.cine.abre.id}" no está en la biblioteca (blender/cine/plan.json)`);
     if (NO_ABRE.test(abre)) errores.push(`cine: la portada saldría de "${abre}", que es oscura: pon cine.abre con una clara (lista en GUIA-CINE.md, "La entrada")`);
     else if (conLetras) avisos.push(`cine: la primera toma ("${abre}") ya trae letras: pon cine.abre con una escena limpia y clara para la portada`);
     if (!/\[\[[^\]]+\]\]/.test(g.portada?.texto ?? "")) avisos.push("cine: portada.texto sin [[palabra]]: es la que va en el bloque amarillo");
     const preg = (g.escenas[0]?.narracion.match(/¿[^¿?]*\?\s*$/) ?? [""])[0].trim().split(/\s+/).filter(Boolean).length;
-    // YouTube (30-dic): con "ChatGPT" en el título, 5 de 5 pasaron de 1.000 vistas; de los cortos que no lo nombran, ninguno llegó a 500
-    const yt = (g.youtube?.titulo ?? g.portada?.texto ?? "").replace(/\[\[|\]\]/g, "").replace(/\s+/g, " ");
-    if (g.id >= "2026-12-30" && !/chat\s?gpt|gemini|claude|copilot|grok|meta ai|siri|alexa|deepseek/i.test(yt)) avisos.push(`YouTube: el título ("${yt}") no dice de qué IA habla: escribe youtube.titulo como lo buscaría la gente ("¿Por qué ChatGPT…?")`);
     if (!preg) avisos.push('cine: el gancho no termina en pregunta: ahí sale el "?" del canal');
     else if (preg > 5) avisos.push(`cine: la pregunta del gancho tiene ${preg} palabras: con 1 a 4 el "?" cae entero ("¿Cómo?", "¿Sabes por qué?")`);
   }
