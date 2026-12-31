@@ -1,0 +1,301 @@
+{
+  "id": "2026-12-31-marcas-que-no-llegan-al-2027",
+  "pilar": "negocios",
+  "narrador": "john",
+  "caraCierre": 103,
+  "despedida": "¡Feliz 2027!",
+  "portada": {
+    "texto": "Movistar no llega al [[2027]]",
+    "dato": "Y no es la única",
+    "foto": "1.1",
+    "foco": "69% 40%",
+    "serie": "Adiós 2026",
+    "encabezado": "¿Qué marcas no llegan al 2027?"
+  },
+  "tema": "Resumen del 2026 en marcas de Colombia: se van Movistar (la marca pasó a Tigo; anuncio del 15-oct, los usuarios lo ven desde noviembre), la leche Algarra (Gloria Foods suspendió su producción láctea el 16-mar) y la banca de personas de Itaú (más de 250.000 clientes al Banco de Bogotá, 1-ago); cambian de dueño Kokoriko (KKO), Mimo's (Nutresa, 15-may) y Archie's (dejó de ser de Alsea, 1-may); y Presto se salva: liquidación el 13-oct con plata hasta el 31, Nutresa la toma el 5-nov y el 15-dic vuelve a su logo de 1981",
+  "pregunta_principal": "¿A cuál vas a extrañar?",
+  "respuesta": [
+    "Presto"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Movistar no llega al 2027. Y no es la única. Pero una se salvó de milagro. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Movistar centro Cúcuta.jpeg",
+          "foco": "69% 40%"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda de Movista al norte de Bog .jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "milk, glass, healthy, drink, fresh #4363421",
+          "al": "única"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "donations keeps me going, sign, wallpaper 4k, cool backgrounds, hd wallpaper #4793176",
+          "al": "milagro",
+          "forma": "tarjeta"
+        }
+      ],
+      "destacar": [
+        "2027",
+        "única",
+        "milagro"
+      ],
+      "titulo": "No llega al [[2027]]"
+    },
+    {
+      "bloque": "contexto",
+      "cap": "Adiós 1",
+      "narracion": "En Colombia, Movistar ahora se llama Tigo.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2018 jun Bá Cund - 11.jpg"
+        }
+      ],
+      "destacar": [
+        "Tigo"
+      ],
+      "fecha": "Nov. 2026",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "Movistar",
+            "texto": "hasta octubre",
+            "icono": "celular"
+          },
+          "despues": {
+            "valor": "Tigo",
+            "texto": "desde noviembre",
+            "icono": "celular"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "cap": "Adiós 2",
+      "narracion": "En marzo anunciaron el final de la leche Algarra.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "milk, glass, milk-can, container, beverage #2777165"
+        }
+      ],
+      "destacar": [
+        "Algarra"
+      ],
+      "fecha": "Mar. 2026",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Adiós, [[Algarra]]"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "cap": "Adiós 3",
+      "narracion": "[pause] En agosto, más de 250.000 clientes de Itaú amanecieron en el Banco de Bogotá.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Banco de Bogotá Btá N (2).jpg"
+        }
+      ],
+      "destacar": [
+        "250.000",
+        "Itaú",
+        "Banco de Bogotá"
+      ],
+      "fecha": "Ago. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+250.000",
+          "etiqueta": "clientes cambiaron de banco"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "cap": "Otro dueño",
+      "narracion": "Otras siguen, pero con otro dueño: Kokoriko, Mimo's y Archie's.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pollo asado en asador #412365"
+        }
+      ],
+      "destacar": [
+        "Kokoriko",
+        "Mimo's",
+        "Archie's"
+      ],
+      "fecha": "2026",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Kokoriko · ahora de KKO"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Mimo's · ahora de Nutresa"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Archie's · ya no es de Alsea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "cap": "¿Y esta?",
+      "narracion": "Y esta entró en liquidación: solo tenía plata hasta el 31 de octubre.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cafe, coffee-shop, restaurant, interior, empty #5635015"
+        }
+      ],
+      "destacar": [
+        "liquidación",
+        "31 de octubre"
+      ],
+      "fecha": "Oct. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "31 OCT",
+          "etiqueta": "hasta ahí alcanzaba la plata",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "cap": "Se salvó",
+      "narracion": "[excited] Es Presto. La compró Nutresa y volvió con su logo de 1981.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Hamburger (black bg).jpg"
+        }
+      ],
+      "destacar": [
+        "Presto",
+        "Nutresa",
+        "1981"
+      ],
+      "fecha": "Dic. 2026",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1981",
+          "etiqueta": "volvió a su logo de ese año",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¡Feliz año! ¿A cuál vas a extrañar?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "color, firework, night, city, colorful #7957849"
+        }
+      ],
+      "destacar": [
+        "Feliz año",
+        "extrañar"
+      ]
+    }
+  ],
+  "caption": "En 2026 varias marcas conocidas se fueron o cambiaron de dueño en Colombia.\n\nMovistar: el 15 de octubre se anunció que la marca deja de existir en el país y solo queda Tigo; los usuarios ven el nombre nuevo desde noviembre (El Heraldo e Infobae). Algarra: el 16 de marzo, la peruana Gloria Foods anunció la suspensión definitiva de su producción láctea, con Algarra y Lechesan (Portafolio y La República). Itaú: más de 250.000 clientes de la banca de personas pasaron al Banco de Bogotá entre el 31 de julio y el 1 de agosto; Itaú sigue con las empresas (La República e Infobae).\n\nCon otro dueño: Kokoriko pasó al fondo colombiano KKO (La República y Valora Analitik); Mimo's, a Grupo Nutresa desde el 15 de mayo (Portafolio); Archie's dejó de ser de la mexicana Alsea y la opera una sociedad colombiana desde el 1 de mayo (Valora Analitik).\n\nPresto: la Supersociedades abrió su liquidación judicial el 13 de octubre, con fondos hasta el 31 (Portafolio); Nutresa asumió la operación el 5 de noviembre (Valora Analitik) y el 15 de diciembre la marca volvió a su logo de 1981 (La República).\n\nFuentes: El Heraldo, Infobae, Portafolio, La República, Valora Analitik.",
+  "hashtags": [
+    "#Movistar",
+    "#Algarra",
+    "#FelizAñoNuevo",
+    "#MarcasDeColombia",
+    "#Colombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Movistar deja de existir en Colombia: anuncio del 15-oct-2026; desde noviembre los usuarios ven Tigo; conservan número, SIM y condiciones",
+      "url": "https://www.elheraldo.co/colombia/2026/10/15/movistar-dejara-de-existir-en-colombia-que-pasara-con-sus-clientes-desde-noviembre/"
+    },
+    {
+      "afirmacion": "Movistar deja de existir como marca comercial en Colombia: solo permanecerá Tigo",
+      "url": "https://www.infobae.com/tecno/2026/10/15/movistar-desaparece-en-colombia-y-ahora-es-tigo-85-billones-de-pesos-en-cuatro-anos-para-el-pais/"
+    },
+    {
+      "afirmacion": "16 de marzo de 2026: Gloria Foods anunció la suspensión definitiva de la producción láctea en Colombia; cierre parcial de la planta de Cogua; se deja de producir leche Algarra y Lechesán; jugos California siguen en la planta de Simijaca",
+      "url": "https://www.portafolio.co/negocios/empresas/grupo-gloria-anuncio-suspension-de-operacion-de-planta-de-colombia-que-pasara-con-las-marcas-algarra-y-lechesan-490095"
+    },
+    {
+      "afirmacion": "Gloria se despide de Algarra y Lechesan; planta de Cogua de unos 130.000 litros diarios (Analac), cerca de 0,56 % de la producción nacional; pérdidas de más de $42.000 millones en 2024 con ingresos de $410.824 millones (Supersociedades); Gloria Foods es un holding peruano; presencia desde 2004",
+      "url": "https://www.larepublica.co/empresas/salida-del-grupo-gloria-en-el-mercado-lacteo-colombiano-4350190"
+    },
+    {
+      "afirmacion": "Se oficializó la adquisición; traslado entre el 31 de julio y el 1 de agosto de 2026; más de 250.000 clientes",
+      "url": "https://www.larepublica.co/finanzas/banco-de-bogota-oficializo-la-adquisicion-del-segmento-de-banca-personas-de-itau-4448779"
+    },
+    {
+      "afirmacion": "Más de 250.000 clientes de banca personas; cartera cercana a $6,5 billones y depósitos de $4,1 billones; Echeverry: valor superior a US$400 millones; pasan cuentas, tarjetas e hipotecas",
+      "url": "https://www.infobae.com/colombia/2026/07/16/mas-de-250000-clientes-del-banco-itau-pasaran-al-banco-de-bogota-desde-agosto-de-2026-es-como-cuando-te-bajas-de-un-avion-y-te-montas-en-otro/"
+    },
+    {
+      "afirmacion": "KKO, fondo colombiano integrado por empresarios del país, compró Kokoriko; deja de estar vinculada al grupo de Andrés Carne de Res tras cerca de nueve años; Eduardo Robayo, cofundador; más de 1,3 millones de pollos al año (Eliseo Herrera)",
+      "url": "https://www.larepublica.co/empresas/kokoriko-cambia-de-dueno-y-pasa-a-kko-tras-nueve-anos-en-manos-de-grupo-iga-4375290"
+    },
+    {
+      "afirmacion": "2016: familia Robayo y Andrés Jaramillo; 2017: IGA se fusiona con Conboca (Kokoriko y Mimo's); Robayo murió el 21 de marzo de 2026 a los 91 años; 79 puntos en 18 ciudades e ingresos proyectados cercanos a $170.000 millones a comienzos de 2025; más de medio siglo",
+      "url": "https://www.valoraanalitik.com/kokoriko-cambia-de-dueno-la-cadena-pasa-a-manos-del-fondo-colombiano-kko/"
+    },
+    {
+      "afirmacion": "Grupo Nutresa cerró la compra de Mimo's el 15 de mayo de 2026 y asumió el control; operación por $50.000 millones",
+      "url": "https://www.portafolio.co/negocios/empresas/grupo-nutresa-adquirio-a-tio-rico-empresa-lider-del-mercado-de-helados-en-venezuela-498638"
+    },
+    {
+      "afirmacion": "Archie's cumple 33 años; Alsea la tuvo unos 10 años; los nuevos dueños asumieron la operación el 1 de mayo de 2026; 25 puntos, 16 en Bogotá; entre 150.000 y 180.000 visitantes al mes; regreso a Cali en enero (Jardín Plaza) (14 dic. 2026)",
+      "url": "https://www.valoraanalitik.com/transformacion-archies-menu-tiendas/"
+    },
+    {
+      "afirmacion": "Supersociedades abrió la liquidación judicial el 13 de octubre de 2026; fondos solo hasta el 31 de octubre; la SIC autorizó sin condiciones (radicado 26-450449, 26 oct. 2026) y sin el plazo de publicación; más de 700 empleos; Nutresa ya lideraba las 24 zonas con El Corral y Papa John's; compra vía IRCC de locales, equipos y contratos",
+      "url": "https://www.portafolio.co/negocios/empresas/la-sic-dio-luz-verde-a-nutresa-para-integrar-a-presto-estas-fueron-las-razones-detras-de-la-decision-505463"
+    },
+    {
+      "afirmacion": "El 5 de noviembre de 2026 Nutresa asumió Presto: 86 puntos de venta y reapertura de 12, para llegar a 98",
+      "url": "https://www.valoraanalitik.com/?p=621484"
+    },
+    {
+      "afirmacion": "Presto relanza su marca con el logo de 1981; Nutresa es la dueña tras rescatarla de la liquidación; decisión en menos de 45 días (Felipe Baquero); primeros restaurantes: calle 100 con Autopista (Bogotá) y Las Vegas (Medellín); 10 reaperturas, 70 empleos directos; 96 restaurantes; receta original de la salsa; primer restaurante en Bogotá en 1981",
+      "url": "https://www.larepublica.co/empresas/presto-relanza-su-marca-evocando-las-raices-del-restaurante-con-su-logo-de-1981-4547395"
+    }
+  ],
+  "copy": {
+    "gancho": "Movistar no llega al 2027 👋 Y no es la única marca que se nos fue este año.",
+    "cuerpo": "Una leche de toda la vida, un banco con más de 250.000 clientes y tres cadenas que cambiaron de dueño. Y hubo una que se salvó cuando ya solo le quedaba plata para unos días.",
+    "busqueda": "¿Qué marcas desaparecieron en Colombia en 2026?",
+    "pregunta": "¿A cuál vas a extrañar en el 2027?",
+    "envio": "al que todavía dice que tiene plan de Movistar"
+  },
+  "youtube": {
+    "titulo": "Movistar no llega al 2027 en Colombia (y no es la única)"
+  },
+  "fijado": "Feliz año a los que están aquí desde el principio 🎆 ¿Qué marca cuento primero en el 2027? 👇"
+}

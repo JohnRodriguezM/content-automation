@@ -351,12 +351,20 @@ async function elegir(rutaGuion) {
   // John (16-dic) pidió la cara en todos sus videos; el 21-dic la acotó: cara en los videos de IA, el Día y los que la
   // pidan ("cara": true). El calendario de marcas (¿De quién es?, rivalidades) va sin cara desde el 22-dic.
   const siempre = g.narrador === "john" && !g.marca && (g.plantilla === "ia" || (g.id >= "2026-12-16" && g.id < "2026-12-22"));
-  if (!g.cara && !g.dia && !siempre) return log(`${g.id}: sin cara (el guion no la pide)`);
+  if (!g.cara && !g.caraCierre && !g.dia && !siempre) return log(`${g.id}: sin cara (el guion no la pide)`);
   const todos = (await leerIndice()).filter((x) => x.seccion && x.archivo && !x.descartado);
   // Máximo 4,5 s: una apertura larga demora el gancho y un cierre largo alarga el video y baja el % que lo termina
   const listos = todos.filter((x) => (x.duracion ?? 0) <= 4.5);
   const fijo = (sal, lista) => lista[parseInt(createHash("sha1").update(`${g.id}#${sal}`).digest("hex").slice(0, 8), 16) % lista.length];
   const bajar = (c) => { rclone("copyto", `drive:caras/listos/${c.archivo}`, `public/caras/${c.archivo}`); return { src: `caras/${c.archivo}`, duracion: c.duracion, texto: c.texto, numero: c.numero, archivo: c.archivo }; };
+  if (g.caraCierre) { // fecha especial (31-dic): sin apertura, y cierra con el clip que pide el guion
+    const suyo = todos.find((x) => x.numero === g.caraCierre);
+    if (!suyo) return log(`${g.id}: el clip #${g.caraCierre} no está listo: sale sin cara`);
+    await mkdir("public/caras", { recursive: true });
+    const c = bajar(suyo);
+    await writeFile("public/caras/elegida.json", JSON.stringify({ id: g.id, src: null, cierre: c }) + "\n");
+    return log(`${g.id}: cierra John con #${c.numero} "${c.texto}"`);
+  }
   if (g.dia) {
     const persona = g.dia.tipo === "persona";
     const G = listos.filter((x) => x.seccion === "G");

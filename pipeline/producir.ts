@@ -382,7 +382,7 @@ async function main() {
   let cierreCara: VideoProps["cierre"] = null;
   // John (16-dic): todos sus videos desde el 16-dic llevan su cara (lo elige pipeline/caras.mjs)
   // Cara (John, 21-dic): en los videos de IA, el Día y los que la pidan; el calendario de marcas sin cara desde el 22-dic
-  const conCara = guion.cara || guion.dia || (guion.narrador === "john" && !guion.marca && (guion.plantilla === "ia" || (guion.id >= "2026-12-16" && guion.id < "2026-12-22")));
+  const conCara = guion.cara || guion.caraCierre || guion.dia || (guion.narrador === "john" && !guion.marca && (guion.plantilla === "ia" || (guion.id >= "2026-12-16" && guion.id < "2026-12-22")));
   if (conCara && doc) {
     try {
       const elegida = JSON.parse(await readFile(path.join(PUBLIC, "caras", "elegida.json"), "utf8"));
@@ -397,7 +397,7 @@ async function main() {
         console.log(`  cierre con cara: #${c.numero} "${c.texto}" (${c.duracion.toFixed(1)} s)`);
       }
     } catch {}
-    if (!apertura) console.log(`  ⚠ ${guion.dia ? "video del Día" : "el guion pide cara"} pero no hay clip de apertura listo: sale sin apertura`);
+    if (!apertura && !guion.caraCierre) console.log(`  ⚠ ${guion.dia ? "video del Día" : "el guion pide cara"} pero no hay clip de apertura listo: sale sin apertura`);
   }
   // Diseño nuevo: el cuadro 0 ya es la portada (con cara o sin ella). El publicador usa este milisegundo en TikTok.
   if ((impacto || ia2 || cine) && !apertura) await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: 0, portadaMs: cine ? Math.round((guion.cine?.portada ?? 0.4) * 1000) : 400 }) + "\n");

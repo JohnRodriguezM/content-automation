@@ -785,6 +785,7 @@ const Cierre: React.FC<{ g: Guion; dur: number; img?: Imagen; usuario: string | 
         <div style={{ position: "absolute", inset: 0, opacity: 0.28, mixBlendMode: "luminosity" }}><Relleno img={img} w={W} h={H} dur={dur} seed={`cierre-${g.id}`} /></div>
       )}
       {centro}
+      {g.despedida && <Confeti seed={`fin-${g.id}`} />}
       {usuario && <div style={{ position: "absolute", left: 0, right: 0, top: r || promesa ? (seguir ? 1140 : 1120) : 1130 }}><BotonSeguir usuario={usuario} desde={seguir ? 10 : Math.max(12, Math.round(dur * 0.4))} toque={seguir ? Math.max(28, Math.round(dur * 0.6)) : undefined} efectos={efectos} /></div>}
       {usuario && seguir && <div style={{ position: "absolute", left: 40, right: 40, top: 1276, textAlign: "center", fontFamily: MEDIA, fontWeight: 700, fontSize: 44, color: "#FFD21F", textShadow: "0 4px 0 rgba(10,10,14,0.6)", opacity: Math.min(1, Math.max(0, (f - 14) / 6)) }}>{RAZON.chica} {RAZON.grande}</div>}
       <Sfx n="swish" v={0.35} on={efectos} />{r && <Sfx n="impacto" v={0.35} on={efectos} desde={7} />}
@@ -804,7 +805,7 @@ const Encabezado: React.FC<{ g: Guion; caps: Capitulo[]; inicio: number; fin: nu
   const cap = caps[k];
   const e = spring({ frame: f - Math.max(inicio, cap.from), fps, config: { stiffness: 280, damping: 14, mass: 0.6 } });
   const entra = salida((f - inicio) / 8);
-  const pregunta = limpio(g.portada?.texto ?? g.pregunta_principal);
+  const pregunta = limpio(g.portada?.encabezado ?? g.portada?.texto ?? g.pregunta_principal);
   const color = cap.clase === "respuesta" ? "#E5372B" : cap.clase === "extra" ? "#1A3BE0" : "#FFD21F";
   const tinta = cap.clase === "pista" ? "#101014" : "#fff";
   return (
@@ -948,8 +949,9 @@ export const ImpactoVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, mu
           <CaraPartida src={cierre.src} texto={cierre.texto} dur={nC}>
             <AbsoluteFill style={{ height: PANEL, overflow: "hidden" }}>
               <Fondo c={AMARILLO} seed="fin" palabra={g.dia ? `Día ${g.dia.n}` : undefined} />
-              <div style={{ position: "absolute", left: 60, right: 60, top: 330, textAlign: "center", fontFamily: GRANDE, fontSize: 120, lineHeight: 1.1, color: "#101014", textTransform: "uppercase" }}>{g.dia ? <>¿Me ayudas a<br />conseguirla?</> : "¿Tú qué opinas?"}</div>
-              <div style={{ position: "absolute", left: 0, right: 0, top: 660, textAlign: "center" }}><Pegatina fondo="#E5372B" tinta="#fff" tam={64} desde={4}>{g.dia ? `Etiqueta a ${g.dia.marca}` : usuario ?? ""}</Pegatina></div>
+              <div style={{ position: "absolute", left: 60, right: 60, top: g.despedida ? 214 : 330, textAlign: "center", fontFamily: GRANDE, fontSize: g.despedida ? ajusta(g.despedida, 940, 530, 250, 0.5, 1.1) : 120, lineHeight: 1.1, color: "#101014", textTransform: "uppercase" }}>{g.despedida ?? (g.dia ? <>¿Me ayudas a<br />conseguirla?</> : "¿Tú qué opinas?")}</div>
+              <div style={{ position: "absolute", left: 0, right: 0, top: g.despedida ? 766 : 660, textAlign: "center" }}><Pegatina fondo="#E5372B" tinta="#fff" tam={64} desde={4}>{g.dia ? `Etiqueta a ${g.dia.marca}` : usuario ?? ""}</Pegatina></div>
+              {g.despedida && <Confeti seed={`adios-${g.id}`} />}
             </AbsoluteFill>
           </CaraPartida>
         </Sequence>
@@ -1119,7 +1121,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         // Si la respuesta se dice apenas arranca la frase, el cartel entra con la escena: antes quedaban hasta 5 cuadros en negro (30-dic)
         const f0 = pegada ? a : d0.f0, largo = pegada ? d0.largo + d0.f0 - a : d0.largo;
         const fotos = todas.filter((x) => x.f), datos = todas.filter((x) => !x.f);
-        const etiqueta = rev.length === 1 ? "La respuesta" : rev[0] === r ? "Primero" : "Y el otro";
+        const etiqueta = e.cap ?? (rev.length === 1 ? "La respuesta" : rev[0] === r ? "Primero" : "Y el otro");
         if (conCine(i, a, b, datos, fotos, r, etiqueta)) return;
         const primero = g.escenas[i].cine?.al ? datos.splice(0, 1) : []; // punto medio con `al`, sin las escenas de cine: antes del nombre va el primer dato, no la foto que lo delata
         if (!pegada) repartir(i, a, f0, primero.length ? primero : fotos.slice(0, 1).length ? fotos.slice(0, 1) : todas.slice(0, 1));
@@ -1144,7 +1146,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
     const primera = rev[0]?.esc ?? -1;
     for (let i = 1; i < n - 1; i++) {
       const esR = rev.some((r) => r.esc === i);
-      caps.push({ from: ini(i), hasta: fin(i), clase: esR ? "respuesta" : primera >= 0 && i > primera ? "extra" : "pista", texto: recap ? `Día ${g.dia!.n}` : primera < 0 ? "" : esR ? (rev.length > 1 ? "¡Aquí está!" : "Respuesta") : i > primera ? "Y ojo" : `Pista ${i}` });
+      caps.push({ from: ini(i), hasta: fin(i), clase: esR ? "respuesta" : primera >= 0 && i > primera ? "extra" : "pista", texto: g.escenas[i].cap ?? (recap ? `Día ${g.dia!.n}` : primera < 0 ? "" : esR ? (rev.length > 1 ? "¡Aquí está!" : "Respuesta") : i > primera ? "Y ojo" : `Pista ${i}`) });
     }
     return { tomas: out, caps, portadaFin };
   }, [g, timing, fps, total, paleta, rev, versus, efectos, usuario, conCara, n, cines, dCine, seguir]);

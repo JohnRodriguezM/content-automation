@@ -214,6 +214,8 @@ export const escenaSchema = z.object({
   segun: z.string().max(40).optional(),
   // fecha → marca en la línea de tiempo que avanza a lo largo del video ("OCT. 2016", "2025")
   fecha: z.string().max(16).optional(),
+  // cap → el letrero de arriba en lugar de "Pista 1" o "Respuesta" cuando el video es un recuento ("Adiós 1", "Se salvó")
+  cap: z.string().max(14).optional(),
   // Versión motion: 1-3 visuales que se reparten la escena
   motion: z.array(motionSchema).min(1).max(3).optional(),
   // Estilo documental: orden de los planos, "f" = siguiente foto, "p" = siguiente pieza (ej. "pfpf").
@@ -278,6 +280,8 @@ export const guionSchema = z.object({
     // Etiqueta de serie arriba a la derecha (ej. "¿De quién es?"); se repite en todos los videos de la serie
     serie: z.string().max(22).optional(),
     foto: z.string().regex(/^\d+\.\d+$/).optional(),
+    // Lo que acompaña a las pistas arriba, si la portada es una afirmación ("Movistar no llega al 2027" → "¿Qué marcas no llegan al 2027?")
+    encabezado: z.string().max(40).optional(),
   }).optional(),
   tema: z.string(),
   pregunta_principal: z.string(),
@@ -296,6 +300,10 @@ export const guionSchema = z.object({
   // E3 (estrategia.md): en los días "con cara" el Radar pone true y el render abre el video con un clip real de John
   // (caras/indice.json, lo elige pipeline/caras.mjs). Sin clips disponibles, el video sale igual que siempre.
   cara: z.boolean().optional(),
+  // Videos de fecha especial (31-dic): cierra John con ESE clip (número de pipeline/caras.mjs, sin apertura) y `despedida` es lo que
+  // sale arriba de él, con confeti ("¡Feliz 2027!")
+  caraCierre: z.number().int().min(1).max(999).optional(),
+  despedida: z.string().min(2).max(24).optional(),
   // Estrategia por red (11-dic): versión para YouTube, cuyo público es 82 % de fuera de Colombia. `titulo` = título del Short;
   // `gancho` = otra narración para la escena del gancho (el render hace una segunda versión, <id>-john-documental-yt.mp4,
   // que es la que sube YouTube); `pantalla` = el título en pantalla de esa escena en la versión de YouTube.
