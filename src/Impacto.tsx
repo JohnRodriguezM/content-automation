@@ -534,7 +534,7 @@ const fotoPortada = (g: Guion): Imagen | undefined => {
 const EtiquetaSerie: React.FC<{ g: Guion }> = ({ g }) => {
   const t = g.portada?.serie ?? (g.dia ? `Día ${g.dia.n}` : "¿De quién es?");
   return (
-    <div style={{ position: "absolute", top: 216, right: 60 }}>
+    <div style={{ position: "absolute", top: g.portada?.serieY ?? 216, right: 60 }}>
       <Pegatina fondo="#FFD21F" tinta="#101014" tam={50} rot={2} quieta>{t}</Pegatina>
     </div>
   );
@@ -628,7 +628,7 @@ const Interrogante: React.FC<{ g: Guion; seed: string; c: Color; versus: [string
   const f = useCurrentFrame();
   const e = useResorte(0, 260, 11);
   const marcas = [...(g.portada?.texto ?? "").matchAll(/\[\[([^\]]+)\]\]/g)].map((m) => m[1]);
-  const corto = versus ? `${versus[0]} vs ${versus[1]}` : marcas.length === 1 && marcas[0].length <= 18 ? marcas[0] : limpio(g.escenas[0].titulo ?? "");
+  const corto = versus ? `${versus[0]} vs ${versus[1]}` : !g.portada?.encabezado && marcas.length === 1 && marcas[0].length <= 18 ? marcas[0] : limpio(g.escenas[0].titulo ?? "");
   return (
     <AbsoluteFill>
       <Fondo c={c} seed={seed} rayos />
@@ -780,8 +780,10 @@ const Cierre: React.FC<{ g: Guion; dur: number; img?: Imagen; usuario: string | 
   );
   return (
     <AbsoluteFill>
-      <Fondo c={AZUL} seed={`cierre-${g.id}`} rayos />
-      {img && !r && (
+      {g.despedida && img ? (
+        <><Relleno img={img} w={W} h={H} dur={dur} seed={`cierre-${g.id}`} /><AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,8,24,.30) 0%, rgba(10,8,24,.52) 40%, rgba(10,8,24,.62) 100%)" }} /></>
+      ) : <Fondo c={AZUL} seed={`cierre-${g.id}`} rayos />}
+      {img && !r && !g.despedida && (
         <div style={{ position: "absolute", inset: 0, opacity: 0.28, mixBlendMode: "luminosity" }}><Relleno img={img} w={W} h={H} dur={dur} seed={`cierre-${g.id}`} /></div>
       )}
       {centro}
@@ -1101,7 +1103,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         const vistas = new Set([p?.busqueda, ...(versus ?? []).map((m, k) => fotoDeMarca(g, m, versus![1 - k])?.busqueda)]);
         const hastaPista = rev[0]?.esc ?? Math.ceil(n / 2);
         const propias = e.imagenes.filter((x) => !vistas.has(x.busqueda));
-        const adelanto = g.escenas.slice(1, hastaPista).flatMap((x) => x.imagenes.slice(0, 1)).filter((x) => !vistas.has(x.busqueda) && !propias.some((y) => y.busqueda === x.busqueda));
+        const adelanto = g.portada?.encabezado ? [] : g.escenas.slice(1, hastaPista).flatMap((x) => x.imagenes.slice(0, 1)).filter((x) => !vistas.has(x.busqueda) && !propias.some((y) => y.busqueda === x.busqueda));
         const formas = ["completa", "tarjeta", "mitad"] as const;
         const tramos = rafagaGancho(propias, adelanto, palabrasDe(timing, 0), portadaFin, b, fps);
         let j = 0;

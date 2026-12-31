@@ -279,6 +279,7 @@ export const guionSchema = z.object({
     foco: z.string().regex(/^\d{1,3}% \d{1,3}%$/).optional(), // qué parte de la foto queda en la portada (el aviso de la marca). La guía lo ofrecía desde el 27-dic y hasta el 30 no hacía nada
     // Etiqueta de serie arriba a la derecha (ej. "¿De quién es?"); se repite en todos los videos de la serie
     serie: z.string().max(22).optional(),
+    serieY: z.number().int().min(200).max(700).optional(), // altura de esa etiqueta cuando la de siempre (216) tapa el aviso de la marca
     foto: z.string().regex(/^\d+\.\d+$/).optional(),
     // Lo que acompaña a las pistas arriba, si la portada es una afirmación ("Movistar no llega al 2027" → "¿Qué marcas no llegan al 2027?")
     encabezado: z.string().max(40).optional(),

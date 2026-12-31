@@ -10,6 +10,7 @@
     "foto": "1.1",
     "foco": "69% 40%",
     "serie": "Adiós 2026",
+    "serieY": 556,
     "encabezado": "¿Qué marcas no llegan al 2027?"
   },
   "tema": "Resumen del 2026 en marcas de Colombia: se van Movistar (la marca pasó a Tigo; anuncio del 15-oct, los usuarios lo ven desde noviembre), la leche Algarra (Gloria Foods suspendió su producción láctea el 16-mar) y la banca de personas de Itaú (más de 250.000 clientes al Banco de Bogotá, 1-ago); cambian de dueño Kokoriko (KKO), Mimo's (Nutresa, 15-may) y Archie's (dejó de ser de Alsea, 1-may); y Presto se salva: liquidación el 13-oct con plata hasta el 31, Nutresa la toma el 5-nov y el 15-dic vuelve a su logo de 1981",
@@ -29,7 +30,13 @@
         },
         {
           "fuente": "commons",
-          "busqueda": "Tienda de Movista al norte de Bog .jpg"
+          "busqueda": "Tienda de Movista al norte de Bog .jpg",
+          "forma": "tarjeta"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "sim-card, microchip, gsm, mobile, telecommunication #71168",
+          "forma": "completa"
         },
         {
           "fuente": "pixabay",
@@ -38,8 +45,13 @@
         },
         {
           "fuente": "pixabay",
+          "busqueda": "tarjeta plástica de pago #185069",
+          "forma": "tarjeta"
+        },
+        {
+          "fuente": "pixabay",
           "busqueda": "donations keeps me going, sign, wallpaper 4k, cool backgrounds, hd wallpaper #4793176",
-          "al": "milagro",
+          "al": "salvó",
           "forma": "tarjeta"
         }
       ],
@@ -48,7 +60,7 @@
         "única",
         "milagro"
       ],
-      "titulo": "No llega al [[2027]]"
+      "titulo": "Una [[se salvó]]"
     },
     {
       "bloque": "contexto",
@@ -57,7 +69,8 @@
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "2018 jun Bá Cund - 11.jpg"
+          "busqueda": "2018 jun Bá Cund - 11.jpg",
+          "forma": "tarjeta"
         }
       ],
       "destacar": [
@@ -108,7 +121,8 @@
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "Banco de Bogotá Btá N (2).jpg"
+          "busqueda": "Banco de Bogotá Btá N (2).jpg",
+          "forma": "tarjeta"
         }
       ],
       "destacar": [
@@ -121,7 +135,7 @@
         {
           "tipo": "dato",
           "valor": "+250.000",
-          "etiqueta": "clientes cambiaron de banco"
+          "etiqueta": "clientes de Itaú cambiaron de banco"
         }
       ]
     },
@@ -147,15 +161,15 @@
           "items": [
             {
               "icono": "edificio",
-              "texto": "Kokoriko · ahora de KKO"
+              "texto": "Kokoriko: un fondo colombiano"
             },
             {
               "icono": "edificio",
-              "texto": "Mimo's · ahora de Nutresa"
+              "texto": "Mimo's: ahora es de Nutresa"
             },
             {
               "icono": "edificio",
-              "texto": "Archie's · ya no es de Alsea"
+              "texto": "Archie's: ya no es mexicana"
             }
           ]
         }
@@ -216,7 +230,7 @@
       "imagenes": [
         {
           "fuente": "pixabay",
-          "busqueda": "color, firework, night, city, colorful #7957849"
+          "busqueda": "firework, fireworks-display, pyrotechnic, celebration, festival #1285264"
         }
       ],
       "destacar": [
