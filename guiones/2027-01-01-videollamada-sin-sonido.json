@@ -6,8 +6,8 @@
   "cine": {
     "musica": "tension",
     "abre": {
-      "id": "telefono",
-      "desde": 0.6
+      "id": "monedas-caen-2",
+      "desde": 1
     }
   },
   "portada": {
@@ -239,7 +239,7 @@
                 "Grok: 39"
               ],
               "al": [
-                "Gemini",
+                "entraron",
                 "ChatGPT",
                 "Claude",
                 "Grok"
@@ -254,7 +254,7 @@
               {
                 "n": "tic",
                 "v": 0.5,
-                "en": "@Gemini"
+                "en": "@entraron"
               },
               {
                 "n": "tic",
@@ -304,14 +304,14 @@
             ]
           },
           {
-            "id": "ensamble-manos",
+            "id": "agentes",
             "al": "reuniones",
             "entra": "empuje",
             "sonidos": [
               {
-                "n": "cine-servo",
+                "n": "cine-oficina",
                 "v": 0.3,
-                "en": 0.1
+                "en": 0
               }
             ]
           },
