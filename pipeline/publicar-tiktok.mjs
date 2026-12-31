@@ -33,6 +33,7 @@ import { randomUUID } from "node:crypto";
 import path from "node:path";
 import { D, DUENO, esDelDueno, esDelDia, etiquetaIA, vaEn, carpetasDe } from "./duenos.mjs";
 import { textosAlDia } from "./textos.mjs";
+import { opcionesCarrusel } from "./carruseles.mjs";
 import { conFirma, firmar } from "./firma.mjs";
 
 const API = "https://zernio.com/api/v1";
@@ -236,7 +237,8 @@ async function avisarHuecos(e, ahora) {
 const CARRUSELES = DUENO !== "john" ? (D.carruseles?.tiktok || []) : [
   // Desde el 28-dic (vía libre de John, 27-dic; prueba T1 de estrategia.md) los dos salen de temas/carruseles-12.json: hits de "¿de quién es?" que
   // nunca tuvieron carrusel (existen desde el 10-dic), con dos diseños repartidos por día. Por qué: a las 12:00, los del 11 al 18-dic pasaron de
-  // 3.400 vistas 7 de 8 veces y los del 22 al 27-dic, 1 de 6; los de duelos (20:45), mediana de ~770. Un día sin entrada = el del corto.
+  // 3.400 vistas 7 de 8 veces y los del 22 al 27-dic, 1 de 6; los de duelos (20:45), mediana de ~770. Un día sin entrada = el primero de
+  // "reserva" que no haya salido (pipeline/carruseles.mjs) y, si se acaba, el del corto.
   { hora: "12:00", corto: "07:30", desde: "2026-12-11", lista: "temas/carruseles-12.json", parte: "dias" },
   { hora: "20:45", corto: "19:30", desde: "2026-12-11", lista: "temas/carruseles-12.json", parte: "noche" },
 ];
@@ -329,24 +331,32 @@ async function carruselesTikTok(e, ahora) {
     if (horas > VENTANA_ARCHIVO || horas < -TARDE) continue;
     // Uno por franja y por día: si el de hoy ya salió (o quedó programado), no se le suma otro
     if (Object.entries(e.posts.tiktok).some(([k, p]) => k.startsWith("carrusel:") && p?.franja === `carrusel ${c.hora}` && hecho(e, "tiktok", k) && (String(p.cuando).startsWith(hoy) || (p.en && fechaBogota(new Date(p.en)) === hoy)))) continue;
-    let elegido = null;
-    if (c.lista) try { const y = JSON.parse(await readFile(c.lista, "utf8"))[c.parte]?.[hoy]; elegido = (typeof y === "string" ? y : y?.id) || null; } catch { /* sin lista: el de siempre */ }
-    if (elegido && hecho(e, "tiktok", `carrusel:${elegido}`)) elegido = null; // ya había salido otro día: va el de siempre
-    const corto = elegido ? { id: elegido } : h.find((x) => x.narrador === D.narrador && esDelDia(x, hoy) && x.franja === c.corto && x.publicado !== true);
-    if (!corto) continue;
-    const clave = `carrusel:${corto.id}`;
-    if (hecho(e, "tiktok", clave)) continue;
+    let lista = null;
+    if (c.lista) try { lista = JSON.parse(await readFile(c.lista, "utf8")); } catch { /* sin lista: el del corto */ }
+    const salio = (id) => hecho(e, "tiktok", `carrusel:${id}`);
+    const candidatos = opcionesCarrusel(lista, c.parte, hoy, salio).map((id) => ({ id, deLista: true }));
+    const corto = h.find((x) => x.narrador === D.narrador && esDelDia(x, hoy) && x.franja === c.corto && x.publicado !== true);
+    if (corto && !salio(corto.id) && !candidatos.some((x) => x.id === corto.id)) candidatos.push({ id: corto.id }); // el último recurso
     const cuando = horas < 0 ? "ahora" : `${hoy}T${c.hora}`;
-    log(`${c.hora} carrusel TT → ${corto.id}`);
-    try {
-      const v = await prepararCarrusel(corto.id, elegido ? `${hoy}T${c.hora}` : "");
-      const post = await crearCarrusel(v, cuando);
-      e.posts.tiktok[clave] = { postId: post?._id, franja: `carrusel ${c.hora}`, cuando, estado: post?.status, url: entrada(post, "tiktok").platformPostUrl || "", en: ahora.toISOString() };
-      log(`  TT ✔ carrusel ${cuando === "ahora" ? "publicado ya" : `programado para las ${c.hora}`}: ${corto.id} (${v.laminas.length} fotos, ${post?.status})`);
-      await resumen(`- TT ✔ carrusel ${c.hora} ${corto.id} (${post?.status})`);
-    } catch (err) {
-      log(`  TT ✘ carrusel ${corto.id}: ${err.message}`);
-      await resumen(`- TT ✘ carrusel ${corto.id}: ${err.message}`);
+    for (const { id, deLista } of candidatos) {
+      log(`${c.hora} carrusel TT → ${id}`);
+      let v;
+      try { v = await prepararCarrusel(id, deLista ? `${hoy}T${c.hora}` : ""); } catch (err) {
+        log(`  TT ✘ carrusel ${id}: ${err.message}`);
+        await resumen(`- TT ✘ carrusel ${id}: ${err.message}`);
+        if (/^no está el carrusel en Drive/.test(err.message)) continue; // sin láminas: el que sigue
+        break; // otra falla (Drive caído, texto): se intenta en la próxima corrida
+      }
+      try {
+        const post = await crearCarrusel(v, cuando);
+        e.posts.tiktok[`carrusel:${id}`] = { postId: post?._id, franja: `carrusel ${c.hora}`, cuando, estado: post?.status, url: entrada(post, "tiktok").platformPostUrl || "", en: ahora.toISOString() };
+        log(`  TT ✔ carrusel ${cuando === "ahora" ? "publicado ya" : `programado para las ${c.hora}`}: ${id} (${v.laminas.length} fotos, ${post?.status})`);
+        await resumen(`- TT ✔ carrusel ${c.hora} ${id} (${post?.status})`);
+      } catch (err) {
+        log(`  TT ✘ carrusel ${id}: ${err.message}`);
+        await resumen(`- TT ✘ carrusel ${id}: ${err.message}`);
+      }
+      break; // uno por franja: si la publicación falló, no se prueba con otro (podría haber quedado creada)
     }
   }
 }

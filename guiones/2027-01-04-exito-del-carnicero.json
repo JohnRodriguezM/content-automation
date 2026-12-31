@@ -1,0 +1,250 @@
+{
+ "id": "2027-01-04-exito-del-carnicero",
+ "pilar": "negocios",
+ "narrador": "john",
+ "portada": {
+  "texto": "¿De quién es el [[Éxito]]?",
+  "dato": "Ni colombiano ni francés",
+  "foto": "1.1",
+  "foco": "93% 50%",
+  "serie": "¿De quién es?"
+ },
+ "tema": "Carrusel del hit del 13-nov (336.282 vistas y 906 seguidores en TikTok): el Éxito pasó del grupo francés Casino a la familia Calleja, de El Salvador, que tiene el 86,84 %; en 2025 multiplicó su utilidad por diez",
+ "pregunta_principal": "¿Notaste el cambio cuando vas a mercar?",
+ "respuesta": [
+  "Calleja",
+  "El Salvador"
+ ],
+ "copy": {
+  "gancho": "El Éxito ya no es colombiano. Tampoco es francés.",
+  "cuerpo": "Un banquero de aquí ofreció 89 centavos de dólar por acción. Una familia de otro país ofreció 90, y por todas. En 2025, con ella al mando, ganó diez veces más que en 2024.",
+  "pregunta": "¿Notaste el cambio cuando vas a mercar?"
+ },
+ "escenas": [
+  {
+   "bloque": "gancho",
+   "narracion": "[curious] El Éxito ya no es colombiano. Tampoco francés. ¿De quién es?",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Exito Colombia.jpg"
+    }
+   ],
+   "destacar": [
+    "Éxito",
+    "colombiano",
+    "francés"
+   ],
+   "titulo": "¿De quién es el [[Éxito]]?"
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "En 2025 ganó diez veces más que en 2024. ¿Quién manda ahí?",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Tienda Exito Sb, Bogotá.jpg"
+    }
+   ],
+   "destacar": [
+    "diez veces más",
+    "¿Quién manda"
+   ],
+   "motion": [
+    {
+     "tipo": "contraste",
+     "antes": {
+      "valor": "$54.786M",
+      "texto": "utilidad 2024",
+      "icono": "dinero"
+     },
+     "despues": {
+      "valor": "$592.108M",
+      "texto": "utilidad 2025",
+      "icono": "dinero"
+     }
+    }
+   ],
+   "fecha": "2025"
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "Nació en Medellín en 1949. Y terminó en manos de un grupo francés: Casino.",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Supermarché Casino (Cusset) 2023-09-10 16-10-06.JPG"
+    }
+   ],
+   "destacar": [
+    "Medellín",
+    "1949",
+    "Casino"
+   ]
+  },
+  {
+   "bloque": "contexto",
+   "narracion": "En 2023, Casino debía unos 6.400 millones de dólares. Tenía que vender.",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Entrée du siège social de Casino.jpg"
+    }
+   ],
+   "destacar": [
+    "6.400 millones",
+    "vender"
+   ],
+   "motion": [
+    {
+     "tipo": "dato",
+     "valor": "US$6.400M",
+     "etiqueta": "deuda de Casino",
+     "icono": "dinero"
+    }
+   ],
+   "fecha": "2023"
+  },
+  {
+   "bloque": "decision",
+   "narracion": "Jaime Gilinski ofreció 89 centavos de dólar por acción. Una familia ofreció 90. Y por todas.",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Tienda éxito en Portal Suba Btá.jpg"
+    }
+   ],
+   "destacar": [
+    "89 centavos",
+    "90",
+    "por todas"
+   ],
+   "motion": [
+    {
+     "tipo": "contraste",
+     "antes": {
+      "valor": "US$0,89",
+      "texto": "Jaime Gilinski",
+      "icono": "dinero"
+     },
+     "despues": {
+      "valor": "US$0,90",
+      "texto": "una familia",
+      "icono": "dinero"
+     }
+    }
+   ],
+   "fecha": "2023"
+  },
+  {
+   "bloque": "decision",
+   "narracion": "Esa familia empezó con un carnicero, en el primer supermercado de su país.",
+   "imagenes": [
+    {
+     "fuente": "pixabay",
+     "busqueda": "butcher, raw beef, meat, beef cut, knife #5045982"
+    }
+   ],
+   "destacar": [
+    "un carnicero",
+    "primer supermercado"
+   ]
+  },
+  {
+   "bloque": "consecuencia",
+   "narracion": "Con un préstamo compraron esa tienda. Hoy tienen más de 100.",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Super Selectos.jpg"
+    }
+   ],
+   "destacar": [
+    "un préstamo",
+    "más de 100"
+   ],
+   "motion": [
+    {
+     "tipo": "dato",
+     "valor": "+100",
+     "etiqueta": "supermercados en su país",
+     "icono": "edificio"
+    }
+   ]
+  },
+  {
+   "bloque": "aprendizaje",
+   "narracion": "[excited] Son los Calleja, de El Salvador. Se quedaron con casi el 87 % del Éxito.",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Complete Skyline 2011.jpg"
+    }
+   ],
+   "destacar": [
+    "Calleja",
+    "El Salvador",
+    "87 %"
+   ],
+   "motion": [
+    {
+     "tipo": "dato",
+     "valor": "86,84 %",
+     "etiqueta": "del Éxito es de los Calleja",
+     "progreso": 0.8684
+    }
+   ]
+  },
+  {
+   "bloque": "cierre",
+   "narracion": "¿Notaste el cambio cuando vas a mercar?",
+   "imagenes": [
+    {
+     "fuente": "commons",
+     "busqueda": "Tienda Exito Sb, Bogotá.jpg"
+    }
+   ],
+   "destacar": [
+    "cambio"
+   ]
+  }
+ ],
+ "caption": "El Éxito nació en Medellín en 1949, pasó a manos del grupo francés Casino y desde enero de 2024 lo controla la familia Calleja, dueña de Súper Selectos en El Salvador, con el 86,84 % (Valora Analitik).\n\nCasino tenía una deuda cercana a US$6.400 millones y salió a vender. Jaime Gilinski ofreció US$0,89 por acción por el 51 %; los Calleja, US$0,90 por el 100 % (El Colombiano, oct. 2023; Bloomberg Línea). Daniel Calleja era carnicero en el primer supermercado de El Salvador, y la familia compró esa tienda con un préstamo (Valora Analitik).\n\nLa utilidad del Éxito pasó de $54.786 millones en 2024 a $592.108 millones en 2025; la empresa lo explica por más margen, menos gastos y negocios como Viva, Tuya y Puntos Colombia (Portafolio). Entre enero y septiembre de 2026 ganó $436.613 millones, 14 % más que un año antes (Forbes Colombia, 11 nov. 2026).\n\nFuentes: Valora Analitik, El Colombiano, Bloomberg Línea, Portafolio, Forbes Colombia (11 nov. 2026).",
+ "hashtags": [
+  "#AlmacenesExito",
+  "#Exito",
+  "#Supermercados",
+  "#DeQuienEs",
+  "#MarcasDeColombia"
+ ],
+ "fuentes": [
+  {
+   "afirmacion": "Calleja queda con el 86,84 % de Grupo Éxito; precio final US$0,9053 por acción",
+   "url": "https://www.valoraanalitik.com/?p=352155"
+  },
+  {
+   "afirmacion": "Gilinski ofreció US$0,89 por acción (por el 51 %); Calleja US$0,90 por el 100 %; deuda de Casino de unos US$6.400 millones",
+   "url": "https://www.elcolombiano.com/negocios/el-exito-tiene-comprador-y-no-es-jaime-gilinski-IB22679562"
+  },
+  {
+   "afirmacion": "Casino vende su parte del Éxito por US$556 millones",
+   "url": "https://www.bloomberglinea.com/2023/10/16/casino-vendera-su-participacion-en-la-red-colombiana-exito-por-us556-millones/"
+  },
+  {
+   "afirmacion": "Daniel Calleja, carnicero en el primer supermercado de El Salvador, compró la tienda con un préstamo; Súper Selectos tiene más de 100 tiendas",
+   "url": "https://www.valoraanalitik.com/carlos-calleja-historia-de-exito-de-el-salvador/"
+  },
+  {
+   "afirmacion": "Utilidad neta 2024: $54.786 millones",
+   "url": "https://www.portafolio.co/negocios/empresas/grupo-exito-cerro-2024-con-ingresos-consolidados-de-21-9-billones-creciendo-un-6-624724"
+  },
+  {
+   "afirmacion": "Utilidad neta 2025: $592.108 millones, diez veces la de 2024",
+   "url": "https://www.portafolio.co/negocios/comercio/grupo-exito-alcanzo-ingresos-por-22-billones-en-2025-y-multiplico-por-10-su-utilidad-neta-488992"
+  },
+  {
+   "afirmacion": "Enero a septiembre de 2026: utilidad de $436.613 millones (+14 %); Carlos Calleja sigue como presidente ejecutivo",
+   "url": "https://forbes.co/2026/11/11/negocios/grupo-exito-gano-436-000-millones-hasta-septiembre-14-mas-que-un-ano-atras/"
+  }
+ ]
+}

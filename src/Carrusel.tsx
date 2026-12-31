@@ -212,6 +212,7 @@ const LaminaEscena: React.FC<{ g: Guion; e: Escena; lamina: number; total: numbe
   );
 };
 
+// 31-dic: la última lámina pide seguir y dice por qué, como la de color. No lo pedía, y con ella Primax hizo 52.424 vistas y 61 seguidores.
 const Cierre: React.FC<{ g: Guion; usuario: string | null; lamina: number; total: number }> = ({ g, usuario, lamina, total }) => {
   const fuentes = (g.caption ?? "").split("\n").find((l) => l.startsWith("Fuentes:"));
   const pregunta = g.copy?.pregunta ?? (g.pregunta_principal && g.pregunta_principal !== "-" ? g.pregunta_principal : limpiar(g.escenas[g.escenas.length - 1].narracion));
@@ -222,9 +223,12 @@ const Cierre: React.FC<{ g: Guion; usuario: string | null; lamina: number; total
         <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: pregunta.length <= 40 ? 104 : 84, lineHeight: 1.05, color: "#fff", textTransform: "uppercase", marginTop: 24 }}>{pregunta}</div>
         <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 30, color: "rgba(255,255,255,0.8)", marginTop: 40, lineHeight: 1.4 }}>Respóndeme en los comentarios<br />y guárdalo para después.</div>
       </div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 860, display: "flex", flexDirection: "column", alignItems: "center", gap: 22 }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: g.narrador === "john" ? 800 : 860, display: "flex", flexDirection: "column", alignItems: "center", gap: 22 }}>
         <Marca narrador={g.narrador} tam={1.25} />
-        {usuario && <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: 60, color: "#fff" }}>{usuario}</div>}
+        {g.narrador === "john" && <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: 64, lineHeight: 1.1, color: AMARILLO, textTransform: "uppercase", textAlign: "center", marginTop: 6 }}>Cada día te cuento<br />de quién es lo que compras</div>}
+        {usuario && (g.narrador === "john"
+          ? <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: 50, color: "#fff" }}>Toca el <span style={{ background: ROJO, borderRadius: 40, padding: "0 20px 4px" }}>+</span> y sigue a {usuario}</div>
+          : <div style={{ fontFamily: GRUESA, fontWeight: 700, fontSize: 60, color: "#fff" }}>{usuario}</div>)}
         {g.narrador !== "john" && <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 28, color: "rgba(255,255,255,0.8)", textAlign: "center" }}>Cada día explicamos por dentro<br />un negocio de Colombia</div>}
       </div>
       {fuentes && <div style={{ position: "absolute", left: 56, right: 56, bottom: 96, fontFamily: MONO, fontSize: 20, color: "rgba(255,255,255,0.55)", textAlign: "center", lineHeight: 1.4 }}>{fuentes}</div>}

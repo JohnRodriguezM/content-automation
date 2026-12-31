@@ -5,7 +5,7 @@
   "portada": {
     "texto": "¿Quién es el dueño de [[Mabe]]?",
     "dato": "3.800 neveras al día",
-    "foto": "1.1",
+    "foto": "3.1",
     "serie": "¿De quién es?"
   },
   "tema": "Mabe hace 3.800 neveras al día en Manizales (55 % se exporta) desde que en 1993 compró Polarix; es mexicana (1946, Egon Mabardi y Francisco Berrondo) y casi la mitad (48 %) es de la china Haier desde 2016",
@@ -16,13 +16,13 @@
       "narracion": "[serious] En Manizales salen 3.800 neveras cada día. Pero la empresa que las hace no es colombiana. ¿Adivinas de dónde es?",
       "imagenes": [
         {
-          "busqueda": "Manizales",
+          "busqueda": "Manizales.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "refrigerator",
+          "busqueda": "Panasonic HOME REFRIGERATOR NR-C320WP-N.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -38,7 +38,7 @@
       "narracion": "Llegó en 1993, cuando compró una fábrica de neveras en Manizales.",
       "imagenes": [
         {
-          "busqueda": "Catedral de Manizales",
+          "busqueda": "Catedral de Manizales.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -60,7 +60,7 @@
       "narracion": "Más de la mitad de lo que produce allí se exporta.",
       "imagenes": [
         {
-          "busqueda": "Open refrigerator with food at night",
+          "busqueda": "Open refrigerator with food at night.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -84,7 +84,7 @@
       "narracion": "Allí trabajan unas 1.500 personas.",
       "imagenes": [
         {
-          "busqueda": "Manizales",
+          "busqueda": "Manizales.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -107,7 +107,7 @@
       "narracion": "[pause] Su nombre sale de los apellidos de sus fundadores: Mabardi y Berrondo.",
       "imagenes": [
         {
-          "busqueda": "Manizales de noche",
+          "busqueda": "Manizales de noche.png",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -128,7 +128,7 @@
       "narracion": "Mabe es mexicana: nació en 1946 en Ciudad de México.",
       "imagenes": [
         {
-          "busqueda": "Mexico City skyline",
+          "busqueda": "Mexico City skyline.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -151,7 +151,7 @@
       "narracion": "[thoughtful] Y casi la mitad es de la china Haier, que en 2016 compró el negocio de electrodomésticos de GE.",
       "imagenes": [
         {
-          "busqueda": "Haier",
+          "busqueda": "Haier Products.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -175,7 +175,7 @@
       "narracion": "¿Mabe o Haceb?",
       "imagenes": [
         {
-          "busqueda": "Catedral de Manizales",
+          "busqueda": "Catedral de Manizales.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -188,7 +188,7 @@
   "hashtags": [
     "#DeQuienEs",
     "#Mabe",
-    "#Haier",
+    "#Neveras",
     "#Manizales",
     "#Negocios",
     "#Colombia"
@@ -214,5 +214,11 @@
   "respuesta": [
     "mexicana",
     "México"
-  ]
+  ],
+  "copy": {
+    "gancho": "En Manizales salen 3.800 neveras cada día. Y la empresa que las hace no es colombiana.",
+    "cuerpo": "Más de la mitad se exporta. Su nombre sale de dos apellidos, y casi la mitad es de un gigante de otro continente.",
+    "pregunta": "¿Mabe o Haceb?",
+    "busqueda": "¿Quién es el dueño de Mabe?"
+  }
 }

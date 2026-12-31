@@ -16,16 +16,12 @@
       "narracion": "[curious] La lechera más grande de Colombia no tiene un dueño.",
       "imagenes": [
         {
-          "busqueda": "Montbéliard dairy cows",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "pixabay",
+          "busqueda": "vaca lechera holstein #234835"
         },
         {
-          "busqueda": "Milk tank truck Mercedes-Benz",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "pixabay",
+          "busqueda": "tarros de leche en finca #1809238"
         }
       ],
       "destacar": [
@@ -40,13 +36,11 @@
     },
     {
       "bloque": "contexto",
-      "narracion": "En 1964, 60 lecheros de Donmatías, Antioquia, se juntaron para vender su leche juntos.",
+      "narracion": "En 1964, unos 60 lecheros de Donmatías, Antioquia, se juntaron para vender su leche juntos.",
       "imagenes": [
         {
-          "busqueda": "Parque de Donmatías",
           "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "busqueda": "Parque de Donmatías.jpg"
         }
       ],
       "destacar": [
@@ -77,10 +71,8 @@
       "narracion": "Según El Colombiano, en 2025 Colanta recogió uno de cada cuatro litros de la leche formal del país.",
       "imagenes": [
         {
-          "busqueda": "Cows near Kiel",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "pixabay",
+          "busqueda": "vacas en potrero #2641195"
         }
       ],
       "destacar": [
@@ -103,10 +95,8 @@
       "narracion": "Facturó 4,68 billones de pesos y fue la mayor exportadora de lácteos.",
       "imagenes": [
         {
-          "busqueda": "dairy products supermarket",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "pixabay",
+          "busqueda": "leche servida en vaso #1379822"
         }
       ],
       "destacar": [
@@ -127,10 +117,8 @@
       "narracion": "[pause] Y a sus productores les pagó unos 100 pesos más por litro que el mercado.",
       "imagenes": [
         {
-          "busqueda": "Milk churns",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "pixabay",
+          "busqueda": "cantinas de leche en granja #3381290"
         }
       ],
       "destacar": [
@@ -151,10 +139,8 @@
       "narracion": "[thoughtful] ¿Por qué? Porque Colanta es una cooperativa. Sus dueños son 4.127 campesinos asociados.",
       "imagenes": [
         {
-          "busqueda": "Milk churn stand with churns",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "pixabay",
+          "busqueda": "cantina de leche metálica #4585830"
         }
       ],
       "destacar": [
@@ -174,10 +160,8 @@
       "narracion": "¿En tu casa es Colanta o Alpina?",
       "imagenes": [
         {
-          "busqueda": "Montbéliard dairy cows in Mont Pèlerin",
-          "fuente": "commons",
-          "modo": "relleno",
-          "filtro": "ninguno"
+          "fuente": "pixabay",
+          "busqueda": "vaca lechera holstein #234835"
         }
       ],
       "destacar": []
@@ -186,7 +170,7 @@
   "caption": "Colanta nació el 19 de abril de 1964 en Donmatías (Antioquia), cuando 60 productores de leche se unieron en una cooperativa, según Semana. Hoy tiene 4.127 asociados y 2.523 productores no asociados: 6.650 familias vinculadas.\n\nSegún El Colombiano, en 2025 recogió 866,8 millones de litros, el 25 % de la producción formal del país; facturó 4,68 billones de pesos (+13,2 %) y fue el mayor exportador de lácteos de Colombia. Pagó a sus productores unos 100 pesos más por litro que el promedio del mercado.\n\nFuentes: El Colombiano (18 mar. 2026), Semana.\n\n¿En tu casa es Colanta o Alpina?\n\nSíguenos: cada día contamos una decisión que cambió una empresa.",
   "hashtags": [
     "#Colanta",
-    "#Cooperativa",
+    "#Lacteos",
     "#Leche",
     "#Antioquia",
     "#Negocios",
@@ -201,5 +185,14 @@
       "afirmacion": "2025: ingresos de 4,68 billones (+13,2 %); 866,8 millones de litros (25 % de la producción formal); 4.127 asociados; unos 100 pesos más por litro que el promedio; mayor exportador de lácteos",
       "url": "https://www.elcolombiano.com/negocios/colanta-resultados-2025-crecimiento-ingresos-sector-lacteo-colombia-AD34731742"
     }
+  ],
+  "copy": {
+    "gancho": "La lechera más grande de Colombia no tiene un dueño.",
+    "cuerpo": "Recoge uno de cada cuatro litros de la leche formal del país y paga unos 100 pesos más por litro que el mercado. ¿Por qué?",
+    "pregunta": "¿En tu casa es Colanta o Alpina?",
+    "busqueda": "¿De quién es Colanta?"
+  },
+  "respuesta": [
+    "cooperativa"
   ]
 }

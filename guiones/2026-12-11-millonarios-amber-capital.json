@@ -16,13 +16,13 @@
       "narracion": "[curious] Este año ofrecieron hasta 80 millones de dólares por Millonarios. Y quien decide no es colombiano. ¿Sabes quién?",
       "imagenes": [
         {
-          "busqueda": "Estadio El Campín Bogotá",
+          "busqueda": "Bogotá Estadio.JPG",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Skyline downtown Bogota",
+          "busqueda": "Skyline downtown Bogota.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -38,7 +38,7 @@
       "narracion": "La oferta era por el 86 % del club.",
       "imagenes": [
         {
-          "busqueda": "Estadio El Campín Bogotá",
+          "busqueda": "Bogotá iluminación El Campín.JPG",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -64,7 +64,7 @@
       "narracion": "En octubre, un grupo interesado se retiró.",
       "imagenes": [
         {
-          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "busqueda": "Panorama del Centro Internacional de Bogotá.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -87,7 +87,7 @@
       "narracion": "[pause] En febrero, la Supersociedades multó a un francés con 40 millones de pesos.",
       "imagenes": [
         {
-          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "busqueda": "Bogotá Calle 100 entre 11 y 15.JPG",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -111,7 +111,7 @@
       "narracion": "No avisó a tiempo que controla el club.",
       "imagenes": [
         {
-          "busqueda": "Estadio El Campín Bogotá",
+          "busqueda": "Nemesio Camacho El Campín, foto panorámica.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -134,7 +134,7 @@
       "narracion": "Es Joseph Oughourlian. Desde 2015, su fondo tiene más del 85 %.",
       "imagenes": [
         {
-          "busqueda": "Skyline downtown Bogota",
+          "busqueda": "Skyline downtown Bogota.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -165,13 +165,13 @@
       "narracion": "[serious] Ese fondo se llama Amber Capital, y lo fundó él mismo.",
       "imagenes": [
         {
-          "busqueda": "Estadio El Campín Bogotá",
+          "busqueda": "Estadio Nemesio Camacho El Campín.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
         },
         {
-          "busqueda": "Skyline downtown Bogota",
+          "busqueda": "Skyline downtown Bogota.jpg",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -193,7 +193,7 @@
       "narracion": "¿Tú lo venderías o no?",
       "imagenes": [
         {
-          "busqueda": "Estadio El Campín Bogotá",
+          "busqueda": "Estadio El Campin costado suroccidental.JPG",
           "fuente": "commons",
           "modo": "relleno",
           "filtro": "ninguno"
@@ -230,5 +230,11 @@
   ],
   "respuesta": [
     "Amber Capital"
-  ]
+  ],
+  "copy": {
+    "gancho": "En 2026 ofrecieron hasta 80 millones de dólares por Millonarios.",
+    "cuerpo": "En octubre, un grupo interesado se retiró. Y quien decide si vende no es colombiano: en febrero lo multaron por no avisar a tiempo que controla el club.",
+    "pregunta": "¿Tú venderías a Millonarios?",
+    "busqueda": "¿Quién es el dueño de Millonarios?"
+  }
 }

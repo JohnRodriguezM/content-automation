@@ -178,7 +178,10 @@
     {
       "bloque": "cierre",
       "narracion": "Sígueme, que ya viene Oxxo contra Farmatodo.",
-      "destacar": ["Oxxo", "Farmatodo"],
+      "destacar": [
+        "Oxxo",
+        "Farmatodo"
+      ],
       "imagenes": [
         {
           "fuente": "commons",
@@ -227,7 +230,7 @@
   ],
   "copy": {
     "gancho": "Movistar ya no existe en Colombia 📵 Y por la parte más chiquita pagaron más que por la grande.",
-    "cuerpo": "En febrero compraron la de los españoles. En abril, la del Estado. Y detrás de todo hay un solo hombre, que no es colombiano ni español.",
+    "cuerpo": "En febrero de 2026 compraron la parte de los españoles. En abril, la del Estado. Y detrás de todo hay un solo hombre, que no es colombiano ni español.",
     "busqueda": "¿Quién compró Movistar en Colombia?",
     "pregunta": "¿Tú qué eres: Claro, Tigo, WOM o te quedaste huérfano de Movistar?",
     "envio": "al que todavía dice que tiene Movistar"
