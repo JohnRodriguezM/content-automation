@@ -1,0 +1,262 @@
+{
+  "id": "2027-01-01-alkosto-contra-homecenter-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué marca tiene el dueño de [[Alkosto]] en tu casa?",
+    "dato": "Seguro la tienes",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de Alkosto contra Homecenter: el Grupo Corbeta (familia Mejía, Medellín), dueño de Alkosto y Ktronix, tiene hace más de 20 años su propia marca de electrodomésticos, Kalley (televisores, neveras, aires y celulares); en 2026 esperaba cerrar con 560.000 televisores y suma 10 millones de pequeños electrodomésticos vendidos (La República, 21 sep. 2026)",
+  "pregunta_principal": "¿Qué marca propia tiene el dueño de Alkosto?",
+  "respuesta": [
+    "Kalley"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Alkosto vende más del doble que Homecenter. Pero su dueño tiene una marca que seguro tienes en casa. ¿Cuál?",
+      "titulo": "La tienes [[en casa]]",
+      "destacar": [
+        "más del doble",
+        "en casa"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Alkosto precios muy bajos.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto C170 Bog.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "living-room, television, tv, media-console, interior #2616543",
+          "al": "casa"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Dueño de Alkosto: [[su marca]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Alkosto es del Grupo Corbeta, de la familia Mejía, de Medellín.",
+      "destacar": [
+        "Grupo Corbeta"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto Suba Btá.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Familia [[Mejía]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hace más de 20 años creó su propia marca de electrodomésticos.",
+      "destacar": [
+        "20 años"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "smart-tv, television, screen, display, monitor #627876"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+20",
+          "etiqueta": "años con marca propia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Hoy tiene televisores, neveras, aires y hasta celulares.",
+      "destacar": [
+        "celulares"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "refrigerator, fridge, interior, food, milk #1868175"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "air-conditioner, air-conditioning, hvac, cooling, climate-control #6605973"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "tv",
+              "texto": "Televisores"
+            },
+            {
+              "icono": "edificio",
+              "texto": "Neveras y aires"
+            },
+            {
+              "icono": "celular",
+              "texto": "Celulares"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y la vende en sus tiendas: Alkosto y Ktronix.",
+      "destacar": [
+        "Alkosto",
+        "Ktronix"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto Cll 10 Av nqs Btá.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "En [[sus tiendas]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Kalley. En 2026 esperaba cerrar con 560.000 televisores.",
+      "destacar": [
+        "Kalley",
+        "560.000"
+      ],
+      "fecha": "2026",
+      "segun": "según La República",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "tv set, tv, television, screen, cinema #4308538"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "560.000",
+          "etiqueta": "televisores Kalley en 2026",
+          "icono": "tv"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y suma 10 millones de pequeños electrodomésticos vendidos.",
+      "destacar": [
+        "10 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "blender, appliance, kitchen, ice, glass #10935"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10M",
+          "etiqueta": "pequeños electrodomésticos",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien vio la parte 1.",
+      "destacar": [
+        "parte 1"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Alkosto precios muy bajos.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Quién es el dueño de Kalley? Kalley es la marca propia de electrodomésticos del Grupo Corbeta, el grupo de la familia Mejía de Medellín que también es dueño de Alkosto, Ktronix y AKT (Pulzo, 23 may. 2023; Valora Analitik, 8 mar. 2024; Las2orillas, 31 may. 2026). Nació a comienzos de los 2000 y en 2023 cumplía 20 años (Portafolio, 31 oct. 2023).\n\nHoy vende televisores, neveras, aires acondicionados, ventiladores, pequeños electrodomésticos y celulares (Valora Analitik, 8 mar. 2024; La República, 21 sep. 2026), y se consigue en Alkosto y Ktronix (Alkosto.com; Ktronix.com). Su CEO, Miguel Londoño, dijo que en 2026 cerrarían con 560.000 televisores y que desde el inicio han vendido 10 millones de pequeños electrodomésticos (La República, 21 sep. 2026).\n\nFuentes: La República (21 sep. 2026), Las2orillas (31 may. 2026), Valora Analitik (8 mar. 2024), Portafolio (31 oct. 2023), Pulzo (23 may. 2023), Alkosto.com, Ktronix.com.",
+  "hashtags": [
+    "#Alkosto",
+    "#Electrodomesticos",
+    "#Televisores",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Kalley es del Grupo Corbeta (familia Mejía, Medellín, fundado en 1938), dueño también de Alkosto; Kalley nació en 2001",
+      "url": "https://www.pulzo.com/economia/quien-es-dueno-kalley-marca-hermana-alkosto-akt-motos-ktronix-PP2816014"
+    },
+    {
+      "afirmacion": "Kalley nació en 2002 y hace parte del Grupo Corbeta, dueño de Alkosto y AKT",
+      "url": "https://www.las2orillas.co/el-mundial-2026-desato-la-venta-de-televisores-en-colombia-kalley-y-exito-se-pelean-millones/"
+    },
+    {
+      "afirmacion": "Kalley, del Grupo Corbeta de la familia Mejía (dueños de Alkosto, Ktronix y AKT); se vende en Alkosto, Ktronix y Grupo Éxito; más de 300 productos",
+      "url": "https://www.las2orillas.co/kalley-la-apuesta-de-electrodomesticos-de-los-mejia-duenos-de-alkosto-que-termino-una-de-las-mas-vendidas-del-pais/"
+    },
+    {
+      "afirmacion": "Kalley, del Grupo Corbeta, 20 años en el mercado; televisores, neveras, aires, ventilación, pequeños electrodomésticos y celulares",
+      "url": "https://es-us.finanzas.yahoo.com/noticias/entrevista-marca-kalley-grupo-corbeta-160000813.html"
+    },
+    {
+      "afirmacion": "Kalley cumple 20 años en octubre de 2023; televisores su categoría principal; celulares",
+      "url": "https://www.portafolio.co/negocios/empresas/kalley-planes-para-hacer-crecer-el-mercado-591583"
+    },
+    {
+      "afirmacion": "CEO Miguel Londoño (21 sep. 2026): 'En televisores, este año vamos a cerrar con 560.000 unidades'; 10 millones de pequeños electrodomésticos vendidos desde el inicio; ventiladores, aires, neveras",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-miguel-londono-ceo-de-kalley-sobre-las-ventas-en-medio-del-fenomeno-de-el-nino-4484720"
+    },
+    {
+      "afirmacion": "El Grupo Corbeta (Colombiana de Comercio) es de la familia Mejía de Medellín y es dueño de Alkosto y Ktronix",
+      "url": "https://www.elcolombiano.com/forjadores/historia-grupo-corbeta-empresas-medellin-FJ19670252"
+    },
+    {
+      "afirmacion": "Alkosto vende televisores Kalley",
+      "url": "https://www.alkosto.com/tv-video/televisores/tv-kalley/c/BI_T004_ALKOS"
+    },
+    {
+      "afirmacion": "Ktronix vende la marca Kalley",
+      "url": "https://www.ktronix.com/marcas/kalley/c/kalley"
+    },
+    {
+      "afirmacion": "Alkosto vende más del doble que Homecenter: $14,58 billones contra $6,94 billones en 2025 (Supersociedades)",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    }
+  ],
+  "copy": {
+    "gancho": "El dueño de Alkosto no solo vende televisores 📺 También tiene su propia marca, y seguro la has visto en alguna sala.",
+    "cuerpo": "La creó la misma familia hace más de 20 años. Hoy tiene de todo: neveras, aires y hasta celulares.",
+    "busqueda": "¿Qué marcas tiene el dueño de Alkosto?",
+    "envio": "al que compró el televisor más barato del Black Friday"
+  },
+  "fijado": "¿Dónde compraste el televisor de tu sala? 1️⃣ Alkosto o 2️⃣ otra tienda. Escribe tu número 👇"
+}
