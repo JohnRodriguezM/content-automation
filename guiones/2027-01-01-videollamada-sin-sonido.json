@@ -4,11 +4,7 @@
   "narrador": "john",
   "plantilla": "cine",
   "cine": {
-    "musica": "tension",
-    "abre": {
-      "id": "monedas-caen-2",
-      "desde": 1
-    }
+    "musica": "tension"
   },
   "portada": {
     "texto": "La videollamada\nque no [[sonaba]]",
@@ -31,17 +27,6 @@
       "cine": {
         "tomas": [
           {
-            "id": "monedas-caen-2",
-            "desde": 1,
-            "sonidos": [
-              {
-                "n": "cine-golpe",
-                "v": 0.26,
-                "en": 0
-              }
-            ]
-          },
-          {
             "id": "telefono",
             "desde": 0.6,
             "vivo": {
@@ -52,16 +37,28 @@
             },
             "sonidos": [
               {
-                "n": "ping",
-                "v": 0.5,
-                "en": "@oyes"
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
               }
-            ],
-            "al": "video"
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "Lo",
+            "desde": 0.9,
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.1
+              }
+            ]
           },
           {
             "id": "red-dentro",
-            "al": "Por",
+            "al": "Por#2",
             "entra": "empuje",
             "sonidos": [
               {
