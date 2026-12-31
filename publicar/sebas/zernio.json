@@ -1100,6 +1100,14 @@
         "estado": "scheduled",
         "url": "",
         "en": "2026-12-30T22:50:40.234Z"
+      },
+      "2026-12-30-urf-revisa-usura-2027": {
+        "postId": "6b35a1413f748bc669b3afc7",
+        "franja": "21:00",
+        "cuando": "2026-12-30T21:00",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2026-12-31T00:26:29.622Z"
       }
     },
     "youtube": {
@@ -1963,9 +1971,17 @@
         "postId": "6b358b16adcfbd7f2d345d4a",
         "franja": "19:30",
         "cuando": "2026-12-30T19:30",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=hkk3b94k6vA",
+        "en": "2026-12-30T22:50:40.234Z"
+      },
+      "2026-12-30-urf-revisa-usura-2027": {
+        "postId": "6b35a1423f748bc669b3afd6",
+        "franja": "21:00",
+        "cuando": "2026-12-30T21:00",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-30T22:50:40.234Z"
+        "en": "2026-12-31T00:26:29.622Z"
       }
     }
   },
