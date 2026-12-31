@@ -1,0 +1,202 @@
+{
+  "id": "2027-01-02-retencion-compras-557000",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Retención en compras desde [[$557.000]]",
+    "dato": "Base de 10 UVT en 2027",
+    "foto": "1.1",
+    "serie": "UVT 2027 · 3/7"
+  },
+  "tema": "Base mínima de retención en la fuente por compras en 2027: 10 UVT, unos $557.000 con la UVT de $55.673 (Decreto 572 de 2025, que la bajó de 27 UVT); tarifa general 2,5 % para declarantes y 3,5 % para no declarantes; solo retiene el agente de retención; la nulidad del decreto sigue en curso en el Consejo de Estado",
+  "pregunta_principal": "¿Desde qué valor se hace retención en la fuente por compras en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Compras de 557.000 pesos o más ya llevan retención.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "Compras"
+        }
+      ],
+      "destacar": [
+        "557.000 pesos"
+      ],
+      "titulo": "Retención desde [[$557.000]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es la base mínima de retención por compras en 2027: 10 UVT.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 UVT"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El Decreto 572 de 2025 la bajó de 27 a 10 UVT.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "27 a 10"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "27 UVT",
+            "texto": "base hasta mayo de 2025",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "10 UVT",
+            "texto": "base desde junio de 2025",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La tarifa general: 2,5 % si el vendedor declara renta y 3,5 % si no.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,5 %",
+        "3,5 %"
+      ],
+      "segun": "según Gerencie",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "2,5 % si declara renta"
+            },
+            {
+              "icono": "dinero",
+              "texto": "3,5 % si no declara"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Ojo: solo aplica si tu negocio es agente de retención.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "agente de retención"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[sighs] Y el decreto sigue demandado. En 2026 estuvo suspendido unas semanas.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "demandado"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Pon la base de 2027 en tu sistema antes de la primera compra del año. Revísalo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "base de 2027"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Actualiza la [[base]] en tu sistema",
+          "icono": "celular"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu sistema ya retiene desde 557.000 pesos?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La base mínima de retención en la fuente por compras es de 10 UVT. Con la UVT de 2027 en 55.673 pesos, son unos 557.000 pesos, según Gerencie y Actualícese. Esa base la bajó de 27 a 10 UVT el Decreto 572 del 28 de mayo de 2025, vigente desde el 1 de junio de 2025.\n\nLa tarifa general por compras es del 2,5 % si el vendedor es declarante de renta y del 3,5 % si no lo es, según Gerencie. Solo practica retención quien es agente de retención. El Consejo de Estado suspendió el decreto el 7 de mayo de 2026 y revocó esa suspensión el 2 de junio; el proceso de nulidad sigue en curso, así que la tabla podría cambiar. Revisa tu caso con tu contador.\n\nFuentes: Gerencie (18 dic. 2026); Actualícese (2026).",
+  "hashtags": [
+    "#RetencionEnLaFuente",
+    "#UVT2027",
+    "#DIAN",
+    "#Pymes",
+    "#Contabilidad"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Tabla de retención 2027 (UVT 55.673): compras generales base 10 UVT ($557.000), 2,5 % declarantes y 3,5 % no declarantes; servicios generales base 2 UVT ($111.000), 4 % declarantes y 6 % no declarantes; hoteles y restaurantes base 2 UVT, 3,5 %; honorarios y comisiones sin base mínima; Decreto 572 de 2025 suspendido el 7 de mayo de 2026, suspensión revocada el 2 de junio de 2026, nulidad en curso",
+      "url": "https://www.gerencie.com/tabla-de-retencion-en-la-fuente-2027.html"
+    },
+    {
+      "afirmacion": "Retención por compras: base de 10 UVT desde el 1 de junio de 2025 por el Decreto 0572 del 28 de mayo de 2025 (antes 27 UVT); con UVT de 55.673 son unos 557.000 pesos; entre el 8 de mayo y el 30 de junio de 2026 volvió a 27 UVT por una suspensión provisional",
+      "url": "https://actualicese.com/retencion-en-la-fuente-por-compras/"
+    }
+  ]
+}

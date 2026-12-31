@@ -1,0 +1,209 @@
+{
+  "id": "2027-01-02-no-responsable-iva-194-millones",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Sin IVA hasta [[$194 millones]]",
+    "dato": "Tope 2027 de no responsables",
+    "foto": "1.1",
+    "serie": "UVT 2027 · 7/7"
+  },
+  "tema": "Tope para ser no responsable de IVA en 2027: 3.500 UVT = $194.855.500 de ingresos brutos gravados (2026: $183.309.000), en el año anterior o en el actual; además un solo establecimiento, sin franquicias, sin contratos ni consignaciones de 3.500 UVT o más (par. 3 art. 437 ET)",
+  "pregunta_principal": "¿Hasta cuánto puede vender una persona natural en 2027 sin ser responsable de IVA?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Pasa de 194 millones en ventas y te toca cobrar IVA.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "IVA"
+        }
+      ],
+      "destacar": [
+        "194 millones"
+      ],
+      "titulo": "IVA desde [[$194 M]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el tope para seguir como no responsable si eres persona natural: 3.500 UVT.",
+      "imagenes": [
+        {
+          "busqueda": "Market in Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3.500 UVT"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Con la UVT de 2027 son 194.855.500 pesos. En 2026 eran 183.309.000.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "194.855.500"
+      ],
+      "segun": "según Actualícese",
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$183,3 M",
+            "texto": "tope 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$194,8 M",
+            "texto": "tope 2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero no basta con el tope. También necesitas un solo local, sin franquicias.",
+      "imagenes": [
+        {
+          "busqueda": "La Pajarera Centro Comercial, San Victorino, Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "un solo local"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "edificio",
+              "texto": "Un solo local o negocio"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Sin franquicias ni regalías"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Contratos bajo 3.500 UVT"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Tampoco puedes tener contratos ni consignaciones por encima de ese valor.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "consignaciones"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y cuenta el año anterior o el actual. Basta pasarte en uno.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Basta pasarte"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Suma tus consignaciones cada mes. Si te acercas, habla con tu contador antes de pasarte.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cada mes"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Suma tus [[consignaciones]] cada mes",
+          "icono": "grafica_baja"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu negocio está lejos o cerca de ese tope?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Con la UVT de 2027 en 55.673 pesos, el tope de 3.500 UVT para ser no responsable de IVA queda en 194.855.500 pesos de ingresos brutos, según Actualícese e Infobae. En 2026 era de 183.309.000 pesos.\n\nSegún Gerencie, el parágrafo 3 del artículo 437 del Estatuto Tributario pide a la persona natural cumplir todas las condiciones: ingresos brutos de la actividad gravada por debajo de 3.500 UVT en el año anterior o en el actual; un solo establecimiento o negocio; no explotar franquicias, concesiones o regalías; no ser usuario aduanero; no tener contratos gravados de 3.500 UVT o más, y que las consignaciones del año anterior o del actual no superen ese tope. Si dejas de cumplir alguna, revisa tu caso con tu contador.\n\nFuentes: Actualícese (29 dic. 2026); Infobae (29 dic. 2026); Gerencie (2026).",
+  "hashtags": [
+    "#IVA",
+    "#NoResponsableDeIVA",
+    "#UVT2027",
+    "#DIAN",
+    "#Pymes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "UVT 2027 de 55.673 pesos (2026: 52.374; +6,30 % por el IPC de ingresos medios del DANE, oct. 2025-oct. 2026); sanción mínima 10 UVT (art. 639 ET) = 556.730; pagos en efectivo 100 UVT (art. 771-5 ET) = 5.567.300; exención 4x1000 350 UVT (art. 879 ET) = 19.485.550 al mes; no responsables de IVA 3.500 UVT (art. 437 ET) = 194.855.500",
+      "url": "https://actualicese.com/dian-fijo-en-55-673-el-valor-de-la-uvt-que-regira-durante-2027/"
+    },
+    {
+      "afirmacion": "Resolución 000045 del 23 de diciembre de 2026 fija la UVT 2027 en 55.673 pesos; no responsable de IVA 3.500 UVT = 194.855.500; pagos individuales en efectivo aceptados como costo o deducción 100 UVT = 5.567.300 (2026: 5.237.400); 4x1000 350 UVT = 19.485.550; sanción mínima 10 UVT = 556.730 (2026: 523.740)",
+      "url": "https://www.infobae.com/colombia/2026/12/29/la-dian-fijo-la-uvt-para-2027-y-asi-incide-en-la-declaracion-de-renta-el-pago-de-impuestos-el-4x1000-sanciones-y-deducciones/"
+    },
+    {
+      "afirmacion": "No responsable de IVA (par. 3 art. 437 ET, personas naturales): ingresos brutos gravados menores a 3.500 UVT en el año anterior o en el actual; un solo establecimiento; sin franquicias ni regalías; no ser usuario aduanero; sin contratos gravados de 3.500 UVT o más; consignaciones del año anterior o actual que no superen 3.500 UVT; 2026: 183.309.000 pesos",
+      "url": "https://www.gerencie.com/responsables-y-no-responsables-del-iva.html"
+    }
+  ]
+}

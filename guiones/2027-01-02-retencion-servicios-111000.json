@@ -1,0 +1,203 @@
+{
+  "id": "2027-01-02-retencion-servicios-111000",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Retención en servicios desde [[$111.000]]",
+    "dato": "Base de 2 UVT en 2027",
+    "foto": "1.1",
+    "serie": "UVT 2027 · 4/7"
+  },
+  "tema": "Base mínima de retención en la fuente por servicios en 2027: 2 UVT, unos $111.000 (Decreto 572 de 2025, antes 4 UVT); tarifa general 4 % declarantes y 6 % no declarantes; hoteles y restaurantes misma base y 3,5 %; honorarios y comisiones sin base mínima",
+  "pregunta_principal": "¿Desde qué valor se hace retención por servicios en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Un servicio de 111.000 pesos ya puede llevar retención.",
+      "imagenes": [
+        {
+          "busqueda": "card payment terminal",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "servicio"
+        }
+      ],
+      "destacar": [
+        "111.000 pesos"
+      ],
+      "titulo": "Servicios: [[$111.000]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es la base de retención por servicios en 2027: solo 2 UVT.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2 UVT"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Antes del Decreto 572 de 2025 eran 4 UVT.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4 UVT"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "4 UVT",
+            "texto": "antes del decreto",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "2 UVT",
+            "texto": "desde el Decreto 572",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La tarifa general: 4 % si quien presta el servicio declara renta y 6 % si no.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4 %",
+        "6 %"
+      ],
+      "segun": "según Gerencie",
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "dinero",
+              "texto": "4 % si declara renta"
+            },
+            {
+              "icono": "dinero",
+              "texto": "6 % si no declara"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En hoteles y restaurantes la base es la misma, con 3,5 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogota centro comercial Andino",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3,5 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Y en honorarios y comisiones no hay base mínima.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no hay base"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$0",
+          "etiqueta": "base mínima en honorarios y comisiones",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si eres agente de retención, ajusta esa base desde enero. Revísalo con tu contador.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "desde enero"
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú retienes en servicios o te retienen a ti?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La base mínima de retención en la fuente por servicios generales es de 2 UVT. Con la UVT de 2027 en 55.673 pesos, son unos 111.000 pesos, según Gerencie y Actualícese. Era de 4 UVT hasta que el Decreto 572 de 2025 la redujo.\n\nSegún Gerencie, la tarifa general por servicios es del 4 % para declarantes de renta y del 6 % para no declarantes. En hoteles y restaurantes la base también es de 2 UVT y la tarifa del 3,5 %. Los honorarios y comisiones no tienen base mínima. La nulidad del decreto sigue pendiente en el Consejo de Estado, así que estas bases podrían cambiar. Revisa tu caso con tu contador.\n\nFuentes: Gerencie (18 dic. 2026); Actualícese (18 dic. 2026).",
+  "hashtags": [
+    "#RetencionEnLaFuente",
+    "#UVT2027",
+    "#DIAN",
+    "#Restaurantes",
+    "#Pymes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Tabla de retención 2027 (UVT 55.673): compras generales base 10 UVT ($557.000), 2,5 % declarantes y 3,5 % no declarantes; servicios generales base 2 UVT ($111.000), 4 % declarantes y 6 % no declarantes; hoteles y restaurantes base 2 UVT, 3,5 %; honorarios y comisiones sin base mínima; Decreto 572 de 2025 suspendido el 7 de mayo de 2026, suspensión revocada el 2 de junio de 2026, nulidad en curso",
+      "url": "https://www.gerencie.com/tabla-de-retencion-en-la-fuente-2027.html"
+    },
+    {
+      "afirmacion": "Retención por servicios: base de 2 UVT (antes 4 UVT) por el Decreto 572 de 2025; con UVT de 55.673 son unos 111.000 pesos; la nulidad del decreto sigue pendiente",
+      "url": "https://actualicese.com/retencion-en-la-fuente-por-servicios/"
+    }
+  ]
+}

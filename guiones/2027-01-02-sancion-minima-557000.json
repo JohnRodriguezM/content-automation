@@ -1,0 +1,211 @@
+{
+  "id": "2027-01-02-sancion-minima-557000",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Sanción mínima: [[$557.000]]",
+    "dato": "La multa mínima de 2027",
+    "foto": "1.1",
+    "serie": "UVT 2027 · 2/7"
+  },
+  "tema": "Sanción mínima tributaria de 2027: 10 UVT (art. 639 ET) = $556.730, unos $557.000 en la práctica (2026: $523.740); ninguna sanción queda por debajo de ese piso; los vencimientos de enero de 2027 van del 13 al 26 según el NIT",
+  "pregunta_principal": "¿Cuánto es la sanción mínima de la DIAN en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] La multa más baja de la DIAN ya cuesta 557.000 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "multa"
+        }
+      ],
+      "destacar": [
+        "557.000 pesos"
+      ],
+      "titulo": "Multa mínima: [[$557.000]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es la sanción mínima: 10 UVT, según el artículo 639 del Estatuto Tributario.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10 UVT"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Con la UVT de 2027 da 556.730 pesos. En la práctica, unos 557.000.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "556.730"
+      ],
+      "segun": "según Actualícese",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$556.730",
+          "etiqueta": "sanción mínima 2027 (10 UVT)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2026 eran 523.740 pesos. Sube casi 33.000.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "33.000"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$523.740",
+            "texto": "2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$556.730",
+            "texto": "2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Es un piso. Si la cuenta de una sanción da menos, igual pagas eso.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "piso"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y los vencimientos de enero arrancan el miércoles 13, según el último dígito del NIT.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "miércoles 13"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "13-26 ENE.",
+          "etiqueta": "vencimientos de enero según el NIT",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Anota tu fecha hoy. Un olvido pequeño ya arranca en 557.000 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Anota tu fecha"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Anota tu [[fecha]] hoy",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Alguna vez te tocó pagar la sanción mínima?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La sanción mínima tributaria equivale a 10 UVT, según el artículo 639 del Estatuto Tributario. Con la UVT de 2027 en 55.673 pesos (Resolución 000045 de la DIAN), queda en 556.730 pesos, unos 557.000 en la práctica, según El Tiempo y Actualícese. En 2026 era de 523.740 pesos.\n\nFunciona como un piso: ninguna sanción tributaria queda por debajo de ese valor. Los primeros vencimientos del año (retención de diciembre, IVA bimestral, impuesto al consumo y anticipo del Régimen Simple) van del 13 al 26 de enero según el último dígito del NIT, según Infobae. Confirma tu fecha con tu contador.\n\nFuentes: El Tiempo (29 dic. 2026); Actualícese (29 dic. 2026); Infobae (29 dic. 2026); Infobae (24 dic. 2026).",
+  "hashtags": [
+    "#SancionMinima",
+    "#DIAN",
+    "#UVT2027",
+    "#Pymes",
+    "#Impuestos"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Resolución 000045 del 23 de diciembre de 2026: UVT 2027 en 55.673 pesos (2026: 52.374; +6,30 %); exención 4x1000 de 350 UVT = 19.485.550 al mes (2026: 18.330.900); depósitos de bajo monto 65 UVT = 3.618.745; sanción mínima 10 UVT = 556.730 (2026: 523.740); ejemplo: con 25 millones gravados el excedente es 5.514.450 y el 4x1000 unos 22.058 pesos; 3.500 UVT = 194.855.500",
+      "url": "https://www.eltiempo.com/economia/finanzas-personales/dian-fijo-la-uvt-para-2027-en-55-673-asi-quedan-los-topes-del-4x1-000-las-sanciones-y-la-declaracion-de-renta-3612599"
+    },
+    {
+      "afirmacion": "UVT 2027 de 55.673 pesos (2026: 52.374; +6,30 % por el IPC de ingresos medios del DANE, oct. 2025-oct. 2026); sanción mínima 10 UVT (art. 639 ET) = 556.730; pagos en efectivo 100 UVT (art. 771-5 ET) = 5.567.300; exención 4x1000 350 UVT (art. 879 ET) = 19.485.550 al mes; no responsables de IVA 3.500 UVT (art. 437 ET) = 194.855.500",
+      "url": "https://actualicese.com/dian-fijo-en-55-673-el-valor-de-la-uvt-que-regira-durante-2027/"
+    },
+    {
+      "afirmacion": "Resolución 000045 del 23 de diciembre de 2026 fija la UVT 2027 en 55.673 pesos; no responsable de IVA 3.500 UVT = 194.855.500; pagos individuales en efectivo aceptados como costo o deducción 100 UVT = 5.567.300 (2026: 5.237.400); 4x1000 350 UVT = 19.485.550; sanción mínima 10 UVT = 556.730 (2026: 523.740)",
+      "url": "https://www.infobae.com/colombia/2026/12/29/la-dian-fijo-la-uvt-para-2027-y-asi-incide-en-la-declaracion-de-renta-el-pago-de-impuestos-el-4x1000-sanciones-y-deducciones/"
+    },
+    {
+      "afirmacion": "Vencimientos de enero de 2027 (retención de diciembre, IVA bimestral, impuesto al consumo, anticipo del Simple) del 13 al 26 de enero según el último dígito del NIT",
+      "url": "https://www.infobae.com/colombia/2026/12/24/vencimientos-tributarios-en-enero-de-2027-calendario-de-la-dian-para-declarar-y-pagar-impuestos-en-colombia/"
+    }
+  ]
+}

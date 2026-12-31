@@ -1,0 +1,211 @@
+{
+  "id": "2027-01-02-4x1000-exento-19-millones",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Sin 4x1000 hasta [[$19,4 millones]]",
+    "dato": "Al mes, en la cuenta exenta",
+    "foto": "1.1",
+    "serie": "UVT 2027 · 5/7"
+  },
+  "tema": "Exención mensual del 4x1000 en 2027: 350 UVT (art. 879 ET) = $19.485.550 al mes en la cuenta marcada como exenta (2026: $18.330.900); el impuesto se paga sobre el excedente (con 25 millones, unos $22.058); los depósitos de bajo monto tienen un tope de 65 UVT = $3.618.745",
+  "pregunta_principal": "¿Cuánta plata se puede mover al mes sin pagar 4x1000 en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Puedes mover casi 19,5 millones al mes sin pagar 4x1000.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Black smartphone in hand (Unsplash)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "mover"
+        }
+      ],
+      "destacar": [
+        "19,5 millones"
+      ],
+      "titulo": "Exentos: [[$19,4 M]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es la exención de 350 UVT del artículo 879 del Estatuto. En 2027 son 19.485.550 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "350 UVT"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$19,48 M",
+          "etiqueta": "al mes sin 4x1000 (350 UVT)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2026 eran 18.330.900. Sube más de 1,1 millones.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1,1 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$18,33 M",
+            "texto": "2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$19,48 M",
+            "texto": "2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] La condición: aplica en la cuenta que marcas como exenta.",
+      "imagenes": [
+        {
+          "busqueda": "Credit-cards",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "marcas como exenta"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si mueves 25 millones, pagas solo sobre el excedente: unos 22.000 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "22.000 pesos"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$22.058",
+          "etiqueta": "4x1000 sobre 25 millones movidos",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Los depósitos de bajo monto tienen otro tope: 65 UVT, unos 3,6 millones.",
+      "imagenes": [
+        {
+          "busqueda": "QR code payment",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "65 UVT"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Marca como exenta la cuenta por donde más plata mueves.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "más plata"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Marca la cuenta que [[más mueves]]",
+          "icono": "celular"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya marcaste tu cuenta exenta?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Con la UVT de 2027 en 55.673 pesos, la exención mensual del 4x1000 (gravamen a los movimientos financieros) de 350 UVT, del artículo 879 del Estatuto Tributario, queda en 19.485.550 pesos al mes, según El Tiempo, Actualícese e Infobae. En 2026 era de 18.330.900 pesos.\n\nLa exención aplica en la cuenta marcada como exenta y el impuesto se cobra sobre lo que pase de ese tope: según El Tiempo, si los movimientos gravados suman 25 millones, el excedente es de 5.514.450 pesos y el cobro es de unos 22.058 pesos. Los depósitos de bajo monto tienen un tope de 65 UVT, unos 3.618.745 pesos al mes. Revisa las condiciones con tu banco y tu contador.\n\nFuentes: El Tiempo (29 dic. 2026); Actualícese (29 dic. 2026); Infobae (29 dic. 2026); IFM Noticias (29 dic. 2026).",
+  "hashtags": [
+    "#4x1000",
+    "#GMF",
+    "#UVT2027",
+    "#Pymes",
+    "#FinanzasPersonales"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Resolución 000045 del 23 de diciembre de 2026: UVT 2027 en 55.673 pesos (2026: 52.374; +6,30 %); exención 4x1000 de 350 UVT = 19.485.550 al mes (2026: 18.330.900); depósitos de bajo monto 65 UVT = 3.618.745; sanción mínima 10 UVT = 556.730 (2026: 523.740); ejemplo: con 25 millones gravados el excedente es 5.514.450 y el 4x1000 unos 22.058 pesos; 3.500 UVT = 194.855.500",
+      "url": "https://www.eltiempo.com/economia/finanzas-personales/dian-fijo-la-uvt-para-2027-en-55-673-asi-quedan-los-topes-del-4x1-000-las-sanciones-y-la-declaracion-de-renta-3612599"
+    },
+    {
+      "afirmacion": "UVT 2027 de 55.673 pesos (2026: 52.374; +6,30 % por el IPC de ingresos medios del DANE, oct. 2025-oct. 2026); sanción mínima 10 UVT (art. 639 ET) = 556.730; pagos en efectivo 100 UVT (art. 771-5 ET) = 5.567.300; exención 4x1000 350 UVT (art. 879 ET) = 19.485.550 al mes; no responsables de IVA 3.500 UVT (art. 437 ET) = 194.855.500",
+      "url": "https://actualicese.com/dian-fijo-en-55-673-el-valor-de-la-uvt-que-regira-durante-2027/"
+    },
+    {
+      "afirmacion": "Resolución 000045 del 23 de diciembre de 2026 fija la UVT 2027 en 55.673 pesos; no responsable de IVA 3.500 UVT = 194.855.500; pagos individuales en efectivo aceptados como costo o deducción 100 UVT = 5.567.300 (2026: 5.237.400); 4x1000 350 UVT = 19.485.550; sanción mínima 10 UVT = 556.730 (2026: 523.740)",
+      "url": "https://www.infobae.com/colombia/2026/12/29/la-dian-fijo-la-uvt-para-2027-y-asi-incide-en-la-declaracion-de-renta-el-pago-de-impuestos-el-4x1000-sanciones-y-deducciones/"
+    },
+    {
+      "afirmacion": "Resolución 000045 del 23 de diciembre de 2026; la declaración de renta que se presenta en 2027 usa la UVT de 2026; depósitos de bajo monto 65 UVT = 3.618.745",
+      "url": "https://ifmnoticias.com/gobierno/dian-oficializa-la-uvt-de-2027-en-55-673-asi-cambian-el-4x1-000-las-sanciones-y-/"
+    }
+  ]
+}

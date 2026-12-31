@@ -1,0 +1,198 @@
+{
+  "id": "2027-01-02-efectivo-tope-5-millones",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Pagos en efectivo: tope de [[$5,56 millones]]",
+    "dato": "Por encima, no cuenta en renta",
+    "foto": "1.1",
+    "serie": "UVT 2027 · 6/7"
+  },
+  "tema": "Pagos individuales en efectivo en 2027: el tope de 100 UVT (art. 771-5 ET) queda en $5.567.300 (2026: $5.237.400); por encima, los pagos de personas jurídicas y personas naturales con rentas no laborales deben ir por el sistema financiero para valer como costo o deducción; excepciones del parágrafo 5 (agro, comercializadores del Régimen Simple) según el Concepto DIAN 010383 de 2026",
+  "pregunta_principal": "¿Hasta cuánto se puede pagar en efectivo en 2027 sin perder el costo en renta?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] 5,6 millones en efectivo ya pueden no contar en renta.",
+      "imagenes": [
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá plaza de Paloquemao",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "efectivo"
+        }
+      ],
+      "destacar": [
+        "5,6 millones"
+      ],
+      "titulo": "Efectivo: [[$5,56 M]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el tope de 100 UVT del artículo 771-5: 5.567.300 pesos por pago en 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 UVT"
+      ],
+      "segun": "según Infobae",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$5,56 M",
+          "etiqueta": "tope por pago en efectivo (100 UVT)",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2026 eran 5.237.400 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "5.237.400"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$5,24 M",
+            "texto": "2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$5,56 M",
+            "texto": "2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Aplica a empresas y a personas con rentas no laborales: un pago mayor va por el banco.",
+      "imagenes": [
+        {
+          "busqueda": "Edificio Bancolombia Medellín",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "por el banco"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Si no, ese costo o deducción no se te reconoce en renta.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "no se te reconoce"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hay excepciones, como el agro y los comercializadores del Régimen Simple, según la DIAN.",
+      "imagenes": [
+        {
+          "busqueda": "Fruit for sale in a grocery store, Cartagena, Colombia (24233277982)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "excepciones"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si un proveedor te pide más que eso en efectivo, paga por transferencia y guarda el soporte.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "transferencia"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Más del tope: [[transferencia]]",
+          "icono": "celular"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tus proveedores todavía te cobran en efectivo?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Con la UVT de 2027 en 55.673 pesos, el tope de 100 UVT del artículo 771-5 del Estatuto Tributario para pagos individuales en efectivo queda en 5.567.300 pesos, según Infobae y Actualícese. En 2026 era de 5.237.400 pesos.\n\nSegún el INCP, los pagos individuales en efectivo superiores a 100 UVT que hagan las personas jurídicas y las personas naturales con rentas no laborales deben canalizarse por el sistema financiero; si no, no tienen reconocimiento fiscal como costo o deducción. Con el Concepto 010383 de 2026, la DIAN precisó que el sector agropecuario, los comercializadores del Régimen Simple y ciertas cooperativas, cobijados por el parágrafo 5, no están sujetos a ese límite, aunque tienen sus propios topes. Revisa tu caso con tu contador.\n\nFuentes: Infobae (29 dic. 2026); Actualícese (29 dic. 2026); INCP (23 jul. 2026).",
+  "hashtags": [
+    "#Efectivo",
+    "#UVT2027",
+    "#DIAN",
+    "#Renta",
+    "#Pymes"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Resolución 000045 del 23 de diciembre de 2026 fija la UVT 2027 en 55.673 pesos; no responsable de IVA 3.500 UVT = 194.855.500; pagos individuales en efectivo aceptados como costo o deducción 100 UVT = 5.567.300 (2026: 5.237.400); 4x1000 350 UVT = 19.485.550; sanción mínima 10 UVT = 556.730 (2026: 523.740)",
+      "url": "https://www.infobae.com/colombia/2026/12/29/la-dian-fijo-la-uvt-para-2027-y-asi-incide-en-la-declaracion-de-renta-el-pago-de-impuestos-el-4x1000-sanciones-y-deducciones/"
+    },
+    {
+      "afirmacion": "UVT 2027 de 55.673 pesos (2026: 52.374; +6,30 % por el IPC de ingresos medios del DANE, oct. 2025-oct. 2026); sanción mínima 10 UVT (art. 639 ET) = 556.730; pagos en efectivo 100 UVT (art. 771-5 ET) = 5.567.300; exención 4x1000 350 UVT (art. 879 ET) = 19.485.550 al mes; no responsables de IVA 3.500 UVT (art. 437 ET) = 194.855.500",
+      "url": "https://actualicese.com/dian-fijo-en-55-673-el-valor-de-la-uvt-que-regira-durante-2027/"
+    },
+    {
+      "afirmacion": "Art. 771-5 par. 2 ET: los pagos individuales en efectivo superiores a 100 UVT de personas jurídicas y personas naturales con rentas no laborales deben canalizarse por el sistema financiero o no tienen reconocimiento fiscal; Concepto DIAN 010383 de 2026: el sector agropecuario, comercializadores del Régimen Simple y ciertas cooperativas (par. 5) no están sujetos a ese límite, con tope del 70 % de costos",
+      "url": "https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/07/dian-nuevas-precisiones-sobre-la-aplicacion-del-limite-de-100-uvt-para-pagos-en-efectivo/"
+    }
+  ]
+}

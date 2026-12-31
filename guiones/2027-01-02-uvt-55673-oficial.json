@@ -1,0 +1,226 @@
+{
+  "id": "2027-01-02-uvt-55673-oficial",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "UVT 2027: [[$55.673]]",
+    "dato": "Ya es oficial",
+    "foto": "1.1",
+    "serie": "UVT 2027 · 1/7"
+  },
+  "tema": "La DIAN dejó en firme la UVT de 2027 en $55.673 (Resolución 000045 del 23 de diciembre de 2026), 6,30 % más que los $52.374 de 2026; con ella se mueven sanciones, retenciones y topes; la declaración de renta que se presenta en 2027 sigue con la UVT de 2026",
+  "pregunta_principal": "¿Cuánto vale la UVT en 2027 y qué cambia con ella?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Desde ayer, tus multas e impuestos se miden con 55.673 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "multas"
+        }
+      ],
+      "destacar": [
+        "55.673 pesos"
+      ],
+      "titulo": "UVT: [[$55.673]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es la UVT: la unidad con la que la DIAN fija topes y sanciones.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "UVT"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La Resolución 000045 del 23 de diciembre la dejó en firme.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "000045"
+      ],
+      "segun": "según El Tiempo",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "000045",
+          "etiqueta": "Resolución DIAN del 23 de diciembre de 2026",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2026 valía 52.374 pesos. Sube 6,3 %, lo que subió el IPC de referencia.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,3 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$52.374",
+            "texto": "UVT 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$55.673",
+            "texto": "UVT 2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[serious] Todo lo que está en UVT sube igual: sanciones, retenciones y topes.",
+      "imagenes": [
+        {
+          "busqueda": "Moderncashregisters",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sube igual"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Sanciones"
+            },
+            {
+              "icono": "dinero",
+              "texto": "Bases de retención"
+            },
+            {
+              "icono": "grafica_baja",
+              "texto": "Topes de IVA y 4x1000"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero ojo: la renta que declaras este año usa la UVT de 2026.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "UVT de 2026"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Pídele a tu contador la tabla de topes en pesos de 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá, centro comercial Terraza Pasteur, calle 24",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tabla de topes"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Tus topes de 2027 [[en pesos]]",
+          "icono": "bombilla"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya tienes tus topes de 2027 en pesos?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La DIAN dejó en firme el valor de la Unidad de Valor Tributario para 2027: 55.673 pesos. Según El Tiempo e Infobae, lo hizo con la Resolución 000045 del 23 de diciembre de 2026. En 2026 la UVT valía 52.374 pesos, así que sube 6,30 %, la variación del IPC de ingresos medios certificada por el DANE entre octubre de 2025 y octubre de 2026, según Actualícese y La República.\n\nCon la UVT se calculan sanciones, bases de retención en la fuente, el tope del 4x1000 y los topes para ser no responsable de IVA, entre otros. Ojo: la declaración de renta que se presenta en 2027 corresponde al año 2026 y usa la UVT de 2026. Revisa tus topes con tu contador.\n\nFuentes: El Tiempo (29 dic. 2026); Infobae (29 dic. 2026); Actualícese (29 dic. 2026); La República (29 dic. 2026); IFM Noticias (29 dic. 2026).",
+  "hashtags": [
+    "#UVT2027",
+    "#DIAN",
+    "#Impuestos",
+    "#Pymes",
+    "#Contabilidad"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Resolución 000045 del 23 de diciembre de 2026: UVT 2027 en 55.673 pesos (2026: 52.374; +6,30 %); exención 4x1000 de 350 UVT = 19.485.550 al mes (2026: 18.330.900); depósitos de bajo monto 65 UVT = 3.618.745; sanción mínima 10 UVT = 556.730 (2026: 523.740); ejemplo: con 25 millones gravados el excedente es 5.514.450 y el 4x1000 unos 22.058 pesos; 3.500 UVT = 194.855.500",
+      "url": "https://www.eltiempo.com/economia/finanzas-personales/dian-fijo-la-uvt-para-2027-en-55-673-asi-quedan-los-topes-del-4x1-000-las-sanciones-y-la-declaracion-de-renta-3612599"
+    },
+    {
+      "afirmacion": "Resolución 000045 del 23 de diciembre de 2026 fija la UVT 2027 en 55.673 pesos; no responsable de IVA 3.500 UVT = 194.855.500; pagos individuales en efectivo aceptados como costo o deducción 100 UVT = 5.567.300 (2026: 5.237.400); 4x1000 350 UVT = 19.485.550; sanción mínima 10 UVT = 556.730 (2026: 523.740)",
+      "url": "https://www.infobae.com/colombia/2026/12/29/la-dian-fijo-la-uvt-para-2027-y-asi-incide-en-la-declaracion-de-renta-el-pago-de-impuestos-el-4x1000-sanciones-y-deducciones/"
+    },
+    {
+      "afirmacion": "UVT 2027 de 55.673 pesos (2026: 52.374; +6,30 % por el IPC de ingresos medios del DANE, oct. 2025-oct. 2026); sanción mínima 10 UVT (art. 639 ET) = 556.730; pagos en efectivo 100 UVT (art. 771-5 ET) = 5.567.300; exención 4x1000 350 UVT (art. 879 ET) = 19.485.550 al mes; no responsables de IVA 3.500 UVT (art. 437 ET) = 194.855.500",
+      "url": "https://actualicese.com/dian-fijo-en-55-673-el-valor-de-la-uvt-que-regira-durante-2027/"
+    },
+    {
+      "afirmacion": "La DIAN fijó la UVT de 2027 en 55.673 pesos el 23 de diciembre, un alza de 6,3 % por el IPC certificado por el DANE",
+      "url": "https://www.larepublica.co/economia/dian-fijo-la-uvt-en-55-673-para-2027-tras-un-incremento-de-6-3-por-la-inflacion-4556150"
+    },
+    {
+      "afirmacion": "Resolución 000045 del 23 de diciembre de 2026; la declaración de renta que se presenta en 2027 usa la UVT de 2026; depósitos de bajo monto 65 UVT = 3.618.745",
+      "url": "https://ifmnoticias.com/gobierno/dian-oficializa-la-uvt-de-2027-en-55-673-asi-cambian-el-4x1-000-las-sanciones-y-/"
+    }
+  ]
+}
