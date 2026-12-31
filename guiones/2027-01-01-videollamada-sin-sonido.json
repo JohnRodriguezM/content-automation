@@ -31,6 +31,17 @@
       "cine": {
         "tomas": [
           {
+            "id": "monedas-caen-2",
+            "desde": 1,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              }
+            ]
+          },
+          {
             "id": "telefono",
             "desde": 0.6,
             "vivo": {
@@ -41,25 +52,12 @@
             },
             "sonidos": [
               {
-                "n": "cine-golpe",
-                "v": 0.26,
-                "en": 0
-              },
-              {
                 "n": "ping",
                 "v": 0.5,
                 "en": "@oyes"
               }
-            ]
-          },
-          {
-            "id": "telefono",
-            "al": "oyes",
-            "zoom": 1.35,
-            "foco": [
-              0.5,
-              0.45
-            ]
+            ],
+            "al": "video"
           },
           {
             "id": "red-dentro",
@@ -293,8 +291,6 @@
         "tomas": [
           {
             "id": "monitor-verde",
-            "desde": 1,
-            "entra": "empuje",
             "sonidos": [
               {
                 "n": "cine-datos",
