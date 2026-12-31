@@ -95,6 +95,7 @@ const FRANJAS_JOHN = [
   // el archivo saca 0-1 vistas) y solo hasta el 3-ene; ese día se mide contra las 21:30 y si la mediana de los demás reels bajó.
   { hora: "07:30", desde: "2026-12-29", hasta: "2027-01-03", redes: ["ig"] }, // archivo
   { hora: "14:30", corto: "14:30", soloCorto: true, desde: "2026-12-20" }, // parte 2 (solo si hubo hit)
+  { hora: "15:30", corto: "15:30", soloCorto: true, desde: "2026-12-31", hasta: "2026-12-31" }, // el de fin de año (John, 31-dic: "lo subas antes de las 5pm")
   { hora: "22:30", corto: "21:45", soloCorto: true, desde: "2026-12-20" }, // parte 2 (solo si hubo hit)
   // Prueba de IA (John, 21-dic: 16:30 y 21:00 hasta el 4-ene, se decide por seguidores por video en cada red). El de 16:30 ya
   // salía a las 17:30; el de las 21:00 no tenía franja aquí y Instagram, la red que más convierte, se quedaba sin la mitad de la prueba.

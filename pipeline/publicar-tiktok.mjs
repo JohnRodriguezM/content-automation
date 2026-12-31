@@ -202,7 +202,8 @@ async function revisar(e) {
 const LIMITE = DUENO === "john" ? { desde: "2026-12-20", tiktok: ["07:30", "10:30", "12:30", "14:30", "16:30", "19:30", "21:00", "21:45"], youtube: ["12:30"] } : null;
 // YouTube va enfocado en IA (John, 28-dic): los 2 de IA (16:30 y 21:00) y 1 de marcas, 3 al día. Allá el 82 % del público no es de Colombia y los cuatro
 // de ChatGPT (26 y 27-dic) pasaron de 1.000 vistas. De las dos franjas de marcas se quedó la de las 12:30: del 22 al 27-dic, mediana 503 contra 226 de la 19:30.
-const permitido = (red, x, hoy) => !LIMITE || hoy < LIMITE.desde || LIMITE[red]?.includes(x.franja) || (red === "youtube" && x.categoria === "ia");
+// `tipo: "especial"` en el historial (31-dic, video de fin de año): uno que John pide por fuera del calendario; sale a la hora que diga su franja en todas las redes.
+const permitido = (red, x, hoy) => !LIMITE || x.tipo === "especial" || hoy < LIMITE.desde || LIMITE[red]?.includes(x.franja) || (red === "youtube" && x.categoria === "ia");
 async function cortosDeHoy(e, ahora) {
   const hoy = fechaBogota(ahora);
   if (hoy < INICIO) return [];
