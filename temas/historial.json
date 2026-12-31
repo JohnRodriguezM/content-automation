@@ -7786,5 +7786,40 @@
     "cierre": "envio",
     "tipo": "parte2",
     "parte_de": "2026-12-30-alkosto-contra-homecenter"
+  },
+  {
+    "id": "2027-01-01-chatgpt-aprende-de-ti",
+    "tema": "¿ChatGPT aprende de lo que le escribes? Mientras chateas, no: el modelo ya viene entrenado y una corrección no se le queda. Pero según OpenAI, ChatGPT mejora entrenándose con las conversaciones de la gente salvo que uno diga que no (opción 'Mejorar el modelo para todos' en Controles de datos, prendida por defecto; el chat temporal no se usa para entrenar); Samsung prohibió la IA generativa en 2023 tras que empleados subieran código delicado; Claude guarda los chats hasta cinco años si uno acepta entrenar",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "ChatGPT",
+      "OpenAI",
+      "Claude",
+      "Samsung"
+    ],
+    "categoria": "ia",
+    "franja": "16:30",
+    "cierre": "pregunta",
+    "experimento": "IA-cine",
+    "formato": "cine"
+  },
+  {
+    "id": "2027-01-01-videollamada-sin-sonido",
+    "tema": "FaceStealer (FBI): hackers de Corea del Norte, según el Departamento de Justicia, robaban cuentas, invitaban a los contactos a una videollamada en la que se veía a un conocido pero no se oía, y el 'arreglo' del sonido era un programa para robar; más de US$400 millones en cripto y más de 1.400 víctimas. El Wall Street Journal (25-dic-2026) revisó sus servidores: usaron Gemini 121 días, ChatGPT 107, Claude 49 y Grok 39 para escribir el programa, armar reuniones falsas y perfilar a quién imitar; a veces la IA se negó y se hacían pasar por un jefe que quería vigilar a sus empleados. Giro: el amigo era un video grabado en secreto por su cámara cuando cayó antes. El servidor siguió hasta el 12-dic, con más de 50 víctimas en su última semana",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "Gemini",
+      "ChatGPT",
+      "Claude",
+      "Grok",
+      "FBI"
+    ],
+    "categoria": "ia",
+    "franja": "21:00",
+    "cierre": "pregunta",
+    "experimento": "IA-cine",
+    "formato": "cine"
   }
 ]

@@ -1,0 +1,556 @@
+{
+  "id": "2027-01-01-videollamada-sin-sonido",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "tension",
+    "abre": {
+      "id": "telefono",
+      "desde": 0.6
+    }
+  },
+  "portada": {
+    "texto": "La videollamada\nque no [[sonaba]]",
+    "serie": "IA por dentro"
+  },
+  "tema": "FaceStealer (FBI): hackers de Corea del Norte, según el Departamento de Justicia, robaban cuentas, invitaban a los contactos a una videollamada en la que se veía a un conocido pero no se oía, y el 'arreglo' del sonido era un programa para robar; más de US$400 millones en cripto y más de 1.400 víctimas. El Wall Street Journal (25-dic-2026) revisó sus servidores: usaron Gemini 121 días, ChatGPT 107, Claude 49 y Grok 39 para escribir el programa, armar reuniones falsas y perfilar a quién imitar; a veces la IA se negó y se hacían pasar por un jefe que quería vigilar a sus empleados. Giro: el amigo era un video grabado en secreto por su cámara cuando cayó antes. El servidor siguió hasta el 12-dic, con más de 50 víctimas en su última semana",
+  "pregunta_principal": "¿Tú habrías instalado el arreglo?",
+  "respuesta": [
+    "grabado en secreto"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Te llama un amigo por video. Lo ves, pero no lo oyes. ¿Por qué?",
+      "imagenes": [],
+      "destacar": [
+        "video",
+        "oyes"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "telefono",
+            "desde": 0.6,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Videollamada de Andrés",
+              "respuesta": "Sin sonido…",
+              "responde": "oyes"
+            },
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              },
+              {
+                "n": "ping",
+                "v": 0.5,
+                "en": "@oyes"
+              }
+            ]
+          },
+          {
+            "id": "telefono",
+            "al": "oyes",
+            "zoom": 1.35,
+            "foco": [
+              0.5,
+              0.45
+            ]
+          },
+          {
+            "id": "red-dentro",
+            "al": "Por",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Te sale un aviso: actualiza para arreglar el sonido. Con eso instalaste un programa para robarte.",
+      "imagenes": [],
+      "destacar": [
+        "actualiza",
+        "robarte"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 0.3,
+            "vivo": {
+              "tipo": "chat",
+              "respuesta": "No te escuchamos. Actualiza para arreglar el sonido.",
+              "responde": "aviso"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.7,
+                "en": "@aviso"
+              }
+            ]
+          },
+          {
+            "id": "monitor-verde",
+            "al": "instalaste",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.4,
+                "en": "@robarte+0.2"
+              }
+            ]
+          }
+        ],
+        "fuente": "FBI y Departamento de Justicia, nov. 2026"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Así funcionaba FaceStealer, como le dice el FBI: más de 400 millones de dólares robados en cripto.",
+      "imagenes": [],
+      "destacar": [
+        "FaceStealer",
+        "400 millones"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monedas-caen-2",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "impacto",
+                "v": 0.45,
+                "en": "@400+0.4"
+              }
+            ]
+          },
+          {
+            "id": "agentes-fila",
+            "al": "cripto",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-oficina",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "dato": {
+          "valor": "US$ 400 millones",
+          "etiqueta": "robados en cripto, según el FBI",
+          "al": "400"
+        },
+        "fuente": "FBI, 2026"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El 25 de diciembre, el Wall Street Journal mostró qué había en los servidores de los ladrones.",
+      "imagenes": [],
+      "destacar": [
+        "servidores"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-pulso",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.35,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "datacenter-pulso",
+            "al": "servidores",
+            "zoom": 1.35,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "dato": {
+          "valor": "25 DIC. 2026",
+          "etiqueta": "The Wall Street Journal",
+          "al": "25"
+        },
+        "fuente": "The Wall Street Journal, 25 dic. 2026"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Usaban la IA en casi todo. En un año entraron a Gemini 121 días; a ChatGPT, 107; a Claude, 49; a Grok, 39.",
+      "imagenes": [],
+      "destacar": [
+        "casi todo",
+        "121"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "DÍAS QUE USARON CADA IA",
+              "lineas": [
+                "Gemini: 121",
+                "ChatGPT: 107",
+                "Claude: 49",
+                "Grok: 39"
+              ],
+              "al": [
+                "Gemini",
+                "ChatGPT",
+                "Claude",
+                "Grok"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@Gemini"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@ChatGPT"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@Grok"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "Claude",
+            "zoom": 1.27,
+            "foco": [
+              0.5,
+              0.55
+            ]
+          }
+        ],
+        "fuente": "The Wall Street Journal, un año de registros"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Para escribir el programa que roba claves, armar las reuniones falsas y escoger a quién imitar.",
+      "imagenes": [],
+      "destacar": [
+        "claves",
+        "imitar"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monitor-verde",
+            "desde": 1,
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.28,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "ensamble-manos",
+            "al": "reuniones",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "escoger",
+            "desde": 0.9,
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.35,
+                "en": 0.2
+              }
+            ]
+          }
+        ],
+        "fuente": "WSJ y Symantec"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero a veces la IA les dijo que no. Entonces se hacían pasar por un jefe que quería vigilar a sus empleados.",
+      "imagenes": [],
+      "destacar": [
+        "no",
+        "jefe"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "retrato-duda",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.4,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "celular-chat",
+            "al": "Entonces",
+            "desde": 0.3,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Soy el jefe de tecnología. ¿Cómo vigilo a mi equipo?",
+              "respuesta": "Claro, te explico.",
+              "responde": "vigilar"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.6,
+                "en": "@vigilar"
+              }
+            ]
+          }
+        ],
+        "fuente": "WSJ (chats traducidos); ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "¿Y por qué tu amigo no hablaba? Porque no era él: era un video suyo, grabado en secreto cuando cayó antes que tú.",
+      "imagenes": [],
+      "destacar": [
+        "no era él",
+        "grabado en secreto"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "telefono",
+            "desde": 0.6,
+            "entra": "empuje",
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Videollamada de Andrés",
+              "respuesta": "Sin sonido…",
+              "responde": "hablaba"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.5,
+                "en": "@hablaba"
+              }
+            ]
+          },
+          {
+            "id": "robot-apagon",
+            "al": "grabado",
+            "desde": 0.4,
+            "sello": {
+              "texto": "GRABADO",
+              "al": "secreto",
+              "tras": 0.3
+            },
+            "sonidos": [
+              {
+                "n": "cine-apagon",
+                "v": 0.36,
+                "en": 1
+              },
+              {
+                "n": "impacto",
+                "v": 0.45,
+                "en": "@secreto+0.35"
+              }
+            ]
+          }
+        ],
+        "dato": {
+          "valor": "900+",
+          "etiqueta": "videos de víctimas que incautó el FBI",
+          "al": "antes"
+        },
+        "fuente": "Departamento de Justicia, nov. 2026"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "El FBI tumbó parte en noviembre, pero ese servidor siguió hasta el 12 de diciembre. Su última semana: más de 50 víctimas.",
+      "imagenes": [],
+      "destacar": [
+        "siguió",
+        "50"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-apagon",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-apagon",
+                "v": 0.35,
+                "en": "@tumbó"
+              }
+            ]
+          },
+          {
+            "id": "datacenter-alto",
+            "al": "pero",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.4,
+                "en": "@50+0.3"
+              }
+            ]
+          }
+        ],
+        "dato": {
+          "valor": "+50",
+          "etiqueta": "víctimas en la última semana del servidor",
+          "al": "50"
+        },
+        "fuente": "The Wall Street Journal, 25 dic. 2026"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú habrías instalado el arreglo?",
+      "imagenes": [],
+      "destacar": [
+        "arreglo"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 1.2,
+            "vivo": {
+              "tipo": "chat",
+              "respuesta": "No te escuchamos. Actualiza para arreglar el sonido.",
+              "responde": "habrías"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@habrías"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caption": "Te llega una videollamada de alguien que conoces. Lo ves, pero no se oye. Te sale un aviso para «arreglar» el sonido y lo instalas. Así funcionaba FaceStealer, como el FBI llama a una operación que el Departamento de Justicia de EE. UU. liga a hackers de Corea del Norte: robaban la cuenta de alguien, invitaban a sus contactos a una reunión falsa y el «arreglo» era un programa para robar. Mientras tanto grababan la cámara de la víctima, y ese video engañaba al siguiente. Según el FBI, más de 400 millones de dólares en cripto y más de 1.400 víctimas; incautó más de 900 de esas grabaciones.\n\nEl 25 de diciembre, The Wall Street Journal publicó lo que halló en los servidores de los hackers: en un año visitaron Gemini 121 días, ChatGPT 107, Claude 49 y Grok 39, para escribir programas que roban contraseñas, armar reuniones falsas y entrar a billeteras de cripto; según Symantec, una herramienta hecha con IA perfilaba a las víctimas para escoger a quién imitar. A veces los modelos se negaron y ellos buscaban la vuelta.\n\nDos matices: la plata no la «robó la IA»; el robo era el engaño y las cuentas robadas, y la IA les ayudó a ir más rápido. Y las empresas no fueron hackeadas: OpenAI y Anthropic dicen que cerraron esas cuentas este año, Google dice que prohíbe usar su IA para ataques y xAI no respondió. Si una videollamada te pide instalar algo para oír, cuelga y llama a esa persona por otro lado.\n\nLas imágenes son una recreación en 3D. Los chats que se ven son ejemplos ilustrativos.\n\nFuentes: The Wall Street Journal (25 dic. 2026), citado por TNW y AI Weekly (26 dic. 2026); Departamento de Justicia y FBI (12 nov. 2026), citados por Cryptopolitan.",
+  "hashtags": [
+    "#InteligenciaArtificial",
+    "#ChatGPT",
+    "#Gemini",
+    "#Ciberseguridad",
+    "#Estafas"
+  ],
+  "youtube": {
+    "titulo": "Usaron ChatGPT y Gemini para robar 400 millones con videollamadas falsas"
+  },
+  "copy": {
+    "gancho": "Te llama un amigo por video. Lo ves, pero no lo oyes.",
+    "cuerpo": "Te sale un aviso para arreglar el sonido, y con eso caes. Así robaron más de 400 millones de dólares, con ayuda de Gemini, ChatGPT, Claude y Grok. Y lo más raro es por qué tu amigo no hablaba.",
+    "envio": "a quien contesta cualquier videollamada",
+    "pregunta": "¿Tú habrías instalado el arreglo?",
+    "busqueda": "¿Qué es la estafa de la videollamada sin sonido?"
+  },
+  "fijado": "Si una videollamada te pide instalar algo para oír, ¿qué haces? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "TNW (sobre The Wall Street Journal)",
+      "titulo": "North Korean hackers used Gemini, ChatGPT, Claude, and Grok for a year",
+      "fecha": "2026-12-26",
+      "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+      "afirmacion": "Robaban la cuenta de un conocido, en la videollamada se veía la cara pero no se oía, el arreglo era malware y grababan la cámara para engañar al siguiente; Gemini 121 días, ChatGPT 107, Claude 49, Grok 39; a veces los modelos se negaron y se hacían pasar por un jefe de tecnología que quería vigilar a su personal; el servidor siguió hasta el 12-dic y sumó más de 50 víctimas en su última semana; OpenAI y Anthropic cerraron cuentas"
+    },
+    {
+      "medio": "AI Weekly",
+      "titulo": "North Korea's FaceStealer tapped four US chatbots for $400M theft",
+      "fecha": "2026-12-26",
+      "url": "https://aiweekly.co/alerts/north-koreas-facestealer-tapped-four-us-chatbots-for-400m-theft",
+      "afirmacion": "Según el WSJ usaron chatbots en casi cada paso: escribir el malware, revisar archivos robados buscando billeteras y perfilar víctimas; el FBI la liga a más de US$400 millones y más de 1.400 víctimas"
+    },
+    {
+      "medio": "Cryptopolitan",
+      "titulo": "North Korea replayed victims' webcam clips to lure crypto workers",
+      "fecha": "2026-11-13",
+      "url": "https://www.cryptopolitan.com/north-korea-replayed-webcam-clips-crypto/",
+      "afirmacion": "El Departamento de Justicia (12-nov) dijo que FaceStealer robó más de US$400 millones en 18 meses; el FBI incautó más de 900 videos de cámaras de víctimas; ponían video pregrabado de un contacto conocido y una falla falsa de audio"
+    }
+  ]
+}

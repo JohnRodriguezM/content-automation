@@ -1,0 +1,554 @@
+{
+  "id": "2027-01-01-chatgpt-aprende-de-ti",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "cine",
+    "abre": {
+      "id": "datacenter-pulso",
+      "desde": 1
+    }
+  },
+  "portada": {
+    "texto": "¿ChatGPT aprende\nde lo que le [[cuentas]]?",
+    "serie": "IA por dentro"
+  },
+  "tema": "¿ChatGPT aprende de lo que le escribes? Mientras chateas, no: el modelo ya viene entrenado y una corrección no se le queda. Pero según OpenAI, ChatGPT mejora entrenándose con las conversaciones de la gente salvo que uno diga que no (opción 'Mejorar el modelo para todos' en Controles de datos, prendida por defecto; el chat temporal no se usa para entrenar); Samsung prohibió la IA generativa en 2023 tras que empleados subieran código delicado; Claude guarda los chats hasta cinco años si uno acepta entrenar",
+  "pregunta_principal": "¿Tú ya la apagaste?",
+  "respuesta": [
+    "el próximo modelo"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ChatGPT no aprende de ti mientras le escribes. Pero guarda tus chats. ¿Para qué?",
+      "imagenes": [],
+      "destacar": [
+        "aprende",
+        "guarda"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-pulso",
+            "desde": 1,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              },
+              {
+                "n": "cine-servidores",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "telefono",
+            "al": "guarda",
+            "desde": 0.6,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Mi jefe me tiene aburrida, ¿qué hago?",
+              "respuesta": "Te entiendo. Cuéntame qué pasó.",
+              "responde": "guarda"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.6,
+                "en": "@guarda"
+              }
+            ]
+          },
+          {
+            "id": "red-dentro",
+            "al": "Para",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El que te contesta ya viene terminado. Lo entrenaron antes de que tú le escribieras el primer hola.",
+      "imagenes": [],
+      "destacar": [
+        "terminado",
+        "entrenaron"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "neuronal-dentro",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "entrena",
+            "al": "entrenaron",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Si le corriges un dato, no se le queda. Mañana le puede decir lo mismo a otro.",
+      "imagenes": [],
+      "destacar": [
+        "corriges",
+        "otro"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 0.3,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Te equivocaste en la fecha",
+              "respuesta": "Tienes razón, perdón.",
+              "responde": "dato"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.7,
+                "en": "@dato"
+              }
+            ]
+          },
+          {
+            "id": "retrato-duda",
+            "al": "Mañana",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.35,
+                "en": 0.1
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Pero tu chat no se bota.",
+      "imagenes": [],
+      "destacar": [
+        "Pero"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-alto",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@Pero+0.1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Según OpenAI, ChatGPT mejora entrenándose con las conversaciones de la gente… salvo que tú digas que no.",
+      "imagenes": [],
+      "destacar": [
+        "OpenAI",
+        "conversaciones"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "OPENAI, CENTRO DE AYUDA",
+              "lineas": [
+                "ChatGPT mejora entrenándose",
+                "con las conversaciones",
+                "de la gente…",
+                "a menos que te excluyas"
+              ],
+              "al": [
+                "mejora",
+                "conversaciones",
+                "gente",
+                "salvo"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@salvo"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "salvo",
+            "zoom": 1.27,
+            "foco": [
+              0.5,
+              0.55
+            ]
+          }
+        ],
+        "fuente": "OpenAI, centro de ayuda"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "O sea: lo que le escribiste anoche puede terminar en el montón con el que estudia el próximo modelo.",
+      "imagenes": [],
+      "destacar": [
+        "anoche",
+        "próximo modelo"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "zoom": 1.2,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "vivo": {
+              "tipo": "hilo",
+              "mensajes": [
+                "Mi jefe me tiene aburrida",
+                "Te entiendo. ¿Qué pasó?",
+                "Te equivocaste en la fecha",
+                "Tienes razón, perdón."
+              ],
+              "llega": "escribiste",
+              "cae": "montón"
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@escribiste"
+              },
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": "@montón"
+              }
+            ]
+          },
+          {
+            "id": "neuronal-aprende",
+            "al": "estudia",
+            "entra": "empuje",
+            "sello": {
+              "texto": "PRÓXIMO MODELO",
+              "al": "modelo",
+              "tras": 0.3
+            },
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.25,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.45,
+                "en": "@modelo+0.35"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y ahí sí llega tu corrección. Y lo que le contaste de tu vida.",
+      "imagenes": [],
+      "destacar": [
+        "corrección",
+        "vida"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "entrena",
+            "desde": 1,
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.28,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "telefono",
+            "al": "contaste",
+            "desde": 0.6,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Mi jefe me tiene aburrida, ¿qué hago?",
+              "respuesta": "Te entiendo. Cuéntame qué pasó.",
+              "responde": "vida"
+            },
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@vida+0.2"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Por eso, en 2023, Samsung prohibió estas herramientas: empleados suyos habían pegado código delicado en ChatGPT.",
+      "imagenes": [],
+      "destacar": [
+        "Samsung",
+        "prohibió"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monitor-verde",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-oficina",
+                "v": 0.4,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@código"
+              }
+            ]
+          },
+          {
+            "id": "monitor-verde",
+            "al": "prohibió",
+            "zoom": 1.3,
+            "foco": [
+              0.5,
+              0.4
+            ],
+            "sello": {
+              "texto": "PROHIBIDO",
+              "al": "prohibió",
+              "tras": 0.3
+            },
+            "sonidos": [
+              {
+                "n": "impacto",
+                "v": 0.5,
+                "en": "@prohibió+0.35"
+              }
+            ]
+          }
+        ],
+        "dato": {
+          "valor": "2023",
+          "etiqueta": "Samsung prohíbe la IA generativa",
+          "al": "2023"
+        },
+        "fuente": "Bloomberg, mayo de 2023"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "¿Se puede apagar? Sí: en Controles de datos, Mejorar el modelo para todos. Con un detalle: viene prendida.",
+      "imagenes": [],
+      "destacar": [
+        "apagar",
+        "prendida"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "CONTROLES DE DATOS",
+              "lineas": [
+                "Mejorar el modelo",
+                "para todos:  PRENDIDO"
+              ],
+              "al": [
+                "Controles",
+                "Mejorar"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@Mejorar"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "detalle",
+            "zoom": 1.27,
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.45,
+                "en": "@prendida+0.2"
+              }
+            ]
+          }
+        ],
+        "fuente": "OpenAI, centro de ayuda"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú ya la apagaste?",
+      "imagenes": [],
+      "destacar": [
+        "apagaste"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 1.2,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Vas a aprender de esto?",
+              "respuesta": "Yo no. El próximo, tal vez.",
+              "responde": "apagaste"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@apagaste"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "caption": "¿ChatGPT aprende de lo que le escribes? Mientras chateas, no: el modelo que te contesta ya viene entrenado, y una corrección tuya no lo cambia en ese momento (la memoria de ChatGPT son apuntes aparte, solo para tu cuenta). Pero tus conversaciones sí pueden servir después. Según el centro de ayuda de OpenAI, ChatGPT «mejora entrenándose con las conversaciones que la gente tiene con él, a menos que te excluyas», y la empresa dice que reduce la información personal de esos datos antes de usarlos y que no los usa para hacer perfiles de publicidad.\n\nCómo apagarlo: Configuración > Controles de datos > «Mejorar el modelo para todos». Desde ese momento, los chats nuevos no se usan para entrenar. El chat temporal tampoco se usa para entrenar y se borra en 30 días. En las versiones para empresas (Team, Enterprise) OpenAI dice que no entrena con lo que escriben.\n\nEn mayo de 2023, Samsung prohibió a sus empleados usar herramientas de IA generativa después de que algunos subieron código delicado a ChatGPT, según un memorando que revisó Bloomberg. Y en Claude, desde 2025, cada usuario escoge: si acepta que sus chats se usen para entrenar, Anthropic los guarda hasta cinco años; si no, 30 días. Lo que ya se usó para entrenar no se puede sacar del modelo.\n\nLas imágenes son una recreación en 3D. Los chats que se ven son ejemplos ilustrativos.\n\nFuentes: OpenAI, «How your data is used to improve model performance» y «Data Controls FAQ» (centro de ayuda); Anthropic, «Updates to our consumer terms» (ago. 2025); Bloomberg, «Samsung Bans Staff's AI Use After Spotting ChatGPT Data Leak» (2 may. 2023).",
+  "hashtags": [
+    "#ChatGPT",
+    "#InteligenciaArtificial",
+    "#Privacidad",
+    "#IA",
+    "#OpenAI"
+  ],
+  "youtube": {
+    "titulo": "¿ChatGPT aprende de lo que le escribes? Mientras chateas no, pero después…"
+  },
+  "copy": {
+    "gancho": "ChatGPT no aprende de ti mientras le escribes. Pero guarda tus chats.",
+    "cuerpo": "El que te contesta ya viene entrenado, así que una corrección tuya no se le queda. Lo que le escribiste anoche, en cambio, sí puede terminar en otro lado, y la opción para evitarlo viene prendida.",
+    "envio": "a quien le cuenta su vida a ChatGPT",
+    "pregunta": "¿Tú ya la apagaste?",
+    "busqueda": "¿ChatGPT aprende de mis conversaciones?"
+  },
+  "fijado": "¿Sabías que esa opción venía prendida? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "OpenAI",
+      "titulo": "How your data is used to improve model performance",
+      "fecha": "2026-12-17",
+      "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+      "afirmacion": "ChatGPT mejora entrenándose con las conversaciones de la gente, a menos que se excluya; los chats nuevos después de excluirse no se usan; reducen la información personal; no entrenan con Team ni Enterprise"
+    },
+    {
+      "medio": "OpenAI",
+      "titulo": "Data Controls FAQ",
+      "fecha": "2026-12-17",
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+      "afirmacion": "La opción se llama «Improve the model for everyone», en Configuración > Controles de datos; los chats temporales no se usan para entrenar y se borran en 30 días"
+    },
+    {
+      "medio": "Anthropic",
+      "titulo": "Updates to our consumer terms",
+      "fecha": "2025-08-28",
+      "url": "https://anthropic.com/news/updates-to-our-consumer-terms",
+      "afirmacion": "En Claude Free, Pro y Max el usuario escoge si sus datos se usan para entrenar; si acepta, la retención sube a cinco años; si no, 30 días; lo ya usado en entrenamiento se queda"
+    },
+    {
+      "medio": "Bloomberg",
+      "titulo": "Samsung Bans Staff's AI Use After Spotting ChatGPT Data Leak",
+      "fecha": "2023-05-02",
+      "url": "https://bloomberg.com/news/articles/2023-05-02/samsung-bans-chatgpt-and-other-generative-ai-use-by-staff-after-leak",
+      "afirmacion": "Samsung prohibió a sus empleados usar herramientas de IA generativa como ChatGPT después de que personal subió código delicado"
+    }
+  ]
+}
