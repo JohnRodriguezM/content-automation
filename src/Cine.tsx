@@ -105,8 +105,8 @@ const Chat: React.FC<{ v: Extract<Vivo, { tipo: "chat" }>; t: number; salePulso:
     <AbsoluteFill style={{ background: "linear-gradient(180deg,#12161D 0%,#0A0C11 100%)", fontFamily: TEXTO, color: "#fff" }}>
       <div style={{ display: "flex", justifyContent: "space-between", padding: "26px 44px 0", fontSize: 25, fontWeight: 600, opacity: 0.85 }}><span>12:07</span><span style={{ width: 46, height: 22, borderRadius: 6, border: "3px solid #fff", display: "inline-block", position: "relative" }}><span style={{ position: "absolute", inset: 3, right: 12, background: "#fff", borderRadius: 2 }} /></span></div>
       <div style={{ display: "flex", alignItems: "center", gap: 20, padding: "18px 36px 16px", borderBottom: "2px solid rgba(255,255,255,.08)" }}>
-        <Ojitos t={t} />
-        <div><div style={{ fontSize: 36, fontWeight: 700, letterSpacing: -0.6 }}>Asistente de IA</div><div style={{ fontSize: 24, color: "#6EE7A8", fontWeight: 500 }}>en línea</div></div>
+        {v.quien ? <div style={{ width: 66, height: 66, borderRadius: 33, background: "#3B4C66", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 38, fontWeight: 800 }}>{v.quien[0].toUpperCase()}</div> : <Ojitos t={t} />}
+        <div><div style={{ fontSize: 36, fontWeight: 700, letterSpacing: -0.6 }}>{v.quien ?? "Asistente de IA"}</div><div style={{ fontSize: 24, color: "#6EE7A8", fontWeight: 500 }}>{v.estado ?? "en línea"}</div></div>
       </div>
       <div style={{ padding: "26px 32px", display: "flex", flexDirection: "column", gap: 20 }}>
         {t > env && v.pregunta ? (

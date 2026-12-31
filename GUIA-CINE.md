@@ -116,6 +116,9 @@ Lo que hubo que corregir en los primeros seis (para no repetirlo):
 - La primera toma lleva el título encima: ya prendida y clara (ver "La entrada").
 - Una pantalla vacía más de 1 segundo se siente como un error: algo se escribe mientras llega la palabra.
 - En `chat`, sin `respuesta`, la pregunta se demora 1,5 s en salir. Si tiene que verse de una, van `respuesta` y `responde`.
+- Si en el celular no se habla con la IA (un amigo, un banco inventado), `quien` ("Andrés") y `estado` ("videollamada") cambian el encabezado, que si no dice "Asistente de IA".
+- `sello` y `dato` van en el mismo lugar: en una misma frase, uno solo.
+- `al` busca la primera palabra que empiece así: "Por" también cae en "por video". La segunda se pide con "Por#2".
 - Acercarse mucho a un texto lo corta por los lados o lo tapa con los subtítulos: el muro va con `zoom` 1.2 a 1.27.
 - Un golpe encima de la frase del gancho tapa la voz: máximo 0,3. En una palabra del medio, máximo 0,4.
 - `dato` tapa lo que esté en la parte de arriba del muro: con pantalla, la cifra va adentro de la pantalla.

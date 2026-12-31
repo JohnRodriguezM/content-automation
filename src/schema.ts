@@ -148,7 +148,7 @@ export const iaSchema = z.object({
  * paso a paso. Cada escena trae sus tomas; la primera entra con la frase y las demás cuando se dice la palabra `al`.
  */
 export const vivoSchema = z.discriminatedUnion("tipo", [
-  z.object({ tipo: z.literal("chat"), pregunta: z.string().max(60).default(""), respuesta: z.string().max(120).optional(), responde: z.string().optional() }), // en el celular; `responde` = palabra en la que contesta (sin ella, contesta apenas aparece; si se dice cuando ya cambió la toma, se queda escribiendo). Sin `pregunta`, es la IA la que escribe
+  z.object({ tipo: z.literal("chat"), pregunta: z.string().max(60).default(""), respuesta: z.string().max(120).optional(), responde: z.string().optional(), quien: z.string().max(20).optional(), estado: z.string().max(22).optional() }), // en el celular; `quien` = con quién se habla cuando no es la IA (con su inicial en vez de los ojitos) y `estado`, lo que dice debajo ("videollamada"); `responde` = palabra en la que contesta (sin ella, contesta apenas aparece; si se dice cuando ya cambió la toma, se queda escribiendo). Sin `pregunta`, es la IA la que escribe
   // La IA escogiendo palabra por palabra: cada paso tiene sus candidatas y su probabilidad (la primera es la que gana)
   z.object({ tipo: z.literal("palabras"), inicio: z.string().max(40), pasos: z.array(z.object({ al: z.string().optional(), op: z.array(z.tuple([z.string().max(14), z.number()])).min(2).max(4) })).min(1).max(6), nota: z.string().max(40).optional() }),
   // La conversación completa en una pantalla (los impares son de la persona). `llega` = palabra en la que aparece toda de golpe; `lee` = palabra desde la que

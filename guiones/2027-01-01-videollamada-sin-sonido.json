@@ -31,7 +31,9 @@
             "desde": 0.6,
             "vivo": {
               "tipo": "chat",
-              "pregunta": "Videollamada de Andrés",
+              "quien": "Andrés",
+              "estado": "videollamada",
+              "pregunta": "¿Aló? No te oigo",
               "respuesta": "Sin sonido…",
               "responde": "oyes"
             },
@@ -88,7 +90,9 @@
             "vivo": {
               "tipo": "chat",
               "respuesta": "No te escuchamos. Actualiza para arreglar el sonido.",
-              "responde": "aviso"
+              "responde": "aviso",
+              "quien": "Llamada con Andrés",
+              "estado": "aviso"
             },
             "sonidos": [
               {
@@ -384,7 +388,9 @@
             "entra": "empuje",
             "vivo": {
               "tipo": "chat",
-              "pregunta": "Videollamada de Andrés",
+              "quien": "Andrés",
+              "estado": "videollamada",
+              "pregunta": "¿Me oyes?",
               "respuesta": "Sin sonido…",
               "responde": "hablaba"
             },
@@ -419,11 +425,6 @@
             ]
           }
         ],
-        "dato": {
-          "valor": "900+",
-          "etiqueta": "videos de víctimas que incautó el FBI",
-          "al": "antes"
-        },
         "fuente": "Departamento de Justicia, nov. 2026"
       }
     },
@@ -489,7 +490,9 @@
             "vivo": {
               "tipo": "chat",
               "respuesta": "No te escuchamos. Actualiza para arreglar el sonido.",
-              "responde": "habrías"
+              "responde": "habrías",
+              "quien": "Llamada con Andrés",
+              "estado": "aviso"
             },
             "sonidos": [
               {
