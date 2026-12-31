@@ -1,0 +1,243 @@
+{
+  "id": "2027-01-03-d1-contra-isimo",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[D1]] o [[Ísimo]]?",
+    "dato": "Hay otra cadena detrás",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "D1 contra Ísimo: D1 (60,25 % de Valorem, de los Santo Domingo) vendió $21,6 billones y ganó $418.933 millones en 2025, con más de 2.700 tiendas; Ísimo arrancó en 2022, va por unas 308-330 tiendas y espera vender más de $1 billón en 2026; es del Grupo Empresarial Olímpica, de la familia Char, de Barranquilla",
+  "pregunta_principal": "¿Tú mercas en D1 o en Ísimo?",
+  "respuesta": [
+    "Olímpica"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] D1 e Ísimo se pelean el mercado barato. Pero detrás de Ísimo hay una cadena que seguro conoces. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas D1 Bog may 2018 - 1.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "shopping-cart, supermarket, grocery, retail, store #2613984",
+          "al": "Ísimo"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "supermarket, grocery, shopping, basket, tablet #3087406",
+          "al": "cadena"
+        }
+      ],
+      "destacar": [
+        "otra cadena"
+      ],
+      "titulo": "Hay [[otra cadena]] detrás"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "D1 vendió 21,6 billones en 2025: el que más.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas D1 Bog may 2018 - 3.jpg"
+        }
+      ],
+      "destacar": [
+        "21,6 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$21,6B",
+          "etiqueta": "ventas de D1 en 2025",
+          "icono": "dinero"
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y ya pasa de 2.700 tiendas.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Interior de una Tienda D1 en Ábrego.jpg"
+        }
+      ],
+      "destacar": [
+        "2.700"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2.700+",
+          "etiqueta": "tiendas D1",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Ísimo arrancó en 2022 y ya pasa de 300 tiendas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "supermarket, grocery, store, retail, shopping #435452"
+        }
+      ],
+      "destacar": [
+        "2022",
+        "300"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2022",
+            "texto": "arranca Ísimo",
+            "icono": "reloj"
+          },
+          "despues": {
+            "valor": "300+",
+            "texto": "tiendas en 2026",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "fecha": "2022"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2026 esperaba vender más de un billón de pesos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "shopping-cart, receipt, shopping, retail, supermarket #2614150"
+        }
+      ],
+      "destacar": [
+        "un billón"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$1B+",
+          "etiqueta": "ventas de Ísimo en 2026",
+          "icono": "dinero"
+        }
+      ],
+      "fecha": "2026"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Detrás está Olímpica: el grupo de la familia Char, de Barranquilla.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Olimpica Cúcuta feb 2022.jpg"
+        }
+      ],
+      "destacar": [
+        "Olímpica",
+        "Char"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es de [[Olímpica]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] D1, en cambio, es de los Santo Domingo. Y ganó 419.000 millones.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tds D1 jul Bog 2018.jpg"
+        }
+      ],
+      "destacar": [
+        "Santo Domingo",
+        "419.000 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$419.000M",
+          "etiqueta": "ganancia de D1 en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú mercas en D1 o en Ísimo?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tiendas D1 Bog may 2018 - 1.jpg"
+        }
+      ],
+      "destacar": [
+        "D1",
+        "Ísimo"
+      ]
+    }
+  ],
+  "caption": "¿D1 o Ísimo? D1 fue el primer comercio del país por ingresos en 2025: $21,6 billones, con una utilidad de $418.933 millones (La República; El Colombiano). Tenía 2.745 tiendas en febrero de 2026 y 2.850 en agosto (La República; Valora Analitik). El 60,25 % es de Valorem, del grupo Santo Domingo (Portafolio).\n\nÍsimo empezó a operar en 2022 y tenía 308 tiendas en septiembre de 2026; espera cerrar el año con entre 325 y 330 y vender más de $1 billón (La República, 30 nov. 2026; El Universal, 29 oct. 2026). Es del Grupo Empresarial Olímpica, que controla la familia Char, de Barranquilla, y que también tiene los supermercados Olímpica (Portafolio; El Universal).\n\nFuentes: La República (2025; feb. y 30 nov. 2026), El Colombiano, Valora Analitik (ago. 2026), Portafolio, El Universal (29 oct. 2026).",
+  "hashtags": [
+    "#TiendasD1",
+    "#Isimo",
+    "#Supermercados",
+    "#GuerraDeMarcas",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "D1: ingresos de $21,6 billones y utilidad neta de $418.933 millones en 2025",
+      "url": "https://www.larepublica.co/empresas/quien-es-quien-entre-los-retails-que-tienen-mayor-facturacion-en-el-mercado-4443616"
+    },
+    {
+      "afirmacion": "D1, primer retail de Colombia por ingresos en 2025 ($21,6 billones)",
+      "url": "https://www.elcolombiano.com/negocios/top-retail-colombia-d1-exito-ara-ingresos-JE38968760"
+    },
+    {
+      "afirmacion": "D1 tenía 2.745 puntos de venta (feb. 2026)",
+      "url": "https://www.larepublica.co/empresas/las-grandes-cadenas-del-formato-hard-discount-superaran-4-700-tiendas-este-ano-4326966"
+    },
+    {
+      "afirmacion": "D1 tiene 2.850 tiendas (ago. 2026)",
+      "url": "https://www.valoraanalitik.com/?p=606497"
+    },
+    {
+      "afirmacion": "Valorem (grupo Santo Domingo) tiene el 60,25 % de D1",
+      "url": "https://www.portafolio.co/negocios/empresas/quien-es-el-dueno-de-tiendas-d1-y-como-obtuvo-la-empresa-en-colombia-633834"
+    },
+    {
+      "afirmacion": "Ísimo: 308 tiendas en septiembre de 2026 y 325 previstas al cierre; ventas proyectadas de $1,03 billones en 2026 (30 nov. 2026)",
+      "url": "https://www.larepublica.co/empresas/isimo-cerraria-2026-con-ventas-de-1-03-billones-y-preve-llegar-a-690-tiendas-en-2029-4537216"
+    },
+    {
+      "afirmacion": "Ísimo, del Grupo Empresarial Olímpica, opera desde 2022, espera cerrar 2026 con 330 tiendas y ventas de más de $1,1 billones (29 oct. 2026)",
+      "url": "https://www.eluniversal.com.co/economica/2026/10/29/gondola-2026-isimo-duplicara-el-numero-de-tiendas-en-bolivar-en-2027/"
+    },
+    {
+      "afirmacion": "Ísimo es del Grupo Empresarial Olímpica, controlado por la familia Char, de Barranquilla, que también tiene Olímpica; arrancó tras el cierre de Justo & Bueno en 2022; 315 tiendas en marzo de 2026",
+      "url": "https://www.portafolio.co/negocios/empresas/isimo-alcanzo-ventas-mensuales-de-alrededor-de-80-mil-millones-y-se-expandio-a-315-tiendas-en-colombia-494277"
+    }
+  ],
+  "copy": {
+    "gancho": "D1 e Ísimo se pelean el mercado barato del barrio 🛒 Pero Ísimo no llegó sola: detrás hay una cadena que llevas años viendo.",
+    "cuerpo": "Uno tiene más de 2.700 tiendas y el otro pasa de 300. Y los dos son de familias colombianas.",
+    "busqueda": "¿Quién es el dueño de Ísimo?",
+    "envio": "al que compara precios entre tres tiendas antes de comprar el arroz"
+  },
+  "fijado": "Voto abierto: 1️⃣ D1 o 2️⃣ Ísimo. Escribe tu número y te digo cómo va 👇"
+}

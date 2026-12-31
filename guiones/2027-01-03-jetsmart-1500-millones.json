@@ -1,0 +1,246 @@
+{
+  "id": "2027-01-03-jetsmart-1500-millones",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[JetSMART]]?",
+    "dato": "Va por US$1.500 millones",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "promesa": "Terpel contra Primax",
+  "tema": "JetSMART (sede en Santiago de Chile, fundada por Estuardo Ortiz) anunció en diciembre de 2026 US$1.500 millones más para Colombia desde 2027; espera cerrar 2026 con más de 6 millones de pasajeros en el país y llegar a 30 aviones en 2030 y 12 millones al año. Su holding, registrada en el Reino Unido, es 64,62 % de Indigo Partners (fondo de Phoenix, Arizona) y 35,38 % de American Airlines",
+  "pregunta_principal": "¿Tú vuelas en JetSMART o prefieres pagar más?",
+  "respuesta": [
+    "Estados Unidos"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] JetSMART va a meter 1.500 millones de dólares en Colombia. Pero su dueño no es chileno. ¿De dónde es?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Jet Smart Colombia.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "CC-AWR JetSMART Airbus A320neo in GIG.jpg",
+          "al": "dólares"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "2018 aeropuerto internacional José María Córdova, vista aérea.jpg",
+          "al": "Colombia"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "CC-AWX.jpg",
+          "al": "chileno"
+        }
+      ],
+      "destacar": [
+        "1.500 millones"
+      ],
+      "titulo": "[[US$1.500]] millones aquí"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Tiene sede en Santiago de Chile.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "CC-AWJ JetSMART A320neo golden 24.04.2022.jpg"
+        }
+      ],
+      "destacar": [
+        "Santiago"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sede: [[Santiago]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2026 esperaba mover seis millones de pasajeros en Colombia.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Aeropuerto Jose Maria Cordova-Exterior2.JPG"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "airplane, aircraft, cabin, interior, seat #6511878"
+        }
+      ],
+      "destacar": [
+        "seis millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6 M",
+          "etiqueta": "pasajeros en Colombia en 2026",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "2026"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] La meta: treinta aviones aquí en 2030, y doce millones de pasajeros al año.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "JetSmart Cali.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "aircraft, airplane, jet, airliner, takeoff #9927406"
+        }
+      ],
+      "destacar": [
+        "treinta aviones",
+        "doce millones"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "6 M",
+            "texto": "pasajeros hoy",
+            "icono": "documentos"
+          },
+          "despues": {
+            "valor": "12 M",
+            "texto": "la meta al año",
+            "icono": "documentos"
+          }
+        }
+      ],
+      "fecha": "2030"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero sus papeles en Londres muestran quién manda.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "jet-engine, turbofan, turbine, aircraft-engine, airplane #371412"
+        }
+      ],
+      "destacar": [
+        "Londres"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Los papeles [[de Londres]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "American Airlines tiene cerca del 35 %.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "American Airlines Airbus A321neo"
+        }
+      ],
+      "destacar": [
+        "35 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "35 %",
+          "etiqueta": "de American Airlines",
+          "progreso": 0.35
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Y el 65 % es de Indigo Partners, un fondo de Arizona, en Estados Unidos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "airbus, airplane, jet, flight, airport #4454338"
+        }
+      ],
+      "destacar": [
+        "65 %",
+        "Estados Unidos"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "phoenix",
+          "etiqueta": "Indigo Partners · Arizona"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme, que ya viene Terpel contra Primax.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Jet Smart Colombia.jpg"
+        }
+      ],
+      "destacar": [
+        "Terpel",
+        "Primax"
+      ]
+    }
+  ],
+  "caption": "JetSMART, la aerolínea de bajo costo con sede en Santiago de Chile y fundada por Estuardo Ortiz, anunció que invertirá US$1.500 millones adicionales en Colombia a partir de 2027, que se suman a los US$1.000 millones ya invertidos (La República y Diario Financiero, 2 dic. 2026). Espera cerrar 2026 con más de 6 millones de pasajeros en el país y llegar a 30 aviones en 2030 y a 12 millones de pasajeros al año (Diario Financiero; El Aéreo, 3 dic. 2026).\n\nSu holding, JetSmart Holdings Limited, está registrada en el Reino Unido: el 64,62 % es de Indigo Andean Partner LLC, de Indigo Partners, y el 35,38 % de American Airlines, que pagó US$115 millones en diciembre de 2022 (La Tercera). Indigo Partners es un fondo de Phoenix, Arizona, cofundado por Bill Franke (Diario Financiero).\n\nFuentes: La República y Diario Financiero (2 dic. 2026), El Aéreo (3 dic. 2026), La Tercera, Diario Financiero, Halcones y Palomas (21 dic. 2026), Wikipedia.",
+  "hashtags": [
+    "#JetSMART",
+    "#Aerolineas",
+    "#DeQuienEs",
+    "#VuelosBaratos",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "JetSMART invertirá US$1.500 millones adicionales en Colombia desde 2027 (además de US$1.000 millones ya invertidos); espera más de 6 millones de pasajeros en Colombia en 2026; meta de 30 aviones en 2030 y más de 12 millones de pasajeros al año; habla Estuardo Ortiz, CEO y fundador",
+      "url": "https://www.df.cl/df-sud/multilatinas/colombia/jetsmart-apuesta-por-crecer-en-colombia-vamos-a-invertir-us-1-500"
+    },
+    {
+      "afirmacion": "JetSMART: 30 aviones en Colombia para 2030, unos US$1.500 millones, 6 millones de pasajeros al cierre de 2026 y meta de 12 millones al año (3 dic. 2026)",
+      "url": "https://elaereo.com/2026/12/jetsmart-aumentara-su-flota-en-colombia-a-30-aviones-para-2030-y-confirma-interes-por-llegar-a-venezuela/"
+    },
+    {
+      "afirmacion": "JetSmart Holdings Limited (Reino Unido): 64,62 % Indigo Andean Partner LLC y 35,38 % American Airlines, que pagó US$115 millones el 28 de diciembre de 2022",
+      "url": "https://www.latercera.com/pulso/noticia/jetsmart-airlines-transparenta-sus-numeros-y-sus-accionistas/NOOOH5TFYFGD5J56EMYYOIGYUI/"
+    },
+    {
+      "afirmacion": "Indigo Partners es un fondo de Phoenix, Arizona, cofundado por Bill Franke",
+      "url": "https://www.df.cl/empresas/multinacionales/indigo-partners-el-fondo-detras-de-los-planes-de-crecimiento-de-la"
+    },
+    {
+      "afirmacion": "JetSMART es de Indigo Partners y American Airlines (21 dic. 2026)",
+      "url": "https://halconesypalomas.com/2026/12/21/jetsmart-de-indigo-partners-y-american-airlines-levanto-us88-millones-para-adquirir-aviones-airbus-para-operar-en-chile-argentina-peru-y-colombia/"
+    },
+    {
+      "afirmacion": "JetSMART: sede en Santiago de Chile, fundada en 2016 por Estuardo Ortiz; Indigo Partners, fondo estadounidense, la controla; American Airlines invirtió en 2021",
+      "url": "https://en.wikipedia.org/wiki/JetSmart"
+    }
+  ],
+  "copy": {
+    "gancho": "JetSMART va a meter 1.500 millones de dólares más en Colombia ✈️ Y su dueño no está en Chile.",
+    "cuerpo": "En 2026 esperaba seis millones de pasajeros aquí y quiere llegar a doce. Sus papeles, registrados en Londres, dicen quién manda.",
+    "busqueda": "¿Quién es el dueño de JetSMART?",
+    "pregunta": "¿Qué pagas en un vuelo barato: la maleta, la silla o nada y viajas con morral?",
+    "envio": "al que siempre compra el tiquete más barato y después paga la maleta"
+  },
+  "fijado": "¿JetSMART, Avianca o Wingo? Cuál fue tu último vuelo 👇"
+}

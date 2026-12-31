@@ -1,0 +1,228 @@
+{
+  "id": "2027-01-03-dia-19-archies-cali",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde son los dueños de [[Archie's]]?",
+    "dato": "Fue mexicana casi 10 años",
+    "foto": "1.1",
+    "serie": "Día 19"
+  },
+  "dia": {
+    "n": 19,
+    "marca": "Archie's"
+  },
+  "tema": "Día 19 de la serie 'hasta que una marca colombiana me dé una entrevista': Archie's. Lleva 33 años en Colombia; el grupo mexicano Alsea la tuvo cerca de diez años; en 2026 la compró Archie's Company S.A.S., sociedad de Cali con tres socios de 33,3 % cada uno, que asumió la operación el 1 de mayo; tiene 25 restaurantes (16 en Bogotá), atiende a más de 150.000 personas al mes y en enero de 2027 abre en el Jardín Plaza de Cali",
+  "pregunta_principal": "¿Conoces a alguien en Archie's? Etiquétalo: quiero entrevistar a sus dueños.",
+  "respuesta": [
+    "Cali"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Archie's fue mexicana casi diez años. Ahora volvió a manos colombianas. ¿Sabes de qué ciudad?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pizza, oven, restaurant, meal, yummy #6478478"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "pizza, slice, cheese, mozzarella, olive #3007395",
+          "al": "colombianas"
+        }
+      ],
+      "destacar": [
+        "diez años",
+        "colombianas"
+      ],
+      "titulo": "Volvió [[a casa]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lleva 33 años haciendo pizza en Colombia.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pizza, pizza-oven, wood-fired, brick-oven, oven #2537308"
+        }
+      ],
+      "destacar": [
+        "33 años"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "33",
+          "etiqueta": "años en Colombia",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Hace una década la compró Alsea, un grupo mexicano.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pizza, margherita, mozzarella, basil, tomato #10047190"
+        }
+      ],
+      "destacar": [
+        "Alsea"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Dueño: [[México]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2026 la recuperó una sociedad colombiana de tres socios.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "dough, kneading, baking, bowl, hand #3082589"
+        }
+      ],
+      "destacar": [
+        "2026",
+        "tres socios"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "33,3 %",
+          "etiqueta": "de cada socio",
+          "progreso": 0.333
+        }
+      ],
+      "fecha": "2026"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy tiene 25 restaurantes, 16 en Bogotá.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pizza, pepperoni, mozzarella, cheese, melted-cheese #10413470"
+        }
+      ],
+      "destacar": [
+        "25",
+        "16"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "25",
+          "etiqueta": "restaurantes Archie's",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y atiende a más de 150.000 personas al mes.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "italian cuisine, dish, pizza, food, baked #6853325"
+        }
+      ],
+      "destacar": [
+        "150.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "150.000",
+          "etiqueta": "personas al mes",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Sus dueños son de Cali. Y en enero abre allá, en Jardín Plaza.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Panorámica nocturna de Cali 2023.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Cali,Colombia - Panoramica.JPG"
+        }
+      ],
+      "destacar": [
+        "Cali",
+        "Jardín Plaza"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Dueños de [[Cali]]",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "ENE. 2027"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a alguien en Archie's? Etiquétalo: quiero entrevistar a sus dueños.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pizza, oven, restaurant, meal, yummy #6478478"
+        }
+      ],
+      "destacar": [
+        "Archie's"
+      ]
+    }
+  ],
+  "caption": "Hoy, Archie's.\n\nLleva 33 años en Colombia (Portafolio, 13 dic. 2026; Valora Analitik, 14 dic. 2026). El grupo mexicano Alsea la compró hace una década, con 41 restaurantes, y fue su dueño unos diez años (Forbes Colombia, 1 ago. 2026; La República, 10 jul. 2026).\n\nEn 2026 la compró Archie's Company S.A.S., una sociedad de Cali con tres socios de 33,3 % cada uno, que asumió la operación el 1 de mayo (La República; Forbes Colombia; Valora Analitik). Hoy tiene 25 restaurantes, 16 de ellos en Bogotá, y atiende a más de 150.000 personas al mes; en enero de 2027 abre en el centro comercial Jardín Plaza, en Cali (Portafolio; Valora Analitik).\n\nFuentes: Portafolio (13 dic. 2026), Valora Analitik (14 dic. 2026), Forbes Colombia (1 ago. 2026), La República (10 jul. 2026), Las2orillas (30 jun. 2026).",
+  "hashtags": [
+    "#Archies",
+    "#Pizza",
+    "#Cali",
+    "#MarcasColombianas",
+    "#Emprendimiento"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Archie's: 33 años de trayectoria; Alsea la controló cerca de una década; pasó a una sociedad colombiana con sede en Cali; 25 puntos (16 en Bogotá, 2 en Chía, 3 en Medellín y Bucaramanga, Barranquilla, Cartagena y Pereira); más de 150.000 personas al mes; abrirá en Jardín Plaza (Cali) en enero de 2027 (13 dic. 2026)",
+      "url": "https://www.portafolio.co/negocios/empresas/la-cadena-archies-inicia-una-nueva-etapa-y-prepara-su-expansion-a-nuevas-ciudades-de-colombia-508158"
+    },
+    {
+      "afirmacion": "Archie's cumple 33 años; Alsea la tuvo unos 10 años; los nuevos dueños asumieron la operación el 1 de mayo de 2026; 25 puntos, 16 en Bogotá; entre 150.000 y 180.000 visitantes al mes; regreso a Cali en enero (Jardín Plaza) (14 dic. 2026)",
+      "url": "https://www.valoraanalitik.com/transformacion-archies-menu-tiendas/"
+    },
+    {
+      "afirmacion": "Archie's Company S.A.S., de Cali: Eugenio León Hurtado Acevedo, María Fernanda Sánchez Guevara y Fenics S.A.S.; Alsea la compró en 2016 con 41 restaurantes y fue su dueña unos diez años; hoy 25 restaurantes (1 ago. 2026)",
+      "url": "https://forbes.co/2026/08/01/negocios/archies-vuelve-a-manos-colombianas-y-prepara-su-expansion/"
+    },
+    {
+      "afirmacion": "Empresarios de Cali (Archie's Company S.A.S., tres socios con 33,3 % cada uno) se quedan con Archie's; vendedor: Alsea; fundada en 1993 (10 jul. 2026)",
+      "url": "https://www.larepublica.co/empresas/empresarios-de-cali-se-quedan-con-archies-y-sus-28-restaurantes-activos-4432946"
+    },
+    {
+      "afirmacion": "Después de 10 años, Archie's vuelve a manos colombianas: Fenics S.A.S. (caleña), Eugenio León Hurtado Acevedo y María Fernanda Sánchez Guevara, 33,3 % cada uno (30 jun. 2026)",
+      "url": "https://www.las2orillas.co/despues-de-10-anos-la-cadena-archies-vuelve-a-manos-colombianas/"
+    },
+    {
+      "afirmacion": "Cuentas oficiales enlazadas desde la web: Instagram archiesco, Facebook archiesco, TikTok archiescol",
+      "url": "https://archies.co/"
+    }
+  ],
+  "copy": {
+    "gancho": "Archie's fue de un grupo mexicano casi diez años 🍕 Y este año volvió a manos colombianas.",
+    "cuerpo": "33 años, 25 restaurantes y más de 150.000 personas al mes. Y en enero abre donde viven sus nuevos dueños.",
+    "busqueda": "¿Quién es el dueño de Archie's?"
+  },
+  "fijado": "¿En Archie's pides pizza, pasta o lasaña? Con la verdad 👇"
+}

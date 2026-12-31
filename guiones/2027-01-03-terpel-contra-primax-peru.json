@@ -1,0 +1,254 @@
+{
+  "id": "2027-01-03-terpel-contra-primax-peru",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Terpel]] o [[Primax]]?",
+    "dato": "Le vendió bombas a su rival",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Terpel contra Primax: Terpel (de la chilena Copec) cerró 2025 con 2.004 estaciones y firmó la compra de las 21 del Éxito (falta la SIC); Primax y Biomax son de Uno Corp, de origen hondureño (1.911 estaciones); entre los dos, más del 60 % del mercado. En 2025, en Perú, Terpel les vendió 34 estaciones a Primax y Coesti (Indecopi aprobó); en Ecuador anunció su salida y vende sus estaciones",
+  "pregunta_principal": "¿Tú tanqueas en Terpel o en Primax?",
+  "respuesta": [
+    "Perú"
+  ],
+  "youtube": {
+    "titulo": "Terpel contra Primax en Colombia: en otro país, Terpel le vendió bombas a su rival. ¿Dónde?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Terpel y Primax se pelean las bombas del país. Pero en otro país, Terpel le vendió bombas a Primax. ¿Dónde?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Gasolinera Terpel Sder.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Primax Petrol Station, Colombia.jpg",
+          "al": "Primax"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Gasolinera Terpel Pailitas feb 2021.jpg",
+          "al": "vendió"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "fuel, refueling, fuel nozzle, fuel pump nozzle, fuel tank #10409792",
+          "al": "bombas#2"
+        }
+      ],
+      "destacar": [
+        "otro país"
+      ],
+      "titulo": "Le vendió [[a su rival]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Terpel, de la chilena Copec, tiene más de 2.000 estaciones.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Gasolinera El Carmen del Viboral.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "COPEC Maipú.jpg"
+        }
+      ],
+      "destacar": [
+        "Copec",
+        "2.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2.000+",
+          "etiqueta": "estaciones de Terpel",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y va por las 21 bombas del Éxito.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Terpel area de Servicio.jpg"
+        }
+      ],
+      "destacar": [
+        "21"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "21",
+          "etiqueta": "bombas del Éxito · falta la SIC",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "DIC. 2026"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Primax y Biomax ya tienen el mismo dueño: Uno, de origen hondureño.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Estación Primax Medellín.jpg"
+        }
+      ],
+      "destacar": [
+        "Uno",
+        "hondureño"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "tegucigalpa",
+          "etiqueta": "Primax y Biomax · Uno"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Entre los dos, más de seis de cada diez bombas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "gas-station, fuel-pump, petrol-station, forecourt, canopy #1839760"
+        }
+      ],
+      "destacar": [
+        "seis de cada diez"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "61 %",
+          "etiqueta": "del mercado, entre los dos",
+          "progreso": 0.61
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Fue en Perú: en 2025 les vendió 34 estaciones a Primax y Coesti.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "peru flag"
+        }
+      ],
+      "destacar": [
+        "Perú",
+        "34"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Fue en [[Perú]]",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y en Ecuador también quiere vender las suyas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "ecuador flag"
+        }
+      ],
+      "destacar": [
+        "Ecuador"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ecuador: [[de salida]]",
+          "icono": "grafica_baja"
+        }
+      ],
+      "fecha": "2026"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú tanqueas en Terpel o en Primax?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Gasolinera Terpel Sder.jpg"
+        }
+      ],
+      "destacar": [
+        "Terpel",
+        "Primax"
+      ]
+    }
+  ],
+  "caption": "¿Terpel o Primax? Terpel, controlada por la chilena Copec, cerró 2025 con 2.004 estaciones y firmó la compra de los activos de 21 estaciones de Almacenes Éxito, que todavía necesita el aval de la SIC (La República, 4 y 9 dic. 2026; El Colombiano). Del otro lado, Uno Corp, de origen hondureño, tiene Biomax y desde 2025 las 1.000 estaciones de Primax: 1.911 en total (La República, 9 dic. 2026). Entre Terpel y Biomax-Primax suman cerca del 61 % del mercado (Valora Analitik, 18 jun. 2026).\n\nEn Perú, Indecopi aprobó en 2025 que Terpel les vendiera 34 estaciones a Primax y a Coesti; Terpel se quedó con los lubricantes, la venta mayorista y el gas vehicular (La República, 1 ago. 2025; Forbes Colombia, 19 sep. 2025). En Ecuador, Terpel anunció en julio de 2026 un plan para desinvertir sus estaciones (Primicias, 20 jul. y 12 ago. 2026).\n\nFuentes: La República (1 ago. 2025; 4 y 9 dic. 2026), El Colombiano, Valora Analitik (18 jun. 2026), Forbes Colombia (19 sep. 2025), Primicias (jul. y ago. 2026).",
+  "hashtags": [
+    "#Terpel",
+    "#Primax",
+    "#Gasolina",
+    "#GuerraDeMarcas",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Terpel cerró 2025 con 2.004 estaciones; con las 21 del Éxito llegaría a unas 2.025 (31,8 %); Copec es su controlante; Uno Corp: 850 Biomax, 61 Shell y 1.000 Primax (1.911, ~30 %); mercado de 6.353 estaciones (9 dic. 2026)",
+      "url": "https://www.larepublica.co/empresas/terpel-y-uno-corp-los-gigantes-que-se-disputan-el-negocio-de-los-combustibles-4542688"
+    },
+    {
+      "afirmacion": "Terpel firmó la compra de los activos de 21 estaciones de servicio de Almacenes Éxito; falta la autorización de la SIC (4 dic. 2026)",
+      "url": "https://www.larepublica.co/empresas/terpel-comprara-los-activos-de-21-estaciones-de-combustibles-que-tiene-almacenes-exito-4541415"
+    },
+    {
+      "afirmacion": "Terpel comprará los activos de 21 estaciones de servicio de Almacenes Éxito; requiere aval de la SIC",
+      "url": "https://www.elcolombiano.com/negocios/terpel-comprara-21-estaciones-de-servicio-de-almacenes-exito-IF44502280"
+    },
+    {
+      "afirmacion": "Copec controla Terpel (98,24 % de su matriz Proenergía desde 2012)",
+      "url": "https://www.df.cl/empresas/energia/copec-adquiere-el-98-24-de-colombiana-proenergia-internacional-matriz"
+    },
+    {
+      "afirmacion": "Uno Corp, de origen hondureño, compró la totalidad de Primax Colombia (1.000 estaciones)",
+      "url": "https://www.larepublica.co/empresas/el-grupo-hondureno-uno-corp-se-quedo-con-las-1-000-estaciones-de-primax-4202436"
+    },
+    {
+      "afirmacion": "Terpel (34,3 %) y Biomax-Primax (13,5 % + 13,4 %) suman cerca del 61 % del mercado de estaciones; la SIC autorizó la integración (18 jun. 2026)",
+      "url": "https://www.valoraanalitik.com/borrador-automatico-2tras-la-compra-de-primax-mas-de-60-del-mercado-de-gasolineras-en-colombia-quedo-concentrado-en-estas-dos-empresas-terpel-y-biomax/"
+    },
+    {
+      "afirmacion": "Primax y Coesti se quedaron con 34 estaciones de servicio que tenía Terpel en Perú; Indecopi aprobó; Terpel conserva lubricantes, venta mayorista y aviación (1 ago. 2025)",
+      "url": "https://www.larepublica.co/empresas/primax-y-coesti-se-quedaron-con-34-estaciones-de-servicio-que-tenia-terpel-en-peru-4193687"
+    },
+    {
+      "afirmacion": "Terpel cerró la venta de 34 estaciones a Primax y Coesti en Perú; mantiene lubricantes Mobil, venta mayorista y GNV (19 sep. 2025)",
+      "url": "https://forbes.co/2025/09/19/negocios/terpel-cierra-la-venta-de-34-estaciones-de-gasolina-a-primax-y-coesti-en-peru-pero-mantiene-negocios-de-lubricantes-y-gnv"
+    },
+    {
+      "afirmacion": "Terpel anunció un plan de desinversión de sus estaciones y tiendas AlToque en Ecuador (20 jul. 2026)",
+      "url": "https://www.primicias.ec/economia/empresas/gasolineras-terpel-salida-ecuador-venta-desinversion-primax-128438/"
+    },
+    {
+      "afirmacion": "Terpel inició su salida de Ecuador: vende sus estaciones de forma gradual; unas 110 gasolineras (12 ago. 2026)",
+      "url": "https://www.primicias.ec/economia/empresas/terpel-primax-gasolineras-gasolina-ecuador-venta-130100/"
+    }
+  ],
+  "copy": {
+    "gancho": "Terpel y Primax se pelean cada bomba del país ⛽ Pero en otro país, Terpel le entregó bombas a su rival.",
+    "cuerpo": "Entre los dos tienen más de seis de cada diez estaciones. Y uno de los dos ya ni siquiera tiene el dueño que tenía hace dos años.",
+    "busqueda": "¿Quién es el dueño de Terpel y quién el de Primax?",
+    "envio": "al que siempre tanquea en la misma bomba aunque quede lejos"
+  },
+  "fijado": "Voto abierto: 1️⃣ Terpel o 2️⃣ Primax. Escribe tu número y te digo cómo va 👇"
+}
