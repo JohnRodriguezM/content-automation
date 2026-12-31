@@ -1,0 +1,285 @@
+{
+  "id": "2027-01-01-latam-perro-cuanto-cobran",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién cobra más por tu [[perro]]?",
+    "dato": "Policía en un avión LATAM",
+    "foto": "1.1",
+    "serie": "Lo que te cobran"
+  },
+  "tema": "El caso del perro en el vuelo de LATAM Bogotá-Ibagué (29-dic-2026) y cuánto cobra cada aerolínea por llevar mascota en cabina en vuelos nacionales: LATAM desde $85.000, Avianca desde $80.000, Wingo desde $70.000 y Clic $122.353 + IVA por trayecto (unos $145.600), también para el de apoyo emocional; en LATAM el de apoyo emocional va gratis, con bozal o en guacal",
+  "pregunta_principal": "¿Qué aerolínea cobra más por llevar a tu perro en cabina?",
+  "respuesta": [
+    "Clic: 145.600 pesos"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] La Policía se subió a un avión de LATAM por un perro. ¿Cuál aerolínea cobra más por llevar el tuyo?",
+      "titulo": "Policía por [[un perro]]",
+      "destacar": [
+        "LATAM",
+        "perro",
+        "cobra más"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Airbus 320ceo de Latam en Bogotá.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "dog, pet, domestic, canine, collar #5482171",
+          "al": "perro"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "airplane, aircraft, cabin, interior, passenger #70165"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "dog, small dog, pet, domestic animal, sleep #5021078",
+          "al": "llevar"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "LATAM dice que no le pusieron bozal. Al final viajó en un guacal prestado.",
+      "fecha": "29 DIC. 2026",
+      "segun": "según LATAM",
+      "destacar": [
+        "bozal",
+        "guacal"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La salvó [[un guacal]]",
+          "icono": "bombilla"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "dog, animal, domestic animal, nature, canine #8448345"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Aeropuerto perales ibague.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Allá, el de apoyo emocional va gratis, con bozal o en guacal.",
+      "destacar": [
+        "gratis",
+        "apoyo emocional"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Con certificado"
+            },
+            {
+              "icono": "dinero",
+              "texto": "$0 en LATAM"
+            }
+          ]
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "domestic animal, animal, pet, dog, cute #4615805"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "airplane, aircraft, cabin, interior, seat #6511878"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] ¿Y una mascota normal? LATAM cobra desde 85.000 pesos.",
+      "segun": "según La FM",
+      "destacar": [
+        "85.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$85.000",
+          "etiqueta": "LATAM, desde",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "dog, pet, canine, companion animal, small dog #6598313"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "money, economy, colombian pesos, ticket, currency #5288142"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Avianca, desde 80.000. Wingo, desde 70.000.",
+      "destacar": [
+        "80.000",
+        "70.000"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$80.000",
+            "texto": "Avianca, desde",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$70.000",
+            "texto": "Wingo, desde",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Avianca Airbus A320-214 N417AV (23224558316).jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Wingo Boeing 737-700 sitting at the gate at Cali Airport.jpg"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] ¿La más cara de las cuatro? Clic: 145.600 pesos por trayecto.",
+      "destacar": [
+        "Clic",
+        "145.600"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$145.600",
+          "etiqueta": "Clic, por trayecto, con IVA",
+          "icono": "dinero"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Vuelo inaugural Clic.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "dog, puppy, schnauzer, pet, canine #4072653"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y ahí hasta el de apoyo emocional paga.",
+      "destacar": [
+        "paga"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El de apoyo [[también paga]]",
+          "icono": "documentos"
+        }
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "dachshund, wirehaired, dog, puppy, brown #672752"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu perro viaja contigo o se queda con la abuela?",
+      "destacar": [
+        "contigo",
+        "la abuela"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "beagle, dog, sleeping, sofa, pet #5375286"
+        }
+      ]
+    }
+  ],
+  "caption": "El 29 de diciembre, en un vuelo de LATAM entre Bogotá e Ibagué, la Policía intervino por un lío con un perro en la cabina. Según la aerolínea, la pasajera no quiso ponerle el bozal; en redes hay quienes dicen que en el video sí lo llevaba (Semana, 30 dic. 2026). Al final le prestaron un guacal y siguió el viaje (Portafolio, 30 dic. 2026). La Superintendencia de Transporte abrió averiguaciones preliminares, que no significan una sanción (Infobae, 31 dic. 2026).\n\nLas reglas de LATAM: el perro de apoyo emocional viaja sin cargo si cumple los requisitos, con bozal si va suelto o sin bozal dentro de su guacal (formulario de LATAM). Una mascota normal cuesta entre $85.000 y $200.000, en cabina o en bodega según la modalidad (La FM, 26 dic. 2026).\n\nLas otras, en vuelos nacionales y en cabina: Avianca desde $80.000 (La Kalle, 29 sep. 2026) y Wingo desde $70.000 (Aviacionline, 10 dic. 2026). Clic cobra $122.353 más IVA por trayecto, unos $145.600, y es la misma tarifa para el de apoyo emocional (página de Clic, consultada el 31 dic. 2026). \"Desde\" es el precio de entrada: puede subir según la ruta y la temporada. Se compararon cuatro aerolíneas; JetSmart y Satena no entraron. Confirma el valor antes de viajar.\n\nFuentes: Portafolio (30 dic. 2026), Semana (30 dic. 2026), Infobae (31 dic. 2026), La FM (26 dic. 2026), La Kalle (29 sep. 2026), Aviacionline (10 dic. 2026), LATAM y Clic (páginas oficiales).",
+  "copy": {
+    "gancho": "La Policía se subió a un avión de LATAM por un perro 🐶 Y llevar el tuyo cuesta el doble según la aerolínea.",
+    "cuerpo": "Comparé cuatro: LATAM, Avianca, Wingo y Clic. En una, hasta el de apoyo emocional paga.",
+    "busqueda": "¿Cuánto cuesta llevar un perro en avión en Colombia?",
+    "pregunta": "¿Tu perro viaja contigo o se queda con la abuela?",
+    "envio": "al que trata a su perro mejor que a la familia"
+  },
+  "fijado": "¿El perro en cabina? 1️⃣ Sí, siempre 2️⃣ Solo en guacal 3️⃣ Mejor en la casa. Escribe tu número 👇",
+  "hashtags": [
+    "#LATAM",
+    "#Aerolineas",
+    "#Mascotas",
+    "#ViajarConPerro",
+    "#Avianca"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "29 dic. 2026, vuelo Bogotá-Ibagué: el lío habría empezado porque la pasajera no le puso bozal al perro; le prestaron un guacal y siguió el viaje, según LATAM; perros de apoyo emocional con bozal o en contenedor",
+      "url": "https://www.portafolio.co/tendencias/sociales/latam-aclara-el-desenlace-del-incidente-con-una-pasajera-que-se-nego-a-bajar-del-avion-por-viajar-con-su-mascota-509331"
+    },
+    {
+      "afirmacion": "La Policía intervino en el avión; LATAM confirmó que la pasajera siguió su trayecto en guacal prestado; las averiguaciones preliminares no implican sanción",
+      "url": "https://www.infobae.com/colombia/2026/12/31/tras-el-escandalo-de-una-pasajera-que-tuvo-que-ser-retirada-de-un-vuelo-de-latam-entre-bogota-e-ibague-por-no-ponerle-bozal-a-su-perro-la-superintendencia-de-transporte-anuncio-investigaciones/"
+    },
+    {
+      "afirmacion": "En redes cuestionan la versión de la aerolínea: dicen que el perro parecía llevar bozal",
+      "url": "https://www.semana.com/nacion/articulo/polemica-en-vuelo-bogota-ibague-por-mujer-que-queria-viajar-con-su-mascota-aerolinea-se-pronuncio/202639/"
+    },
+    {
+      "afirmacion": "La Superintendencia de Transporte adelanta averiguaciones preliminares (30 dic. 2026)",
+      "url": "https://www.supertransporte.gov.co/index.php/comunicaciones-2026/comunicado-de-prensa-transporte-de-mascotas/"
+    },
+    {
+      "afirmacion": "LATAM: el animal de soporte emocional vuela sin cargo si cumple requisitos; suelto, con bozal; en su kennel, sin bozal",
+      "url": "https://www.latamairlines.com/content/dam/latamxp/sites/experiencia/prepara-tu-viaje/bienestar-y-salud/animales-de-asistencia/documentos/soporte-emocional/formulario-animal-soporte-emocional-es.pdf"
+    },
+    {
+      "afirmacion": "LATAM cobra entre 85.000 y 200.000 pesos por mascota en cabina o bodega; asistencia emocional sin costo (26 dic. 2026)",
+      "url": "https://www.lafm.com.co/sociedad/viajar-en-avion-con-perro-o-gato-cuando-no-pueden-ir-en-cabina-que-hacer-421347"
+    },
+    {
+      "afirmacion": "Avianca: mascota en cabina desde 80.000 pesos en vuelos nacionales; Wingo desde 70.000",
+      "url": "https://lakalle.bluradio.com/sociedad/informacion-de-servicio/asi-puedes-viajar-con-tu-mascota-en-avion-en-2026-tarifas-y-condiciones-que-debes-conocer-so35"
+    },
+    {
+      "afirmacion": "Avianca desde 80.000 pesos en cabina, vuelos nacionales (dic. 2026, según su centro de ayuda)",
+      "url": "https://transanimalcargo.com/blog/viajar-con-mascota-en-avianca/"
+    },
+    {
+      "afirmacion": "Wingo: mascota en cabina desde 70.000 pesos en vuelos nacionales (dic. 2026)",
+      "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/colombia/wingo-carries-28-000-pets-in-2026_a6b1abea63e6f23fed8a47f99"
+    },
+    {
+      "afirmacion": "Clic: $122.353 + IVA por trayecto (con IVA del 19 %, $145.600) en cabina, bodega y apoyo emocional",
+      "url": "https://clicair.co/transporte-de-mascotas"
+    }
+  ]
+}
