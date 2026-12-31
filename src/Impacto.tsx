@@ -886,7 +886,7 @@ export const Subtitulos: React.FC<{ palabras: Palabra[]; destacar: Set<string>; 
         return (
           <span key={k} style={{
             fontFamily: GRANDE, fontSize: tam, lineHeight: 1.2, textTransform: "uppercase", letterSpacing: 0.5, padding: `0 ${tam * 0.1}px`, position: "relative",
-            color: activa && clave ? "#fff" : cifra ? colorCifra : "#fff", background: activa && clave ? colorClave : undefined,
+            color: activa && clave ? "#fff" : cifra ? colorCifra : "#fff", background: activa && clave ? colorClave : undefined, boxShadow: activa && clave ? "0 0 0 6px #101014" : undefined, // el borde la separa de los fondos rojos (31-dic)
             WebkitTextStroke: activa && clave ? "0px" : `${tam * 0.17}px #101014`, paintOrder: "stroke fill", textShadow: TRAZO,
             transform: `scale(${activa ? 1.06 : 1}) rotate(${activa && clave ? -1.5 : 0}deg)`,
           } as React.CSSProperties}>{texto}</span>
