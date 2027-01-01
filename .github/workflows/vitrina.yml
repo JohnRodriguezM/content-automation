@@ -2,7 +2,7 @@ name: Vitrina (videos y carruseles de muestra)
 
 # Hace el video y el carrusel de muestra de varios negocios a la vez (vitrina/). Lee drive:clientes/_vitrina/<tanda>.json con la
 # ficha de cada uno; las fotos están en drive:clientes/_prospectos/fotos/. Lo terminado queda en drive:clientes/_vitrina/<tanda>/
-# y sale como artefacto sellado (vitrina/sellar.sh): en este repo público no queda nada legible de los negocios, ni en el log.
+# y, junto, en <tanda>-pNN-N.zip. En este repo público no queda nada de los negocios, ni en el log.
 on:
   workflow_dispatch:
     inputs:
@@ -87,10 +87,8 @@ jobs:
         run: '[ -n "$(ls .vitrina/*/spec.json 2>/dev/null)" ] && npx tsx vitrina/hacer.ts .vitrina 2>&1 | grep -vE "memory|Memory|global Docker|lower amount" || echo "Nada en esta parte"'
       - name: Entregar
         run: |
-          mkdir -p entrega sellado; for d in .vitrina/*/; do c=$(basename "$d"); [ -d "$d/sale" ] || continue; mkdir -p "entrega/$c"; cp "$d"/sale/*.mp4 "$d"/sale/*.jpg "$d"/sale/props.json "entrega/$c/" 2>/dev/null; cp "$d/avatar.jpg" "entrega/$c/"; [ -d "$d/voz" ] && cp -r "$d/voz" "entrega/$c/"; done
+          mkdir -p entrega; for d in .vitrina/*/; do c=$(basename "$d"); [ -d "$d/sale" ] || continue; mkdir -p "entrega/$c"; cp "$d"/sale/*.mp4 "$d"/sale/*.jpg "$d"/sale/props.json "entrega/$c/" 2>/dev/null; cp "$d/avatar.jpg" "entrega/$c/"; [ -d "$d/voz" ] && cp -r "$d/voz" "entrega/$c/"; done
           [ -n "$(ls entrega)" ] || { echo "Nada que entregar"; exit 0; }
           rclone copy entrega "drive:clientes/_vitrina/$TANDA" --transfers 8 && echo "En Drive: $(ls entrega | wc -l)"
-          bash vitrina/sellar.sh entrega "sellado/parte-$PARTE"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: "vitrina-${{ matrix.parte }}", path: sellado, if-no-files-found: ignore, retention-days: 3, compression-level: 0 }
+          # Paquetes de hasta 8 negocios para bajarlos de una vez (sin volver a comprimir)
+          cd entrega; i=0; ls | xargs -n 8 | while read -r g; do i=$((i+1)); zip -q -0 -r "../p.zip" $g -x '*/voz/*' -x '*/props.json'; rclone copyto ../p.zip "drive:clientes/_vitrina/$TANDA-p$(printf %02d "$PARTE")-$i.zip"; rm -f ../p.zip; done
