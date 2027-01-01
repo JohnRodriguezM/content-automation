@@ -99,6 +99,12 @@ John (21-dic): "quiero que nuestras animaciones, videos, respuestas a comentario
    14 letras) y `promesa` completa la frase "Comenta TRUCO y te mando por privado…". El video no lo dice en voz alta, porque el mismo archivo va a TikTok y allá no se puede
    mandar el privado: va en el texto de Instagram. Lo demás (crear la respuesta en Zernio cuando sale el reel) lo hace `pipeline/mensajes.mjs`.
 
+14. **Recuento o fecha especial (31-dic; modelo: `guiones/2026-12-31-marcas-que-no-llegan-al-2027.json`).** Solo si John lo pide. La portada puede ser una afirmación
+   ("Movistar no llega al [[2027]]"): `portada.encabezado` es la pregunta que acompaña arriba ("¿Qué marcas no llegan al 2027?") y el `titulo` del gancho sale bajo el "?".
+   `cap` en cada escena cambia "Pista 1" por su letrero ("Adiós 1", "Se salvó"). Con `encabezado`, el gancho no presta fotos de la lista: pon 4 o 5 propias.
+   `portada.serieY` baja la etiqueta si tapa el aviso. `caraCierre` (número de clip) cierra con John y `despedida` ("¡Feliz 2027!") pone el saludo y el confeti.
+   En el historial, `"tipo": "especial"` lo saca a la hora de su `franja` en TikTok y YouTube; en Instagram hay que sumar esa hora en `FRANJAS_JOHN`.
+
 **Lo que más pegó, para copiar el ángulo:** "¿Quién es el dueño de VIVE 100?" + "Le ganó a Red Bull" (carrusel, 113.000), "Carrefour contra Éxito" (69.000), "Éxito contra ARA, parte 2" (70.000), Arroz Diana. Fórmula: marca que todo el mundo tiene en la casa + un dato que no cuadra + una pregunta que se contesta en una palabra.
 
 ## Estructura y longitud
