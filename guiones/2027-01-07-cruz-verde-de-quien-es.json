@@ -1,0 +1,204 @@
+{
+  "id": "2027-01-07-cruz-verde-de-quien-es",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién es el dueño de [[Cruz Verde]]?",
+    "dato": "Ya le compras otra cosa",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Carrusel del hit del 1-dic en TikTok (con parte 2): Cruz Verde nació en Chile y es de FEMSA, la mexicana de Oxxo y de la embotelladora de Coca-Cola; en 2025 facturó $6,2 billones, la que más del mercado farmacéutico nacional, y ganó $4.297 millones",
+  "pregunta_principal": "¿Cruz Verde o La Rebaja? Solo una.",
+  "respuesta": [
+    "FEMSA"
+  ],
+  "copy": {
+    "gancho": "Cruz Verde no es colombiana 💊",
+    "cuerpo": "Y a su dueño ya le compras otra cosa: seguro tienes una de sus tiendas cerca.",
+    "pregunta": "¿Cruz Verde o La Rebaja? Solo una.",
+    "busqueda": "¿Quién es el dueño de Cruz Verde?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Cruz Verde no es colombiana. Y a su dueño ya le compras otra cosa. ¿Quién es?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "CV Cucuta dic 2024.jpg"
+        }
+      ],
+      "destacar": [
+        "Cruz Verde"
+      ],
+      "titulo": "Ya le compras [[otra cosa]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Nació en Chile en 1984. A Colombia llegó en 2012.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Cruz Verde Apoquindo, Las Condes, Santiago 20250602.jpg"
+        }
+      ],
+      "destacar": [
+        "Chile",
+        "1984"
+      ],
+      "fecha": "1984"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Entró con Sanitas: compró el control de sus 134 droguerías.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "pharmacy, medicine, drugstore, medication, shelf #535057"
+        }
+      ],
+      "destacar": [
+        "134 droguerías"
+      ],
+      "fecha": "2012",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "134",
+          "etiqueta": "droguerías para empezar en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2015, un grupo de otro país compró la empresa chilena. Y después se quedó con todo.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Santiago de Chile, Desde Cerro San Cristóbal (cropped).jpg"
+        }
+      ],
+      "destacar": [
+        "2015",
+        "se quedó con todo"
+      ],
+      "fecha": "2015"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2025 facturó 6,2 billones de pesos en Colombia: la que más en todo el sector.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "medicine, medication, tablet, pill, capsule #1853400"
+        }
+      ],
+      "destacar": [
+        "6,2 billones"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$6,2B",
+          "etiqueta": "facturó en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y ganó 4.297 millones. De cada 100.000 pesos que vendió, le quedaron 69.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "coin, money, peso, colombian-peso, currency #4910727"
+        }
+      ],
+      "destacar": [
+        "le quedaron 69"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$69",
+          "etiqueta": "de ganancia por cada $100.000 vendidos",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Es FEMSA, de México: la misma de Oxxo y de la embotelladora de Coca-Cola.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "OXXO en Armenia, Quindío.jpg"
+        }
+      ],
+      "destacar": [
+        "FEMSA",
+        "Oxxo",
+        "Coca-Cola"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es [[FEMSA]], la de Oxxo",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cruz Verde o La Rebaja? Solo una.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "CV Cucuta dic 2024.jpg"
+        }
+      ],
+      "destacar": [
+        "Cruz Verde",
+        "La Rebaja"
+      ]
+    }
+  ],
+  "caption": "Cruz Verde nació en Chile en 1984 y es de FEMSA, el grupo mexicano dueño de Oxxo y de Coca-Cola FEMSA, su embotelladora (El Tiempo; FEMSA).\n\nEntró a Colombia en enero de 2012, cuando Socofar, su matriz chilena, tomó el control de Farmasanitas, la cadena de la Organización Sanitas: 134 puntos en 24 departamentos (Portafolio y Diario Financiero, ene. 2012). FEMSA compró la matriz en 2015 y después se volvió la única accionista (FEMSA; El Tiempo).\n\nEn 2025, Droguerías y Farmacias Cruz Verde facturó $6,2 billones, la que más en el mercado farmacéutico nacional, y ganó $4.297 millones (La República, 7 nov. 2026; Valora Analitik, 1 jul. 2026): unos 69 pesos por cada 100.000 vendidos.\n\nFuentes: La República (7 nov. 2026), Valora Analitik (1 jul. 2026), Portafolio (ene. 2012), Diario Financiero (ene. 2012), El Tiempo, FEMSA.",
+  "hashtags": [
+    "#CruzVerde",
+    "#Droguerias",
+    "#DeQuienEs",
+    "#MarcasDeColombia",
+    "#Salud"
+  ],
+  "fuentes": [
+    {
+      "url": "https://www.larepublica.co/empresas/estas-son-las-companias-que-mas-facturan-en-el-mercado-nacional-farmaceutico-4518547",
+      "afirmacion": "Ingresos 2025: Cruz Verde $6,2 billones, primera del listado"
+    },
+    {
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/",
+      "afirmacion": "Droguerías y Farmacias Cruz Verde, 2025: ingresos de $6,20 billones y utilidades de $4.297 millones"
+    },
+    {
+      "url": "https://www.portafolio.co/negocios/empresas/chilena-socofar-llega-colombia-asociada-farmasanitas-91806",
+      "afirmacion": "Enero de 2012: Socofar (Cruz Verde Chile) llega con Farmasanitas, 134 puntos en 24 departamentos"
+    },
+    {
+      "url": "https://www.df.cl/empresas/matriz-de-cruz-verde-compra-la-cadena-colombiana-farmasanitas",
+      "afirmacion": "Socofar adquiere el control de Farmasanitas (27 ene. 2012)"
+    },
+    {
+      "url": "https://www.eltiempo.com/economia/quienes-son-los-duenos-de-la-farmacia-cruz-verde-754631",
+      "afirmacion": "Cruz Verde nació en Chile en 1984; FEMSA compró la matriz en 2015 y luego el resto de Socofar"
+    },
+    {
+      "url": "https://www.femsa.com/en/press-room/press-release/femsa-becomes-sole-shareholder-of-grupo-socofar/",
+      "afirmacion": "FEMSA se vuelve el único accionista de Grupo Socofar"
+    }
+  ]
+}

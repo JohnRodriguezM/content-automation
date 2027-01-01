@@ -369,7 +369,12 @@ async function elegir(rutaGuion) {
     const persona = g.dia.tipo === "persona";
     const G = listos.filter((x) => x.seccion === "G");
     const DE_PERSONA = [49, 50, 95, 96];
-    const propios = G.filter((x) => (persona ? DE_PERSONA.includes(x.numero) : !DE_PERSONA.includes(x.numero)));
+    // "Creó una marca completa alrededor de su nombre" (50 y 96) solo si la marca lleva su nombre: Celele es de Jaime Rodríguez (1-ene)
+    let otras = [];
+    try { otras = (JSON.parse(await readFile("temas/historial.json", "utf8")).find((x) => x.id === g.id)?.protagonistas || []).filter((p) => p !== g.dia.marca); } catch {}
+    const apellido = g.dia.marca.trim().split(/\s+/).pop().toLowerCase();
+    const suNombre = !otras.length || otras.some((p) => p.toLowerCase().includes(apellido));
+    const propios = G.filter((x) => (persona ? DE_PERSONA.includes(x.numero) && (suNombre || ![50, 96].includes(x.numero)) : !DE_PERSONA.includes(x.numero)));
     const abre = propios.length ? propios : G.filter((x) => !persona ? !DE_PERSONA.includes(x.numero) : true);
     const H = listos.filter((x) => x.seccion === "H");
     if (!abre.length && !H.length) return log(`${g.id}: Día sin clips de cara listos (secciones G y H): sale sin cara`);

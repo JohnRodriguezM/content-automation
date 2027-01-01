@@ -86,12 +86,12 @@ export const Entero: React.FC<{ t: string }> = ({ t }) => (
   <>{t.split(/(\s+)/).map((w, i) => (/\S-\S/.test(w) ? <span key={i} style={{ whiteSpace: "nowrap" }}>{w}</span> : <React.Fragment key={i}>{w}</React.Fragment>))}</>
 );
 
-/** "#1" o "N.º 2" es un puesto, no una cantidad: ni cuenta desde cero ni se compara por tamaño (el #1 saldría con la barra más corta). */
-export const esPuesto = (t: string) => /^\s*(#|n\s?[.º°])/i.test(t);
+/** "#1", "N.º 2" o "Puesto 31" es un puesto, no una cantidad: ni cuenta desde cero ni se compara por tamaño (el #1 saldría con la barra más corta). */
+export const esPuesto = (t: string) => /^\s*(#|n\s?[.º°]|puesto\b)/i.test(t);
 const cantidad = (t: string) => (esPuesto(t) ? null : leerNumero(t));
 
 /** Ancho aproximado, en em de Anton, de una cifra o etiqueta corta en mayúsculas ("86,84 %", "AGO→MAR"). */
-export const anchoCifra = (t: string) => [...t].reduce((n, x) => n + (/\d/.test(x) ? 0.5 : x === "%" ? 0.78 : /[.,\s]/.test(x) ? 0.26 : /[→←]/.test(x) ? 1.15 : 0.54), 0);
+export const anchoCifra = (t: string) => [...t].reduce((n, x) => n + (/\d/.test(x) ? 0.5 : x === "%" ? 1.06 : /[mw]/i.test(x) ? 0.75 : /[.,\s]/.test(x) ? 0.26 : /[→←]/.test(x) ? 1.15 : 0.54), 0); // medidas de Anton (1-ene: con 0,78 el "%" de "20 %" salía cortado)
 
 const Partes: React.FC<{ texto: string; marcado: (t: string, i: number) => React.ReactNode }> = ({ texto, marcado }) => (
   <>{texto.split(/(\[\[[^\]]+\]\])/).filter(Boolean).map((t, i) => (t.startsWith("[[") ? marcado(t.slice(2, -2), i) : <Entero key={i} t={t} />))}</>
@@ -242,8 +242,9 @@ const Cifra: React.FC<{ v: Extract<Motion, { tipo: "dato" }>; img?: Imagen; dur:
   const f = useCurrentFrame();
   const num = cantidad(v.valor);
   const p = salida((f - 2) / Math.min(24, dur * 0.55));
-  // Hasta 12 no cuenta desde cero: pasaba por "1 años" (1-ene)
-  const texto = num && !num.anio && !(Number.isInteger(num.n) && Math.abs(num.n) <= 12) ? num.escribir(num.n * p) : v.valor;
+  // Hasta 12 no cuenta desde cero, y una fecha tampoco: pasaban por "1 años" y "0 JUL" (1-ene)
+  const quieta = !num || num.anio || (Number.isInteger(num.n) && Math.abs(num.n) <= 12) || /^\s*\d{1,2}\s+(de\s+)?(ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)/i.test(v.valor);
+  const texto = quieta ? v.valor : num.escribir(num.n * p);
   const tam = Math.min(430, 900 / anchoCifra(v.valor));
   const e = useResorte(0, 240, 12);
   const golpe = f > Math.min(24, dur * 0.55) ? 1 + 0.05 * Math.max(0, 1 - (f - Math.min(24, dur * 0.55)) / 6) : 1;
