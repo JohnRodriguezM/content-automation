@@ -242,7 +242,8 @@ const Cifra: React.FC<{ v: Extract<Motion, { tipo: "dato" }>; img?: Imagen; dur:
   const f = useCurrentFrame();
   const num = cantidad(v.valor);
   const p = salida((f - 2) / Math.min(24, dur * 0.55));
-  const texto = num && !num.anio ? num.escribir(num.n * p) : v.valor;
+  // Hasta 12 no cuenta desde cero: pasaba por "1 años" (1-ene)
+  const texto = num && !num.anio && !(Number.isInteger(num.n) && Math.abs(num.n) <= 12) ? num.escribir(num.n * p) : v.valor;
   const tam = Math.min(430, 900 / anchoCifra(v.valor));
   const e = useResorte(0, 240, 12);
   const golpe = f > Math.min(24, dur * 0.55) ? 1 + 0.05 * Math.max(0, 1 - (f - Math.min(24, dur * 0.55)) / 6) : 1;

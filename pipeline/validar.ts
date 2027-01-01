@@ -116,6 +116,29 @@ async function revisarImagenes(g: Guion, errores: string[], avisos: string[]) {
 }
 
 /**
+ * Descuidos que se corrigieron a mano el 1-ene en lo que había escrito el Radar para el 2 y el 4-ene. Ahora los ve el validador:
+ * el dato de la portada que repite el título, el titular de prensa copiado entero, el gancho de la prueba E12 que no niega en la primera
+ * frase y la pregunta que ofrece una marca que ya no existe.
+ */
+const NIEGA = /\b(no|ni|nunca|nadie|ningun[oa]?|tampoco|sin|perdio|cerro|quebro|dejo de|le quitaron|se acabo)\b/; // sin tildes: en JS, \b no reconoce la "ó"
+const YA_NO_EXISTE = /\b(movistar|algarra)\b/i; // se fueron en 2026 (guion del 31-dic-2026)
+function revisarDescuidos(g: Guion, experimento: string | undefined, errores: string[], avisos: string[]) {
+  const limpia = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\[\[|\]\]/g, "").replace(/[^a-z0-9 ]+/g, " ");
+  const fuertes = (t: string) => limpia(t).split(/\s+/).filter((w) => w.length > 3 || /\d/.test(w));
+  const dato = fuertes(g.portada?.dato ?? ""), titulo = new Set(fuertes(g.portada?.texto ?? ""));
+  if (dato.length && dato.every((w) => titulo.has(w))) errores.push(`portada.dato "${g.portada!.dato}" repite el título: pon algo que el título no dice (dónde queda, cuánto vale, qué pasó)`);
+  g.escenas.forEach((e, i) => (e.motion ?? []).forEach((m) => {
+    if (m.tipo !== "recorte") return;
+    const n = m.titular.split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
+    if (n > 14) errores.push(`escena ${i + 1}: el titular de ${m.medio} va con ${n} palabras; de la prensa se citan máximo 14: corta con "…" al principio o al final`);
+  }));
+  const primera = sinEtiquetas(g.escenas[0]?.narracion ?? "").split(/(?<=[.!?])\s+/)[0] ?? "";
+  if (experimento === "E12" && !NIEGA.test(limpia(primera))) errores.push(`E12 (día par): la primera frase del gancho tiene que negar algo ("X no…", "X ya no…", "X perdió…") y dice "${primera}"`);
+  const opciones = [g.fijado, g.pregunta_principal, g.copy?.pregunta, g.escenas[g.escenas.length - 1]?.narracion].filter(Boolean).join(" ").match(YA_NO_EXISTE);
+  if (opciones) avisos.push(`"${opciones[0]}" ya no existe desde 2026: no la pongas como opción en la pregunta ni en \`fijado\``);
+}
+
+/**
  * John desde el 22-dic (rediseño): temas que TikTok quita, primera foto de la marca y textos escritos a mano.
  * Regulados: en diciembre TikTok dejó sin publicar Baloto (12-dic) y Gato Negro (19-dic) y quitó el carrusel de Águila (21-dic).
  */
@@ -382,6 +405,7 @@ async function main() {
           avisos.push(`escena ${i + 1}: rótulo "${e.rotulo}" sin una imagen que lo busque por nombre`);
       if (g.narrador === "john" && g.id.slice(0, 10) >= DESDE_IMAGENES) await revisarImagenes(g, errores, avisos);
       if (g.narrador === "john" && !g.marca && g.id.slice(0, 10) >= "2026-12-22") revisarImpacto(g, errores, avisos);
+      if (g.narrador === "john" && !g.marca && g.id.slice(0, 10) >= "2027-01-02") revisarDescuidos(g, (historial.find((h) => h.id === g.id) as { experimento?: string } | undefined)?.experimento, errores, avisos);
       if (g.dia) await revisarDia(g, errores, avisos);
       if (g.narrador === "sebas" && !g.marca && g.id.slice(0, 10) >= DESDE_MONEDA) revisarMoneda(g, errores);
     }
