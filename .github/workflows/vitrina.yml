@@ -87,7 +87,7 @@ jobs:
         run: '[ -n "$(ls .vitrina/*/spec.json 2>/dev/null)" ] && npx tsx vitrina/hacer.ts .vitrina 2>&1 | grep -vE "memory|Memory|global Docker|lower amount" || echo "Nada en esta parte"'
       - name: Entregar
         run: |
-          mkdir -p entrega; for d in .vitrina/*/; do c=$(basename "$d"); [ -d "$d/sale" ] || continue; mkdir -p "entrega/$c"; cp "$d"/sale/*.mp4 "$d"/sale/*.jpg "$d"/sale/props.json "entrega/$c/" 2>/dev/null; cp "$d/avatar.jpg" "entrega/$c/"; [ -d "$d/voz" ] && cp -r "$d/voz" "entrega/$c/"; done
+          mkdir -p entrega; for d in .vitrina/*/; do c=$(basename "$d"); [ -d "$d/sale" ] || continue; mkdir -p "entrega/$c"; cp "$d"/sale/*.mp4 "$d"/sale/*.jpg "$d"/sale/props.json "entrega/$c/" 2>/dev/null; cp "$d/avatar.jpg" "entrega/$c/"; [ -f "$d/activos/f0-original.jpg" ] && cp "$d/activos/f0-original.jpg" "entrega/$c/antes.jpg"; [ -d "$d/voz" ] && cp -r "$d/voz" "entrega/$c/"; done
           [ -n "$(ls entrega)" ] || { echo "Nada que entregar"; exit 0; }
           rclone copy entrega "drive:clientes/_vitrina/$TANDA" --transfers 8 && echo "En Drive: $(ls entrega | wc -l)"
           # Paquetes de hasta 8 negocios para bajarlos de una vez (sin volver a comprimir)
