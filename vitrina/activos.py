@@ -58,8 +58,10 @@ def mejorar(img, f=1.0):
 def webp(ruta, img, q=88): cv2.imwrite(ruta, img, [cv2.IMWRITE_WEBP_QUALITY, q])
 def rgba(bgr, a): return np.dstack([bgr, (a.clip(0, 1) * 255).astype(np.uint8)])
 
-def objeto(img, n, out):
-    h, w = img.shape[:2]; m = mascara(img); ys, xs = np.where(m > .35)
+def objeto(img, n, out, borra=()):
+    h, w = img.shape[:2]; m = mascara(img)
+    for x0, y0, x1, y1 in borra: m[int(h * y0 / 100):int(h * y1 / 100), int(w * x0 / 100):int(w * x1 / 100)] = 0  # logos o letreros pegados al producto
+    ys, xs = np.where(m > .35)
     if len(xs) < .03 * h * w: return None
     x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
     # Color de los bordes limpio: el contorno toma el color de adentro para que no quede halo del fondo
@@ -113,7 +115,7 @@ def main(ent, out):
         h, w = img.shape[:2]; cv2.imwrite(f"{out}/{n}-original.jpg", img, [cv2.IMWRITE_JPEG_QUALITY, 88]); me = mejorar(img, f.get("mejora", 1)); cv2.imwrite(f"{out}/{n}.jpg", me, [cv2.IMWRITE_JPEG_QUALITY, 90])
         r = {"w": w, "h": h, "modo": f.get("modo", "foto")}
         if r["modo"] == "objeto":
-            o = objeto(me, n, out)
+            o = objeto(me, n, out, f.get("borra", ()))
             if o: r["sujeto"] = o
             else: r["modo"] = "foto"
         if r["modo"] != "objeto" or f.get("planos"): planos(me, n, out); r["prof"] = True

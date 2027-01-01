@@ -99,11 +99,11 @@ export const Mirada: React.FC<{ e: Escena }> = ({ e }) => {
 /** 4a. Tres, dos, uno */
 export const Cuenta: React.FC<{ e: Escena }> = ({ e }) => {
   const f = useCurrentFrame(); const p = useP(); const s = p.fotos[e.foto ?? 0].sujeto; const paso = e.dur / 3; const k = Math.min(2, Math.floor(f / paso)); const g = f - k * paso; const hogar = p.piel === "hogar"; const A = p.marca.acento;
-  const fondo = k === 0 ? mezcla(p.marca.fondo, A, 0.1) : k === 1 ? A : hogar ? mezcla("#F4EDE3", A, 0.05) : "#F2F0EB"; const tinta = k === 0 && !hogar ? A : sobre(fondo); const pos = s ? posHeroe(s, 1 + k * 0.05) : null;
+  const fondo = k === 0 ? mezcla(p.marca.fondo, A, 0.1) : k === 1 ? A : hogar ? mezcla("#F4EDE3", A, 0.05) : "#F2F0EB"; const tinta = k === 0 && !hogar ? A : sobre(fondo); const pos = s ? posHeroe(s, 1 + k * 0.05) : null; const altoC = pos && s ? Math.max(520, Math.min(900, 1660 - (pos.ancho * s.h) / s.w * 0.72 - 300)) : 800;
   return (
     <AbsoluteFill style={{ background: fondo, overflow: "hidden" }}>
       <div style={{ position: "absolute", left: 0, right: 0, top: 215, textAlign: "center", fontFamily: INTER, fontWeight: 900, fontSize: 58, letterSpacing: "-0.01em", color: sobre(fondo) }}>{e.texto ?? "Di tu número"}</div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 330, height: 980, display: "flex", justifyContent: "center", alignItems: "center", transform: `scale(${iv(g, 0, 6, 1.5, 1)})`, opacity: iv(g, 0, 2, 0, 1) }}><div style={{ fontFamily: hogar ? SERIF : ANTON, fontSize: 1080, lineHeight: 1, color: tinta }}>{3 - k}</div></div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 300, height: altoC, transformOrigin: "50% 60%", transform: `scale(${iv(g, 0, 6, 1.45, 1)})`, opacity: iv(g, 0, 2, 0, 1) }}><svg width={1080} height={altoC} style={{ overflow: "visible" }}><text x={540} y={altoC} textAnchor="middle" fill={tinta} style={{ fontFamily: hogar ? SERIF : ANTON, fontSize: altoC / (hogar ? 0.71 : 0.86) }}>{3 - k}</text></svg></div>
       {pos && <Producto i={e.foto ?? 0} pos={{ ...pos, base: 1660 }} reflejo={0} sombra={0.8} />}
       {!s && <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 760, overflow: "hidden" }}><FotoViva i={e.foto ?? 0} f={f} k={e.k} alto={760} /></div>}
     </AbsoluteFill>
