@@ -13,11 +13,15 @@ const TOKEN = process.env.META_TOKEN || "";
 if (!NOMBRE || !TOKEN) throw new Error("Falta NOMBRE o META_TOKEN");
 const TOPE = Number(process.env.TOPE || 65); // % de uso de la API al que se frena: la misma cuenta publica el canal
 const lineas = execFileSync("rclone", ["cat", `drive:clientes/_prospectos/${NOMBRE}.txt`], { encoding: "utf8" }).split("\n").map((l) => l.trim()).filter(Boolean);
-const campos = "username,name,biography,website,followers_count,media_count,profile_picture_url,media.limit(50){caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count,children{media_type,media_url,thumbnail_url}}";
+const campos = "username,name,biography,website,followers_count,media_count,profile_picture_url,media.limit(24){caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count,children{media_type,media_url,thumbnail_url}}";
 let uso = 0, llamadas = 0, avisos = 0;
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
+// La consulta más barata que existe, solo para leer cuánto uso lleva la app en la última hora
+async function sondear() {
+  try { const r = await fetch(`https://graph.facebook.com/v24.0/me?fields=id&access_token=${TOKEN}`, { signal: AbortSignal.timeout(20000) }); const v = JSON.parse(r.headers.get("x-app-usage") || "null"); if (v) uso = Math.max(v.call_count || 0, v.total_cputime || 0, v.total_time || 0); } catch {}
+}
 async function descubrir(usuario, ligero = false) {
-  while (uso >= TOPE) { if (avisos++ % 10 === 0) console.log(`En pausa: uso ${Math.round(uso)} %, ${llamadas} consultas`); await dormir(30000); uso -= 4; }
+  while (uso >= TOPE) { if (avisos++ % 10 === 0) console.log(`En pausa: uso ${Math.round(uso)} %, ${llamadas} consultas`); await dormir(60000); await sondear(); }
   const url = new URL("https://graph.facebook.com/v24.0/17841400545777008");
   url.searchParams.set("fields", `business_discovery.username(${usuario}){${ligero ? "username,followers_count,media_count" : campos}}`);
   url.searchParams.set("access_token", TOKEN);
@@ -27,7 +31,7 @@ async function descubrir(usuario, ligero = false) {
     try { const v = JSON.parse(r.headers.get(h) || "null"); if (!v) continue;
       for (const f of h === "x-app-usage" ? [v] : Object.values(v).flat()) { u = Math.max(u, f.call_count || 0, f.total_cputime || 0, f.total_time || 0); ver.push([h === "x-app-usage" ? "app" : f.type, f.call_count, f.total_cputime, f.total_time].join("/")); } } catch {}
   }
-  uso = u; if (llamadas <= 3 || llamadas % 40 === 0) console.log(`${llamadas} consultas, ${hallados} halladas, uso ${ver.join(" ") || "sin dato"}`);
+  uso = u; if (llamadas <= 3 || llamadas % 10 === 0) console.log(`${llamadas} consultas, ${hallados} halladas, uso ${ver.join(" ") || "sin dato"}`);
   const j = await r.json();
   if (j.error) { if ([4, 17, 32, 613, 80002].includes(j.error.code)) { console.log(`Límite (${j.error.code})`); uso = 100; throw new Error("LIMITE"); } return null; }
   return j.business_discovery;
@@ -53,7 +57,8 @@ async function trabajador() {
   }
 }
 mkdirSync(".eval", { recursive: true });
-await Promise.all(Array.from({ length: Number(process.env.HILOS || 4) }, trabajador));
-writeFileSync(`.eval/${NOMBRE}.eval.json`, JSON.stringify(salida));
-execFileSync("rclone", ["copy", ".eval", "drive:clientes/_prospectos"]);
+const guardar = () => { writeFileSync(`.eval/${NOMBRE}.eval.json`, JSON.stringify(salida)); writeFileSync(`.eval/${NOMBRE}.avance.txt`, `${new Date().toISOString()} · ${i} de ${lineas.length} · ${hallados} halladas · ${llamadas} consultas · uso ${Math.round(uso)} %\n`); execFileSync("rclone", ["copy", ".eval", "drive:clientes/_prospectos"]); };
+await sondear(); guardar(); const reloj = setInterval(() => { try { guardar(); } catch {} }, 150000);
+await Promise.all(Array.from({ length: Number(process.env.HILOS || 2) }, trabajador));
+clearInterval(reloj); guardar();
 console.log(`Hallados ${hallados} de ${lineas.length}. Consultas: ${llamadas}. Uso de la API: ${Math.round(uso)} %.`);

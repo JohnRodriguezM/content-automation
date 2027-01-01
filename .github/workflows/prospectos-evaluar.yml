@@ -19,7 +19,7 @@ permissions:
 jobs:
   evaluar:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 350
     env:
       NOMBRE: ${{ inputs.nombre }}
       TOPE: ${{ inputs.tope }}
