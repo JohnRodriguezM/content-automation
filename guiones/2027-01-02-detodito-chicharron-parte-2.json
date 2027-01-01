@@ -1,0 +1,216 @@
+{
+  "id": "2027-01-02-detodito-chicharron-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Cuál es el rival colombiano de [[DeTodito]]?",
+    "dato": "Empezó a mano en Bogotá",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de DeTodito: su rival en la bolsa mixta, Todo Rico, es colombiano; es de Comestibles Ricos, la misma de Super Ricas, empresa bogotana de más de 60 años que empezó en una planta pequeña donde las papas se cortaban, freían y empacaban a mano; su fundador Eduardo Silva llevó el sabor del pollo asado a las papas; vendió $350.000 millones en 2023 y en 2025 la SIC le dio una patente por una máquina propia de hojuelas de plátano",
+  "pregunta_principal": "¿Cuál es el rival colombiano de DeTodito?",
+  "respuesta": [
+    "Todo Rico"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que DeTodito es de PepsiCo. Pero su rival en la bolsa mixta sí es colombiano. ¿Cuál?",
+      "titulo": "Su rival es [[colombiano]]",
+      "destacar": [
+        "PepsiCo",
+        "colombiano"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "papas de paquete #448746"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "chicharrón de paquete #4756831"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "DeTodito [[contra]] ¿quién?",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Su fábrica nació en Bogotá hace más de 60 años.",
+      "destacar": [
+        "60 años"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "potato, red-potato, yellow-potato, tuber, vegetable #4331742"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+60",
+          "etiqueta": "años haciendo pasabocas en Bogotá",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ahí las papas se cortaban, se freían y se empacaban a mano.",
+      "destacar": [
+        "a mano"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "potato-chip, chip, snack, crispy, fried #1418192"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Todo [[a mano]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Su fundador, Eduardo Silva, convirtió el pollo asado en sabor de papas.",
+      "destacar": [
+        "pollo asado"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "chicken, roast chicken, rotisserie chicken, rotisserie, rotating spit #4387514"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Papas [[de pollo]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2023 vendió 350.000 millones de pesos.",
+      "destacar": [
+        "350.000 millones"
+      ],
+      "fecha": "2023",
+      "segun": "según La República",
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$350.000",
+          "etiqueta": "millones de pesos vendidos en 2023",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Todo Rico, de Comestibles Ricos, la misma de Super Ricas.",
+      "destacar": [
+        "Todo Rico",
+        "Super Ricas"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "potato-chip, stacked-chip, crisps, snack, salty #843993"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Misma dueña de [[Super Ricas]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y en 2025 patentó su propia máquina de platanitos.",
+      "destacar": [
+        "patentó"
+      ],
+      "fecha": "2025",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "banana, chip, plantain, frying, fried #285223"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Máquina [[patentada]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien siempre compra DeTodito.",
+      "destacar": [
+        "DeTodito"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "papas de paquete #448746"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Cuál es el rival colombiano de DeTodito? DeTodito es de PepsiCo y juega en la categoría de los mixtos (Portafolio, 9 oct. 2022). En esa misma bolsa mezclada compite Todo Rico, de Comestibles Ricos, la empresa bogotana dueña de Super Ricas. Su directora, Amanda Silva Bernal, lo dijo así: \"Inventamos el Todo Rico criollo, que ha sido exitoso\" (La República, 29 jun. 2024).\n\nComestibles Ricos lleva más de 60 años: empezó en una planta pequeña de Bogotá donde las papas se cortaban, freían, escurrían y empacaban a mano, y su fundador, Eduardo Silva, vio en los pollos asados de Bogotá el sabor de las papas de pollo; hoy la dirige su hija Amanda (Forbes Colombia, 12 may. 2023). En 2023 vendió $350.000 millones, 7,5 % más que el año anterior (La República, 29 jun. 2024).\n\nEn 2025 la Superintendencia de Industria y Comercio le otorgó una patente de modelo de utilidad por una máquina que diseñó para hacer de forma automática hojuelas de plátano alargadas (Portafolio, 11 ago. 2025; La República, 12 ago. 2025).\n\nFuentes: La República (29 jun. 2024 y 12 ago. 2025), Forbes Colombia (12 may. 2023), Portafolio (9 oct. 2022 y 11 ago. 2025).",
+  "hashtags": [
+    "#DeTodito",
+    "#TodoRico",
+    "#SuperRicas",
+    "#Mecato",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "DeTodito es una marca de PepsiCo en Colombia, de la categoría de mixtos",
+      "url": "https://www.portafolio.co/negocios/empresas/de-todito-se-renueva-vea-su-nueva-imagen-inspirada-en-el-arte-urbano-572334"
+    },
+    {
+      "afirmacion": "Amanda Silva Bernal, directora de Comestibles Ricos: 'Inventamos el Todo Rico criollo, que ha sido exitoso'; ventas de $350.000 millones el año pasado (2023), +7,5 %; la empresa cumplió su sexta década",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-amanda-silva-bernal-directora-general-de-comestibles-ricos-sobre-sus-exportaciones-3897456"
+    },
+    {
+      "afirmacion": "Comestibles Ricos (Super Ricas y Todo Rico): unos 60 años; empezó en una pequeña planta de Bogotá donde las papas se cortaban, freían, escurrían y empacaban a mano; el fundador Eduardo Silva vio en los pollos asados de Bogotá el origen de las papas de pollo; Amanda Silva, su hija, es la directora",
+      "url": "https://forbes.co/2023/05/12/empresas/comestibles-ricos-vende-150-millones-de-paquetes-al-ano-planea-llevar-sus-todo-rico-a-todo-el-pais/"
+    },
+    {
+      "afirmacion": "La SIC otorgó a Comestibles Ricos una patente de utilidad por una máquina propia para producir hojuelas de plátano alargado (2025); más de 64 años en el negocio",
+      "url": "https://www.portafolio.co/negocios/empresas/empresa-de-super-ricas-patento-maquina-para-platano-y-espera-crecer-minimo-10-este-ano-637393"
+    },
+    {
+      "afirmacion": "Comestibles Ricos obtuvo un modelo de utilidad de la SIC por una máquina para la producción automatizada de hojuelas de plátano alargado (12 ago. 2025)",
+      "url": "https://www.larepublica.co/empresas/comestibles-ricos-s-a-obtuvo-patente-por-innovacion-tecnologica-en-produccion-4201402"
+    }
+  ],
+  "copy": {
+    "gancho": "DeTodito es de PepsiCo 🇺🇸 Pero el de la otra bolsa mixta sí es de aquí.",
+    "cuerpo": "Su dueña empezó en Bogotá hace más de 60 años, cortando y empacando papas a mano. Hoy vende cientos de miles de millones y hasta patentó su propia máquina.",
+    "envio": "al que siempre compra DeTodito",
+    "pregunta": "¿Eres de DeTodito o de su rival colombiano?",
+    "busqueda": "¿Cuál es el rival colombiano de DeTodito?"
+  },
+  "fijado": "¿Cuál compras tú? 1️⃣ DeTodito o 2️⃣ la colombiana. Escribe tu número 👇"
+}
