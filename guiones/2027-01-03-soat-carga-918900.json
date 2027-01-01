@@ -1,0 +1,206 @@
+{
+  "id": "2027-01-03-soat-carga-918900",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "SOAT de tu camión: [[$918.900]]",
+    "dato": "Carga de menos de 5 toneladas",
+    "foto": "1.1",
+    "serie": "Sube en enero · 5/7"
+  },
+  "tema": "SOAT 2027 para vehículos de carga (Circular Externa 013 de 2026): menos de 5 toneladas 918.900 pesos, de 5 a 15 toneladas 1.326.900, más de 15 toneladas 1.677.800; alza promedio de 3,45 %; incluyen la contribución del 52 % a la ADRES y la tasa del RUNT; son tarifas máximas",
+  "pregunta_principal": "¿Cuánto cuesta el SOAT de un vehículo de carga en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] ¿Tu negocio tiene un camión? Su SOAT ya pasa de 900.000 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Vía Cajicá-Zipaquirá.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "SOAT"
+        }
+      ],
+      "destacar": [
+        "900.000 pesos"
+      ],
+      "titulo": "SOAT de carga: [[$918.900]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Para carga de menos de 5 toneladas, la tarifa de 2027 es 918.900 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "918.900"
+      ],
+      "segun": "según Vanguardia",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$918.900",
+          "etiqueta": "SOAT 2027 · carga de menos de 5 t",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "De 5 a 15 toneladas, 1.326.900. De más de 15, 1.677.800.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.677.800"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "SOAT 2027 · carga",
+          "items": [
+            {
+              "texto": "Menos de 5 t",
+              "valor": 918900,
+              "etiqueta": "$918.900"
+            },
+            {
+              "texto": "5 a 15 t",
+              "valor": 1326900,
+              "etiqueta": "$1,33 M"
+            },
+            {
+              "texto": "Más de 15 t",
+              "valor": 1677800,
+              "etiqueta": "$1,68 M"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "La carga sube en promedio 3,45 %. Las motos, 6,30 %.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3,45 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Ese valor ya trae la contribución del 52 % a la ADRES y la tasa del RUNT.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "52 %"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y es una tarifa máxima: ninguna aseguradora te puede cobrar más.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tarifa máxima"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si tienes varios vehículos, mira las fechas y reparte las renovaciones en el año.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "reparte"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Reparte]] las renovaciones",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuándo te vence el SOAT del camión?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Con la Circular Externa 013 de 2026 de la Superintendencia Financiera, el SOAT de 2027 para vehículos de carga de menos de 5 toneladas quedó en 918.900 pesos, según Vanguardia y Semana. De 5 a 15 toneladas cuesta 1.326.900 y de más de 15 toneladas, 1.677.800, según Semana.\n\nLa carga está en el grupo de categorías con alza promedio de 3,45 %, según Infobae; las motos de hasta 200 cc, taxis y transporte público suben 6,30 %. Los valores son tarifas máximas comerciales e incluyen la contribución del 52 % a la ADRES y 2.400 pesos de la tasa del RUNT, según Vanguardia.\n\nFuentes: Vanguardia (31 dic. 2026); Semana (31 dic. 2026); Infobae (22 dic. 2026).",
+  "hashtags": [
+    "#SOAT",
+    "#SOAT2027",
+    "#Transporte",
+    "#Pymes",
+    "#SubeEnEnero"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "SOAT 2027, Circular Externa 013 de 2026: carga de menos de 5 toneladas 918.900 pesos; tarifas máximas comerciales que incluyen la contribución del 52 % a ADRES y 2.400 pesos de la tasa del RUNT; 6,30 % para motos hasta 200 cc, taxis y transporte público, 3,45 % para las otras 23 categorías",
+      "url": "https://www.vanguardia.com/economia/nacional/2026/12/31/soat-en-colombia-subira-en-2027-quienes-tendran-el-mayor-incremento/"
+    },
+    {
+      "afirmacion": "Tarifas SOAT 2027: carga o mixto menos de 5 t 918.900; 5-15 t 1.326.900; más de 15 t 1.677.800",
+      "url": "https://www.semana.com/vehiculos/articulo/precios-del-soat-para-el-2027-la-superintendencia-financiera-confirmo-los-costos-y-cuales-vehiculos-tendran-el-50-de-descuento/202614/"
+    },
+    {
+      "afirmacion": "Propuesta de tarifas 2027: vehículos de carga con alza promedio de 3,45 %",
+      "url": "https://www.infobae.com/colombia/2026/12/22/soat-2027-en-colombia-estos-son-los-aumentos-propuestos-para-motos-carros-taxis-y-vehiculos-de-carga/"
+    }
+  ]
+}

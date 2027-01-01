@@ -1,0 +1,224 @@
+{
+  "id": "2027-01-03-galon-bogota-18101",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Galón en Bogotá: [[$18.101]]",
+    "dato": "Precio por ciudad en enero",
+    "foto": "1.1",
+    "serie": "Sube en enero · 2/7"
+  },
+  "tema": "Precio del galón de gasolina desde el 1 de enero de 2027 por ciudad: Bogotá 18.101, Medellín 18.019, Cali 18.111, Barranquilla 17.724, Cúcuta 14.570; las zonas de frontera siguen excluidas del IVA dentro de los cupos autorizados",
+  "pregunta_principal": "¿Cuánto cuesta el galón de gasolina en cada ciudad en enero de 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] En Bogotá, el galón de gasolina ya pasa de 18.000 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Bomba de gasolina en Bucaramanga.jpeg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "Bogotá"
+        }
+      ],
+      "destacar": [
+        "18.000 pesos"
+      ],
+      "titulo": "Bogotá: [[$18.101]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Desde el 1 de enero quedó en 18.101 pesos, según El Nuevo Siglo.",
+      "imagenes": [
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "18.101"
+      ],
+      "segun": "según El Nuevo Siglo",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$18.101",
+          "etiqueta": "galón de gasolina en Bogotá",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En Medellín, 18.019. En Cali, 18.111. En Barranquilla, 17.724.",
+      "imagenes": [
+        {
+          "busqueda": "Medellín skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Cali"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Galón de gasolina · enero 2027",
+          "items": [
+            {
+              "texto": "Cali",
+              "valor": 18111,
+              "etiqueta": "$18.111"
+            },
+            {
+              "texto": "Bogotá",
+              "valor": 18101,
+              "etiqueta": "$18.101"
+            },
+            {
+              "texto": "Medellín",
+              "valor": 18019,
+              "etiqueta": "$18.019"
+            },
+            {
+              "texto": "Barranquilla",
+              "valor": 17724,
+              "etiqueta": "$17.724"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Pero en Cúcuta está en 14.570. [pause] ¿Por qué tan barata?",
+      "imagenes": [
+        {
+          "busqueda": "fuel pump nozzle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "14.570"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$18.101",
+            "texto": "Bogotá",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$14.570",
+            "texto": "Cúcuta",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Los combustibles de las zonas de frontera siguen sin IVA, dentro de sus cupos.",
+      "imagenes": [
+        {
+          "busqueda": "Vía Cajicá-Zipaquirá.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "sin IVA"
+      ],
+      "segun": "según La República"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En el resto del país, el IVA del 19 % llegó en 2027, un año antes de lo previsto.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "19 %"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si cotizas fletes o domicilios, usa el galón de tu ciudad, no el de diciembre.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "tu ciudad"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Cotiza con el galón de [[tu ciudad]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuánto te costó el último tanqueo?",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Desde el 1 de enero de 2027 el galón de gasolina corriente quedó en 18.101 pesos en Bogotá, 18.019 en Medellín, 18.111 en Cali y 17.724 en Barranquilla, según El Nuevo Siglo, con base en la información de los ministerios de Hacienda y de Minas y Energía. En Cúcuta quedó en 14.570 y en Pasto en 14.219.\n\nLa diferencia se explica porque los combustibles en municipios de zonas de frontera siguen excluidos del IVA, dentro de los volúmenes máximos autorizados, según La República. En el resto del país, la tarifa general del 19 % sobre el ingreso al productor rige desde 2027, antes prevista para 2028. El alza nacional fue de 1.770 pesos por galón.\n\nFuentes: El Nuevo Siglo (1 ene. 2027); La República (31 dic. 2026).",
+  "hashtags": [
+    "#Gasolina",
+    "#PrecioGasolina",
+    "#Bogota",
+    "#Pymes",
+    "#SubeEnEnero"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Precio del galón desde el 1 de enero de 2027: Bogotá 18.101, Medellín 18.019, Cali 18.111, Barranquilla 17.724, Cúcuta 14.570, Pasto 14.219; ACPM Bogotá 11.944, Cali 12.100; según Ministerio de Hacienda y Ministerio de Minas y Energía",
+      "url": "https://www.elnuevosiglo.com.co/economia/en-cuanto-quedo-la-gasolina-este-1-de-enero-de-2027"
+    },
+    {
+      "afirmacion": "IVA general de 19 % sobre el ingreso al productor de gasolina desde 2027 (antes previsto para 2028); combustibles en zonas de frontera siguen excluidos del IVA dentro de los volúmenes máximos autorizados; alza de 1.770 pesos",
+      "url": "https://www.larepublica.co/economia/gasolina-subira-1-770-y-acpm-329-por-galon-desde-el-1-de-enero-de-2027-4557474"
+    }
+  ]
+}

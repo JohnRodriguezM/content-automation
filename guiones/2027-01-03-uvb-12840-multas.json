@@ -1,0 +1,195 @@
+{
+  "id": "2027-01-03-uvb-12840-multas",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Multas con la UVB: [[$12.840]]",
+    "dato": "Sube desde el 1 de enero",
+    "foto": "1.1",
+    "serie": "Sube en enero · 6/7"
+  },
+  "tema": "La UVB de 2027 queda en 12.840 pesos (Resolución 3087 del 24 de diciembre de 2026 del Ministerio de Hacienda), 730 más que los 12.110 de 2026 (6,03 %); con ella se liquidan multas de tránsito y cerca de 100 cobros, trámites y sanciones no tributarias; los impuestos siguen en UVT",
+  "pregunta_principal": "¿Cuánto vale la UVB en 2027 y qué se cobra con ella?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Tus multas de tránsito subieron el viernes. Todo por 12.840 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "multas"
+        }
+      ],
+      "destacar": [
+        "12.840 pesos"
+      ],
+      "titulo": "UVB: [[$12.840]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es la UVB: la unidad con la que el Estado cobra multas y trámites.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "UVB"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La fijó Hacienda en la Resolución 3087 del 24 de diciembre.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Resolución 3087"
+      ],
+      "segun": "según Infobae"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2026 valía 12.110 pesos. Sube 730, un 6,03 %.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,03 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$12.110",
+            "texto": "UVB 2026",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$12.840",
+            "texto": "UVB 2027",
+            "icono": "dinero"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Así, una sanción de 20 UVB ya cuesta 256.800 pesos.",
+      "imagenes": [
+        {
+          "busqueda": "Vía Cajicá-Zipaquirá.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "256.800"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$256.800",
+          "etiqueta": "20 UVB en 2027",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Son cerca de 100 cobros y trámites. Los impuestos siguen en UVT.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 cobros"
+      ],
+      "segun": "según Valora Analitik"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Si repartes a diario, revisa SOAT y papeles antes de salir. Cada multa vale más.",
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Taxi en la esquina de la carrera 13 A con calle 24 A - Barrio La Alameda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "antes de salir"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Papeles al día [[antes de salir]]",
+          "icono": "documentos"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántas multas pagó tu negocio el año pasado?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El Ministerio de Hacienda fijó la Unidad de Valor Básico (UVB) de 2027 en 12.840 pesos con la Resolución 3087 del 24 de diciembre de 2026, según Infobae. En 2026 era de 12.110 pesos: sube 730 pesos, un 6,03 %, con base en el IPC sin alimentos ni regulados certificado por el DANE.\n\nCon la UVB se liquidan las multas de tránsito y cerca de 100 cobros administrativos, trámites y sanciones no tributarias del orden nacional y territorial, según Valora Analitik. Las obligaciones tributarias siguen en UVT. Como referencia, 20 UVB equivalen a 256.800 pesos, según Infobae.\n\nFuentes: Infobae (30 dic. 2026); Valora Analitik (30 dic. 2026).",
+  "hashtags": [
+    "#UVB",
+    "#MultasDeTransito",
+    "#UVB2027",
+    "#Pymes",
+    "#SubeEnEnero"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "UVB 2027 de 12.840 pesos (Resolución 3087 del 24 de diciembre de 2026), vigente desde el 1 de enero; 2026: 12.110; alza de 730 (6,03 %); multas de tránsito y cobros de entidades; obligaciones tributarias siguen en UVT; 10 UVB = 128.400, 20 UVB = 256.800",
+      "url": "https://www.infobae.com/colombia/2026/12/30/multas-de-transito-y-otros-tramites-subiran-de-precio-desde-el-1-de-enero-de-2027-el-ministerio-de-hacienda-establecio-un-nuevo-valor-para-la-uvb/"
+    },
+    {
+      "afirmacion": "UVB 2027 en 12.840 pesos (2026: 12.110; +730, aprox. 6,03 %) según el IPC sin alimentos ni regulados del DANE; multas de tránsito y cerca de 100 cobros administrativos, trámites, sanciones no tributarias y requisitos financieros; lo tributario sigue en UVT",
+      "url": "https://www.valoraanalitik.com/minhacienda-fija-el-valor-de-la-uvb-para-2027-asi-cambiara-el-precio-de-multas-y-tarifas-estatales/"
+    }
+  ]
+}

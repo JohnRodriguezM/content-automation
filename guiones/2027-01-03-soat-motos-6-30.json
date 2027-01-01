@@ -1,0 +1,210 @@
+{
+  "id": "2027-01-03-soat-motos-6-30",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "SOAT de tus motos: [[+6,30 %]]",
+    "dato": "Rige desde el 1 de enero",
+    "foto": "1.1",
+    "serie": "Sube en enero · 4/7"
+  },
+  "tema": "La Circular Externa 013 de 2026 de la Superintendencia Financiera sube el SOAT de 2027 6,30 % en las 14 categorías de tarifa diferencial (ciclomotores, motos de hasta 200 cc, motocarros, taxis y transporte público) y cerca de 3,45 % en las otras 23; rige para pólizas expedidas desde el 1 de enero",
+  "pregunta_principal": "¿Cuánto sube el SOAT de las motos en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] ¿Tu negocio reparte en moto? Su SOAT subió 6,30 %.",
+      "imagenes": [
+        {
+          "busqueda": "Carrera Séptima BOGOTÁ - COLOMBIA",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "SOAT"
+        }
+      ],
+      "destacar": [
+        "6,30 %"
+      ],
+      "titulo": "SOAT de motos: [[+6,30 %]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo fijó la Superintendencia Financiera en la Circular Externa 013 de 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Circular Externa 013"
+      ],
+      "segun": "según El País"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ese 6,30 % aplica a 14 categorías: motos de hasta 200 cc, motocarros, taxis y transporte público.",
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Taxi en la esquina de la carrera 13 A con calle 24 A - Barrio La Alameda",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "14 categorías"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "reloj",
+              "texto": "Motos de hasta 200 cc"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Motocarros y ciclomotores"
+            },
+            {
+              "icono": "reloj",
+              "texto": "Taxis y transporte público"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Las otras 23 categorías, como carros particulares, suben cerca de 3,45 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá Calle 100 entre 11 y 15",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "3,45 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "3,45 %",
+            "texto": "otras 23 categorías",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "6,30 %",
+            "texto": "motos hasta 200 cc",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Rige para las pólizas que se expiden desde el 1 de enero.",
+      "imagenes": [
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1 de enero"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Las motos de bajo cilindraje conservan el descuento del 50 %, según Semana.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "50 %"
+      ],
+      "segun": "según Semana"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Anota cuándo vence el SOAT de cada moto y súmalo al presupuesto de ese mes.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "cada moto"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Anota el [[vencimiento]] de cada moto",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Cuántas motos tienes que renovar este año?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "La Superintendencia Financiera fijó las tarifas del SOAT de 2027 en la Circular Externa 013 de 2026. Las 14 categorías con tarifa diferencial por riesgo, que incluyen ciclomotores, motos de hasta 200 cc, motocarros, taxis y vehículos de transporte público, suben 6,30 %; las otras 23 categorías suben cerca de 3,45 %, según El País y Vanguardia.\n\nLas tarifas son las máximas que pueden cobrar las aseguradoras para las pólizas expedidas desde el 1 de enero de 2027. Según Semana, se mantiene el descuento del 50 % para vehículos del régimen diferencial, como las motos de bajo cilindraje. Confirma con tu aseguradora el valor exacto de cada vehículo.\n\nFuentes: El País (31 dic. 2026); Vanguardia (31 dic. 2026); Semana (31 dic. 2026).",
+  "hashtags": [
+    "#SOAT",
+    "#SOAT2027",
+    "#Motos",
+    "#Pymes",
+    "#SubeEnEnero"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Circular Externa 013 de 2026 de la Superintendencia Financiera; 6,30 % para las 14 categorías de tarifa diferencial por riesgo (ciclomotores, motos de hasta 200 cc, motocarros, taxis y transporte público); 3,45 % para las otras 23 categorías; aplica a pólizas emitidas desde el inicio de 2027",
+      "url": "https://www.elpais.com.co/colombia/soat-en-colombia-subira-de-precio-en-2027-estos-son-los-incrementos-que-tendran-las-tarifas-3105.html"
+    },
+    {
+      "afirmacion": "Circular Externa 013 de 2026; 6,30 % en 14 categorías (ciclomotores, motos de hasta 200 cc, motocarros, taxis y transporte público) y cerca de 3,45 % en las otras 23; tarifas máximas comerciales",
+      "url": "https://www.vanguardia.com/economia/nacional/2026/12/31/soat-en-colombia-subira-en-2027-quienes-tendran-el-mayor-incremento/"
+    },
+    {
+      "afirmacion": "Circular Externa 013 de 2026; rige desde el 1 de enero de 2027; se mantiene el 50 % de descuento para los vehículos del régimen diferencial, como motocicletas de bajo cilindraje y algunos de transporte público",
+      "url": "https://www.semana.com/vehiculos/articulo/precios-del-soat-para-el-2027-la-superintendencia-financiera-confirmo-los-costos-y-cuales-vehiculos-tendran-el-50-de-descuento/202614/"
+    }
+  ]
+}

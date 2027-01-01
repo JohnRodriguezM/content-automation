@@ -1,0 +1,193 @@
+{
+  "id": "2027-01-03-ipc-8-enero-arriendo",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Tu arriendo se decide [[el 8]]",
+    "dato": "El DANE publica el IPC de 2026",
+    "foto": "1.1",
+    "serie": "Sube en enero · 7/7"
+  },
+  "tema": "El DANE publica el IPC de diciembre y del año 2026 el viernes 8 de enero de 2027 a las 6:00 p. m.; con él se reajusta el arriendo de vivienda urbana hasta el 100 % del IPC del año anterior (art. 20 de la Ley 820 de 2003); a noviembre la inflación anual iba en 6,62 %; Portafolio estima alzas cercanas a 6,7 %",
+  "pregunta_principal": "¿Cuándo se sabe cuánto puede subir el arriendo en 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El viernes 8 se sabe cuánto te pueden subir el arriendo.",
+      "imagenes": [
+        {
+          "busqueda": "2019 Bogotá - Casa de ladrillo",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "yearly calendar planner #1255953",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "viernes"
+        }
+      ],
+      "destacar": [
+        "viernes 8"
+      ],
+      "titulo": "Arriendo: se sabe [[el 8]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ese día, a las 6 de la tarde, el DANE publica la inflación de 2026.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6 de la tarde"
+      ],
+      "segun": "según Blu Radio",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "8 ENE.",
+          "etiqueta": "el DANE publica el IPC de 2026",
+          "icono": "reloj"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Con ella se reajusta el arriendo de vivienda: hasta el 100 % del IPC del año anterior.",
+      "imagenes": [
+        {
+          "busqueda": "Barrio Restrepo Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "100 %"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "A noviembre, la inflación anual iba en 6,62 %, según el DANE.",
+      "imagenes": [
+        {
+          "busqueda": "Moneda 200 pesos colombianos 2016",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,62 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "6,62 %",
+          "etiqueta": "inflación anual a noviembre de 2026",
+          "icono": "grafica_baja",
+          "progreso": 0.0662
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Portafolio calcula que los arriendos podrían subir cerca de 6,7 %.",
+      "imagenes": [
+        {
+          "busqueda": "Torres del Parque Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "6,7 %"
+      ],
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y el alza del salario mínimo no sirve de base para ese reajuste.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "salario mínimo"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] El IPC es un techo. Se puede pactar menos o dejar el canon igual.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "techo"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El IPC es un [[techo]]",
+          "icono": "edificio"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Ya te avisaron cuánto sube tu arriendo?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "El DANE publicará el IPC de diciembre y del año 2026 el viernes 8 de enero de 2027 a las 6:00 p. m., según su calendario, reportado por Blu Radio y RCN Radio. Con ese dato se reajustan, entre otros, los arriendos de vivienda, algunas tarifas de servicios públicos y las pensiones superiores al salario mínimo.\n\nSegún el artículo 20 de la Ley 820 de 2003, el canon de vivienda urbana puede subir hasta el 100 % del IPC del año anterior, cumplidos 12 meses de contrato; las partes pueden pactar menos o mantenerlo, y el alza del salario mínimo no sirve como base, explicó Portafolio. A noviembre la inflación anual fue de 6,62 %, según el DANE, y Portafolio calcula alzas cercanas a 6,7 %.\n\nFuentes: Portafolio (28 dic. 2026); Blu Radio (9 nov. 2026); RCN Radio (14 nov. 2026).",
+  "hashtags": [
+    "#Arriendo",
+    "#IPC",
+    "#DANE",
+    "#Inflacion",
+    "#SubeEnEnero"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "El DANE publica el IPC de diciembre de 2026 el viernes 8 de enero de 2027 a las 6:00 p. m.; arriendos de vivienda pueden subir hasta el 100 % del IPC del año anterior tras 12 meses de contrato; también pensiones, servicios públicos, peajes",
+      "url": "https://www.bluradio.com/economia/dane-ya-tiene-fecha-para-publicar-el-ultimo-ipc-de-2026-que-aumentara-en-2027-so35"
+    },
+    {
+      "afirmacion": "IPC de diciembre de 2026 el viernes 8 de enero de 2027 a las 6:00 p. m., según el calendario del DANE; arriendos de vivienda hasta el 100 % del IPC tras 12 meses",
+      "url": "https://newsroom.rcnradio.com/colombia/cuando-se-publica-el-ultimo-ipc-de-2026-y-que-servicios-subiran-en-2027"
+    },
+    {
+      "afirmacion": "Art. 20 Ley 820 de 2003: canon de vivienda urbana hasta la variación del IPC del año anterior; las partes pueden acordar menos o mantenerlo; el alza del salario mínimo no es base del reajuste; inflación anual a noviembre de 2026: 6,62 % (DANE); arriendos podrían subir cerca de 6,7 %; dato de cierre hacia el 8 de enero",
+      "url": "https://www.portafolio.co/mis-finanzas/vivienda/arriendos-en-colombia-podrian-subir-cerca-de-6-7-en-2027-el-tope-definitivo-se-conocera-hacia-el-8-de-enero-509127"
+    }
+  ]
+}

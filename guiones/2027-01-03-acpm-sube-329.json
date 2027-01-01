@@ -1,0 +1,208 @@
+{
+  "id": "2027-01-03-acpm-sube-329",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "ACPM: [[+$329]] por galón",
+    "dato": "El combustible de tus fletes",
+    "foto": "1.1",
+    "serie": "Sube en enero · 3/7"
+  },
+  "tema": "Desde el 1 de enero de 2027 el ACPM sube 329 pesos por galón (2,8 %): 277 de impuestos y 51 de otros ajustes; en Bogotá queda en 11.944 y en Cali en 12.100; puede llegar a los fletes de los proveedores",
+  "pregunta_principal": "¿Cuánto subió el ACPM en enero de 2027?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] El ACPM subió 329 pesos por galón. Y llega a tus fletes.",
+      "imagenes": [
+        {
+          "busqueda": "Vía Cajicá-Zipaquirá.jpg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "fletes"
+        }
+      ],
+      "destacar": [
+        "329 pesos"
+      ],
+      "titulo": "ACPM: [[+$329]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es el combustible de camiones y buses. Sube 2,8 %, según La República.",
+      "imagenes": [
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "2,8 %"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2,8 %",
+          "etiqueta": "alza del galón de ACPM",
+          "icono": "grafica_baja",
+          "progreso": 0.028
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "De esos 329 pesos, 277 son impuestos. El resto, otros ajustes del precio.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "277"
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En Bogotá, el galón quedó en 11.944 pesos. En Cali, en 12.100.",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "11.944"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$11.944",
+          "etiqueta": "galón de ACPM en Bogotá",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Es mucho menos que la gasolina, que subió 10,8 %.",
+      "imagenes": [
+        {
+          "busqueda": "Bomba de gasolina en Bucaramanga.jpeg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10,8 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "2,8 %",
+            "texto": "ACPM",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "10,8 %",
+            "texto": "gasolina",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Pero si tu mercancía llega en camión, tu proveedor puede trasladarte ese costo.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "proveedor"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Antes de aceptar un reajuste, pregunta cuánto pesa el combustible en su tarifa.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "combustible"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Cuánto pesa el [[combustible]]?",
+          "icono": "pregunta"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu proveedor ya te subió el flete?",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Desde el 1 de enero de 2027 el galón de ACPM cuesta 329 pesos más, un alza del 2,8 %, según La República. De ese valor, 277 pesos corresponden al componente tributario de la Ley de Rescate Económico y el resto a otros ajustes de la estructura de precios. La gasolina, en cambio, subió 1.770 pesos (10,8 %).\n\nEn Bogotá el galón de ACPM quedó en 11.944 pesos, en Medellín en 11.973 y en Cali en 12.100, según El Nuevo Siglo. Es el combustible de camiones y buses, así que el alza puede terminar en los fletes que cobran los proveedores.\n\nFuentes: La República (31 dic. 2026); El Nuevo Siglo (1 ene. 2027); Vanguardia (31 dic. 2026).",
+  "hashtags": [
+    "#ACPM",
+    "#Diesel",
+    "#Fletes",
+    "#Pymes",
+    "#SubeEnEnero"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "ACPM +329 pesos por galón (2,8 %) desde el 1 de enero de 2027: 277 por el componente tributario y 51 por otros ajustes; gasolina +1.770 (10,8 %)",
+      "url": "https://www.larepublica.co/economia/gasolina-subira-1-770-y-acpm-329-por-galon-desde-el-1-de-enero-de-2027-4557474"
+    },
+    {
+      "afirmacion": "ACPM desde el 1 de enero de 2027: Bogotá 11.944, Medellín 11.973, Cali 12.100 pesos por galón; alza de 329",
+      "url": "https://www.elnuevosiglo.com.co/economia/en-cuanto-quedo-la-gasolina-este-1-de-enero-de-2027"
+    },
+    {
+      "afirmacion": "ACPM +329 pesos por galón (2,8 %), de los cuales 277 son impuestos; gasolina +1.770 (10,8 %)",
+      "url": "https://www.vanguardia.com/economia/nacional/2026/12/31/precio-de-la-gasolina-sube-1770-en-colombia-desde-enero-de-2027/"
+    }
+  ]
+}

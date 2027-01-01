@@ -1,0 +1,211 @@
+{
+  "id": "2027-01-03-gasolina-sube-1770",
+  "pilar": "negocios",
+  "narrador": "sebas",
+  "portada": {
+    "texto": "Gasolina: [[+$1.770]] por galón",
+    "dato": "Desde el 1 de enero",
+    "foto": "1.1",
+    "serie": "Sube en enero · 1/7"
+  },
+  "tema": "Desde el 1 de enero de 2027 el galón de gasolina sube 1.770 pesos (10,8 %): 1.639 son impuestos de la Ley de Rescate Económico y 131 de transporte, marcación y sobretasa; según Hacienda, no subirla costaría 4,1 billones en 2027",
+  "pregunta_principal": "¿Cuánto subió la gasolina en enero de 2027 y por qué?",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[serious] Desde el viernes, el galón de gasolina cuesta 1.770 pesos más.",
+      "imagenes": [
+        {
+          "busqueda": "Gasolinera en Colombia dic 2017",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        },
+        {
+          "busqueda": "billetes colombianos #5288140",
+          "fuente": "pixabay",
+          "modo": "relleno",
+          "filtro": "ninguno",
+          "al": "1.770"
+        }
+      ],
+      "destacar": [
+        "1.770 pesos"
+      ],
+      "titulo": "Gasolina: [[+$1.770]]",
+      "orden": "ff"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Es un alza del 10,8 %, según La República.",
+      "imagenes": [
+        {
+          "busqueda": "Bomba de gasolina en Bucaramanga.jpeg",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "10,8 %"
+      ],
+      "segun": "según La República",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "10,8 %",
+          "etiqueta": "alza del galón de gasolina",
+          "icono": "grafica_baja",
+          "progreso": 0.108
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "De esos 1.770 pesos, 1.639 son impuestos de la Ley de Rescate Económico.",
+      "imagenes": [
+        {
+          "busqueda": "Capitolio Nacional de Colombia",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "1.639"
+      ],
+      "motion": [
+        {
+          "tipo": "barras3d",
+          "titulo": "Alza del galón · pesos",
+          "items": [
+            {
+              "texto": "Impuestos",
+              "valor": 1639,
+              "etiqueta": "$1.639"
+            },
+            {
+              "texto": "Otros costos",
+              "valor": 131,
+              "etiqueta": "$131"
+            }
+          ]
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "El resto, 131 pesos, es transporte, marcación y sobretasa.",
+      "imagenes": [
+        {
+          "busqueda": "fuel pump nozzle",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "131 pesos"
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Según Hacienda, no subirla costaría 4,1 billones de pesos en 2027.",
+      "imagenes": [
+        {
+          "busqueda": "Panorama del Centro Internacional de Bogotá",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "4,1 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$4,1 B",
+          "etiqueta": "costo de no subirla en 2027",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si tu negocio hace domicilios en carro, cada tanqueo ya sale más caro.",
+      "imagenes": [
+        {
+          "busqueda": "Small tiendas (shops), Cartagena, Colombia (24557135176)",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "domicilios"
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Haz la cuenta: galones al mes por 1.770. Ese es tu costo nuevo.",
+      "imagenes": [
+        {
+          "busqueda": "Citizen SLD-100NR calculator",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": [
+        "Haz la cuenta"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Galones al mes × [[$1.770]]",
+          "icono": "dinero"
+        }
+      ],
+      "orden": "fp"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Vas a subir el domicilio o lo asumes tú?",
+      "imagenes": [
+        {
+          "busqueda": "Bogotá skyline",
+          "fuente": "commons",
+          "modo": "relleno",
+          "filtro": "ninguno"
+        }
+      ],
+      "destacar": []
+    }
+  ],
+  "caption": "Desde el 1 de enero de 2027 el galón de gasolina corriente cuesta 1.770 pesos más, un alza del 10,8 %, según La República y Vanguardia. De ese valor, 1.639 pesos corresponden a mayores impuestos de la Ley de Rescate Económico y 131 a la actualización anual de transporte, marcación y sobretasa.\n\nEl Ministerio de Hacienda explicó que no aplicar el alza costaría 4,1 billones de pesos en 2027, cerca del 23 % de lo que se espera recaudar con la ley, según El Tiempo. Para un negocio con domicilios o vehículos propios, el cálculo es sencillo: galones al mes por 1.770 pesos.\n\nFuentes: La República (31 dic. 2026); Vanguardia (31 dic. 2026); El Tiempo (31 dic. 2026).",
+  "hashtags": [
+    "#Gasolina",
+    "#PrecioGasolina",
+    "#LeyDeRescate",
+    "#Pymes",
+    "#SubeEnEnero"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Desde el 1 de enero de 2027 la gasolina sube 1.770 pesos por galón (10,8 %): 1.639 por mayores impuestos de la ley y 131 por transporte, marcación y sobretasa; no aplicar el alza costaría 4,1 billones en 2027 (23 % de unos 18 billones de recaudo esperado)",
+      "url": "https://www.larepublica.co/economia/gasolina-subira-1-770-y-acpm-329-por-galon-desde-el-1-de-enero-de-2027-4557474"
+    },
+    {
+      "afirmacion": "Gasolina +1.770 pesos por galón (10,8 %), de los cuales 1.639 son impuestos; según el Ministerio de Hacienda el ajuste responde a la Ley de Rescate Económico; mantener precios costaría 4,1 billones adicionales en un año",
+      "url": "https://www.vanguardia.com/economia/nacional/2026/12/31/precio-de-la-gasolina-sube-1770-en-colombia-desde-enero-de-2027/"
+    },
+    {
+      "afirmacion": "Gasolina sube 1.770 pesos y ACPM 329 desde el 1 de enero de 2027; 1.639 por impuestos; no aplicar el alza costaría 4,1 billones en 2027",
+      "url": "https://www.eltiempo.com/economia/sector-financiero/gobierno-anuncia-aumento-del-precio-de-la-gasolina-y-el-acpm-desde-este-1-de-enero-de-2027-subira-1-770-y-329-pesos-respectivamente-3613077"
+    }
+  ]
+}
