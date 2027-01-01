@@ -1172,6 +1172,14 @@
         "estado": "scheduled",
         "url": "",
         "en": "2026-12-31T22:23:55.455Z"
+      },
+      "2026-12-31-impuesto-consumo-vehiculos-10": {
+        "postId": "6b36f21d2d1f0d7f28141847",
+        "franja": "21:00",
+        "cuando": "2026-12-31T21:00",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2027-01-01T00:23:00.912Z"
       }
     },
     "youtube": {
@@ -2091,9 +2099,17 @@
         "postId": "6b36d6377f7b1dac0b3058f3",
         "franja": "19:30",
         "cuando": "2026-12-31T19:30",
+        "estado": "published",
+        "url": "https://www.youtube.com/watch?v=K5PGFKLk_as",
+        "en": "2026-12-31T22:23:55.455Z"
+      },
+      "2026-12-31-impuesto-consumo-vehiculos-10": {
+        "postId": "6b36f21ee28ddec5e7950a21",
+        "franja": "21:00",
+        "cuando": "2026-12-31T21:00",
         "estado": "scheduled",
         "url": "",
-        "en": "2026-12-31T22:23:55.455Z"
+        "en": "2027-01-01T00:23:00.912Z"
       }
     }
   },
