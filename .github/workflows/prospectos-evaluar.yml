@@ -1,0 +1,38 @@
+name: Evaluar candidatos a cliente
+
+# Consulta el Instagram público de una lista de cuentas (pipeline/prospectos-evaluar.mjs) que está en
+# drive:clientes/_prospectos/<nombre>.txt y deja allá mismo el resultado. El log no trae datos de nadie.
+on:
+  workflow_dispatch:
+    inputs:
+      nombre:
+        description: "Nombre de la lista, sin .txt (minúsculas, números y guiones)"
+        required: true
+      tope:
+        description: "Porcentaje de uso de la API al que se frena"
+        required: false
+        default: "65"
+
+permissions:
+  contents: read
+
+jobs:
+  evaluar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      NOMBRE: ${{ inputs.nombre }}
+      TOPE: ${{ inputs.tope }}
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Instalar rclone
+        run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+      - name: Consultar
+        run: node pipeline/prospectos-evaluar.mjs
