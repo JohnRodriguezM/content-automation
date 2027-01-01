@@ -8,13 +8,22 @@ on:
       nombre:
         description: "Nombre de la lista, sin .txt (minúsculas, números y guiones)"
         required: true
+      modo:
+        description: "buscar | perfil | material"
+        required: false
+        default: "perfil"
       tope:
         description: "Porcentaje de uso de la API al que se frena"
         required: false
-        default: "65"
+        default: "55"
 
 permissions:
   contents: read
+
+# Una a la vez: todas gastan del mismo límite por hora
+concurrency:
+  group: prospectos-evaluar
+  cancel-in-progress: false
 
 jobs:
   evaluar:
@@ -22,6 +31,7 @@ jobs:
     timeout-minutes: 350
     env:
       NOMBRE: ${{ inputs.nombre }}
+      MODO: ${{ inputs.modo }}
       TOPE: ${{ inputs.tope }}
       META_TOKEN: ${{ secrets.META_TOKEN }}
       RCLONE_CONFIG_DRIVE_TYPE: drive
