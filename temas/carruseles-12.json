@@ -1,5 +1,5 @@
 {
- "nota": "Carruseles de TikTok por día: \"dias\" = el de las 12:00, \"noche\" = el de las 20:45. Van hits de \"¿de quién es?\" que nunca tuvieron carrusel (los hay desde el 10-dic). \"diseno\": color = láminas de color (desde el 22-dic); sobrio = fondo oscuro, las de antes (Vive 100: 115.026 vistas y 107 seguidores). Prueba T1 de estrategia.md, 28-dic (20:45) al 3-ene: 7 sobrios y 6 de color, repartidos entre las dos horas y con hits parejos (mediana de su video: ~30.000 en los dos grupos). Antes de cambiar uno hay que renderizar sus láminas: carrusel.yml con guiones=guiones/<id>.json, para=<día>T12:00 (o T20:45) y el mismo diseno. Día sin entrada = el primero de \"reserva\" que no haya salido y, si se acaba, el del corto de las 07:30 o de las 19:30. 30-dic: el 2-ene a las 12:00 va Terpel en vez de Wingo, porque Wingo es el video de las 07:30 de ese día; no es un hit de video, pero los carruseles de gasolineras van 2 de 2 (Texaco 6.376, Primax 25.118 a las 13 h). 31-dic: \"reserva\" = hits de una sola marca, en ese orden, para los días sin entrada (desde el 4-ene). Por qué: con 20 h, los de una sola marca (n=19) dejan 12,9 seguidores por carrusel y mediana de 4.836 vistas; los de duelos (n=16), 0,8 y 803. Para sumar uno: guion con la respuesta en la última lámina de contenido (máximo 7 después del gancho), sin fotos de personas, láminas con carrusel.yml (para=2027-12-31T12:00, así la última no anuncia un video viejo) y revisar la tira. Que nunca queden menos de 4.",
+ "nota": "Carruseles de TikTok por día: \"dias\" = el de las 12:00, \"noche\" = el de las 20:45. Van hits de \"¿de quién es?\" que nunca tuvieron carrusel (los hay desde el 10-dic). \"diseno\": color = láminas de color (desde el 22-dic); sobrio = fondo oscuro, las de antes (Vive 100: 115.026 vistas y 107 seguidores). Prueba T1 de estrategia.md, 28-dic (20:45) al 3-ene: 7 sobrios y 6 de color, repartidos entre las dos horas y con hits parejos (mediana de su video: ~30.000 en los dos grupos). Antes de cambiar uno hay que renderizar sus láminas: carrusel.yml con guiones=guiones/<id>.json, para=<día>T12:00 (o T20:45) y el mismo diseno. Día sin entrada = el primero de \"reserva\" que no haya salido y, si se acaba, el del corto de las 07:30 o de las 19:30. 30-dic: el 2-ene a las 12:00 va Terpel en vez de Wingo, porque Wingo es el video de las 07:30 de ese día; no es un hit de video, pero los carruseles de gasolineras van 2 de 2 (Texaco 6.376, Primax 25.118 a las 13 h). 31-dic: \"reserva\" = hits de una sola marca, en ese orden, para los días sin entrada (desde el 4-ene). Por qué: con 20 h, los de una sola marca (n=19) dejan 12,9 seguidores por carrusel y mediana de 4.836 vistas; los de duelos (n=16), 0,8 y 803. Para sumar uno: guion con la respuesta en la última lámina de contenido (máximo 7 después del gancho), sin fotos de personas, láminas con carrusel.yml (para=2027-12-31T12:00, así la última no anuncia un video viejo) y revisar la tira. Que nunca queden menos de 4. 1-ene: se suman Cruz Verde y Kokoriko (versiones cortas); con eso alcanza hasta el 8-ene a las 12:00.",
  "dias": {
   "2026-12-28": "2026-12-22-transmilenio-buses-privados",
   "2026-12-29": {
@@ -84,6 +84,14 @@
   },
   {
    "id": "2026-11-22-colanta-campesinos",
+   "diseno": "sobrio"
+  },
+  {
+   "id": "2027-01-07-cruz-verde-de-quien-es",
+   "diseno": "sobrio"
+  },
+  {
+   "id": "2027-01-08-kokoriko-tercer-dueno",
    "diseno": "sobrio"
   }
  ]

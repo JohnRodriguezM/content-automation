@@ -224,6 +224,13 @@ if (TIPO === "revision") {
         const otra = h.find((x) => x.id !== id && x.narrador === "john" && x.franja === nueva.franja && (x.publicarEl || x.id.slice(0, 10)) === dia);
         if (otra) throw new Error(`${id}: la franja ${nueva.franja} del ${dia} ya es de ${otra.id}. Usa la otra (14:30 o 21:45) o el día siguiente.`);
       }
+      // Lo mismo en el calendario (1-ene): la sesión de mejora a veces deja escrita una rivalidad antes de que pase el Radar. Cuentan solo los
+      // que salen en todas las redes y todavía no han salido.
+      if (["07:30", "10:30", "12:30", "16:30", "19:30", "21:00"].includes(nueva.franja) && nueva.narrador === "john" && !nueva.soloEn) {
+        const dia = nueva.publicarEl || id.slice(0, 10);
+        const otra = h.find((x) => x.id !== id && x.narrador === "john" && x.franja === nueva.franja && !x.soloEn && x.publicado !== true && (x.publicarEl || x.id.slice(0, 10)) === dia);
+        if (otra) throw new Error(`${id}: la franja ${nueva.franja} del ${dia} ya tiene guion (${otra.id}): escribe solo las que falten. Para cambiar ese, manda su id con "reemplazar": true.`);
+      }
       // el id primero, como en el resto del archivo
       const ordenada = { id, ...Object.fromEntries(Object.entries(nueva).filter(([k]) => k !== "id")) };
       if (i >= 0) h[i] = ordenada; else h.push(ordenada);
