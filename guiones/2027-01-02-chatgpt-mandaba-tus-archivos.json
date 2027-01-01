@@ -86,8 +86,27 @@
                 "n": "cine-oficina",
                 "v": 0.4,
                 "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@prueba"
               }
-            ]
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "MOOTH · CIBERSEGURIDAD",
+              "lineas": [
+                "Prueba: ChatGPT",
+                "para computador",
+                "31 de diciembre de 2026"
+              ],
+              "al": [
+                "prueba",
+                "empresa",
+                "diciembre"
+              ]
+            }
           },
           {
             "id": "monitor-verde",
@@ -101,7 +120,7 @@
               {
                 "n": "tic",
                 "v": 0.5,
-                "en": "@31"
+                "en": "@diciembre"
               }
             ]
           }
