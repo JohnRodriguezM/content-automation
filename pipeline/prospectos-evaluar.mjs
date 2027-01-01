@@ -33,12 +33,13 @@ async function descubrir(usuario) {
   return j.business_discovery;
 }
 // Varias cuentas en una sola consulta: gasta mucho menos del límite. Si una no existe falla todo el grupo, y ese grupo se va de a una
+const alias = (k) => `cuenta_${String.fromCharCode(97 + k)}`;
 async function varias(us) {
   while (uso >= TOPE) { await dormir(90000); await sondear(); }
-  const antes = det.join("/"), u = new URL(`${G}/${ID}`); u.searchParams.set("fields", us.map((x, k) => `business_discovery.username(${x}).as(c${k}){${CAMPOS[MODO]}}`).join(",")); u.searchParams.set("access_token", TOKEN);
+  const antes = det.join("/"), u = new URL(`${G}/${ID}`); u.searchParams.set("fields", us.map((x, k) => `business_discovery.username(${x}).as(${alias(k)}){${CAMPOS[MODO]}}`).join(",")); u.searchParams.set("access_token", TOKEN);
   const r = await fetch(u, { signal: AbortSignal.timeout(90000) }); consultas++; leerUso(r); const j = await r.json(); const limpio = (t) => us.reduce((a, x) => a.split(x).join("*"), String(t || "")).slice(0, 160);
-  if (j.error) { console.log(`Grupo de ${us.length}: error ${j.error.code}/${j.error.error_subcode || 0} ${limpio(j.error.message)}`); if ([4, 17, 32, 613, 80002].includes(j.error.code)) { uso = 100; throw new Error("LIMITE"); } return { no: us.filter((x) => new RegExp(`(^|[^A-Za-z0-9._])${x.replace(/\./g, "\\.")}([^A-Za-z0-9._]|$)`, "i").test(`${j.error.message || ""} ${j.error.error_user_title || ""} ${j.error.error_user_msg || ""}`)) }; }
-  const res = us.map((_, k) => j[`c${k}`] || null); console.log(`Grupo de ${us.length}: ${res.filter(Boolean).length} bien, uso ${antes} -> ${det.join("/")}`); return { res };
+  if (j.error) { console.log(`Grupo de ${us.length}: error ${j.error.code}/${j.error.error_subcode || 0} ${limpio(j.error.message)}`); if ([4, 17, 32, 613, 80002].includes(j.error.code)) { uso = 100; throw new Error("LIMITE"); } return { no: j.error.code !== 110 && !/cannot be found|invalid user/i.test(j.error.message || "") ? [] : us.filter((x) => new RegExp(`(^|[^A-Za-z0-9._])${x.replace(/\./g, "\\.")}([^A-Za-z0-9._]|$)`, "i").test(`${j.error.message || ""} ${j.error.error_user_title || ""} ${j.error.error_user_msg || ""}`)) }; }
+  const res = us.map((_, k) => j[alias(k)] || null); console.log(`Grupo de ${us.length}: ${res.filter(Boolean).length} bien, uso ${antes} -> ${det.join("/")}`); return { res };
 }
 const pub = (m) => ({ c: (m.permalink || "").split("/").filter(Boolean).pop(), f: (m.timestamp || "").slice(0, 10), t: m.media_product_type === "REELS" ? "REEL" : m.media_type, l: m.like_count ?? null, k: m.comments_count ?? null, x: m.caption || "" });
 async function bajarTodo(bd, codigos) {
