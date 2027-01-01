@@ -23,7 +23,7 @@ type Al = { characters: string[]; character_start_times_seconds: number[]; chara
 async function voz(dir: string, trozos: string[]): Promise<{ tramos: [number, number][]; mp3: string | null }> {
   const sep = " "; const texto = trozos.join(sep);
   if (SIN_VOZ) { let t = 0; return { mp3: null, tramos: trozos.map((x) => { const a = t; t += x.length / 15.5 + 0.15; return [a, t - 0.1]; }) }; }
-  const modelo = process.env.ELEVENLABS_MODEL || "eleven_v4"; const h = createHash("sha256").update(modelo + "|" + RAPIDO + "|" + texto).digest("hex").slice(0, 16); const mp3 = path.join(dir, "voz", `${h}.mp3`), js = path.join(dir, "voz", `${h}.json`);
+  const modelo = process.env.ELEVENLABS_MODEL || "eleven_v4"; const h = createHash("sha256").update(modelo + "|" + RAPIDO + "|n16|" + texto).digest("hex").slice(0, 16); const mp3 = path.join(dir, "voz", `${h}.mp3`), js = path.join(dir, "voz", `${h}.json`);
   if (!existsSync(js)) {
     const key = process.env.ELEVENLABS_API_KEY_JOHN!, id = process.env.ELEVENLABS_VOICE_ID_JOHN!; const liviano = /flash|turbo|multilingual/.test(modelo);
     const pedir = () => fetch(`https://api.elevenlabs.io/v1/text-to-speech/${id}/with-timestamps`, { method: "POST", headers: { "xi-api-key": key, "Content-Type": "application/json" }, body: JSON.stringify({ text: texto, model_id: modelo, ...(liviano ? { language_code: "es" } : {}), voice_settings: { stability: 0.5, similarity_boost: 0.9, use_speaker_boost: true } }) });
@@ -31,7 +31,7 @@ async function voz(dir: string, trozos: string[]): Promise<{ tramos: [number, nu
     if (!r.ok) throw new Error(`voz ${r.status}: ${(await r.text()).slice(0, 160)}`);
     const d = (await r.json()) as { audio_base64: string; alignment: Al }; mkdirSync(path.dirname(mp3), { recursive: true }); writeFileSync(mp3 + ".o.mp3", Buffer.from(d.audio_base64, "base64"));
     // Un poco más rápida, sin cambiar el tono, como en el canal
-    execFileSync("ffmpeg", ["-nostdin", "-v", "error", "-y", "-i", mp3 + ".o.mp3", "-filter:a", `atempo=${RAPIDO}`, "-b:a", "160k", mp3]); rmSync(mp3 + ".o.mp3"); const q = (x: number[]) => x.map((t) => t / RAPIDO);
+    execFileSync("ffmpeg", ["-nostdin", "-v", "error", "-y", "-i", mp3 + ".o.mp3", "-filter:a", `atempo=${RAPIDO},loudnorm=I=-16:TP=-1.5:LRA=7`, "-ar", "44100", "-b:a", "160k", mp3]); rmSync(mp3 + ".o.mp3"); const q = (x: number[]) => x.map((t) => t / RAPIDO);
     writeFileSync(js, JSON.stringify({ ...d.alignment, character_start_times_seconds: q(d.alignment.character_start_times_seconds), character_end_times_seconds: q(d.alignment.character_end_times_seconds) }));
   }
   const a = JSON.parse(readFileSync(js, "utf8")) as Al; const plano = a.characters.join(""); const tramos: [number, number][] = []; let desde = 0;
