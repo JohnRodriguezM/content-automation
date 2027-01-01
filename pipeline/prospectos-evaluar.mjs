@@ -18,7 +18,10 @@ const CAMPOS = {
 };
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms)), G = "https://graph.facebook.com/v24.0", ID = "17841400545777008";
 const lineas = execFileSync("rclone", ["cat", `drive:clientes/_prospectos/${NOMBRE}.txt`], { encoding: "utf8" }).split("\n").map((l) => l.trim()).filter(Boolean);
-const salida = []; let uso = 0, consultas = 0, hallados = 0, i = 0, fotos = 0; const inicio = Date.now();
+// Si la lista ya se había empezado, sigue donde quedó
+const salida = (() => { try { return JSON.parse(execFileSync("rclone", ["cat", `drive:clientes/_prospectos/${NOMBRE}.${MODO}.json`], { encoding: "utf8", maxBuffer: 1 << 28, stdio: ["ignore", "pipe", "ignore"] })); } catch { return []; } })();
+const hechas = new Set(salida.flatMap((x) => [x.clave, (x.u || "").toLowerCase(), (x.pedido || "").toLowerCase()]).filter(Boolean));
+let uso = 0, consultas = 0, hallados = 0, i = 0, fotos = 0; const inicio = Date.now();
 const leerUso = (r) => { try { const v = JSON.parse(r.headers.get("x-app-usage") || "null"); if (v) uso = Math.max(v.call_count || 0, v.total_cputime || 0, v.total_time || 0); } catch {} };
 async function sondear() { try { leerUso(await fetch(`${G}/me?fields=id&access_token=${TOKEN}`, { signal: AbortSignal.timeout(20000) })); } catch {} }
 async function descubrir(usuario) {
@@ -45,7 +48,7 @@ async function una(linea) {
   for (const u of op) {
     let bd = null; for (let k = 0; k < 4; k++) { try { bd = await descubrir(u); break; } catch { await dormir(15000 * (k + 1)); } }
     if (!bd) continue; if (MODO === "buscar") { if (bd.media_count >= 12 && bd.followers_count >= 120) sirven.push({ u: bd.username, s: bd.followers_count, p: bd.media_count }); if (sirven.length >= 2) break; continue; }
-    hallados++; const base = { clave, u: bd.username, nombre: bd.name || "", bio: bd.biography || "", web: bd.website || "", seguidores: bd.followers_count, total: bd.media_count };
+    hallados++; const base = { clave, pedido: op[0], u: bd.username, nombre: bd.name || "", bio: bd.biography || "", web: bd.website || "", seguidores: bd.followers_count, total: bd.media_count };
     salida.push({ ...base, pubs: MODO === "material" ? await bajarTodo(bd, codigos) : (bd.media?.data || []).map(pub) }); return;
   }
   if (sirven.length) { hallados++; salida.push({ clave, sirven }); } else salida.push({ clave, u: op[0], error: 1 });
@@ -53,5 +56,5 @@ async function una(linea) {
 mkdirSync(".eval", { recursive: true });
 const guardar = (fin) => { writeFileSync(`.eval/${NOMBRE}.${MODO}.json`, JSON.stringify(salida)); writeFileSync(`.eval/${NOMBRE}.avance.txt`, `${new Date().toISOString()} · ${MODO} · ${fin ? "TERMINADO · " : ""}${salida.length} de ${lineas.length} · ${hallados} halladas · ${consultas} consultas · ${fotos} fotos · uso ${Math.round(uso)} %\n`); execFileSync("rclone", ["copy", ".eval", "drive:clientes/_prospectos"]); };
 await sondear(); console.log(`Uso al empezar: ${Math.round(uso)} %`); guardar(); const reloj = setInterval(() => { try { guardar(); } catch {} }, 120000);
-await Promise.all(Array.from({ length: MODO === "buscar" ? 4 : 2 }, async () => { while (i < lineas.length) { await una(lineas[i++]); if (consultas % 20 === 0) console.log(`${salida.length} de ${lineas.length}, ${hallados} halladas, ${consultas} consultas, uso ${Math.round(uso)} %, ${Math.round((Date.now() - inicio) / 60000)} min`); } }));
+await Promise.all(Array.from({ length: MODO === "buscar" ? 4 : 2 }, async () => { while (i < lineas.length) { const l = lineas[i++]; const k = l.includes("=") ? l.slice(0, l.indexOf("=")) : l.split(":")[0].replace(/^@/, "").toLowerCase(); if (hechas.has(k)) continue; await una(l); if (consultas % 20 === 0) console.log(`${salida.length} de ${lineas.length}, ${hallados} halladas, ${consultas} consultas, uso ${Math.round(uso)} %, ${Math.round((Date.now() - inicio) / 60000)} min`); } }));
 clearInterval(reloj); guardar(true); console.log(`Listo: ${hallados} de ${lineas.length}, ${consultas} consultas, ${fotos} fotos, uso ${Math.round(uso)} %, ${Math.round((Date.now() - inicio) / 60000)} min`);
