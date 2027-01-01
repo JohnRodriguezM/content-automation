@@ -1,0 +1,231 @@
+{
+  "id": "2027-01-05-texaco-contra-primax-letrero",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Texaco]] o [[Primax]]?",
+    "dato": "¿Por qué cambian el letrero?",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Por qué una bomba Texaco puede pasar a ser Primax sin que una compre a la otra (pregunta de un seguidor): Texaco es de Chevron, tiene unas 560 estaciones en Colombia y planea sumar 200; Primax es de UNO Corp desde junio de 2026; muchas estaciones son de terceros que usan la marca, y la norma obliga al minorista a exhibir la del mayorista que lo abastece con contrato",
+  "pregunta_principal": "¿Tú tanqueas en Texaco o en Primax?",
+  "respuesta": [
+    "es de otro"
+  ],
+  "youtube": {
+    "titulo": "Texaco contra Primax en Colombia: ¿por qué cambian el letrero de la bomba?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Me escribieron: hay bombas Texaco que ahora son Primax. ¿Primax compró a Texaco?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2018 Bogotá - Gasolinera Texaco Autopista Norte con calle 76.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Primax Petrol Station, Colombia.jpg",
+          "al": "Primax"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "fuel, gas station, car wallpapers, refueling, gas #6999650",
+          "al": "compró"
+        }
+      ],
+      "destacar": [
+        "Texaco",
+        "Primax",
+        "compró"
+      ],
+      "titulo": "Cambió el [[letrero]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Texaco es de Chevron, la petrolera gringa. Aquí tiene unas 560 bombas.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "gas-station, fuel-pump, petrol-station, forecourt, canopy #1839760"
+        }
+      ],
+      "destacar": [
+        "Chevron",
+        "560"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "560",
+          "etiqueta": "bombas Texaco en Colombia",
+          "icono": "edificio"
+        }
+      ],
+      "segun": "según La República"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y no se va: quiere sumar 200 más.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "fuel, refueling, fuel nozzle, fuel pump nozzle, fuel tank #10409792"
+        }
+      ],
+      "destacar": [
+        "200 más"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "560",
+            "texto": "bombas hoy",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "760",
+            "texto": "la meta de Texaco",
+            "icono": "edificio"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Primax es de Uno Corp, un grupo hondureño, desde junio de 2026.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Estación Primax Medellín.jpg",
+          "forma": "tarjeta"
+        }
+      ],
+      "destacar": [
+        "Uno Corp",
+        "hondureño"
+      ],
+      "fecha": "Jun. 2026",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Primax es de [[Uno Corp]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Así que no: ninguna compró a la otra.",
+      "imagenes": [],
+      "destacar": [
+        "ninguna"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ninguna compró [[a la otra]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Muchas veces la bomba es de otro: un inversionista que solo usa la marca.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "handshake, contract, signature, agreement, deal #3113182"
+        }
+      ],
+      "destacar": [
+        "es de otro",
+        "inversionista"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "La bomba [[es de otro]]",
+          "icono": "edificio"
+        }
+      ],
+      "segun": "según La República"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y la ley lo obliga a poner el letrero del que le vende la gasolina. Cambia de proveedor, cambia el letrero.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "fuel, gasoline, diesel, petrol, pump #1596622"
+        }
+      ],
+      "destacar": [
+        "la ley",
+        "letrero"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Otro proveedor, [[otro letrero]]",
+          "icono": "documentos"
+        }
+      ],
+      "segun": "Decreto 1717 de 2008"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú tanqueas en Texaco o en Primax?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2018 Bogotá - Gasolinera Texaco Autopista Norte con calle 76.jpg"
+        }
+      ],
+      "destacar": [
+        "Texaco",
+        "Primax"
+      ]
+    }
+  ],
+  "caption": "¿Por qué hay bombas Texaco que ahora dicen Primax? Me lo preguntaron en los comentarios.\n\nTexaco es de Chevron, la petrolera estadounidense. En Colombia tiene unas 560 estaciones (8,8 % del mercado) y planea llegar a 760 en los próximos años (La República, 3 nov. y 9 dic. 2026). Primax Colombia es de UNO Corp, grupo de origen hondureño que también tiene Biomax: la Superintendencia de Industria y Comercio aprobó la compra con condiciones en junio de 2026 y el grupo tomó el control ese mes (La República, 16 jun. 2026).\n\nNo todas las estaciones son de la compañía: también son de inversionistas que deciden usar la marca (La República, 3 nov. 2026). Por norma, la estación debe exhibir la marca del distribuidor mayorista que la abastece (Decreto 1717 de 2008), y mientras dura el contrato de suministro tiene un solo mayorista: eso se llama abanderamiento (Creg, concepto 1540 de 2017). Si el dueño firma con otro, cambia la bandera. No encontré un anuncio de Texaco ni de Primax sobre estaciones puntuales que hayan cambiado.\n\nFuentes: La República (16 jun., 3 nov. y 9 dic. 2026), Decreto 1717 de 2008, Creg (concepto 1540 de 2017).",
+  "hashtags": [
+    "#Texaco",
+    "#Primax",
+    "#Gasolina",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "url": "https://www.larepublica.co/empresas/texaco-busca-pasar-de-560-a-760-estaciones-de-servicio-4515203",
+      "afirmacion": "Texaco (Chevron) tiene unas 560 estaciones en Colombia; no todas son de la compañía, también de inversionistas que usan la marca; US$100 millones para llegar a 760"
+    },
+    {
+      "url": "https://www.larepublica.co/empresas/terpel-y-uno-corp-los-gigantes-que-se-disputan-el-negocio-de-los-combustibles-4542688",
+      "afirmacion": "Texaco, 560 estaciones y 8,8 % del mercado en 2026, con plan de llegar a 760; UNO Corp compró las estaciones de Primax"
+    },
+    {
+      "url": "https://www.larepublica.co/empresas/integracion-entre-primax-y-uno-corp-4415850",
+      "afirmacion": "UNO Corp toma el control de Primax (16 de junio de 2026)"
+    },
+    {
+      "url": "https://jurinfo.jep.gov.co/Normograma/Compilacion/docs/decreto_1717_2008.htm",
+      "afirmacion": "Decreto 1717 de 2008: el distribuidor minorista a través de estación de servicio automotriz y fluvial deberá exhibir la marca comercial del distribuidor mayorista que lo abastece"
+    },
+    {
+      "url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/concepto_creg_0001540_2017.htm",
+      "afirmacion": "Creg, concepto 1540 de 2017: la venta a estaciones se hace con contratos de suministro dentro de la figura de abanderamiento; durante el contrato cada estación tiene un único mayorista"
+    }
+  ],
+  "copy": {
+    "gancho": "Había una bomba Texaco y un día amaneció Primax ⛽ ¿La compraron?",
+    "cuerpo": "Me lo preguntaron en los comentarios. Ninguna de las dos compró a la otra: lo que cambia es el letrero, y la razón está en quién es el dueño de la bomba.",
+    "busqueda": "¿Por qué hay bombas Texaco que ahora son Primax?",
+    "envio": "al que siempre tanquea en la misma bomba"
+  },
+  "fijado": "Voto abierto: 1️⃣ Texaco o 2️⃣ Primax. Y si en tu barrio una bomba cambió de letrero, di cuál 👇"
+}

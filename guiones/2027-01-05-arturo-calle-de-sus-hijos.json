@@ -1,0 +1,241 @@
+{
+  "id": "2027-01-05-arturo-calle-de-sus-hijos",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "[[Arturo Calle]] ya no es de Arturo Calle",
+    "encabezado": "¿De quién es Arturo Calle?",
+    "dato": "¿De quién es ahora?",
+    "foto": "1.1",
+    "foco": "84% 50%",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Versión para Instagram del hit del 17-nov (104.402 vistas en TikTok): Arturo Calle les pasó todas sus acciones a sus hijos (Forbes, feb. 2026) y desde 2025 el gerente general no es de la familia; empezó en 1966 con un almacén de 17.000 pesos en San Victorino",
+  "pregunta_principal": "¿Tú les dejarías tu empresa a tus hijos?",
+  "respuesta": [
+    "sus hijos"
+  ],
+  "youtube": {
+    "titulo": "¿De quién es Arturo Calle? Ya no es de Arturo Calle"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Arturo Calle ya no es de Arturo Calle. ¿De quién es ahora?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "suit, tailor, tailoring, menswear, formalwear #1979136",
+          "foco": "84% 50%"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "AC Suba, Bogotá.jpg",
+          "al": "Calle#2",
+          "foco": "21% 50%"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "clothing, store, retail, fashion, menswear #650372",
+          "al": "quién"
+        }
+      ],
+      "destacar": [
+        "ya no es",
+        "ahora"
+      ],
+      "titulo": "Ya no es [[suya]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "De niño vendía frutas y flores con su mamá en plazas de mercado, en Medellín.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Canasta de guayaba verde en la plaza de mercado Minorista de Medellín.jpg"
+        }
+      ],
+      "destacar": [
+        "plazas de mercado"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Empezó en [[la plaza]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 1966 compró un almacén de camisas en San Victorino por 17.000 pesos.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "2018 Bogotá - Edificio en San Victorino.jpg"
+        }
+      ],
+      "destacar": [
+        "San Victorino",
+        "17.000"
+      ],
+      "fecha": "1966",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$17.000",
+          "etiqueta": "su primer almacén",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] 13.000 eran ahorros. 4.000, prestados.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "dress-shirt, shirt, menswear, fashion, formalwear #2619989"
+        }
+      ],
+      "destacar": [
+        "ahorros",
+        "prestados"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$13.000",
+            "texto": "ahorrados",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$4.000",
+            "texto": "prestados",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy son más de 100 tiendas en siete países. En 2024 vendió 638.380 millones.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "clothing, store, retail, fashion, boutique #650370"
+        }
+      ],
+      "destacar": [
+        "100 tiendas",
+        "638.380 millones"
+      ],
+      "fecha": "2024",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+100",
+          "etiqueta": "tiendas en 7 países",
+          "icono": "edificio"
+        },
+        {
+          "tipo": "dato",
+          "valor": "$638.380M",
+          "etiqueta": "ventas de 2024",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Desde 2025, por primera vez, el gerente no es de la familia.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Sede tienda de ropa Arturo Calle, Suba - Bogotá.jpg"
+        }
+      ],
+      "destacar": [
+        "el gerente"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un gerente [[de afuera]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] Y él ya no es el dueño: les pasó todas sus acciones a sus hijos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "suit, business-suit, formalwear, blazer, jacket #2688310"
+        }
+      ],
+      "destacar": [
+        "sus hijos"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Es de [[sus hijos]]",
+          "icono": "edificio"
+        }
+      ],
+      "segun": "según Forbes"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú les dejarías tu empresa a tus hijos?",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "suit, tailor, tailoring, menswear, formalwear #1979136",
+          "foco": "84% 50%"
+        }
+      ],
+      "destacar": [
+        "tus hijos"
+      ]
+    }
+  ],
+  "caption": "Arturo Calle les traspasó todas sus acciones a sus hijos, y parte de su patrimonio ya es de la Fundación Arturo Calle, que él llama su mayor orgullo (Forbes, feb. 2026). Desde 2025 la gerencia general la tiene Esteban González, el primero que no es de la familia (Portafolio, sep. 2025).\n\nLlegó de Medellín, donde de niño le ayudaba a su mamá a vender en plazas de mercado. En 1966 compró un pequeño almacén de camisas en San Victorino por $17.000 de la época: 13.000 ahorrados y 4.000 prestados (Forbes; Portafolio, 2016). Dice que nunca ha recurrido a los créditos.\n\nEn 2024 la empresa tuvo ingresos por $638.380 millones y ganó $22.782 millones; en 2025 creció más del 12 %. Tiene más de 100 tiendas en siete países y unos 6.000 empleados (Forbes).\n\nFuentes: Forbes (feb. 2026), Portafolio (2016; sep. 2025).",
+  "hashtags": [
+    "#ArturoCalle",
+    "#Moda",
+    "#EmpresasFamiliares",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Traspasó todas sus acciones a sus hijos; parte de su patrimonio a la Fundación Arturo Calle; más de 100 tiendas en siete países; unos 6.000 empleados; ingresos de $638.380 millones y utilidad de $22.782 millones en 2024; creció más del 12 % en 2025; compró en 1966 un almacén de camisas en San Victorino por $17.000; 'Yo nunca he recurrido a los créditos'",
+      "url": "https://forbes.pe/negocios/2026-02-23/asi-el-empresario-colombiano-de-la-moda-arturo-calle-organizo-su-relevo-generacional/"
+    },
+    {
+      "afirmacion": "Cedió la propiedad accionaria a sus hijos y la administración a un gerente general",
+      "url": "https://forbes.co/editors-picks/arturo-calle"
+    },
+    {
+      "afirmacion": "13.000 pesos ahorrados y 4.000 prestados para la primera tienda en San Victorino; de niño vendía con su mamá lo que daba una finca cerca de Medellín",
+      "url": "https://www.portafolio.co/negocios/empresas/premios-portafolio-2016-arturo-calle-vida-y-obra-501843"
+    },
+    {
+      "afirmacion": "Esteban González, gerente general desde 2025, el primero ajeno a la familia",
+      "url": "https://www.portafolio.co/negocios/empresas/gerencia-de-arturo-calle-queda-a-cargo-de-una-persona-diferente-de-la-familia-quien-es-640462"
+    }
+  ],
+  "copy": {
+    "gancho": "Arturo Calle ya no es de Arturo Calle 👔",
+    "cuerpo": "Empezó con un almacén de camisas que le costó 17.000 pesos, 4.000 de ellos prestados. Hoy son más de 100 tiendas en siete países. Y el dueño ya no es él.",
+    "busqueda": "¿Quién es el dueño de Arturo Calle?",
+    "envio": "al que tiene negocio de familia",
+    "pregunta": "¿Tú les dejarías tu empresa a tus hijos?"
+  },
+  "fijado": "¿Tú les dejarías tu empresa a tus hijos o pondrías un gerente de afuera? 👇"
+}

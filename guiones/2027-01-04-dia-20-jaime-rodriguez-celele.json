@@ -4,7 +4,7 @@
   "narrador": "john",
   "portada": {
     "texto": "¿Quién cocina en el puesto [[31]] del mundo?",
-    "dato": "Puesto 31 del mundo",
+    "dato": "Está en Cartagena",
     "foto": "1.1",
     "serie": "Día 20"
   },
@@ -21,8 +21,8 @@
   "escenas": [
     {
       "bloque": "gancho",
-      "narracion": "[curious] El restaurante colombiano mejor puesto del mundo está en Cartagena. ¿Sabes quién lo cocina?",
-      "titulo": "Puesto [[31 del mundo]]",
+      "narracion": "[curious] El mejor restaurante de Colombia, según los 50 Best, está en Cartagena. ¿Sabes quién cocina ahí?",
+      "titulo": "El mejor está [[en Cartagena]]",
       "imagenes": [
         {
           "fuente": "commons",
@@ -35,7 +35,7 @@
         }
       ],
       "destacar": [
-        "mejor puesto",
+        "mejor restaurante",
         "Cartagena"
       ],
       "motion": [
@@ -49,7 +49,7 @@
     },
     {
       "bloque": "contexto",
-      "narracion": "Lo cocina un boyacense de Muzo que aprendió al lado de Jorge Rausch.",
+      "narracion": "Cocina un boyacense de Muzo que aprendió al lado de Jorge Rausch.",
       "imagenes": [
         {
           "fuente": "commons",
@@ -92,7 +92,7 @@
       "motion": [
         {
           "tipo": "dato",
-          "valor": "2 años",
+          "valor": "Dos años",
           "etiqueta": "investigando el Caribe",
           "icono": "reloj"
         }
@@ -208,12 +208,12 @@
         {
           "tipo": "contraste",
           "antes": {
-            "valor": "48",
+            "valor": "Puesto 48",
             "texto": "2025",
             "icono": "grafica_baja"
           },
           "despues": {
-            "valor": "31",
+            "valor": "Puesto 31",
             "texto": "2026",
             "icono": "grafica_baja"
           }

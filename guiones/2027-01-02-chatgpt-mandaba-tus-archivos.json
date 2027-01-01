@@ -7,7 +7,7 @@
     "musica": "tension"
   },
   "portada": {
-    "texto": "ChatGPT mandaba\ntus [[archivos]]",
+    "texto": "ChatGPT mandaba\narchivos [[sin permiso]]",
     "serie": "IA por dentro"
   },
   "tema": "Falla de la aplicación de ChatGPT para computador publicada el 31-dic-2026 por Mooth (empresa de ciberseguridad): con los botones de entrenar y de datos de uso apagados, al pedirle trabajar en una carpeta de código mandaba a OpenAI, después de cada mensaje, hasta 1 MB de los cambios sin guardar y archivos no ignorados por .gitignore, en texto plano (incluido un .env.local con claves falsas). Thibault Sottiaux (OpenAI): 'un error bastante desafortunado', venía de una actualización de junio; lo apagó, borra los datos y hará una auditoría; según OpenAI no se entrenó con eso; no guardó la lista de qué recibió. Free, Plus, Pro y Team sin retención cero",

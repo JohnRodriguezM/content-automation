@@ -16,26 +16,32 @@
   "escenas": [
     {
       "bloque": "gancho",
-      "narracion": "[curious] JetSmart sumó más pasajeros nuevos en Colombia en 2026. Pero no fue la que más creció. ¿Cuál sí?",
+      "narracion": "[curious] JetSmart no fue la aerolínea que más creció. Y eso que sumó más pasajeros nacionales que nadie. ¿Cuál fue?",
       "titulo": "Más pasajeros [[no es crecer más]]",
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "Airbus A320, JetSmart.jpg"
+          "busqueda": "Wingo Boeing 737-700 sitting at the gate at Cali Airport.jpg"
         },
         {
           "fuente": "commons",
-          "busqueda": "Wingo Boeing 737-700 sitting at the gate at Cali Airport.jpg",
-          "al": "creció"
+          "busqueda": "CC-AWR JetSMART Airbus A320neo in GIG.jpg",
+          "foco": "30% 50%"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "JETSMART-CCDIIgig011024hbs 5716.jpg",
+          "al": "creció",
+          "forma": "tarjeta"
         },
         {
           "fuente": "pixabay",
           "busqueda": "airplane, aircraft, wing, airplane-wing, window #1868097",
-          "al": "Colombia"
+          "al": "pasajeros"
         }
       ],
       "destacar": [
-        "JetSmart",
+        "no fue",
         "más creció"
       ]
     },
@@ -88,7 +94,8 @@
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "JETSMART-CCDIIgig011024hbs 5716.jpg"
+          "busqueda": "Airbus A320, JetSmart.jpg",
+          "forma": "tarjeta"
         }
       ],
       "destacar": [
@@ -109,8 +116,8 @@
       "narracion": "Y en rutas internacionales ya movió 203.500.",
       "imagenes": [
         {
-          "fuente": "commons",
-          "busqueda": "CC-AWR JetSMART Airbus A320neo in GIG.jpg"
+          "fuente": "pixabay",
+          "busqueda": "airplane, aircraft, aviation, window, airplane-window #6768714"
         }
       ],
       "destacar": [
@@ -156,23 +163,22 @@
     },
     {
       "bloque": "aprendizaje",
-      "narracion": "[thoughtful] Y Avianca creció 7,8 % en vuelos internacionales.",
+      "narracion": "[thoughtful] O sea: las dos crecieron unas cinco veces más rápido que el mercado.",
       "imagenes": [
         {
           "fuente": "pixabay",
-          "busqueda": "airplane, aircraft, aviation, window, airplane-window #6768714"
+          "busqueda": "airport, terminal, traveler, passenger, silhouette #1822133"
         }
       ],
       "destacar": [
-        "Avianca",
-        "7,8 %"
+        "cinco veces"
       ],
       "motion": [
         {
           "tipo": "dato",
-          "valor": "+7,8 %",
-          "etiqueta": "Avianca, internacionales",
-          "progreso": 0.078
+          "valor": "5 veces",
+          "etiqueta": "más rápido que todo el mercado",
+          "icono": "reloj"
         }
       ]
     },
@@ -182,7 +188,7 @@
       "imagenes": [
         {
           "fuente": "commons",
-          "busqueda": "Airbus A320, JetSmart.jpg"
+          "busqueda": "Wingo Boeing 737-700 sitting at the gate at Cali Airport.jpg"
         }
       ],
       "destacar": [

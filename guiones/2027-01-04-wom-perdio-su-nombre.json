@@ -3,10 +3,11 @@
   "pilar": "negocios",
   "narrador": "john",
   "portada": {
-    "texto": "¿De quién es el nombre [[WOM]]?",
-    "dato": "Le quitaron el permiso",
+    "texto": "¿De quién es [[WOM]]?",
+    "dato": "Le quitaron el nombre",
     "foto": "1.1",
-    "serie": "¿De quién es?"
+    "serie": "¿De quién es?",
+    "foco": "42% 50%"
   },
   "promesa": "Homecenter contra Easy",
   "tema": "WOM Colombia (Partners Telecom Colombia, controlada por SUR Holdings) no era dueña de la marca WOM: la usaba con una licencia de WOM SpA (WOM Chile), que venció el 21 de julio de 2025. A finales de enero de 2026 la SIC (Auto 7289) le ordenó dejar de usar la marca, retirarla de tiendas, publicidad y web y destruir el material con el logo; la web pasó de wom.co a movilpt.co. La dueña de la marca, WOM Chile, es desde marzo de 2025 de un grupo de acreedores (Amundi, BlackRock, Man GLG y Moneda)",
@@ -89,7 +90,7 @@
       "imagenes": [
         {
           "fuente": "pixabay",
-          "busqueda": "smartphone, radio-tower, antenna, robotic-arm, signal #2738407"
+          "busqueda": "gavel, judge, justice, law, legal #7538565"
         }
       ],
       "destacar": [
@@ -101,8 +102,8 @@
           "tipo": "recorte",
           "medio": "El Colombiano",
           "fecha": "10 feb 2026",
-          "titular": "Disputa por el uso del nombre WOM pone en jaque al operador en Colombia: la SIC le ordena dejar de llamarse así",
-          "resaltar": "la SIC le ordena dejar de llamarse así"
+          "titular": "…la SIC le ordena dejar de llamarse así",
+          "resaltar": "dejar de llamarse así"
         }
       ],
       "fecha": "ENE. 2026"
@@ -113,7 +114,7 @@
       "imagenes": [
         {
           "fuente": "pixabay",
-          "busqueda": "fiber-optic, cable, connector, telecommunication, network #502895"
+          "busqueda": "laptop, tablet, computer, touchscreen, keyboard #1170364"
         }
       ],
       "destacar": [
@@ -231,5 +232,5 @@
     "pregunta": "¿Qué te importa más de tu operador: el precio, la señal o que te contesten rápido?",
     "envio": "al que se pasó a WOM por el plan barato"
   },
-  "fijado": "¿Tu operador es Claro, Movistar, Tigo o WOM? Di cuál y cuánto llevas con él 👇"
+  "fijado": "¿Tu operador es Claro, Tigo, WOM u otro? Di cuál y cuánto llevas con él 👇"
 }

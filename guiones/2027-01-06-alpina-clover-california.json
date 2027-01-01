@@ -1,0 +1,239 @@
+{
+  "id": "2027-01-06-alpina-clover-california",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué hace [[Alpina]] en California?",
+    "dato": "Nació en Sopó en 1945",
+    "foto": "1.1",
+    "foco": "100% 40%",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Versión para Instagram del hit del 22-nov (81.284 vistas en TikTok): Alpina, de Sopó, compró en 2021 el 70 % de Clover Sonoma, una lechera de California con más de 100 años, y planea tener el 100 % en 2027; cerca del 40 % de sus ingresos viene de fuera de Colombia",
+  "pregunta_principal": "¿Avena Alpina o Bon Yurt? Solo uno.",
+  "respuesta": [
+    "Clover Sonoma"
+  ],
+  "youtube": {
+    "titulo": "¿Qué hace Alpina en California? El negocio de la marca de Sopó en EE. UU."
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Alpina, la de Sopó, tiene un negocio grande en California. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "La cabaña de Alpina.jpg",
+          "foco": "100% 40%"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Alpina Market Bogotá agst 2018.jpg",
+          "al": "negocio",
+          "foco": "53% 40%"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "golden-gate-bridge, san-francisco, california, usa, bridge #4271360",
+          "al": "California",
+          "foco": "22% 50%"
+        }
+      ],
+      "destacar": [
+        "Alpina",
+        "California"
+      ],
+      "titulo": "Alpina en [[California]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 1945, dos suizos se quedaron en Sopó: les recordaba a su país.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Sopó desde arriba.jpg"
+        }
+      ],
+      "destacar": [
+        "dos suizos"
+      ],
+      "fecha": "1945",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Sopó les recordó [[a Suiza]]",
+          "icono": "bombilla"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Empezaron con 500 botellas de leche y quesos que aquí casi nadie conocía.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "milk, bottle, milk-bottle, glass, glass-bottle #2740848"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "cheese, cheese-wheel, dairy, aged, ripening #2785"
+        }
+      ],
+      "destacar": [
+        "500 botellas"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "500",
+          "etiqueta": "botellas de leche para empezar",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2021 compró el 70 % de una lechera de California con más de 100 años.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Petaluma California aerial view.jpg"
+        }
+      ],
+      "destacar": [
+        "70 %",
+        "más de 100 años"
+      ],
+      "fecha": "2021",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "70 %",
+          "etiqueta": "de una lechera de California",
+          "progreso": 0.7
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy, unos 40 de cada 100 pesos que le entran vienen de afuera. Antes, 20.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cow, cattle, livestock, dairy-cow, holstein #234835"
+        }
+      ],
+      "destacar": [
+        "40 de cada 100"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "20 %",
+            "texto": "antes",
+            "icono": "edificio"
+          },
+          "despues": {
+            "valor": "40 %",
+            "texto": "hoy, de fuera de Colombia",
+            "icono": "edificio"
+          }
+        }
+      ],
+      "segun": "según Portafolio"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Clover Sonoma. El resto es de una familia de allá: los Benedetti.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Divco Clover Sonoma Milk Truck Sonoma 2026.jpg"
+        }
+      ],
+      "destacar": [
+        "Clover Sonoma"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Clover Sonoma]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "El plan de Alpina: que en 2027 sea suya al 100 %.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Ford Transit Clover Sonoma 2026.jpg"
+        }
+      ],
+      "destacar": [
+        "100 %"
+      ],
+      "fecha": "2027",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "100 %",
+          "etiqueta": "de Clover, el plan para 2027",
+          "progreso": 1
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Avena Alpina o Bon Yurt? Solo uno.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "La cabaña de Alpina.jpg",
+          "foco": "100% 40%"
+        }
+      ],
+      "destacar": [
+        "Avena Alpina",
+        "Bon Yurt"
+      ]
+    }
+  ],
+  "caption": "Alpina nació en 1945 en Sopó, donde dos suizos se instalaron porque el paisaje les recordaba a su país. Empezaron con 500 botellas de leche y con quesos madurados, poco conocidos en Colombia (Wikipedia; Portafolio).\n\nEn diciembre de 2021 compró el 70 % de Clover Sonoma, una lechera de Petaluma, California, con más de 100 años (Valora Analitik). El 30 % que falta es de la familia Benedetti: el plan de Alpina era comprarlo en diciembre de 2026 para tener el 100 % en 2027 (Portafolio, 20 jul. 2026).\n\nCon Estados Unidos y Ecuador, cerca del 40 % de los ingresos del grupo ya viene de fuera de Colombia; antes era el 20 %. Para 2026 esperaba ventas cercanas a $4 billones (Portafolio, 20 jul. 2026).\n\nFuentes: Portafolio (20 jul. 2026), Valora Analitik (dic. 2021), Wikipedia.",
+  "hashtags": [
+    "#Alpina",
+    "#Sopo",
+    "#Lacteos",
+    "#MarcasColombianas",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Alpina tiene el 70 % de Clover Sonoma y planea comprar en diciembre de 2026 el 30 % de la familia Benedetti, para tener el 100 % en 2027; ventas esperadas de unos $4 billones en 2026; cerca del 40 % de los ingresos viene de fuera de Colombia, contra 20 % antes; Clover tiene más de 100 años (20 jul. 2026)",
+      "url": "https://www.portafolio.co/negocios/grupo-alpina-va-por-el-control-total-de-clover-sonoma-para-seguir-conquistando-estados-unidos-498552"
+    },
+    {
+      "afirmacion": "Alpina adquiere el 70 % de Clover Sonoma (dic. 2021)",
+      "url": "https://www.valoraanalitik.com/?p=151614"
+    },
+    {
+      "afirmacion": "Fundadores suizos; Sopó en 1945 por su parecido con Suiza; 500 botellas de leche para empezar",
+      "url": "https://en.wikipedia.org/wiki/Alpina_Productos_Alimenticios"
+    },
+    {
+      "afirmacion": "Quesos madurados poco conocidos en Colombia",
+      "url": "https://www.portafolio.co/negocios/alpina-icono-de-gran-tradicion-511118"
+    }
+  ],
+  "copy": {
+    "gancho": "Alpina, la de Sopó, tiene un negocio grande en California 🥛",
+    "cuerpo": "Empezó con 500 botellas de leche. Hoy, unos 40 de cada 100 pesos que le entran vienen de fuera de Colombia.",
+    "busqueda": "¿Alpina es colombiana o suiza?",
+    "envio": "al que siempre para en la cabaña de Sopó",
+    "pregunta": "¿Avena Alpina o Bon Yurt? Solo uno."
+  },
+  "fijado": "Voto abierto: 1️⃣ Avena Alpina o 2️⃣ Bon Yurt. Escribe tu número 👇"
+}
