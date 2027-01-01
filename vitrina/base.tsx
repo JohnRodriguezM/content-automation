@@ -19,7 +19,7 @@ export type Foto = { w: number; h: number; modo: "objeto" | "espacio" | "foto"; 
 export type Marca = { nombre: string; acento: string; fondo: string; avatar: string; wa?: string; linea: string; usuario?: string };
 export type Piel = "motor" | "hogar" | "espacio";
 export type Escena = { t: string; ini: number; dur: number; foto?: number; voz?: [number, number] } & Record<string, any>;
-export type Props = { piel: Piel; semilla: number; marca: Marca; base: string; fotos: Foto[]; escenas: Escena[]; voz: string | null; musica: string; musicaDesde: number; muestra: boolean; laminas: any[]; camara?: Record<number, { n: number }> };
+export type Props = { piel: Piel; semilla: number; marca: Marca; base: string; fotos: Foto[]; escenas: Escena[]; voz: string | null; musica: string; musicaDesde: number; muestra: boolean; laminas: any[]; camara?: Record<number, { n: number }>; pulso?: number };
 
 export const ANTON = "Anton, sans-serif", INTER = "Inter, sans-serif", MONO = "'IBM Plex Mono', monospace", SERIF = "'Playfair Display', serif";
 export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;

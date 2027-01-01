@@ -14,22 +14,25 @@ import { openBrowser, renderMedia, renderStill, selectComposition } from "@remot
 
 const RAIZ = path.resolve(__dirname, "..");
 const DIR = path.resolve(process.argv[2]); const claves = process.argv.slice(3).length ? process.argv.slice(3) : readdirSync(DIR).filter((d) => existsSync(path.join(DIR, d, "spec.json")));
-const SOLO = process.env.SOLO ?? ""; const SIN_VOZ = process.env.SIN_VOZ === "1";
+const RAPIDO = 1.12; const SOLO = process.env.SOLO ?? ""; const SIN_VOZ = process.env.SIN_VOZ === "1";
 // Pulso de cada pista (segundos): cuánto dura el golpe, dónde cae el primero y desde cuál golpe conviene arrancar
 const PISTAS: Record<string, { per: number; fase: number; gancho: number }> = { energia: { per: 60 / 124, fase: 0.012, gancho: 2.431 }, juego: { per: 0.5, fase: 0.023, gancho: 2.523 }, lujo: { per: 60 / 140, fase: 0.4075, gancho: 4.264 } };
-const MIN: Record<string, number> = { gancho: 6, plano: 6, dato: 3, datoEspacio: 4, mirada: 3, cuenta: 3, precio: 5, mensaje: 5, cierre: 6 };
+const MIN: Record<string, number> = { gancho: 6, plano: 6, dato: 3, datoEspacio: 4, mirada: 3, cuenta: 3, precio: 5, mensaje: 5, cierre: 6 }; // en pulsos
 
 type Al = { characters: string[]; character_start_times_seconds: number[]; character_end_times_seconds: number[] };
 async function voz(dir: string, trozos: string[]): Promise<{ tramos: [number, number][]; mp3: string | null }> {
   const sep = " "; const texto = trozos.join(sep);
   if (SIN_VOZ) { let t = 0; return { mp3: null, tramos: trozos.map((x) => { const a = t; t += x.length / 15.5 + 0.15; return [a, t - 0.1]; }) }; }
-  const modelo = process.env.ELEVENLABS_MODEL || "eleven_v4"; const h = createHash("sha256").update(modelo + "|" + texto).digest("hex").slice(0, 16); const mp3 = path.join(dir, "voz", `${h}.mp3`), js = path.join(dir, "voz", `${h}.json`);
+  const modelo = process.env.ELEVENLABS_MODEL || "eleven_v4"; const h = createHash("sha256").update(modelo + "|" + RAPIDO + "|" + texto).digest("hex").slice(0, 16); const mp3 = path.join(dir, "voz", `${h}.mp3`), js = path.join(dir, "voz", `${h}.json`);
   if (!existsSync(js)) {
     const key = process.env.ELEVENLABS_API_KEY_JOHN!, id = process.env.ELEVENLABS_VOICE_ID_JOHN!; const liviano = /flash|turbo|multilingual/.test(modelo);
     const pedir = () => fetch(`https://api.elevenlabs.io/v1/text-to-speech/${id}/with-timestamps`, { method: "POST", headers: { "xi-api-key": key, "Content-Type": "application/json" }, body: JSON.stringify({ text: texto, model_id: modelo, ...(liviano ? { language_code: "es" } : {}), voice_settings: { stability: 0.5, similarity_boost: 0.9, use_speaker_boost: true } }) });
     let r = await pedir(); for (let k = 0; k < 4 && (r.status === 429 || r.status >= 500); k++) { await new Promise((z) => setTimeout(z, 4000 * (k + 1))); r = await pedir(); }
     if (!r.ok) throw new Error(`voz ${r.status}: ${(await r.text()).slice(0, 160)}`);
-    const d = (await r.json()) as { audio_base64: string; alignment: Al }; mkdirSync(path.dirname(mp3), { recursive: true }); writeFileSync(mp3, Buffer.from(d.audio_base64, "base64")); writeFileSync(js, JSON.stringify(d.alignment));
+    const d = (await r.json()) as { audio_base64: string; alignment: Al }; mkdirSync(path.dirname(mp3), { recursive: true }); writeFileSync(mp3 + ".o.mp3", Buffer.from(d.audio_base64, "base64"));
+    // Un poco más rápida, sin cambiar el tono, como en el canal
+    execFileSync("ffmpeg", ["-nostdin", "-v", "error", "-y", "-i", mp3 + ".o.mp3", "-filter:a", `atempo=${RAPIDO}`, "-b:a", "160k", mp3]); rmSync(mp3 + ".o.mp3"); const q = (x: number[]) => x.map((t) => t / RAPIDO);
+    writeFileSync(js, JSON.stringify({ ...d.alignment, character_start_times_seconds: q(d.alignment.character_start_times_seconds), character_end_times_seconds: q(d.alignment.character_end_times_seconds) }));
   }
   const a = JSON.parse(readFileSync(js, "utf8")) as Al; const plano = a.characters.join(""); const tramos: [number, number][] = []; let desde = 0;
   for (const x of trozos) { const k = plano.indexOf(x, desde); if (k < 0) throw new Error("la voz no cuadra con el texto"); const fin = k + x.length - 1; tramos.push([a.character_start_times_seconds[k], a.character_end_times_seconds[fin]]); desde = fin + 1; }
@@ -43,7 +46,7 @@ function armar(sp: any, tramos: [number, number][]) {
     const espera = (g.vozEn ?? 2) + 3; const tope = () => Math.round(B + (n + pul) * U) - ini; if (v) while (tope() < (v[1] - v[0]) * 30 + espera + (g.t === "cierre" ? 14 : 0)) pul++;
     n += pul; const { voz: _v, ...resto } = g; return { ...resto, ini, dur: Math.round(B + n * U) - ini, voz: v, golpe: j === 0 ? Math.round(B) : undefined, portada: j === 0 ? P0 : undefined };
   });
-  return { escenas: esc, musica: pista, musicaDesde: Math.max(0, P.gancho - B / 30) };
+  return { escenas: esc, pulso: U, musica: pista, musicaDesde: Math.max(0, P.gancho - B / 30) };
 }
 const TONOS = ["acento", "papel", "noche"], LADOS = ["izq", "der", "cen"];
 function completar(sp: any) { // lo que se repite igual en todos no hay que escribirlo

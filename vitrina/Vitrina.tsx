@@ -33,9 +33,13 @@ const Muestra: React.FC = () => {
 };
 const Dentro: React.FC = () => {
   const p = useP(); const f = useCurrentFrame(); const fin = p.escenas[p.escenas.length - 1]; const total = fin.ini + fin.dur; const g = p.escenas[0].golpe as number;
+  // Cada golpe de la música empuja un poquito la imagen: hasta los momentos quietos se sienten vivos
+  const U = p.pulso ?? 0; const q = U && f >= g ? (f - g) % (U * 2) : 99; const late = Math.exp(-q / 3.2);
   return (
     <AbsoluteFill style={{ background: "#000" }}>
+      <AbsoluteFill style={{ transform: `scale(${1 + 0.02 * late})` }}>
       {p.escenas.map((e, k) => { const C = TIPOS[e.t]; const cola = p.escenas[k + 1]?.t === "mirada" ? 10 : 0; return <Sequence key={k} from={e.ini} durationInFrames={e.dur + cola}><C e={e} /></Sequence>; })}
+      </AbsoluteFill>
       <Grano op={p.piel === "motor" ? 0.14 : 0.08} />
       {p.muestra && <Muestra />}
       <Audio src={s(`musica-${p.musica}`)} startFrom={Math.round(p.musicaDesde * 30)} volume={(x) => { const baja = p.escenas.some((e) => e.voz && x >= e.ini && x < e.ini + 2 + Math.ceil((e.voz[1] - e.voz[0]) * 30)) ? 0.3 : 0.52; return (x < g ? baja * 0.7 : baja) * interpolate(x, [total - 22, total], [1, 0], clamp); }} />
