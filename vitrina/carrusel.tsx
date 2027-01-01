@@ -1,0 +1,51 @@
+import React from "react";
+import { AbsoluteFill } from "remotion";
+import { ANTON, Avatar, EstudioHogar, EstudioMotor, FotoViva, Gigante, INTER, MONO, Producto, SERIF, WA, ajustar, alfa, luz, mezcla, sobre, useP } from "./base";
+
+/**
+ * Carrusel ficha, 6 láminas de 1080×1350 hechas como un solo panorama: el producto empieza en la portada y termina en la
+ * segunda, para que den ganas de deslizar. 1 portada · 2 tres datos · 3 ficha técnica · 4 de cerca · 5 precio · 6 cómo escribir
+ */
+const AN = 1080, AL = 1350;
+const Pie: React.FC<{ n: number; color: string }> = ({ n, color }) => { const p = useP(); return (
+  <div style={{ position: "absolute", left: 60, right: 60, bottom: 46, display: "flex", alignItems: "center", justifyContent: "space-between", fontFamily: MONO, fontWeight: 500, fontSize: 24, letterSpacing: "0.06em", color }}>
+    <span>{p.marca.nombre}</span><span style={{ display: "flex", gap: 9 }}>{[0, 1, 2, 3, 4, 5].map((k) => <span key={k} style={{ width: k === n ? 34 : 10, height: 10, borderRadius: 10, background: color, opacity: k === n ? 1 : 0.35 }} />)}</span></div>); };
+const Rot: React.FC<{ t: string; c: string; l: string; s?: number }> = ({ t, c, l, s = 30 }) => <div style={{ display: "flex", alignItems: "center", gap: 18 }}><div style={{ width: 58, height: 5, background: l }} /><div style={{ fontFamily: MONO, fontWeight: 500, fontSize: s, letterSpacing: "0.13em", textTransform: "uppercase", color: c }}>{t}</div></div>;
+const Marca: React.FC = () => <div style={{ position: "absolute", right: 50, top: 50, display: "flex", alignItems: "center", gap: 10, background: "rgba(10,10,12,.6)", borderRadius: 40, padding: "9px 18px 10px", fontFamily: MONO, fontSize: 20, letterSpacing: "0.08em", color: "#fff" }}>MUESTRA · VUUPY</div>;
+
+export const Lamina: React.FC<{ n: number }> = ({ n }) => {
+  const p = useP(); const M = p.marca, A = M.acento, hogar = p.piel === "hogar"; const L = p.laminas[n] ?? {}; const i = L.foto ?? 0; const ft = p.fotos[i], s = ft.sujeto; const fam = hogar ? SERIF : ANTON; const noche = mezcla(M.fondo, A, 0.1), papel = hogar ? mezcla("#F4EDE3", A, 0.05) : "#F2F0EB";
+  const tinH = luz(A) > 0.55 ? mezcla(A, "#4A3522", 0.72) : mezcla(A, "#3A2A1C", 0.25);
+  const piso = 1125; const pan = s ? (() => { const r = s.h / s.w; const w = Math.min(1240, 780 / r); return { w, x: 1080 - w * (r > 0.85 ? 0.2 : 0.24) }; })() : null; // el producto cruza de la 1 a la 2
+  let c: React.ReactNode = null, tin = "#fff";
+  if (n === 0 || n === 1) {
+    if (s && pan) {
+      tin = hogar ? tinH : "#fff";
+      c = (<>
+        <div style={{ position: "absolute", left: -n * AN, top: -360, width: AN * 2, height: 1920 }}><div style={{ position: "absolute", left: 0, top: 0, width: AN, height: 1920 }}>{hogar ? <EstudioHogar f={120} piso={piso + 360} /> : <EstudioMotor f={300} enciende={0} piso={piso + 360} variante={p.semilla} />}</div><div style={{ position: "absolute", left: AN, top: 0, width: AN, height: 1920, transform: "scaleX(-1)" }}>{hogar ? <EstudioHogar f={120} piso={piso + 360} ventana={false} /> : <EstudioMotor f={300} enciende={0} piso={piso + 360} variante={p.semilla} />}</div></div>
+        {n === 0 && <div style={{ position: "absolute", left: 60, top: 176 }}><Gigante lineas={L.grande} ancho={960} alto={Math.max(L.grande.length > 1 ? 330 : 210, Math.min(hogar ? 420 : 560, piso - (pan.w * s.h) / s.w * (L.grande.length > 1 ? 0.9 : 0.8) - 176))} color={tin} f={999} familia={fam} /></div>}
+        <Producto i={i} pos={{ x: pan.x - n * AN, base: piso, ancho: pan.w }} reflejo={hogar ? 0.1 : 0.26} filo={`linear-gradient(100deg, ${mezcla(A, "#fff".length === 4 ? "#ffffff" : "#ffffff", 0.5)}, rgba(255,255,255,.2) 45%, ${mezcla(A, "#ffffff", 0.35)})`} filoOp={hogar ? 0 : 0.4} />
+      </>);
+    } else c = <div style={{ position: "absolute", left: 0, top: 0, width: AN, height: AL }}><div style={{ position: "absolute", left: -n * AN, top: 0, width: AN * 2, height: AL }}><FotoViva i={i} ancho={AN * 2} alto={AL} quieta /></div><AbsoluteFill style={{ background: "linear-gradient(180deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.3) 52%,rgba(0,0,0,.62) 100%)" }} />{n === 0 && <div style={{ position: "absolute", left: 60, top: 190 }}><Gigante lineas={L.grande} ancho={960} alto={L.grande.length > 1 ? 440 : 300} color="#fff" f={999} familia={fam} /></div>}</div>;
+    const arr = n === 0 ? <><div style={{ position: "absolute", left: 60, top: 108 }}><Rot t={L.sobre} c={s && hogar ? tin : "#fff"} l={A} /></div><div style={{ position: "absolute", right: 60, bottom: 110, display: "flex", alignItems: "center", gap: 16, background: A, color: sobre(A), fontFamily: INTER, fontWeight: 900, fontSize: 34, padding: "16px 28px 17px" }}>Desliza →</div></>
+      : <div style={{ position: "absolute", right: 60, top: 150, width: 900, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 26 }}>{(L.datos as [string, string][]).map(([v, t], k) => <div key={k} style={{ textAlign: "right", color: s && hogar ? tin : "#fff" }}><div style={{ fontFamily: fam, fontSize: ajustar(v, 640, hogar ? 96 : 128, fam), lineHeight: 1.04 }}>{v}</div><div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 27, letterSpacing: "0.1em", textTransform: "uppercase", opacity: 0.85 }}>{t}</div></div>)}</div>;
+    c = <>{c}{arr}</>; tin = s && hogar ? tin : "#fff";
+  } else if (n === 2) {
+    tin = sobre(papel); const cel = L.celdas as [string, string][];
+    c = <AbsoluteFill style={{ background: papel }}><div style={{ position: "absolute", left: 60, top: 108 }}><Rot t={L.nombre ?? "Ficha técnica"} c={tin} l={A} /></div><div style={{ position: "absolute", left: 60, top: 176, right: 60 }}><div style={{ fontFamily: fam, fontSize: ajustar(L.titulo, 960, hogar ? 104 : 140, fam), lineHeight: 1.05, color: tin, whiteSpace: "nowrap" }}>{L.titulo}</div></div>
+      <div style={{ position: "absolute", left: 60, right: 60, top: 390, display: "grid", gridTemplateColumns: "1fr 1fr", borderTop: `3px solid ${alfa(tin, 0.9)}` }}>{cel.map(([t, v], k) => <div key={k} style={{ height: 252, padding: k % 2 ? "34px 0 0 36px" : "34px 20px 0 0", borderBottom: `2px solid ${alfa(tin, 0.2)}`, borderLeft: k % 2 ? `2px solid ${alfa(tin, 0.2)}` : undefined }}><div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 25, letterSpacing: "0.11em", textTransform: "uppercase", color: alfa(tin, 0.66) }}>{t}</div><div style={{ marginTop: 16, fontFamily: INTER, fontWeight: 900, fontSize: ajustar(v, 410, 62, INTER, 900), letterSpacing: "-0.02em", color: tin, whiteSpace: "nowrap" }}>{v}</div></div>)}</div></AbsoluteFill>;
+  } else if (n === 3) {
+    c = <><FotoViva i={i} ancho={AN} alto={AL} quieta foco={L.foco} /><AbsoluteFill style={{ background: "linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 26%,rgba(0,0,0,0) 48%,rgba(0,0,0,.88) 100%)" }} /><div style={{ position: "absolute", left: 60, bottom: 130, right: 60 }}><Rot t={L.nombre ?? "De cerca"} c="#fff" l={A} /><div style={{ marginTop: 20, fontFamily: fam, fontSize: Math.min(...(L.titulo as string).split("\n").map((t: string) => ajustar(t, 940, hogar ? 92 : 120, fam))), lineHeight: 1.1, color: "#fff", whiteSpace: "pre" }}>{L.titulo}</div></div></>;
+  } else if (n === 4) {
+    tin = sobre(A); const w = s ? Math.min(s.h / s.w > 1 ? 700 : 1120, 640 / (s.h / s.w)) : 0;
+    c = <AbsoluteFill style={{ background: A }}><AbsoluteFill style={{ background: "radial-gradient(900px 700px at 50% 900px, rgba(255,255,255,.28) 0%, rgba(255,255,255,0) 75%)" }} /><div style={{ position: "absolute", left: 60, top: 108 }}><Rot t={L.nombre ?? "Precio"} c={tin} l={tin} /></div><div style={{ position: "absolute", left: 60, top: 180, right: 60 }}><div style={{ fontFamily: fam, fontSize: ajustar(L.valor, 960, hogar ? 200 : 300, fam), lineHeight: 1.1, color: tin, whiteSpace: "nowrap" }}>{L.valor}</div>{L.extra && <div style={{ marginTop: 10, fontFamily: INTER, fontWeight: 700, fontSize: ajustar(L.extra, 940, 42, INTER, 700), color: tin, whiteSpace: "nowrap" }}>{L.extra}</div>}</div>
+      {s ? <Producto i={i} pos={{ x: 540, base: 1150, ancho: w }} reflejo={0} sombra={0.75} /> : <div style={{ position: "absolute", left: 60, right: 60, top: 560, height: 600, overflow: "hidden" }}><FotoViva i={i} ancho={960} alto={600} quieta foco={L.foco} /></div>}
+      {L.nota && <div style={{ position: "absolute", left: 60, right: 60, bottom: 104, fontFamily: INTER, fontWeight: 500, fontSize: 24, color: alfa(tin, 0.8) }}>{L.nota}</div>}</AbsoluteFill>;
+  } else {
+    const fondo = hogar ? mezcla("#F4EDE3", A, 0.06) : noche; tin = sobre(fondo);
+    c = <AbsoluteFill style={{ background: fondo }}><AbsoluteFill style={{ background: `radial-gradient(800px 800px at 50% 420px, ${alfa(A, hogar ? 0.2 : 0.4)} 0%, rgba(0,0,0,0) 72%)` }} /><div style={{ position: "absolute", left: 0, right: 0, top: 150, display: "flex", flexDirection: "column", alignItems: "center" }}><Avatar d={320} /><div style={{ marginTop: 40, fontFamily: fam, fontSize: ajustar(L.titulo, 920, hogar ? 104 : 132, fam), lineHeight: 1.1, color: tin, whiteSpace: "nowrap" }}>{L.titulo}</div><div style={{ marginTop: 14, fontFamily: INTER, fontWeight: 500, fontSize: ajustar(M.linea, 900, 36, INTER, 500), color: alfa(tin, 0.82), whiteSpace: "nowrap" }}>{M.linea}</div>
+      {M.wa ? <div style={{ marginTop: 56, display: "flex", alignItems: "center", gap: 20, background: "#25D366", color: "#062E16", borderRadius: 90, padding: "26px 50px 26px 38px", fontFamily: INTER, fontWeight: 900, fontSize: 60, letterSpacing: "-0.02em" }}><WA s={70} c="#062E16" />{M.wa}</div> : <div style={{ marginTop: 56, background: A, color: sobre(A), borderRadius: 90, padding: "26px 54px", fontFamily: INTER, fontWeight: 900, fontSize: 54 }}>@{M.usuario}</div>}
+      <div style={{ marginTop: 60, display: "flex", gap: 20 }}>{["Guarda la ficha", "Mándasela a alguien"].map((t) => <div key={t} style={{ border: `3px solid ${alfa(tin, 0.5)}`, borderRadius: 60, padding: "16px 30px", fontFamily: INTER, fontWeight: 700, fontSize: 32, color: tin }}>{t}</div>)}</div></div></AbsoluteFill>;
+  }
+  return <AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>{c}<Pie n={n} color={n === 2 || n === 4 || n === 5 ? tin : tin} />{p.muestra && <Marca />}</AbsoluteFill>;
+};
