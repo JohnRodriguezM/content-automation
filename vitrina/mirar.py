@@ -39,8 +39,21 @@ def medir(ruta):
     r["obj"] = round(limpio * tam * (1 - min(.9, .32 * len(r["corte"].replace("A", "")))) * (1 - min(.9, r["encima"] * 9)) * (.25 if r["caras"] else 1) * min(1, W / 1000), 3)
     r["esp"] = round((1 - min(.95, r["texto"] * 7)) * (.2 if r["caras"] else 1) * min(1, W / 1000) * min(1, r["nitidez"] / 250) * min(1.15, .75 + W / H * .35), 3)
     return r
+def colores(ruta):
+    """Los dos colores vivos que más pesan en el avatar, del más presente al menos"""
+    im = cv2.imread(ruta)
+    if im is None: return []
+    p = cv2.resize(im, (96, 96), interpolation=cv2.INTER_AREA); hsv = cv2.cvtColor(p, cv2.COLOR_BGR2HSV).reshape(-1, 3).astype(np.float32); bgr = p.reshape(-1, 3).astype(np.float32); v = (hsv[:, 1] > 85) & (hsv[:, 2] > 70)
+    if v.sum() < 90: return []
+    _, lab, cen = cv2.kmeans(bgr[v], min(4, int(v.sum() // 30)), None, (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 30, 1.0), 3, cv2.KMEANS_PP_CENTERS); n = np.bincount(lab.ravel(), minlength=len(cen)); out = []
+    for i in np.argsort(-n):
+        h = "#%02X%02X%02X" % tuple(int(x) for x in cen[i][::-1]); hh = cv2.cvtColor(np.uint8([[cen[i]]]), cv2.COLOR_BGR2HSV)[0, 0, 0]
+        if all(min(abs(int(hh) - o[1]), 180 - abs(int(hh) - o[1])) > 14 for o in out): out.append((h, int(hh)))
+    return [h for h, _ in out[:2]]
 def tira(c, fs, out, modo, n=10):
-    fs = sorted(fs, key=lambda f: -f[1][modo])[:n]; T = []
+    fs = sorted(fs, key=lambda f: -f[1][modo])[:n - 1]; av = f"{os.path.dirname(fs[0][2])}/perfil.jpg"; a = cv2.imread(av); col = colores(av); z = np.full((198, 134, 3), 255, np.uint8); z[:134] = cv2.resize(a, (134, 134)) if a is not None else 120
+    for j, h in enumerate(col): z[136 + j * 30:164 + j * 30, 2:132] = [int(h[q:q + 2], 16) for q in (5, 3, 1)]; cv2.putText(z, h, (22, 155 + j * 30), cv2.FONT_HERSHEY_SIMPLEX, .5, (255, 255, 255), 3, cv2.LINE_AA); cv2.putText(z, h, (22, 155 + j * 30), cv2.FONT_HERSHEY_SIMPLEX, .5, (0, 0, 0), 1, cv2.LINE_AA)
+    T = [z]
     for nom, r, ruta in sorted(fs, key=lambda f: f[0]):
         im = cv2.imread(ruta); k = 168 / im.shape[0]; im = cv2.resize(im, (max(60, min(230, int(im.shape[1] * k))), 168), interpolation=cv2.INTER_AREA); im = im[:, max(0, im.shape[1] // 2 - 67):][:, :134]; im = cv2.copyMakeBorder(im, 0, 0, 0, 134 - im.shape[1], cv2.BORDER_CONSTANT, value=(40, 40, 40)) if im.shape[1] < 134 else im
         pie = np.full((30, 134, 3), 255, np.uint8); a, b = nom.rsplit("-", 1); cv2.putText(pie, f"{a[-7:]}-{b}", (2, 12), cv2.FONT_HERSHEY_SIMPLEX, .38, (0, 0, 0), 1, cv2.LINE_AA)
