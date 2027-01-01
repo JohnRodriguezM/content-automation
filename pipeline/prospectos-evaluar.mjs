@@ -2,7 +2,7 @@
  * Consulta el Instagram público de candidatos a cliente (API oficial, business_discovery). Tres modos:
  *   buscar    cada línea trae varias formas posibles de la cuenta ("clave=forma1,forma2"); mira cuál existe (consulta mínima)
  *   perfil    por cuenta: bio, web, seguidores y los textos, fechas, likes y comentarios de las últimas 15 publicaciones (sin fotos)
- *   material  por cuenta escogida: textos y fotos de las últimas 18 publicaciones, bajadas a drive:clientes/_prospectos/fotos/<cuenta>/
+ *   material  por cuenta escogida ("cuenta:CODIGO,CODIGO"): las fotos de esas publicaciones y su avatar, en drive:clientes/_prospectos/fotos/<cuenta>/
  * Lee drive:clientes/_prospectos/<NOMBRE>.txt y escribe <NOMBRE>.<modo>.json al lado. El log solo lleva conteos: nada de cuentas.
  * La misma app publica el canal de John: se frena cuando el uso de la última hora llega a TOPE %.
  */
@@ -14,7 +14,7 @@ if (!NOMBRE || !TOKEN || !["buscar", "perfil", "material"].includes(MODO)) throw
 const CAMPOS = {
   buscar: "username,followers_count,media_count",
   perfil: "username,name,biography,website,followers_count,media_count,media.limit(15){caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count}",
-  material: "username,name,biography,website,followers_count,media_count,profile_picture_url,media.limit(18){caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count,children{media_type,media_url}}",
+  material: "username,name,biography,website,followers_count,media_count,profile_picture_url,media.limit(15){media_type,media_url,thumbnail_url,permalink,timestamp,children{media_type,media_url}}",
 };
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms)), G = "https://graph.facebook.com/v24.0", ID = "17841400545777008";
 const lineas = execFileSync("rclone", ["cat", `drive:clientes/_prospectos/${NOMBRE}.txt`], { encoding: "utf8" }).split("\n").map((l) => l.trim()).filter(Boolean);
@@ -29,22 +29,24 @@ async function descubrir(usuario) {
   return j.business_discovery;
 }
 const pub = (m) => ({ c: (m.permalink || "").split("/").filter(Boolean).pop(), f: (m.timestamp || "").slice(0, 10), t: m.media_product_type === "REELS" ? "REEL" : m.media_type, l: m.like_count ?? null, k: m.comments_count ?? null, x: m.caption || "" });
-async function bajarTodo(bd) {
+async function bajarTodo(bd, codigos) {
   const dir = `.fotos/${bd.username}`; mkdirSync(dir, { recursive: true }); const bajar = async (src, n) => { for (let k = 0; k < 2; k++) { try { const r = await fetch(src, { signal: AbortSignal.timeout(30000) }); if (r.ok) { writeFileSync(`${dir}/${n}`, Buffer.from(await r.arrayBuffer())); fotos++; return true; } } catch {} } return false; };
   if (bd.profile_picture_url) await bajar(bd.profile_picture_url, "perfil.jpg"); const pubs = [];
   for (const m of bd.media?.data || []) {
-    const p = pub(m); const src = m.media_type === "CAROUSEL_ALBUM" ? (m.children?.data || []).filter((c) => c.media_type !== "VIDEO").map((c) => c.media_url) : [m.media_type === "VIDEO" ? m.thumbnail_url : m.media_url];
-    const ok = await Promise.all(src.filter(Boolean).slice(0, 8).map((s, n) => bajar(s, `${p.c}-${n + 1}.jpg`).then((b) => (b ? n + 1 : 0)))); pubs.push({ ...p, n: ok.filter(Boolean) });
+    const c = (m.permalink || "").split("/").filter(Boolean).pop(); if (codigos.length && !codigos.includes(c)) continue;
+    const src = m.media_type === "CAROUSEL_ALBUM" ? (m.children?.data || []).filter((x) => x.media_type !== "VIDEO").map((x) => x.media_url) : [m.media_type === "VIDEO" ? m.thumbnail_url : m.media_url];
+    const ok = await Promise.all(src.filter(Boolean).slice(0, 10).map((s, n) => bajar(s, `${c}-${n + 1}.jpg`).then((b) => (b ? n + 1 : 0)))); pubs.push({ c, n: ok.filter(Boolean) });
   }
   execFileSync("rclone", ["copy", dir, `drive:clientes/_prospectos/fotos/${bd.username}`, "--transfers", "12"]); rmSync(dir, { recursive: true, force: true }); return pubs;
 }
-async function una(l) {
+async function una(linea) {
+  const [l, cods] = MODO === "material" && linea.includes(":") ? linea.split(":") : [linea, ""]; const codigos = cods.split(",").map((x) => x.trim()).filter(Boolean);
   const [clave, resto] = l.includes("=") ? [l.slice(0, l.indexOf("=")), l.slice(l.indexOf("=") + 1)] : ["", l]; const op = resto.split(",").map((x) => x.trim().replace(/^@/, "")).filter((x) => /^[A-Za-z0-9._]{2,30}$/.test(x)); const sirven = [];
   for (const u of op) {
     let bd = null; for (let k = 0; k < 4; k++) { try { bd = await descubrir(u); break; } catch { await dormir(15000 * (k + 1)); } }
     if (!bd) continue; if (MODO === "buscar") { if (bd.media_count >= 12 && bd.followers_count >= 120) sirven.push({ u: bd.username, s: bd.followers_count, p: bd.media_count }); if (sirven.length >= 2) break; continue; }
     hallados++; const base = { clave, u: bd.username, nombre: bd.name || "", bio: bd.biography || "", web: bd.website || "", seguidores: bd.followers_count, total: bd.media_count };
-    salida.push({ ...base, pubs: MODO === "material" ? await bajarTodo(bd) : (bd.media?.data || []).map(pub) }); return;
+    salida.push({ ...base, pubs: MODO === "material" ? await bajarTodo(bd, codigos) : (bd.media?.data || []).map(pub) }); return;
   }
   if (sirven.length) { hallados++; salida.push({ clave, sirven }); } else salida.push({ clave, u: op[0], error: 1 });
 }

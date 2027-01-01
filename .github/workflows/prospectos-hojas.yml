@@ -1,0 +1,43 @@
+name: Tiras de fotos de los candidatos
+
+# Mira las fotos bajadas de cada candidato (vitrina/mirar.py) y deja en drive:clientes/_prospectos/<nombre>-tiras.zip una tira por
+# cuenta para escoger. La lista está en drive:clientes/_prospectos/<nombre>.json ({"cuenta": "obj" | "esp"}). Nada de eso queda en el log.
+on:
+  workflow_dispatch:
+    inputs:
+      nombre:
+        description: "Nombre de la lista, sin .json"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  mirar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      NOMBRE: ${{ inputs.nombre }}
+      MODELOS: ${{ github.workspace }}/.modelos
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Programas y modelos
+        run: |
+          [[ "$NOMBRE" =~ ^[a-z0-9-]+$ ]] || { echo "nombre inválido"; exit 1; }
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null 2>&1; pip install -q opencv-python-headless onnxruntime numpy rapidocr-onnxruntime 2>&1 | tail -1
+          mkdir -p .modelos; curl -fsSL -o .modelos/isnet.onnx https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx
+          curl -fsSL -o .modelos/yunet.onnx https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx; ls -la .modelos | awk '{print $5}' | tail -2
+      - name: Traer fotos
+        run: |
+          mkdir -p .fotos; rclone copyto "drive:clientes/_prospectos/$NOMBRE.json" .fotos/modos.json
+          python3 -c "import json;print('\\n'.join(json.load(open('.fotos/modos.json'))))" | xargs -P 6 -I{} rclone copy "drive:clientes/_prospectos/fotos/{}" ".fotos/{}" --transfers 6 -q; echo "Cuentas: $(ls -d .fotos/*/ | wc -l)"
+      - name: Mirar
+        run: python3 vitrina/mirar.py .fotos .tiras 2>&1 | tail -3
+      - name: Entregar
+        run: cd .tiras && zip -q -r ../t.zip . && rclone copyto ../t.zip "drive:clientes/_prospectos/$NOMBRE-tiras.zip" && ls -la ../t.zip | awk '{print $5}'
