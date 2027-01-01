@@ -1,0 +1,235 @@
+{
+  "id": "2027-01-04-wom-perdio-su-nombre",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De quién es el nombre [[WOM]]?",
+    "dato": "Le quitaron el permiso",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "promesa": "Homecenter contra Easy",
+  "tema": "WOM Colombia (Partners Telecom Colombia, controlada por SUR Holdings) no era dueña de la marca WOM: la usaba con una licencia de WOM SpA (WOM Chile), que venció el 21 de julio de 2025. A finales de enero de 2026 la SIC (Auto 7289) le ordenó dejar de usar la marca, retirarla de tiendas, publicidad y web y destruir el material con el logo; la web pasó de wom.co a movilpt.co. La dueña de la marca, WOM Chile, es desde marzo de 2025 de un grupo de acreedores (Amundi, BlackRock, Man GLG y Moneda)",
+  "pregunta_principal": "¿Tú cambiarías de operador por el nombre?",
+  "respuesta": [
+    "WOM Chile"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] WOM perdió el permiso de usar su propio nombre en Colombia. ¿Sabes quién se lo quitó?",
+      "titulo": "Su nombre [[no era suyo]]",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Wom Cúcuta my 2021.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "sim card, card, telephone, technology, mobile #4475678",
+          "al": "nombre"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "smartphone, mobile-phone, screen, hand, touchscreen #2781417",
+          "al": "Colombia"
+        }
+      ],
+      "destacar": [
+        "WOM",
+        "su propio nombre"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "WOM Colombia no era dueña de su marca: la usaba con licencia.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "SIM card, SIM, micro-SIM, smart card, chip #4475646"
+        }
+      ],
+      "destacar": [
+        "no era dueña",
+        "licencia"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un nombre [[prestado]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] Esa licencia se venció el 21 de julio de 2025.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cell tower, telecommunications, antenna, cellular network, wireless communication #4908369"
+        }
+      ],
+      "destacar": [
+        "21 de julio"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "21 JUL",
+          "etiqueta": "se vence la licencia",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "JUL. 2025"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En enero de 2026, la SIC le ordenó sacarla de tiendas y publicidad.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "smartphone, radio-tower, antenna, robotic-arm, signal #2738407"
+        }
+      ],
+      "destacar": [
+        "SIC",
+        "tiendas"
+      ],
+      "motion": [
+        {
+          "tipo": "recorte",
+          "medio": "El Colombiano",
+          "fecha": "10 feb 2026",
+          "titular": "Disputa por el uso del nombre WOM pone en jaque al operador en Colombia: la SIC le ordena dejar de llamarse así",
+          "resaltar": "la SIC le ordena dejar de llamarse así"
+        }
+      ],
+      "fecha": "ENE. 2026"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hasta su página web tuvo que cambiar de dirección.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "fiber-optic, cable, connector, telecommunication, network #502895"
+        }
+      ],
+      "destacar": [
+        "página web"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "wom.co",
+            "texto": "antes",
+            "icono": "celular"
+          },
+          "despues": {
+            "valor": "movilpt.co",
+            "texto": "ahora",
+            "icono": "celular"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Se lo quitó WOM Chile, la dueña del nombre.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Casa Matriz Wom, Santiago 20220619.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Wom Mac Iver, Santiago 20230418.jpg"
+        }
+      ],
+      "destacar": [
+        "WOM Chile"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[WOM Chile]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y la de aquí es de otros dueños: SUR Holdings.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "sim, nano-sim, micro-sim, sim-card, smartphone #4475680"
+        }
+      ],
+      "destacar": [
+        "SUR Holdings"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Dos dueños, [[un nombre]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme, que ya viene Homecenter contra Easy.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Wom Cúcuta my 2021.jpg"
+        }
+      ],
+      "destacar": [
+        "Homecenter",
+        "Easy"
+      ]
+    }
+  ],
+  "caption": "La WOM que opera en Colombia (Partners Telecom Colombia, controlada por SUR Holdings) no era dueña de la marca: la usaba con una licencia de WOM SpA, de Chile, que venció el 21 de julio de 2025 (El Colombiano, 10 feb. 2026; DPL News, 10 feb. 2026).\n\nA finales de enero de 2026, la Superintendencia de Industria y Comercio, con el Auto 7289, le ordenó dejar de usar la marca, retirarla de tiendas, publicidad y canales digitales y destruir el material con el logo (El Tiempo, 10 feb. 2026; El Colombiano). Su web pasó de wom.co a movilpt.co, y la empresa dijo que seguiría prestando el servicio y que defendería sus derechos (DPL News; El Tiempo).\n\nLa dueña del nombre, WOM Chile, es desde marzo de 2025 de un grupo de acreedores: Amundi, BlackRock, Man GLG y Moneda (DPL News; Las2orillas, 15 feb. 2026).\n\nFuentes: El Tiempo (10 feb. 2026), El Colombiano (10 feb. 2026), DPL News (10 feb. 2026), Las2orillas (15 feb. 2026), Partners Telecom Colombia.",
+  "hashtags": [
+    "#WOM",
+    "#Telefonia",
+    "#DeQuienEs",
+    "#Operadores",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "WOM Chile dice que la licencia de Partners Telecom Colombia para usar la marca WOM venció el 21 de julio de 2025; a finales de enero de 2026 la SIC (Auto 7289) ordenó el cese del uso de la marca, retirar publicidad, tiendas, web y redes, destruir el material y dejar los dominios wom.co; la operación es de Sur Holdings",
+      "url": "https://www.eltiempo.com/economia/empresas/wom-puede-con-ese-nombre-funcionar-en-colombia-3531180"
+    },
+    {
+      "afirmacion": "La SIC, con el Auto 7289, ordenó a WOM Colombia dejar de usar el nombre y la marca en publicidad, imagen, canales digitales y tiendas; la licencia expiró el 21 de julio de 2025; WOM Colombia es Partners Telecom Colombia, controlada por Sur Holdings; ya cambió su web a movilpt.co; dijo que seguirá prestando servicios",
+      "url": "https://www.elcolombiano.com/negocios/empresas/wom-colombia-sic-prohibicion-uso-nombre-marca-wom-chile-EE33406525"
+    },
+    {
+      "afirmacion": "Partners Telecom empezó a desactivar la marca WOM tras la orden de la SIC; lanzó el sitio temporal movilPT.co; la marca WOM es de WOM Chile, que en marzo de 2025 adquirió un grupo de acreedores (Amundi, BlackRock, Man GLG y Moneda); Partners Telecom es de SUR Holdings",
+      "url": "https://dplnews.com/wom-colombia-comienza-a-desactivar-la-marca/"
+    },
+    {
+      "afirmacion": "La SIC falló a favor de los dueños chilenos de la marca; Auto 7289; licencia vencida el 21 de julio de 2025; los dueños de WOM Chile: Amundi, BlackRock, Man GLG y Moneda",
+      "url": "https://www.las2orillas.co/wom-colombia-quedo-en-el-limbo-por-un-pleito-con-los-chilenos-duenos-de-la-marca/"
+    },
+    {
+      "afirmacion": "Partners Telecom Colombia informa que la dirección de WOM Colombia cambió temporalmente de wom.co a movilPT.co; el servicio sigue igual",
+      "url": "https://movilpt.co/wom-colombia-cambio-dominio"
+    }
+  ],
+  "copy": {
+    "gancho": "WOM tiene tiendas en todo el país 📱 Pero el nombre que ves en la fachada no era suyo.",
+    "cuerpo": "Lo usaba con una licencia que se venció en 2025. Y en 2026 le ordenaron quitarlo de tiendas, publicidad y hasta de su página web.",
+    "busqueda": "¿Qué pasó con la marca WOM en Colombia?",
+    "pregunta": "¿Qué te importa más de tu operador: el precio, la señal o que te contesten rápido?",
+    "envio": "al que se pasó a WOM por el plan barato"
+  },
+  "fijado": "¿Tu operador es Claro, Movistar, Tigo o WOM? Di cuál y cuánto llevas con él 👇"
+}

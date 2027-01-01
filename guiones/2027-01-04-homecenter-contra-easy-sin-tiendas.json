@@ -1,0 +1,231 @@
+{
+  "id": "2027-01-04-homecenter-contra-easy-sin-tiendas",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Homecenter]] o [[Easy]]?",
+    "dato": "Una no sumó tiendas",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Homecenter contra Easy: Sodimac Colombia (Homecenter) abrió su tienda 42 en Cali en marzo de 2024 y cerró 2025 con las mismas 42; aun así vendió $6,94 billones en 2025, 16 % más. Easy (Cencosud, Chile, dueño también de Jumbo y Metro) abrió una tienda en Cali en el tercer trimestre de 2026 y sus ventas en Colombia subieron 5,6 % en moneda local en ese trimestre",
+  "pregunta_principal": "¿Tú compras en Homecenter o en Easy?",
+  "respuesta": [
+    "Es Homecenter"
+  ],
+  "youtube": {
+    "titulo": "Homecenter contra Easy en Colombia: una no sumó ni una tienda en 2025 y vendió 16 % más. ¿Cuál?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Una de estas no sumó ni una tienda en 2025. Y aun así vendió 16 % más. ¿Cuál?",
+      "titulo": "Cero tiendas, [[16 % más]]",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Home center colombia.JPG"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda cm may 2019 Bog.jpg",
+          "al": "tienda"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "cordless-drill, drill-driver, power-tool, tool, screwdriver #2239493",
+          "al": "vendió"
+        }
+      ],
+      "destacar": [
+        "ni una tienda",
+        "16 %"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Easy es de Cencosud, el grupo chileno de Jumbo y Metro.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "paint, paint-can, color, colorful, pigment #3129832"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "trend color, wooden plate, color, rolling, paint can #3998740"
+        }
+      ],
+      "destacar": [
+        "Cencosud",
+        "chileno"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Easy: [[Cencosud]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 2026 abrió una tienda nueva en Cali.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "paint, paintbrush, brush, paint-can, white #933395"
+        }
+      ],
+      "destacar": [
+        "Cali"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+1",
+          "etiqueta": "tienda Easy en Cali (2026)",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "2026"
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y en el tercer trimestre, sus ventas aquí subieron 5,6 %.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "electric drill, corded drill, power tool, handheld, tool #5025182"
+        }
+      ],
+      "destacar": [
+        "5,6 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+5,6 %",
+          "etiqueta": "ventas de Easy en Colombia (3T26)",
+          "progreso": 0.056
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] La otra abrió su tienda 42 en marzo de 2024. Y ahí se quedó.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Banco Falabella HC Envigado 1.jpg"
+        }
+      ],
+      "destacar": [
+        "42",
+        "2024"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "42",
+          "etiqueta": "tiendas desde marzo de 2024",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "MAR. 2024"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Homecenter: cerró 2025 con las mismas 42 tiendas.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Homecenter.jpg"
+        }
+      ],
+      "destacar": [
+        "Homecenter",
+        "mismas 42"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Homecenter]]",
+          "icono": "edificio"
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y vendió 6,94 billones de pesos.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "screw, wooden decking, fix, repair, box #4054720"
+        }
+      ],
+      "destacar": [
+        "6,94 billones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$6,94 B",
+          "etiqueta": "ventas de Homecenter en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú compras en Homecenter o en Easy?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Home center colombia.JPG"
+        }
+      ],
+      "destacar": [
+        "Homecenter",
+        "Easy"
+      ]
+    }
+  ],
+  "caption": "Homecenter (Sodimac Colombia) abrió su tienda número 42 en Cali, en el centro comercial Mallplaza, en marzo de 2024, con una inversión de $73.000 millones (Portafolio, 20 mar. 2024). Cerró 2025 con las mismas 42 tiendas y aun así vendió $6,94 billones, 16 % más que en 2024 (Sodimac, reporte anual 2025; Mall & Retail).\n\nEasy es de Cencosud, el grupo chileno dueño también de Jumbo y Metro en Colombia. En el tercer trimestre de 2026 abrió una tienda en Cali y sus ventas en Colombia subieron 5,6 % en moneda local frente al mismo trimestre de 2025 (Cencosud, reporte del 3T26).\n\nFuentes: Portafolio (20 mar. 2024), Sodimac (reporte anual 2025), Mall & Retail (2026), Cencosud (reporte 3T26, 5 nov. 2026), Wikipedia.",
+  "hashtags": [
+    "#Homecenter",
+    "#Easy",
+    "#MejoramientoDelHogar",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Homecenter inauguró su tienda 42 en Colombia, en Mallplaza Cali, con $73.000 millones; la compañía dice que tiene 42 tiendas en el país (20 de marzo de 2024)",
+      "url": "https://www.portafolio.co/negocios/empresas/homecenter-inaugura-su-tienda-42-en-colombia-donde-estara-ubicada-600966"
+    },
+    {
+      "afirmacion": "Sodimac Colombia: 42 tiendas al cierre de 2025; ventas 2025 de más de US$1.700 millones, 16 % más",
+      "url": "https://assets.falabella.com/v3/assets/blt6a203fe6c6a9b6dd/blt479ee90ccc5378d8/reporte-anual-sodimac-2025.pdf"
+    },
+    {
+      "afirmacion": "Sin expandir su red, Sodimac Homecenter Colombia vendió $6,94 billones en 2025, 16 % más, con 42 tiendas",
+      "url": "https://www.mallyretail.com/index.php?id=&id_news=3331"
+    },
+    {
+      "afirmacion": "Cencosud 3T26: Mejoramiento del Hogar (Easy) Colombia, ventas +5,6 % en moneda local; apertura de una tienda Easy en Cali (3.238 m²); Cencosud opera supermercados y Easy en Colombia",
+      "url": "https://www.cencosud.com/cencosud/site/docs/20261105/20261105170201/pressreleasecencosud3t26esp.pdf"
+    },
+    {
+      "afirmacion": "Easy es de Cencosud, conglomerado chileno",
+      "url": "https://en.wikipedia.org/wiki/Easy_(store)"
+    }
+  ],
+  "copy": {
+    "gancho": "Homecenter y Easy se pelean tu remodelación 🔨 Y una de las dos creció sin abrir ni una tienda.",
+    "cuerpo": "Una es del grupo chileno de Jumbo y Metro y acaba de abrir en Cali. La otra lleva casi dos años con las mismas tiendas.",
+    "busqueda": "¿Cuántas tiendas tiene Homecenter en Colombia?",
+    "envio": "al que cada puente festivo termina en Homecenter"
+  },
+  "fijado": "Voto abierto: 1️⃣ Homecenter o 2️⃣ Easy. Escribe tu número y te digo cómo va 👇"
+}

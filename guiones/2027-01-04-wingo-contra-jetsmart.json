@@ -1,0 +1,219 @@
+{
+  "id": "2027-01-04-wingo-contra-jetsmart",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Wingo]] o [[JetSmart]]?",
+    "dato": "Una creció más rápido",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Wingo contra JetSmart (Aerocivil, enero a noviembre de 2026, cifras provisionales): Colombia movió 30,8 millones de pasajeros nacionales (+3,4 %). JetSmart sumó 661.800 pasajeros nacionales más (+16,8 %) y movió 203.500 en rutas internacionales; Wingo sumó 430.100 (+19,8 %), el mayor crecimiento porcentual en nacionales. Avianca sumó 737.237 internacionales (+7,8 %)",
+  "pregunta_principal": "¿Tú vuelas en Wingo o en JetSmart?",
+  "respuesta": [
+    "fue Wingo"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] JetSmart sumó más pasajeros nuevos en Colombia en 2026. Pero no fue la que más creció. ¿Cuál sí?",
+      "titulo": "Más pasajeros [[no es crecer más]]",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Airbus A320, JetSmart.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Wingo Boeing 737-700 sitting at the gate at Cali Airport.jpg",
+          "al": "creció"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "airplane, aircraft, wing, airplane-wing, window #1868097",
+          "al": "Colombia"
+        }
+      ],
+      "destacar": [
+        "JetSmart",
+        "más creció"
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "De enero a noviembre volaron 30,8 millones de pasajeros nacionales.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Aeropuerto Internacional El Dorado 1.jpg"
+        }
+      ],
+      "destacar": [
+        "30,8 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "30,8 M",
+          "etiqueta": "pasajeros nacionales (ene-nov 2026)",
+          "icono": "documentos"
+        }
+      ],
+      "fecha": "2026"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Y el mercado completo creció apenas 3,4 %.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "airplane, aircraft, plane, wing, window #1670266"
+        }
+      ],
+      "destacar": [
+        "3,4 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+3,4 %",
+          "etiqueta": "todo el mercado nacional",
+          "progreso": 0.034
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] JetSmart sumó 661.800 pasajeros nacionales más: 16,8 %.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "JETSMART-CCDIIgig011024hbs 5716.jpg"
+        }
+      ],
+      "destacar": [
+        "661.800",
+        "16,8 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+16,8 %",
+          "etiqueta": "JetSmart, vuelos nacionales",
+          "progreso": 0.168
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Y en rutas internacionales ya movió 203.500.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "CC-AWR JetSMART Airbus A320neo in GIG.jpg"
+        }
+      ],
+      "destacar": [
+        "203.500"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "203.500",
+          "etiqueta": "pasajeros internacionales de JetSmart",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] La que más creció fue Wingo: 19,8 % más en vuelos nacionales.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Wingo HP-1524CMP, Jan 2017.jpg"
+        }
+      ],
+      "destacar": [
+        "Wingo",
+        "19,8 %"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "16,8 %",
+            "texto": "JetSmart",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "19,8 %",
+            "texto": "Wingo",
+            "icono": "grafica_baja"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y Avianca creció 7,8 % en vuelos internacionales.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "airplane, aircraft, aviation, window, airplane-window #6768714"
+        }
+      ],
+      "destacar": [
+        "Avianca",
+        "7,8 %"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+7,8 %",
+          "etiqueta": "Avianca, internacionales",
+          "progreso": 0.078
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú vuelas en Wingo o en JetSmart?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Airbus A320, JetSmart.jpg"
+        }
+      ],
+      "destacar": [
+        "Wingo",
+        "JetSmart"
+      ]
+    }
+  ],
+  "caption": "Entre enero y noviembre de 2026 volaron 30,8 millones de pasajeros en rutas nacionales en Colombia, 3,4 % más que un año antes, y 23,3 millones en internacionales (+4,2 %), según cifras provisionales de la Aerocivil (Portafolio, 29 dic. 2026; Aviación News, 29 dic. 2026).\n\nJetSmart fue la que más pasajeros nacionales sumó: 661.800 más (+16,8 %), y en rutas internacionales movió 203.500. Wingo sumó 430.100 (+19,8 %), el mayor crecimiento porcentual. En internacionales, Avianca sumó 737.237 pasajeros (+7,8 %) (Portafolio; Aviación News).\n\nFuentes: Portafolio (29 dic. 2026), Aviación News (29 dic. 2026), Aerocivil.",
+  "hashtags": [
+    "#Wingo",
+    "#JetSmart",
+    "#Aerolineas",
+    "#VuelosBaratos",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Aerocivil, ene-nov 2026: 54,1 millones de pasajeros; nacional 30,8 millones (+3,4 %), internacional 23,3 millones (+4,2 %); JetSMART +661.800 nacionales (+16,8 %) y 203.500 internacionales; Wingo +430.100 nacionales (+19,8 %); Avianca +737.237 internacionales (+7,8 %); Copa +16,6 %",
+      "url": "https://www.portafolio.co/economia/mas-de-54-millones-de-viajeros-volaron-en-colombia-durante-2026-asi-crecio-el-transporte-aereo-este-ano-509185"
+    },
+    {
+      "afirmacion": "Cifras provisionales de Aerocivil ene-nov 2026: nacional 30,8 millones (+3,4 %); JetSMART +661.800 (+16,8 %); Wingo +430.100 (+19,8 %); JetSMART Colombia 203.500 internacionales; Avianca +737.237 internacionales (+7,8 %)",
+      "url": "https://www.aviacionnews.com/2026/12/colombia-supero-los-54-millones-de-pasajeros-aereos-entre-enero-y-noviembre-de-2026/"
+    }
+  ],
+  "copy": {
+    "gancho": "JetSmart sumó más pasajeros que nadie en vuelos nacionales ✈️ Y aun así no fue la que más creció.",
+    "cuerpo": "El mercado completo apenas subió 3,4 %. Dos aerolíneas de bajo costo crecieron cerca de cinco veces más rápido.",
+    "busqueda": "¿Qué aerolínea creció más en Colombia en 2026?",
+    "envio": "al que siempre compra el vuelo más barato y paga la maleta aparte"
+  },
+  "fijado": "Voto abierto: 1️⃣ Wingo o 2️⃣ JetSmart. Escribe tu número y te digo cómo va 👇"
+}

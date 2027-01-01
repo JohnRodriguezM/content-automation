@@ -1,0 +1,270 @@
+{
+  "id": "2027-01-04-dia-20-jaime-rodriguez-celele",
+  "pilar": "biografias",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién cocina en el puesto [[31]] del mundo?",
+    "dato": "Puesto 31 del mundo",
+    "foto": "1.1",
+    "serie": "Día 20"
+  },
+  "dia": {
+    "n": 20,
+    "marca": "Jaime Rodríguez",
+    "tipo": "persona"
+  },
+  "tema": "Día 20 (persona) de la serie 'hasta que una marca colombiana me dé una entrevista': Jaime Rodríguez, chef nacido en Muzo, Boyacá, que aprendió con Jorge Rausch; con Proyecto Caribe Lab recorrió durante unos dos años el Caribe colombiano inventariando productos, recetas y técnicas; en 2018 abrió Celele en una casa azul de Getsemaní, Cartagena; fue sexto en Latin America's 50 Best (2024), ganó el Sustainable Restaurant Award 2025 y en noviembre de 2026 quedó en el puesto 31 de The World's 50 Best Restaurants, el colombiano mejor ubicado (El Chato, 46)",
+  "pregunta_principal": "¿Conoces a Jaime Rodríguez? Etiquétalo: quiero entrevistarlo.",
+  "respuesta": [
+    "Jaime Rodríguez"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El restaurante colombiano mejor puesto del mundo está en Cartagena. ¿Sabes quién lo cocina?",
+      "titulo": "Puesto [[31 del mundo]]",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Getsemaní (30677449).jpeg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "grilled-fish, fish, seafood, plate, parsley #4709068",
+          "al": "cocina"
+        }
+      ],
+      "destacar": [
+        "mejor puesto",
+        "Cartagena"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "31",
+          "etiqueta": "The World's 50 Best 2026",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Lo cocina un boyacense de Muzo que aprendió al lado de Jorge Rausch.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Panorámica de Muzo, Boyacá.JPG"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Esmeraldas de Muzo, Boyacá.JPG"
+        }
+      ],
+      "destacar": [
+        "Muzo",
+        "Jorge Rausch"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "De [[Muzo]] al Caribe",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "[pause] Después pasó dos años recorriendo el Caribe colombiano.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "fruit, market, produce, banana, plantain #8773085"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "coconut, halved-coconut, tropical, palm-leaf, bamboo-mat #1501334"
+        }
+      ],
+      "destacar": [
+        "dos años",
+        "Caribe"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2 años",
+          "etiqueta": "investigando el Caribe",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Anotaba productos, recetas y técnicas de la región.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "mango, fruit, market, food, produce #8283268"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "fish, grilled-fish, sea-bream, barbecue, grill #2366925"
+        }
+      ],
+      "destacar": [
+        "productos",
+        "recetas"
+      ],
+      "motion": [
+        {
+          "tipo": "iconos",
+          "items": [
+            {
+              "icono": "documentos",
+              "texto": "Productos"
+            },
+            {
+              "icono": "documentos",
+              "texto": "Recetas"
+            },
+            {
+              "icono": "bombilla",
+              "texto": "Técnicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "En 2018 abrió en Getsemaní, en una casa azul: Celele.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Calle del Guerrero, Getsemaní, Cartagena.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Callejón Angosto, Getsemaní, Cartagena.jpg"
+        }
+      ],
+      "destacar": [
+        "2018",
+        "Celele"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2018",
+          "etiqueta": "abre Celele",
+          "icono": "reloj"
+        }
+      ],
+      "fecha": "2018"
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Jaime Rodríguez. En 2025 ganó el premio de sostenibilidad de los 50 Best.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "chef, cook, plating, gourmet, fine-dining #2585791"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Plazuela del Pozo, Getsemaní, Cartagena 02.jpg"
+        }
+      ],
+      "destacar": [
+        "Jaime Rodríguez",
+        "2025"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "[[Jaime Rodríguez]]",
+          "icono": "bombilla"
+        }
+      ],
+      "fecha": "2025"
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y en noviembre de 2026 subió al puesto 31 del mundo.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "platting, fine dining, vegan, michelin star, smoking #4282019"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Calle de Carretero, Getsemaní, Cartagena.jpg"
+        }
+      ],
+      "destacar": [
+        "puesto 31"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "48",
+            "texto": "2025",
+            "icono": "grafica_baja"
+          },
+          "despues": {
+            "valor": "31",
+            "texto": "2026",
+            "icono": "grafica_baja"
+          }
+        }
+      ],
+      "fecha": "2026"
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a Jaime Rodríguez? Etiquétalo: quiero entrevistarlo.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Getsemaní (30677449).jpeg"
+        }
+      ],
+      "destacar": [
+        "Etiquétalo"
+      ]
+    }
+  ],
+  "caption": "Jaime Rodríguez nació en 1987 en Muzo, Boyacá, y tuvo como mentor a Jorge Rausch (Las2orillas, 4 dic. 2026; El Universal, 9 mar. 2026). Con Proyecto Caribe Lab recorrió durante unos dos años el Caribe colombiano e hizo un inventario de productos, recetas y técnicas de la región (Celele; Las2orillas).\n\nEn 2018 abrió Celele en una casa azul del barrio Getsemaní, en Cartagena (Celele; Las2orillas). Fue sexto en Latin America's 50 Best Restaurants en 2024, ganó el Sustainable Restaurant Award de 2025 y entró al puesto 48 de The World's 50 Best Restaurants (El Universal; Las2orillas). En noviembre de 2026 subió al puesto 31 del mundo, el restaurante colombiano mejor ubicado de la lista; El Chato quedó en el 46 (La República, 6 nov. 2026; Las2orillas).\n\nFuentes: La República (6 nov. 2026), Las2orillas (4 dic. 2026), El Universal (9 mar. 2026), Celele (web oficial).",
+  "hashtags": [
+    "#Celele",
+    "#JaimeRodriguez",
+    "#Cartagena",
+    "#HastaLaEntrevista",
+    "#CocinaColombiana"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Celele quedó en el puesto 31 de The World's 50 Best Restaurants (lista de 2026); El Chato, en el 46; Celele, en Getsemaní, creado por el chef Jaime Rodríguez a partir de la investigación del Caribe colombiano",
+      "url": "https://www.larepublica.co/ocio/los-restaurantes-celele-y-el-chato-lograron-un-lugar-entre-los-50-mejores-del-mundo-4518287"
+    },
+    {
+      "afirmacion": "Jaime Rodríguez nació en 1987 en Muzo, Boyacá; trabajó en Criterión y con Jorge Rausch; Proyecto Caribe Lab con Sebastián Pinzón (unos dos años de viajes e investigación); Celele abrió el 20 de diciembre de 2018 en Getsemaní; sexto en Latin America's 50 Best 2024; puesto 48 en The World's 50 Best y Sustainable Restaurant Award 2025; puesto 31 en noviembre de 2026",
+      "url": "https://www.las2orillas.co/el-chef-boyacense-que-puso-los-sabores-de-la-costa-caribe-entre-los-mejores-del-mundo-con-su-restaurante-celele/"
+    },
+    {
+      "afirmacion": "Jaime Rodríguez, de Muzo; mentores Luis Forero y Jorge Rausch; Caribe Lab recorrió las regiones del Caribe colombiano; Celele: 6.º en Latin America's 50 Best 2024, Sustainable Restaurant 2025, puesto 48 en The World's 50 Best",
+      "url": "https://www.eluniversal.com.co/cultural/2026/03/09/jaime-rodriguez-el-chef-que-honra-los-sabores-de-cartagena-y-del-caribe/"
+    },
+    {
+      "afirmacion": "Web oficial de Celele: el chef Jaime David Rodríguez Camacho desarrolló el restaurante tras Caribe Lab, proyecto de dos años que inventarió productos, recetas y técnicas del Caribe; abrió en 2018 en una casa azul de Getsemaní; enlaza Instagram @celele_restaurante y Facebook celelebyproyectocaribelab; teléfono +57 301 742 0389",
+      "url": "https://celelerestaurante.com/en/home/"
+    }
+  ],
+  "copy": {
+    "gancho": "El restaurante colombiano mejor puesto del mundo no está en Bogotá ni en Medellín 🍽️",
+    "cuerpo": "Lo cocina un boyacense que se fue dos años a recorrer el Caribe anotando productos y recetas, y después abrió en una casa azul de Cartagena.",
+    "busqueda": "¿Cuál es el mejor restaurante de Colombia según The World's 50 Best?"
+  },
+  "fijado": "¿Alguien conoce a Jaime Rodríguez? Etiquétenlo: quiero que él mismo cuente esta historia 👇"
+}
