@@ -1,0 +1,585 @@
+{
+  "id": "2027-01-02-chatgpt-se-queda-pensando",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "cine"
+  },
+  "portada": {
+    "texto": "¿Qué hace ChatGPT\ncuando [[piensa]]?",
+    "serie": "IA explicada"
+  },
+  "tema": "Qué hace ChatGPT cuando dice 'Pensando': los modelos de razonamiento escriben un borrador interno (tokens de razonamiento) que no se muestra; según OpenAI, de unos cientos a decenas de miles, y se cobran como respuesta en la API; desde diciembre de 2026, en ChatGPT de pago el razonamiento alto, la voz y las imágenes se descuentan de un límite compartido con Codex y el chat rápido (Instant) no; quejas en Reddit (un usuario de Plus: casi 4 minutos y aviso de límite, TheStreet 23-dic); pensar más no siempre es mejor: Anthropic (2025, TMLR) vio que Claude se distraía más con datos de relleno entre más razonaba (manzana y naranja)",
+  "pregunta_principal": "¿Tú lo dejas pensar?",
+  "respuesta": [
+    "tu límite"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Cuando ChatGPT se queda pensando, te está gastando algo. ¿Qué?",
+      "imagenes": [],
+      "destacar": [
+        "pensando",
+        "gastando"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "neuronal-dentro",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              },
+              {
+                "n": "cine-espacio",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "celular-chat",
+            "al": "gastando",
+            "desde": 0.3,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Ayúdame a cuadrar el mercado del mes"
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": 0.2
+              }
+            ]
+          },
+          {
+            "id": "red-dentro",
+            "al": "Qué",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ese pensando no es un adorno. En ese rato, el modelo escribe de verdad: un borrador para él solo.",
+      "imagenes": [],
+      "destacar": [
+        "adorno",
+        "borrador"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "ensamble-despierta",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-encendido",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "escribe",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "BORRADOR (NO LO VES)",
+              "lineas": [
+                "Mercado: 800 mil…",
+                "Faltan los servicios.",
+                "Pruebo otra vez…"
+              ],
+              "al": [
+                "escribe",
+                "borrador",
+                "solo"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@borrador"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Prueba, se corrige, vuelve a probar. Como las cuentas que uno hacía en la hoja de atrás del cuaderno.",
+      "imagenes": [],
+      "destacar": [
+        "corrige",
+        "cuaderno"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "zoom": 1.2,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "BORRADOR (NO LO VES)",
+              "lineas": [
+                "Mercado: 800 mil…",
+                "Faltan los servicios.",
+                "Mercado: 650 mil. Cuadra."
+              ],
+              "al": [
+                "Prueba",
+                "corrige",
+                "vuelve"
+              ],
+              "borra": {
+                "al": "corrige",
+                "n": [
+                  1
+                ],
+                "queda": true
+              }
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@corrige"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@probar"
+              }
+            ]
+          },
+          {
+            "id": "ensamble-manos",
+            "al": "Como",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.1
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Según OpenAI, puede ser de unos cientos a decenas de miles de pedacitos de palabra. Tú no lo lees completo: te llega la respuesta.",
+      "imagenes": [],
+      "destacar": [
+        "decenas de miles",
+        "respuesta"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "neuronal-aprende",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.28,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "celular-chat",
+            "al": "Tú",
+            "desde": 0.3,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Ayúdame a cuadrar el mercado del mes",
+              "respuesta": "Te alcanza si lo bajas a 650 mil.",
+              "responde": "llega"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.7,
+                "en": "@llega"
+              }
+            ]
+          }
+        ],
+        "dato": {
+          "valor": "Hasta decenas de miles",
+          "etiqueta": "pedacitos de palabra en el borrador",
+          "al": "cientos",
+          "hasta": "Tú"
+        },
+        "fuente": "OpenAI, guía de modelos de razonamiento"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero ese borrador se cobra.",
+      "imagenes": [],
+      "destacar": [
+        "cobra"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monedas-caen-2",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@cobra+0.1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "A las empresas, OpenAI se lo cobra como respuesta. Y si pagas ChatGPT, desde diciembre, pensar a fondo se descuenta de tu límite.",
+      "imagenes": [],
+      "destacar": [
+        "empresas",
+        "tu límite"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monedas-caen-2",
+            "desde": 1.5,
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.2,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "muro-azul",
+            "al": "pagas",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "SE DESCUENTA DEL LÍMITE",
+              "lineas": [
+                "Pensar a fondo: SÍ",
+                "Voz e imágenes: SÍ",
+                "Respuesta rápida: NO"
+              ],
+              "al": [
+                "pagas",
+                "pensar",
+                "límite"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@pensar"
+              },
+              {
+                "n": "impacto",
+                "v": 0.45,
+                "en": "@límite+0.35"
+              }
+            ]
+          }
+        ],
+        "fuente": "OpenAI, según TheStreet y Notebookcheck"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Por eso en Reddit se quejaban: casi cuatro minutos pensando… y al final, el aviso de límite.",
+      "imagenes": [],
+      "destacar": [
+        "cuatro minutos",
+        "aviso"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "telefono",
+            "desde": 0.6,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Revisa mi hoja de cálculo",
+              "respuesta": "Alcanzaste tu límite de uso.",
+              "responde": "aviso"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.7,
+                "en": "@aviso"
+              }
+            ]
+          },
+          {
+            "id": "telefono",
+            "al": "aviso",
+            "zoom": 1.25,
+            "foco": [
+              0.45,
+              0.8
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@límite+0.2"
+              }
+            ]
+          }
+        ],
+        "fuente": "TheStreet, 23 de diciembre; chat ilustrativo"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "¿Y pensar más siempre sale mejor? No. Investigadores de Anthropic lo probaron con una pregunta de niño:",
+      "imagenes": [],
+      "destacar": [
+        "mejor",
+        "niño"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "robot-retrato",
+            "desde": 0.9,
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.2
+              }
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "No",
+            "zoom": 1.35,
+            "foco": [
+              0.5,
+              0.1
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Anthropic y otros, 2025"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Tienes una manzana y una naranja, ¿cuántas frutas tienes? Con distracciones alrededor, entre más pensaba Claude, más se enredaba.",
+      "imagenes": [],
+      "destacar": [
+        "cuántas frutas",
+        "enredaba"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "LA PREGUNTA",
+              "lineas": [
+                "Tienes una manzana",
+                "y una naranja.",
+                "¿Cuántas frutas tienes?"
+              ],
+              "al": [
+                "manzana",
+                "naranja",
+                "cuántas"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@manzana"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@naranja"
+              },
+              {
+                "n": "ping",
+                "v": 0.5,
+                "en": "@cuántas"
+              }
+            ]
+          },
+          {
+            "id": "retrato-duda",
+            "al": "pensaba",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.4,
+                "en": 0.1
+              },
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.9
+              }
+            ]
+          }
+        ],
+        "fuente": "«Inverse Scaling in Test-Time Compute», 2025"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú lo dejas pensar?",
+      "imagenes": [],
+      "destacar": [
+        "pensar"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 1.2,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Cuántas frutas son?",
+              "respuesta": "Déjame pensarlo un momento…",
+              "responde": "dejas"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@dejas"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    }
+  ],
+  "caption": "¿Qué hace ChatGPT cuando dice «Pensando»? Los modelos que razonan escriben primero un borrador interno: prueban, se corrigen y vuelven a probar antes de darte la respuesta. Según la documentación de OpenAI, ese borrador puede ir de unos cientos a decenas de miles de tokens (pedacitos de palabra), no se muestra completo y, a los que usan la API, se les cobra como si fuera respuesta.\n\nEn ChatGPT de pago (Plus, Pro y Business), desde diciembre el razonamiento alto, la voz y la generación de imágenes se descuentan de un límite compartido con Codex, con topes cada cinco horas y cada semana; los chats de texto con el modelo rápido (Instant) no cuentan. Hubo quejas en Reddit desde el 21 de diciembre: un usuario de Plus contó que una petición se demoró casi cuatro minutos y terminó en el aviso de límite (son relatos sueltos, no un conteo). OpenAI ha reiniciado los límites varias veces desde Navidad.\n\n¿Pensar más siempre ayuda? No siempre. En un estudio de 2025 con autores de Anthropic, publicado en TMLR, darles más tiempo de razonamiento a los modelos empeoró algunas tareas: con preguntas sencillas rodeadas de datos que distraen (como «tienes una manzana y una naranja, ¿cuántas frutas tienes?»), los modelos Claude se distraían más entre más razonaban; los de OpenAI resistían las distracciones pero fallaban de otras formas. En muchas otras tareas, pensar más sí mejora la respuesta.\n\nLas imágenes son una recreación en 3D. Los chats y el borrador que se ven son ejemplos ilustrativos.\n\nFuentes: OpenAI, guía «Reasoning models» (documentación de la API); TheStreet, «ChatGPT faces backlash over a change to its $20 subscription» (23 dic. 2026); Notebookcheck (29 dic. 2026); Gema y otros, «Inverse Scaling in Test-Time Compute» (arXiv 2507.14417, TMLR 2025); VentureBeat (22 jul. 2025).",
+  "hashtags": [
+    "#ChatGPT",
+    "#InteligenciaArtificial",
+    "#IA",
+    "#OpenAI",
+    "#Tecnologia"
+  ],
+  "youtube": {
+    "titulo": "¿Qué hace ChatGPT cuando se queda pensando? Lo que te gasta sin que lo veas"
+  },
+  "copy": {
+    "gancho": "Cuando ChatGPT se queda pensando, te está gastando algo.",
+    "cuerpo": "En ese rato escribe un borrador que tú no lees completo, y ese borrador se cobra. Y pensar más no siempre sale mejor: con una pregunta de niño, entre más pensaba, más se enredaba.",
+    "envio": "a quien siempre pone el modo que piensa",
+    "pregunta": "¿Tú lo dejas pensar?",
+    "busqueda": "¿Qué hace ChatGPT cuando dice pensando?"
+  },
+  "fijado": "¿Tú usas el modo que piensa o el rápido? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "OpenAI",
+      "titulo": "Reasoning models (guía de la API)",
+      "fecha": "2026-12-30",
+      "url": "https://developers.openai.com/api/docs/guides/reasoning",
+      "afirmacion": "Los modelos de razonamiento usan tokens de razonamiento internos antes de responder; no son visibles en la API, ocupan contexto, se cobran como tokens de salida y pueden ser de unos cientos a decenas de miles"
+    },
+    {
+      "medio": "TheStreet",
+      "titulo": "ChatGPT faces backlash over a change to its $20 subscription",
+      "fecha": "2026-12-23",
+      "url": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription",
+      "afirmacion": "Desde diciembre ChatGPT y Codex comparten límites; razonamiento avanzado, imágenes y voz cuentan; Instant no; quejas en Reddit el 21-dic; un usuario de Plus: casi cuatro minutos y aviso de límite; relatos sueltos"
+    },
+    {
+      "medio": "Notebookcheck",
+      "titulo": "ChatGPT limits reset again: OpenAI calls it the last for now",
+      "fecha": "2026-12-29",
+      "url": "https://notebookcheck.net/ChatGPT-limits-reset-again-OpenAI-calls-it-the-last-for-now.1490896.0.html",
+      "afirmacion": "En Plus, Pro y Business el razonamiento alto, la voz y las imágenes cuentan para el límite compartido; los chats de texto en Instant no; varios reinicios desde Navidad"
+    },
+    {
+      "medio": "arXiv / TMLR",
+      "titulo": "Inverse Scaling in Test-Time Compute",
+      "fecha": "2025-12-15",
+      "url": "https://arxiv.org/abs/2507.14417v2",
+      "afirmacion": "Alargar el razonamiento empeora el desempeño en algunas tareas; los modelos Claude se distraen más con información irrelevante; los de OpenAI resisten distractores pero se sobreajustan al planteamiento"
+    },
+    {
+      "medio": "VentureBeat",
+      "titulo": "Anthropic researchers discover the weird AI problem: Why thinking longer makes models dumber",
+      "fecha": "2025-07-22",
+      "url": "https://venturebeat.com/ai/anthropic-researchers-discover-the-weird-ai-problem-why-thinking-longer-makes-models-dumber",
+      "afirmacion": "Ejemplo: «tienes una manzana y una naranja… ¿cuántas frutas tienes?» con distractores; los Claude se distraían más entre más razonaban"
+    }
+  ]
+}

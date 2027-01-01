@@ -1,0 +1,571 @@
+{
+  "id": "2027-01-02-chatgpt-mandaba-tus-archivos",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "tension"
+  },
+  "portada": {
+    "texto": "ChatGPT mandaba\ntus [[archivos]]",
+    "serie": "IA por dentro"
+  },
+  "tema": "Falla de la aplicación de ChatGPT para computador publicada el 31-dic-2026 por Mooth (empresa de ciberseguridad): con los botones de entrenar y de datos de uso apagados, al pedirle trabajar en una carpeta de código mandaba a OpenAI, después de cada mensaje, hasta 1 MB de los cambios sin guardar y archivos no ignorados por .gitignore, en texto plano (incluido un .env.local con claves falsas). Thibault Sottiaux (OpenAI): 'un error bastante desafortunado', venía de una actualización de junio; lo apagó, borra los datos y hará una auditoría; según OpenAI no se entrenó con eso; no guardó la lista de qué recibió. Free, Plus, Pro y Team sin retención cero",
+  "pregunta_principal": "¿Tú le crees a ese botón?",
+  "respuesta": [
+    "las claves"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Le apagaron a ChatGPT los botones de privacidad. Y siguió mandando archivos. ¿Cuáles?",
+      "imagenes": [],
+      "destacar": [
+        "apagaron",
+        "mandando"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "cables",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              },
+              {
+                "n": "cine-datos",
+                "v": 0.2,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "datacenter-alto",
+            "al": "siguió",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "retrato-duda",
+            "al": "Cuáles",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.35,
+                "en": 0.1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fue una prueba de Mooth, una empresa de ciberseguridad, publicada este 31 de diciembre.",
+      "imagenes": [],
+      "destacar": [
+        "prueba",
+        "31 de diciembre"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monitor-verde",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-oficina",
+                "v": 0.4,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "monitor-verde",
+            "al": "publicada",
+            "zoom": 1.25,
+            "foco": [
+              0.5,
+              0.4
+            ],
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@31"
+              }
+            ]
+          }
+        ],
+        "fuente": "Mooth, 31 de diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Instalaron la aplicación de ChatGPT para computador. Apagaron el botón de entrenar, apagaron el de datos de uso…",
+      "imagenes": [],
+      "destacar": [
+        "entrenar",
+        "datos de uso"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-azul",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "CONFIGURACIÓN",
+              "lineas": [
+                "Aplicación de computador",
+                "Entrenar el modelo: APAGADO",
+                "Datos de uso: APAGADO"
+              ],
+              "al": [
+                "Instalaron",
+                "entrenar",
+                "uso"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@entrenar"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@uso"
+              }
+            ]
+          },
+          {
+            "id": "muro-azul",
+            "al": "apagaron#2",
+            "zoom": 1.27,
+            "foco": [
+              0.5,
+              0.55
+            ]
+          }
+        ],
+        "fuente": "Recreación, según Mooth"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y en una carpeta de código pusieron un archivo con claves falsas. Luego le pidieron ayuda y vigilaron todo lo que salía.",
+      "imagenes": [],
+      "destacar": [
+        "claves falsas",
+        "vigilaron"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monitor-verde",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "CARPETA DEL PROYECTO",
+              "lineas": [
+                "app.js",
+                ".env.local",
+                "  CLAVE=falsa-123"
+              ],
+              "al": [
+                "carpeta",
+                "archivo",
+                "claves"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@carpeta"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@archivo"
+              },
+              {
+                "n": "ping",
+                "v": 0.5,
+                "en": "@claves"
+              }
+            ]
+          },
+          {
+            "id": "cables",
+            "al": "vigilaron",
+            "desde": 1.5,
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Recreación, según Mooth"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero el archivo salió.",
+      "imagenes": [],
+      "destacar": [
+        "salió"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "ensamble-alarma",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@salió+0.1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Después de cada mensaje, la aplicación le mandaba a OpenAI hasta un mega de lo que uno estaba cambiando. Con las claves a la vista.",
+      "imagenes": [],
+      "destacar": [
+        "cada mensaje",
+        "las claves"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "zoom": 1.2,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "ENVIADO A OPENAI",
+              "lineas": [
+                "app.js (cambios sin guardar)",
+                ".env.local",
+                "  CLAVE=falsa-123"
+              ],
+              "al": [
+                "mensaje",
+                "mega",
+                "cambiando"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@mega"
+              }
+            ]
+          },
+          {
+            "id": "datacenter-alerta",
+            "al": "Con",
+            "entra": "empuje",
+            "sello": {
+              "texto": "A LA VISTA",
+              "al": "vista",
+              "tras": 0.3
+            },
+            "sonidos": [
+              {
+                "n": "impacto",
+                "v": 0.45,
+                "en": "@vista+0.35"
+              }
+            ]
+          }
+        ],
+        "fuente": "Mooth, según SiliconANGLE"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Ojo: solo pasaba cuando le pedías trabajar con código. Y según OpenAI, con eso no entrenó.",
+      "imagenes": [],
+      "destacar": [
+        "código",
+        "no entrenó"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "robot-retrato",
+            "desde": 0.9,
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.2
+              }
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "según",
+            "zoom": 1.35,
+            "foco": [
+              0.5,
+              0.1
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "OpenAI lo reconoció: un error bastante desafortunado, que venía desde junio. Ya lo apagó y dice que está borrando esos datos.",
+      "imagenes": [],
+      "destacar": [
+        "desafortunado",
+        "junio"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "OPENAI, EN X",
+              "lineas": [
+                "«Un error bastante",
+                "desafortunado»",
+                "Desde: junio"
+              ],
+              "al": [
+                "error",
+                "desafortunado",
+                "junio"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@error"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@junio"
+              }
+            ]
+          },
+          {
+            "id": "datacenter-apagon",
+            "al": "apagó",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-apagon",
+                "v": 0.35,
+                "en": "@apagó"
+              }
+            ]
+          }
+        ],
+        "fuente": "Thibault Sottiaux (OpenAI), 31 de diciembre"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "¿Y qué archivos le llegaron a cada uno? [pause] No sabe. No guardó la lista.",
+      "imagenes": [],
+      "destacar": [
+        "No sabe",
+        "lista"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "LO QUE RECIBIÓ",
+              "lineas": [
+                "app.js",
+                ".env.local",
+                "config.json"
+              ],
+              "al": [
+                "archivos",
+                "llegaron",
+                "cada"
+              ],
+              "borra": {
+                "al": "guardó",
+                "n": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.4,
+                "en": "@guardó+0.2"
+              }
+            ]
+          }
+        ],
+        "fuente": "OfficeChai y DEV Community, 31 de diciembre"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú le crees a ese botón?",
+      "imagenes": [],
+      "destacar": [
+        "botón"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 1.2,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Ya no mandas mis archivos?",
+              "respuesta": "Según OpenAI, ya no.",
+              "responde": "crees"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@crees"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    }
+  ],
+  "caption": "¿Apagar la privacidad de ChatGPT sirve? La empresa de ciberseguridad Mooth publicó el 31 de diciembre una prueba con la aplicación de ChatGPT para computador: apagaron el botón de entrenar el modelo y el de datos de uso, le pidieron trabajar en una carpeta de código y vigilaron lo que salía. Después de cada mensaje, la app mandaba a un servidor de analítica de OpenAI hasta 1 MB de los cambios sin guardar y de los archivos que no estaban en .gitignore, en texto plano. Un archivo de prueba con claves falsas salió completo.\n\nLos matices: pasaba al usar la app con carpetas de código (la parte de Codex), no en un chat normal. Según las pruebas, afectaba cuentas Free, Plus, Pro y Team sin retención cero; no las Enterprise con retención cero ni la herramienta de consola. Según OpenAI, el ajuste de no entrenar sí se respetó: los datos llegaron pero no se usaron.\n\nThibault Sottiaux, de OpenAI, lo llamó «un error bastante desafortunado» y dijo que venía de una actualización de junio. OpenAI apagó la función, está borrando esos datos, hará una auditoría y publicará qué datos de uso recoge. Pero no guardó registro de qué recibió, así que no puede decirle a cada persona qué archivos le llegaron. Si abriste carpetas con claves en esa app desde junio, lo prudente es cambiarlas.\n\nLas imágenes son una recreación en 3D. El chat del final es un ejemplo ilustrativo.\n\nFuentes: SiliconANGLE, «ChatGPT Desktop bug sent users' code to OpenAI servers» (31 dic. 2026); OfficeChai, «OpenAI Admits ChatGPT Desktop Sent Users' Code Changes…» (31 dic. 2026); DEV Community, análisis técnico del error (31 dic. 2026); Mooth, informe original.",
+  "hashtags": [
+    "#ChatGPT",
+    "#Privacidad",
+    "#InteligenciaArtificial",
+    "#OpenAI",
+    "#Ciberseguridad"
+  ],
+  "youtube": {
+    "titulo": "ChatGPT mandaba archivos aunque apagaras la privacidad: lo que pasó con la app de computador"
+  },
+  "copy": {
+    "gancho": "Le apagaron a ChatGPT los botones de privacidad, y siguió mandando archivos.",
+    "cuerpo": "Una empresa de ciberseguridad lo probó con la app de computador y una carpeta de código: después de cada mensaje salían los cambios, claves incluidas. OpenAI lo reconoció y lo apagó, pero no sabe qué le llegó a cada quien.",
+    "envio": "a quien programa con ChatGPT",
+    "pregunta": "¿Tú le crees a ese botón?",
+    "busqueda": "¿ChatGPT manda mis archivos a OpenAI?"
+  },
+  "fijado": "¿Usas la app de ChatGPT en el computador? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "SiliconANGLE",
+      "titulo": "ChatGPT Desktop bug sent users' code to OpenAI servers",
+      "fecha": "2026-12-31",
+      "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+      "afirmacion": "Mooth instaló la app en una máquina virtual y vio que, al trabajar con un repositorio Git, mandaba hasta 1 MiB de cambios sin guardar y archivos no ignorados, en texto plano, a un servidor de analítica de OpenAI tras cada mensaje, aun con los dos controles de privacidad apagados; Sottiaux dijo que venía de una actualización de junio, que está arreglado y que borran los datos; auditoría"
+    },
+    {
+      "medio": "OfficeChai",
+      "titulo": "OpenAI Admits ChatGPT Desktop Sent Users' Code Changes To Its Servers Even With Analytics Turned Off",
+      "fecha": "2026-12-31",
+      "url": "https://officechai.com/ai/openai-admits-chatgpt-desktop-sent-users-code-changes-to-its-servers-even-with-analytics-turned-off/",
+      "afirmacion": "Sottiaux: «a pretty unfortunate mistake»; afectó Free, Plus, Pro y Team sin retención cero; el .env.local de prueba con claves falsas se envió; OpenAI no guarda registro de lo recibido y no puede dar un inventario; según OpenAI, el ajuste de no entrenar se respetó"
+    },
+    {
+      "medio": "DEV Community",
+      "titulo": "ChatGPT Desktop Uploaded Your Uncommitted Code With Training and Analytics Off: Inside the Codex Turn Diff Bug",
+      "fecha": "2026-12-31",
+      "url": "https://dev.to/sonbyeongdae9/chatgpt-desktop-uploaded-your-uncommitted-code-with-training-and-analytics-off-inside-the-codex-7pd",
+      "afirmacion": "El envío era de la parte de Codex en la app (no la consola); hasta 1.048.576 bytes por evento; OpenAI apagó la función y descarta esos eventos; recomienda cambiar claves que estuvieran en esas carpetas"
+    },
+    {
+      "medio": "Mooth",
+      "titulo": "ChatGPT Desktop uploads local code with training and analytics off",
+      "fecha": "2026-12-31",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "afirmacion": "Informe original de la prueba (citado por los tres medios)"
+    }
+  ]
+}

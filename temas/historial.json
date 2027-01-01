@@ -8076,5 +8076,37 @@
     "cierre": "envio",
     "tipo": "parte2",
     "parte_de": "2026-12-31-d1-premium-contra-ara-parte-3"
+  },
+  {
+    "id": "2027-01-02-chatgpt-mandaba-tus-archivos",
+    "tema": "Falla de la aplicación de ChatGPT para computador publicada el 31-dic-2026 por Mooth (empresa de ciberseguridad): con los botones de entrenar y de datos de uso apagados, al pedirle trabajar en una carpeta de código mandaba a OpenAI, después de cada mensaje, hasta 1 MB de los cambios sin guardar y archivos no ignorados por .gitignore, en texto plano (incluido un .env.local con claves falsas). Thibault Sottiaux (OpenAI): 'un error bastante desafortunado', venía de una actualización de junio; lo apagó, borra los datos y hará una auditoría; según OpenAI no se entrenó con eso; no guardó la lista de qué recibió. Free, Plus, Pro y Team sin retención cero",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "ChatGPT",
+      "OpenAI",
+      "Mooth"
+    ],
+    "categoria": "ia",
+    "franja": "16:30",
+    "cierre": "pregunta",
+    "experimento": "IA-cine",
+    "formato": "cine"
+  },
+  {
+    "id": "2027-01-02-chatgpt-se-queda-pensando",
+    "tema": "Qué hace ChatGPT cuando dice 'Pensando': los modelos de razonamiento escriben un borrador interno (tokens de razonamiento) que no se muestra; según OpenAI, de unos cientos a decenas de miles, y se cobran como respuesta en la API; desde diciembre de 2026, en ChatGPT de pago el razonamiento alto, la voz y las imágenes se descuentan de un límite compartido con Codex y el chat rápido (Instant) no; quejas en Reddit (un usuario de Plus: casi 4 minutos y aviso de límite, TheStreet 23-dic); pensar más no siempre es mejor: Anthropic (2025, TMLR) vio que Claude se distraía más con datos de relleno entre más razonaba (manzana y naranja)",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "ChatGPT",
+      "OpenAI",
+      "Claude"
+    ],
+    "categoria": "ia",
+    "franja": "21:00",
+    "cierre": "pregunta",
+    "experimento": "IA-cine",
+    "formato": "cine"
   }
 ]
