@@ -1188,6 +1188,22 @@
         "estado": "published",
         "url": "https://www.tiktok.com/@sebastianbarrero_1/video/7725815700605898004",
         "en": "2027-01-01T10:08:43.482Z"
+      },
+      "carrusel:2027-01-01-intereses-cesantias-enero": {
+        "postId": "6b37af4ca69fa347b506b488",
+        "franja": "carrusel 12:00",
+        "cuando": "2027-01-01T12:00",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2027-01-01T13:50:44.639Z"
+      },
+      "2027-01-01-intereses-tarde-doble": {
+        "postId": "6b37af7418419ceb42f7c83a",
+        "franja": "10:30",
+        "cuando": "2027-01-01T10:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2027-01-01T13:50:44.639Z"
       }
     },
     "youtube": {
@@ -2126,6 +2142,14 @@
         "estado": "published",
         "url": "https://www.youtube.com/watch?v=oXKOsLxXW48",
         "en": "2027-01-01T10:08:43.482Z"
+      },
+      "2027-01-01-intereses-tarde-doble": {
+        "postId": "6b37af7586c8a223c265d07a",
+        "franja": "10:30",
+        "cuando": "2027-01-01T10:30",
+        "estado": "scheduled",
+        "url": "",
+        "en": "2027-01-01T13:50:44.639Z"
       }
     }
   },
