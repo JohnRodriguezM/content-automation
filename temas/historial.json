@@ -8409,5 +8409,37 @@
     "cierre": "envio",
     "tipo": "parte2",
     "parte_de": "2027-01-01-jumbo-cuarenta-bombas"
+  },
+  {
+    "id": "2027-01-03-que-ve-chatgpt-en-tu-foto",
+    "tema": "Qué ve ChatGPT cuando le mandas una foto: si es muy grande la achican, en varios modelos la cubren con cuadritos de 32 por 32 píxeles (OpenAI) y cada uno se vuelve números; por eso falla con la letra chiquita y contando (GPT-4o acertó 42,5 de cada 100 contando círculos cruzados, 2024); giro: con eso mismo reconoce lugares, y en la prueba de Bellingcat (jun-2025) o4-mini sacó la dirección de un callejón de Singapur por el letrero de un buzón, con fotos sin metadatos",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "ChatGPT",
+      "OpenAI",
+      "Bellingcat"
+    ],
+    "categoria": "ia",
+    "franja": "16:30",
+    "cierre": "pregunta",
+    "experimento": "IA-cine",
+    "formato": "cine"
+  },
+  {
+    "id": "2027-01-03-chatgpt-dijo-que-lo-olvido",
+    "tema": "MemCtrl (ETH Zúrich y Universidad Nacional de Singapur, arXiv 10-dic-2026): un usuario simulado le pidió cuatro veces a ChatGPT olvidar datos personales, ChatGPT confirmó cada vez y en un chat nuevo llenó con ellos 16 de 24 casillas de un formulario; en la prueba grande ChatGPT y Claude usaron lo prohibido entre 39,4 y 64,7 de cada 100 veces; con la charla completa enfrente el modelo obedece mucho más: la falla está en la memoria (en algunos sistemas la orden queda guardada como un apunte más); según OpenAI, borrar el chat no siempre borra el recuerdo",
+    "pilar": "tecnologia",
+    "narrador": "john",
+    "protagonistas": [
+      "ChatGPT",
+      "OpenAI",
+      "Claude"
+    ],
+    "categoria": "ia",
+    "franja": "21:00",
+    "cierre": "pregunta",
+    "experimento": "IA-cine",
+    "formato": "cine"
   }
 ]

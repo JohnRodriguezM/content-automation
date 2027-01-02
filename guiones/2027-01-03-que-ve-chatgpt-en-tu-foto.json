@@ -1,0 +1,610 @@
+{
+  "id": "2027-01-03-que-ve-chatgpt-en-tu-foto",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "cine"
+  },
+  "portada": {
+    "texto": "ChatGPT no ve\nla [[foto]] que mandas",
+    "serie": "IA por dentro"
+  },
+  "youtube": {
+    "titulo": "¿Qué ve ChatGPT cuando le mandas una foto? No es lo mismo que ves tú"
+  },
+  "tema": "Qué ve ChatGPT cuando le mandas una foto: si es muy grande la achican, en varios modelos la cubren con cuadritos de 32 por 32 píxeles (OpenAI) y cada uno se vuelve números; por eso falla con la letra chiquita y contando (GPT-4o acertó 42,5 de cada 100 contando círculos cruzados, 2024); giro: con eso mismo reconoce lugares, y en la prueba de Bellingcat (jun-2025) o4-mini sacó la dirección de un callejón de Singapur por el letrero de un buzón, con fotos sin metadatos",
+  "pregunta_principal": "¿Qué se ve detrás de tu última foto?",
+  "respuesta": [
+    "números"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Le mandas una foto a ChatGPT… y él no ve lo mismo que tú. ¿Qué ve?",
+      "imagenes": [],
+      "destacar": [
+        "foto",
+        "Qué"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "ensamble-despierta",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              },
+              {
+                "n": "cine-encendido",
+                "v": 0.25,
+                "en": 0.2
+              }
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "él",
+            "desde": 0.9,
+            "zoom": 1.15,
+            "foco": [
+              0.5,
+              0.1
+            ],
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.2
+              }
+            ]
+          },
+          {
+            "id": "red-dentro",
+            "al": "Qué",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Mándale la factura del mercado, esa de letrica chiquita. Te contesta segurísimo… y el precio no es.",
+      "imagenes": [],
+      "destacar": [
+        "letrica",
+        "precio"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "foto-mesa",
+            "entra": "empuje",
+            "vivo": {
+              "tipo": "nota",
+              "texto": "ARROZ  8.300\nACEITE 13.800",
+              "detalle": "Factura del mercado"
+            },
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "celular-chat",
+            "al": "contesta",
+            "desde": 0.7,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Cuánto costó el arroz?",
+              "respuesta": "El arroz costó 3.300.",
+              "responde": "segurísimo"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@segurísimo"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@precio+0.3"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "¿Por qué? Primero, si la foto es muy grande, la achican. Y ahí la letra queda más chiquita.",
+      "imagenes": [],
+      "destacar": [
+        "achican",
+        "chiquita"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "cables",
+            "entra": "empuje",
+            "desde": 0.5,
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "muro-azul",
+            "al": "la",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "ANTES DE MIRARLA",
+              "lineas": [
+                "Tu foto: 4032 × 3024",
+                "La que le llega:",
+                "mucho más pequeña"
+              ],
+              "al": [
+                "achican",
+                "ahí",
+                "chiquita"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@achican"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.25,
+                "en": "@chiquita"
+              }
+            ]
+          }
+        ],
+        "fuente": "OpenAI, guía de imágenes · Medidas de ejemplo"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Después la parten en cuadritos, como las baldosas del baño. En varios modelos, de 32 puntos por lado.",
+      "imagenes": [],
+      "destacar": [
+        "cuadritos",
+        "32"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "chip-die",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-encendido",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "chip-die",
+            "al": "varios",
+            "zoom": 1.3,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "dato": {
+          "valor": "32 × 32",
+          "etiqueta": "píxeles mide cada cuadrito",
+          "al": "32"
+        },
+        "fuente": "OpenAI, guía de imágenes"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Si un ocho queda borroso entre dos cuadritos, puede leer un tres. Y te lo dice sin dudar.",
+      "imagenes": [],
+      "destacar": [
+        "ocho",
+        "tres"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "monitor-verde",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "LA FACTURA",
+              "lineas": [
+                "Dice:  8.300",
+                "Lee:   3.300"
+              ],
+              "al": [
+                "ocho",
+                "tres"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@ocho"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@tres+0.2"
+              }
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "dice",
+            "desde": 2.6,
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.1
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hasta contar le cuesta. En 2024 le pusieron círculos cruzados, como los aros olímpicos: acertó 42 de cada 100.",
+      "imagenes": [],
+      "destacar": [
+        "contar",
+        "42"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "retrato-duda",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.35,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "muro-azul",
+            "al": "círculos",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "barras",
+              "titulo": "CONTANDO CÍRCULOS",
+              "filas": [
+                [
+                  "Acertó",
+                  42.5
+                ],
+                [
+                  "Falló",
+                  57.5
+                ]
+              ],
+              "al": "42",
+              "nota": "De cada 100, con GPT-4o"
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": "@42+0.3"
+              }
+            ]
+          }
+        ],
+        "fuente": "«Vision language models are blind», 2024"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] ¿Y qué ve en cada cuadrito? Números. Eso es tu foto para él: una lista larguísima de números.",
+      "imagenes": [],
+      "destacar": [
+        "números"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "neuronal-aprende",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "Eso",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "LO QUE LE LLEGA",
+              "lineas": [
+                "0.12  -0.87  0.45",
+                "-0.33  0.91  0.08",
+                "0.67  -0.14  0.52"
+              ],
+              "al": [
+                "Eso",
+                "foto",
+                "lista"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": "@números#2+0.3"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[pause] Pero con eso hace algo que asusta. Le mostraron un callejón de Singapur… y dio la dirección exacta. La leyó en un buzón.",
+      "imagenes": [],
+      "destacar": [
+        "dirección",
+        "buzón"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-alerta",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "tierra",
+            "al": "callejón",
+            "entra": "empuje",
+            "zoom": 1.15,
+            "foco": [
+              0.5,
+              0.4
+            ],
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "telefono",
+            "al": "dio",
+            "desde": 0.6,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Dónde tomaron esta foto?",
+              "respuesta": "En Singapur. Mira el buzón de la izquierda.",
+              "responde": "dirección"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@dirección"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@buzón+0.2"
+              }
+            ]
+          }
+        ],
+        "fuente": "Bellingcat, junio de 2025 · Chat recreado"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Así que si quieres que lea bien, acércate a la letra. Y antes de mandar una foto, mira el fondo.",
+      "imagenes": [],
+      "destacar": [
+        "acércate",
+        "fondo"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "foto-mesa",
+            "desde": 1.6,
+            "zoom": 1.35,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "nota",
+              "texto": "ARROZ\n8.300",
+              "detalle": "Factura del mercado"
+            },
+            "sonidos": [
+              {
+                "n": "cine-foto",
+                "v": 0.45,
+                "en": "@acércate"
+              }
+            ]
+          },
+          {
+            "id": "red-dentro",
+            "al": "antes",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Qué se ve detrás de tu última foto?",
+      "imagenes": [],
+      "destacar": [
+        "detrás"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 1.2,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "¿Sabes dónde estoy?",
+              "respuesta": "Dame un momento. Veo un letrero…",
+              "responde": "detrás"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@detrás"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    }
+  ],
+  "caption": "¿Qué ve ChatGPT cuando le mandas una foto? No lo mismo que tú. Según la guía de OpenAI para desarrolladores, la imagen se puede achicar antes de analizarla y, en varios modelos, se cubre con cuadritos de 32 por 32 píxeles. Cada cuadrito se convierte en números, y con eso trabaja el modelo. La misma guía reconoce que puede fallar con la letra pequeña, con imágenes torcidas y contando objetos.\n\nEn un estudio de 2024, GPT-4o acertó 42,5 de cada 100 veces contando círculos cruzados como los aros olímpicos. Con cinco círculos casi no fallaba; con más, sí. Es un modelo de hace más de dos años y los de ahora pueden hacerlo mejor.\n\nY al revés: Bellingcat probó 20 modelos con 25 fotos de viaje sin publicar y sin metadatos. En un callejón de Singapur, o4-mini, de ChatGPT, dio la dirección correcta por el letrero de un buzón. No siempre acierta: todos los modelos se inventaron algo en algún momento.\n\nPara que lea bien un recibo: recorta o acércate a la parte que importa y revisa el dato.\n\nLas imágenes son una recreación en 3D. La factura, los números y los chats son ejemplos ilustrativos.\n\nFuentes: OpenAI, «Images and vision» (guía para desarrolladores); Rahmanzadehgervi y otros, «Vision language models are blind» (arXiv 2407.06581); Bellingcat (6 jun. 2025).",
+  "hashtags": [
+    "#ChatGPT",
+    "#InteligenciaArtificial",
+    "#IA",
+    "#Tecnologia",
+    "#ComoFunciona"
+  ],
+  "copy": {
+    "gancho": "Le mandas una foto a ChatGPT, y él no ve lo mismo que tú.",
+    "cuerpo": "La achica, la parte en cuadritos y ahí se pierden cosas. Por eso se puede equivocar con un precio en letra chiquita. Pero con eso mismo dio la dirección de un callejón en Singapur, y la pista estaba en un buzón.",
+    "envio": "a quien le manda fotos de todo a ChatGPT",
+    "pregunta": "¿Qué se ve detrás de tu última foto?",
+    "busqueda": "¿Qué hace ChatGPT con mis fotos?"
+  },
+  "fijado": "Mira tu última foto: ¿qué se ve detrás que diga dónde estabas? 👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "OpenAI",
+      "titulo": "Images and vision (guía para desarrolladores)",
+      "fecha": "2026-12",
+      "url": "https://developers.openai.com/api/docs/guides/images-vision",
+      "afirmacion": "Algunos modelos cubren la imagen con cuadros de 32 x 32 píxeles; las imágenes se pueden achicar antes del análisis; no se procesan el nombre del archivo ni los metadatos; limitaciones con texto pequeño, rotación y conteo aproximado"
+    },
+    {
+      "medio": "arXiv",
+      "titulo": "Vision language models are blind",
+      "fecha": "2024-07",
+      "url": "https://arxiv.org/html/2407.06581v5",
+      "afirmacion": "Contando círculos cruzados como el logo olímpico: GPT-4o 42,50 %, Gemini 1.5 Pro 87,08 %, Claude 3 Sonnet 31,66 %, Claude 3.5 Sonnet 44,16 %; con 5 círculos todos pasan de 96 %"
+    },
+    {
+      "medio": "Bellingcat",
+      "titulo": "Have LLMs Finally Mastered Geolocation?",
+      "fecha": "2025-06-06",
+      "url": "https://www.bellingcat.com/resources/how-tos/2025/06/06/have-llms-finally-mastered-geolocation/",
+      "afirmacion": "500 pruebas, 20 modelos, 25 fotos sin publicar y sin metadatos; en un callejón de Singapur, o4-mini dio la dirección correcta por el letrero de un buzón; todos los modelos alucinaron en algún momento"
+    },
+    {
+      "medio": "AlgoMaster",
+      "titulo": "Vision Language Models: Image Input and OCR",
+      "fecha": "2026",
+      "url": "https://algomaster.io/learn/ai-engineering/vision-models-and-image-understanding",
+      "afirmacion": "La imagen se achica, se parte en cuadros y un codificador los convierte en vectores; aun en alta resolución la letra pequeña se puede leer mal; recomienda recortar y agrandar"
+    }
+  ]
+}

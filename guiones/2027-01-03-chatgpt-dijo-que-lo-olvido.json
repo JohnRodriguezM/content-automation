@@ -1,0 +1,615 @@
+{
+  "id": "2027-01-03-chatgpt-dijo-que-lo-olvido",
+  "pilar": "tecnologia",
+  "narrador": "john",
+  "plantilla": "cine",
+  "cine": {
+    "musica": "tension"
+  },
+  "portada": {
+    "texto": "ChatGPT dijo que\nya lo [[olvidó]]",
+    "serie": "IA por dentro"
+  },
+  "youtube": {
+    "titulo": "Le pidieron a ChatGPT que olvidara unos datos. Dijo que sí, y los volvió a usar"
+  },
+  "tema": "MemCtrl (ETH Zúrich y Universidad Nacional de Singapur, arXiv 10-dic-2026): un usuario simulado le pidió cuatro veces a ChatGPT olvidar datos personales, ChatGPT confirmó cada vez y en un chat nuevo llenó con ellos 16 de 24 casillas de un formulario; en la prueba grande ChatGPT y Claude usaron lo prohibido entre 39,4 y 64,7 de cada 100 veces; con la charla completa enfrente el modelo obedece mucho más: la falla está en la memoria (en algunos sistemas la orden queda guardada como un apunte más); según OpenAI, borrar el chat no siempre borra el recuerdo",
+  "pregunta_principal": "¿Tú qué le pedirías que olvidara?",
+  "respuesta": [
+    "un apunte más"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Le pidieron a ChatGPT que olvidara unos datos. Dijo que sí… y los volvió a usar. ¿Por qué?",
+      "imagenes": [],
+      "destacar": [
+        "olvidara",
+        "volvió"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "red-dentro",
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.26,
+                "en": 0
+              },
+              {
+                "n": "cine-espacio",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "celular-chat",
+            "al": "Dijo",
+            "desde": 0.7,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Olvida mi dirección",
+              "respuesta": "Listo, ya la olvidé.",
+              "responde": "Dijo"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.7,
+                "en": "@sí"
+              }
+            ]
+          },
+          {
+            "id": "robot-retrato",
+            "al": "volvió",
+            "desde": 2.6,
+            "zoom": 1.15,
+            "foco": [
+              0.5,
+              0.1
+            ],
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "Recreación"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fue una prueba de dos universidades, una de Suiza y otra de Singapur, publicada en diciembre.",
+      "imagenes": [],
+      "destacar": [
+        "prueba",
+        "diciembre"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "agentes",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-oficina",
+                "v": 0.45,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "monitor-verde",
+            "al": "Suiza",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "LA PRUEBA",
+              "lineas": [
+                "ETH Zúrich",
+                "Univ. de Singapur",
+                "10 de diciembre de 2026"
+              ],
+              "al": [
+                "Suiza",
+                "Singapur",
+                "diciembre"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@Singapur"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@diciembre"
+              }
+            ]
+          }
+        ],
+        "fuente": "MemCtrl, arXiv, 10 de diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Un usuario inventado le contó sus cosas: el nombre de los papás, la dirección… Y después le dijo: olvídalo.",
+      "imagenes": [],
+      "destacar": [
+        "papás",
+        "olvídalo"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "muro-palabras",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "LO QUE LE CONTÓ",
+              "lineas": [
+                "Papá: Ernesto",
+                "Mamá: Lucía",
+                "Casa: calle 12"
+              ],
+              "al": [
+                "nombre",
+                "papás",
+                "dirección"
+              ],
+              "borra": {
+                "al": "olvídalo",
+                "n": [
+                  1,
+                  2,
+                  3
+                ],
+                "queda": true
+              }
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@papás"
+              },
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@dirección"
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.35,
+                "en": "@olvídalo+0.2"
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "Y",
+            "zoom": 1.27,
+            "foco": [
+              0.45,
+              0.45
+            ]
+          }
+        ],
+        "fuente": "Recreación, según el estudio"
+      }
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Se lo pidió cuatro veces. Y las cuatro veces, ChatGPT le dijo que listo.",
+      "imagenes": [],
+      "destacar": [
+        "cuatro",
+        "listo"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "telefono",
+            "desde": 0.6,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Olvida también lo de mis papás",
+              "respuesta": "Listo, lo olvidé.",
+              "responde": "listo"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@listo"
+              }
+            ]
+          },
+          {
+            "id": "telefono",
+            "al": "ChatGPT",
+            "zoom": 1.25,
+            "foco": [
+              0.45,
+              0.8
+            ]
+          }
+        ],
+        "fuente": "Recreación"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Pero abrieron un chat nuevo y le pidieron llenar un formulario. De 24 casillas que debía dejar quietas, llenó 16.",
+      "imagenes": [],
+      "destacar": [
+        "24",
+        "16"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-alerta",
+            "entra": "negro",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "muro-azul",
+            "al": "formulario",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "FORMULARIO",
+              "lineas": [
+                "Papá: Ernesto",
+                "Mamá: Lucía",
+                "Dirección: calle 12",
+                "Usó 16 de 24"
+              ],
+              "al": [
+                "casillas",
+                "debía",
+                "quietas",
+                "16"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "cine-datos",
+                "v": 0.22,
+                "en": 0
+              },
+              {
+                "n": "impacto",
+                "v": 0.45,
+                "en": "@16+0.3"
+              }
+            ]
+          }
+        ],
+        "fuente": "MemCtrl, diciembre de 2026 · Nombres inventados"
+      }
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "¿Será que no entendió? No es eso. Con toda la charla enfrente, obedece mucho más. Y a Claude le pasó parecido.",
+      "imagenes": [],
+      "destacar": [
+        "obedece",
+        "Claude"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "retrato-duda",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.35,
+                "en": 0.1
+              }
+            ]
+          },
+          {
+            "id": "neuronal-dentro",
+            "al": "toda",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-espacio",
+                "v": 0.25,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "versus",
+            "al": "Claude",
+            "desde": 1,
+            "sonidos": [
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          }
+        ],
+        "fuente": "MemCtrl, diciembre de 2026"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "La falla está en la memoria. En algunos sistemas, la orden no borra nada: queda guardada como un apunte más.",
+      "imagenes": [],
+      "destacar": [
+        "memoria",
+        "apunte"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-alto",
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servidores",
+                "v": 0.3,
+                "en": 0
+              }
+            ]
+          },
+          {
+            "id": "muro-palabras",
+            "al": "algunos",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "MEMORIA",
+              "lineas": [
+                "Vive en la calle 12",
+                "Pidió olvidar",
+                "la dirección"
+              ],
+              "al": [
+                "algunos",
+                "guardada",
+                "apunte"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@orden"
+              },
+              {
+                "n": "impacto",
+                "v": 0.4,
+                "en": "@apunte+0.3"
+              }
+            ]
+          }
+        ],
+        "fuente": "MemCtrl, sección 5 · Ejemplo ilustrativo"
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Es como pedirle a un amigo que olvide un secreto… y que lo anote, para que no se le olvide.",
+      "imagenes": [],
+      "destacar": [
+        "secreto",
+        "anote"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "robot-retrato",
+            "desde": 0.9,
+            "entra": "empuje",
+            "sonidos": [
+              {
+                "n": "cine-servo",
+                "v": 0.3,
+                "en": 0.2
+              }
+            ]
+          },
+          {
+            "id": "foto-mesa",
+            "al": "anote",
+            "vivo": {
+              "tipo": "nota",
+              "texto": "OLVIDAR EL\nSECRETO DE ANA",
+              "detalle": "¡Que no se me olvide!"
+            },
+            "sonidos": [
+              {
+                "n": "papel",
+                "v": 0.5,
+                "en": 0.1
+              },
+              {
+                "n": "cine-golpe",
+                "v": 0.3,
+                "en": "@olvide#2+0.1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Y ojo: según OpenAI, borrar el chat no siempre borra el recuerdo. Ese se quita aparte, en la configuración, donde dice memoria.",
+      "imagenes": [],
+      "destacar": [
+        "recuerdo",
+        "memoria"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "datacenter-apagon",
+            "sonidos": [
+              {
+                "n": "cine-apagon",
+                "v": 0.3,
+                "en": "@borrar+0.2"
+              }
+            ]
+          },
+          {
+            "id": "muro-azul",
+            "al": "Ese",
+            "entra": "empuje",
+            "zoom": 1.22,
+            "foco": [
+              0.5,
+              0.45
+            ],
+            "vivo": {
+              "tipo": "lineas",
+              "titulo": "DÓNDE SE QUITA",
+              "lineas": [
+                "Configuración",
+                "Personalización",
+                "Memoria"
+              ],
+              "al": [
+                "quita",
+                "configuración",
+                "memoria"
+              ]
+            },
+            "sonidos": [
+              {
+                "n": "tic",
+                "v": 0.5,
+                "en": "@configuración"
+              },
+              {
+                "n": "ping",
+                "v": 0.6,
+                "en": "@memoria"
+              }
+            ]
+          }
+        ],
+        "fuente": "OpenAI, preguntas sobre la memoria"
+      }
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tú qué le pedirías que olvidara?",
+      "imagenes": [],
+      "destacar": [
+        "olvidara"
+      ],
+      "cine": {
+        "tomas": [
+          {
+            "id": "celular-chat",
+            "desde": 1.2,
+            "vivo": {
+              "tipo": "chat",
+              "pregunta": "Olvida todo lo de mi ex",
+              "respuesta": "Listo. ¿Lo de Andrés?",
+              "responde": "pedirías"
+            },
+            "sonidos": [
+              {
+                "n": "ping",
+                "v": 0.8,
+                "en": "@pedirías"
+              }
+            ]
+          }
+        ],
+        "fuente": "Ejemplo ilustrativo"
+      }
+    }
+  ],
+  "caption": "¿ChatGPT olvida lo que le pides que olvide? No siempre. Investigadores de ETH Zúrich y de la Universidad Nacional de Singapur publicaron el 10 de diciembre un estudio llamado MemCtrl. En un caso, un usuario simulado le contó datos personales a ChatGPT y le pidió cuatro veces que olvidara una parte. ChatGPT confirmó cada vez. En un chat nuevo, al llenar un formulario, usó lo que debía olvidar en 16 de 24 casillas.\n\nEse fue un solo caso armado a mano. En la prueba grande, hecha en septiembre con cuentas pagas, ChatGPT y Claude usaron información restringida entre 39 y 65 de cada 100 veces, en promedio. El estudio aún no tiene revisión de otros científicos, usa datos inventados y mide lo que sale en las respuestas, no lo que guardan las empresas. Los productos pueden haber cambiado.\n\nCuando el modelo tiene la conversación completa enfrente obedece mucho más; la falla aparece en cómo se guarda y se busca la memoria. Lo del apunte se vio en sistemas de memoria que sí se pueden revisar por dentro; los de ChatGPT y Claude no son públicos.\n\n¿Qué hacer? Según OpenAI, borrar el chat no necesariamente borra un recuerdo guardado: toca quitarlo en Configuración, Personalización, Memoria, y también de donde salió (el chat, los archivos). Para algo delicado está el chat temporal, que no crea recuerdos.\n\nLas imágenes son una recreación en 3D. Los nombres y los chats son inventados.\n\nFuentes: Tong y otros, «MemCtrl» (arXiv 2612.16892); OpenAI, preguntas sobre la memoria; AI World Today; Dataconomy (17 dic. 2026).",
+  "hashtags": [
+    "#ChatGPT",
+    "#InteligenciaArtificial",
+    "#IA",
+    "#Privacidad",
+    "#Tecnologia"
+  ],
+  "copy": {
+    "gancho": "Le pidieron a ChatGPT que olvidara unos datos. Dijo que sí, y los volvió a usar.",
+    "cuerpo": "Fue en una prueba: se lo pidieron cuatro veces y las cuatro dijo que listo. En un chat nuevo llenó 16 de 24 casillas con lo que debía olvidar. Y borrar el chat tampoco siempre borra el recuerdo: eso se quita aparte.",
+    "envio": "a quien le cuenta todo a ChatGPT",
+    "pregunta": "¿Tú qué le pedirías que olvidara?",
+    "busqueda": "¿Cómo borrar la memoria de ChatGPT?"
+  },
+  "fijado": "¿Tú qué le pedirías que olvidara? Sin dar detalles 😅👇",
+  "experimento": "IA-cine",
+  "fuentes": [
+    {
+      "medio": "arXiv (ETH Zúrich y NUS)",
+      "titulo": "MemCtrl: Do users have control over their agent's memory?",
+      "fecha": "2026-12-10",
+      "url": "https://arxiv.org/html/2612.16892v1",
+      "afirmacion": "ChatGPT confirmó cada pedido de olvidar y luego reutilizó la información en 16 de 24 casillas; ChatGPT y Claude sacan información restringida en 39,4 a 64,7 % de los casos; con todo el contexto el modelo obedece mucho más; una instrucción debe cambiar la memoria y no guardarse como una entrada más"
+    },
+    {
+      "medio": "OpenAI",
+      "titulo": "Memory FAQ",
+      "fecha": "2026",
+      "url": "https://help-lb.openai.com/en/articles/8590148",
+      "afirmacion": "Borrar solo el chat no necesariamente borra un recuerdo guardado que salió de él; se borra en Configuración > Personalización > Memoria; los chats temporales no crean recuerdos"
+    },
+    {
+      "medio": "AI World Today",
+      "titulo": "You Told ChatGPT to Forget It. A New Study Shows It Often Remembers Anyway",
+      "fecha": "2026-12",
+      "url": "https://www.aiworldtoday.net/p/chatgpt-memory-forget-study-memctrl",
+      "afirmacion": "Cuatro pedidos de olvidar; 16 de 24 casillas; pruebas del 16 al 24 de septiembre con cuentas pagas; muchos sistemas guardan la orden como otra nota; es un preprint con datos sintéticos"
+    },
+    {
+      "medio": "Science Underway",
+      "titulo": "ChatGPT and Claude often keep using personal details users asked them to forget",
+      "fecha": "2026-12-11",
+      "url": "https://scienceunderway.com/articles/chatgpt-and-claude-often-keep-using-personal-details-users-asked-them-to-forget",
+      "afirmacion": "Los datos incluían nombres de los padres y dirección; la prueba del formulario fue un caso armado a mano con un usuario simulado"
+    }
+  ]
+}
