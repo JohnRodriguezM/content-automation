@@ -19,6 +19,7 @@ import { guionSchema, type Guion, type Timing, type TomaCine } from "../src/sche
 import { FPS_IMPACTO, conAcentosCine, segmentosImpacto } from "../src/impactoTiempos";
 import { COLA_IMPACTO } from "../src/plantillas";
 import { huella } from "./cola-cine.mjs";
+import { DIA_NUEVO } from "./agenda.mjs";
 
 const RAIZ = path.resolve(__dirname, "..");
 const AQ = path.join(RAIZ, "blender/cine");
@@ -32,7 +33,7 @@ const r2 = (x: number) => Math.round(x * 100) / 100;
 /** Las tomas del guion en su línea de tiempo: todo el video (plantilla cine) o solo el gancho y la respuesta (punto medio, src/impactoTiempos.ts). */
 const segsDe = (g: Guion, timing: Timing): { fps: number; segs: Seg[] } => {
   if (!conAcentosCine(g)) return { fps: FPS_CINE, segs: segmentos(g, timing, FPS_CINE, Math.ceil((timing.duracion + COLA_CINE) * FPS_CINE)) };
-  return { fps: FPS_IMPACTO, segs: segmentosImpacto(g, timing, FPS_IMPACTO, Math.ceil((timing.duracion + COLA_IMPACTO) * FPS_IMPACTO), Boolean(g.dia || g.cara)) };
+  return { fps: FPS_IMPACTO, segs: segmentosImpacto(g, timing, FPS_IMPACTO, Math.ceil((timing.duracion + COLA_IMPACTO) * FPS_IMPACTO), Boolean((g.dia && g.dia.n < DIA_NUEVO) || g.cara)) };
 };
 
 /** Segundos que necesita cada toma de este guion, contando desde dónde arranca y sus acercamientos. */

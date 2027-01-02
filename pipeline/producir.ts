@@ -212,14 +212,25 @@ function normalizarVolumen(video: string) {
   }
 }
 
+/** Foto de John para la portada del Día (la deja pipeline/caras.mjs desde el Día 21); null = portada de siempre. */
+async function caraDePortada(guion: Guion): Promise<VideoProps["caraPortada"]> {
+  if ((guion.dia?.n ?? 0) < DIA_NUEVO) return null;
+  try {
+    const { id, portada: foto } = JSON.parse(await readFile(path.join(PUBLIC, "caras", "elegida.json"), "utf8"));
+    if (id === guion.id && foto && foto.src && (await existe(path.join(PUBLIC, foto.src)))) return foto;
+  } catch {}
+  console.log("  ⚠ el Día sale sin John en la portada: no hay clip en public/caras");
+  return null;
+}
+
 /** Portada JPG (cuadrícula del perfil): mismo guion, composición Portada, un cuadro. */
 async function portada(guion: Guion, salida: string) {
   const serveUrl = await bundle({ entryPoint: path.join(RAIZ, "src/Root.tsx"), publicDir: PUBLIC });
   const browserExecutable = process.env.REMOTION_BROWSER || null;
-  // Plantillas nuevas de John (22-dic): la portada es el cuadro 0 del propio video, sin cara, así el perfil, el primer cuadro y
+  // Plantillas nuevas de John (22-dic): la portada es el cuadro 0 del propio video, sin cara (menos el Día, desde el 21), así el perfil, el primer cuadro y
   // la portada de TikTok dicen lo mismo
   if (esImpacto(guion) || esIA2(guion)) {
-    const props: VideoProps = { guion, timing: { ...estimarTiming(guion), palabras: [] }, audio: null, musica: null, usuario: null, apertura: null, cierre: null };
+    const props: VideoProps = { guion, timing: { ...estimarTiming(guion), palabras: [] }, audio: null, musica: null, usuario: null, apertura: null, cierre: null, caraPortada: await caraDePortada(guion) };
     const comp = await selectComposition({ serveUrl, id: esIA2(guion) ? "IA" : "Impacto", inputProps: props, browserExecutable });
     await renderStill({ composition: comp, serveUrl, frame: 8, output: salida, inputProps: props, browserExecutable, imageFormat: "jpeg", jpegQuality: 92 });
     console.log(`✓ portada: ${salida}`);
@@ -387,9 +398,10 @@ async function main() {
     try {
       const elegida = JSON.parse(await readFile(path.join(PUBLIC, "caras", "elegida.json"), "utf8"));
       if (elegida.id === guion.id && elegida.src && (await existe(path.join(PUBLIC, elegida.src)))) {
-        apertura = { src: elegida.src, duracion: elegida.duracion, texto: elegida.texto };
-        await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: Math.round(elegida.duracion * 1000), ...(impacto || ia2 || cine ? { portadaMs: 400 } : {}), numero: elegida.numero, archivo: elegida.archivo }) + "\n");
-        console.log(`  apertura con cara: #${elegida.numero} "${elegida.texto}" (${elegida.duracion.toFixed(1)} s)`);
+        const tras = elegida.tras === true; // el clip va después del gancho: el video empieza con la portada
+        apertura = { src: elegida.src, duracion: elegida.duracion, texto: elegida.texto, ...(tras ? { tras } : {}) };
+        await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: tras ? 0 : Math.round(elegida.duracion * 1000), ...(tras ? { tras } : {}), ...(impacto || ia2 || cine ? { portadaMs: 400 } : {}), numero: elegida.numero, archivo: elegida.archivo }) + "\n");
+        console.log(`  ${tras ? "clip de cara después de la marca" : "apertura con cara"}: #${elegida.numero} "${elegida.texto}" (${elegida.duracion.toFixed(1)} s)`);
       }
       const c = elegida.id === guion.id ? elegida.cierre : null;
       if (c?.src && (await existe(path.join(PUBLIC, c.src)))) {
@@ -397,11 +409,12 @@ async function main() {
         console.log(`  cierre con cara: #${c.numero} "${c.texto}" (${c.duracion.toFixed(1)} s)`);
       }
     } catch {}
-    const diaNuevo = (guion.dia?.n ?? 0) >= DIA_NUEVO; // abre con la marca, sin cara (John, 1-ene)
-    const conCierre = total + (cierreCara?.duracion ?? 0);
-    if (diaNuevo) console.log(`  ${conCierre > 35.5 ? "⚠ " : ""}el Día dura ${conCierre.toFixed(1)} s con la cara del cierre${conCierre > 35.5 ? ": pasa de 35 s (John, 1-ene), recorta el guion" : ""}`);
-    if (!apertura && !guion.caraCierre && !diaNuevo) console.log(`  ⚠ ${guion.dia ? "video del Día" : "el guion pide cara"} pero no hay clip de apertura listo: sale sin apertura`);
+    const diaNuevo = (guion.dia?.n ?? 0) >= DIA_NUEVO; // abre con la marca y después sale la cara (John, 1-ene)
+    const conCierre = total + (apertura?.duracion ?? 0) + (cierreCara?.duracion ?? 0);
+    if (diaNuevo) console.log(`  ${conCierre > 35.5 ? "⚠ " : ""}el Día dura ${conCierre.toFixed(1)} s con sus dos clips de cara${conCierre > 35.5 ? ": pasa de 35 s (John, 1-ene), recorta el guion" : ""}`);
+    if (!apertura && !guion.caraCierre) console.log(`  ⚠ ${guion.dia ? "video del Día" : "el guion pide cara"} pero no hay clip de apertura listo: sale sin apertura`);
   }
+  const caraPortada = comp === "Impacto" ? await caraDePortada(guion) : null;
   // Diseño nuevo: el cuadro 0 ya es la portada (con cara o sin ella). El publicador usa este milisegundo en TikTok.
   if ((impacto || ia2 || cine) && !apertura) await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: 0, portadaMs: cine ? Math.round((guion.cine?.portada ?? 0.4) * 1000) : 400 }) + "\n");
   const seguir = comp === "Impacto" && !guion.dia && franjaSeguir(entrada(guion.id)); // prueba E13: la razón para seguir, justo después de la respuesta
@@ -412,7 +425,7 @@ async function main() {
   if (process.env.RENDER_EXTERNO === "1") {
     // Punto medio (John, 23-dic): la versión con escenas de cine en el gancho y la respuesta la arma producir-cine.yml (CINE=1);
     // la de producir-video.yml sale sin ellas y queda de respaldo
-    const props = { guion, timing, audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara, seguir, ...(process.env.CINE === "1" && (impacto || ia2) && conAcentosCine(guion) ? { cine: true } : {}) };
+    const props = { guion, timing, audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara, seguir, caraPortada, ...(process.env.CINE === "1" && (impacto || ia2) && conAcentosCine(guion) ? { cine: true } : {}) };
     await writeFile(path.join(OUT, `${guion.id}-${sufijo}.props.json`), JSON.stringify({ comp, video: path.basename(video), props }) + "\n");
     console.log(`  render externo: props en out/${guion.id}-${sufijo}.props.json (composición ${comp})`);
     return;
@@ -426,7 +439,7 @@ async function main() {
     // Sin la música de tensión del documental ni efectos; la cola del cierre (COLA_TARJETA) la da `usuario`
     console.log("  plantilla: editorial (fondo blanco, diseño de la marca)");
     await render({ guion, timing, audio, musica: null, efectos: false, perfil: null, usuario: guion.marca?.contacto ?? "marca", apertura: null }, video, comp);
-  } else await render({ guion, timing, audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara, seguir }, video, comp);
+  } else await render({ guion, timing, audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara, seguir, caraPortada }, video, comp);
   await normalizarVolumen(video);
 
   // Estrategia por red (11-dic): versión de YouTube con otro gancho (voz y título en pantalla) para su público, que es
@@ -452,7 +465,7 @@ async function main() {
       const vy = acelerar(oy.audio, oy.timing);
       console.log(`  ${vy.timing.duracion.toFixed(1)} s (la normal: ${timing.duracion.toFixed(1)} s)`);
       const videoYt = path.join(OUT, `${guion.id}-${sufijo}-${estilo}-yt.mp4`);
-      await render({ guion: { ...gy, id: guion.id }, timing: vy.timing, audio: vy.audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara, seguir }, videoYt, comp);
+      await render({ guion: { ...gy, id: guion.id }, timing: vy.timing, audio: vy.audio, musica, efectos, perfil, usuario, apertura, cierre: cierreCara, seguir, caraPortada }, videoYt, comp);
       await normalizarVolumen(videoYt);
       console.log(`✓ ${videoYt}`);
     } catch (err) {

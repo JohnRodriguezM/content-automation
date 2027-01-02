@@ -329,8 +329,8 @@ async function main() {
           const [a, b] = g.pilar === "tecnologia" ? [100, 225] : [85, 125]; // IA: hasta 1:15; marcas: hasta 42 s
           if (palabras < a || palabras > b) errores.push(`${palabras} palabras de narración (cine, ${g.pilar === "tecnologia" ? "IA" : "marcas"}: ${a}-${b})`);
         } else if (g.dia && g.dia.n >= DIA_NUEVO) {
-          // 35 s en total (John, 1-ene): 0,9 s de cola y 2,4-3,1 s de cara al cierre dejan ~31 s de voz, a ~0,39 s por palabra (Días 14-20)
-          if (palabras < 70 || palabras > 80) errores.push(`${palabras} palabras de narración (el Día desde el ${DIA_NUEVO}: 70-80, para quedar en 35 s con la cara del cierre)`);
+          // 35 s en total (John, 1-ene): 0,9 s de cola, 2,3-3,7 s del clip de cara después de la marca y 2,4-3,1 s del cierre dejan ~28 s de voz, a ~0,39 s por palabra (Días 14-20)
+          if (palabras < 62 || palabras > 72) errores.push(`${palabras} palabras de narración (el Día desde el ${DIA_NUEVO}: 62-72, para quedar en 35 s con sus dos clips de cara)`);
         } else if (palabras < 75 || palabras > 105) errores.push(`${palabras} palabras de narración (John: 78-100 para quedar en 30-38 s)`);
         else if (palabras > 100) avisos.push(`${palabras} palabras: puede pasar de 38 s; apunta a 78-100`);
         if (!explicado && !cine && (g.escenas.length < 7 || g.escenas.length > 9)) avisos.push(`${g.escenas.length} escenas: para 30-38 s van 8 (7-9)`);

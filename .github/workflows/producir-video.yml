@@ -95,8 +95,8 @@ jobs:
           key: voz-${{ steps.clave.outputs.id }}-${{ steps.clave.outputs.hash }}
 
       # E3 (estrategia.md): si el guion trae "cara": true, baja de Drive un clip real de John para abrir el video
+      # (también en solo_portada: desde el Día 21 John sale en la portada del Día)
       - name: Clip de cara
-        if: inputs.solo_portada != '1'
         env:
           RCLONE_CONFIG_DRIVE_TYPE: drive
           RCLONE_CONFIG_DRIVE_SCOPE: drive

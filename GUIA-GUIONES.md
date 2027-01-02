@@ -44,11 +44,12 @@ Semana 25-nov a 1-dic: 885.500 vistas pero **0 espectadores que volvieron** (445
 ## El video del Día (10:30; John, 1-ene, desde el Día 21 = 5-ene)
 
 Manda el Límite 18 de estrategia.md; las demás reglas de la serie, en E9. El validador rechaza lo que no cumpla.
-- **35 segundos en total, con la cara del cierre: 70-80 palabras** (apunta a 76), 8 escenas. El log del render dice cuánto quedó ("el Día dura NN s"): si trae ⚠, recorta y guarda otra vez.
+- **35 segundos en total, con sus dos clips de cara: 62-72 palabras** (apunta a 68), 8 escenas. El log del render dice cuánto quedó ("el Día dura NN s"): si trae ⚠, recorta y guarda otra vez.
 - **Abre con la marca o la persona**, nunca con "Día N": su nombre (en los de persona sirve el apellido) en la primera frase y en `portada.texto`. "Colanta empezó porque nadie compraba menos de 40 litros. ¿Qué hicieron los campesinos?". `copy.gancho` también la nombra y tampoco arranca con el día. El "Día N" lo ponen la etiqueta de la pantalla (`portada.serie`) y la línea de abajo del texto.
 - **`respuesta` es el dato o el giro que se revela en la escena 6 o 7, no el nombre** (que ya se dijo en el gancho). También en los de persona.
 - **Dos de cada tres son de persona**; los múltiplos de 3 (21, 24, 27, 30…), de empresa.
-- Sin clip de cara al abrir: lo quita el render. Sigue hasta el Día 100 (25-mar-2027).
+- **John sale en la portada y justo después del gancho** (John, 1-ene): lo pone el render, no el guion. Portada: la marca arriba, grande, y él debajo. Al terminar la primera escena entra su clip ("La historia de hoy…", "Y esta es la marca de hoy"), así que **la primera escena va completa por sí sola** (nombre, dato y pregunta, 9 a 14 palabras) y la segunda no arranca con "y", "pero" ni "por eso". Al final vuelve a salir. `portada.texto` corto (hasta ~40 letras): ahora tiene media pantalla.
+- Sigue hasta el Día 100 (25-mar-2027).
 
 ## Cómo elegir un tema
 
