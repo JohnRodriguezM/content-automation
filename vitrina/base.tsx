@@ -61,17 +61,20 @@ const cajaLetra = (t: string, familia: string, peso: number | string, estilo: st
   return { w: m.width / 200, a: m.actualBoundingBoxAscent / 200, d: Math.max(0, m.actualBoundingBoxDescent / 200) };
 };
 /** Renglones gigantes que llenan el ancho; `alto` estira la letra hacia arriba (Anton aguanta hasta 2,1 veces). Las tildes y la Ñ caben completas */
-export const Gigante: React.FC<{ lineas: string[]; mide?: string[]; ancho: number; alto: number; color: string; f: number; desde?: number; familia?: string; estilo?: string; peso?: number; sombra?: string; aire?: number; alinea?: "abajo" | "arriba" }> =
-  ({ lineas, mide, ancho, alto, color, f, desde = 0, familia = ANTON, estilo = "normal", peso = 400, sombra, aire = 0.05, alinea = "abajo" }) => {
-    const anton = familia === ANTON; const n = lineas.length, hueco = alto * aire, porLinea = (alto - hueco * (n - 1)) / n;
+export const Gigante: React.FC<{ lineas: string[]; mide?: string[]; ancho: number; alto: number; color: string; f: number; desde?: number; familia?: string; estilo?: string; peso?: number; sombra?: string; aire?: number; alinea?: "abajo" | "arriba"; izq?: boolean }> =
+  ({ lineas, mide, ancho, alto, color, f, desde = 0, familia = ANTON, estilo = "normal", peso = 400, sombra, aire = 0.05, alinea = "abajo", izq = false }) => {
+    const anton = familia === ANTON; const n = lineas.length, hueco = alto * aire;
+    // Cada renglón recibe un alto según lo que pide su letra (uno corto pide más que uno largo), sin montarse en el otro
+    const cs = lineas.map((l, i) => cajaLetra(mide?.[i] ?? l, familia, peso, estilo)); const nat = cs.map((c) => (c.a + c.d) * Math.min(900, ancho / c.w)); const med = nat.reduce((a, b) => a + b, 0) / n;
+    const pes = nat.map((h) => Math.min(med * 1.55, Math.max(med * 0.62, h))); const tot = pes.reduce((a, b) => a + b, 0); const altos = pes.map((q) => ((alto - hueco * (n - 1)) * q) / tot); const MINY = n > 1 ? 0.66 : 0.6;
     return (
       <div style={{ width: ancho, height: alto, position: "relative" }}>
         {lineas.map((l, i) => {
-          const c = cajaLetra(mide?.[i] ?? l, familia, peso, estilo); const fs = anton ? Math.min(900, ancho / c.w) : Math.min(ancho / c.w, porLinea / (c.a + c.d)); const gh = (c.a + c.d) * fs; const y = anton ? Math.min(2.15, Math.max(0.6, porLinea / gh)) : 1;
+          const c = cs[i], porLinea = altos[i], arriba = altos.slice(0, i).reduce((a, b) => a + b + hueco, 0); const fs = anton ? Math.min(900, ancho / c.w, porLinea / (MINY * (c.a + c.d))) : Math.min(ancho / c.w, porLinea / (c.a + c.d)); const gh = (c.a + c.d) * fs; const y = anton ? Math.min(2.15, Math.max(MINY, porLinea / gh)) : 1;
           const e = iv(f, desde + i * 3, desde + i * 3 + 16, 1, 0); const base = alinea === "abajo" ? porLinea - c.d * fs * y : c.a * fs * y;
           return (
-            <svg key={i} width={ancho} height={porLinea + 4} viewBox={`0 0 ${ancho} ${porLinea + 4}`} style={{ position: "absolute", left: 0, top: i * (porLinea + hueco), overflow: e > 0.001 ? "hidden" : "visible", filter: sombra && e <= 0.001 ? `drop-shadow(${sombra})` : undefined }}>
-              <g transform={`translate(${ancho / 2} ${base + e * porLinea * 1.04}) scale(1 ${y})`}><text x={0} y={0} textAnchor="middle" fill={color} style={{ fontFamily: familia, fontWeight: peso, fontStyle: estilo, fontSize: fs }}>{l}</text></g>
+            <svg key={i} width={ancho} height={porLinea + 4} viewBox={`0 0 ${ancho} ${porLinea + 4}`} style={{ position: "absolute", left: 0, top: arriba, overflow: e > 0.001 ? "hidden" : "visible", filter: sombra && e <= 0.001 ? `drop-shadow(${sombra})` : undefined }}>
+              <g transform={`translate(${izq ? 0 : ancho / 2} ${base + e * porLinea * 1.04}) scale(1 ${y})`}><text x={0} y={0} textAnchor={izq ? "start" : "middle"} fill={color} style={{ fontFamily: familia, fontWeight: peso, fontStyle: estilo, fontSize: fs }}>{l}</text></g>
             </svg>
           );
         })}
