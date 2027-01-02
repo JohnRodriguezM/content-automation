@@ -58,7 +58,7 @@ export const Gancho: React.FC<{ e: Escena }> = ({ e }) => {
 };
 
 /** 2. Un dato por golpe: el fondo cambia de color y el producto pasa de largo, cada vez desde otro lado */
-const numero = (v: string, f: number, a: number, b: number) => { const m = v.match(/^(\D*)([\d.,]+)(.*)$/); if (!m || /(^|\D)\d[.,]\d{1,2}(?!\d)/.test(v)) return v; /* 3.6 no es 36 */ const n = Number(m[2].replace(/[.,]/g, "")); if (!n || n < 30 || (n >= 1950 && n <= 2035)) return v; const t = iv(f, a, b, 0, 1); return m[1] + Math.round(n * t).toLocaleString("de-DE") + m[3]; };
+const numero = (v: string, f: number, a: number, b: number) => { const m = v.match(/^(\D*)([\d.,]+)(.*)$/); if (!m || /\d[.,]\d{1,2}(?!\d)/.test(v)) return v; /* 3.6 no es 36 ni 132,5 es 1.325 */ const n = Number(m[2].replace(/[.,]/g, "")); if (!n || n < 30 || (n >= 1950 && n <= 2035)) return v; const t = iv(f, a, b, 0, 1); return m[1] + Math.round(n * t).toLocaleString("de-DE") + m[3]; };
 export const Dato: React.FC<{ e: Escena }> = ({ e }) => {
   const f = useCurrentFrame(); const p = useP(); const i = e.foto ?? 0; const s = p.fotos[i].sujeto; const hogar = p.piel === "hogar"; const A = p.marca.acento; const papel = hogar ? mezcla("#F4EDE3", A, 0.05) : "#F2F0EB"; const noche = mezcla(p.marca.fondo, A, 0.1);
   const fondo = e.tono === "acento" ? A : e.tono === "papel" ? papel : noche; const tinta = sobre(fondo); const D = DISP(p.piel); const txt = numero(e.valor, f, 3, 17);
