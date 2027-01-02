@@ -983,6 +983,8 @@ const PortadaConCara: React.FC<{ g: Guion; dur: number; foto: CaraPortada }> = (
   return (
   <AbsoluteFill style={{ background: "#121217" }}>
     <Arranque g={g} dur={dur} caja={PANEL} />
+    {/* el crédito es de la foto de la marca: va en su mitad, no encima de John */}
+    {fotoPortada(g)?.credito && <div style={{ position: "absolute", left: 66, top: PANEL - 42, fontSize: 24, fontFamily: "Inter, sans-serif", color: "rgba(255,255,255,0.75)" }}>{fotoPortada(g)!.credito}</div>}
     <div style={{ position: "absolute", left: 0, top: PANEL, width: W, height: H - PANEL, overflow: "hidden", borderTop: `14px solid ${AMARILLO_CARA}` }}>
       {/* un poco más arriba que en los clips: la cuadrícula de Instagram corta por debajo de 1680 */}
       <Freeze frame={Math.round(foto.segundo * fps)}>
@@ -1121,7 +1123,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         return { t: pieza(v, e.imagenes[Math.max(0, nf - 1)] ?? e.imagenes[0], seed), peso: v.tipo === "mapa" || v.tipo === "globo" ? 1.9 : v.tipo === "iconos" ? 1.6 : 1.35, f: false, img: undefined };
       });
       if (i === 0) {
-        if (portadaFin > 0) out.push({ from: 0, dur: portadaFin, esc: 0, entra: "corte", el: (d) => (versus ? <ArranqueVersus g={g} dur={d} r={versus} /> : caraPortada ? <PortadaConCara g={g} dur={d} foto={caraPortada} /> : <Arranque g={g} dur={d} />), credito: fotoPortada(g)?.credito });
+        if (portadaFin > 0) out.push({ from: 0, dur: portadaFin, esc: 0, entra: "corte", el: (d) => (versus ? <ArranqueVersus g={g} dur={d} r={versus} /> : caraPortada ? <PortadaConCara g={g} dur={d} foto={caraPortada} /> : <Arranque g={g} dur={d} />), credito: caraPortada && !versus ? undefined : fotoPortada(g)?.credito });
         const finCine = enCine(0);
         if (finCine !== null) {
           const cq = sig();
