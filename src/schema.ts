@@ -370,5 +370,8 @@ export const COLA_TARJETA = 3;
 // perfil/usuario: foto (opcional) y @ del narrador para la tarjeta final de "sígueme" (estilo documental)
 // apertura: clip de John (2-4 s, en public/) que va antes del video; texto = la frase que dice, como subtítulo
 // cierre: clip de John que va después de la tarjeta final (video del Día, E9, desde el 16-dic)
-export type Apertura = { src: string; duracion: number; texto: string };
-export type VideoProps = { cine?: boolean; guion: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; perfil?: string | null; usuario?: string | null; apertura?: Apertura | null; cierre?: Apertura | null; seguir?: boolean };
+// tras: el clip no abre, entra después de la primera escena (video del Día desde el Día 21: primero la marca, luego la cara)
+// caraPortada: un cuadro quieto de un clip de John (en public/), sin retoques, que va en la portada del Día, debajo de la marca
+export type CaraPortada = { src: string; segundo: number };
+export type Apertura = { src: string; duracion: number; texto: string; tras?: boolean };
+export type VideoProps = { cine?: boolean; guion: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; perfil?: string | null; usuario?: string | null; apertura?: Apertura | null; cierre?: Apertura | null; seguir?: boolean; caraPortada?: CaraPortada | null };

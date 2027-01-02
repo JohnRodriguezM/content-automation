@@ -18,7 +18,8 @@
  * id), así un re-render sale igual. Los cierres (F) no se usan todavía (desde el 20-dic, cuando termine la prueba E1).
  * Video del Día (E9, John 16-dic): siempre lleva cara, aunque no traiga "cara": true. Abre con G (49, 50, 95 y 96 si el
  * Día es de una persona; las otras G si es de una empresa) y cierra con H después de la tarjeta final. Desde el Día 21
- * (John, 1-ene) abre con la marca: sin clip G, solo el cierre H.
+ * (John, 1-ene) abre con la marca y el clip G entra después de la primera escena ("tras": true); además escoge qué
+ * cuadro de sus clips, sin retoques, sale en la portada ("portada": {src, segundo}).
  *
  * Necesita rclone (remoto "drive:", raíz = carpeta "Content Automation · Videos") y ffmpeg; indexar además
  * ELEVENLABS_API_KEY_JOHN. Nunca imprime claves.
@@ -347,6 +348,19 @@ function hojasRevision(clips) {
   }
 }
 
+// Cuadros de los clips donde John queda bien para la portada (mirados uno por uno el 1-ene): número de frase, archivo y segundo
+const FOTOS_PORTADA = [[59, "59-1.mp4", 1.25], [58, "58-1.mp4", 0.75], [94, "05-2.mp4", 1.25]];
+/** Foto de John para la portada del Día: un cuadro real de uno de sus clips. Si algo falla, la portada sale sin él. */
+function fotoPortada(g, listos) {
+  const hay = FOTOS_PORTADA.filter(([, archivo]) => listos.some((x) => x.archivo === archivo));
+  if (!hay.length) return null;
+  const [, archivo, segundo] = hay[Math.floor(g.dia.n / 3 + g.dia.n) % hay.length];
+  try {
+    if (!existsSync(`public/caras/${archivo}`)) rclone("copyto", `drive:caras/listos/${archivo}`, `public/caras/${archivo}`);
+    return { src: `caras/${archivo}`, segundo };
+  } catch (e) { log(`⚠ ${g.id}: la portada sale sin John: ${String(e.message).split("\n")[0]}`); return null; }
+}
+
 async function elegir(rutaGuion) {
   await rm("public/caras/elegida.json", { force: true });
   const g = JSON.parse(await readFile(rutaGuion, "utf8"));
@@ -377,15 +391,22 @@ async function elegir(rutaGuion) {
     const apellido = g.dia.marca.trim().split(/\s+/).pop().toLowerCase();
     const suNombre = !otras.length || otras.some((p) => p.toLowerCase().includes(apellido));
     const propios = G.filter((x) => (persona ? DE_PERSONA.includes(x.numero) && (suNombre || ![50, 96].includes(x.numero)) : !DE_PERSONA.includes(x.numero)));
-    const abre = propios.length ? propios : G.filter((x) => !persona ? !DE_PERSONA.includes(x.numero) : true);
+    const nuevo = g.dia.n >= DIA_NUEVO;
+    let abre = propios.length ? propios : G.filter((x) => !persona ? !DE_PERSONA.includes(x.numero) : true);
+    if (nuevo) { // el clip va después del gancho, que ya nombró la marca: 59 ("La historia de hoy…") sirve también en los de persona, y 58 ("Vamos a presentar…") llega tarde
+      const otro = G.filter((x) => (persona ? x.numero === 59 : x.numero !== 58) && !propios.includes(x) && !DE_PERSONA.includes(x.numero));
+      const van = [...propios.filter((x) => x.numero !== 58), ...otro];
+      if (van.length) abre = van;
+    }
     const H = listos.filter((x) => x.seccion === "H");
     if (!abre.length && !H.length) return log(`${g.id}: Día sin clips de cara listos (secciones G y H): sale sin cara`);
     await mkdir("public/caras", { recursive: true });
-    // Desde el Día 21 abre con la marca, no con la cara (John, 1-ene): solo queda el cierre
-    const a = abre.length && g.dia.n < DIA_NUEVO ? bajar(fijo("clip", abre)) : null;
+    // Desde el Día 21 abre con la marca y después sale la cara (John, 1-ene)
+    const a = abre.length ? { ...bajar(fijo("clip", abre)), ...(nuevo ? { tras: true } : {}) } : null;
+    const portada = nuevo ? fotoPortada(g, listos) : null;
     const c = H.length ? bajar(fijo("cierre", H)) : null;
-    await writeFile("public/caras/elegida.json", JSON.stringify({ id: g.id, ...(a ?? {}), ...(a ? {} : { src: null }), cierre: c }) + "\n");
-    return log(`${g.id}: Día ${g.dia.n} · apertura ${a ? `#${a.numero} "${a.texto}"` : "ninguna"} · cierre ${c ? `#${c.numero} "${c.texto}"` : "ninguno"}`);
+    await writeFile("public/caras/elegida.json", JSON.stringify({ id: g.id, ...(a ?? {}), ...(a ? {} : { src: null }), cierre: c, portada }) + "\n");
+    return log(`${g.id}: Día ${g.dia.n} · ${nuevo ? `portada ${portada ? "con John" : "sin John"} · clip después de la marca` : "apertura"} ${a ? `#${a.numero} "${a.texto}"` : "ninguna"} · cierre ${c ? `#${c.numero} "${c.texto}"` : "ninguno"}`);
   }
   if (g.plantilla === "ia") {
     // Apertura de IA (I); mientras John no grabe esas frases, una genérica que no hable de marcas

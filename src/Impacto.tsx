@@ -18,7 +18,7 @@ import "@fontsource/oswald/500.css";
 import "@fontsource/oswald/700.css";
 import "@fontsource/inter/800.css";
 import React from "react";
-import { AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Easing, Freeze, Img, OffthreadVideo, Sequence, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { geoGraticule10, geoInterpolate, geoMercator, geoOrthographic, geoPath, geoDistance, geoCentroid } from "d3-geo";
 import { feature } from "topojson-client";
 import type { Feature, FeatureCollection } from "geojson";
@@ -32,7 +32,7 @@ import { esGuerra, GANANCIA } from "./plantillas";
 import { Grano, Plano, Son, bajoVoz, creditoVivo, useDatos } from "./Cine";
 import { momento, palabrasDe, type Seg } from "./cineTiempos";
 import { destape, finPortada, iniDe, primera, rafagaGancho, revelaciones, segmentosImpacto, ventanasCine } from "./impactoTiempos";
-import type { Escena, Guion, Imagen, Motion, Palabra, Timing, VideoProps } from "./schema";
+import type { Escena, Guion, Imagen, Motion, Palabra, Timing, VideoProps, CaraPortada } from "./schema";
 
 const W = 1080;
 const H = 1920;
@@ -932,22 +932,27 @@ const ordenDe = (e: Escena): ("f" | "p")[] => {
   return out;
 };
 
-export const ImpactoVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica, efectos, usuario, apertura, cierre, cine, seguir }) => {
+export const ImpactoVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, musica, efectos, usuario, apertura, cierre, cine, seguir, caraPortada }) => {
   const { fps, durationInFrames: total } = useVideoConfig();
   const nA = apertura ? Math.round(apertura.duracion * fps) : 0;
   const nC = cierre ? Math.round(cierre.duracion * fps) : 0;
   const cuerpo = total - nA - nC;
+  // Día desde el 21 (John, 1-ene: "abrir con la marca y luego mostrar mi cara"): el clip parte el video cuando termina la primera escena
+  const corte = apertura?.tras && timing.escenas.length > 1 ? iniDe(timing, fps, 1) : 0;
+  const historia = (conMusica: boolean) => <Cuerpo g={g} timing={timing} audio={audio} musica={conMusica ? musica : null} efectos={efectos} usuario={usuario ?? null} total={cuerpo} conCara={nA > 0 && !corte} cine={cine} seguir={seguir} caraPortada={caraPortada} partido={corte > 0} />;
   return (
     <AbsoluteFill style={{ background: "#121217" }}>
       {apertura && (
-        <Sequence durationInFrames={nA}>
+        <Sequence from={corte} durationInFrames={nA}>
           <CaraPartida src={apertura.src} texto={apertura.texto} dur={nA}><Arranque g={g} dur={nA} caja={PANEL} /></CaraPartida>
           <Sfx n="impacto" v={0.35} on={efectos} />
         </Sequence>
       )}
-      <Sequence from={nA} durationInFrames={cuerpo}>
-        <Cuerpo g={g} timing={timing} audio={audio} musica={musica} efectos={efectos} usuario={usuario ?? null} total={cuerpo} conCara={nA > 0} cine={cine} seguir={seguir} />
-      </Sequence>
+      {corte ? (<>
+        <Sequence durationInFrames={corte}>{historia(false)}</Sequence>
+        <Sequence from={corte + nA} durationInFrames={cuerpo - corte}><Sequence from={-corte} durationInFrames={cuerpo}>{historia(false)}</Sequence></Sequence>
+        {musica && <Sequence durationInFrames={cuerpo + nA}><MusicaPartida musica={musica} timing={timing} cuerpo={cuerpo} corte={corte} nA={nA} /></Sequence>}
+      </>) : <Sequence from={nA} durationInFrames={cuerpo}>{historia(true)}</Sequence>}
       {cierre && (
         <Sequence from={total - nC} durationInFrames={nC}>
           <CaraPartida src={cierre.src} texto={cierre.texto} dur={nC}>
@@ -964,9 +969,34 @@ export const ImpactoVideo: React.FC<VideoProps> = ({ guion: g, timing, audio, mu
   );
 };
 
+/** La música del video partido: sigue de largo por debajo del clip de John, sin cortarse ni devolverse. */
+const MusicaPartida: React.FC<{ musica: string; timing: Timing; cuerpo: number; corte: number; nA: number }> = ({ musica, timing, cuerpo, corte, nA }) => {
+  const { fps } = useVideoConfig();
+  const volumen = React.useMemo(() => volumenMusica(timing.palabras, fps, cuerpo, 0.18), [timing.palabras, fps, cuerpo]);
+  const bajo = React.useMemo(() => Math.min(...timing.palabras.slice(0, 8).map((p) => volumen(Math.round(((p.inicio + p.fin) / 2) * fps))), 0.18), [volumen, timing.palabras, fps]);
+  return <Audio src={src(musica)} loop volume={(f) => (f < corte ? volumen(f) : f < corte + nA ? bajo : volumen(f - nA)) * (GANANCIA[musica] ?? 1)} />;
+};
+
+/** Portada del Día desde el 21 (John, 1-ene: "que salga yo en la portada"): la marca arriba, grande, y John debajo. Su foto es un cuadro de sus clips, sin retoques. */
+const PortadaConCara: React.FC<{ g: Guion; dur: number; foto: CaraPortada }> = ({ g, dur, foto }) => {
+  const { fps } = useVideoConfig();
+  return (
+  <AbsoluteFill style={{ background: "#121217" }}>
+    <Arranque g={g} dur={dur} caja={PANEL} />
+    <div style={{ position: "absolute", left: 0, top: PANEL, width: W, height: H - PANEL, overflow: "hidden", borderTop: `14px solid ${AMARILLO_CARA}` }}>
+      {/* un poco más arriba que en los clips: la cuadrícula de Instagram corta por debajo de 1680 */}
+      <Freeze frame={Math.round(foto.segundo * fps)}>
+        <OffthreadVideo muted src={staticFile(foto.src)} style={{ position: "absolute", left: 0, top: -710, width: W, height: H }} />
+      </Freeze>
+    </div>
+  </AbsoluteFill>
+  );
+};
+
+const AMARILLO_CARA = "#FFD21F";
 export const PANEL = 950; // alto del tema en la pantalla partida
 /** Pantalla partida: el tema arriba (marca y pregunta desde el cuadro 0) y John hablando abajo; su frase va en la costura. */
-export const CaraPartida: React.FC<{ src: string; texto: string; dur: number; children: React.ReactNode; color?: string }> = ({ src: archivo, texto, dur, children, color = "#FFD21F" }) => {
+export const CaraPartida: React.FC<{ src: string; texto: string; dur: number; children: React.ReactNode; color?: string }> = ({ src: archivo, texto, dur, children, color = AMARILLO_CARA }) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [dur - 3, dur], [1, 0], clamp);
   return (
@@ -982,7 +1012,7 @@ export const CaraPartida: React.FC<{ src: string; texto: string; dur: number; ch
   );
 };
 
-const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; usuario: string | null; total: number; conCara: boolean; cine?: boolean; seguir?: boolean }> = ({ g, timing, audio, musica, efectos, usuario, total, conCara, cine, seguir }) => {
+const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica: string | null; efectos?: boolean; usuario: string | null; total: number; conCara: boolean; cine?: boolean; seguir?: boolean; caraPortada?: CaraPortada | null; partido?: boolean }> = ({ g, timing, audio, musica, efectos, usuario, total, conCara, cine, seguir, caraPortada, partido }) => {
   const { fps } = useVideoConfig();
   const paleta = React.useMemo(() => paletaDe(g), [g]);
   const versus = React.useMemo(() => esRivalidad(g), [g]);
@@ -1091,7 +1121,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
         return { t: pieza(v, e.imagenes[Math.max(0, nf - 1)] ?? e.imagenes[0], seed), peso: v.tipo === "mapa" || v.tipo === "globo" ? 1.9 : v.tipo === "iconos" ? 1.6 : 1.35, f: false, img: undefined };
       });
       if (i === 0) {
-        if (portadaFin > 0) out.push({ from: 0, dur: portadaFin, esc: 0, entra: "corte", el: (d) => (versus ? <ArranqueVersus g={g} dur={d} r={versus} /> : <Arranque g={g} dur={d} />), credito: fotoPortada(g)?.credito });
+        if (portadaFin > 0) out.push({ from: 0, dur: portadaFin, esc: 0, entra: "corte", el: (d) => (versus ? <ArranqueVersus g={g} dur={d} r={versus} /> : caraPortada ? <PortadaConCara g={g} dur={d} foto={caraPortada} /> : <Arranque g={g} dur={d} />), credito: fotoPortada(g)?.credito });
         const finCine = enCine(0);
         if (finCine !== null) {
           const cq = sig();
@@ -1141,6 +1171,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
     // Transiciones: cambio de escena con cortina o empuje; dentro de la escena, corte seco o zoom
     out.forEach((t, k) => {
       if (k === 0 || t.entra === "cortina" || t.fija) return;
+      if (partido && t.esc === 1 && out[k - 1].esc === 0) return; // viene del clip de John: entra en seco, sin que asome otra vez el gancho
       const r = random(`${g.id}tr${k}`);
       t.entra = t.esc !== out[k - 1].esc ? (r < 0.5 ? "empuje" : "cortina") : !t.propia && r < 0.6 ? "zoom" : "corte";
     });
@@ -1153,7 +1184,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
       caps.push({ from: ini(i), hasta: fin(i), clase: esR ? "respuesta" : primera >= 0 && i > primera ? "extra" : "pista", texto: g.escenas[i].cap ?? (recap ? `Día ${g.dia!.n}` : primera < 0 ? "" : esR ? (rev.length > 1 ? "¡Aquí está!" : "Respuesta") : i > primera ? "Y ojo" : `Pista ${i}`) });
     }
     return { tomas: out, caps, portadaFin };
-  }, [g, timing, fps, total, paleta, rev, versus, efectos, usuario, conCara, n, cines, dCine, seguir]);
+  }, [g, timing, fps, total, paleta, rev, versus, efectos, usuario, conCara, n, cines, dCine, seguir, caraPortada, partido]);
 
   const ventanaDe = (esc: number) => ventanasCine(g, timing, fps, total, conCara).find((x) => x.esc === esc);
   const finHistoria = tomas[tomas.length - 1].from;
@@ -1169,6 +1200,7 @@ const Cuerpo: React.FC<{ g: Guion; timing: Timing; audio: string | null; musica:
   const subida = rev[0] ? rev[0].f - Math.round(2 * fps) : -1;
   // Mientras está la portada o la respuesta en pantalla no hay subtítulo encima (el texto grande ya lo dice)
   const mudo: [number, number][] = [[0, portadaFin]];
+  if (partido) mudo.push([iniDe(timing, fps, 1), iniDe(timing, fps, 1) + 3]); // la última palabra del gancho no vuelve a salir después del clip
   if (!dCine) return <AbsoluteFill style={{ background: "#121217" }} />;
   return (
     <AbsoluteFill style={{ background: "#121217" }}>
