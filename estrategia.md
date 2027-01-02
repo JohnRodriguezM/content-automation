@@ -1,6 +1,6 @@
 # Estrategia vigente — John | Marcas de Colombia
 
-Actualizada: 2027-01-01 (22:19, Aprendizaje diario; después, decisiones de John de esa noche: Límites 18 y 19). La reescribe completa cada noche la tarea "Aprendizaje diario · John" (22:17, Bogotá). La bitácora de cada día queda en `aprendizajes/AAAA-MM-DD.md`.
+Actualizada: 2027-01-01 (22:19, Aprendizaje diario; después, decisiones de John de esa noche: Límites 18 y 19; 2-ene, plan de enero en "Ideas" y "Cambios"). La reescribe completa cada noche la tarea "Aprendizaje diario · John" (22:17, Bogotá). La bitácora de cada día queda en `aprendizajes/AAAA-MM-DD.md`.
 
 ## Objetivo
 
@@ -41,22 +41,22 @@ Actualizada: 2027-01-01 (22:19, Aprendizaje diario; después, decisiones de John
 
 ## Común a todas las redes (producción: lo que va en el guion)
 
-0. **Rediseño del 22-dic (John, 21-dic: "glow up total"): ADOPTADO el 28-dic.** El guion sigue "Diseño Impacto" de GUIA-GUIONES.md: fotos escogidas viéndolas (`fotos.yml`), sin clips; la primera es la marca o su tienda; `copy` y `fijado` a mano. Medición (TikTok, 20 h, marcas del calendario; al 1-ene): 22-31 dic (sin cara, n=30) segundo 2 de **65 %**, 33,0 % visto, 10,6 % lo termina, mediana **3.077**, **7 hits**; 16-21 dic (con cara, n=16) 61 %, 22,6 %, 4,5 %, 487, 0. **Seguidores por 1.000: 0,70 contra 1,25** (lo ataca E13). Coincide con sin cara, volumen de 6, primera fila e IA: no se atribuye a uno.
+0. **Rediseño del 22-dic (John, 21-dic: "glow up total"): ADOPTADO el 28-dic.** El guion sigue "Diseño Impacto" de GUIA-GUIONES.md: fotos escogidas viéndolas (`fotos.yml`), sin clips; la primera es la marca o su tienda; `copy` y `fijado` a mano. TikTok, 20 h: 22-31 dic (sin cara, n=30) 33,0 % visto, mediana **3.077**, 7 hits; 16-21 dic (con cara, n=16) 22,6 %, 487, 0. **Seguidores por 1.000: 0,70 contra 1,25** (lo ataca E13). Coincide con otros cambios: no se atribuye a uno.
 
-1. **Duración 30-35 s (78-85 palabras, 8 escenas).** TikTok, 30 días sin IA (al 1-ene): hasta 36 s mediana 1.229 (n=67); 36-41 s 577 (101); más de 41 s 323 (48). Se mantiene.
-2. **El video se decide en los primeros 12-15 s.** En los hits la gente ve 11-17 s. Gancho = dato concreto + pregunta explícita; la respuesta en la escena 6 o 7 de 8. Nada de saludo ni contexto antes del dato; nunca el país ni el dueño en la primera frase. Precio en el gancho: **E11 descartado el 29-dic** (6 contra 6: 30,3 % visto contra 38,0 %; 0,42 contra 0,68 seguidores por 1.000).
-3. **Solo marcas de `temas/marcas-primera-fila.json` (Límite 8); entre dos temas gana la categoría que más pega** (TikTok, 260 videos al 26-dic; % que pasa de 10.000): aerolíneas 62 % (n=8), telefonía 30 % (10), supermercados y tiendas 29 % (35), las demás 6-14 %, apps 0 % (14). **Desde los del 3-ene (decidido el 30-dic): de las dos rivalidades, una de "supermercados y tiendas" y la otra de energía (Terpel, Primax, Texaco, Biomax), telefonía, transporte o bebidas**, sin repetir par en 7 días, Éxito máximo 2 por semana. Por qué (TikTok, 20 h): solo supermercados 27-29 dic (n=6) mediana 4.227 y 0,48; mezcladas 22-26 dic (n=10) 7.800 y 0,87 (Instagram al revés: 4.715 y 3.026). Gasolineras: en carrusel, Primax 131.503 y 157 seguidores, Texaco 6.383 y 2; en video todavía no (Terpel contra Primax 3.560, Texaco 338). Se dice el 6-ene (3 al 5-ene contra 27-29 dic); coincide con E12. **Nada de licores, cervezas, loterías, apuestas ni tabaco** (el validador los rechaza).
-4. **Partes 2 solo de hits frescos: hasta 2 por día, 5.000 vistas en menos de 36 h en cualquier red** (nunca de carruseles), a las 14:30 y 21:45. Un hit del Límite 10 tiene la 21:45 de ese día por encima de cualquier otro; si no alcanza, la 14:30 siguiente. **Se queda** (TikTok, 20 h, 20 al 31-dic, n=17): mediana 3.649 (el calendario 3.077), 0,70 seguidores por 1.000 (0,70), 4 hits (D1 Premium contra Ara parte 2 70.659 y 39 y parte 3 38.897 y 21, D1 contra Oxxo 29.637 y 23, Olímpica contra Ara 21.105 y 28). Instagram: mediana 3.630. Partes 3 (n=4): 528, 2.376, 1.229 y 38.897; solo si la parte 2 pasó el umbral (Límite 10a). Ya escritas: **D1 Premium contra Ara parte 4 (2-ene, 14:30), DeTodito parte 2 (2-ene, 21:45) y Alkosto contra Homecenter parte 3 (3-ene, 14:30)**.
-5. **Volumen: el que fijó John (Límites 5 y 12).** 4 de marcas y 2 de IA al día, más partes 2. Medido el 26-dic: más vistas por video, no más seguidores por día.
-6. **La 07:30 es la historia de UNA marca de las categorías que pegan (desde el 29-dic; vía libre): aerolíneas (Avianca, Latam, JetSmart, Wingo, Satena, Clic), luego telefonía (Claro, Movistar, Tigo, WOM, ETB, DirecTV) y transporte masivo; un supermercado solo si no está en las rivalidades del día.** Sin repetir marca en 7 días; cierra anunciando la rivalidad de las 12:30. Por qué: esas categorías, 41 % pasa de 10.000 (n=29); las demás, 8 % (154). Antes (22-28 dic) 753; se esperaba 3.000. Con 20 h: Avianca 2.418, Movistar 2.477, Clic 646 (n=3, mediana 2.418); Satena 4.082 y 4 seguidores a las 15 h. Se mide el 3-ene.
+1. **Duración 30-35 s (78-85 palabras, 8 escenas).** TikTok, 30 días: hasta 36 s mediana 1.229 (n=67); 36-41 s 577; más de 41 s 323.
+2. **El video se decide en los primeros 12-15 s.** En los hits la gente ve 11-17 s. Gancho = dato concreto + pregunta explícita; la respuesta en la escena 6 o 7 de 8. Nada de saludo ni contexto antes del dato; nunca el país ni el dueño en la primera frase. Precio en el gancho: **E11 descartado el 29-dic** (30,3 % visto contra 38,0 %).
+3. **Solo marcas de `temas/marcas-primera-fila.json` (Límite 8); entre dos temas gana la categoría que más pega** (TikTok, 260 videos al 26-dic; % que pasa de 10.000): aerolíneas 62 % (n=8), telefonía 30 % (10), supermercados y tiendas 29 % (35), las demás 6-14 %, apps 0 % (14). **Desde los del 3-ene (decidido el 30-dic): de las dos rivalidades, una de "supermercados y tiendas" y la otra de energía (Terpel, Primax, Texaco, Biomax), telefonía, transporte o bebidas**, sin repetir par en 7 días, Éxito máximo 2 por semana. Por qué (TikTok, 20 h): solo supermercados 27-29 dic (n=6) mediana 4.227; mezcladas 22-26 dic (n=10) 7.800 (Instagram al revés: 4.715 y 3.026). Gasolineras: pegan en carrusel (Primax); en video todavía no. Se dice el 6-ene (3 al 5-ene contra 27-29 dic); coincide con E12. **Nada de licores, cervezas, loterías, apuestas ni tabaco** (el validador los rechaza).
+4. **Partes 2 solo de hits frescos: hasta 2 por día, 5.000 vistas en menos de 36 h en cualquier red** (nunca de carruseles), a las 14:30 y 21:45. Un hit del Límite 10 tiene la 21:45 de ese día por encima de cualquier otro; si no alcanza, la 14:30 siguiente. **Se queda** (TikTok, 20 h, 20 al 31-dic, n=17): mediana 3.649 (el calendario 3.077), 0,70 seguidores por 1.000 (igual), 4 hits. Instagram: mediana 3.630. Partes 3 (n=4): 528, 2.376, 1.229 y 38.897; solo si la parte 2 pasó el umbral (Límite 10a). Ya escritas: **D1 Premium contra Ara parte 4 (2-ene, 14:30), DeTodito parte 2 (2-ene, 21:45) y Alkosto contra Homecenter parte 3 (3-ene, 14:30)**.
+5. **Volumen: el que fijó John (Límites 5 y 12).** 4 de marcas y 2 de IA al día, más partes 2.
+6. **La 07:30 es la historia de UNA marca de las categorías que pegan (desde el 29-dic; vía libre): aerolíneas (Avianca, Latam, JetSmart, Wingo, Satena, Clic), luego telefonía (Claro, Movistar, Tigo, WOM, ETB, DirecTV) y transporte masivo; un supermercado solo si no está en las rivalidades del día.** Sin repetir marca en 7 días; cierra anunciando la rivalidad de las 12:30. Por qué: 41 % de esas pasa de 10.000 (n=29); las demás, 8 %. Antes (22-28 dic) 753; se esperaba 3.000. Con 20 h: mediana 2.418 (n=3). Se mide el 3-ene.
 7. **Cierres (E1).** 07:30: **"Sígueme, que ya viene X contra Y." (la rivalidad de las 12:30; `promesa` = "X contra Y"; John, 28-dic)**; 10:30 el Día; 12:30 y 19:30 bando (Límite 9); partes 2 envío; IA, el de GUIA-IA.md. Seguidores por 1.000 (TikTok, 30 días, sin IA): promesa 1,60 (n=40), bando 1,02 (105), envío 0,93 (36), Día 1,21 (16). Se mide el 3-ene.
 8. **Ángulo latinoamericano (E6, adoptado el 19-dic): en pausa del 22-dic al 4-ene**; vuelve el 5-ene, máximo 1 por día. Mientras, puede ir como rivalidad de 12:30 o 19:30 con "angulo": "latam".
 9. **Textos y hashtags (22-dic): se quedan.**
-10. **Exprimir hits (Límite 10).** Partes 2: ver regla 4. **D1 Premium contra Ara ha pegado tres veces en TikTok (63.081, 70.659 y 38.897; 94 seguidores)**; siguen su parte 4 y Oxxo contra Ara (2-ene). **Alkosto contra Homecenter: 23.344 y 8 seguidores; su parte 2 (1-ene), 29.061 y 14 en 8 h, 49,6 % visto, 70 comentarios, y 15.323 en Instagram**: parte 3 el 3-ene y **Homecenter contra Easy el 4-ene a las 12:30**.
+10. **Exprimir hits (Límite 10).** Partes 2: ver regla 4. **D1 Premium contra Ara ha pegado tres veces en TikTok (94 seguidores)**; siguen su parte 4 y Oxxo contra Ara (2-ene). **Alkosto contra Homecenter: su parte 2 (1-ene), 78.173 y 46 seguidores en 17 h**: parte 3 el 3-ene y **Homecenter contra Easy el 4-ene a las 12:30**.
 11. **Mejoras de la vía libre (27-dic al 3-ene; una línea por mejora: qué, por qué, qué se espera, si sirvió).**
-   - 27-dic · Instagram: archivo de las 21:30 con hits de TikTok inéditos allá: Millonarios 21.293, Copetran 1.573, El Corral contra McDonald's 3.572, D1 quién fabrica 2.534 y **DeTodito, en versión nueva y corta, 13.642** (n=5, mediana 3.572).
+   - 27-dic · Instagram: archivo de las 21:30 con hits de TikTok inéditos allá: mediana 3.572 (n=5); los mejores, Millonarios 21.293 y **DeTodito, en versión nueva y corta, 13.642**.
    - 28-dic · IA: entrada de cine como la de marcas. **No sirvió** (segundo 2 de 47 %, igual que la vieja): devuelta desde el 1-ene. El 4-ene se leen aparte.
-   - 28-dic · Instagram: **archivo también a las 07:30 del 29-dic al 3-ene (John)**, de `fijos`. Se espera 3.000 de mediana. Con 20 h: 1.006, 2.903 y 1.755 (n=3, mediana 1.755: por debajo); Gatorade 2.736 a las 15 h. Se dice el 3-ene.
+   - 28-dic · Instagram: **archivo también a las 07:30 del 29-dic al 3-ene (John)**, de `fijos`. Se espera 3.000 de mediana. Con 20 h: mediana 1.755 (n=3: por debajo). Se dice el 3-ene.
    - 28-dic · Instagram, por estrenar: mensaje privado al que comenta la palabra (campo `dm`); apagado hasta que John conecte Instagram en Zernio.
    - 30-dic · Producción (sesión de mejora): la foto del gancho entra con su palabra (`al`), desde Clic (31-dic), en los dos grupos de E12; se dice el 4-ene.
    - 30-dic · YouTube: el título de los de IA dice de qué IA habla (`youtube.titulo`); se dice el 4-ene.
@@ -65,8 +65,7 @@ Actualizada: 2027-01-01 (22:19, Aprendizaje diario; después, decisiones de John
    - **31-dic · Producción (Aprendizaje): Homecenter contra Easy, 12:30 del 4-ene** (Límite 10b; ya escrita, con gancho E12). Es la de "tiendas" de la regla 3; la 19:30 es Wingo contra JetSmart, con franja. Se espera pasar de 5.000 en TikTok; se dice el 5-ene.
    - **1-ene · Instagram (sesión de mejora): 21:30 del 4 al 6-ene con versiones nuevas y cortas de tres hits de TikTok que allá salieron con la cuenta chica:** Éxito (336.282 en TikTok; 542 allá), Arturo Calle (104.402; 3.308) y Alpina (81.284; 2.451). El 7, Caja Social. Se espera 5.000 de mediana; se dice el 7-ene y, si sirve, siguen más.
    - **1-ene · Producción (sesión de mejora): la 19:30 del 5-ene ya está: Texaco contra Primax** (lo preguntó un seguidor). El Radar no la llena; la 12:30 de ese día va de supermercados (regla 3).
-   - **1-ene · TikTok (Aprendizaje): un carrusel sobrio de Biomax el 4-ene a las 20:45, antes de la reserva (que se corre un puesto).** Lo arma la sesión de mejora: "¿De quién es Biomax?" con los datos ya verificados de `2026-12-13-primax-uno-corp-parte-2` (o ese guion tal cual), respuesta en la última lámina, y su entrada en `noche` de `temas/carruseles-12.json`. Por qué: el de Primax (sobrio, 20:45) va en 131.503 vistas y 157 seguidores (todos los videos del 28-dic al 1-ene, 137), y Biomax es del mismo dueño. En contra: ese guion en video hizo 428 y 0. Se espera 10.000 vistas y 10 seguidores a 20 h; se dice el 6-ene.
-   - 1-ene · Producción: el validador frena los errores que se corregían a mano.
+   - **1-ene · TikTok (Aprendizaje): un carrusel sobrio de Biomax el 4-ene a las 20:45, antes de la reserva (que se corre un puesto).** Lo arma la sesión de mejora: "¿De quién es Biomax?" con los datos ya verificados de `2026-12-13-primax-uno-corp-parte-2` (o ese guion tal cual), respuesta en la última lámina, y su entrada en `noche` de `temas/carruseles-12.json`. Por qué: el de Primax, del mismo dueño, va en 143.327 vistas y 171 seguidores. En contra: ese guion en video hizo 428 y 0. Se espera 10.000 vistas y 10 seguidores a 20 h; se dice el 6-ene.
 
 **Experimentos de producción activos:**
 - **E12 · Gancho en negativo (John lo aprobó el 27-dic; 2 al 15-ene → decide el 16-ene; no se cruza con otro experimento de gancho).** Hipótesis: negar lo que la gente cree sube el % que sigue en el segundo 3. Base: con negativo 19 % pasa de 10.000 contra 12 % (n=247, p=0,22). Qué cambia, solo la primera frase de 07:30, 12:30 y 19:30: **días pares (2-14 ene) en negativo**, `"E12"`; **impares (3-15 ene) el de siempre**, `"E12-control"`. Moldes: (1) "X no la hace X" o "X ya no es de X"; (2) "X cerró", "X perdió" o "X no pudo. Y…", con un hecho público de este año; (3) un cobro de hoy con su valor exacto, solo si es noticia o lo paga casi todo el mundo. El molde 3 va de último (por E11). El negativo va contra la creencia o lo que pasó, con dato verificado; nunca contra la marca ni contra quien ve. Después, la pregunta; la respuesta al final. Métrica (TikTok, 20 h, 21 contra 21): % en el segundo 3; si gana por 6 puntos o más, pasa a regla. También comentarios y seguidores por 1.000. No toca el Día, la IA, las partes 2 ni los hits.
@@ -80,16 +79,16 @@ Actualizada: 2027-01-01 (22:19, Aprendizaje diario; después, decisiones de John
 
 **Papel:** fábrica de hits. Ahí se prueba qué tema pega; lo que gana pasa al archivo de Instagram. **Métrica:** seguidores por día; por video, % visto (señal temprana) y seguidores por cada 1.000 vistas. **Público** (9-dic): 88,2 % Colombia, 62 % de 35 años o más.
 
-1. **Señal temprana de hit en TikTok: % del video visto** (y el segundo 2). 30 días (201, al 25-dic): menos de 20 % → 0 hits (n=25); 20-30 % → 10 (131); 30 % o más → 13 (45).
-2. **Rivalidades: dos al día, 12:30 y 19:30 (Límite 9).** 19:30, la de más vistas en 30 días (3.526, n=30). Seguidores por 1.000, 11-24 dic: rivalidades 0,67 (n=24), historias 1,48 (n=87).
-3. **Comentarios (`GUIA-COMENTARIOS.md` manda).** Vuelve a escribir el 31 % con pregunta abierta, 13 % sin; contestando en 30 min 25 %, después de 12 h 15 %. **Meta al 5-ene: 28 %**; se mide el 4-ene. Likes máximo 20 por corrida; ocultas no se reintentan (E2). Ocultas: 0 desde el 8-dic. 1-ene: 117 respuestas, 83 likes, 0 errores.
+1. **Señal temprana de hit en TikTok: % del video visto** (y el segundo 2). Hits (201 videos): menos de 20 % → 0 de 25; 20-30 % → 10 de 131; 30 % o más → 13 de 45.
+2. **Rivalidades: dos al día, 12:30 y 19:30 (Límite 9).** 19:30, la de más vistas en 30 días (3.526, n=30). Seguidores por 1.000: rivalidades 0,67, historias 1,48 (11-24 dic).
+3. **Comentarios (`GUIA-COMENTARIOS.md` manda).** Vuelve a escribir el 31 % con pregunta abierta, 13 % sin; contestando en 30 min 25 %, después de 12 h 15 %. **Meta al 5-ene: 28 %**; se mide el 4-ene. Likes máximo 20 por corrida; ocultas no se reintentan (E2). Ocultas: 0 desde el 8-dic.
 
 **Experimento activo de TikTok: T1 · Carruseles de hits de "¿de quién es?", con dos diseños (28-dic, 20:45 → 3-ene; decide el 4-ene).** Por qué: pegan los de "¿de quién es?" (Vive 100 115.026 y 107 seguidores). Qué cambia: 12:00 y 20:45 salen de `temas/carruseles-12.json` (7 sobrios, 6 de color). Métrica: vistas y seguidores a 20 h, sobrio contra color. Van (20 h): **sobrio n=4, mediana 18.944, 205 seguidores** (**Primax 131.503 y 157, el mejor carrusel de la cuenta**; Falabella 33.255 y 47, Oxxo 4.634 y 1, Bancolombia y Sura 580 y 0); **color n=4, mediana 7.848, 11** (Coca-Cola FEMSA 12.791 y 8, TransMilenio 9.959 y 2, Claro 5.738 y 1, JetSmart 3.724 y 0). Sin Primax, 48 en 3. Makro (sobrio) 3.773 a las 10 h. La reserva ya es sobria.
 
 **Observaciones:**
-- **Días en TikTok (sin carruseles; vistas y seguidores de lo publicado ese día, al 1-ene):** 30-dic 33.148, 13 · **31-dic 9 videos, 47.120, 24 (mejor D1 Premium contra Ara parte 3, 38.897 y 21; peor IA Gemini 305)**; carruseles del 31: 10.372 y 2.
+- **Días en TikTok (sin carruseles; vistas y seguidores de lo publicado ese día, al 1-ene):** **31-dic 9 videos, 47.120, 24 (mejor D1 Premium contra Ara parte 3, 38.897 y 21; peor IA Gemini 305)**.
 - **Franjas, 30 días (sin IA; mediana, 20 h, al 1-ene):** 07:30 616 (n=30), 10:30 359 (26), 12:30 990 (28), 14:30 1.424 (22), 16:30 366 (15), 19:30 3.526 (30), 21:00 300 (11), 21:45 3.338 (20).
-- **Carruseles de TikTok:** hasta el 21-dic, 12:00 mediana 4.820 (n=9); 22-27 dic (n=12) 803; con T1 (n=8 con 20 h) 7.849.
+- **Carruseles de TikTok:** hasta el 21-dic, 12:00 mediana 4.820 (n=9); 22-27 dic (n=12) 803; con T1 (n=8) 7.849.
 
 ## Instagram
 
@@ -109,13 +108,13 @@ Actualizada: 2027-01-01 (22:19, Aprendizaje diario; después, decisiones de John
 
 **Papel:** laboratorio del ángulo latinoamericano y del primer segundo. **Métrica:** suscriptores por día; por video, el % que se queda viendo (YouTube Studio) y vistas. El dato por video de Zernio se queda corto. **Desde el 28-dic el canal se enfoca en IA (John): 2 de IA (16:30 y 21:00) y 1 de marcas (12:30), 3 al día.** Se mide el 4-ene: vistas por video y suscriptores por día contra 22-27 dic (IA mediana 626, n=14; marcas 392, n=13).
 
-1. **El público de YouTube no es colombiano:** Colombia 18,2 %, México 12 %, Perú 10,6 %, España 10,5 %, Argentina 8 % (28 días al 10-dic).
+1. **El público de YouTube no es colombiano:** Colombia 18,2 %, México 12 %, Perú 10,6 %, España 10,5 %, Argentina 8 %.
 2. **El video se pierde en el primer segundo:** se queda el 40,5 %.
 
 **Experimento activo de YouTube:** el enfoque en IA (arriba). 22-31 dic: IA mediana 490 (n=21), marcas 353 (16); no se concluye por video.
 
 **Observaciones:**
-- **Suscriptores:** 38 (+0 desde el 29-dic; dato de las 6:31, atrasado ~16 h).
+- **Suscriptores:** 38 (+0 desde el 29-dic).
 
 ## Facebook
 
@@ -123,6 +122,13 @@ Actualizada: 2027-01-01 (22:19, Aprendizaje diario; después, decisiones de John
 
 ## Ideas por probar (en orden)
 
+**Plan de enero, lo automático, por impacto (2-ene; cifras de TikTok al 2-ene, 20 h). Van antes que las demás:**
+- **P1. Partes 2 y 3 con el molde "su dueño tiene otra marca que usas. ¿Cuál?"** (sin decir quién es el dueño; la marca escondida sale en la escena 6 o 7), dentro de la regla 4. Por qué: los tres videos de ~78.000 lo usan; las partes 2 dan 9,7 seguidores por video (n=36), el calendario 4,9. No salva un tema que no pegó.
+- **P2. Solo si John lo decide el 4-ene: las dos franjas de IA de TikTok e Instagram pasan a historias de una marca** de las categorías que pegan (regla 6).
+- **P3. Después de leer T1 (4-ene): cuando un carrusel de una sola marca pase de 10.000, otro del mismo dueño o sector en 3 días.** Por qué: una sola marca 18,3 seguidores por carrusel (n=22; 6,0 sin los dos mejores), duelos 0,8 (n=16).
+- **P4. Instagram, 21:30: si Éxito, Arturo Calle y Alpina (4 al 6-ene) pasan de 5.000 de mediana, seguir todo enero** con versiones cortas de hits de TikTok (archivo desde el 22-dic: 3.956, n=11).
+
+**Las demás:**
 1. (Instagram) Collab con la marca en los reels con Instagram verificado (no las del Día).
 2. **"La balota" (John, 8-dic):** 1-1,5 s de balotera con el logo al abrir. Sin sorteos.
 4. Rehacer con otro gancho los masivos con menos de 20 % visto.
@@ -131,12 +137,19 @@ Actualizada: 2027-01-01 (22:19, Aprendizaje diario; después, decisiones de John
 
 ## Cambios que necesitan código o a John
 
+**Plan de enero, lo de John, por impacto (2-ene; detalle en el documento "plan-enero-2027" del proyecto):**
+- (John, esta semana) **Colaboraciones:** el sí y el usuario del aliado, 2-3 reels Collab por semana con temas ya probados, y 5 mensajes a creadores (doc "Colaboraciones para crecer · John"). Cada reel debería dejar 35-50 seguidores; se mide a 48 h.
+- (John) **Perfil de Instagram:** devolver a la biografía la línea que dice de qué es la cuenta (hoy no está).
+- (John) **Historias:** 5 días a la semana, una secuencia de 2-3 con encuesta o quiz, y compartir el Día a diario. Base: 3.007 vistas por semana.
+- (John) **Conectar Instagram en Zernio:** sin eso no se prende el mensaje privado a quien comenta.
+- (John) **Primer evento con experto:** 3 invitaciones con el kit del mismo documento.
+
+**Lo demás:**
 - (John, E9) **Cuando una marca o persona de la serie comente o acepte el collab, contestar en persona**. **Mandar cada día el mensaje privado a la marca o persona del Día** (el Radar deja el borrador en su mensaje).
 - Etiqueta de IA encendida (John, 22-dic); no se apaga.
 - (Código) **Partes 2 atrasadas se omiten** (19-dic): que salgan en la siguiente franja libre.
 - (John, 2-ene) **Facebook a 5 o 6 reels al día:** los demás no los reparte (arriba, "Facebook").
 - (Código) **YouTube: Shorts de marcas con 39-243 vistas**: revisar si salen bloqueados o sin indexar (música, título).
-- (John, en enero; no antes) Aliado: 2-3 reels Collab por semana (doc "Colaboraciones para crecer · John").
 - (Sesión de mejora, 2 o 3-ene) **Carrusel de Biomax, 4-ene 20:45** (regla 11).
 - (John, 4-ene) **Para decidir ese día; hasta entonces no se toca (John, 1-ene: "esperemos al 4").** **IA:** TikTok 0,14 seguidores por video contra 7,2. **Carruseles T1:** sobrio 205 seguidores en 4 (157 de Primax) contra 11 en 4 de color. **Rediseño:** mediana 3.077 (antes 487), pero 0,70 seguidores por 1.000 (antes 1,25).
 
@@ -147,17 +160,10 @@ Actualizada: 2027-01-01 (22:19, Aprendizaje diario; después, decisiones de John
 | Fecha | TikTok | Instagram | Facebook | YouTube | Total |
 |---|---|---|---|---|---|
 | 2026-12-10 | 1.957* | 1.181 | 19 | 11* | 3.168 |
-| 2026-12-21 | 2.526 (6:54*) | 1.865 | 22 | 23 (6:54*) | 4.436 |
-| 2026-12-22 | 2.545 (11:05*) | 1.896 | 23 | 22 (11:05*) | 4.486 |
-| 2026-12-23 | 2.571 (7:25*) | 1.920 | 23 | 25 (7:25*) | 4.539 |
-| 2026-12-24 | 2.611 (7:33*) | 1.948 | 25 | 29 (7:33*) | 4.613 |
-| 2026-12-25 | 2.646 (5:46*) | 2.010 | 26 | 29 (5:46*) | 4.711 |
-| 2026-12-26 | 2.689 (5:58*) | 2.044 | 27 | 31 (5:58*) | 4.791 |
 | 2026-12-27 | 2.735 (7:09*) | 2.062 | 30 | 33 (7:09*) | 4.860 |
-| 2026-12-28 | 2.800 (6:59*) | 2.098 | 30 | 37 (6:59*) | 4.965 |
 | 2026-12-29 | 2.866 (6:14*) | 2.112 | 38 | 38 (6:14*) | 5.054 |
 | 2026-12-30 | 2.952 (7:21*) | 2.136 | 38 | 38 (7:21*) | 5.164 |
 | 2026-12-31 | 3.055 (8:58*) | 2.156 | 40 | 38 (8:58*) | 5.289 |
 | 2027-01-01 | 3.122 (6:31*) | 2.194 | 40 | 38 (6:31*) | 5.394 |
 
-Al 1-ene: 5.394. Ganados en el día: +105 (TikTok +67, dato de las 6:31, atrasado ~16 h; Instagram +38; Facebook y YouTube 0, este atrasado). Ritmo de 7 días (25-dic al 1-ene): ~98 por día (TikTok ~68, Instagram ~26, Facebook ~2, YouTube ~1). Faltan 4.606 para el 31-ene.
+Al 1-ene: 5.394. Ganados en el día: +105 (TikTok +67; Instagram +38; Facebook y YouTube 0, este atrasado). Ritmo de 7 días (25-dic al 1-ene): ~98 por día (TikTok ~68, Instagram ~26, Facebook ~2, YouTube ~1). Faltan 4.606 para el 31-ene.
