@@ -7,7 +7,7 @@ const DISP = (piel: string) => (piel === "hogar" ? { familia: SERIF, peso: 400, 
 
 /** Dónde queda el producto en el estudio: lo más grande que quepa, pegado al borde si la foto lo cortó */
 export const posHeroe = (s: { w: number; h: number; cortado: any }, k = 1, piso = PISO): Pos => {
-  const r = s.h / s.w; const anchoMax = r > 1.15 ? 760 : r > 0.85 ? 900 : 1040; let w = Math.min(anchoMax, 1000 / r) * k; let x = 540;
+  const r = s.h / s.w; const anchoMax = r > 1.15 ? 760 : r > 0.85 ? 900 : 1040; let w = Math.min(anchoMax, 960 / r) * k; let x = 540;
   if (s.cortado?.izq && !s.cortado?.der) { w = Math.max(w, 980); x = w / 2 - 6; } else if (s.cortado?.der && !s.cortado?.izq) { w = Math.max(w, 980); x = 1086 - w / 2; } else if (s.cortado?.izq && s.cortado?.der) { w = 1096; }
   return { x, base: piso, ancho: w };
 };
@@ -21,7 +21,7 @@ const tintaEstudio = (piel: string, acento: string) => (piel === "hogar" ? mezcl
 /** Cuadro de portada: lo mismo que se ve al terminar el gancho */
 export const Heroe: React.FC<{ e: Escena; f: number; quieto?: boolean; k?: number }> = ({ e, f, quieto, k = 1 }) => {
   const p = useP(); const s = p.fotos[e.foto ?? 0].sujeto!; const pos = posHeroe(s, k); const g = quieto ? 999 : f; const h = (pos.ancho * s.h) / s.w; const D = DISP(p.piel); const tin = tintaEstudio(p.piel, p.marca.acento);
-  const techo = 322; const lin: string[] = e.grande; const altoH = Math.min(PISO - h * 0.9 - techo + 20, lin.length > 1 ? 560 : 400); const alto = Math.max(lin.length > 1 ? 400 : 300, Math.min(700, PISO - h * (lin.length > 1 ? 0.87 : 0.74) - techo));
+  const techo = 322; const lin: string[] = e.grande; const r = s.h / s.w, dos = lin.length > 1; const tapa = r > 0.85 ? (dos ? 0.97 : 0.88) : r > 0.7 ? (dos ? 0.92 : 0.81) : dos ? 0.87 : 0.74; // cuánto del alto del producto queda por debajo del nombre: los de frente tapan más, así que el nombre baja menos const altoH = Math.min(PISO - h * 0.9 - techo + 20, lin.length > 1 ? 560 : 400); const alto = Math.max(dos ? (r > 0.85 ? 330 : 400) : 300, Math.min(700, PISO - h * tapa - techo));
   return (<>
     <div style={{ position: "absolute", left: 40, top: p.piel === "hogar" ? Math.max(techo - 20, PISO - h * 0.9 - altoH) : techo }}><Gigante lineas={lin} ancho={1000} alto={p.piel === "hogar" ? altoH : alto} color={tin} f={g} {...D} sombra={p.piel === "hogar" ? undefined : `0 0 26px ${alfa(p.marca.acento, 0.6)}`} /></div>
     <div style={{ position: "absolute", left: 0, right: 0, top: 236, display: "flex", justifyContent: "center" }}><Etiqueta t={e.sobre} color={p.piel === "hogar" ? tin : mezcla(p.marca.acento, "#FFFFFF", 0.45)} f={g} d={6} s={34} /></div>
@@ -62,7 +62,7 @@ const numero = (v: string, f: number, a: number, b: number) => { const m = v.mat
 export const Dato: React.FC<{ e: Escena }> = ({ e }) => {
   const f = useCurrentFrame(); const p = useP(); const i = e.foto ?? 0; const s = p.fotos[i].sujeto; const hogar = p.piel === "hogar"; const A = p.marca.acento; const papel = hogar ? mezcla("#F4EDE3", A, 0.05) : "#F2F0EB"; const noche = mezcla(p.marca.fondo, A, 0.1);
   const fondo = e.tono === "acento" ? A : e.tono === "papel" ? papel : noche; const tinta = sobre(fondo); const D = DISP(p.piel); const txt = numero(e.valor, f, 3, 17);
-  const lado = e.lado as "izq" | "der" | "cen"; const r = s ? s.h / s.w : 1; const zoom = e.zoom ?? (r > 1 ? 1.15 : 1.55); const an = s ? posHeroe(s).ancho * zoom : 0; const corre = lado === "izq" ? an * 0.17 : lado === "der" ? -an * 0.17 : 0;
+  const lado = e.lado as "izq" | "der" | "cen"; const r = s ? s.h / s.w : 1; const zoom = e.zoom ?? (r > 1 ? 1.15 : 1.55); const an = s ? Math.min(posHeroe(s).ancho * zoom, 1210 / r) : 0; const corre = lado === "izq" ? an * 0.17 : lado === "der" ? -an * 0.17 : 0;
   const ent = iv(f, 0, 11, 1, 0), sal = iv(f, e.dur - 5, e.dur, 0, 1, (x) => x * x); const dir = e.dir ?? 1; const x = 540 + corre + ent * 1500 * dir - sal * 1500 * dir - interpolate(f, [0, e.dur], [18, -18]) * dir; const bar = Math.max(f < 9 ? 1 - f / 9 : 0, sal > 0 ? sal * 1.4 : 0);
   const linea = e.tono === "acento" ? tinta : A; const base = 1770; const tope = s ? base - (an * s.h) / s.w : 1100; const altoN = Math.max(hogar ? 250 : 250, Math.min(hogar ? 400 : 600, (tope - 322) / (hogar ? 0.94 : 0.84)));
   return (
@@ -121,7 +121,8 @@ const Rodillo: React.FC<{ t: string; fs: number; color: string; f: number; famil
 };
 /** 4b. El precio que publicaron */
 export const Precio: React.FC<{ e: Escena }> = ({ e }) => {
-  const f = useCurrentFrame(); const p = useP(); const i = e.foto ?? 0; const s = p.fotos[i].sujeto; const hogar = p.piel === "hogar"; const D = DISP(p.piel); const fs = ajustar(e.valor, 980, hogar ? 210 : 330, D.familia, D.peso); const pos = s ? posHeroe(s) : null; const em = interpolate(f, [0, e.dur], [1, 1.06]); const tin = tintaEstudio(p.piel, p.marca.acento);
+  const f = useCurrentFrame(); const p = useP(); const i = e.foto ?? 0; const s = p.fotos[i].sujeto; const hogar = p.piel === "hogar"; const D = DISP(p.piel); const fs = ajustar(e.valor, 980, hogar ? 210 : 330, D.familia, D.peso); const em = interpolate(f, [0, e.dur], [1, 1.06]); const tin = tintaEstudio(p.piel, p.marca.acento);
+  const pos = s ? posHeroe(s) : null; if (pos && s) { const cabe = PISO - (350 + fs * (hogar ? 1.02 : 1.36) + (e.extra ? 70 : 0)); pos.ancho *= Math.min(1, cabe / ((pos.ancho * 1.06 * s.h) / s.w)); } // el precio se lee completo
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
       {s ? <Estudio f={f + 40} enciende={-20} variante={p.semilla + 1} /> : <FotoViva i={i} f={f} k={e.k} oscuro={0.55} />}

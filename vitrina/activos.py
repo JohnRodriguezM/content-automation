@@ -93,6 +93,13 @@ def objeto(img, n, out, borra=()):
     return {"w": int(sw), "h": int(sh), "caja": [round(X0 / w, 4), round(Y0 / h, 4), round((X1 - X0) / w, 4), round((Y1 - Y0) / h, 4)],
             "cortado": {"izq": bool(x0 <= w * .012), "der": bool(x1 >= w * .988), "aba": bool(y1 >= h * .988), "arr": bool(y0 <= h * .012)}}
 
+def limpiar(img, zonas):
+    """Borra letreros puestos encima de la foto (zonas x0,y0,x1,y1 en %). Casi siempre la letra es blanca; si no, la encuentra por contraste con lo que la rodea. Rellena con el fondo"""
+    h, w = img.shape[:2]; g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY); k = min(255, max(31, int(min(h, w) * .07) | 1)); med = cv2.medianBlur(g, k).astype(np.float32); g = g.astype(np.float32); blanco = (img.min(2) > 212) & (g - med > 10); puro = img.min(2) > 242; m = np.zeros((h, w), np.uint8)
+    for x0, y0, x1, y1 in zonas:
+        a, b, c, d = int(h * y0 / 100), int(h * y1 / 100), int(w * x0 / 100), int(w * x1 / 100); z = blanco[a:b, c:d] | (puro[a:b, c:d] if puro[a:b, c:d].mean() < .2 else False); m[a:b, c:d] = (z if z.mean() > .004 else np.abs(g - med)[a:b, c:d] > 16).astype(np.uint8) * 255
+    r = max(3, int(w / 210)); m = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))); return cv2.inpaint(img, m, max(4, r), cv2.INPAINT_TELEA)
+
 def planos(img, n, out):
     """Mapa de profundidad suave (claro = cerca), para que la cámara se mueva dentro de la foto"""
     h, w = img.shape[:2]; k = 640 / max(h, w); d = cv2.resize(profundidad(img), None, fx=k, fy=k, interpolation=cv2.INTER_AREA); d = cv2.dilate(d, np.ones((3, 3), np.uint8))
@@ -110,6 +117,7 @@ def main(ent, out):
     for i, f in enumerate(sp["fotos"]):
         f = {"archivo": f} if isinstance(f, str) else f; img = cv2.imread(f"{ent}/{f['archivo']}"); n = f"f{i}"
         if img is None: raise SystemExit(f"no se pudo leer la foto {i + 1}")
+        if f.get("limpia"): img = limpiar(img, f["limpia"])
         if f.get("recorte"): a, b, c, d = f["recorte"]; h, w = img.shape[:2]; img = img[int(h * a / 100):int(h * (100 - b) / 100), int(w * c / 100):int(w * (100 - d) / 100)]
         h, w = img.shape[:2]; k = 1440 / w if w < 1440 else min(1, 1800 / max(h, w)); img = cv2.resize(img, None, fx=min(k, 2), fy=min(k, 2), interpolation=cv2.INTER_LANCZOS4 if k > 1 else cv2.INTER_AREA)
         h, w = img.shape[:2]; cv2.imwrite(f"{out}/{n}-original.jpg", img, [cv2.IMWRITE_JPEG_QUALITY, 88]); me = mejorar(img, f.get("mejora", 1)); cv2.imwrite(f"{out}/{n}.jpg", me, [cv2.IMWRITE_JPEG_QUALITY, 90])
