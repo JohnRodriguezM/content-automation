@@ -62,9 +62,9 @@ const numero = (v: string, f: number, a: number, b: number) => { const m = v.mat
 export const Dato: React.FC<{ e: Escena }> = ({ e }) => {
   const f = useCurrentFrame(); const p = useP(); const i = e.foto ?? 0; const s = p.fotos[i].sujeto; const hogar = p.piel === "hogar"; const A = p.marca.acento; const papel = hogar ? mezcla("#F4EDE3", A, 0.05) : "#F2F0EB"; const noche = mezcla(p.marca.fondo, A, 0.1);
   const fondo = e.tono === "acento" ? A : e.tono === "papel" ? papel : noche; const tinta = sobre(fondo); const D = DISP(p.piel); const txt = numero(e.valor, f, 3, 17);
-  const lado = e.lado as "izq" | "der" | "cen"; const r = s ? s.h / s.w : 1; const zoom = e.zoom ?? (r > 1 ? 1.15 : 1.55); const an = s ? Math.min(posHeroe(s).ancho * zoom, 1210 / r) : 0; const corre = lado === "izq" ? an * 0.17 : lado === "der" ? -an * 0.17 : 0;
+  const lado = e.lado as "izq" | "der" | "cen"; const r = s ? s.h / s.w : 1; const zoom = e.zoom ?? (r > 1 ? 1.15 : 1.55); const deci = /(^|\D)\d[.,]\d{1,2}(?!\d)/.test(e.valor); /* "3.6" sin su punto se lee 36 */ const an = s ? Math.min(posHeroe(s).ancho * zoom, (deci ? 1040 : 1210) / r) : 0; const corre = lado === "izq" ? an * 0.17 : lado === "der" ? -an * 0.17 : 0;
   const ent = iv(f, 0, 11, 1, 0), sal = iv(f, e.dur - 5, e.dur, 0, 1, (x) => x * x); const dir = e.dir ?? 1; const x = 540 + corre + ent * 1500 * dir - sal * 1500 * dir - interpolate(f, [0, e.dur], [18, -18]) * dir; const bar = Math.max(f < 9 ? 1 - f / 9 : 0, sal > 0 ? sal * 1.4 : 0);
-  const linea = e.tono === "acento" ? tinta : A; const base = 1770; const tope = s ? base - (an * s.h) / s.w : 1100; const altoN = Math.max(hogar ? 250 : 250, Math.min(hogar ? 400 : 600, (tope - 322) / (hogar ? 0.94 : 0.84)));
+  const linea = e.tono === "acento" ? tinta : A; const base = 1770; const tope = s ? base - (an * s.h) / s.w : 1100; const altoN = Math.max(250, Math.min(hogar ? 400 : 600, deci ? tope - 322 - 16 : (tope - 322) / (hogar ? 0.94 : 0.84)));
   return (
     <AbsoluteFill style={{ background: fondo, overflow: "hidden" }}>
       {e.tono === "noche" && <AbsoluteFill style={{ background: `radial-gradient(900px 800px at 50% 1150px, ${alfa(A, 0.5)} 0%, rgba(0,0,0,0) 75%)` }} />}
@@ -121,7 +121,7 @@ const Rodillo: React.FC<{ t: string; fs: number; color: string; f: number; famil
 };
 /** 4b. El precio que publicaron */
 export const Precio: React.FC<{ e: Escena }> = ({ e }) => {
-  const f = useCurrentFrame(); const p = useP(); const i = e.foto ?? 0; const s = p.fotos[i].sujeto; const hogar = p.piel === "hogar"; const D = DISP(p.piel); const fs = ajustar(e.valor, 980, hogar ? 210 : 330, D.familia, D.peso); const em = interpolate(f, [0, e.dur], [1, 1.06]); const tin = tintaEstudio(p.piel, p.marca.acento);
+  const f = useCurrentFrame(); const p = useP(); const i = e.foto ?? 0; const s = p.fotos[i].sujeto; const hogar = p.piel === "hogar"; const D = DISP(p.piel); const fs = ajustar(e.valor.replace(/\d/g, "0"), 980, hogar ? 210 : 330, D.familia, D.peso); /* cada cifra rueda en un cajón del ancho del 0 */ const em = interpolate(f, [0, e.dur], [1, 1.06]); const tin = tintaEstudio(p.piel, p.marca.acento);
   const pos = s ? posHeroe(s) : null; if (pos && s) { const cabe = PISO - (350 + (e.extra ? fs * (hogar ? 1.16 : 1.682) + 62 : fs * (hogar ? 1.02 : 1.36))); pos.ancho *= Math.min(1, cabe / ((pos.ancho * 1.06 * s.h) / s.w)); } // el precio se lee completo
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>

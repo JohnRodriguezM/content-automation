@@ -98,7 +98,14 @@ def limpiar(img, zonas):
     h, w = img.shape[:2]; g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY); k = min(255, max(31, int(min(h, w) * .07) | 1)); med = cv2.medianBlur(g, k).astype(np.float32); g = g.astype(np.float32); blanco = (img.min(2) > 212) & (g - med > 10); puro = img.min(2) > 242; m = np.zeros((h, w), np.uint8)
     for x0, y0, x1, y1 in zonas:
         a, b, c, d = int(h * y0 / 100), int(h * y1 / 100), int(w * x0 / 100), int(w * x1 / 100); z = blanco[a:b, c:d] | (puro[a:b, c:d] if puro[a:b, c:d].mean() < .2 else False); m[a:b, c:d] = (z if z.mean() > .004 else np.abs(g - med)[a:b, c:d] > 16).astype(np.uint8) * 255
-    r = max(3, int(w / 210)); m = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))); return cv2.inpaint(img, m, max(4, r), cv2.INPAINT_TELEA)
+    r = max(3, int(w / 210)); m = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))); out = cv2.inpaint(img, m, max(4, r), cv2.INPAINT_TELEA)
+    for x0, y0, x1, y1 in zonas:   # sobre cielo o pared lisa la letra suele traer sombra: ahí se rehace la zona entera a partir de sus bordes
+        a, b, c, d = max(1, int(h * y0 / 100)), min(h - 1, int(h * y1 / 100)), max(1, int(w * x0 / 100)), min(w - 1, int(w * x1 / 100)); an = max(6, w // 90); R = np.zeros((h, w), bool); R[max(0, a - an):b + an, max(0, c - an):d + an] = True; R[a:b, c:d] = False
+        if np.abs(g - cv2.GaussianBlur(g, (0, 0), 4))[R].mean() > 1.6: continue
+        t = img[a - 1:b + 1, c - 1:d + 1].astype(np.float32); H, W = t.shape[:2]; k = min(1.0, 160 / max(H, W)); borde = np.ones((H, W), np.uint8); borde[1:-1, 1:-1] = 0; s = cv2.resize(cv2.GaussianBlur(t, (0, 0), 3), (max(8, int(W * k)), max(8, int(H * k))), interpolation=cv2.INTER_AREA); u = s.copy(); u[1:-1, 1:-1] = np.concatenate([s[0], s[-1], s[:, 0], s[:, -1]]).mean(0)
+        for _ in range(4000): u[1:-1, 1:-1] = (u[:-2, 1:-1] + u[2:, 1:-1] + u[1:-1, :-2] + u[1:-1, 2:]) / 4
+        u = cv2.resize(u, (W, H), interpolation=cv2.INTER_CUBIC); q = np.zeros((H, W), np.float32); f = max(3, min(H, W) // 14); q[f:-f, f:-f] = 1; q = cv2.GaussianBlur(q, (0, 0), f / 2)[..., None]; u += np.random.default_rng(7).normal(0, .9, (H, W, 1)); out[a - 1:b + 1, c - 1:d + 1] = (t * (1 - q) + u * q).clip(0, 255).astype(np.uint8)
+    return out
 
 def planos(img, n, out):
     """Mapa de profundidad suave (claro = cerca), para que la cámara se mueva dentro de la foto"""
