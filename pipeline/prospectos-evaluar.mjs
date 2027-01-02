@@ -25,8 +25,10 @@ const hechas = new Set(salida.flatMap((x) => [x.clave, (x.u || "").toLowerCase()
 let uso = 0, det = [0, 0, 0], consultas = 0, hallados = 0, i = 0, fotos = 0, LOTE = { perfil: 8, material: 4 }[MODO] || 1; const inicio = Date.now();
 const leerUso = (r) => { try { const v = JSON.parse(r.headers.get("x-app-usage") || "null"); if (v) { det = [v.call_count || 0, v.total_cputime || 0, v.total_time || 0]; uso = Math.max(...det); } } catch {} };
 async function sondear() { try { leerUso(await fetch(`${G}/me?fields=id&access_token=${TOKEN}`, { signal: AbortSignal.timeout(20000) })); } catch {} }
+// Mientras el uso esté alto espera uno solo por todos y pregunta cada 5 minutos: preguntar también gasta del límite
+let espera = null; const frenar = async () => { while (uso >= TOPE) { espera ??= (async () => { await dormir(300000); await sondear(); espera = null; })(); await espera; } };
 async function descubrir(usuario) {
-  while (uso >= TOPE) { await dormir(90000); await sondear(); }
+  await frenar();
   const u = new URL(`${G}/${ID}`); u.searchParams.set("fields", `business_discovery.username(${usuario}){${CAMPOS[MODO]}}`); u.searchParams.set("access_token", TOKEN);
   const r = await fetch(u, { signal: AbortSignal.timeout(45000) }); consultas++; leerUso(r); const j = await r.json();
   if (j.error) { if ([4, 17, 32, 613, 80002].includes(j.error.code)) { uso = 100; throw new Error("LIMITE"); } return null; }
@@ -35,8 +37,7 @@ async function descubrir(usuario) {
 // Varias cuentas en una sola consulta: gasta mucho menos del límite. Si una no existe falla todo el grupo, y ese grupo se va de a una
 const alias = (k) => `cuenta_${String.fromCharCode(97 + k)}`;
 async function varias(us) {
-  while (uso >= TOPE) { await dormir(90000); await sondear(); }
-  const antes = det.join("/"), u = new URL(`${G}/${ID}`); u.searchParams.set("fields", us.map((x, k) => `business_discovery.username(${x}).as(${alias(k)}){${CAMPOS[MODO]}}`).join(",")); u.searchParams.set("access_token", TOKEN);
+  await frenar(); const antes = det.join("/"), u = new URL(`${G}/${ID}`); u.searchParams.set("fields", us.map((x, k) => `business_discovery.username(${x}).as(${alias(k)}){${CAMPOS[MODO]}}`).join(",")); u.searchParams.set("access_token", TOKEN);
   const r = await fetch(u, { signal: AbortSignal.timeout(90000) }); consultas++; leerUso(r); const j = await r.json(); const limpio = (t) => us.reduce((a, x) => a.split(x).join("*"), String(t || "")).slice(0, 160);
   if (j.error) { console.log(`Grupo de ${us.length}: error ${j.error.code}/${j.error.error_subcode || 0} ${limpio(j.error.message)}`); if ([4, 17, 32, 613, 80002].includes(j.error.code)) { uso = 100; throw new Error("LIMITE"); } return { no: j.error.code !== 110 && !/cannot be found|invalid user/i.test(j.error.message || "") ? [] : us.filter((x) => new RegExp(`(^|[^A-Za-z0-9._])${x.replace(/\./g, "\\.")}([^A-Za-z0-9._]|$)`, "i").test(`${j.error.message || ""} ${j.error.error_user_title || ""} ${j.error.error_user_msg || ""}`)) }; }
   const res = us.map((_, k) => j[alias(k)] || null); console.log(`Grupo de ${us.length}: ${res.filter(Boolean).length} bien, uso ${antes} -> ${det.join("/")}`); return { res };
