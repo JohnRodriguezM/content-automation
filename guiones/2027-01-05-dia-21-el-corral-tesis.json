@@ -1,0 +1,219 @@
+{
+  "id": "2027-01-05-dia-21-el-corral-tesis",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De dónde salió [[El Corral]]?",
+    "dato": "Una tarea de universidad",
+    "foto": "1.1",
+    "serie": "Día 21"
+  },
+  "dia": {
+    "n": 21,
+    "marca": "El Corral"
+  },
+  "tema": "Día 21 de la serie 'hasta que una marca colombiana me dé una entrevista': El Corral. Nació de la tesis de grado de Pablo Emilio Bueno y Guillermo Calderón, de 24 años, egresados del CESA; abrió el 8 de febrero de 1983 en un local pequeño junto al túnel peatonal de la Javeriana, en Bogotá; McDonald's llegó a Colombia en 1995; en 2014 la compró Grupo Nutresa (hoy de los Gilinski); en 2025 facturó $791.204 millones y vende más de 16 millones de hamburguesas al año",
+  "pregunta_principal": "¿Conoces a alguien en El Corral? Etiquétalo: quiero entrevistarlos.",
+  "respuesta": [
+    "tesis de grado"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] El Corral nació de una tarea de la universidad. ¿Sabes cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Restaurante El Corral Av PS Bogotá.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "open-book, notebook, pen, bookshelf, library #1428428",
+          "al": "universidad"
+        }
+      ],
+      "destacar": [
+        "tarea",
+        "universidad"
+      ],
+      "titulo": "Nació de [[una tarea]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "La hicieron Pablo Bueno y Guillermo Calderón, de 24 años.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "book, notebook, pen, page, paper #3176776"
+        }
+      ],
+      "destacar": [
+        "24 años"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "24",
+          "etiqueta": "años tenían los fundadores",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 1983 abrieron un local pequeño en Bogotá.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "burger, hamburger, patty, beef, grill #783551"
+        }
+      ],
+      "destacar": [
+        "1983"
+      ],
+      "fecha": "FEB. 1983",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Un local [[pequeño]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Quedaba junto al túnel de la Javeriana.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Extremo Suroccidental ce la Javeriana.JPG"
+        }
+      ],
+      "destacar": [
+        "Javeriana"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "El túnel de [[la Javeriana]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] En 1995 llegó McDonald's, y no pudo desplazarlo.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "hamburger, cheeseburger, french-fry, beef-patty, burger-bun #6059931"
+        }
+      ],
+      "destacar": [
+        "1995"
+      ],
+      "fecha": "1995",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Llegó la [[competencia]]",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] ¿Y la tarea? Era su tesis de grado.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "book, notebook, spiral-notebook, handwriting, study #2158142"
+        }
+      ],
+      "destacar": [
+        "tesis de grado"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Su [[tesis de grado]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "Hoy vende más de 16 millones de hamburguesas al año.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "hamburger, cheeseburger, burger, sesame bun, beef patty #10463427"
+        }
+      ],
+      "destacar": [
+        "16 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "16 M",
+          "etiqueta": "de hamburguesas al año",
+          "icono": "grafica_baja"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Conoces a alguien en El Corral? Etiquétalo: quiero entrevistarlos.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Restaurante El Corral Av PS Bogotá.jpg"
+        }
+      ],
+      "destacar": [
+        "El Corral"
+      ]
+    }
+  ],
+  "caption": "El Corral nació de la tesis de grado de Pablo Emilio Bueno y Guillermo Calderón, que tenían 24 años y estudiaban en el CESA (Las2orillas, 15 ago. 2021; Pulzo, 24 may. 2024).\n\nEl primer local abrió el 8 de febrero de 1983, pequeño, junto al túnel peatonal de la Universidad Javeriana, en Bogotá; los estudiantes fueron de sus primeros clientes (La República, 25 oct. 2026). McDonald's llegó en 1995, cuando El Corral ya llevaba más de una década (La República), y no lo desplazó (Portafolio, 3 jun. 2023).\n\nEn 2014 lo compró Grupo Nutresa. Hoy tiene más de 220 locales, vende más de 16 millones de hamburguesas al año (La República, 11 abr. 2026) y en 2025 facturó $791.204 millones (La República, 25 oct. 2026).\n\nFuentes: Las2orillas (15 ago. 2021), Pulzo (24 may. 2024), La República (11 abr. y 25 oct. 2026), Portafolio (3 jun. 2023).",
+  "hashtags": [
+    "#ElCorral",
+    "#Hamburguesas",
+    "#Bogota",
+    "#MarcasColombianas",
+    "#Emprendimiento"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "El Corral nació de una tesis de grado de dos administradores del CESA, Pablo Emilio Bueno y Guillermo Calderón, de 24 años; febrero de 1983, local junto al túnel peatonal de la Javeriana",
+      "url": "https://www.las2orillas.co/los-dos-colombianos-creadores-de-el-corral-que-destronaron-a-mcdonalds/"
+    },
+    {
+      "afirmacion": "Los fundadores tenían 24 años y terminaban sus estudios en el CESA; El Corral fue su tesis de grado; primer local frente al túnel de la Javeriana",
+      "url": "https://www.pulzo.com/economia/quien-fundo-hamburguesas-corral-historia-que-vincula-con-u-javeriana-PP3666823"
+    },
+    {
+      "afirmacion": "Primer local el 8 de febrero de 1983; sobrevivió a la llegada de McDonald's en 1995; facturó $791.204 millones en 2025, con 222 locales",
+      "url": "https://www.larepublica.co/empresas/estas-son-las-cadenas-de-fast-food-con-origen-local-que-tienen-mas-trayectoria-4510254"
+    },
+    {
+      "afirmacion": "McDonald's y Burger King llegaron en los noventa y no desplazaron a El Corral; Nutresa la compró en 2014",
+      "url": "https://www.portafolio.co/negocios/empresas/el-corral-la-hamburgueseria-colombiana-que-cambia-de-nuevo-sus-duenos-583537"
+    },
+    {
+      "afirmacion": "Más de 16 millones de hamburguesas al año; 221 locales de El Corral y 14 de El Corral Gourmet (11 abr. 2026)",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-felipe-baquero-saldarriaga-presidente-de-el-corral-y-el-corral-gourmet-sobre-la-expansion-de-la-marca-4367343"
+    },
+    {
+      "afirmacion": "Cuenta oficial de Instagram @elcorraloficial, en los términos de sus campañas publicados en su sitio",
+      "url": "https://pideenlinea.elcorral.com/Media/TERMINOS_Y_CONDICIONES.pdf"
+    }
+  ],
+  "copy": {
+    "gancho": "El Corral empezó como una tarea de la universidad 🍔 Hoy vende más de 16 millones de hamburguesas al año.",
+    "cuerpo": "Dos muchachos de 24 años, un local pequeño junto al túnel de la Javeriana y una idea que tenían que entregar para graduarse.",
+    "busqueda": "¿Quién fundó El Corral?"
+  },
+  "fijado": "¿Corralísima, Todoterreno o la sencilla? Con la verdad 👇"
+}

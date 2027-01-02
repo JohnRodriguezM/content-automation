@@ -1,0 +1,232 @@
+{
+  "id": "2027-01-05-claro-nacio-comcel",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿De quién era [[Claro]] cuando nació?",
+    "dato": "Antes se llamaba Comcel",
+    "foto": "1.1",
+    "serie": "¿De quién es?"
+  },
+  "tema": "Claro nació en 1992 como Comcel, con 100 millones de pesos de capital y el 57,9 % de la ETB, la empresa de teléfonos de Bogotá; a mediados de ese año entró Bell Canadá con cerca de la mitad; América Móvil, de Carlos Slim, tomó la operación en 2002 y la ETB le vendió el 13,75 % que le quedaba el 25 de enero de ese año; en 2026 Claro tiene 43,1 millones de líneas móviles (45,6 %, CRC)",
+  "pregunta_principal": "¿Tú alcanzaste a tener Comcel?",
+  "respuesta": [
+    "la ETB"
+  ],
+  "promesa": "Alkosto contra Falabella",
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Claro es de un multimillonario mexicano. Pero nació siendo de una empresa de aquí. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Claro Cúcuta my 2021.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Claro Restrepo Bogotá.jpg",
+          "al": "mexicano"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "mobile-phone, cellphone, keypad, keyboard, button #3196540",
+          "al": "nació"
+        }
+      ],
+      "destacar": [
+        "mexicano",
+        "de aquí"
+      ],
+      "titulo": "Antes era [[de aquí]]"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "En 1992 se llamaba Comcel, y arrancó con 100 millones de pesos.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Los Molinos-Comcel.JPG"
+        }
+      ],
+      "destacar": [
+        "Comcel",
+        "100 millones"
+      ],
+      "fecha": "1992",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$100M",
+          "etiqueta": "el capital con que arrancó Comcel",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Ese mismo año entraron los canadienses de Bell, con la mitad.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "canadian-flag, canada, flag, maple-leaf, national-flag #1229484"
+        }
+      ],
+      "destacar": [
+        "canadienses",
+        "la mitad"
+      ],
+      "motion": [
+        {
+          "tipo": "globo",
+          "desde": "toronto",
+          "etiqueta": "Bell · Canadá"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Y en 1994 sonaron los primeros celulares.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "mobile-phone, cellphone, feature-phone, retro, vintage #1093358"
+        }
+      ],
+      "destacar": [
+        "1994"
+      ],
+      "fecha": "1994",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Los primeros [[celulares]]",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2002, la mexicana América Móvil tomó el control.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Claro Cl 80 Av Bycá Bogotá N.jpg"
+        }
+      ],
+      "destacar": [
+        "América Móvil"
+      ],
+      "fecha": "2002",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Llega [[Carlos Slim]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "Hoy Claro tiene 43 millones de líneas en Colombia.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "cell-tower, telecommunication, antenna, mast, transmitter #2817422"
+        }
+      ],
+      "destacar": [
+        "43 millones"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "43,1 M",
+          "etiqueta": "líneas móviles en Colombia (CRC)",
+          "icono": "celular"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[excited] ¿Y la que empezó con el 57,9 %? Era la ETB, la empresa de teléfonos de Bogotá.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Sede etb suba Btá.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "Cabina tel etb Bogotá N.jpg"
+        }
+      ],
+      "destacar": [
+        "la ETB",
+        "Bogotá"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Era [[la ETB]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Sígueme, que ya viene Alkosto contra Falabella.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda de Alkosto Suba, Bogotá.jpg"
+        }
+      ],
+      "destacar": [
+        "Alkosto",
+        "Falabella"
+      ]
+    }
+  ],
+  "caption": "Claro nació en 1992 con otro nombre: Comcel. Se constituyó en Bogotá con 100 millones de pesos de capital, y la ETB, la empresa de teléfonos de Bogotá, puso el 57,9 % (Razón Pública, 15 oct. 2012; Concejo de Bogotá, 5 jun. 2015).\n\nA mediados de ese año entró la canadiense Bell Canada International, con cerca de la mitad, y la parte de la ETB bajó al 31,6 % (Razón Pública). En 1994 llegaron los primeros teléfonos celulares (KienyKe, 1 feb. 2022).\n\nEn diciembre de 2001 se anunció que América Móvil, de Carlos Slim, asumiría la operación de Comcel desde el primer trimestre de 2002 (El Tiempo, 5 dic. 2001). El 25 de enero de 2002 la ETB le vendió el 13,75 % que le quedaba (Razón Pública). En 2012 pasó a llamarse Claro. Hoy tiene 43,1 millones de líneas móviles, el 45,6 % del mercado, según la CRC (La República, 15 oct. 2026).\n\nFuentes: Razón Pública (15 oct. 2012), Concejo de Bogotá (5 jun. 2015), El Tiempo (5 dic. 2001), KienyKe (1 feb. 2022), La República (15 oct. 2026).",
+  "hashtags": [
+    "#Claro",
+    "#Comcel",
+    "#Celular",
+    "#Telefonia",
+    "#DeQuienEs"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Comcel se constituyó en Bogotá en 1992 con capital de 100 millones de pesos; la ETB aportó el 57,9 %; a mediados de 1992 entró Bell Canada International con el 50,8 % y la ETB bajó a 31,6 %; en noviembre de 2000 BCI se asoció con América Móvil; el 25 de enero de 2002 la ETB vendió a América Móvil su 13,75 %",
+      "url": "https://razonpublica.com/las-telecomunicaciones-un-panorama-oscuro/"
+    },
+    {
+      "afirmacion": "Comcel se creó en 1992 como empresa mixta con 57,85 % de la ETB y 21,3 % de Telecom; después entró la canadiense BCE Telecom International; en enero de 2002 la ETB vendió su participación y América Móvil quedó con 95,7 %",
+      "url": "https://concejodebogota.gov.co/el-pleito-claro-etb-y-la-necesidad-de-una-politica-soberana-de-las/cbogota/2015-06-05/135412.php"
+    },
+    {
+      "afirmacion": "La ETB tenía el 57,85 % y Telecom el 21,36 % de la sociedad inicial; luego la canadiense BCE Telecom adquirió el 50 %",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/7018016.pdf"
+    },
+    {
+      "afirmacion": "América Móvil asume la operación de Comcel desde el primer trimestre de 2002 (5 dic. 2001)",
+      "url": "https://www.eltiempo.com/archivo/documento/MAM-723030"
+    },
+    {
+      "afirmacion": "Comcel arrancó con un capital de 100 millones; socios ETB, Telecom y BCE Telecom International de Canadá; primeros teléfonos celulares en 1994; en 2012 pasó a ser Claro",
+      "url": "https://www.kienyke.com/marketing/historia-comcel-paso-ser-claro"
+    },
+    {
+      "afirmacion": "Claro: 43,1 millones de líneas móviles, 45,6 % del mercado (CRC, primer trimestre de 2026)",
+      "url": "https://www.larepublica.co/empresas/asi-se-mueve-el-mercado-de-las-telecomunicaciones-con-la-integracion-de-tigo-y-movistar-4503303"
+    }
+  ],
+  "copy": {
+    "gancho": "Claro es de Carlos Slim 📱 Pero cuando nació se llamaba Comcel y mandaba una empresa de aquí.",
+    "cuerpo": "Primero fue colombiana, después llegaron unos canadienses y al final, los mexicanos. Hoy tiene 43 millones de líneas.",
+    "busqueda": "¿Quién era el dueño de Comcel?",
+    "pregunta": "¿Tu primer celular fue de Comcel, de BellSouth o de Ola?",
+    "envio": "al que todavía dice \"llámeme al Comcel\""
+  },
+  "fijado": "¿Cuál fue tu primer celular: panela, flecha o ya con pantalla táctil? 👇"
+}

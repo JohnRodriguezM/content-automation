@@ -1,0 +1,239 @@
+{
+  "id": "2027-01-05-alkosto-contra-falabella",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿[[Alkosto]] o [[Falabella]]?",
+    "dato": "Vende 5 veces lo de la otra",
+    "foto": "1.1",
+    "serie": "Guerra de marcas"
+  },
+  "tema": "Alkosto contra Falabella: Falabella nació en Chile en 1889 como una sastrería, llegó a Bogotá en 2006, quedó con 25 tiendas en Colombia (una menos) y vendió $2,7 billones en 2025, 10,1 % más; Colombiana de Comercio (Alkosto y Ktronix, Grupo Corbeta, familia Mejía) facturó $14,58 billones y ganó $403.753 millones en 2025, contra unos $29.000 millones de Falabella de Colombia (Supersociedades)",
+  "pregunta_principal": "¿Tu televisor: Alkosto o Falabella?",
+  "respuesta": [
+    "gana Alkosto"
+  ],
+  "youtube": {
+    "titulo": "Alkosto contra Falabella en Colombia: una empresa vende más de cinco veces lo de la otra. ¿Cuál?"
+  },
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Alkosto y Falabella venden televisores y neveras. Una empresa vende más de cinco veces lo de la otra. ¿Cuál?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto C170 Bog.jpg"
+        },
+        {
+          "fuente": "commons",
+          "busqueda": "CC Santafé Bogotá Cund jul 2018 - 5.jpg",
+          "al": "Falabella"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "living-room, interior, modern, furniture, television #998265",
+          "al": "televisores"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "kitchen, interior, modern, white, cabinetry #6778196",
+          "al": "neveras"
+        }
+      ],
+      "destacar": [
+        "cinco veces"
+      ],
+      "titulo": "Vende [[5 veces]] lo de la otra"
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Falabella nació en Chile en 1889, como una sastrería.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Fallabela inicios siglo XX.jpg"
+        }
+      ],
+      "destacar": [
+        "Chile",
+        "sastrería"
+      ],
+      "fecha": "1889",
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Era una [[sastrería]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Llegó a Bogotá en 2006. Hoy tiene 25 tiendas en Colombia.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda F jun Bog 2019.jpg"
+        }
+      ],
+      "destacar": [
+        "25 tiendas"
+      ],
+      "fecha": "2006",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "25",
+          "etiqueta": "tiendas Falabella en Colombia",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "En 2025 vendió 2,7 billones de pesos, 10 % más.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "washing-machine, dial, knob, control-panel, appliance #1033640"
+        }
+      ],
+      "destacar": [
+        "2,7 billones",
+        "10 %"
+      ],
+      "fecha": "2025",
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$2,7 B",
+          "etiqueta": "ventas de Falabella en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[pause] Alkosto es de Corbeta, el grupo de la familia Mejía.",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto Suba Bog.jpg"
+        }
+      ],
+      "destacar": [
+        "Corbeta",
+        "Mejía"
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Alkosto: [[familia Mejía]]",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Con Ktronix y sus otros negocios, vendió 14,58 billones. Más de cinco veces: gana Alkosto.",
+      "imagenes": [],
+      "destacar": [
+        "14,58 billones",
+        "gana Alkosto"
+      ],
+      "motion": [
+        {
+          "tipo": "contraste",
+          "antes": {
+            "valor": "$2,7 B",
+            "texto": "Falabella",
+            "icono": "dinero"
+          },
+          "despues": {
+            "valor": "$14,58 B",
+            "texto": "La empresa de Alkosto",
+            "icono": "dinero"
+          }
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y en ganancias: 403.000 millones contra 29.000.",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "remote, remote-control, television, tv, screen #2559790"
+        }
+      ],
+      "destacar": [
+        "403.000 millones",
+        "29.000"
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "$403 mil M",
+          "etiqueta": "ganó la dueña de Alkosto en 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "¿Tu televisor: Alkosto o Falabella?",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto C170 Bog.jpg"
+        }
+      ],
+      "destacar": [
+        "Alkosto",
+        "Falabella"
+      ]
+    }
+  ],
+  "caption": "Falabella nació en Santiago de Chile en 1889, como una sastrería familiar (Falabella, memoria anual 2025). Llegó a Colombia en 2006 con una tienda en Bogotá y hoy tiene 25 en 11 ciudades (ABC Economía, 11 dic. 2026; La República, 14 dic. 2026). En 2025 pasó de 26 a 25 tiendas y vendió $2,70 billones, 10,1 % más (Pulzo y Mall & Retail, 6 mar. 2026).\n\nColombiana de Comercio, la empresa del Grupo Corbeta que tiene Alkosto y Ktronix, facturó $14,58 billones y ganó $403.753 millones en 2025, según Supersociedades (Valora Analitik, 1 jul. 2026). Falabella de Colombia ganó cerca de $29.000 millones ese año (Capitalia, con datos de Supersociedades). Ojo con la comparación: la cifra de Colombiana de Comercio es de toda la empresa, con Ktronix, sus otras tiendas y la distribución de marcas; la de Falabella no incluye a Homecenter ni al banco.\n\nFuentes: Valora Analitik (1 jul. 2026), Pulzo (6 mar. 2026), La República (14 dic. 2026), ABC Economía (11 dic. 2026), Capitalia (2025), Falabella (memoria anual 2025).",
+  "hashtags": [
+    "#Alkosto",
+    "#Falabella",
+    "#Electrodomesticos",
+    "#Televisores",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Colombiana de Comercio (Alkosto y Ktronix): ingresos 2025 de $14,58 billones y utilidad de $403.753 millones (Supersociedades)",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "Falabella en Colombia, 2025: ingresos de $2,70 billones, +10,1 % en moneda local; pasó de 26 a 25 tiendas",
+      "url": "https://www.pulzo.com/economia/falabella-homecenter-explican-cuanto-dinero-ganaron-2025-colombia-PP5082473A"
+    },
+    {
+      "afirmacion": "Falabella cumple 20 años en Colombia: empezó con una tienda en Bogotá; 25 tiendas en 11 ciudades (14 dic. 2026)",
+      "url": "https://www.larepublica.co/empresas/falabella-celebra-20-anos-en-colombia-con-una-inversion-14-4-mayor-durante-2026-4546463"
+    },
+    {
+      "afirmacion": "Falabella llegó a Colombia en 2006 con un punto de venta en Bogotá; 25 tiendas en 11 ciudades",
+      "url": "https://abceconomia.co/2026/12/11/falabella-20-anos-colombia/"
+    },
+    {
+      "afirmacion": "Falabella de Colombia S.A.: utilidad neta 2025 de $29 mil millones e ingresos de $2,52 billones (Supersociedades)",
+      "url": "https://capitalia.ai/empresas/falabella-de-colombia-s-a-900017447"
+    },
+    {
+      "afirmacion": "Falabella empezó en 1889 como una sastrería familiar en Santiago de Chile, de Salvatore Falabella",
+      "url": "https://financialfilings.com/filings/falabella-sa/annual-report/2026/61330651/"
+    }
+  ],
+  "copy": {
+    "gancho": "Alkosto y Falabella se pelean tu televisor 📺 Y una empresa vende más de cinco veces lo de la otra.",
+    "cuerpo": "Una nació en Chile como sastrería. La otra es de una familia paisa. En las cuentas de 2025 no estuvieron ni cerca.",
+    "busqueda": "¿Quién vende más en Colombia, Alkosto o Falabella?",
+    "envio": "al que va a ver televisores y nunca compra"
+  },
+  "fijado": "Voto abierto: 1️⃣ Alkosto o 2️⃣ Falabella. Escribe tu número y te digo cómo va 👇"
+}
