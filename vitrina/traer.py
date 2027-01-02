@@ -4,7 +4,7 @@ import json, os, subprocess, sys
 out = sys.argv[1]; T, N, K = os.environ["TANDA"], int(os.environ["PARTES"]), int(os.environ["PARTE"])
 rc = lambda *a: subprocess.run(["rclone", *a], capture_output=True, text=True)
 fichas = json.loads(subprocess.run(["rclone", "cat", f"drive:clientes/_vitrina/{T}.json"], capture_output=True, text=True, check=True).stdout)
-mias = [c for i, c in enumerate(sorted(fichas)) if i % N == K]; falta = 0
+cuales = {x.strip() for x in os.environ.get("CUALES", "").split(",") if x.strip()}; mias = [c for i, c in enumerate(sorted(c for c in fichas if not cuales or c in cuales)) if i % N == K]; falta = 0
 for c in mias:
     d = f"{out}/{c}"; os.makedirs(d, exist_ok=True); f = fichas[c]; pide = [x["archivo"] for x in f["fotos"]] + [f["marca"]["avatar"]]; lista = f"{d}/.lista"; open(lista, "w").write("\n".join(pide))
     rc("copy", "drive:clientes", d + "/.f", "--files-from", lista, "--no-traverse", "--transfers", "8"); rc("copy", f"drive:clientes/_vitrina/{T}/{c}/voz", d + "/voz")

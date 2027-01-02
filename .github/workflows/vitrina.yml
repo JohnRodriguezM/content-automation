@@ -14,13 +14,17 @@ on:
         required: false
         default: "4"
       solo:
-        description: "Vacío = video y láminas | laminas | video"
+        description: "Vacío = video y láminas | laminas | video | juntar (solo hojas de revisión y paquetes)"
         required: false
         default: ""
       modelo:
         description: "Modelo de voz"
         required: false
         default: "eleven_v4"
+      cuales:
+        description: "Solo estos negocios, separados por coma (vacío = todos)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -37,6 +41,7 @@ jobs:
         run: '[[ "$N" =~ ^[0-9]{1,2}$ && "$N" -ge 1 && "$N" -le 16 ]] || { echo "partes inválidas"; exit 1; }; echo "partes=$(seq 0 $((N-1)) | jq -R tonumber | jq -sc .)" >> "$GITHUB_OUTPUT"'
   hacer:
     needs: repartir
+    if: inputs.solo != 'juntar'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -48,6 +53,7 @@ jobs:
       PARTES: ${{ inputs.partes }}
       PARTE: ${{ matrix.parte }}
       SOLO: ${{ inputs.solo }}
+      CUALES: ${{ inputs.cuales }}
       ELEVENLABS_MODEL: ${{ inputs.modelo }}
       ELEVENLABS_API_KEY_JOHN: ${{ secrets.ELEVENLABS_API_KEY_JOHN }}
       ELEVENLABS_VOICE_ID_JOHN: ${{ secrets.ELEVENLABS_VOICE_ID_JOHN }}
@@ -90,5 +96,25 @@ jobs:
           mkdir -p entrega; for d in .vitrina/*/; do c=$(basename "$d"); [ -d "$d/sale" ] || continue; mkdir -p "entrega/$c"; cp "$d"/sale/*.mp4 "$d"/sale/*.jpg "$d"/sale/props.json "entrega/$c/" 2>/dev/null; cp "$d/avatar.jpg" "entrega/$c/"; [ -f "$d/activos/f0-original.jpg" ] && cp "$d/activos/f0-original.jpg" "entrega/$c/antes.jpg"; [ -d "$d/voz" ] && cp -r "$d/voz" "entrega/$c/"; done
           [ -n "$(ls entrega)" ] || { echo "Nada que entregar"; exit 0; }
           rclone copy entrega "drive:clientes/_vitrina/$TANDA" --transfers 8 && echo "En Drive: $(ls entrega | wc -l)"
-          # Paquetes de hasta 8 negocios para bajarlos de una vez (sin volver a comprimir)
-          cd entrega; i=0; ls | xargs -n 8 | while read -r g; do i=$((i+1)); zip -q -0 -r "../p.zip" $g -x '*/voz/*' -x '*/props.json'; rclone copyto ../p.zip "drive:clientes/_vitrina/$TANDA-p$(printf %02d "$PARTE")-$i.zip"; rm -f ../p.zip; done
+  juntar:
+    needs: hacer
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TANDA: ${{ inputs.tanda }}
+      CUALES: ${{ inputs.cuales }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Hojas de revisión y paquetes
+        run: |
+          [[ "$TANDA" =~ ^[a-z0-9-]+$ ]] || { echo "tanda inválida"; exit 1; }
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) > /dev/null 2>&1 &
+          pip install -q opencv-python-headless numpy 2>&1 | tail -1 & curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null 2>&1; wait
+          F=(); if [ -n "$CUALES" ]; then IFS=, read -ra Q <<< "$CUALES"; for q in "${Q[@]}"; do F+=(--include "/$q/*"); done; else F=(--exclude "/*/voz/**"); fi
+          rclone copy "drive:clientes/_vitrina/$TANDA" .tanda "${F[@]}" --transfers 12 -q; python3 vitrina/hoja.py .tanda .listo
+          rclone copy .listo "drive:clientes/_vitrina/paquetes/$TANDA${CUALES:+-arreglos}" --exclude "/hojas/**" --transfers 6 -q; ls .listo | wc -l
