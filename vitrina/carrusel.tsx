@@ -15,7 +15,7 @@ const Marca: React.FC = () => <div style={{ position: "absolute", right: 50, top
 
 export const Lamina: React.FC<{ n: number }> = ({ n }) => {
   const p = useP(); const M = p.marca, A = M.acento, hogar = p.piel === "hogar"; const L = p.laminas[n] ?? {}; const i = L.foto ?? 0; const ft = p.fotos[i], s = ft.sujeto; const fam = hogar ? SERIF : ANTON; const noche = mezcla(M.fondo, A, 0.1), papel = hogar ? mezcla("#F4EDE3", A, 0.05) : "#F2F0EB";
-  const tinH = luz(A) > 0.55 ? mezcla(A, "#4A3522", 0.72) : mezcla(A, "#3A2A1C", 0.25);
+  const tinH = mezcla(A, "#33241A", luz(A) > 0.5 ? 0.8 : luz(A) > 0.2 ? 0.55 : 0.3); // la misma tinta del video: siempre se lee sobre el papel
   const piso = 1125; const pan = s ? (() => { const r = s.h / s.w; const w = Math.min(1240, ((p.laminas[0]?.grande?.length ?? 1) > 1 ? 640 : 780) / r); return { w, x: 1080 - w * (r > 0.85 ? 0.2 : 0.24) }; })() : null; // el producto cruza de la 1 a la 2
   let c: React.ReactNode = null, tin = "#fff";
   if (n === 0 || n === 1) {
