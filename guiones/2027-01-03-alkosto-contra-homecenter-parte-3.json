@@ -16,7 +16,7 @@
   "escenas": [
     {
       "bloque": "gancho",
-      "narracion": "[curious] Ya sabes que Kalley es del dueño de Alkosto. Pero otra de sus marcas no va en tu sala: lleva placa. ¿Cuál?",
+      "narracion": "[curious] Ya sabes que Kalley es del dueño de Alkosto. Pero tiene otra marca, y esa lleva placa. ¿Cuál?",
       "destacar": [
         "Alkosto",
         "lleva placa"
@@ -85,7 +85,7 @@
     },
     {
       "bloque": "decision",
-      "narracion": "Veinte años después, ya había vendido más de 1,4 millones de motos.",
+      "narracion": "Veinte años después, pasaba de 1,4 millones de motos.",
       "destacar": [
         "1,4 millones"
       ],
@@ -106,7 +106,7 @@
     },
     {
       "bloque": "decision",
-      "narracion": "[pause] Y en noviembre de 2026 les ganó a Bajaj y a Suzuki.",
+      "narracion": "[pause] Y en noviembre les ganó a Bajaj y Suzuki.",
       "destacar": [
         "les ganó"
       ],
@@ -127,7 +127,7 @@
     },
     {
       "bloque": "consecuencia",
-      "narracion": "[excited] Es AKT. Ese mes matriculó 16.871 motos nuevas, más que cualquier otra marca.",
+      "narracion": "[excited] Es AKT. Matriculó 16.871 motos nuevas, más que cualquier otra marca.",
       "destacar": [
         "Es AKT",
         "16.871"
