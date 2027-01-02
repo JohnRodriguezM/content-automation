@@ -1,0 +1,217 @@
+{
+  "id": "2027-01-03-jumbo-cuarenta-bombas-parte-2",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Quién se quedó con las bombas de [[Jumbo]]?",
+    "dato": "No fue Terpel",
+    "foto": "1.1",
+    "serie": "Parte 2"
+  },
+  "tema": "Parte 2 de las 40 bombas de Jumbo: se las quedó Distracom, empresa de Medellín nacida en 1997 que empezó transportando lubricantes para Mobil; en 2025 facturó $4,30 billones y ganó $87.451 millones, casi lo mismo en ventas que Cencosud Colombia ($4,43 billones, con pérdida de $138.037 millones); puesto 59 entre las empresas más grandes de 2024",
+  "pregunta_principal": "¿Quién compró las bombas de gasolina de Jumbo?",
+  "respuesta": [
+    "Es Distracom"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Jumbo vendió sus 40 bombas de gasolina. ¿Y quién se quedó con ellas?",
+      "destacar": [
+        "Jumbo",
+        "40 bombas"
+      ],
+      "titulo": "Ahora son [[de otro]]",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Jumbo Btá N"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "fuel, gasoline, diesel, petrol, pump #1596622",
+          "al": "bombas"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "fuel, gasoline, petrol, refuel, refuelling #6999637"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Quién [[las compró]]?",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "No fue Terpel. Tampoco Primax.",
+      "destacar": [
+        "Terpel",
+        "Primax"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Ni Terpel [[ni Primax]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Fue una empresa de Medellín que nació en 1997.",
+      "destacar": [
+        "Medellín",
+        "1997"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "fuel, gas station, car wallpapers, refueling, gas #6999650"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "1997",
+          "etiqueta": "nace en Medellín",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Empezó llevando lubricantes para Mobil.",
+      "destacar": [
+        "Mobil"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "gas pump, gas station, petrol, refuel, fuel #3731379"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Trabajaba [[para Mobil]]",
+          "icono": "documentos"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] En 2025 vendió 4,3 billones: casi lo mismo que la dueña de Jumbo en Colombia.",
+      "destacar": [
+        "4,3 billones",
+        "casi lo mismo"
+      ],
+      "segun": "según Supersociedades",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "gas-station, fuel-pump, petrol-station, forecourt, canopy #1839760"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "4,3",
+          "etiqueta": "billones en ventas, 2025",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es Distracom. En 2024 fue la empresa 59 más grande del país.",
+      "destacar": [
+        "Es Distracom",
+        "59"
+      ],
+      "segun": "según La República",
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "59",
+          "etiqueta": "puesto entre las más grandes",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y ganó 87.000 millones. La de Jumbo perdió 138.000.",
+      "destacar": [
+        "ganó",
+        "perdió"
+      ],
+      "fecha": "2025",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "fuel, refuel, gasoline, diesel, car #2157211"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Una ganó, [[la otra perdió]]",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo a quien tanqueaba en las bombas de Jumbo.",
+      "destacar": [
+        "Jumbo"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Jumbo Btá N"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Quién compró las bombas de Jumbo? Cencosud, la dueña de Jumbo y Metro, le vendió a Distracom su negocio de 40 estaciones de gasolina en Colombia: 10 por compraventa directa, 27 por traspaso de contratos de concesión y 3 de arrendamiento (La República, 28 jul. 2025).\n\nDistracom se constituyó en Medellín en 1997 (EMIS) y empezó transportando lubricantes para Mobil (Carga Pesada, 28 sep. 2015). En 2024 fue la empresa 59 entre las cien más grandes del país (La República). En 2025 tuvo ingresos por $4,30 billones y ganó $87.451 millones; Cencosud Colombia tuvo $4,43 billones y perdió $138.037 millones, según datos de la Superintendencia de Sociedades (Valora Analitik, 1 jul. 2026).\n\nFuentes: La República (28 jul. 2025), Valora Analitik (1 jul. 2026), Carga Pesada (28 sep. 2015), EMIS.",
+  "hashtags": [
+    "#Jumbo",
+    "#Gasolina",
+    "#Supermercados",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "Cencosud vendió sus 40 estaciones de gasolina en Colombia a Distracom; Distracom fue la 59 entre las cien empresas más grandes de 2024",
+      "url": "https://www.larepublica.co/empresas/cencosud-vendio-su-negocio-de-estaciones-de-gasolina-en-colombia-a-distracom-4190545"
+    },
+    {
+      "afirmacion": "2025 (Supersociedades): Distracom $4,30 billones y utilidad de $87.451 millones; Cencosud Colombia $4,43 billones y pérdida de $138.037 millones",
+      "url": "https://www.valoraanalitik.com/20-empresas-comercio-mas-grandes-colombia/"
+    },
+    {
+      "afirmacion": "Distracom se fundó en 1997 y comenzó transportando lubricantes para Mobil",
+      "url": "https://revistacargapesada.com/noticias/distracom-el-mejor-aliado-de-los-transportadores-colombianos/"
+    },
+    {
+      "afirmacion": "Distracom S.A. se constituyó el 29 de abril de 1997 y tiene su sede en Medellín",
+      "url": "https://www.emis.com/php/company-profile/CO/Distracom_SA_es_1191481.html"
+    }
+  ],
+  "copy": {
+    "gancho": "Jumbo vendió sus 40 bombas ⛽ Quien se las quedó factura casi lo mismo que su dueña en Colombia. Y casi nadie la conoce.",
+    "cuerpo": "Empezó llevando lubricantes. Y mientras la dueña de Jumbo aquí perdió plata, esta ganó.",
+    "busqueda": "¿Quién compró las bombas de Jumbo?",
+    "pregunta": "¿Llenas el tanque o echas de a 20.000?",
+    "envio": "al que siempre tanquea cuando ya prendió la reserva"
+  },
+  "fijado": "¿Dónde tanqueas tú: Terpel, Primax u otra? Escribe cuál 👇"
+}
