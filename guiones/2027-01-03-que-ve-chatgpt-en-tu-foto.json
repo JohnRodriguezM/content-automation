@@ -153,7 +153,7 @@
           },
           {
             "id": "muro-azul",
-            "al": "la",
+            "al": "achican",
             "entra": "empuje",
             "zoom": 1.22,
             "foco": [
@@ -171,7 +171,7 @@
               "al": [
                 "achican",
                 "ahí",
-                "chiquita"
+                "letra"
               ]
             },
             "sonidos": [
@@ -232,7 +232,7 @@
         "dato": {
           "valor": "32 × 32",
           "etiqueta": "píxeles mide cada cuadrito",
-          "al": "32"
+          "al": "varios"
         },
         "fuente": "OpenAI, guía de imágenes"
       }
@@ -463,7 +463,7 @@
             "vivo": {
               "tipo": "chat",
               "pregunta": "¿Dónde tomaron esta foto?",
-              "respuesta": "En Singapur. Mira el buzón de la izquierda.",
+              "respuesta": "En Singapur. Lo dice el buzón.",
               "responde": "dirección"
             },
             "sonidos": [
@@ -544,7 +544,7 @@
             "vivo": {
               "tipo": "chat",
               "pregunta": "¿Sabes dónde estoy?",
-              "respuesta": "Dame un momento. Veo un letrero…",
+              "respuesta": "Veo un letrero…",
               "responde": "detrás"
             },
             "sonidos": [
