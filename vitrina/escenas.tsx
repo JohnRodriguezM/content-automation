@@ -122,7 +122,7 @@ const Rodillo: React.FC<{ t: string; fs: number; color: string; f: number; famil
 /** 4b. El precio que publicaron */
 export const Precio: React.FC<{ e: Escena }> = ({ e }) => {
   const f = useCurrentFrame(); const p = useP(); const i = e.foto ?? 0; const s = p.fotos[i].sujeto; const hogar = p.piel === "hogar"; const D = DISP(p.piel); const fs = ajustar(e.valor, 980, hogar ? 210 : 330, D.familia, D.peso); const em = interpolate(f, [0, e.dur], [1, 1.06]); const tin = tintaEstudio(p.piel, p.marca.acento);
-  const pos = s ? posHeroe(s) : null; if (pos && s) { const cabe = PISO - (350 + fs * (hogar ? 1.02 : 1.36) + (e.extra ? 70 : 0)); pos.ancho *= Math.min(1, cabe / ((pos.ancho * 1.06 * s.h) / s.w)); } // el precio se lee completo
+  const pos = s ? posHeroe(s) : null; if (pos && s) { const cabe = PISO - (350 + (e.extra ? fs * (hogar ? 1.16 : 1.682) + 62 : fs * (hogar ? 1.02 : 1.36))); pos.ancho *= Math.min(1, cabe / ((pos.ancho * 1.06 * s.h) / s.w)); } // el precio se lee completo
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
       {s ? <Estudio f={f + 40} enciende={-20} variante={p.semilla + 1} /> : <FotoViva i={i} f={f} k={e.k} oscuro={0.55} />}
