@@ -1,0 +1,37 @@
+name: Vista grande de fotos escogidas
+
+# Junta en hojas grandes las fotos escogidas de los candidatos, con su recorte y limpieza, para decidir antes de producir (vitrina/ver.py).
+# La lista está en drive:clientes/_prospectos/<nombre>.ver.txt. Las hojas quedan al lado. Nada de los negocios queda en el log.
+on:
+  workflow_dispatch:
+    inputs:
+      nombre:
+        description: "Nombre de la lista, sin .ver.txt"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NOMBRE: ${{ inputs.nombre }}
+      RCLONE_CONFIG_DRIVE_TYPE: drive
+      RCLONE_CONFIG_DRIVE_SCOPE: drive
+      RCLONE_CONFIG_DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+      RCLONE_CONFIG_DRIVE_ROOT_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Programas
+        run: |
+          [[ "$NOMBRE" =~ ^[a-z0-9-]+$ ]] || { echo "nombre inválido"; exit 1; }
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null 2>&1 & pip install -q opencv-python-headless numpy & wait
+      - name: Armar
+        run: |
+          rclone copyto "drive:clientes/_prospectos/$NOMBRE.ver.txt" l.txt
+          sed -E 's/[|~].*$//; s/$/.jpg/' l.txt | sort -u > archivos.txt; rclone copy "drive:clientes/_prospectos/fotos" .fotos --files-from archivos.txt --no-traverse --transfers 12 -q; python3 vitrina/ver.py l.txt .fotos .ver
+          for f in .ver/*.jpg; do rclone copyto "$f" "drive:clientes/_prospectos/$NOMBRE-$(basename "$f")" -q; done; bash vitrina/indice.sh
