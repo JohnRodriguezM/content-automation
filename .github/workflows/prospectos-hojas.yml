@@ -8,16 +8,36 @@ on:
       nombre:
         description: "Nombre de la lista, sin .json"
         required: true
+      partes:
+        description: "En cuántos trabajos paralelos se reparte (1 a 8)"
+        required: false
+        default: "4"
 
 permissions:
   contents: read
 
 jobs:
-  mirar:
+  repartir:
     runs-on: ubuntu-latest
+    outputs:
+      partes: ${{ steps.p.outputs.partes }}
+    steps:
+      - id: p
+        env:
+          N: ${{ inputs.partes }}
+        run: '[[ "$N" =~ ^[1-8]$ ]] || { echo "partes inválidas"; exit 1; }; echo "partes=$(seq 0 $((N-1)) | jq -R tonumber | jq -sc .)" >> "$GITHUB_OUTPUT"'
+  mirar:
+    needs: repartir
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: ${{ fromJson(needs.repartir.outputs.partes) }}
     timeout-minutes: 120
     env:
       NOMBRE: ${{ inputs.nombre }}
+      PARTES: ${{ inputs.partes }}
+      PARTE: ${{ matrix.parte }}
       MODELOS: ${{ github.workspace }}/.modelos
       RCLONE_CONFIG_DRIVE_TYPE: drive
       RCLONE_CONFIG_DRIVE_SCOPE: drive
@@ -36,8 +56,8 @@ jobs:
       - name: Traer fotos
         run: |
           mkdir -p .fotos; rclone copyto "drive:clientes/_prospectos/$NOMBRE.json" .fotos/modos.json
-          python3 -c "import json;print('\\n'.join(json.load(open('.fotos/modos.json'))))" | xargs -P 6 -I{} rclone copy "drive:clientes/_prospectos/fotos/{}" ".fotos/{}" --transfers 6 -q; echo "Cuentas: $(ls -d .fotos/*/ | wc -l)"
+          python3 -c "import json,os;print('\\n'.join(c for i,c in enumerate(sorted(json.load(open('.fotos/modos.json')))) if i%int(os.environ['PARTES'])==int(os.environ['PARTE'])))" | xargs -P 6 -I{} rclone copy "drive:clientes/_prospectos/fotos/{}" ".fotos/{}" --transfers 6 -q; echo "Cuentas: $(ls -d .fotos/*/ | wc -l)"
       - name: Mirar
         run: python3 vitrina/mirar.py .fotos .tiras 2>&1 | tail -3
       - name: Entregar
-        run: cd .tiras && zip -q -r ../t.zip . && rclone copyto ../t.zip "drive:clientes/_prospectos/$NOMBRE-tiras.zip" && ls -la ../t.zip | awk '{print $5}'; cd .. && bash vitrina/indice.sh
+        run: cd .tiras && zip -q -r ../t.zip . && rclone copyto ../t.zip "drive:clientes/_prospectos/$NOMBRE-tiras-$PARTE.zip" && ls -la ../t.zip | awk '{print $5}'; cd .. && bash vitrina/indice.sh
