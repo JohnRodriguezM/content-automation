@@ -15,6 +15,16 @@ const json = (f, si) => { try { return JSON.parse(readFileSync(path.join(RAIZ, f
 export const limpio = (s) => String(s || "").replace(/\[\[|\]\]/g, "").replace(/\[[a-z ]+\]\s*/g, "").replace(/\s+/g, " ").trim();
 export const norm = (s) => limpio(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
+/**
+ * Serie del Día, formato nuevo (John, 1-ene-2027; Límite 18 de estrategia.md): desde este Día dura 35 s en total, abre con la marca (sin
+ * clip de cara al inicio ni "Día N" de primero) y dos de cada tres son de persona. Los Días 18 a 20 ya estaban hechos.
+ */
+export const DIA_NUEVO = 21;
+/** John: "vamos a intentarlo hasta el dia 100" (25-mar-2027). */
+export const DIA_FINAL = 100;
+/** ¿Ese Día es de una persona? Días 5 a 20: uno de cada tres (5, 8, 11…). Desde el 21: todos menos los múltiplos de 3 (así el 30, recapitulación, es de empresa). */
+export const diaDePersona = (n) => (n >= DIA_NUEVO ? n % 3 !== 0 : n >= 5 && n % 3 === 2);
+
 let _h = null;
 export const historial = () => (_h ||= json("temas/historial.json", []));
 const _g = new Map();

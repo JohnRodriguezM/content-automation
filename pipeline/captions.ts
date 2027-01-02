@@ -28,7 +28,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { Guion } from "../src/schema";
 import { sinEtiquetas } from "../src/timing";
-import { agenda, bandos, esRivalidad, siguiente, type Red } from "./agenda.mjs";
+import { agenda, bandos, DIA_NUEVO, esRivalidad, siguiente, type Red } from "./agenda.mjs";
 
 // Canal de WhatsApp "¿De quién es? · Marcas de Colombia" (creado el 2-dic-2026). CANAL_WHATSAPP=0 apaga la invitación.
 export const CANAL_WHATSAPP = "https://whatsapp.com/channel/0029Vb9euuD7oQhZ81wa3J0y";
@@ -38,7 +38,7 @@ const LEMA = "Cada día, el dueño de una marca que usas en Colombia.";
 
 /**
  * E9 (John, 15-dic): serie "Día N hablando de marcas colombianas hasta que una me dé una entrevista". El texto arranca con el día
- * (lo primero que se lee, también en la búsqueda) y antes de las fuentes etiqueta a la marca con su cuenta oficial de
+ * (lo primero que se lee, también en la búsqueda; desde el Día 21 abre con la marca y el día va abajo) y antes de las fuentes etiqueta a la marca con su cuenta oficial de
  * esa red (temas/cuentas-marcas.json, verificada en la web de la marca). Sin cuenta verificada, no se etiqueta.
  */
 const SERIE_DIA = "#HastaLaEntrevista";
@@ -53,6 +53,9 @@ function cuentaDe(marca: string, red: "instagram" | "tiktok"): string {
 }
 // La meta (John, 15-dic): que una marca nos responda y nos deje entrevistarla para conocer su historia.
 const lineaDia = (g: Guion) => (g.dia ? `Día ${g.dia.n} hablando de marcas colombianas hasta que una me dé una entrevista 🎙️🇨🇴` : "");
+// Desde el Día 21 el texto abre con la marca y el contador baja, antes del llamado a la marca (John, 1-ene).
+const diaArriba = (g: Guion) => (g.dia && g.dia.n < DIA_NUEVO ? lineaDia(g) : "");
+const diaAbajo = (g: Guion) => (g.dia && g.dia.n >= DIA_NUEVO ? lineaDia(g) : "");
 const llamadoMarca = (g: Guion, red: "instagram" | "tiktok") => {
   if (!g.dia) return "";
   const u = cuentaDe(g.dia.marca, red);
@@ -198,10 +201,11 @@ export function captionTikTok(g: Guion) {
   }
   const ia = esIA(g);
   return [
-    lineaDia(g),
+    diaArriba(g),
     primeraLinea(g, p.titulo, p.gancho),
     conBusqueda(g, cuerpoCorto(g, p.parrafos, ia || esTema(g) ? 420 : 300)),
     preguntaFinal(g, p.titulo, p.pregunta),
+    diaAbajo(g),
     llamadoMarca(g, "tiktok"),
     [seguirPor(g, "tiktok"), !ia && !g.dia && hayCanal(g) ? "Aviso por mi canal de WhatsApp (enlace en el perfil)." : ""].filter(Boolean).join(" "),
     [fuentesCortas(p.fuentes), notaImagenes(g)].filter(Boolean).join(" "),
@@ -217,12 +221,13 @@ export function captionCarrusel(g: Guion) {
   if (!esJohn(g) || esIA(g)) return captionTikTok(g);
   const p = partes(g);
   return [
-    lineaDia(g),
+    diaArriba(g),
     primeraLinea(g, p.titulo, p.gancho),
     "👉 Desliza hasta el final: ahí está la respuesta.",
     seguirPor(g, "tiktok", true),
     preguntaFinal(g, p.titulo, p.pregunta),
     [cuerpoCorto(g, p.parrafos, 300), busquedaDe(g)].filter(Boolean).join(" "),
+    diaAbajo(g),
     llamadoMarca(g, "tiktok"),
     `${fuentesCortas(p.fuentes)} Créditos en cada foto.`.trim(),
     etiquetas(g, "tiktok").join(" "),
@@ -348,11 +353,12 @@ export function captionInstagram(g: Guion) {
   const ia = esIA(g);
   const envio = g.copy?.envio?.trim() || p.pregunta.match(/^m[aá]ndaselo (a[l ].+?)\.?$/i)?.[1] || (ia ? "a quien usa ChatGPT todos los días" : "a quien no te lo va a creer");
   return [
-    lineaDia(g),
+    diaArriba(g),
     primeraLinea(g, p.titulo, p.gancho),
     conBusqueda(g, cuerpoCorto(g, p.parrafos, ia || esTema(g) ? 420 : 300)),
     preguntaFinal(g, p.titulo, p.pregunta),
     g.dm && mensajesListos() ? `💬 Comenta ${g.dm.palabra.toUpperCase()} y te mando por privado ${g.dm.promesa}.` : "",
+    diaAbajo(g),
     llamadoMarca(g, "instagram"),
     [g.dia ? "" : `📤 Mándaselo ${envio}.`, seguirPor(g, "ig")].filter(Boolean).join("\n"),
     m.buscador ? `🔎 En el enlace del perfil: el dueño de cualquier marca${hayCanal(g) ? " y mi canal de WhatsApp" : ""}.` : "",

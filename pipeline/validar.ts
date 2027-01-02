@@ -11,6 +11,7 @@ import { cuando } from "../src/cineTiempos";
 import { conAcentosCine, norm as pelada, primera as claveDe } from "../src/impactoTiempos";
 import { biblioteca, existeToma } from "./cine";
 import { existsSync } from "node:fs";
+import { DIA_FINAL, DIA_NUEVO, diaDePersona, norm as normTexto } from "./agenda.mjs";
 
 const RAIZ = path.resolve(__dirname, "..");
 
@@ -55,6 +56,19 @@ async function revisarDia(g: Guion, errores: string[], avisos: string[]) {
       if (otro.dia && otro.narrador === g.narrador) errores.push(`ya hay un video del Día para el ${fecha}: ${f}`);
     } catch { /* ignora */ }
   }
+  // Formato nuevo (John, 1-ene; Límite 18 de estrategia.md): abre con la marca o la persona, no con "Día N".
+  if (d.n > DIA_FINAL) errores.push(`la serie va hasta el Día ${DIA_FINAL} (John, 1-ene): para seguir, que lo diga él`);
+  if (d.n >= DIA_NUEVO) {
+    const plano = (t: string) => normTexto(t); // sin tildes, signos ni etiquetas de voz
+    const nombre = plano(d.marca), apellido = d.tipo === "persona" ? nombre.split(" ").pop()! : nombre;
+    const dice = (t: string) => ` ${plano(t)} `.includes(` ${nombre} `) || ` ${plano(t)} `.includes(` ${apellido} `);
+    const primera = sinEtiquetas(g.escenas[0]?.narracion ?? "").split(/(?<=[.!?…])\s+/)[0] ?? "";
+    if (!dice(primera)) errores.push(`el Día abre con la marca: "${d.marca}" va en la primera frase del gancho, y dice "${primera}"`);
+    if (!dice(g.portada?.texto ?? "")) errores.push(`el Día abre con la marca: "${d.marca}" va en portada.texto`);
+    if (g.copy?.gancho && !dice(g.copy.gancho)) errores.push(`el Día abre con la marca: "${d.marca}" va en copy.gancho, la primera línea del texto`);
+    const abren = { "el gancho": primera, "portada.texto": g.portada?.texto, "el título del gancho": g.escenas[0]?.titulo, "copy.gancho": g.copy?.gancho };
+    for (const [donde, t] of Object.entries(abren)) if (/^(el )?dia \d+\b/.test(plano(t ?? ""))) errores.push(`${donde} arranca con "Día N": desde el Día ${DIA_NUEVO} abre con la marca (el número ya va en la etiqueta)`);
+  }
   const cierre = g.escenas[g.escenas.length - 1]?.narracion ?? "";
   if (!/etiqu[eé]t/i.test(cierre)) avisos.push('cierre del Día sin "etiquétalo/etiquétala": es lo que hace que la gente le avise a la marca');
 
@@ -62,9 +76,11 @@ async function revisarDia(g: Guion, errores: string[], avisos: string[]) {
   // Días 5, 8, 11, 14, 17, 20, 23, 26 y 29 son de una persona que volvió su nombre una marca (nunca cae en las
   // recapitulaciones de los días 7, 15 y 30). Sin fotos de la persona: ni su nombre en una búsqueda de Pixabay ni una
   // búsqueda de Commons con su nombre que no sea el título exacto de un archivo (de su local, su producto…).
-  const tocaPersona = d.n >= 5 && d.n % 3 === 2;
-  if (tocaPersona && d.tipo !== "persona") errores.push(`el Día ${d.n} es de una persona (Días 5, 8, 11, 14…): pon "dia": {"tipo": "persona"} y escoge una persona que volvió su nombre una marca`);
-  if (!tocaPersona && d.tipo === "persona") errores.push(`el Día ${d.n} es de una empresa: las personas van en los Días 5, 8, 11, 14, 17…`);
+  // Desde el Día 21 (John, 1-ene: "más personas que empresas"), dos de cada tres: todos menos los múltiplos de 3.
+  const tocaPersona = diaDePersona(d.n);
+  const cuales = d.n >= DIA_NUEVO ? "desde el Día 21, todos menos los múltiplos de 3" : "Días 5, 8, 11, 14, 17 y 20";
+  if (tocaPersona && d.tipo !== "persona") errores.push(`el Día ${d.n} es de una persona (${cuales}): pon "dia": {"tipo": "persona"} y escoge una persona que volvió su nombre una marca`);
+  if (!tocaPersona && d.tipo === "persona") errores.push(`el Día ${d.n} es de una empresa (de persona: ${cuales})`);
   if (d.tipo === "persona") {
     const partes = norm(d.marca).normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(" ").filter((w) => w.length >= 4);
     const nombre = norm(d.marca).normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -312,6 +328,9 @@ async function main() {
         if (explicado) {} else if (cine || conAcentosCine(g)) {
           const [a, b] = g.pilar === "tecnologia" ? [100, 225] : [85, 125]; // IA: hasta 1:15; marcas: hasta 42 s
           if (palabras < a || palabras > b) errores.push(`${palabras} palabras de narración (cine, ${g.pilar === "tecnologia" ? "IA" : "marcas"}: ${a}-${b})`);
+        } else if (g.dia && g.dia.n >= DIA_NUEVO) {
+          // 35 s en total (John, 1-ene): 0,9 s de cola y 2,4-3,1 s de cara al cierre dejan ~31 s de voz, a ~0,39 s por palabra (Días 14-20)
+          if (palabras < 70 || palabras > 80) errores.push(`${palabras} palabras de narración (el Día desde el ${DIA_NUEVO}: 70-80, para quedar en 35 s con la cara del cierre)`);
         } else if (palabras < 75 || palabras > 105) errores.push(`${palabras} palabras de narración (John: 78-100 para quedar en 30-38 s)`);
         else if (palabras > 100) avisos.push(`${palabras} palabras: puede pasar de 38 s; apunta a 78-100`);
         if (!explicado && !cine && (g.escenas.length < 7 || g.escenas.length > 9)) avisos.push(`${g.escenas.length} escenas: para 30-38 s van 8 (7-9)`);

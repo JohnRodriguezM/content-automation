@@ -17,7 +17,8 @@
  * cuando hay clip para ella, y si no, una genérica A). Entre los clips de la sección elige uno fijo por guion (hash del
  * id), así un re-render sale igual. Los cierres (F) no se usan todavía (desde el 20-dic, cuando termine la prueba E1).
  * Video del Día (E9, John 16-dic): siempre lleva cara, aunque no traiga "cara": true. Abre con G (49, 50, 95 y 96 si el
- * Día es de una persona; las otras G si es de una empresa) y cierra con H después de la tarjeta final.
+ * Día es de una persona; las otras G si es de una empresa) y cierra con H después de la tarjeta final. Desde el Día 21
+ * (John, 1-ene) abre con la marca: sin clip G, solo el cierre H.
  *
  * Necesita rclone (remoto "drive:", raíz = carpeta "Content Automation · Videos") y ffmpeg; indexar además
  * ELEVENLABS_API_KEY_JOHN. Nunca imprime claves.
@@ -27,6 +28,7 @@ import { existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import path from "node:path";
+import { DIA_NUEVO } from "./agenda.mjs";
 
 const INDICE = "caras/indice.json";
 const TMP = ".tmp-caras";
@@ -379,7 +381,8 @@ async function elegir(rutaGuion) {
     const H = listos.filter((x) => x.seccion === "H");
     if (!abre.length && !H.length) return log(`${g.id}: Día sin clips de cara listos (secciones G y H): sale sin cara`);
     await mkdir("public/caras", { recursive: true });
-    const a = abre.length ? bajar(fijo("clip", abre)) : null;
+    // Desde el Día 21 abre con la marca, no con la cara (John, 1-ene): solo queda el cierre
+    const a = abre.length && g.dia.n < DIA_NUEVO ? bajar(fijo("clip", abre)) : null;
     const c = H.length ? bajar(fijo("cierre", H)) : null;
     await writeFile("public/caras/elegida.json", JSON.stringify({ id: g.id, ...(a ?? {}), ...(a ? {} : { src: null }), cierre: c }) + "\n");
     return log(`${g.id}: Día ${g.dia.n} · apertura ${a ? `#${a.numero} "${a.texto}"` : "ninguna"} · cierre ${c ? `#${c.numero} "${c.texto}"` : "ninguno"}`);
