@@ -51,10 +51,14 @@ def colores(ruta):
         if all(min(abs(int(hh) - o[1]), 180 - abs(int(hh) - o[1])) > 14 for o in out): out.append((h, int(hh)))
     return [h for h, _ in out[:2]]
 def tira(c, fs, out, modo, n=10):
-    fs = sorted(fs, key=lambda f: -f[1][modo])[:n - 1]; av = f"{os.path.dirname(fs[0][2])}/perfil.jpg"; a = cv2.imread(av); col = colores(av); z = np.full((198, 134, 3), 255, np.uint8); z[:134] = cv2.resize(a, (134, 134)) if a is not None else 120
+    orden = sorted(fs, key=lambda f: -f[1][modo])
+    if modo == "obj":  # 4 del producto completo y 5 de adentro o de detalles
+        buenos = sorted(orden[:4], key=lambda f: f[0]); otros = sorted(orden[4:], key=lambda f: -(f[1]["esp"] + (.4 if f[1]["obj"] < .3 else 0)))[:n - 5]; fs = buenos + sorted(otros, key=lambda f: f[0])
+    else: fs = sorted(orden[:n - 1], key=lambda f: f[0])
+    av = f"{os.path.dirname(fs[0][2])}/perfil.jpg"; a = cv2.imread(av); col = colores(av); z = np.full((198, 134, 3), 255, np.uint8); z[:134] = cv2.resize(a, (134, 134)) if a is not None else 120
     for j, h in enumerate(col): z[136 + j * 30:164 + j * 30, 2:132] = [int(h[q:q + 2], 16) for q in (5, 3, 1)]; cv2.putText(z, h, (22, 155 + j * 30), cv2.FONT_HERSHEY_SIMPLEX, .5, (255, 255, 255), 3, cv2.LINE_AA); cv2.putText(z, h, (22, 155 + j * 30), cv2.FONT_HERSHEY_SIMPLEX, .5, (0, 0, 0), 1, cv2.LINE_AA)
     T = [z]
-    for nom, r, ruta in sorted(fs, key=lambda f: f[0]):
+    for nom, r, ruta in fs:
         im = cv2.imread(ruta); k = 168 / im.shape[0]; im = cv2.resize(im, (max(60, min(230, int(im.shape[1] * k))), 168), interpolation=cv2.INTER_AREA); im = im[:, max(0, im.shape[1] // 2 - 67):][:, :134]; im = cv2.copyMakeBorder(im, 0, 0, 0, 134 - im.shape[1], cv2.BORDER_CONSTANT, value=(40, 40, 40)) if im.shape[1] < 134 else im
         pie = np.full((30, 134, 3), 255, np.uint8); a, b = nom.rsplit("-", 1); cv2.putText(pie, f"{a[-7:]}-{b}", (2, 12), cv2.FONT_HERSHEY_SIMPLEX, .38, (0, 0, 0), 1, cv2.LINE_AA)
         cv2.putText(pie, f"{int(r[modo]*100)} {r['corte']}{'T' if (r['encima'] if modo=='obj' else r['texto']) > .03 else ''}{'P' if r['caras'] else ''}", (2, 26), cv2.FONT_HERSHEY_SIMPLEX, .38, (0, 130, 0) if r[modo] > .55 else (0, 0, 190), 1, cv2.LINE_AA); T.append(np.vstack([im, pie]))
