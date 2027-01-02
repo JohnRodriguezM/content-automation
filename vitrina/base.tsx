@@ -121,7 +121,7 @@ export const EstudioMotor: React.FC<{ f: number; enciende?: number; variante: nu
   return (
     <AbsoluteFill style={{ background: "#050506", overflow: "hidden" }}>
       <AbsoluteFill style={{ opacity: on, background: `radial-gradient(1100px 1000px at 50% ${piso - 420}px, ${mezcla(pared, A, 0.25)} 0%, ${pared} 38%, ${marca.fondo} 72%, #050506 100%)` }} />
-      {variante % 3 === 0 && [[110, 880, 2], [300, 1050, 1], [780, 1050, 1], [970, 880, 2]].map(([x, h, k], i) => barra(x, h, k + i * 0.3))}
+      {variante % 3 === 0 && [[110, 880, 2], [300, 930, 1], [780, 930, 1], [970, 880, 2]].map(([x, h, k], i) => barra(x, h, k + i * 0.3))}
       {variante % 3 === 1 && (() => { const e = iv(f, enciende, enciende + 14, 0, 1); const r = 455, c = 2 * Math.PI * r; return (
         <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><defs><filter id="g1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="34" /></filter></defs>
           <circle cx={540} cy={piso - 560} r={r} fill="none" stroke={A} strokeWidth={34} opacity={0.75 * latido} filter="url(#g1)" strokeDasharray={`${c * e} ${c}`} transform={`rotate(-90 540 ${piso - 560})`} />

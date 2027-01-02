@@ -14,12 +14,12 @@ def cerrar():
     if fila: f = np.hstack(fila); filas.append(np.hstack([f, np.full((f.shape[0], max(0, ANCHO - f.shape[1]), 3), 235, np.uint8)])[:, :ANCHO])
     fila, w = [], 0
 for l in (x.strip() for x in open(lista, encoding="utf8")):
-    m = re.match(r"^([\w.]+)/([\w-]+-\d+)(?:\|([\d.,]+))?(?:~([\d.,]+))?$", l)
+    m = re.match(r"^([\w.]+)/([\w-]+-\d+)(?:\|([\d.,]+))?(?:~([\d.,*]+))?$", l)
     if not m: continue
     im = cv2.imread(f"{ent}/{m[1]}/{m[2]}.jpg")
     if im is None: im = np.full((400, 300, 3), 120, np.uint8)
     H0, W0 = im.shape[:2]
-    if m[4]: v = [float(x) for x in m[4].split(",")]; im = ns["limpiar"](im, [v[i:i + 4] for i in range(0, len(v), 4)])
+    if m[4]: im = ns["limpiar"](im, [[float(x) for x in z[:4]] + [1] * bool(z[4]) for z in re.findall(r"([\d.]+),([\d.]+),([\d.]+),([\d.]+)(\*?)", m[4])])   # con * la zona se rehace siempre
     if m[3]: a, b, c, d = (float(x) for x in m[3].split(",")); h, q = im.shape[:2]; im = im[int(h * a / 100):int(h * (100 - b) / 100), int(q * c / 100):int(q * (100 - d) / 100)]
     k = ALTO / im.shape[0]; im = cv2.resize(im, (min(900, max(90, int(im.shape[1] * k))), ALTO), interpolation=cv2.INTER_AREA if k < 1 else cv2.INTER_CUBIC)
     for t in range(1, 10): cv2.line(im, (0, ALTO * t // 10), (8, ALTO * t // 10), (0, 0, 255), 2); cv2.line(im, (im.shape[1] * t // 10, 0), (im.shape[1] * t // 10, 8), (0, 0, 255), 2)   # marcas de 10 % para medir recortes
