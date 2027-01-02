@@ -1,0 +1,232 @@
+{
+  "id": "2027-01-03-alkosto-contra-homecenter-parte-3",
+  "pilar": "negocios",
+  "narrador": "john",
+  "portada": {
+    "texto": "¿Qué marca del dueño de [[Alkosto]] lleva placa?",
+    "dato": "No es Kalley",
+    "foto": "1.1",
+    "serie": "Parte 3"
+  },
+  "tema": "Parte 3 de Alkosto contra Homecenter: el Grupo Corbeta (familia Mejía), dueño de Alkosto y Kalley, también es dueño de AKT, la marca de motos que nació en 2004 y que en noviembre de 2026 fue la que más motos nuevas matriculó en Colombia: 16.871, por encima de Bajaj (16.748) y Suzuki (16.549)",
+  "pregunta_principal": "¿Qué marca de motos tiene el dueño de Alkosto?",
+  "respuesta": [
+    "Es AKT"
+  ],
+  "escenas": [
+    {
+      "bloque": "gancho",
+      "narracion": "[curious] Ya sabes que Kalley es del dueño de Alkosto. Pero otra de sus marcas no va en tu sala: lleva placa. ¿Cuál?",
+      "destacar": [
+        "Alkosto",
+        "lleva placa"
+      ],
+      "titulo": "Esta [[lleva placa]]",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto Cll 10 Av nqs Btá.jpg"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "motorcycle, dashboard, speedometer, odometer, fuel-gauge #433919",
+          "al": "placa"
+        },
+        {
+          "fuente": "pixabay",
+          "busqueda": "motorcycle, motorbike, bike, custom, cafe-racer #1283299"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "No va en [[tu sala]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "El Grupo Corbeta, de la familia Mejía, la lanzó en 2004.",
+      "destacar": [
+        "Grupo Corbeta",
+        "2004"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Tienda Alkosto Suba Btá.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "2004",
+          "etiqueta": "el año en que nació",
+          "icono": "reloj"
+        }
+      ]
+    },
+    {
+      "bloque": "contexto",
+      "narracion": "Según Las Dos Orillas, arrancó con siete empleados.",
+      "destacar": [
+        "siete empleados"
+      ],
+      "imagenes": [],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7",
+          "etiqueta": "empleados al arrancar",
+          "icono": "edificio"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "Veinte años después, ya había vendido más de 1,4 millones de motos.",
+      "destacar": [
+        "1,4 millones"
+      ],
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "motorcycle, motorbike, handlebar, mirror, speedometer #1613022"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "+1,4 M",
+          "etiqueta": "motos vendidas a 2024",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "decision",
+      "narracion": "[pause] Y en noviembre de 2026 les ganó a Bajaj y a Suzuki.",
+      "destacar": [
+        "les ganó"
+      ],
+      "fecha": "nov. de 2026",
+      "imagenes": [
+        {
+          "fuente": "pixabay",
+          "busqueda": "motorcycle, motorcycle-engine, custom-motorcycle, engine, cylinder #4629696"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "titulo",
+          "texto": "Les ganó a [[las dos]]",
+          "icono": "pregunta"
+        }
+      ]
+    },
+    {
+      "bloque": "consecuencia",
+      "narracion": "[excited] Es AKT. Ese mes matriculó 16.871 motos nuevas, más que cualquier otra marca.",
+      "destacar": [
+        "Es AKT",
+        "16.871"
+      ],
+      "segun": "según Andi y Fenalco",
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Centro de Servicio de AKT Bogotá.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "16.871",
+          "etiqueta": "motos nuevas en un mes",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "aprendizaje",
+      "narracion": "[thoughtful] Y su NKD fue la moto más vendida del mes.",
+      "destacar": [
+        "NKD"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "Moto AKT 125.jpg"
+        }
+      ],
+      "motion": [
+        {
+          "tipo": "dato",
+          "valor": "7.082",
+          "etiqueta": "motos NKD en noviembre",
+          "icono": "dinero"
+        }
+      ]
+    },
+    {
+      "bloque": "cierre",
+      "narracion": "Mándaselo al que anda en una AKT.",
+      "destacar": [
+        "AKT"
+      ],
+      "imagenes": [
+        {
+          "fuente": "commons",
+          "busqueda": "AKT venecia.jpg"
+        }
+      ]
+    }
+  ],
+  "caption": "¿Quién es el dueño de AKT? AKT Motos es del Grupo Corbeta (Colombiana de Comercio), el grupo de la familia Mejía que también es dueño de Alkosto, Ktronix y Kalley (Pulzo, 28 jun. 2023; Las2orillas, 16 sep. 2025). Nació en 2004 con siete empleados, según Las2orillas, y en mayo de 2024, cuando cumplió 20 años, ya había vendido más de 1,4 millones de motos en el país (La República, 24 may. 2024).\n\nEn noviembre de 2026 fue la marca que más motos nuevas matriculó en Colombia: 16.871, contra 16.748 de Bajaj y 16.549 de Suzuki. Su AK125 NKD fue el modelo más vendido del mes, con 7.082 (datos de Andi y Fenalco en Portafolio y Soymotero). En el acumulado de enero a noviembre, AKT lleva 182.425 y no va de primera (La República, 1 dic. 2026).\n\nFuentes: Portafolio (dic. 2026), La República (1 dic. 2026; 24 may. 2024), Soymotero (dic. 2026), Las2orillas (16 sep. 2025), Pulzo (28 jun. 2023).",
+  "hashtags": [
+    "#Alkosto",
+    "#Motos",
+    "#Motociclistas",
+    "#DeQuienEs",
+    "#MarcasDeColombia"
+  ],
+  "fuentes": [
+    {
+      "afirmacion": "AKT Motos es del Grupo Corbeta, fundada en 2004, hermana de Alkosto, Ktronix y Kalley",
+      "url": "https://www.pulzo.com/economia/quien-es-dueno-akt-motos-que-vinculo-tiene-con-alkosto-ktronix-kalley-PP2880254"
+    },
+    {
+      "afirmacion": "AKT fue fundada en 2004 por la familia Mejía, dueña del Grupo Corbeta, de Alkosto y de Ktronix; arrancó con 7 empleados",
+      "url": "https://www.las2orillas.co/?p=970181"
+    },
+    {
+      "afirmacion": "La familia Mejía es propietaria del Grupo Corbeta, conglomerado detrás de AKT, que nació en 2004",
+      "url": "https://www.las2orillas.co/?p=1016512"
+    },
+    {
+      "afirmacion": "AKT cumplió 20 años en 2024 con más de 1,4 millones de motos vendidas en Colombia",
+      "url": "https://www.larepublica.co/ocio/akt-motos-conmemoro-sus-20-anos-3867109"
+    },
+    {
+      "afirmacion": "Noviembre de 2026: AKT primera con 16.871 motos (15,3 %); la AK125NKD fue la más vendida con 7.082",
+      "url": "https://www.portafolio.co/economia/colombia-vendio-mas-de-110-000-motos-en-noviembre-estas-fueron-las-marcas-lideres-507505"
+    },
+    {
+      "afirmacion": "Noviembre de 2026: AKT 16.871, Bajaj 16.748, Suzuki 16.549",
+      "url": "https://soymotero.net/co/novedades/venta-motos-colombia-noviembre-2026/"
+    },
+    {
+      "afirmacion": "Enero a noviembre de 2026: AKT acumula 182.425 motos; NKD la más vendida de noviembre con 7.082",
+      "url": "https://www.larepublica.co/empresas/bajaj-suzuki-y-akt-lideran-el-mercado-de-motocicletas-nuevas-en-lo-corrido-del-ano-4538032"
+    }
+  ],
+  "copy": {
+    "gancho": "El dueño de Alkosto ya está en tu sala 📺 Pero otra de sus marcas te pasa por el lado en cada semáforo.",
+    "cuerpo": "Arrancó con siete empleados. En noviembre les ganó a Bajaj y a Suzuki.",
+    "busqueda": "¿Qué otras empresas tiene el dueño de Alkosto?",
+    "pregunta": "¿Para ir al trabajo: moto, carro o bus?",
+    "envio": "al que llega a todo lado en moto"
+  },
+  "fijado": "¿Qué moto hay en tu casa? 1️⃣ Bajaj, 2️⃣ Suzuki o 3️⃣ otra. Escribe tu número 👇"
+}
