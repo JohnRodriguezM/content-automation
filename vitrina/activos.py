@@ -95,6 +95,10 @@ def objeto(img, n, out, borra=()):
 
 def limpiar(img, zonas):
     """Borra letreros puestos encima de la foto (zonas x0,y0,x1,y1 en %). Casi siempre la letra es blanca; si no, la encuentra por contraste con lo que la rodea. Rellena con el fondo"""
+    for z in zonas:
+        if len(z) > 4 and z[4] == 2: img = ramas(img, z)
+    zonas = [z for z in zonas if not (len(z) > 4 and z[4] == 2)]
+    if not zonas: return img
     h, w = img.shape[:2]; g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY); k = min(255, max(31, int(min(h, w) * .07) | 1)); med = cv2.medianBlur(g, k).astype(np.float32); g = g.astype(np.float32); blanco = (img.min(2) > 212) & (g - med > 10); puro = img.min(2) > 242; m = np.zeros((h, w), np.uint8)
     for x0, y0, x1, y1 in (z[:4] for z in zonas):
         a, b, c, d = int(h * y0 / 100), int(h * y1 / 100), int(w * x0 / 100), int(w * x1 / 100); z = blanco[a:b, c:d] | (puro[a:b, c:d] if puro[a:b, c:d].mean() < .2 else False); m[a:b, c:d] = (z if z.mean() > .004 else np.abs(g - med)[a:b, c:d] > 16).astype(np.uint8) * 255
@@ -111,6 +115,12 @@ def limpiar(img, zonas):
             u[1:-1, 1:-1] = (u[:-2, 1:-1] + u[2:, 1:-1] + u[1:-1, :-2] + u[1:-1, 2:]) / 4
         u = cv2.resize(u, (W, H), interpolation=cv2.INTER_CUBIC); q = np.zeros((H, W), np.float32); f = max(3, min(H, W) // (26 if fijo else 14)); q[0 if la else f:H if lb else -f, 0 if li else f:W if ld else -f] = 1; q = cv2.GaussianBlur(q, (0, 0), f / 2)[..., None]; u += np.random.default_rng(7).normal(0, .9, (H, W, 1)); out[a - 1:b + 1, c - 1:d + 1] = (t * (1 - q) + u * q).clip(0, 255).astype(np.uint8)
     return out
+
+def ramas(img, z):
+    """Quita hojas o ramas oscuras que tapan el producto (zona en %): rellena con lo de alrededor y le devuelve el grano de la tela"""
+    h, w = img.shape[:2]; a, b, c, d = (int(v) for v in (h * z[1] / 100, h * z[3] / 100, w * z[0] / 100, w * z[2] / 100)); t = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)[a:b, c:d]; m = np.zeros((h, w), np.uint8); m[a:b, c:d] = (t < np.percentile(t, 70) - 26).astype(np.uint8) * 255
+    r = max(2, w // 330); m = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))); out = cv2.inpaint(img, m, max(4, w // 200), cv2.INPAINT_TELEA); f = img.astype(np.float32); grano = (f - cv2.GaussianBlur(f, (0, 0), 3))[a:b, d:min(w, 2 * d - c)][:, ::-1]; n = grano.shape[1]
+    q = cv2.GaussianBlur((m[a:b, c:d] > 0).astype(np.float32), (0, 0), 1.2)[:, :n, None]; out[a:b, c:c + n] = (out[a:b, c:c + n].astype(np.float32) + grano * q).clip(0, 255).astype(np.uint8); return out
 
 def planos(img, n, out):
     """Mapa de profundidad suave (claro = cerca), para que la cámara se mueva dentro de la foto"""
