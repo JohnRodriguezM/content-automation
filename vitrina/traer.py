@@ -1,6 +1,6 @@
 """Vitrina: arma la carpeta de trabajo de esta parte. Lee drive:clientes/_vitrina/<TANDA>.json ({clave: ficha}) y trae las fotos que
 pide cada ficha (rutas dentro de drive:clientes/, casi siempre _prospectos/fotos/<cuenta>/<archivo>.jpg), el avatar y la voz si ya se había hecho."""
-import json, os, subprocess, sys
+import json, os, shutil, subprocess, sys
 out = sys.argv[1]; T, N, K = os.environ["TANDA"], int(os.environ["PARTES"]), int(os.environ["PARTE"])
 rc = lambda *a: subprocess.run(["rclone", *a], capture_output=True, text=True)
 fichas = json.loads(subprocess.run(["rclone", "cat", f"drive:clientes/_vitrina/{T}.json"], capture_output=True, text=True, check=True).stdout)
@@ -10,7 +10,7 @@ for c in mias:
     rc("copy", "drive:clientes", d + "/.f", "--files-from", lista, "--no-traverse", "--transfers", "8"); rc("copy", f"drive:clientes/_vitrina/{T}/{c}/voz", d + "/voz")
     for i, x in enumerate(f["fotos"]):
         a = f"{d}/.f/{x['archivo']}"
-        if os.path.exists(a): os.replace(a, f"{d}/foto-{i}.jpg"); x["archivo"] = f"foto-{i}.jpg"
+        if os.path.exists(a): shutil.copy(a, f"{d}/foto-{i}.jpg"); x["archivo"] = f"foto-{i}.jpg"  # se copia: la misma foto puede ir dos veces con otro recorte
         else: falta += 1
     a = f"{d}/.f/{f['marca']['avatar']}"
     if os.path.exists(a): os.replace(a, f"{d}/avatar.jpg")
