@@ -20,9 +20,9 @@ on:
 permissions:
   contents: read
 
-# Una a la vez: todas gastan del mismo límite por hora
+# Una búsqueda y una bajada a la vez: todas gastan del mismo límite por hora
 concurrency:
-  group: prospectos-evaluar
+  group: prospectos-evaluar-${{ inputs.modo == 'buscar' && 'buscar' || 'datos' }}
   cancel-in-progress: false
 
 jobs:
