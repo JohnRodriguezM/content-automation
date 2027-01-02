@@ -117,4 +117,4 @@ jobs:
           pip install -q opencv-python-headless numpy 2>&1 | tail -1 & curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null 2>&1; wait
           F=(); if [ -n "$CUALES" ]; then IFS=, read -ra Q <<< "$CUALES"; for q in "${Q[@]}"; do F+=(--include "/$q/*"); done; else F=(--exclude "/*/voz/**"); fi
           rclone copy "drive:clientes/_vitrina/$TANDA" .tanda "${F[@]}" --transfers 12 -q; python3 vitrina/hoja.py .tanda .listo
-          rclone copy .listo "drive:clientes/_vitrina/paquetes/$TANDA${CUALES:+-arreglos}" --exclude "/hojas/**" --transfers 6 -q; ls .listo | wc -l
+          rclone copy .listo "drive:clientes/_vitrina/paquetes/$TANDA-$GITHUB_RUN_NUMBER" --exclude "/hojas/**" --transfers 6 -q; ls .listo | wc -l; bash vitrina/indice.sh

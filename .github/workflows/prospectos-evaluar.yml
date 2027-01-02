@@ -46,3 +46,6 @@ jobs:
         run: curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
       - name: Consultar
         run: node pipeline/prospectos-evaluar.mjs
+      - name: Índice
+        if: always()
+        run: bash vitrina/indice.sh

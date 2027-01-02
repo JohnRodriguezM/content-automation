@@ -40,4 +40,4 @@ jobs:
       - name: Mirar
         run: python3 vitrina/mirar.py .fotos .tiras 2>&1 | tail -3
       - name: Entregar
-        run: cd .tiras && zip -q -r ../t.zip . && rclone copyto ../t.zip "drive:clientes/_prospectos/$NOMBRE-tiras.zip" && ls -la ../t.zip | awk '{print $5}'
+        run: cd .tiras && zip -q -r ../t.zip . && rclone copyto ../t.zip "drive:clientes/_prospectos/$NOMBRE-tiras.zip" && ls -la ../t.zip | awk '{print $5}'; cd .. && bash vitrina/indice.sh
