@@ -13,3 +13,6 @@ export function titulo(id: string): string;
 export function agenda(red: Red, ahora?: Date, dias?: number): EnAgenda[];
 export function siguiente(id: string, red: Red, ahora?: Date, opciones?: { carrusel?: boolean }): EnAgenda | null;
 export function cuandoEnPalabras(d: Date, ahora?: Date): string;
+export const DIA_NUEVO: number;
+export const DIA_FINAL: number;
+export function diaDePersona(n: number): boolean;

@@ -294,9 +294,10 @@ export const guionSchema = z.object({
   promesa: z.string().min(2).max(40).optional(),
   // E9 (John, 15-dic): serie diaria "Día N hablando de marcas colombianas hasta que una me dé una entrevista". Un video por día,
   // de una marca colombiana; `marca` es la clave en temas/cuentas-marcas.json (de ahí salen sus @ y el collab de
-  // Instagram). El render pone "DÍA N" fijo arriba a la derecha; el texto de TikTok e Instagram arranca con el día.
+  // Instagram). El render pone "DÍA N" fijo arriba a la derecha; el texto de TikTok e Instagram arranca con el día (desde el
+  // Día 21, con la marca: John, 1-ene).
   // tipo (John, 16-dic: "las marcas de Colombia no son solo empresas, también son personas"): "persona" cuando el Día es
-  // de una persona que volvió su nombre una marca; sin tipo = empresa. Desde el Día 5, los Días 5, 8, 11, 14… son de personas.
+  // de una persona que volvió su nombre una marca; sin tipo = empresa. Días 5, 8, 11… de personas; desde el 21, todos menos los múltiplos de 3.
   dia: z.object({ n: z.number().int().min(1).max(999), marca: z.string().min(2).max(40), tipo: z.enum(["empresa", "persona"]).optional() }).optional(),
   // E3 (estrategia.md): en los días "con cara" el Radar pone true y el render abre el video con un clip real de John
   // (caras/indice.json, lo elige pipeline/caras.mjs). Sin clips disponibles, el video sale igual que siempre.

@@ -30,7 +30,7 @@ import { COLA_IMPACTO, esImpacto, esIA2, musicaDe, musicaIA } from "../src/plant
 import { conAcentosCine } from "../src/impactoTiempos";
 import { resolverImagenes } from "./imagenes";
 import { captionInstagram, captionTikTok } from "./captions";
-import { entrada, franjaSeguir } from "./agenda.mjs";
+import { DIA_NUEVO, entrada, franjaSeguir } from "./agenda.mjs";
 import { estimarTiming, sinEtiquetas, textoNarracion, timingDesdeAlineacion, timingSinVoz, type Alineacion } from "../src/timing";
 
 const RAIZ = path.resolve(__dirname, "..");
@@ -397,7 +397,10 @@ async function main() {
         console.log(`  cierre con cara: #${c.numero} "${c.texto}" (${c.duracion.toFixed(1)} s)`);
       }
     } catch {}
-    if (!apertura && !guion.caraCierre) console.log(`  ⚠ ${guion.dia ? "video del Día" : "el guion pide cara"} pero no hay clip de apertura listo: sale sin apertura`);
+    const diaNuevo = (guion.dia?.n ?? 0) >= DIA_NUEVO; // abre con la marca, sin cara (John, 1-ene)
+    const conCierre = total + (cierreCara?.duracion ?? 0);
+    if (diaNuevo) console.log(`  ${conCierre > 35.5 ? "⚠ " : ""}el Día dura ${conCierre.toFixed(1)} s con la cara del cierre${conCierre > 35.5 ? ": pasa de 35 s (John, 1-ene), recorta el guion" : ""}`);
+    if (!apertura && !guion.caraCierre && !diaNuevo) console.log(`  ⚠ ${guion.dia ? "video del Día" : "el guion pide cara"} pero no hay clip de apertura listo: sale sin apertura`);
   }
   // Diseño nuevo: el cuadro 0 ya es la portada (con cara o sin ella). El publicador usa este milisegundo en TikTok.
   if ((impacto || ia2 || cine) && !apertura) await writeFile(path.join(OUT, `${guion.id}-${sufijo}.apertura.json`), JSON.stringify({ ms: 0, portadaMs: cine ? Math.round((guion.cine?.portada ?? 0.4) * 1000) : 400 }) + "\n");

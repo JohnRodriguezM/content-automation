@@ -41,6 +41,15 @@ Semana 25-nov a 1-dic: 885.500 vistas pero **0 espectadores que volvieron** (445
 - **Instagram:** los videos se suben también a la cuenta personal de John (johnjrodriguez09), con nombre y bio del nicho.
 - **Publicación:** cinco por día (desde el 6-dic), separados al menos 2 horas (el 1-dic salieron tres en el mismo minuto y se comieron entre sí). Los seguidores están más activos entre 6 y 7 p. m.
 
+## El video del Día (10:30; John, 1-ene, desde el Día 21 = 5-ene)
+
+Manda el Límite 18 de estrategia.md; las demás reglas de la serie, en E9. El validador rechaza lo que no cumpla.
+- **35 segundos en total, con la cara del cierre: 70-80 palabras** (apunta a 76), 8 escenas. El log del render dice cuánto quedó ("el Día dura NN s"): si trae ⚠, recorta y guarda otra vez.
+- **Abre con la marca o la persona**, nunca con "Día N": su nombre (en los de persona sirve el apellido) en la primera frase y en `portada.texto`. "Colanta empezó porque nadie compraba menos de 40 litros. ¿Qué hicieron los campesinos?". `copy.gancho` también la nombra y tampoco arranca con el día. El "Día N" lo ponen la etiqueta de la pantalla (`portada.serie`) y la línea de abajo del texto.
+- **`respuesta` es el dato o el giro que se revela en la escena 6 o 7, no el nombre** (que ya se dijo en el gancho). También en los de persona.
+- **Dos de cada tres son de persona**; los múltiplos de 3 (21, 24, 27, 30…), de empresa.
+- Sin clip de cara al abrir: lo quita el render. Sigue hasta el Día 100 (25-mar-2027).
+
 ## Cómo elegir un tema
 
 **Regla #1: marcas que la gente usa.** El tema tiene que tocar algo con lo que el espectador tiene contacto: lo que come, compra, paga, usa en el celular o en la calle (apps, comida, bebidas, ropa, supermercados, bancos y billeteras, telefonía, aerolíneas, carros, plataformas, deportes). Una cementera, una petroquímica o una minera no le importan a la mayoría, aunque la noticia sea grande.
@@ -194,7 +203,7 @@ En el formato mixto, cada escena abre con la foto y luego entra el gráfico sobr
   - En los demás, otra pregunta de una palabra que divida la casa: "¿En tu casa era Milo o Chocolisto? No se vale decir los dos 👇". Nunca la pregunta que el video ya contestó (90 así fijadas en 30 días: 3 respuestas). No pongas opiniones de John que él no haya dado.
 - `hashtags`: 4-6 específicos, en este orden: la marca (o las dos), la categoría como la busca la gente (#Supermercados, #TransportePublico, #Mecato) y lo que quede. El pipeline arma los de cada red: **TikTok, 5 siempre** (9,5 millones de posts, Buffer 2026: +18 % de alcance con 5 contra ninguno en la misma cuenta; aquí, la semana del 9-nov, 745 vistas de mediana con 5 y 203 sin), y uno es #Colombia (dos semanas de datos propios: 2.164 y 986 contra 560 y 216); **Instagram y YouTube, 3**: con más no hay ganancia (Instapect y Metricool 2026) y el tope de Instagram es 5. Quita los que digan la respuesta y cambia los que significan otra cosa (#Exito → #AlmacenesExito, #Ara → #TiendasAra). Nada de #fyp ni #viral.
 - `destacar`: 1-3 palabras por escena que se resaltan en los subtítulos (números, la palabra clave).
-- **Cómo queda armado** (`pipeline/captions.ts`, un texto por red): gancho → cuerpo + búsqueda → pregunta 👇 → (Instagram) mandárselo a alguien → **seguir, diciendo cuál es el próximo video** ("➕ Sígueme: la próxima pelea es D1 contra Oxxo", tomado del calendario; antes las 281 descripciones de TikTok decían lo mismo) → fuentes con el nombre del medio → hashtags. El carrusel de TikTok y YouTube tienen su propio texto. El Día arranca con "Día N…" y etiqueta a la marca. Para verlos: `npx tsx pipeline/captions.ts guiones/<id>.json`.
+- **Cómo queda armado** (`pipeline/captions.ts`, un texto por red): gancho → cuerpo + búsqueda → pregunta 👇 → (Instagram) mandárselo a alguien → **seguir, diciendo cuál es el próximo video** ("➕ Sígueme: la próxima pelea es D1 contra Oxxo", tomado del calendario; antes las 281 descripciones de TikTok decían lo mismo) → fuentes con el nombre del medio → hashtags. El carrusel de TikTok y YouTube tienen su propio texto. El Día etiqueta a la marca y, desde el Día 21, abre con ella: la línea "Día N…" va abajo. Para verlos: `npx tsx pipeline/captions.ts guiones/<id>.json`.
 - **Los textos se arman al publicar, no al renderizar** (22-dic, `pipeline/textos.mjs`): cambiar `copy`, `fijado` o `hashtags` antes de la hora de salida basta; no hay que volver a renderizar. El `.descripcion.txt` de Drive queda de respaldo y para leerlo.
   - Canal de WhatsApp "¿De quién es? · Marcas de Colombia": "enlace en el perfil", porque en TikTok e Instagram los enlaces del texto no se pueden tocar. En Facebook el publicador pone el enlace directo. La variable del repo `CANAL_WHATSAPP=0` la apaga.
 
